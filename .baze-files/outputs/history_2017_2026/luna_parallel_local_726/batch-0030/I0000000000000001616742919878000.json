@@ -1,0 +1,44 @@
+{
+  "content_id": "I0000000000000001616742919878000",
+  "notice_no": "국토교통부고시 제266호",
+  "published_date": "2021-03-31",
+  "body_path": "data/pdf_text/I0000000000000001616742919878000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "경주안강",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        3,
+        8,
+        20,
+        21
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 103,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            31,
+            33
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 103,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            31,
+            33
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "content_id": "00000000000000001577064613836000",
+  "notice_no": "국토교통부고시 제2019-810호",
+  "published_date": "2019-12-24",
+  "body_path": "data/pdf_text/00000000000000001577064613836000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "동탄첨단",
+      "block": "지원6-2BL",
+      "block_status": "확인",
+      "lines": [
+        34,
+        39,
+        50,
+        52
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 280,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            56,
+            57,
+            58
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 280,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            56,
+            57,
+            58
+          ]
+        }
+      ]
+    }
+  ]
+}

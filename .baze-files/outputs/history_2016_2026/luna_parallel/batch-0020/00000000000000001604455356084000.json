@@ -1,0 +1,46 @@
+{
+  "content_id": "00000000000000001604455356084000",
+  "notice_no": "국토교통부고시 제2020-773호",
+  "published_date": "2020-11-05",
+  "body_path": "data/pdf_text/00000000000000001604455356084000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "양산사송",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        29,
+        34,
+        38
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            39,
+            40
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            34,
+            38,
+            40,
+            41,
+            42
+          ]
+        }
+      ]
+    }
+  ]
+}

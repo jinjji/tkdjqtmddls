@@ -1,0 +1,66 @@
+{
+  "content_id": "I0000000000000001765504623788000",
+  "notice_no": "국토교통부고시 제2025-749호",
+  "published_date": "2025-12-17",
+  "body_path": "data/pdf_text/I0000000000000001765504623788000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "강원횡성",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        24,
+        25,
+        26,
+        28,
+        30,
+        32,
+        33
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 60,
+          "unit": "호",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            32,
+            33
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 4778.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 4778.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 3391.94,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            30
+          ]
+        }
+      ]
+    }
+  ]
+}

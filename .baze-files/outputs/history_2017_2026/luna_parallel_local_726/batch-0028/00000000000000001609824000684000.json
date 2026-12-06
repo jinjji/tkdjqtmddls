@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001609824000684000",
+  "notice_no": "국토교통부고시 제2020-1180호",
+  "published_date": "2021-01-06",
+  "body_path": "data/pdf_text/00000000000000001609824000684000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "천안신부",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        34,
+        40,
+        54,
+        56
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 700,
+          "unit": "호",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            60,
+            62
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 700,
+          "unit": "호",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            60,
+            62
+          ]
+        }
+      ]
+    }
+  ]
+}

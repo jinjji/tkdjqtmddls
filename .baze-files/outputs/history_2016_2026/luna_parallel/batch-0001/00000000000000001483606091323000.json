@@ -1,0 +1,66 @@
+{
+  "content_id": "00000000000000001483606091323000",
+  "notice_no": "국토교통부고시 제2017-5호",
+  "published_date": "2017-01-09",
+  "body_path": "data/pdf_text/00000000000000001483606091323000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "창원가포",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        39,
+        40,
+        44,
+        52
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 670,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            56,
+            57
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 250,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            56
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 310,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            56
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 110,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            56
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        }
+      ]
+    }
+  ]
+}

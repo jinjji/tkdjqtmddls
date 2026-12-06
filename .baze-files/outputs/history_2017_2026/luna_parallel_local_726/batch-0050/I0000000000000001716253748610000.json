@@ -1,0 +1,44 @@
+{
+  "content_id": "I0000000000000001716253748610000",
+  "notice_no": "국토교통부고시 제2024-272호",
+  "published_date": "2024-05-24",
+  "body_path": "data/pdf_text/I0000000000000001716253748610000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "행정중심복합도시 6-3생활권",
+      "block": "UR-2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        10,
+        38,
+        44
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 216,
+          "unit": "호",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            2,
+            10,
+            44
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 216,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            44
+          ]
+        }
+      ]
+    }
+  ]
+}

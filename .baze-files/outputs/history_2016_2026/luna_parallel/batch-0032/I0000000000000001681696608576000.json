@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001681696608576000",
+  "notice_no": "국토교통부고시 제2023-207호",
+  "published_date": "2023-04-20",
+  "body_path": "data/pdf_text/I0000000000000001681696608576000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택소사벌",
+      "block": "A-7BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        7,
+        14,
+        18
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 350,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            18,
+            19,
+            20
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 350,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            18,
+            19,
+            20
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

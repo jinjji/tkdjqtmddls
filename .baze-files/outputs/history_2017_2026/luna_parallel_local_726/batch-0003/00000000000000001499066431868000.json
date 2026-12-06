@@ -1,0 +1,65 @@
+{
+  "content_id": "00000000000000001499066431868000",
+  "notice_no": "국토교통부고시 제2017-449호",
+  "published_date": "2017-07-05",
+  "body_path": "data/pdf_text/00000000000000001499066431868000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "김제대검산",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        32,
+        33,
+        40,
+        45
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 720,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 324,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 276,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 120,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        }
+      ]
+    }
+  ]
+}

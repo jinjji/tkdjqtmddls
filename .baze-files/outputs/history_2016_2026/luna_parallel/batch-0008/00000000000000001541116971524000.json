@@ -1,0 +1,49 @@
+{
+  "content_id": "00000000000000001541116971524000",
+  "notice_no": "국토교통부고시 제2018-648호",
+  "published_date": "2018-11-05",
+  "body_path": "data/pdf_text/00000000000000001541116971524000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "광주진월",
+      "block": "A-5BL",
+      "block_status": "확인",
+      "lines": [
+        28,
+        29,
+        33,
+        40,
+        41
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 460,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            45,
+            46,
+            47
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 460,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            45,
+            46,
+            47
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

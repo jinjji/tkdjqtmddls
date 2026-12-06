@@ -1,0 +1,56 @@
+{
+  "content_id": "00000000000000001513932561342000",
+  "notice_no": "국토교통부고시 제2017-852호",
+  "published_date": "2017-12-22",
+  "body_path": "data/pdf_text/00000000000000001513932561342000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "하남감일",
+      "block": "A3BL",
+      "block_status": "확인",
+      "lines": [
+        33,
+        34,
+        41,
+        46,
+        50
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1094,
+          "unit": "세대",
+          "housing_type": "전체",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 475,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 619,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        }
+      ]
+    }
+  ]
+}

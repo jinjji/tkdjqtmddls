@@ -1,0 +1,49 @@
+{
+  "content_id": "00000000000000001553142737286000",
+  "notice_no": "국토교통부고시 제2019-136호",
+  "published_date": "2019-03-22",
+  "body_path": "data/pdf_text/00000000000000001553142737286000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성동탄(2)",
+      "block": "A85BL",
+      "block_status": "확인",
+      "lines": [
+        26,
+        27,
+        31,
+        41,
+        42
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1016,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            46,
+            47,
+            48
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "세대수",
+          "value": 516,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            46,
+            47,
+            48
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        }
+      ]
+    }
+  ]
+}

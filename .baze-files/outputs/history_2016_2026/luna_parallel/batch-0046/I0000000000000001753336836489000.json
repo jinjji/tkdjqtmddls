@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001753336836489000",
+  "notice_no": "국토교통부고시 제2025-419호",
+  "published_date": "2025-07-30",
+  "body_path": "data/pdf_text/I0000000000000001753336836489000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "과천지식정보타운",
+      "block": "S-11BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        7,
+        26,
+        27,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 846,
+          "unit": "세대",
+          "phase": "기정 및 변경(사업규모 좌동)",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 846,
+          "unit": "세대",
+          "phase": "기정 및 변경",
+          "status": "확인",
+          "lines": [
+            2,
+            7,
+            37
+          ]
+        }
+      ]
+    }
+  ]
+}

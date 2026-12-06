@@ -1,0 +1,61 @@
+{
+  "content_id": "I0000000000000001733202991303000",
+  "notice_no": "국토교통부고시 제2024-731호",
+  "published_date": "2024-12-09",
+  "body_path": "data/pdf_text/I0000000000000001733202991303000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "경산대임",
+      "block": "A1BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        10,
+        14,
+        15
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            16,
+            17
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            10,
+            15,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대·국민임대 합산",
+          "value": null,
+          "unit": "세대",
+          "phase": "취소 대상 유형",
+          "status": "미기재",
+          "lines": [
+            2,
+            3,
+            10,
+            19
+          ]
+        }
+      ]
+    }
+  ]
+}

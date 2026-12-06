@@ -1,0 +1,54 @@
+{
+  "content_id": "I0000000000000001735183639456000",
+  "notice_no": "국토교통부고시 제2024-998호",
+  "published_date": "2024-12-31",
+  "body_path": "data/pdf_text/I0000000000000001735183639456000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "남양주왕숙2",
+      "block": "A-11BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        11,
+        16
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1247,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            20,
+            21
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "통합공공임대",
+          "value": 389,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "분양전환 공공임대",
+          "value": 858,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

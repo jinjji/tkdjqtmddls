@@ -1,0 +1,95 @@
+{
+  "content_id": "I0000000000000001737074434882000",
+  "notice_no": "국토교통부고시 제2025-28호",
+  "published_date": "2025-01-22",
+  "body_path": "data/pdf_text/I0000000000000001737074434882000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "문산선유5",
+      "block": "2BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        9,
+        25,
+        35,
+        37
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 720,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "호"
+        },
+        {
+          "item": "세대수",
+          "value": 720,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "호"
+        },
+        {
+          "item": "세대수",
+          "value": 420,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            36
+          ],
+          "unit": "호",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 420,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36
+          ],
+          "unit": "호",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 300,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            37
+          ],
+          "unit": "호",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 300,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            37
+          ],
+          "unit": "호",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

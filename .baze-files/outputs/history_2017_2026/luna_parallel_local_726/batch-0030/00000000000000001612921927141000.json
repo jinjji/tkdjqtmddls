@@ -1,0 +1,38 @@
+{
+  "content_id": "00000000000000001612921927141000",
+  "notice_no": "국토교통부고시 제2021-182호",
+  "published_date": "2021-02-16",
+  "body_path": "data/pdf_text/00000000000000001612921927141000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "강릉교동",
+      "block": "H-1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        12,
+        23,
+        58,
+        61
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "정정 고시 범위",
+          "status": "미기재",
+          "lines": [
+            3,
+            4,
+            10,
+            11,
+            23
+          ]
+        }
+      ]
+    }
+  ]
+}

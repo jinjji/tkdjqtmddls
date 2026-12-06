@@ -1,0 +1,33 @@
+{
+  "content_id": "00000000000000001546402928237000",
+  "notice_no": "국토교통부고시 제2018-961호",
+  "published_date": "2019-01-03",
+  "body_path": "data/pdf_text/00000000000000001546402928237000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "하동광평",
+      "block": "BL28-1",
+      "block_status": "확인",
+      "lines": [
+        49,
+        54,
+        63,
+        213,
+        220
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 100,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            67
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "content_id": "I0000000000000001730940980632000",
+  "notice_no": "국토교통부고시 제2024-601호",
+  "published_date": "2024-11-12",
+  "body_path": "data/pdf_text/I0000000000000001730940980632000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "홍천갈마곡",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        18,
+        25,
+        26
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 100,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            25,
+            26
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 100,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            25,
+            26
+          ]
+        }
+      ]
+    }
+  ]
+}

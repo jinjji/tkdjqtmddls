@@ -1,0 +1,65 @@
+{
+  "content_id": "00000000000000001544689873804000",
+  "notice_no": "국토교통부고시 제2018-797호",
+  "published_date": "2018-12-17",
+  "body_path": "data/pdf_text/00000000000000001544689873804000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "대전상서",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        36,
+        40,
+        51,
+        52,
+        53
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 296,
+          "unit": "세대",
+          "phase": "당초 및 변경(변경없음)",
+          "status": "확인",
+          "lines": [
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 13771.19,
+          "unit": "㎡",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            56
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 14621.01,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            56
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2016.12.～2020.12.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            63
+          ]
+        }
+      ]
+    }
+  ]
+}

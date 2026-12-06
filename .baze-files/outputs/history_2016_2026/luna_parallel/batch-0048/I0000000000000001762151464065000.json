@@ -1,0 +1,68 @@
+{
+  "content_id": "I0000000000000001762151464065000",
+  "notice_no": "국토교통부고시 제2025-641호",
+  "published_date": "2025-11-06",
+  "title": "국토교통부고시제2025-641호(공공주택건설 사업계획 변경승인(인천영종 A-24BL))",
+  "body_path": "data/pdf_text/I0000000000000001762151464065000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천영종",
+      "block": "A-24BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        6,
+        9
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 638,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            32
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 641,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            32,
+            33
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 638,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            9,
+            32
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 641,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            9,
+            32,
+            33
+          ],
+          "housing_type": "공공분양"
+        }
+      ]
+    }
+  ]
+}

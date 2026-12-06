@@ -1,0 +1,47 @@
+{
+  "content_id": "00000000000000001544077824364000",
+  "notice_no": "국토교통부고시 제2018-736호",
+  "published_date": "2018-12-06",
+  "body_path": "data/pdf_text/00000000000000001544077824364000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택소사벌",
+      "block": "A-5BL",
+      "block_status": "확인",
+      "lines": [
+        11,
+        12,
+        15,
+        19
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            20,
+            21
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            15,
+            19,
+            21,
+            22,
+            23
+          ]
+        }
+      ]
+    }
+  ]
+}

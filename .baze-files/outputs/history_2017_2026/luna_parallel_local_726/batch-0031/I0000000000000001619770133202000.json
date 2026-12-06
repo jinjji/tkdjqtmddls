@@ -1,0 +1,41 @@
+{
+  "content_id": "I0000000000000001619770133202000",
+  "notice_no": "국토교통부고시 제2021-683호",
+  "published_date": "2021-05-06",
+  "body_path": "data/pdf_text/I0000000000000001619770133202000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "진주평거",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        10,
+        22
+      ],
+      "facts": [
+        {
+          "item": "유형별 세대수",
+          "value": 140,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            34,
+            35
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 36,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            35
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "content_id": "00000000000000001608531664795000",
+  "notice_no": "국토교통부고시 제2020-1008호",
+  "published_date": "2020-12-23",
+  "body_path": "data/pdf_text/00000000000000001608531664795000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서울노원",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        3,
+        8,
+        13
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 138,
+          "unit": "호",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            16
+          ]
+        }
+      ]
+    }
+  ]
+}

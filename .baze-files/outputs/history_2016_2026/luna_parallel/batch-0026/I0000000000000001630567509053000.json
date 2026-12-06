@@ -1,0 +1,49 @@
+{
+  "content_id": "I0000000000000001630567509053000",
+  "notice_no": "국토교통부고시 제2021-1069호",
+  "published_date": "2021-09-07",
+  "body_path": "data/pdf_text/I0000000000000001630567509053000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "파주운정3",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        12,
+        19,
+        21
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1282,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            29,
+            30,
+            31
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 1282,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            29,
+            30,
+            31
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        }
+      ]
+    }
+  ]
+}

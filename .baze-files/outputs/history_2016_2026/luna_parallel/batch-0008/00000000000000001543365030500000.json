@@ -1,0 +1,119 @@
+{
+  "content_id": "00000000000000001543365030500000",
+  "notice_no": "국토교통부고시 제2018-709호",
+  "published_date": "2018-11-29",
+  "body_path": "data/pdf_text/00000000000000001543365030500000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "완주삼봉",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        9,
+        10,
+        14,
+        21,
+        22
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1092,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            27,
+            28,
+            29
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 1092,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            27,
+            28,
+            29
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 545,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 545,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 372,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 372,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 175,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "세대수",
+          "value": 175,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        }
+      ]
+    }
+  ]
+}

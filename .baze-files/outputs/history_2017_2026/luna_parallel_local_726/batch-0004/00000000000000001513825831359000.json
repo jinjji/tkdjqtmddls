@@ -1,0 +1,96 @@
+{
+  "content_id": "00000000000000001513825831359000",
+  "notice_no": "국토교통부고시 제2017-792호",
+  "published_date": "2017-12-05",
+  "body_path": "data/pdf_text/00000000000000001513825831359000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "계룡대실",
+      "block": "4BL",
+      "block_status": "확인",
+      "lines": [
+        20,
+        24,
+        30,
+        31,
+        32
+      ],
+      "facts": [
+        {
+          "item": "블록명",
+          "value": "7BL",
+          "unit": "",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            32
+          ]
+        },
+        {
+          "item": "블록명",
+          "value": "4BL",
+          "unit": "",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            32
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 32544.0,
+          "unit": "㎡",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            33
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 25785.0,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            33
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 626,
+          "unit": "세대",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            36,
+            37
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 842,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            36,
+            37
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2013.12.～2020.06.",
+          "unit": "",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            45,
+            46
+          ]
+        }
+      ]
+    }
+  ]
+}

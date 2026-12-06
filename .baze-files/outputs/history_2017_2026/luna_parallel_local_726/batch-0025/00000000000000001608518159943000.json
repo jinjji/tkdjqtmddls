@@ -1,0 +1,52 @@
+{
+  "content_id": "00000000000000001608518159943000",
+  "notice_no": "국토교통부고시 제2020-939호",
+  "published_date": "2020-12-16",
+  "body_path": "data/pdf_text/00000000000000001608518159943000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "충남도청(내포)신도시",
+      "block": "RH10-1BL",
+      "block_status": "확인",
+      "lines": [
+        29,
+        30,
+        34,
+        42,
+        43,
+        44,
+        45,
+        49,
+        50,
+        51
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1400,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            49,
+            50,
+            51
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "연면적",
+          "value": 101922.64,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            48
+          ],
+          "previous_value": 99903.0
+        }
+      ]
+    }
+  ]
+}

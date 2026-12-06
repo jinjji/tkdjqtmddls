@@ -1,0 +1,88 @@
+{
+  "content_id": "00000000000000001608509782634000",
+  "notice_no": "국토교통부고시 제2020-988호",
+  "published_date": "2020-12-22",
+  "body_path": "data/pdf_text/00000000000000001608509782634000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "충남권 태안평천3",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        26,
+        31,
+        38,
+        40
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 742,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            48,
+            49
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 742,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            48,
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 474,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 268,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 474,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 268,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        }
+      ]
+    }
+  ]
+}

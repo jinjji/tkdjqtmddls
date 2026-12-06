@@ -1,0 +1,48 @@
+{
+  "content_id": "00000000000000001514855170530000",
+  "notice_no": "국토교통부고시 제2017-960호",
+  "published_date": "2018-01-03",
+  "body_path": "data/pdf_text/00000000000000001514855170530000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "진주가좌",
+      "block": "A-1",
+      "block_status": "확인",
+      "lines": [
+        17,
+        18,
+        22,
+        27,
+        401,
+        402
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            31
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 4344.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            27,
+            28,
+            401,
+            402
+          ]
+        }
+      ]
+    }
+  ]
+}

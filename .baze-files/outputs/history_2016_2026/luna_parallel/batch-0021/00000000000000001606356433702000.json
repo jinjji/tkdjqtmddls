@@ -1,0 +1,49 @@
+{
+  "content_id": "00000000000000001606356433702000",
+  "notice_no": "국토교통부고시 제2020-844호",
+  "published_date": "2020-11-27",
+  "body_path": "data/pdf_text/00000000000000001606356433702000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "정읍수성",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        16,
+        17,
+        22,
+        32,
+        33
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 98,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            37,
+            38,
+            39
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 98,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            37,
+            38,
+            39
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

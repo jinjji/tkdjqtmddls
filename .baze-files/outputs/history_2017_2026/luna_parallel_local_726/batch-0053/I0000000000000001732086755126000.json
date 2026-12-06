@@ -1,0 +1,71 @@
+{
+  "content_id": "I0000000000000001732086755126000",
+  "notice_no": "국토교통부고시 제2024-647호",
+  "published_date": "2024-11-25",
+  "body_path": "data/pdf_text/I0000000000000001732086755126000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "여수국동",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        2,
+        3,
+        9,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 120,
+          "unit": "세대",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            20,
+            21
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 3306.4,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 3306.4,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            18
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 15983.61,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "content_id": "I0000000000000001733396440158000",
+  "notice_no": "국토교통부고시 제2024-749호",
+  "published_date": "2024-12-13",
+  "body_path": "data/pdf_text/I0000000000000001733396440158000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화천신읍",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        9,
+        18,
+        19,
+        20,
+        21,
+        22,
+        26,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 120,
+          "unit": "세대",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            26,
+            27
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 8572.0,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 8572.0,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            21
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 6667.75,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            22
+          ]
+        }
+      ]
+    }
+  ]
+}

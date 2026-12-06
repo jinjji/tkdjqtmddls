@@ -1,0 +1,35 @@
+{
+  "content_id": "00000000000000001557305115479000",
+  "notice_no": "국토교통부고시 제2019-217호",
+  "published_date": "2019-05-10",
+  "body_path": "data/pdf_text/00000000000000001557305115479000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "광주쌍촌",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        10,
+        11,
+        15,
+        23,
+        24
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 21,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            28,
+            29,
+            30
+          ]
+        }
+      ]
+    }
+  ]
+}

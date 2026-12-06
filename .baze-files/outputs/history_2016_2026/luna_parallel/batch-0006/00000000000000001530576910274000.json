@@ -1,0 +1,45 @@
+{
+  "content_id": "00000000000000001530576910274000",
+  "notice_no": "국토교통부고시 제2018-396호",
+  "published_date": "2018-07-04",
+  "body_path": "data/pdf_text/00000000000000001530576910274000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "파주운정3지구",
+      "block": "A3BL",
+      "block_status": "확인",
+      "lines": [
+        32,
+        36,
+        40
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설사업계획 승인취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            41,
+            42
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            36,
+            40,
+            42,
+            43
+          ]
+        }
+      ]
+    }
+  ]
+}

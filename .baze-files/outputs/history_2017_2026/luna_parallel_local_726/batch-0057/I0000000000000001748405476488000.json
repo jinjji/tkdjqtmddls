@@ -1,0 +1,71 @@
+{
+  "content_id": "I0000000000000001748405476488000",
+  "notice_no": "국토교통부고시 제2025-276호",
+  "published_date": "2025-06-02",
+  "body_path": "data/pdf_text/I0000000000000001748405476488000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "철원철원",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 90,
+          "unit": "세대",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 3484.6,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            25
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 3484.6,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 6721.67,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            27
+          ]
+        }
+      ]
+    }
+  ]
+}

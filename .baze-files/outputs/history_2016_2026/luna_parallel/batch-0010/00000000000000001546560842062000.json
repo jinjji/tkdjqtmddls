@@ -1,0 +1,55 @@
+{
+  "content_id": "00000000000000001546560842062000",
+  "notice_no": "국토교통부고시 제2018-986호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560842062000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "충남도청이전신도시",
+      "block": "RH10-2BL",
+      "block_status": "확인",
+      "lines": [
+        35,
+        36,
+        40,
+        48,
+        52
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1196,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            52
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 996,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            52
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 200,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            52
+          ]
+        }
+      ]
+    }
+  ]
+}

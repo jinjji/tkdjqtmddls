@@ -1,0 +1,65 @@
+{
+  "content_id": "00000000000000001587015974078000",
+  "notice_no": "국토교통부고시 제2020-332호",
+  "published_date": "2020-04-20",
+  "body_path": "data/pdf_text/00000000000000001587015974078000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "판교창조경제밸리",
+      "block": "A1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        16,
+        17,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 200,
+          "unit": "세대",
+          "housing_type": "행복주택",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "item": "오피스텔 호수",
+          "value": 81,
+          "unit": "호",
+          "housing_type": "오피스텔",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            24,
+            25
+          ]
+        }
+      ]
+    }
+  ]
+}

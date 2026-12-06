@@ -1,0 +1,40 @@
+{
+  "content_id": "I0000000000000001679892703197000",
+  "notice_no": "국토교통부고시 제2023-171호",
+  "published_date": "2023-03-30",
+  "body_path": "data/pdf_text/I0000000000000001679892703197000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서울금천 행복주택",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        20,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 282,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 282,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}

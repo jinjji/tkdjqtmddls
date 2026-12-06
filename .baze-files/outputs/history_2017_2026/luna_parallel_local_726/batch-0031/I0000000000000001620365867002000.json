@@ -1,0 +1,30 @@
+{
+  "content_id": "I0000000000000001620365867002000",
+  "notice_no": "국토교통부고시 제2021-693호",
+  "published_date": "2021-05-12",
+  "body_path": "data/pdf_text/I0000000000000001620365867002000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "공주금흥",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        8,
+        18
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            26
+          ]
+        }
+      ]
+    }
+  ]
+}

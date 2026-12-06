@@ -1,0 +1,67 @@
+{
+  "content_id": "I0000000000000001765933711652000",
+  "notice_no": "국토교통부고시 제2025-770호",
+  "published_date": "2025-12-29",
+  "body_path": "data/pdf_text/I0000000000000001765933711652000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "울산매곡",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        22,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        32
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 144,
+          "unit": "세대",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 2734.1,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 2734.1,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 16234.62,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            30
+          ]
+        }
+      ]
+    }
+  ]
+}

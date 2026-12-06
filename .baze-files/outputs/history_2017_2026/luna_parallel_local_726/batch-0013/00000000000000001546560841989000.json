@@ -1,0 +1,45 @@
+{
+  "content_id": "00000000000000001546560841989000",
+  "notice_no": "국토교통부고시 제2018-985호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560841989000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "충남도청(내포)",
+      "block": "RH10BL",
+      "block_status": "확인",
+      "lines": [
+        16,
+        17,
+        18,
+        22,
+        26
+      ],
+      "facts": [
+        {
+          "item": "승인취소",
+          "value": "공공주택건설사업계획 승인 취소",
+          "unit": null,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            22,
+            26
+          ]
+        }
+      ]
+    }
+  ]
+}

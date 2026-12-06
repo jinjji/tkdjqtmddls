@@ -1,0 +1,68 @@
+{
+  "content_id": "00000000000000001546560842323000",
+  "notice_no": "국토교통부고시 제2018-988호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560842323000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "양산사송",
+      "block": "A-8BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        13,
+        17,
+        18
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 808,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17,
+            18
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 403,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 255,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 150,
+          "unit": "세대",
+          "housing_type": "행복주택",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        }
+      ]
+    }
+  ]
+}

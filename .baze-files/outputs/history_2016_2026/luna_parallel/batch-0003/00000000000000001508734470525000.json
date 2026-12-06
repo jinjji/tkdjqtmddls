@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001508734470525000",
+  "notice_no": "국토교통부고시 제2017-687호",
+  "published_date": "2017-10-24",
+  "body_path": "data/pdf_text/00000000000000001508734470525000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "대구옥포",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        33,
+        37,
+        45,
+        46
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 697,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            53,
+            54
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 688,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            53,
+            54
+          ]
+        },
+        {
+          "item": "세대수 증감",
+          "value": -9,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            54
+          ]
+        }
+      ]
+    }
+  ]
+}

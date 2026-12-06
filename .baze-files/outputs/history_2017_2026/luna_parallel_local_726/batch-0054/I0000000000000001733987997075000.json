@@ -1,0 +1,70 @@
+{
+  "content_id": "I0000000000000001733987997075000",
+  "notice_no": "국토교통부고시 제2024-774호",
+  "published_date": "2024-12-17",
+  "body_path": "data/pdf_text/I0000000000000001733987997075000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "함평기산",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        10,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 60,
+          "unit": "세대",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 3372.34,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            22
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 3372.34,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            23
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 4569.76,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            24
+          ]
+        }
+      ]
+    }
+  ]
+}

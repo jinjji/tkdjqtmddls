@@ -1,0 +1,32 @@
+{
+  "content_id": "00000000000000001609892709977000",
+  "notice_no": "국토교통부고시 제2020-1230호",
+  "published_date": "2021-01-07",
+  "body_path": "data/pdf_text/00000000000000001609892709977000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "진천문백지구",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        45,
+        46,
+        50,
+        55
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 170,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            63
+          ]
+        }
+      ]
+    }
+  ]
+}

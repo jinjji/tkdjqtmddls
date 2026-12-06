@@ -1,0 +1,49 @@
+{
+  "content_id": "I0000000000000001628058247518000",
+  "notice_no": "국토교통부고시 제2021-1007호",
+  "published_date": "2021-08-10",
+  "body_path": "data/pdf_text/I0000000000000001628058247518000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "파주운정3",
+      "block": "A-23BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        6,
+        13,
+        25,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1012,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "세대수",
+          "value": 1012,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        }
+      ]
+    }
+  ]
+}

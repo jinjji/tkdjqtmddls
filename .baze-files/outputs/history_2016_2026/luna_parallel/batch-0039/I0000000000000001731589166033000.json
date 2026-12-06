@@ -1,0 +1,76 @@
+{
+  "content_id": "I0000000000000001731589166033000",
+  "notice_no": "국토교통부고시 제2024-626호",
+  "published_date": "2024-11-20",
+  "body_path": "data/pdf_text/I0000000000000001731589166033000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "대구연호",
+      "block": "A-2BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        9,
+        18,
+        26,
+        27,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 660,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 660,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            9,
+            26,
+            27,
+            28
+          ],
+          "housing_type": "통합공공임대"
+        },
+        {
+          "item": "세대수",
+          "value": 622,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 622,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            9,
+            26,
+            27,
+            28
+          ],
+          "housing_type": "통합공공임대"
+        }
+      ]
+    }
+  ]
+}

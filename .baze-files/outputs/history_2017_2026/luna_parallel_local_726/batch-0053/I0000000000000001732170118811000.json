@@ -1,0 +1,58 @@
+{
+  "content_id": "I0000000000000001732170118811000",
+  "notice_no": "국토교통부고시 제2024-650호",
+  "published_date": "2024-11-26",
+  "body_path": "data/pdf_text/I0000000000000001732170118811000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "울산다운2",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        9,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        36
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 148,
+          "unit": "세대",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            35,
+            36
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 6000.0,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            29,
+            31
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 9513.94,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            33
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "content_id": "00000000000000001577753805431000",
+  "notice_no": "국토교통부고시 제2019-868호",
+  "published_date": "2020-01-02",
+  "body_path": "data/pdf_text/00000000000000001577753805431000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서귀포중앙",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        40,
+        44,
+        54,
+        55,
+        56
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 80,
+          "unit": "세대",
+          "phase": "기정 및 변경(변경없음)",
+          "status": "확인",
+          "lines": [
+            60,
+            61
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 13294.62,
+          "unit": "㎡",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            59
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 13716.97,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            59
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2018.12.～2022.01.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            66
+          ]
+        }
+      ]
+    }
+  ]
+}

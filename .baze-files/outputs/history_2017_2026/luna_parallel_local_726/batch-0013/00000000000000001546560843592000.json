@@ -1,0 +1,45 @@
+{
+  "content_id": "00000000000000001546560843592000",
+  "notice_no": "국토교통부고시 제2018-1025호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560843592000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택고덕",
+      "block": "Aa-9BL",
+      "block_status": "확인",
+      "lines": [
+        19,
+        20,
+        21,
+        25,
+        29
+      ],
+      "facts": [
+        {
+          "item": "승인취소",
+          "value": "공공주택건설사업계획 승인 취소",
+          "unit": null,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            30,
+            31
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            25,
+            29
+          ]
+        }
+      ]
+    }
+  ]
+}

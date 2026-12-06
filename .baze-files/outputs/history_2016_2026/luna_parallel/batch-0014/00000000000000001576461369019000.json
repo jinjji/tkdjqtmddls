@@ -1,0 +1,99 @@
+{
+  "content_id": "00000000000000001576461369019000",
+  "notice_no": "국토교통부고시 제2019-762호",
+  "published_date": "2019-12-17",
+  "body_path": "data/pdf_text/00000000000000001576461369019000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "고양지축",
+      "block": "S-1BL",
+      "block_status": "확인",
+      "lines": [
+        17,
+        18,
+        22,
+        30,
+        31
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1382,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 1382,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 750,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 750,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 632,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "세대수",
+          "value": 632,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        }
+      ]
+    }
+  ]
+}

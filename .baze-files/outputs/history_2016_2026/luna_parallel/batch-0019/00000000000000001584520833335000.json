@@ -1,0 +1,48 @@
+{
+  "content_id": "00000000000000001584520833335000",
+  "notice_no": "국토교통부고시 제2020-284호",
+  "published_date": "2020-03-20",
+  "body_path": "data/pdf_text/00000000000000001584520833335000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "군산신역세권",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        45,
+        46,
+        50,
+        57,
+        62,
+        66,
+        67,
+        68
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1108,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            66,
+            67,
+            68
+          ]
+        },
+        {
+          "item": "제목 블록 표기",
+          "value": "A-3B",
+          "unit": null,
+          "phase": "제목",
+          "status": "확인",
+          "lines": [
+            45
+          ]
+        }
+      ]
+    }
+  ]
+}

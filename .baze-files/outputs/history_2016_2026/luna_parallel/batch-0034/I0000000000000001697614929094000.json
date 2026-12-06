@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001697614929094000",
+  "notice_no": "국토교통부고시 제2023-584호",
+  "published_date": "2023-10-23",
+  "body_path": "data/pdf_text/I0000000000000001697614929094000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "양산사송",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        9,
+        20,
+        21,
+        22
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1156,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 1156,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            9,
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}

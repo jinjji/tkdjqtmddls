@@ -1,0 +1,54 @@
+{
+  "content_id": "I0000000000000001616732743887000",
+  "notice_no": "국토교통부고시 제265호",
+  "published_date": "2021-03-31",
+  "body_path": "data/pdf_text/I0000000000000001616732743887000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "영동부용",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        3,
+        6,
+        13,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 208,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 168,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 40,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        }
+      ]
+    }
+  ]
+}

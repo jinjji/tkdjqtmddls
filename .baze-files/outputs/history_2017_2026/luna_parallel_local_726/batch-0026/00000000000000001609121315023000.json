@@ -1,0 +1,57 @@
+{
+  "content_id": "00000000000000001609121315023000",
+  "notice_no": "국토교통부고시 제2020-1059호",
+  "published_date": "2020-12-29",
+  "body_path": "data/pdf_text/00000000000000001609121315023000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "산청신안",
+      "block": "1BL-1",
+      "block_status": "확인",
+      "lines": [
+        29,
+        34,
+        45,
+        49,
+        167,
+        187
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 82,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49,
+            50
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 52,
+          "unit": "세대",
+          "housing_type": "행복주택",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 30,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        }
+      ]
+    }
+  ]
+}

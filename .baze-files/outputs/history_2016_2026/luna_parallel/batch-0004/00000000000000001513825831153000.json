@@ -1,0 +1,37 @@
+{
+  "content_id": "00000000000000001513825831153000",
+  "notice_no": "국토교통부고시 제2017-788호",
+  "published_date": "2017-12-05",
+  "body_path": "data/pdf_text/00000000000000001513825831153000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "춘천우두",
+      "block": "B-2BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        15,
+        16,
+        20,
+        21
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 979,
+          "unit": "세대",
+          "housing_type": "전체",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            20,
+            21
+          ]
+        }
+      ]
+    }
+  ]
+}

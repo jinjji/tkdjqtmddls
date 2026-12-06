@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001575351834734000",
+  "notice_no": "국토교통부고시 제2019-692호",
+  "published_date": "2019-12-05",
+  "body_path": "data/pdf_text/00000000000000001575351834734000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "광명너부대",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        53,
+        54,
+        58,
+        67,
+        68
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 240,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            71
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 5828.43,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            67,
+            68
+          ]
+        }
+      ]
+    }
+  ]
+}

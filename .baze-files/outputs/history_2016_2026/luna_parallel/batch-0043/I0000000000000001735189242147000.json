@@ -1,0 +1,56 @@
+{
+  "content_id": "I0000000000000001735189242147000",
+  "notice_no": "국토교통부고시 제2024-1017호",
+  "published_date": "2024-12-31",
+  "body_path": "data/pdf_text/I0000000000000001735189242147000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "시흥하중",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        11,
+        24,
+        25,
+        26
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 606,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 600,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            33,
+            34
+          ]
+        },
+        {
+          "item": "세대수 증감",
+          "value": -6,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            34
+          ]
+        }
+      ]
+    }
+  ]
+}

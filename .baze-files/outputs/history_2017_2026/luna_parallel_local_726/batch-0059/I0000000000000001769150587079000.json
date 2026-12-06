@@ -1,0 +1,69 @@
+{
+  "content_id": "I0000000000000001769150587079000",
+  "notice_no": "국토교통부고시 제2026-53호",
+  "published_date": "2026-01-28",
+  "body_path": "data/pdf_text/I0000000000000001769150587079000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "거창 숙박시설",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 40,
+          "unit": "세대",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 997.0,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 655.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            27
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 3048.92,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}

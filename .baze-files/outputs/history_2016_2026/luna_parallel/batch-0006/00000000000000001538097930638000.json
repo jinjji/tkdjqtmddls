@@ -1,0 +1,67 @@
+{
+  "content_id": "00000000000000001538097930638000",
+  "notice_no": "국토교통부고시 제2018-570호",
+  "published_date": "2018-10-01",
+  "body_path": "data/pdf_text/00000000000000001538097930638000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "시흥장현",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        4,
+        8,
+        14,
+        15,
+        16
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 894,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            20,
+            21
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 671,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            20,
+            21
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 894,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 671,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

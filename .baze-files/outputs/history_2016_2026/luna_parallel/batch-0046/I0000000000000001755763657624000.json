@@ -1,0 +1,62 @@
+{
+  "content_id": "I0000000000000001755763657624000",
+  "notice_no": "국토교통부고시 제2025-463호",
+  "published_date": "2025-08-26",
+  "body_path": "data/pdf_text/I0000000000000001755763657624000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천검단",
+      "block": "AA35-2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        9,
+        17,
+        18,
+        23,
+        24,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1083,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 490,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            23,
+            24
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 593,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            23,
+            25
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "content_id": "I0000000000000001641049929518000",
+  "notice_no": "국토교통부고시 제2021-1567호",
+  "published_date": "2022-01-06",
+  "body_path": "data/pdf_text/I0000000000000001641049929518000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성비봉",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        4,
+        10,
+        15,
+        16
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 988,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 659,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 329,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

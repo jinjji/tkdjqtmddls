@@ -1,0 +1,43 @@
+{
+  "content_id": "00000000000000001526878804324000",
+  "notice_no": "국토교통부고시 제2018-289호",
+  "published_date": "2018-05-23",
+  "body_path": "data/pdf_text/00000000000000001526878804324000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "천안 동남구청사부지 도시재생사업",
+      "block": "2BL",
+      "block_status": "확인",
+      "lines": [
+        41,
+        42,
+        46,
+        54
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 451,
+          "unit": "세대",
+          "phase": "정정 고시 기재값",
+          "status": "확인",
+          "lines": [
+            58
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민주택",
+          "value": 451,
+          "unit": "세대",
+          "phase": "정정 고시 기재값",
+          "status": "확인",
+          "lines": [
+            58
+          ]
+        }
+      ]
+    }
+  ]
+}

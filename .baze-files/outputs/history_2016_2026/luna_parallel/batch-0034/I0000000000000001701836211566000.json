@@ -1,0 +1,43 @@
+{
+  "content_id": "I0000000000000001701836211566000",
+  "notice_no": "국토교통부고시 제2023-755호",
+  "published_date": "2023-12-11",
+  "body_path": "data/pdf_text/I0000000000000001701836211566000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천검단",
+      "block": "AA10-2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        11,
+        19,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1152,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            27
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대·국민임대 합산(개별 배분 미기재)",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            27
+          ]
+        }
+      ]
+    }
+  ]
+}

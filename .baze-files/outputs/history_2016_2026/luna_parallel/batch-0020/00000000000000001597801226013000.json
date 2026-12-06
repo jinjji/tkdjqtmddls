@@ -1,0 +1,62 @@
+{
+  "content_id": "00000000000000001597801226013000",
+  "notice_no": "국토교통부고시 제2020-576호",
+  "published_date": "2020-08-20",
+  "body_path": "data/pdf_text/00000000000000001597801226013000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "원주태장2",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        38,
+        42,
+        53,
+        54,
+        55
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 690,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 160,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            59,
+            60,
+            61
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 530,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            60,
+            61,
+            62
+          ]
+        }
+      ]
+    }
+  ]
+}

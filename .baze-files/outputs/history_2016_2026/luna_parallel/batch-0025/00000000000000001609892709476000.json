@@ -1,0 +1,48 @@
+{
+  "content_id": "00000000000000001609892709476000",
+  "notice_no": "국토교통부고시 제2020-1209호",
+  "published_date": "2021-01-07",
+  "body_path": "data/pdf_text/00000000000000001609892709476000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "파주운정3",
+      "block": "A16BL",
+      "block_status": "확인",
+      "lines": [
+        31,
+        32,
+        36,
+        40,
+        41
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택(보금자리) 건설사업계획 승인취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            42,
+            43
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            36,
+            41,
+            43,
+            44,
+            45
+          ]
+        }
+      ]
+    }
+  ]
+}

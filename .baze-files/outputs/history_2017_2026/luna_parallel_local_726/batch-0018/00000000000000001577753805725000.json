@@ -1,0 +1,63 @@
+{
+  "content_id": "00000000000000001577753805725000",
+  "notice_no": "국토교통부고시 제2019-877호",
+  "published_date": "2020-01-02",
+  "body_path": "data/pdf_text/00000000000000001577753805725000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서울번동3",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        56,
+        60,
+        69,
+        70
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 268,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            73
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 37954.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            70,
+            71
+          ]
+        },
+        {
+          "item": "증축연면적",
+          "value": 15003.21,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            72
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2019.12.～2022.12.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            76
+          ]
+        }
+      ]
+    }
+  ]
+}

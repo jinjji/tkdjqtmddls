@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001743034654935000",
+  "notice_no": "국토교통부고시 제2025-165호",
+  "published_date": "2025-04-01",
+  "body_path": "data/pdf_text/I0000000000000001743034654935000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "광주선운2",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        9,
+        18,
+        24
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 396,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            23,
+            24,
+            25
+          ],
+          "unit": "세대",
+          "housing_type": "신혼희망타운"
+        },
+        {
+          "item": "세대수",
+          "value": 396,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            23,
+            24,
+            25
+          ],
+          "unit": "세대",
+          "housing_type": "신혼희망타운"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001516665184995000",
+  "notice_no": "국토교통부고시 제2018-51호",
+  "published_date": "2018-01-24",
+  "body_path": "data/pdf_text/00000000000000001516665184995000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "광주첨단",
+      "block": "H-3BL",
+      "block_status": "확인",
+      "lines": [
+        36,
+        40,
+        50,
+        51,
+        52
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            56
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            56
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 200,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            56
+          ]
+        }
+      ]
+    }
+  ]
+}

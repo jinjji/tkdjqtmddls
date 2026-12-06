@@ -1,0 +1,69 @@
+{
+  "content_id": "I0000000000000001744100581383000",
+  "notice_no": "국토교통부고시 제2025-188호",
+  "published_date": "2025-04-11",
+  "body_path": "data/pdf_text/I0000000000000001744100581383000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "진천문백",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        14,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 154,
+          "unit": "세대",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 13752.3,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            18
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 11639.6,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            20
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 8820.5,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            22
+          ]
+        }
+      ]
+    }
+  ]
+}

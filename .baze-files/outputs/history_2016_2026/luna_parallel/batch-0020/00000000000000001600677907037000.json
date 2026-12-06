@@ -1,0 +1,46 @@
+{
+  "content_id": "00000000000000001600677907037000",
+  "notice_no": "국토교통부고시 제2020-655호",
+  "published_date": "2020-09-23",
+  "body_path": "data/pdf_text/00000000000000001600677907037000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성남양뉴타운",
+      "block": "B-11BL",
+      "block_status": "확인",
+      "lines": [
+        56,
+        57,
+        64,
+        80,
+        81,
+        82
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 654,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            86,
+            88
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 606,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            86,
+            88
+          ]
+        }
+      ]
+    }
+  ]
+}

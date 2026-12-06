@@ -1,0 +1,59 @@
+{
+  "content_id": "I0000000000000001735027774650000",
+  "notice_no": "국토교통부고시 제2024-955호",
+  "published_date": "2024-12-30",
+  "body_path": "data/pdf_text/I0000000000000001735027774650000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부천역곡",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        7,
+        16,
+        19,
+        22,
+        23,
+        24,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 477,
+          "unit": "세대",
+          "phase": "취소 전 승인 고시 기재값",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 477,
+          "unit": "세대",
+          "phase": "취소 전 승인 고시 기재값",
+          "status": "확인",
+          "lines": [
+            7,
+            19
+          ],
+          "housing_type": "통합공공임대"
+        },
+        {
+          "item": "승인취소",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분내용",
+          "status": "확인",
+          "lines": [
+            22,
+            23
+          ]
+        }
+      ]
+    }
+  ]
+}

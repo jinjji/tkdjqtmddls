@@ -1,0 +1,70 @@
+{
+  "content_id": "I0000000000000001737074602620000",
+  "notice_no": "국토교통부고시 제2025-26호",
+  "published_date": "2025-01-22",
+  "body_path": "data/pdf_text/I0000000000000001737074602620000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "수원시 매산동",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        19,
+        20,
+        21,
+        23,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 58,
+          "unit": "세대",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            28,
+            30
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 1271.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            23
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 1271.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            25
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 9196.682,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            27
+          ]
+        }
+      ]
+    }
+  ]
+}

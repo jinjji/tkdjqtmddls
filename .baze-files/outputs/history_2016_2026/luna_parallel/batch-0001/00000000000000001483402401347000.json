@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001483402401347000",
+  "notice_no": "국토교통부고시 제2016-1078호",
+  "published_date": "2017-01-04",
+  "body_path": "data/pdf_text/00000000000000001483402401347000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "청원오창",
+      "block": "1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        9,
+        14
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 794,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            18
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 326,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            18
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 468,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            18
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        }
+      ]
+    }
+  ]
+}

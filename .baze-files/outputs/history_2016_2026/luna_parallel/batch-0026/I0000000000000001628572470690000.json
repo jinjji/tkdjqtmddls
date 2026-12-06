@@ -1,0 +1,99 @@
+{
+  "content_id": "I0000000000000001628572470690000",
+  "notice_no": "국토교통부고시 제2021-1014호",
+  "published_date": "2021-08-13",
+  "body_path": "data/pdf_text/I0000000000000001628572470690000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "동두천송내",
+      "block": "3-3BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        11,
+        25,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 420,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            41,
+            42,
+            43
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 420,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            41,
+            42,
+            43
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 260,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            41,
+            42,
+            43
+          ],
+          "unit": "호",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 260,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            41,
+            42,
+            43
+          ],
+          "unit": "호",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 160,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            41,
+            42,
+            43
+          ],
+          "unit": "호",
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "세대수",
+          "value": 160,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            41,
+            42,
+            43
+          ],
+          "unit": "호",
+          "housing_type": "공공분양"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "content_id": "I0000000000000001767761912611000",
+  "notice_no": "국토교통부고시 제2026-24호",
+  "published_date": "2026-01-12",
+  "body_path": "data/pdf_text/I0000000000000001767761912611000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "의왕군포안산",
+      "block": "S1-3BL",
+      "block_status": "확인",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "facts": [
+        {
+          "item": "정정사항",
+          "value": "기존 승인고시 번호 오류 정정",
+          "unit": null,
+          "phase": "정정 고시 기재값",
+          "status": "확인",
+          "lines": [
+            3,
+            4,
+            8,
+            12
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "정정 고시 기재값",
+          "status": "미기재",
+          "lines": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "content_id": "00000000000000001538024781616000",
+  "notice_no": "국토교통부고시 제2018-567호",
+  "published_date": "2018-09-27",
+  "body_path": "data/pdf_text/00000000000000001538024781616000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부산강서",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        3,
+        4,
+        8,
+        17,
+        18,
+        19
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 40,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            23,
+            24,
+            25
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "연면적",
+          "value": 1993.9,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            22
+          ],
+          "previous_value": 2003.53
+        }
+      ]
+    }
+  ]
+}

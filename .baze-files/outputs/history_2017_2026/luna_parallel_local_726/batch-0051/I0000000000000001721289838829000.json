@@ -1,0 +1,42 @@
+{
+  "content_id": "I0000000000000001721289838829000",
+  "notice_no": "국토교통부고시 제2024-389호",
+  "published_date": "2024-07-23",
+  "body_path": "data/pdf_text/I0000000000000001721289838829000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "동작구 수방사",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        19,
+        20
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 556,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            19,
+            20
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 556,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            19,
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

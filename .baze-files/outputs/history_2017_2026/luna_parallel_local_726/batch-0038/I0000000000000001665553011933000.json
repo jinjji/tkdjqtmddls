@@ -1,0 +1,30 @@
+{
+  "content_id": "I0000000000000001665553011933000",
+  "notice_no": "국토교통부고시 제2022-580호",
+  "published_date": "2022-10-17",
+  "body_path": "data/pdf_text/I0000000000000001665553011933000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "천안신부",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        10,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 700,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            27
+          ]
+        }
+      ]
+    }
+  ]
+}

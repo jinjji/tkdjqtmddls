@@ -1,0 +1,58 @@
+{
+  "content_id": "I0000000000000001675222855121000",
+  "notice_no": "국토교통부고시 제2023-70호",
+  "published_date": "2023-02-06",
+  "body_path": "data/pdf_text/I0000000000000001675222855121000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "군포대야미",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        7,
+        8,
+        12
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            13,
+            14
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 947,
+          "unit": "세대",
+          "phase": "취소 대상 승인 고시값",
+          "status": "확인",
+          "lines": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 947,
+          "unit": "세대",
+          "phase": "취소 대상 승인 고시값",
+          "status": "확인",
+          "lines": [
+            2,
+            3,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

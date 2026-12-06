@@ -1,0 +1,121 @@
+{
+  "content_id": "I0000000000000001670489499079000",
+  "notice_no": "국토교통부고시 제2022-744호",
+  "published_date": "2022-12-13",
+  "body_path": "data/pdf_text/I0000000000000001670489499079000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "위례",
+      "block": "A2-7BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        7,
+        23,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1289,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 440,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 199,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            36
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 650,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            37
+          ],
+          "housing_type": "군관사"
+        },
+        {
+          "item": "세대수",
+          "value": 1309,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 440,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 219,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            36
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 650,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            37
+          ],
+          "housing_type": "군관사"
+        }
+      ]
+    }
+  ]
+}

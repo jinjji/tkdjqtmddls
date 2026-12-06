@@ -1,0 +1,55 @@
+{
+  "content_id": "00000000000000001546560843829000",
+  "notice_no": "국토교통부고시 제2018-1029호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560843829000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "파주운정3",
+      "block": "A6BL",
+      "block_status": "확인",
+      "lines": [
+        22,
+        23,
+        27,
+        32,
+        36
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1066,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            36
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 776,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            36
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 290,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            36
+          ]
+        }
+      ]
+    }
+  ]
+}

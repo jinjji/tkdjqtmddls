@@ -1,0 +1,47 @@
+{
+  "content_id": "00000000000000001607329385313000",
+  "notice_no": "국토교통부고시 제2020-891호",
+  "published_date": "2020-12-09",
+  "body_path": "data/pdf_text/00000000000000001607329385313000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천가정2",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        16,
+        18
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 510,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            21,
+            22,
+            23
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 13915.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            16,
+            18
+          ]
+        }
+      ]
+    }
+  ]
+}

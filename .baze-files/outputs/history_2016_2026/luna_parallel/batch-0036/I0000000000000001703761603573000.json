@@ -1,0 +1,95 @@
+{
+  "content_id": "I0000000000000001703761603573000",
+  "notice_no": "국토교통부고시 제2023-987호",
+  "published_date": "2024-01-03",
+  "body_path": "data/pdf_text/I0000000000000001703761603573000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "의왕월암",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        7,
+        21,
+        28,
+        30,
+        31,
+        32
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 670,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 442,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 228,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 674,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 446,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 228,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "content_id": "00000000000000001608021434997000",
+  "notice_no": "국토교통부고시 제2020-953호",
+  "published_date": "2020-12-17",
+  "body_path": "data/pdf_text/00000000000000001608021434997000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "수원당수",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        40,
+        41,
+        48,
+        57,
+        61,
+        62,
+        64,
+        65
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 610,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 406,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            64,
+            65
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 204,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            64,
+            65
+          ],
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

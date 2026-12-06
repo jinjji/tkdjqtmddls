@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001515035045781000",
+  "notice_no": "국토교통부고시 제2017-1016호",
+  "published_date": "2018-01-05",
+  "body_path": "data/pdf_text/00000000000000001515035045781000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "수원당수",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        13
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1500,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 150,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "세대수",
+          "value": 1350,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

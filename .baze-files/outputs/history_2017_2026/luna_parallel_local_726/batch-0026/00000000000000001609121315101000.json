@@ -1,0 +1,31 @@
+{
+  "content_id": "00000000000000001609121315101000",
+  "notice_no": "국토교통부고시 제2020-1061호",
+  "published_date": "2020-12-29",
+  "body_path": "data/pdf_text/00000000000000001609121315101000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천신흥",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        9,
+        14,
+        21
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 190,
+          "unit": "호",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            24
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "content_id": "I0000000000000001688433906838000",
+  "notice_no": "국토교통부고시 제2023-393호",
+  "published_date": "2023-07-07",
+  "body_path": "data/pdf_text/I0000000000000001688433906838000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "아산온천지구",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        7,
+        8,
+        16,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "미기재",
+          "status": "미기재",
+          "lines": [
+            16,
+            19,
+            20
+          ]
+        },
+        {
+          "item": "승인취소",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분내용",
+          "status": "확인",
+          "lines": [
+            19,
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

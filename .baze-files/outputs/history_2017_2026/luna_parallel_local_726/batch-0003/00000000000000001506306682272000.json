@@ -1,0 +1,45 @@
+{
+  "content_id": "00000000000000001506306682272000",
+  "notice_no": "국토교통부고시 제2017-627호",
+  "published_date": "2017-09-26",
+  "body_path": "data/pdf_text/00000000000000001506306682272000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "대구신서혁신도시",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        42,
+        43,
+        44,
+        48,
+        52,
+        53
+      ],
+      "facts": [
+        {
+          "item": "승인취소",
+          "value": "공공주택건설사업계획 승인취소",
+          "unit": null,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57,
+            58
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            48
+          ]
+        }
+      ]
+    }
+  ]
+}

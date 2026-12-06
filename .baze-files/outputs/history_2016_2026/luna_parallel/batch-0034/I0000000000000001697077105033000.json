@@ -1,0 +1,61 @@
+{
+  "content_id": "I0000000000000001697077105033000",
+  "notice_no": "국토교통부고시 제2023-575호",
+  "published_date": "2023-10-17",
+  "body_path": "data/pdf_text/I0000000000000001697077105033000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성비봉",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        7,
+        18,
+        19,
+        20,
+        21
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 727,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 545,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            29,
+            30
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 182,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            29,
+            31
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "content_id": "00000000000000001609466312405000",
+  "notice_no": "국토교통부고시 제2020-1156호",
+  "published_date": "2021-01-04",
+  "body_path": "data/pdf_text/00000000000000001609466312405000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "김포양곡",
+      "block": "C-1BL",
+      "block_status": "확인",
+      "lines": [
+        36,
+        37,
+        41,
+        54,
+        58,
+        59,
+        60
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1134,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            58,
+            59,
+            60
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 1134,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            58,
+            59,
+            60
+          ],
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "content_id": "I0000000000000001770177784099000",
+  "notice_no": "국토교통부고시 제2026-69호",
+  "published_date": "2026-02-10",
+  "body_path": "data/pdf_text/I0000000000000001770177784099000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "양산사송",
+      "block": "A-7BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        3,
+        6,
+        9,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1304,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            27
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 1304,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}

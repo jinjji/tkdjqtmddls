@@ -1,0 +1,50 @@
+{
+  "content_id": "00000000000000001608531664880000",
+  "notice_no": "국토교통부고시 제2020-1012호",
+  "published_date": "2020-12-23",
+  "body_path": "data/pdf_text/00000000000000001608531664880000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "해남해리",
+      "block": "2BL",
+      "block_status": "확인",
+      "lines": [
+        57,
+        58,
+        66,
+        73,
+        75,
+        79,
+        80,
+        81
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 400,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            79,
+            80,
+            81
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 400,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            79,
+            80
+          ],
+          "housing_type": "국민임대"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "content_id": "I0000000000000001749607173397000",
+  "notice_no": "국토교통부고시 제2025-307호",
+  "published_date": "2025-06-16",
+  "body_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "창녕영산",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        28,
+        29
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 150,
+          "unit": "세대",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 8081.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 7600.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            21
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 8819.96,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            25
+          ]
+        }
+      ]
+    }
+  ]
+}

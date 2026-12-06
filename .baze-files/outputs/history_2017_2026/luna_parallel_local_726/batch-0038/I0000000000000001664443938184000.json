@@ -1,0 +1,30 @@
+{
+  "content_id": "I0000000000000001664443938184000",
+  "notice_no": "국토교통부고시 제2022-556호",
+  "published_date": "2022-10-05",
+  "body_path": "data/pdf_text/I0000000000000001664443938184000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "공주금흥",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        10,
+        23
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    }
+  ]
+}

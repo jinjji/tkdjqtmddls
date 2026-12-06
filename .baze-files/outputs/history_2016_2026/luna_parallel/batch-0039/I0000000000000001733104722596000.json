@@ -1,0 +1,76 @@
+{
+  "content_id": "I0000000000000001733104722596000",
+  "notice_no": "국토교통부고시 제2024-699호",
+  "published_date": "2024-12-06",
+  "body_path": "data/pdf_text/I0000000000000001733104722596000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택고덕",
+      "block": "A-37BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        9,
+        24,
+        32,
+        33,
+        34
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 575,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            32,
+            33,
+            34
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 575,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            9,
+            32,
+            33,
+            34
+          ],
+          "housing_type": "분양전환형 공공임대"
+        },
+        {
+          "item": "세대수",
+          "value": 603,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            32,
+            33,
+            34
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 603,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            9,
+            32,
+            33,
+            34
+          ],
+          "housing_type": "분양전환형 공공임대"
+        }
+      ]
+    }
+  ]
+}

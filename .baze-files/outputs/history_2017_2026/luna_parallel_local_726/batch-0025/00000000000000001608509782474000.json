@@ -1,0 +1,45 @@
+{
+  "content_id": "00000000000000001608509782474000",
+  "notice_no": "국토교통부고시 제2020-978호",
+  "published_date": "2020-12-22",
+  "body_path": "data/pdf_text/00000000000000001608509782474000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "진주가좌 경상대",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        3,
+        4,
+        8,
+        13,
+        16
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 150,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            16
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "대지면적",
+          "value": 1897.8,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            13,
+            14
+          ]
+        }
+      ]
+    }
+  ]
+}

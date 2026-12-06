@@ -1,0 +1,67 @@
+{
+  "content_id": "00000000000000001536564736300000",
+  "notice_no": "국토교통부고시 제2018-525호",
+  "published_date": "2018-08-30",
+  "body_path": "data/pdf_text/00000000000000001536564736300000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "고흥남계",
+      "block": "1BL",
+      "block_status": "확인",
+      "lines": [
+        39,
+        43,
+        54,
+        55,
+        56
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 366,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            60,
+            61
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 362,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            60,
+            61
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 366,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            60
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 362,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            60
+          ]
+        }
+      ]
+    }
+  ]
+}

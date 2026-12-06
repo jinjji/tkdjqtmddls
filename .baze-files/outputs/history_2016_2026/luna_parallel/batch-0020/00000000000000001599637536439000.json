@@ -1,0 +1,61 @@
+{
+  "content_id": "00000000000000001599637536439000",
+  "notice_no": "국토교통부고시 제2020-620호",
+  "published_date": "2020-09-11",
+  "body_path": "data/pdf_text/00000000000000001599637536439000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "수원당수",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        13,
+        17,
+        27,
+        28,
+        29
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1500,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 150,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            34,
+            35
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 1350,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            37
+          ]
+        }
+      ]
+    }
+  ]
+}

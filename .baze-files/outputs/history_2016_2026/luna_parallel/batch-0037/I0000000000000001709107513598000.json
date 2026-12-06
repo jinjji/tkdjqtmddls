@@ -1,0 +1,43 @@
+{
+  "content_id": "I0000000000000001709107513598000",
+  "notice_no": "국토교통부고시 제2024-124호",
+  "published_date": "2024-03-05",
+  "body_path": "data/pdf_text/I0000000000000001709107513598000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천검단",
+      "block": "AA35-2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        9,
+        20,
+        24
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1083,
+          "unit": "세대",
+          "phase": "기정 및 변경(사업개요 변경없음)",
+          "status": "확인",
+          "lines": [
+            24
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대·영구임대 합산(개별 배분 미기재)",
+          "value": null,
+          "unit": "세대",
+          "phase": "기정 및 변경",
+          "status": "미기재",
+          "lines": [
+            24
+          ]
+        }
+      ]
+    }
+  ]
+}

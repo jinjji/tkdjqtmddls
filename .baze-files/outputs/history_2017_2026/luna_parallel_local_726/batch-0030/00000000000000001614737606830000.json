@@ -1,0 +1,55 @@
+{
+  "content_id": "00000000000000001614737606830000",
+  "notice_no": "국토교통부고시 제2021-219호",
+  "published_date": "2021-03-04",
+  "body_path": "data/pdf_text/00000000000000001614737606830000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "군관사(공릉) 위탁개발사업",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        27,
+        33,
+        40
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 280,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            44,
+            45
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 100,
+          "unit": "세대",
+          "housing_type": "군관사",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            44
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 180,
+          "unit": "세대",
+          "housing_type": "신혼희망타운",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            44,
+            45
+          ]
+        }
+      ]
+    }
+  ]
+}

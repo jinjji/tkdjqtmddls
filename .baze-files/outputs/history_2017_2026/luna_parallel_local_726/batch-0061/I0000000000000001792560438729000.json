@@ -1,0 +1,57 @@
+{
+  "content_id": "I0000000000000001792560438729000",
+  "notice_no": "국토교통부고시 제2026-563호",
+  "published_date": "2026-10-27",
+  "body_path": "data/pdf_text/I0000000000000001792560438729000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "안산신길2",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        9,
+        15,
+        33,
+        34
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 536,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 357,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            40,
+            42
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 179,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            41,
+            42
+          ]
+        }
+      ]
+    }
+  ]
+}

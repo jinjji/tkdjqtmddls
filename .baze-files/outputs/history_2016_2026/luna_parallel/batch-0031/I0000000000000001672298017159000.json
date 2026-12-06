@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001672298017159000",
+  "notice_no": "국토교통부고시 제2022-900호",
+  "published_date": "2023-01-03",
+  "body_path": "data/pdf_text/I0000000000000001672298017159000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성동탄(2)",
+      "block": "A-54BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        7,
+        18,
+        19,
+        20
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1350,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 1350,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            7,
+            24,
+            25
+          ]
+        }
+      ]
+    }
+  ]
+}

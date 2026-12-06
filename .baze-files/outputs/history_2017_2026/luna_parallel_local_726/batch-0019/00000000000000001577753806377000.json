@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001577753806377000",
+  "notice_no": "국토교통부고시 제2019-897호",
+  "published_date": "2020-01-02",
+  "body_path": "data/pdf_text/00000000000000001577753806377000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "밀양가곡",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        26,
+        27,
+        31,
+        36
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 104,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            43
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 5875.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            36,
+            37
+          ]
+        }
+      ]
+    }
+  ]
+}

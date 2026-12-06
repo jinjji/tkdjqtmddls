@@ -1,0 +1,57 @@
+{
+  "content_id": "00000000000000001565226891356000",
+  "notice_no": "국토교통부고시 제2019-422호",
+  "published_date": "2019-08-12",
+  "body_path": "data/pdf_text/00000000000000001565226891356000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "옹진백령",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        47,
+        48,
+        52,
+        60,
+        61
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 72,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            65,
+            66
+          ],
+          "housing_type": "영구임대",
+          "previous_value": 70
+        },
+        {
+          "item": "세대수 증감",
+          "value": 2,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            66
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 5498.0,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            62
+          ],
+          "previous_value": 4984.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001546560843123000",
+  "notice_no": "국토교통부고시 제2018-1007호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560843123000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "포항중앙",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        27,
+        31,
+        36,
+        37,
+        43
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 120,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            45
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 2780.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            37,
+            43
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2018.12.～2021.12.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            48
+          ]
+        }
+      ]
+    }
+  ]
+}

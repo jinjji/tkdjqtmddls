@@ -1,0 +1,57 @@
+{
+  "content_id": "00000000000000001577925523389000",
+  "notice_no": "국토교통부고시 제2019-985호",
+  "published_date": "2020-01-03",
+  "body_path": "data/pdf_text/00000000000000001577925523389000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "구리갈매역세권",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        15,
+        16,
+        20,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 606,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            29,
+            30
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 400,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            29,
+            30
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "세대수",
+          "value": 206,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            29,
+            30
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001670399147296000",
+  "notice_no": "국토교통부고시 제2022-737호",
+  "published_date": "2022-12-12",
+  "body_path": "data/pdf_text/I0000000000000001670399147296000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택고덕",
+      "block": "A-58BL",
+      "block_status": "확인",
+      "lines": [
+        10,
+        11,
+        26,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1292,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 383,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 909,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "세대수",
+          "value": 1295,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 383,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 912,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ],
+          "housing_type": "영구임대"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "content_id": "00000000000000001605588752647000",
+  "notice_no": "국토교통부고시 제2020-824호",
+  "published_date": "2020-11-19",
+  "body_path": "data/pdf_text/00000000000000001605588752647000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성동탄2",
+      "block": "A4-2BL",
+      "block_status": "확인",
+      "lines": [
+        26,
+        27,
+        31,
+        38
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1390,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            42,
+            43,
+            44,
+            45
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 1390,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            42,
+            43,
+            44,
+            45
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 1031,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            43,
+            44,
+            45
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 1031,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            43,
+            44,
+            45
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 359,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            43,
+            44,
+            45
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "세대수",
+          "value": 359,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            43,
+            44,
+            45
+          ],
+          "unit": "세대",
+          "housing_type": "영구임대"
+        }
+      ]
+    }
+  ]
+}

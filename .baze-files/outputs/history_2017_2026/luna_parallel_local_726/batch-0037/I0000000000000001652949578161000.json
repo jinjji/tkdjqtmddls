@@ -1,0 +1,30 @@
+{
+  "content_id": "I0000000000000001652949578161000",
+  "notice_no": "국토교통부고시 제2022-278호",
+  "published_date": "2022-05-24",
+  "body_path": "data/pdf_text/I0000000000000001652949578161000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "충남도청(내포)",
+      "block": "RH10-2BL",
+      "block_status": "확인",
+      "lines": [
+        10,
+        20
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "미기재",
+          "status": "미기재",
+          "lines": [
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

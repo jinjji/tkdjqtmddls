@@ -1,0 +1,92 @@
+{
+  "content_id": "I0000000000000001694671031039000",
+  "notice_no": "국토교통부고시 제2023-531호",
+  "published_date": "2023-09-19",
+  "body_path": "data/pdf_text/I0000000000000001694671031039000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택고덕",
+      "block": "A-58BL",
+      "block_status": "확인",
+      "lines": [
+        7,
+        12,
+        16,
+        17,
+        26,
+        27,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1295,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            16,
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 383,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            16
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 912,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            16,
+            17
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "평면 구성 세대수",
+          "value": 438,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            28
+          ],
+          "housing_type": "26㎡ 원룸형"
+        },
+        {
+          "item": "평면 구성 세대수",
+          "value": 426,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            28
+          ],
+          "housing_type": "26㎡ 알파룸형"
+        },
+        {
+          "item": "평면 구성 세대수",
+          "value": 48,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            28
+          ],
+          "housing_type": "26㎡ 투룸형"
+        }
+      ]
+    }
+  ]
+}

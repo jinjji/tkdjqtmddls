@@ -1,0 +1,31 @@
+{
+  "content_id": "00000000000000001555373333669000",
+  "notice_no": "국토교통부고시 제2019-170호",
+  "published_date": "2019-04-16",
+  "body_path": "data/pdf_text/00000000000000001555373333669000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "김포한강",
+      "block": "Aa-12BL",
+      "block_status": "확인",
+      "lines": [
+        35,
+        41,
+        50
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 443,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            54
+          ]
+        }
+      ]
+    }
+  ]
+}

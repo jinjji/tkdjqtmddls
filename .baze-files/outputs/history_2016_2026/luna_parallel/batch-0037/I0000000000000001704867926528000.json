@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001704867926528000",
+  "notice_no": "국토교통부고시 제2024-34호",
+  "published_date": "2024-01-15",
+  "body_path": "data/pdf_text/I0000000000000001704867926528000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "이천장호원지구",
+      "block": "B2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        7,
+        18,
+        20,
+        24,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 620,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            24,
+            25
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "통합공공임대",
+          "value": 620,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            7,
+            24,
+            25
+          ]
+        }
+      ]
+    }
+  ]
+}

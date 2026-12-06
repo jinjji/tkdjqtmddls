@@ -1,0 +1,43 @@
+{
+  "content_id": "00000000000000001577064614015000",
+  "notice_no": "국토교통부고시 제2019-814호",
+  "published_date": "2019-12-24",
+  "body_path": "data/pdf_text/00000000000000001577064614015000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성상리",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        17,
+        22,
+        29
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 450,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            33,
+            34
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 450,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            33,
+            34
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "content_id": "00000000000000001515035045641000",
+  "notice_no": "국토교통부고시 제2017-1015호",
+  "published_date": "2018-01-05",
+  "body_path": "data/pdf_text/00000000000000001515035045641000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "순천도시첨단",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        17,
+        21,
+        26
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 300,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            30
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 8000.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2017.12.～2020.12.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            33
+          ]
+        }
+      ]
+    }
+  ]
+}

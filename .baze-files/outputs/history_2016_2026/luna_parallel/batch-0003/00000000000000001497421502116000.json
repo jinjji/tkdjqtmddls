@@ -1,0 +1,31 @@
+{
+  "content_id": "00000000000000001497421502116000",
+  "notice_no": "국토교통부고시 제2017-399호",
+  "published_date": "2017-06-16",
+  "body_path": "data/pdf_text/00000000000000001497421502116000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "양양물치강선",
+      "block": "2BL",
+      "block_status": "확인",
+      "lines": [
+        35,
+        45,
+        46
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 190,
+          "unit": "세대",
+          "phase": "고시 기재값(변경 후; 당초와 동일)",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        }
+      ]
+    }
+  ]
+}

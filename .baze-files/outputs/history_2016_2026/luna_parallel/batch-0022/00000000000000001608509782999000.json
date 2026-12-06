@@ -1,0 +1,51 @@
+{
+  "content_id": "00000000000000001608509782999000",
+  "notice_no": "국토교통부고시 제2020-997호",
+  "published_date": "2020-12-22",
+  "body_path": "data/pdf_text/00000000000000001608509782999000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "양산사송",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "미기재",
+          "status": "미기재",
+          "lines": [
+            9,
+            13,
+            14
+          ]
+        },
+        {
+          "item": "승인취소",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분내용",
+          "status": "확인",
+          "lines": [
+            14,
+            15
+          ]
+        }
+      ]
+    }
+  ]
+}

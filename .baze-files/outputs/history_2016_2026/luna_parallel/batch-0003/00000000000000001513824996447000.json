@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001513824996447000",
+  "notice_no": "국토교통부고시 제2017-770호",
+  "published_date": "2017-11-30",
+  "body_path": "data/pdf_text/00000000000000001513824996447000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성동탄(2)",
+      "block": "A77-2BL",
+      "block_status": "확인",
+      "lines": [
+        31,
+        32,
+        36,
+        44
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1768,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            48
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 538,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            48
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 1230,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            48
+          ]
+        }
+      ]
+    }
+  ]
+}

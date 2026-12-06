@@ -1,0 +1,102 @@
+{
+  "content_id": "00000000000000001565226890933000",
+  "notice_no": "국토교통부고시 제2019-419호",
+  "published_date": "2019-08-12",
+  "body_path": "data/pdf_text/00000000000000001565226890933000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "옹진백령",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        24,
+        28,
+        35,
+        36,
+        37
+      ],
+      "facts": [
+        {
+          "item": "유형별 세대수",
+          "value": 30,
+          "unit": "호",
+          "phase": "기정 및 변경(변경없음)",
+          "status": "확인",
+          "lines": [
+            41,
+            42,
+            43,
+            44
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 50,
+          "unit": "호",
+          "phase": "기정 및 변경(변경없음)",
+          "status": "확인",
+          "lines": [
+            42,
+            43,
+            44
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "사업면적",
+          "value": 9155.0,
+          "unit": "㎡",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            38,
+            39
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 9161.9,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            38,
+            39
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 4071.61,
+          "unit": "㎡",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            40
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 4591.341,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            40
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2016.12.～2020.10.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            51
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "content_id": "00000000000000001609466312489000",
+  "notice_no": "국토교통부고시 제2020-1158호",
+  "published_date": "2021-01-04",
+  "body_path": "data/pdf_text/00000000000000001609466312489000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "오산세교2",
+      "block": "A-6BL",
+      "block_status": "확인",
+      "lines": [
+        35,
+        36,
+        43,
+        50,
+        52,
+        57
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 863,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 603,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 260,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57
+          ],
+          "housing_type": "영구임대"
+        }
+      ]
+    }
+  ]
+}

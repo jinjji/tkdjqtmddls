@@ -1,0 +1,49 @@
+{
+  "content_id": "00000000000000001577753806977000",
+  "notice_no": "국토교통부고시 제2019-915호",
+  "published_date": "2020-01-02",
+  "body_path": "data/pdf_text/00000000000000001577753806977000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "철원동송",
+      "block": "1BL",
+      "block_status": "확인",
+      "lines": [
+        28,
+        33,
+        40,
+        42,
+        358,
+        359
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "호",
+          "phase": "기정",
+          "status": "미기재",
+          "lines": [
+            45,
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 100,
+          "unit": "호",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            46,
+            47,
+            48
+          ]
+        }
+      ]
+    }
+  ]
+}

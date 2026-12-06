@@ -1,0 +1,57 @@
+{
+  "content_id": "I0000000000000001713851876734000",
+  "notice_no": "국토교통부고시 제2024-213호",
+  "published_date": "2024-04-29",
+  "body_path": "data/pdf_text/I0000000000000001713851876734000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "남양주진접2",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        7,
+        19,
+        20,
+        24,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 925,
+          "unit": "세대",
+          "phase": "고시 기재값(사업개요 변경없음)",
+          "status": "확인",
+          "lines": [
+            24,
+            25
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 618,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            24
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 307,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            24
+          ]
+        }
+      ]
+    }
+  ]
+}

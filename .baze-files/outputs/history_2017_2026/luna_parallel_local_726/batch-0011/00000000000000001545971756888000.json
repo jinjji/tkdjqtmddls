@@ -1,0 +1,94 @@
+{
+  "content_id": "00000000000000001545971756888000",
+  "notice_no": "국토교통부고시 제2018-903호",
+  "published_date": "2018-12-31",
+  "body_path": "data/pdf_text/00000000000000001545971756888000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "아산탕정",
+      "block": "2-A7BL",
+      "block_status": "확인",
+      "lines": [
+        26,
+        29,
+        32,
+        33,
+        42,
+        43
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 842,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            51,
+            53
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 944,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            51,
+            53
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 574,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            51,
+            53
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 268,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            51,
+            53
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 783,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            51,
+            53
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 161,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            51,
+            53
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "content_id": "00000000000000001605161113717000",
+  "notice_no": "국토교통부고시 제2020-810호",
+  "published_date": "2020-11-16",
+  "body_path": "data/pdf_text/00000000000000001605161113717000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "강원고성",
+      "block": "1BL",
+      "block_status": "확인",
+      "lines": [
+        30,
+        34,
+        39,
+        40,
+        41,
+        43,
+        44,
+        50,
+        268,
+        270,
+        275,
+        276
+      ],
+      "facts": [
+        {
+          "item": "유형별 세대수",
+          "value": 20,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            43
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 60,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            43
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 20,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            43
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 8342.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            40,
+            41,
+            271,
+            275
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "사업승인고시일～2023.05.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        }
+      ]
+    }
+  ]
+}

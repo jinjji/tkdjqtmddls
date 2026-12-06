@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001609121315302000",
+  "notice_no": "국토교통부고시 제2020-1066호",
+  "published_date": "2020-12-29",
+  "body_path": "data/pdf_text/00000000000000001609121315302000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "군산금암",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        9,
+        13,
+        18,
+        19,
+        21,
+        22
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 150,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            21
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 5363.4,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "사업승인 고시일～2023.06.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            25
+          ]
+        }
+      ]
+    }
+  ]
+}

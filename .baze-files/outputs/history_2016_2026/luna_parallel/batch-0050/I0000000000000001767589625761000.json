@@ -1,0 +1,51 @@
+{
+  "content_id": "I0000000000000001767589625761000",
+  "notice_no": "국토교통부고시 제2026-9호",
+  "published_date": "2026-01-08",
+  "body_path": "data/pdf_text/I0000000000000001767589625761000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성봉담3",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        3,
+        6,
+        7,
+        12,
+        13,
+        17
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            3,
+            7,
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "분양전환공공임대",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            3,
+            7,
+            17
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": "본문과 사업명에서 분양전환공공임대 사업임은 확인되나 총 세대수는 기재되어 있지 않습니다."
+}

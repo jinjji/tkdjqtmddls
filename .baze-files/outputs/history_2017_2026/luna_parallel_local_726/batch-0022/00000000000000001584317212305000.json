@@ -1,0 +1,50 @@
+{
+  "content_id": "00000000000000001584317212305000",
+  "notice_no": "국토교통부고시 제2020-269호",
+  "published_date": "2020-03-17",
+  "body_path": "data/pdf_text/00000000000000001584317212305000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서울금천",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        83,
+        84,
+        92,
+        99,
+        100,
+        101
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 282,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            105,
+            106,
+            107
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 3699.0,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            100,
+            101,
+            102
+          ],
+          "previous_value": 3727.0
+        }
+      ]
+    }
+  ]
+}

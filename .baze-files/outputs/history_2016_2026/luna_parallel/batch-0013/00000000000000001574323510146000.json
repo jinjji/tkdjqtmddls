@@ -1,0 +1,50 @@
+{
+  "content_id": "00000000000000001574323510146000",
+  "notice_no": "국토교통부고시 제2019-657호",
+  "published_date": "2019-11-25",
+  "body_path": "data/pdf_text/00000000000000001574323510146000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "증평송산",
+      "block": "B-1BL",
+      "block_status": "확인",
+      "lines": [
+        26,
+        27,
+        31,
+        35,
+        37,
+        38,
+        39
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "item": "승인취소",
+          "value": "공공주택건설사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분내용",
+          "status": "확인",
+          "lines": [
+            35,
+            37,
+            38,
+            39
+          ]
+        }
+      ]
+    }
+  ]
+}

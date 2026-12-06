@@ -1,0 +1,30 @@
+{
+  "content_id": "I0000000000000001670379318162000",
+  "notice_no": "국토교통부고시 제2022-727호",
+  "published_date": "2022-12-12",
+  "body_path": "data/pdf_text/I0000000000000001670379318162000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "청양교월",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        7,
+        19
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 127,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    }
+  ]
+}

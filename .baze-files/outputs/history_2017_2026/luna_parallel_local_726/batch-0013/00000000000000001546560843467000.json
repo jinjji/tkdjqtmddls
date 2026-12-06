@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001546560843467000",
+  "notice_no": "국토교통부고시 제2018-1020호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560843467000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "전주1산단",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        12,
+        13,
+        17,
+        22
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 601,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            26
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 13000.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            22,
+            23
+          ]
+        }
+      ]
+    }
+  ]
+}

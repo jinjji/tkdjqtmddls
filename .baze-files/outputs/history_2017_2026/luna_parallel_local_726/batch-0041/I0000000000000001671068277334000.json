@@ -1,0 +1,31 @@
+{
+  "content_id": "I0000000000000001671068277334000",
+  "notice_no": "국토교통부고시 제2022-761호",
+  "published_date": "2022-12-20",
+  "body_path": "data/pdf_text/I0000000000000001671068277334000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서귀포중앙",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        7,
+        21
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 80,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            30,
+            31
+          ]
+        }
+      ]
+    }
+  ]
+}

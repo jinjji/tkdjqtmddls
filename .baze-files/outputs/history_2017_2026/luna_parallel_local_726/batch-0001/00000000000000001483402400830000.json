@@ -1,0 +1,51 @@
+{
+  "content_id": "00000000000000001483402400830000",
+  "notice_no": "국토교통부고시 제2016-1041호",
+  "published_date": "2017-01-04",
+  "body_path": "data/pdf_text/00000000000000001483402400830000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부산강서",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        16,
+        20,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 40,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            31
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 1274.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2016.12.～2019.8.",
+          "unit": "",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            35
+          ]
+        }
+      ]
+    }
+  ]
+}

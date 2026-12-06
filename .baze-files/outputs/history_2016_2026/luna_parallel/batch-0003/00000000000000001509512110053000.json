@@ -1,0 +1,55 @@
+{
+  "content_id": "00000000000000001509512110053000",
+  "notice_no": "국토교통부고시 제2017-718호",
+  "published_date": "2017-11-03",
+  "body_path": "data/pdf_text/00000000000000001509512110053000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "아산탕정",
+      "block": "1-A2블록",
+      "block_status": "확인",
+      "lines": [
+        85,
+        89,
+        103,
+        104,
+        105
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 223,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            109,
+            110
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 227,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            109,
+            110
+          ]
+        },
+        {
+          "item": "세대수 증감",
+          "value": 4,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            110
+          ]
+        }
+      ]
+    }
+  ]
+}

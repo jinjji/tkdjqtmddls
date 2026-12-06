@@ -1,0 +1,69 @@
+{
+  "content_id": "I0000000000000001766478916320000",
+  "notice_no": "국토교통부고시 제2025-841호",
+  "published_date": "2025-12-30",
+  "title": "국토교통부고시제2025-841호(공공주택건설 사업계획 변경 승인(의정부법조타운 A-3BL))",
+  "body_path": "data/pdf_text/I0000000000000001766478916320000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "의정부법조타운",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        6,
+        9,
+        24
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 502,
+          "unit": "세대",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            28
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 528,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            28,
+            29
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 502,
+          "unit": "세대",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            9,
+            28
+          ],
+          "housing_type": "통합공공임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 528,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            9,
+            28,
+            29
+          ],
+          "housing_type": "통합공공임대"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "content_id": "00000000000000001577753805113000",
+  "notice_no": "국토교통부고시 제2019-850호",
+  "published_date": "2020-01-02",
+  "body_path": "data/pdf_text/00000000000000001577753805113000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "남양주진접2",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        22,
+        26,
+        31,
+        32
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 925,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            36,
+            37
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 618,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            36
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 307,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            36
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "content_id": "00000000000000001534491590640000",
+  "notice_no": "국토교통부고시 제2018-508호",
+  "published_date": "2018-08-21",
+  "body_path": "data/pdf_text/00000000000000001534491590640000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "남해북변",
+      "block": "1BL",
+      "block_status": "확인",
+      "lines": [
+        24,
+        29,
+        34,
+        271,
+        272
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 150,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            38
+          ]
+        }
+      ]
+    }
+  ]
+}

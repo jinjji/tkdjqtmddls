@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001546841963999000",
+  "notice_no": "국토교통부고시 제2018-1005호",
+  "published_date": "2019-01-09",
+  "body_path": "data/pdf_text/00000000000000001546841963999000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "천안두정",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        9,
+        10,
+        14,
+        21
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 400,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            25
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 3922.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            21,
+            22
+          ]
+        }
+      ]
+    }
+  ]
+}

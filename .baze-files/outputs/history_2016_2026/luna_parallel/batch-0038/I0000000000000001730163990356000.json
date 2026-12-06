@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001730163990356000",
+  "notice_no": "국토교통부고시 제2024-576호",
+  "published_date": "2024-11-01",
+  "body_path": "data/pdf_text/I0000000000000001730163990356000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "청주지북",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        9,
+        23,
+        29
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 254,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            29,
+            30,
+            31
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 254,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            29,
+            30,
+            31
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

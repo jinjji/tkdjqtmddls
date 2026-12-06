@@ -1,0 +1,72 @@
+{
+  "content_id": "I0000000000000001703810542130000",
+  "notice_no": "국토교통부고시 제2023-990호",
+  "published_date": "2024-01-04",
+  "body_path": "data/pdf_text/I0000000000000001703810542130000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "판교 제2테크노밸리",
+      "block": "G6BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        7,
+        20,
+        24,
+        25,
+        26
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 195,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 195,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 195,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            24,
+            25
+          ],
+          "housing_type": "행복주택(오피스텔)"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 195,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            24,
+            25
+          ],
+          "housing_type": "행복주택(오피스텔)"
+        }
+      ]
+    }
+  ]
+}

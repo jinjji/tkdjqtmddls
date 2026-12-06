@@ -1,0 +1,121 @@
+{
+  "content_id": "00000000000000001590553197332000",
+  "notice_no": "국토교통부고시 제2020-416호",
+  "published_date": "2020-05-29",
+  "body_path": "data/pdf_text/00000000000000001590553197332000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "하남감일",
+      "block": "B1BL",
+      "block_status": "확인",
+      "lines": [
+        26,
+        27,
+        31,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 684,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            46,
+            48,
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 715,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 167,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            46,
+            48,
+            49,
+            50
+          ],
+          "housing_type": "10년 공공임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 307,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            48,
+            50
+          ],
+          "housing_type": "장기전세"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 210,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            50,
+            52
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "세대수 증감",
+          "value": -31,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            47,
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 49949.0,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "previous_value": 50077.0
+        }
+      ]
+    }
+  ]
+}

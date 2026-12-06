@@ -1,0 +1,35 @@
+{
+  "content_id": "I0000000000000001725496646247000",
+  "notice_no": "국토교통부고시 제2024-470호",
+  "published_date": "2024-09-10",
+  "body_path": "data/pdf_text/I0000000000000001725496646247000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "성남복정1",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        8,
+        9,
+        20,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 615,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            25,
+            26,
+            27
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "content_id": "I0000000000000001735029705086000",
+  "notice_no": "국토교통부고시 제2024-928호",
+  "published_date": "2024-12-30",
+  "body_path": "data/pdf_text/I0000000000000001735029705086000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "전북장수",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 140,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 8930.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            16
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 8930.0,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 8267.68,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            18
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "content_id": "I0000000000000001682471924767000",
+  "notice_no": "국토교통부고시 제2023-224호",
+  "published_date": "2023-05-01",
+  "body_path": "data/pdf_text/I0000000000000001682471924767000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부여동남2",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        22,
+        29,
+        30,
+        31
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 150,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            29,
+            30
+          ]
+        }
+      ]
+    }
+  ]
+}

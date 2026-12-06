@@ -1,0 +1,66 @@
+{
+  "content_id": "I0000000000000001765350203245000",
+  "notice_no": "국토교통부고시 제2025-742호",
+  "published_date": "2025-12-15",
+  "body_path": "data/pdf_text/I0000000000000001765350203245000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "횡성우천2",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        30,
+        31,
+        33,
+        35,
+        37,
+        39,
+        40
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 80,
+          "unit": "세대",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            39,
+            40
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 4668.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            33
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 4668.0,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            35
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 5574.21,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            37
+          ]
+        }
+      ]
+    }
+  ]
+}

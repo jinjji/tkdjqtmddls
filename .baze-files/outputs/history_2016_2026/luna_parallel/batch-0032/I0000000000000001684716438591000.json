@@ -1,0 +1,45 @@
+{
+  "content_id": "I0000000000000001684716438591000",
+  "notice_no": "국토교통부고시 제2023-255호",
+  "published_date": "2023-05-25",
+  "body_path": "data/pdf_text/I0000000000000001684716438591000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "충남도청(내포)",
+      "block": "RM-13BL",
+      "block_status": "확인",
+      "lines": [
+        7,
+        10,
+        19,
+        23
+      ],
+      "facts": [
+        {
+          "item": "사업계획 승인취소",
+          "value": "취소",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            7,
+            10,
+            23,
+            34
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 1224,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            23
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        }
+      ]
+    }
+  ]
+}

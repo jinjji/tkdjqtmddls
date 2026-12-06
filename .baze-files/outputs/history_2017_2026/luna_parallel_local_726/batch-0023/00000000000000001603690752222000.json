@@ -1,0 +1,31 @@
+{
+  "content_id": "00000000000000001603690752222000",
+  "notice_no": "국토교통부고시 제2020-755호",
+  "published_date": "2020-10-28",
+  "body_path": "data/pdf_text/00000000000000001603690752222000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "음성맹동",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        32,
+        37,
+        42
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 300,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            46
+          ]
+        }
+      ]
+    }
+  ]
+}

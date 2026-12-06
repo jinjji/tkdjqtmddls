@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001608705348504000",
+  "notice_no": "국토교통부고시 제2020-1043호",
+  "published_date": "2020-12-28",
+  "body_path": "data/pdf_text/00000000000000001608705348504000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "수원시 매산동 행정복지센터 복합개발사업",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        11,
+        12,
+        16,
+        27
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 58,
+          "unit": "호",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 58,
+          "unit": "호",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            31,
+            32
+          ]
+        }
+      ]
+    }
+  ]
+}

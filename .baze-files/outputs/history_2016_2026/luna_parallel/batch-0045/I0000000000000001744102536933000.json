@@ -1,0 +1,47 @@
+{
+  "content_id": "I0000000000000001744102536933000",
+  "notice_no": "국토교통부고시 제2025-183호",
+  "published_date": "2025-04-11",
+  "body_path": "data/pdf_text/I0000000000000001744102536933000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성향남2",
+      "block": "A-22BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        6,
+        7,
+        22,
+        23
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 445,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 445,
+          "unit": "세대",
+          "phase": "행복주택",
+          "status": "확인",
+          "lines": [
+            22,
+            23,
+            24
+          ]
+        }
+      ]
+    }
+  ]
+}

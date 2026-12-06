@@ -1,0 +1,54 @@
+{
+  "content_id": "I0000000000000001738646308309000",
+  "notice_no": "국토교통부고시 제2025-66호",
+  "published_date": "2025-02-10",
+  "body_path": "data/pdf_text/I0000000000000001738646308309000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "위례지구",
+      "block": "A1-14BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        7,
+        18,
+        22
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 555,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            22
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 370,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            22
+          ],
+          "unit": "세대",
+          "housing_type": "분양"
+        },
+        {
+          "item": "세대수",
+          "value": 185,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            22
+          ],
+          "unit": "세대",
+          "housing_type": "임대"
+        }
+      ]
+    }
+  ]
+}

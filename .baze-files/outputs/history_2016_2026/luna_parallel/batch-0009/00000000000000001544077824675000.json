@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001544077824675000",
+  "notice_no": "국토교통부고시 제2018-741호",
+  "published_date": "2018-12-06",
+  "body_path": "data/pdf_text/00000000000000001544077824675000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부산좌동",
+      "block": "1BL",
+      "block_status": "확인",
+      "lines": [
+        32,
+        36,
+        44
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 100,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            54,
+            55
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 100,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            54,
+            55
+          ]
+        }
+      ]
+    }
+  ]
+}

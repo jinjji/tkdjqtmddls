@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001792028290050000",
+  "notice_no": "국토교통부고시 제2026-564호",
+  "published_date": "2026-10-26",
+  "title": "국토교통부고시제2026-564호(공공주택건설 사업계획 변경승인(안산신길2 A-6BL))",
+  "body_path": "data/pdf_text/I0000000000000001792028290050000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "안산신길2",
+      "block": "A-6BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        9,
+        12,
+        29
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 380,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            34,
+            35
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 376,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36,
+            38
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 253,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            12,
+            35,
+            36
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 251,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            12,
+            36,
+            37
+          ],
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 127,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            12,
+            36,
+            38
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 125,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            12,
+            37,
+            38
+          ],
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "content_id": "00000000000000001576481870102000",
+  "notice_no": "국토교통부고시 제2019-750호",
+  "published_date": "2019-12-18",
+  "body_path": "data/pdf_text/00000000000000001576481870102000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "남양주금곡",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        69,
+        75,
+        83
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 352,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            87
+          ]
+        }
+      ]
+    }
+  ]
+}

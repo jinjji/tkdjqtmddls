@@ -1,0 +1,43 @@
+{
+  "content_id": "I0000000000000001701845957319000",
+  "notice_no": "국토교통부고시 제2023-754호",
+  "published_date": "2023-12-11",
+  "body_path": "data/pdf_text/I0000000000000001701845957319000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서울강서지구",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        28,
+        35,
+        36
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 523,
+          "unit": "호",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            35,
+            36
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 523,
+          "unit": "호",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35,
+            36
+          ]
+        }
+      ]
+    }
+  ]
+}

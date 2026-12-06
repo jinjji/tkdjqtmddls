@@ -1,0 +1,34 @@
+{
+  "content_id": "I0000000000000001642148519254000",
+  "notice_no": "국토교통부고시 제2022-29호",
+  "published_date": "2022-01-19",
+  "body_path": "data/pdf_text/I0000000000000001642148519254000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "행정중심복합도시 6-3생활권",
+      "block": "M4BL",
+      "block_status": "확인",
+      "lines": [
+        4,
+        10,
+        25,
+        29
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            10,
+            25,
+            29
+          ]
+        }
+      ]
+    }
+  ]
+}

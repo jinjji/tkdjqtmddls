@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001547442821001000",
+  "notice_no": "국토교통부고시 제2019-24호",
+  "published_date": "2019-01-15",
+  "body_path": "data/pdf_text/00000000000000001547442821001000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부산모라",
+      "block": "B-9BL",
+      "block_status": "확인",
+      "lines": [
+        23,
+        29,
+        36,
+        91
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 390,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            40,
+            41
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 390,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            40,
+            41
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "content_id": "I0000000000000001641110072384000",
+  "notice_no": "국토교통부고시 제2021-1538호",
+  "published_date": "2022-01-06",
+  "body_path": "data/pdf_text/I0000000000000001641110072384000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부천역곡",
+      "block": "A1BL",
+      "block_status": "확인",
+      "lines": [
+        10,
+        19,
+        23
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1131,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            23
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 280,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            23
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 851,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            23
+          ]
+        }
+      ]
+    }
+  ]
+}

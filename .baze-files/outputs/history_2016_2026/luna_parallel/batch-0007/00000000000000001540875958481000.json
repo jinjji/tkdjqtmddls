@@ -1,0 +1,55 @@
+{
+  "content_id": "00000000000000001540875958481000",
+  "notice_no": "국토교통부고시 제2018-618호",
+  "published_date": "2018-10-31",
+  "body_path": "data/pdf_text/00000000000000001540875958481000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부산장안",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        13,
+        17
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 428,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 332,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 96,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        }
+      ]
+    }
+  ]
+}

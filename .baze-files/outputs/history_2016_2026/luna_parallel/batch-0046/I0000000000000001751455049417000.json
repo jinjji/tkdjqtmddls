@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001751455049417000",
+  "notice_no": "국토교통부고시 제2025-361호",
+  "published_date": "2025-07-08",
+  "body_path": "data/pdf_text/I0000000000000001751455049417000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "의정부우정",
+      "block": "A-2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        9,
+        17,
+        18,
+        19
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 463,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 463,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            9,
+            27,
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}

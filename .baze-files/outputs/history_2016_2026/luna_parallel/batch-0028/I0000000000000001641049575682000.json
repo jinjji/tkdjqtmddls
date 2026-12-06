@@ -1,0 +1,46 @@
+{
+  "content_id": "I0000000000000001641049575682000",
+  "notice_no": "국토교통부고시 제2021-1566호",
+  "published_date": "2022-01-06",
+  "body_path": "data/pdf_text/I0000000000000001641049575682000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성비봉",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        4,
+        11,
+        15
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            17,
+            18
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            11,
+            15,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    }
+  ]
+}

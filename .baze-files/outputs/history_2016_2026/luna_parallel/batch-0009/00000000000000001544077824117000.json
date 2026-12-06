@@ -1,0 +1,66 @@
+{
+  "content_id": "00000000000000001544077824117000",
+  "notice_no": "국토교통부고시 제2018-732호",
+  "published_date": "2018-12-06",
+  "body_path": "data/pdf_text/00000000000000001544077824117000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "정읍첨단",
+      "block": "A1-1BL",
+      "block_status": "확인",
+      "lines": [
+        43,
+        47,
+        58,
+        59,
+        60
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 380,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 378,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            64,
+            65
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 380,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 378,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            64
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001682051865124000",
+  "notice_no": "국토교통부고시 제2023-213호",
+  "published_date": "2023-04-26",
+  "body_path": "data/pdf_text/I0000000000000001682051865124000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "해남해리",
+      "block": "2BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        9,
+        21,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 400,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            25,
+            26,
+            27
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "세대수",
+          "value": 400,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            25,
+            26,
+            27
+          ],
+          "unit": "세대",
+          "housing_type": "국민임대"
+        }
+      ]
+    }
+  ]
+}

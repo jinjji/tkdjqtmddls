@@ -1,0 +1,31 @@
+{
+  "content_id": "00000000000000001577925522680000",
+  "notice_no": "국토교통부고시 제2019-894호",
+  "published_date": "2020-01-03",
+  "body_path": "data/pdf_text/00000000000000001577925522680000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "나주이창",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        25,
+        33,
+        41
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 150,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            48
+          ]
+        }
+      ]
+    }
+  ]
+}

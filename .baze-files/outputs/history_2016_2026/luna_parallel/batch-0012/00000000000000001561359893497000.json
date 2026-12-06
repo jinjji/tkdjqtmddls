@@ -1,0 +1,85 @@
+{
+  "content_id": "00000000000000001561359893497000",
+  "notice_no": "국토교통부고시 제2019-313호",
+  "published_date": "2019-06-26",
+  "body_path": "data/pdf_text/00000000000000001561359893497000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "서울양원",
+      "block": "S2BL",
+      "block_status": "확인",
+      "lines": [
+        30,
+        34,
+        43,
+        44,
+        45
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 403,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            51,
+            52,
+            53,
+            54
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 403,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            51,
+            52,
+            53
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 403,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            52,
+            54
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 269,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            51,
+            52,
+            53
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 134,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            51,
+            53
+          ]
+        }
+      ]
+    }
+  ]
+}

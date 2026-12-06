@@ -1,0 +1,42 @@
+{
+  "content_id": "I0000000000000001700723515364000",
+  "notice_no": "국토교통부고시 제2023-688호",
+  "published_date": "2023-11-28",
+  "body_path": "data/pdf_text/I0000000000000001700723515364000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "정읍수성",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        7,
+        23,
+        29,
+        30
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 98,
+          "unit": "호",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            29
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 98,
+          "unit": "호",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            29
+          ]
+        }
+      ]
+    }
+  ]
+}

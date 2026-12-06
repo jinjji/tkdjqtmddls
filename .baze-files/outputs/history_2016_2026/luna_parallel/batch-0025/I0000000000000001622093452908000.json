@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001622093452908000",
+  "notice_no": "국토교통부고시 제2021-829호",
+  "published_date": "2021-06-01",
+  "body_path": "data/pdf_text/I0000000000000001622093452908000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천가정2",
+      "block": "A-3BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        12,
+        21,
+        22,
+        23
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 246,
+          "unit": "세대",
+          "phase": "기정 및 변경(동일)",
+          "status": "확인",
+          "lines": [
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 246,
+          "unit": "세대",
+          "phase": "기정 및 변경(동일)",
+          "status": "확인",
+          "lines": [
+            12,
+            29,
+            30
+          ]
+        }
+      ]
+    }
+  ]
+}

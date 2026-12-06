@@ -1,0 +1,48 @@
+{
+  "content_id": "I0000000000000001660639118213000",
+  "notice_no": "국토교통부고시 제2022-470호",
+  "published_date": "2022-08-19",
+  "body_path": "data/pdf_text/I0000000000000001660639118213000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부천괴안",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        10,
+        22
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 500,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            26,
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 499,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            26,
+            27,
+            28
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

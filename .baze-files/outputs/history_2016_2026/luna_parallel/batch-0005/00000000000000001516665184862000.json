@@ -1,0 +1,47 @@
+{
+  "content_id": "00000000000000001516665184862000",
+  "notice_no": "국토교통부고시 제2018-50호",
+  "published_date": "2018-01-24",
+  "body_path": "data/pdf_text/00000000000000001516665184862000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "광주첨단",
+      "block": "H-2BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        15,
+        16
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 100,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            21,
+            23
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "세대수",
+          "value": 100,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            21,
+            23
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

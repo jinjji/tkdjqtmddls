@@ -1,0 +1,45 @@
+{
+  "content_id": "00000000000000001502322457575000",
+  "notice_no": "국토교통부고시 제2017-527호",
+  "published_date": "2017-08-10",
+  "body_path": "data/pdf_text/00000000000000001502322457575000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "고성서외",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        10,
+        11
+      ],
+      "facts": [
+        {
+          "item": "승인 정정 내용",
+          "value": "도시·군관리계획 결정사항 누락분 추가 정정",
+          "unit": null,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            11,
+            12,
+            13,
+            17,
+            18
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            11,
+            17
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "content_id": "00000000000000001608021434837000",
+  "notice_no": "국토교통부고시 제2020-948호",
+  "published_date": "2020-12-17",
+  "body_path": "data/pdf_text/00000000000000001608021434837000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "전주우아",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        37,
+        38,
+        42,
+        54,
+        56,
+        60
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 80,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            60
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "대지면적",
+          "value": 738.4,
+          "unit": "㎡",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            54,
+            56
+          ]
+        }
+      ]
+    }
+  ]
+}

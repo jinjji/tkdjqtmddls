@@ -1,0 +1,73 @@
+{
+  "content_id": "00000000000000001514855169837000",
+  "notice_no": "국토교통부고시 제2017-927호",
+  "published_date": "2018-01-03",
+  "body_path": "data/pdf_text/00000000000000001514855169837000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "광양와우",
+      "block": "A2블럭",
+      "block_status": "확인",
+      "lines": [
+        38,
+        39,
+        46,
+        52,
+        53,
+        57,
+        58
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 830,
+          "unit": "세대",
+          "housing_type": "전체",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57,
+            58
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 430,
+          "unit": "세대",
+          "housing_type": "행복주택",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57,
+            58
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57,
+            58
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 200,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            57,
+            58
+          ]
+        }
+      ]
+    }
+  ]
+}

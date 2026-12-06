@@ -1,0 +1,46 @@
+{
+  "content_id": "I0000000000000001703153486820000",
+  "notice_no": "국토교통부고시 제2023-871호",
+  "published_date": "2023-12-28",
+  "body_path": "data/pdf_text/I0000000000000001703153486820000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "김해진례",
+      "block": "C-1BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        12,
+        16
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            18,
+            19
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            12,
+            16,
+            19,
+            20,
+            21
+          ]
+        }
+      ]
+    }
+  ]
+}

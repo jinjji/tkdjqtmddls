@@ -1,0 +1,97 @@
+{
+  "content_id": "I0000000000000001769142997549000",
+  "notice_no": "국토교통부고시 제2026-51호",
+  "published_date": "2026-01-28",
+  "body_path": "data/pdf_text/I0000000000000001769142997549000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성병점복합타운",
+      "block": "주상1BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        3,
+        6,
+        27,
+        28,
+        29,
+        33,
+        34,
+        35,
+        36
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 726,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            34
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 726,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            34,
+            35
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 726,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            34
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 726,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            34,
+            35
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "오피스텔",
+          "value": 54,
+          "unit": "호",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            34,
+            36
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "오피스텔",
+          "value": 54,
+          "unit": "호",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            34,
+            36
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": "총 세대수는 공공분양 726세대이며 오피스텔 54호는 별도 유형으로 기록했습니다."
+}

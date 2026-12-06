@@ -1,0 +1,68 @@
+{
+  "content_id": "00000000000000001546910710344000",
+  "notice_no": "국토교통부고시 제2018-863호",
+  "published_date": "2018-12-27",
+  "body_path": "data/pdf_text/00000000000000001546910710344000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "위례지구",
+      "block": "A3-3b블럭",
+      "block_status": "확인",
+      "lines": [
+        38,
+        46,
+        55,
+        56,
+        57
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 508,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            64,
+            65,
+            66
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 508,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            63,
+            65
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 340,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            63
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 168,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            65
+          ]
+        }
+      ]
+    }
+  ]
+}

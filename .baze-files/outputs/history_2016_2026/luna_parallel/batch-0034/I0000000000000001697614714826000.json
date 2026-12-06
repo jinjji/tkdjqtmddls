@@ -1,0 +1,57 @@
+{
+  "content_id": "I0000000000000001697614714826000",
+  "notice_no": "국토교통부고시 제2023-583호",
+  "published_date": "2023-10-23",
+  "body_path": "data/pdf_text/I0000000000000001697614714826000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "성남금토",
+      "block": "A-2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        9,
+        24,
+        25,
+        26
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 633,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "국민임대",
+          "value": 438,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            31
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 195,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            31
+          ]
+        }
+      ]
+    }
+  ]
+}

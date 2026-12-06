@@ -1,0 +1,56 @@
+{
+  "content_id": "00000000000000001513826937778000",
+  "notice_no": "국토교통부고시 제2017-805호",
+  "published_date": "2017-12-11",
+  "body_path": "data/pdf_text/00000000000000001513826937778000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "의정부고산",
+      "block": "S2-2BL",
+      "block_status": "확인",
+      "lines": [
+        36,
+        37,
+        41,
+        46,
+        50
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 629,
+          "unit": "세대",
+          "housing_type": "전체",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 300,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 329,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            50
+          ]
+        }
+      ]
+    }
+  ]
+}

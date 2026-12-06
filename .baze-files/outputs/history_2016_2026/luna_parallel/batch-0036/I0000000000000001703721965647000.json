@@ -1,0 +1,82 @@
+{
+  "content_id": "I0000000000000001703721965647000",
+  "notice_no": "국토교통부고시 제2023-973호",
+  "published_date": "2024-01-03",
+  "body_path": "data/pdf_text/I0000000000000001703721965647000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "대구연호",
+      "block": "A-2BL",
+      "block_status": "확인",
+      "lines": [
+        9,
+        12,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1260,
+          "unit": "세대",
+          "phase": "취소 전 승인 고시 기재값",
+          "status": "확인",
+          "lines": [
+            12
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "미기재",
+          "status": "미기재",
+          "lines": [
+            12,
+            20
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "미기재",
+          "status": "미기재",
+          "lines": [
+            12,
+            20
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "미기재",
+          "status": "미기재",
+          "lines": [
+            12,
+            20
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "승인취소",
+          "value": "공공주택건설 사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분내용",
+          "status": "확인",
+          "lines": [
+            17,
+            18
+          ]
+        }
+      ]
+    }
+  ]
+}

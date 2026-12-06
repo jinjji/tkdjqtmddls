@@ -1,0 +1,56 @@
+{
+  "content_id": "00000000000000001544077824546000",
+  "notice_no": "국토교통부고시 제2018-738호",
+  "published_date": "2018-12-06",
+  "body_path": "data/pdf_text/00000000000000001544077824546000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "양산사송",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        40,
+        44,
+        48
+      ],
+      "facts": [
+        {
+          "item": "처분내용",
+          "value": "공공주택건설사업계획 승인 취소",
+          "unit": null,
+          "phase": "처분",
+          "status": "확인",
+          "lines": [
+            49,
+            50
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            44,
+            48,
+            50,
+            51,
+            52
+          ]
+        },
+        {
+          "item": "변경 후 위치 표기",
+          "value": "舊 A-1BL (現 B-2BL, C-1BL)",
+          "unit": null,
+          "phase": "사업시행지역",
+          "status": "확인",
+          "lines": [
+            48
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "content_id": "00000000000000001483948505278000",
+  "notice_no": "국토교통부고시 제2017-23호",
+  "published_date": "2017-01-11",
+  "body_path": "data/pdf_text/00000000000000001483948505278000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "행정중심복합도시 2-1생활권",
+      "block": "M3BL",
+      "block_status": "확인",
+      "lines": [
+        15,
+        16,
+        20,
+        27,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1113,
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            32,
+            33
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 1080,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            32,
+            33
+          ],
+          "unit": "세대"
+        }
+      ]
+    }
+  ]
+}

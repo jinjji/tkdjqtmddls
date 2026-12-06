@@ -1,0 +1,47 @@
+{
+  "content_id": "I0000000000000001686118110458000",
+  "notice_no": "국토교통부고시 제2023-297호",
+  "published_date": "2023-06-12",
+  "body_path": "data/pdf_text/I0000000000000001686118110458000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "안양명학",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        15,
+        21,
+        22,
+        23,
+        39,
+        40,
+        41
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 24,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            21,
+            22
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 24,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            39,
+            40
+          ]
+        }
+      ]
+    }
+  ]
+}

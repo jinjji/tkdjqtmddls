@@ -1,0 +1,51 @@
+{
+  "content_id": "I0000000000000001761270191504000",
+  "notice_no": "국토교통부고시 제2025-613호",
+  "published_date": "2025-10-29",
+  "body_path": "data/pdf_text/I0000000000000001761270191504000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택고덕",
+      "block": "A-35BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        3,
+        6,
+        9,
+        28,
+        29,
+        33,
+        34,
+        35
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 753,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 753,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            33,
+            34,
+            35
+          ]
+        }
+      ]
+    }
+  ]
+}

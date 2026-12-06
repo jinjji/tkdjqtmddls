@@ -1,0 +1,58 @@
+{
+  "content_id": "00000000000000001597801225968000",
+  "notice_no": "국토교통부고시 제2020-575호",
+  "published_date": "2020-08-20",
+  "body_path": "data/pdf_text/00000000000000001597801225968000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성비봉",
+      "block": "A5BL",
+      "block_status": "확인",
+      "lines": [
+        4,
+        8,
+        15,
+        16,
+        17
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 894,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "영구임대",
+          "value": 136,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            21,
+            22
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "행복주택",
+          "value": 758,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            22
+          ]
+        }
+      ]
+    }
+  ]
+}

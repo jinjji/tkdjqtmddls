@@ -1,0 +1,68 @@
+{
+  "content_id": "I0000000000000001734416942138000",
+  "notice_no": "국토교통부고시 제2024-806호",
+  "published_date": "2024-12-20",
+  "body_path": "data/pdf_text/I0000000000000001734416942138000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부산모라",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        9,
+        16,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 94,
+          "unit": "세대",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 3993.5,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 3993.5,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            18
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 10456.27,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        }
+      ]
+    }
+  ]
+}

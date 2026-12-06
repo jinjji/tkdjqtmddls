@@ -1,0 +1,52 @@
+{
+  "content_id": "00000000000000001498090369223000",
+  "notice_no": "국토교통부고시 제2017-415호",
+  "published_date": "2017-06-23",
+  "body_path": "data/pdf_text/00000000000000001498090369223000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "의령동동",
+      "block": "A-5BL",
+      "block_status": "확인",
+      "lines": [
+        51,
+        63,
+        64,
+        65
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 194,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            69
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 196,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            69
+          ]
+        },
+        {
+          "item": "세대수 증감",
+          "value": 2,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            69
+          ]
+        }
+      ]
+    }
+  ]
+}

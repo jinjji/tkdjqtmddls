@@ -1,0 +1,34 @@
+{
+  "content_id": "00000000000000001594102342376000",
+  "notice_no": "국토교통부고시 제2020-499호",
+  "published_date": "2020-07-09",
+  "body_path": "data/pdf_text/00000000000000001594102342376000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "경산하양",
+      "block": "A6BL",
+      "block_status": "확인",
+      "lines": [
+        5,
+        6,
+        10,
+        21,
+        28
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            21,
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}

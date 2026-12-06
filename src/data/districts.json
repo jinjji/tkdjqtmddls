@@ -1,0 +1,3183 @@
+{
+  "districts": [
+    {
+      "district": "남양주왕숙",
+      "blocks": [
+        {
+          "block": "A1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1580호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 629,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2025-05-16",
+              "no": "제2025-233호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-03",
+              "units": 629,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1581호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 608,
+              "kind": null
+            },
+            {
+              "date": "2025-05-16",
+              "no": "제2025-235호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-03",
+              "units": 608,
+              "kind": "신혼희망"
+            }
+          ]
+        },
+        {
+          "block": "A3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-900호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-12",
+              "units": 495,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2025-07-31",
+              "no": "제2025-424호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-03",
+              "units": 428,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A6",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-31",
+              "no": "제2025-942호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 954,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A8",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-981호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-04",
+              "units": 712,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A9",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1551호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-12",
+              "units": 741,
+              "kind": "신혼희망"
+            },
+            {
+              "date": "2024-12-31",
+              "no": "제2024-817호",
+              "type": "승인취소",
+              "order": "취소",
+              "state": "취소",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정"
+            },
+            {
+              "date": "2024-12-31",
+              "no": "제2024-982호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 2,
+              "ext": "확정",
+              "end": "2034-01",
+              "units": 688,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A10",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-983호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 993,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A12",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-932호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-11",
+              "units": 836,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2024-01-08",
+              "no": "제2024-8호",
+              "type": "정정고시",
+              "order": "0차 유지",
+              "state": "유효",
+              "note": "정정 대상 유형: 최초승인",
+              "cycle": 1,
+              "ext": "확정"
+            }
+          ]
+        },
+        {
+          "block": "A13",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1549호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-09",
+              "units": null,
+              "kind": null
+            },
+            {
+              "date": "2023-11-07",
+              "no": "제2023-634호",
+              "type": "승인취소",
+              "order": "취소",
+              "state": "취소",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정"
+            },
+            {
+              "date": "2023-12-29",
+              "no": "제2023-920호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 2,
+              "ext": "확정",
+              "end": "2031-12",
+              "units": 949,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A14",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1550호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-12",
+              "units": 898,
+              "kind": null
+            },
+            {
+              "date": "2023-11-06",
+              "no": "제2023-630호",
+              "type": "승인취소",
+              "order": "취소",
+              "state": "취소",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정"
+            },
+            {
+              "date": "2023-12-29",
+              "no": "제2023-933호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 2,
+              "ext": "확정",
+              "end": "2030-03",
+              "units": 621,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A16",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-984호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-08",
+              "units": 700,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A17",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-985호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-04",
+              "units": 379,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-06-22",
+              "no": "제2026-292호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-07",
+              "units": 379,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A19",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제935호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 1015,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2024-01-08",
+              "no": "제2024-9호",
+              "type": "정정고시",
+              "order": "0차 유지",
+              "state": "유효",
+              "note": "정정 대상 유형: 최초승인",
+              "cycle": 1,
+              "ext": "확정"
+            }
+          ]
+        },
+        {
+          "block": "A20",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1552호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 961,
+              "kind": "신혼희망"
+            }
+          ]
+        },
+        {
+          "block": "A21",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-986호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-10",
+              "units": 567,
+              "kind": "공공분양+통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A22",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-934호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 801,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A23",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-987호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-05",
+              "units": 520,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A24",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "2차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1577호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 592,
+              "kind": "공공분양,행복주택"
+            },
+            {
+              "date": "2025-12-31",
+              "no": "제2025-943호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 589,
+              "kind": "신혼희망",
+              "err": "기정 불일치: 사업면적, 대지면적"
+            },
+            {
+              "date": "2026-06-30",
+              "no": "제2026-322호",
+              "type": "변경승인",
+              "order": "2차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 589,
+              "kind": "신혼희망"
+            }
+          ]
+        },
+        {
+          "block": "A25",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-988호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-07",
+              "units": 1285,
+              "kind": "분양전환공공임대"
+            },
+            {
+              "date": "2025-12-30",
+              "no": "제2025-931호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-10",
+              "units": 1298,
+              "kind": "분양전환공공임대",
+              "err": "기정 불일치: 최고층"
+            }
+          ]
+        },
+        {
+          "block": "A26",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-989호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-10",
+              "units": 419,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A27",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-990호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-03",
+              "units": 885,
+              "kind": "공공분양+통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A29",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-991호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-03",
+              "units": 928,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A32",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-30",
+              "no": "제2025-881호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-02",
+              "units": 976,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "B1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1569호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 560,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2025-05-16",
+              "no": "제2025-236호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-03",
+              "units": 560,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "B2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-01-02",
+              "no": "제2022-874호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-12",
+              "units": 587,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2025-05-16",
+              "no": "제2025-237호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-06",
+              "units": 587,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "B17",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1582호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 499,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2025-12-31",
+              "no": "제2025-944호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 491,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "PM2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-30",
+              "no": "제2025-878호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-06",
+              "units": 657,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "PM3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-30",
+              "no": "제2025-879호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-12",
+              "units": 1391,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "PM4",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-30",
+              "no": "제2025-945호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-06",
+              "units": 316,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-992호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 1250,
+              "kind": "공공분양+통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S4",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-993호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 600,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S8",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-994호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-03",
+              "units": 776,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S9",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-995호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-01",
+              "units": 1511,
+              "kind": "공공분양+통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S11",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-01-03",
+              "no": "제2022-890호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-09",
+              "units": 546,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S12",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-901호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 391,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S13",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-996호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-10",
+              "units": 1239,
+              "kind": "공공분양+통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S18",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-01-06",
+              "no": "제2022-879호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-12",
+              "units": 1067,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2026-06-30",
+              "no": "제2026-321호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-07",
+              "units": 965,
+              "kind": "통합공공임대",
+              "err": "기정 불일치: 사업비"
+            }
+          ]
+        },
+        {
+          "block": "S20",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-921호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-02",
+              "units": 1401,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S21",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-31",
+              "no": "제2025-941호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2034-02",
+              "units": 1364,
+              "kind": "공공분양"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "district": "남양주왕숙2",
+      "blocks": [
+        {
+          "block": "A1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1579호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-05",
+              "units": 803,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-02-04",
+              "no": "제2026-64호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-02",
+              "units": 812,
+              "kind": "공공분양",
+              "err": "기정 불일치: 사업비"
+            }
+          ]
+        },
+        {
+          "block": "A2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-929호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 454,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1583호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-05",
+              "units": 686,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-02-02",
+              "no": "제2026-61호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-07",
+              "units": 686,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A4",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1568호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-08",
+              "units": 787,
+              "kind": "신혼희망"
+            }
+          ]
+        },
+        {
+          "block": "A5",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-997호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2032-07",
+              "units": 569,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A6",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-930호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-04",
+              "units": 468,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-11-04",
+              "no": "제2026-600호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-01",
+              "units": 510,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A7",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-931호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-10",
+              "units": 552,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-11-06",
+              "no": "제2026-599호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-02",
+              "units": 553,
+              "kind": "공공분양",
+              "err": "기정 불일치: 세대수"
+            }
+          ]
+        },
+        {
+          "block": "A9",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-902호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-06",
+              "units": 1098,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A10",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-903호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-10",
+              "units": 1048,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A11",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-998호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-03",
+              "units": 1247,
+              "kind": "분양전환공공임대+통합공공임대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "district": "하남교산",
+      "blocks": [
+        {
+          "block": "A2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1578호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 1115,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2025-02-03",
+              "no": "제2025-49호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-10",
+              "units": null,
+              "kind": null,
+              "err": "기정 불일치: 사업비"
+            }
+          ]
+        },
+        {
+          "block": "A5",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-01-26",
+              "no": "제2024-65호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-02",
+              "units": 492,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A12",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1001호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-09",
+              "units": 788,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A14",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1002호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2036-02",
+              "units": 1459,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A15",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1003호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-09",
+              "units": 915,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A16",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1004호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2034-08",
+              "units": 1146,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A18",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1005호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-03",
+              "units": 664,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A19",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1006호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-01",
+              "units": 543,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "B3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-941호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-11",
+              "units": 837,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2024-01-08",
+              "no": "제2024-11호",
+              "type": "정정고시",
+              "order": "0차 유지",
+              "state": "유효",
+              "note": "정정 대상 유형: 최초승인",
+              "cycle": 1,
+              "ext": "확정"
+            }
+          ]
+        },
+        {
+          "block": "B5",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-937호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-12",
+              "units": 457,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S4",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1007호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2035-03",
+              "units": 1034,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S9",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1008호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2032-12",
+              "units": 1722,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S10",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1009호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-06",
+              "units": 541,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S11",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1010호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-03",
+              "units": 1198,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "공복4",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-31",
+              "no": "제2025-916호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2034-09",
+              "units": 238,
+              "kind": "통합공공임대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "district": "인천계양",
+      "blocks": [
+        {
+          "block": "A1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-12-26",
+              "no": "제2022-785호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-11",
+              "units": 714,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-05",
+              "no": "제2021-1524호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-06",
+              "units": 747,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2024-04-04",
+              "no": "제2024-178호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 747,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-05",
+              "no": "제2021-1525호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-06",
+              "units": 538,
+              "kind": "신혼희망타운"
+            },
+            {
+              "date": "2024-04-04",
+              "no": "제2024-179호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 538,
+              "kind": "공공분양+행복주택"
+            }
+          ]
+        },
+        {
+          "block": "A6",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-923호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-03",
+              "units": 672,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-05-19",
+              "no": "제2026-236호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-03",
+              "units": 663,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A9",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 1,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-12-15",
+              "no": "제2022-750호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 477,
+              "kind": "공공분양+행복주택"
+            },
+            {
+              "date": "2026-01-14",
+              "no": "제2026-26호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 475,
+              "kind": "신혼희망타운"
+            },
+            {
+              "date": "2026-03-30",
+              "no": "제2026-155호",
+              "type": "경미한 변경",
+              "order": "1차 유지",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 475,
+              "kind": "신혼희망타운"
+            }
+          ]
+        },
+        {
+          "block": "A10",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-939호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-06",
+              "units": 798,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2026-06-30",
+              "no": "제2026-320호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 778,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A16",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-936호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 434,
+              "kind": "분양전환공공임대"
+            },
+            {
+              "date": "2026-06-30",
+              "no": "제2026-327호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 434,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A17",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1555호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-08",
+              "units": 463,
+              "kind": null
+            },
+            {
+              "date": "2026-06-30",
+              "no": "제2026-328호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-08",
+              "units": 463,
+              "kind": "신혼희망타운"
+            }
+          ]
+        },
+        {
+          "block": "A18",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-907호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 782,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2026-06-30",
+              "no": "제2026-329호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 782,
+              "kind": null
+            }
+          ]
+        },
+        {
+          "block": "A19",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-908호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 576,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2026-06-30",
+              "no": "제2026-330호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 576,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A22",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-30",
+              "no": "제2025-939호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-01",
+              "units": 556,
+              "kind": "분양전환공공임대+통합공공임대"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "district": "고양창릉",
+      "blocks": [
+        {
+          "block": "A1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-927호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 874,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-975호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-09",
+              "units": 1292,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-976호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-12",
+              "units": 1461,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A4",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-06-12",
+              "no": "제2023-296호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-01",
+              "units": 900,
+              "kind": "공공분양+행복주택"
+            },
+            {
+              "date": "2024-12-27",
+              "no": "제2024-794호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-05",
+              "units": 900,
+              "kind": "공공분양+행복주택"
+            }
+          ]
+        },
+        {
+          "block": "A5",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-977호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-12",
+              "units": 1529,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A6",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2026-01-08",
+              "no": "제2026-8호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-12",
+              "units": 643,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "PM1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-31",
+              "no": "제2025-917호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2034-02",
+              "units": 940,
+              "kind": "공공임대"
+            }
+          ]
+        },
+        {
+          "block": "S1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 1,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-06-21",
+              "no": "제2023-315호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-02",
+              "units": 494,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-01-21",
+              "no": "제2026-42호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 494,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-03-23",
+              "no": "제2026-119호",
+              "type": "경미한 변경",
+              "order": "1차 유지",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 494,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "2차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-978호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-05",
+              "units": 1057,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-03-30",
+              "no": "제2026-150호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 1057,
+              "kind": null
+            },
+            {
+              "date": "2026-11-13",
+              "no": "제2026-630호",
+              "type": "변경승인",
+              "order": "2차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 1057,
+              "kind": null
+            }
+          ]
+        },
+        {
+          "block": "S3",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-928호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 1306,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-06-12",
+              "no": "제2026-269호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-03",
+              "units": 1282,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S4",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-899호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 1024,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2024-01-08",
+              "no": "제2024-10호",
+              "type": "정정고시",
+              "order": "0차 유지",
+              "state": "유효",
+              "note": "정정 대상 유형: 최초승인",
+              "cycle": 1,
+              "ext": "확정"
+            },
+            {
+              "date": "2026-06-12",
+              "no": "제2026-270호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-03",
+              "units": 1024,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S5",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-28",
+              "no": "제2023-848호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-01",
+              "units": 759,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2024-12-27",
+              "no": "제2024-795호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-05",
+              "units": 759,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S6",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1573호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-10",
+              "units": 430,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2024-12-27",
+              "no": "제2024-796호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-05",
+              "units": 430,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S8",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-979호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2034-01",
+              "units": 925,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S9",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-31",
+              "no": "제2025-918호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-02",
+              "units": 1519,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "S10",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-980호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2033-04",
+              "units": 818,
+              "kind": "공공분양"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "district": "부천대장",
+      "blocks": [
+        {
+          "block": "A1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-11-10",
+              "no": "제2023-647호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-03",
+              "units": 1002,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2026-04-16",
+              "no": "제2026-191호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-01",
+              "units": 1002,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "2차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-940호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 498,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2026-04-16",
+              "no": "제2026-192호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 548,
+              "kind": null
+            },
+            {
+              "date": "2026-09-22",
+              "no": "제2026-501호",
+              "type": "변경승인",
+              "order": "2차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 548,
+              "kind": null
+            }
+          ]
+        },
+        {
+          "block": "A5",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-05",
+              "no": "제2021-1522호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-07",
+              "units": 952,
+              "kind": "신혼희망"
+            },
+            {
+              "date": "2025-03-13",
+              "no": "제2025-109호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-11",
+              "units": 952,
+              "kind": "신혼희망"
+            }
+          ]
+        },
+        {
+          "block": "A6",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-05",
+              "no": "제2021-1523호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-07",
+              "units": 688,
+              "kind": "신혼희망"
+            },
+            {
+              "date": "2025-03-13",
+              "no": "제2025-110호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-11",
+              "units": 688,
+              "kind": "신혼희망"
+            }
+          ]
+        },
+        {
+          "block": "A7",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-01-03",
+              "no": "제2022-895호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-12",
+              "units": 473,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2025-02-28",
+              "no": "제2025-87호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-10",
+              "units": 473,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A8",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2022-01-06",
+              "no": "제2021-1562호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2026-04",
+              "units": 392,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2025-02-28",
+              "no": "제2025-88호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2027-10",
+              "units": 392,
+              "kind": "공공분양",
+              "err": "기정 불일치: 사업비"
+            }
+          ]
+        },
+        {
+          "block": "A9",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-904호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 568,
+              "kind": "분양전환공공임대"
+            },
+            {
+              "date": "2026-07-14",
+              "no": "제2026-364호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 574,
+              "kind": "분양전환"
+            }
+          ]
+        },
+        {
+          "block": "A10",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-905호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-12",
+              "units": 450,
+              "kind": "공공분양"
+            },
+            {
+              "date": "2024-12-31",
+              "no": "제2024-818호",
+              "type": "승인취소",
+              "order": "취소",
+              "state": "취소",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정"
+            },
+            {
+              "date": "2024-12-31",
+              "no": "제2024-999호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 2,
+              "ext": "확정",
+              "end": "2030-09",
+              "units": 656,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A11",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-938호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2029-06",
+              "units": 573,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A12",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "1차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-922호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-03",
+              "units": 795,
+              "kind": "통합공공임대"
+            },
+            {
+              "date": "2026-04-16",
+              "no": "제2026-193호",
+              "type": "변경승인",
+              "order": "1차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2028-12",
+              "units": 795,
+              "kind": null
+            }
+          ]
+        },
+        {
+          "block": "A13",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2023-12-29",
+              "no": "제2023-906호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-12",
+              "units": 651,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "A15",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-02-04",
+              "no": "제2025-53호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-08",
+              "units": 360,
+              "kind": "분양전환공공임대"
+            }
+          ]
+        },
+        {
+          "block": "A16",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2024-12-31",
+              "no": "제2024-1000호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-11",
+              "units": 1350,
+              "kind": "공공분양"
+            }
+          ]
+        },
+        {
+          "block": "PC1",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-30",
+              "no": "제2025-886호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2030-12",
+              "units": 841,
+              "kind": "통합공공임대"
+            }
+          ]
+        },
+        {
+          "block": "PC2",
+          "status": "잠정(PDF 본문 검증 전)",
+          "current": "유효",
+          "final": "0차",
+          "minor": 0,
+          "reason": "",
+          "rows": [
+            {
+              "date": "2025-12-30",
+              "no": "제2025-887호",
+              "type": "최초승인",
+              "order": "0차",
+              "state": "유효",
+              "note": "",
+              "cycle": 1,
+              "ext": "확정",
+              "end": "2031-12",
+              "units": 210,
+              "kind": "통합공공임대"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

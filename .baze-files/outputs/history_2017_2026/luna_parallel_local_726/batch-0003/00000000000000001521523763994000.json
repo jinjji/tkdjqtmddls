@@ -1,0 +1,46 @@
+{
+  "content_id": "00000000000000001521523763994000",
+  "notice_no": "국토교통부고시 제2017-616호",
+  "published_date": "2017-09-19",
+  "body_path": "data/pdf_text/00000000000000001521523763994000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "청송각산",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        19,
+        20,
+        24,
+        30,
+        31,
+        32
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 100,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            36,
+            37
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 5173.41,
+          "previous_value": 5188.26,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35
+          ]
+        }
+      ]
+    }
+  ]
+}

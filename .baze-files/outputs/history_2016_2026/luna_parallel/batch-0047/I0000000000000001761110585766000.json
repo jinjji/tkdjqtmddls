@@ -1,0 +1,32 @@
+{
+  "content_id": "I0000000000000001761110585766000",
+  "notice_no": "국토교통부고시 제2025-567호",
+  "published_date": "2025-10-27",
+  "body_path": "data/pdf_text/I0000000000000001761110585766000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "평택고덕",
+      "block": "Abc-27BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        3,
+        6,
+        31
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 602,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            31
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "content_id": "I0000000000000001669772519928000",
+  "notice_no": "국토교통부고시 제2022-707호",
+  "published_date": "2022-12-05",
+  "body_path": "data/pdf_text/I0000000000000001669772519928000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "이천장호원",
+      "block": "B2BL",
+      "block_status": "확인",
+      "lines": [
+        7,
+        25
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 620,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            33
+          ]
+        }
+      ]
+    }
+  ]
+}

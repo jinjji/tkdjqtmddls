@@ -1,0 +1,32 @@
+{
+  "content_id": "I0000000000000001682472761932000",
+  "notice_no": "국토교통부고시 제2023-228호",
+  "published_date": "2023-05-01",
+  "body_path": "data/pdf_text/I0000000000000001682472761932000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "예산주교",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        24,
+        27,
+        30,
+        31
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 144,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            30
+          ]
+        }
+      ]
+    }
+  ]
+}

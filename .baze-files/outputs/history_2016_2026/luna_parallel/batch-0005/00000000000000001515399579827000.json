@@ -1,0 +1,54 @@
+{
+  "content_id": "00000000000000001515399579827000",
+  "notice_no": "국토교통부고시 제2017-965호",
+  "published_date": "2018-01-04",
+  "body_path": "data/pdf_text/00000000000000001515399579827000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "성남고등지구",
+      "block": "S-3블록",
+      "block_status": "확인",
+      "lines": [
+        25,
+        26,
+        30,
+        35
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 603,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            39
+          ],
+          "unit": "세대"
+        },
+        {
+          "item": "세대수",
+          "value": 253,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            39
+          ],
+          "unit": "세대",
+          "housing_type": "10년임대"
+        },
+        {
+          "item": "세대수",
+          "value": 350,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            39
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        }
+      ]
+    }
+  ]
+}

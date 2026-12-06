@@ -1,0 +1,63 @@
+{
+  "content_id": "00000000000000001513951019843000",
+  "notice_no": "국토교통부고시 제2017-889호",
+  "published_date": "2017-12-27",
+  "body_path": "data/pdf_text/00000000000000001513951019843000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "아산탕정",
+      "block": "2-A5BL",
+      "block_status": "확인",
+      "lines": [
+        29,
+        30,
+        34,
+        44,
+        45,
+        49,
+        50,
+        51
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 865,
+          "unit": "세대",
+          "housing_type": "전체",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 740,
+          "unit": "세대",
+          "housing_type": "행복주택",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49,
+            50
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 125,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49,
+            50
+          ]
+        }
+      ]
+    }
+  ]
+}

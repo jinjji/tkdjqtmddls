@@ -1,0 +1,67 @@
+{
+  "content_id": "I0000000000000001747813618166000",
+  "notice_no": "국토교통부고시 제2025-254호",
+  "published_date": "2025-05-26",
+  "body_path": "data/pdf_text/I0000000000000001747813618166000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "대구죽전",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        23,
+        24,
+        25,
+        27,
+        32,
+        33,
+        34
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 50,
+          "unit": "세대",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            32,
+            33,
+            34
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 2895.3,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            24
+          ]
+        },
+        {
+          "item": "대지면적",
+          "value": 2410.3,
+          "unit": "㎡",
+          "phase": "변경 후",
+          "status": "확인",
+          "lines": [
+            25
+          ]
+        },
+        {
+          "item": "연면적",
+          "value": 4980.95,
+          "unit": "㎡",
+          "phase": "변경없음",
+          "status": "확인",
+          "lines": [
+            27
+          ]
+        }
+      ]
+    }
+  ]
+}

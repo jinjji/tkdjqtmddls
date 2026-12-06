@@ -1,0 +1,61 @@
+{
+  "content_id": "I0000000000000001725496210056000",
+  "notice_no": "국토교통부고시 제2024-469호",
+  "published_date": "2024-09-10",
+  "body_path": "data/pdf_text/I0000000000000001725496210056000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "성남금토",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        8,
+        9,
+        23,
+        30
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1150,
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            30,
+            31,
+            32
+          ],
+          "unit": "호",
+          "housing_type": "신혼희망타운"
+        },
+        {
+          "item": "세대수",
+          "value": 1150,
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            30,
+            31,
+            32
+          ],
+          "unit": "호",
+          "housing_type": "신혼희망타운"
+        },
+        {
+          "item": "유형별 세대수 세부 내역",
+          "value": null,
+          "phase": "신혼희망타운 구성 유형별 수량",
+          "status": "미기재",
+          "lines": [
+            9,
+            30,
+            31
+          ],
+          "unit": "호"
+        }
+      ]
+    }
+  ],
+  "notes": "신혼희망타운 총 1,150호는 명시됐으나 세부 공급유형별 수량은 미기재."
+}

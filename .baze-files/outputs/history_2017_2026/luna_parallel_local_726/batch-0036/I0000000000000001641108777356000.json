@@ -1,0 +1,30 @@
+{
+  "content_id": "I0000000000000001641108777356000",
+  "notice_no": "국토교통부고시 제2021-1509호",
+  "published_date": "2022-01-06",
+  "body_path": "data/pdf_text/I0000000000000001641108777356000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "고양장항",
+      "block": "A-1BL",
+      "block_status": "확인",
+      "lines": [
+        11,
+        18
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "unit": "세대",
+          "phase": "미기재",
+          "status": "미기재",
+          "lines": [
+            18
+          ]
+        }
+      ]
+    }
+  ]
+}

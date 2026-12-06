@@ -1,0 +1,59 @@
+{
+  "content_id": "I0000000000000001733397792011000",
+  "notice_no": "국토교통부고시 제2024-755호",
+  "published_date": "2024-12-13",
+  "body_path": "data/pdf_text/I0000000000000001733397792011000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "원주무실",
+      "block": "A-2BL",
+      "block_status": "확인",
+      "lines": [
+        2,
+        9,
+        16,
+        17,
+        18
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 560,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "공공분양",
+          "value": 295,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "housing_type": "분양전환 공공임대",
+          "value": 265,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            26,
+            28
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "content_id": "00000000000000001553142737221000",
+  "notice_no": "국토교통부고시 제2019-135호",
+  "published_date": "2019-03-22",
+  "body_path": "data/pdf_text/00000000000000001553142737221000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "대구읍내",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        33,
+        38,
+        49,
+        51
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 400,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            55,
+            56
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 252,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            55,
+            56
+          ]
+        }
+      ]
+    }
+  ]
+}

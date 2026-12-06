@@ -1,0 +1,72 @@
+{
+  "content_id": "00000000000000001538024781729000",
+  "notice_no": "국토교통부고시 제2018-568호",
+  "published_date": "2018-09-27",
+  "body_path": "data/pdf_text/00000000000000001538024781729000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "합천핫들",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        35,
+        36,
+        40,
+        51,
+        52,
+        53
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 170,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 130,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            57,
+            58,
+            59
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 40,
+          "unit": "세대",
+          "phase": "기정 및 변경(좌동)",
+          "status": "확인",
+          "lines": [
+            58,
+            59
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "연면적",
+          "value": 9830.74,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            56
+          ],
+          "previous_value": 9440.32
+        }
+      ]
+    }
+  ]
+}

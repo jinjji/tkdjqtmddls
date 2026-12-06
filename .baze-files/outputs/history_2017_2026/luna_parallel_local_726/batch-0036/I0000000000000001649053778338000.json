@@ -1,0 +1,31 @@
+{
+  "content_id": "I0000000000000001649053778338000",
+  "notice_no": "국토교통부고시 제2022-182호",
+  "published_date": "2022-04-07",
+  "body_path": "data/pdf_text/I0000000000000001649053778338000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천석남 어울림센터",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        10,
+        30
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 110,
+          "unit": "세대",
+          "phase": "변경후",
+          "status": "확인",
+          "lines": [
+            35,
+            36
+          ]
+        }
+      ]
+    }
+  ]
+}

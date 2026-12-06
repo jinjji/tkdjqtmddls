@@ -1,0 +1,40 @@
+{
+  "content_id": "I0000000000000001730944611970000",
+  "notice_no": "국토교통부고시 제2024-604호",
+  "published_date": "2024-11-12",
+  "body_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "충북혁신 클러스터",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        23,
+        32
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 300,
+          "unit": "세대",
+          "phase": "기정",
+          "status": "확인",
+          "lines": [
+            32
+          ]
+        },
+        {
+          "item": "세대수",
+          "value": 300,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            32
+          ]
+        }
+      ]
+    }
+  ]
+}

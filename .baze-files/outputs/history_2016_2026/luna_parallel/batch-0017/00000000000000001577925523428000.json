@@ -1,0 +1,57 @@
+{
+  "content_id": "00000000000000001577925523428000",
+  "notice_no": "국토교통부고시 제2019-986호",
+  "published_date": "2020-01-03",
+  "body_path": "data/pdf_text/00000000000000001577925523428000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "부천원종지구",
+      "block": "B2BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        13
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 591,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17,
+            18
+          ],
+          "unit": "세대",
+          "housing_type": "신혼희망타운"
+        },
+        {
+          "item": "세대수",
+          "value": 394,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ],
+          "unit": "세대",
+          "housing_type": "공공분양"
+        },
+        {
+          "item": "세대수",
+          "value": 197,
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            17
+          ],
+          "unit": "세대",
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ],
+  "notes": "본문의 신혼희망타운 591세대는 세부 유형인 공공분양 394세대와 행복주택 197세대의 합계로 기록."
+}

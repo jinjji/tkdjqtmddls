@@ -1,0 +1,33 @@
+{
+  "content_id": "00000000000000001609217116121000",
+  "notice_no": "국토교통부고시 제2020-1102호",
+  "published_date": "2020-12-30",
+  "body_path": "data/pdf_text/00000000000000001609217116121000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "인천검단",
+      "block": "AA21BL",
+      "block_status": "확인",
+      "lines": [
+        9,
+        10,
+        14,
+        20
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": null,
+          "phase": "고시 기재값",
+          "status": "미기재",
+          "lines": [
+            24
+          ],
+          "unit": "세대"
+        }
+      ]
+    }
+  ],
+  "notes": "사업개요 범위에 동수는 있으나 세대수는 기재되지 않음."
+}

@@ -1,0 +1,55 @@
+{
+  "content_id": "00000000000000001546560841699000",
+  "notice_no": "국토교통부고시 제2018-982호",
+  "published_date": "2019-01-07",
+  "body_path": "data/pdf_text/00000000000000001546560841699000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "화성비봉",
+      "block": "A-4BL",
+      "block_status": "확인",
+      "lines": [
+        32,
+        33,
+        37,
+        45,
+        49
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 727,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 541,
+          "unit": "세대",
+          "housing_type": "국민임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 186,
+          "unit": "세대",
+          "housing_type": "영구임대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            49
+          ]
+        }
+      ]
+    }
+  ]
+}

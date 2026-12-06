@@ -1,0 +1,49 @@
+{
+  "content_id": "00000000000000001609466312722000",
+  "notice_no": "국토교통부고시 제2020-1164호",
+  "published_date": "2021-01-04",
+  "body_path": "data/pdf_text/00000000000000001609466312722000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "성남복정1",
+      "block": "C2BL",
+      "block_status": "확인",
+      "lines": [
+        3,
+        4,
+        8,
+        15,
+        17,
+        24,
+        25,
+        26
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 250,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 250,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            24
+          ],
+          "housing_type": "국민임대"
+        }
+      ]
+    }
+  ]
+}

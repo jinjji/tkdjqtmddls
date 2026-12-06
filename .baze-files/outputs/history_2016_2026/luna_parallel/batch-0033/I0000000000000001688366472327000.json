@@ -1,0 +1,46 @@
+{
+  "content_id": "I0000000000000001688366472327000",
+  "notice_no": "국토교통부고시 제2023-389호",
+  "published_date": "2023-07-06",
+  "body_path": "data/pdf_text/I0000000000000001688366472327000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "수원당수",
+      "block": "A-2BL",
+      "block_status": "확인",
+      "lines": [
+        6,
+        7,
+        21,
+        29,
+        30
+      ],
+      "facts": [
+        {
+          "item": "세대수",
+          "value": 1150,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 1150,
+          "unit": "세대",
+          "phase": "고시 기재값",
+          "status": "확인",
+          "lines": [
+            29
+          ],
+          "housing_type": "행복주택"
+        }
+      ]
+    }
+  ]
+}

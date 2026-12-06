@@ -1,0 +1,144 @@
+{
+  "content_id": "00000000000000001606356433784000",
+  "notice_no": "국토교통부고시 제2020-849호",
+  "published_date": "2020-11-27",
+  "body_path": "data/pdf_text/00000000000000001606356433784000.txt",
+  "status": "1차 완료",
+  "targets": [
+    {
+      "district": "영암학산",
+      "block": null,
+      "block_status": "미기재",
+      "lines": [
+        4,
+        8,
+        15,
+        16,
+        17,
+        19,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        35
+      ],
+      "facts": [
+        {
+          "item": "유형별 세대수",
+          "value": 20,
+          "unit": "세대",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            25,
+            26
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 80,
+          "unit": "세대",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            26,
+            27
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 20,
+          "unit": "세대",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 20,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            25,
+            26
+          ],
+          "housing_type": "영구임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 82,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            26,
+            27
+          ],
+          "housing_type": "국민임대"
+        },
+        {
+          "item": "유형별 세대수",
+          "value": 18,
+          "unit": "세대",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            27,
+            28
+          ],
+          "housing_type": "행복주택"
+        },
+        {
+          "item": "사업면적",
+          "value": 12819.0,
+          "unit": "㎡",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "item": "사업면적",
+          "value": 12740.0,
+          "unit": "㎡",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2019.07.～2022.08.",
+          "unit": "",
+          "phase": "당초",
+          "status": "확인",
+          "lines": [
+            35
+          ]
+        },
+        {
+          "item": "사업기간",
+          "value": "2019.07.～2022.11.",
+          "unit": "",
+          "phase": "변경",
+          "status": "확인",
+          "lines": [
+            35
+          ]
+        }
+      ]
+    }
+  ]
+}
