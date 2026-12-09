@@ -5,36 +5,36 @@
  "records": [
   {
    "content_id": "00000000000000001514274040247000",
+   "notice_no": "국토교통부고시 제2017-894호",
+   "date": "2017-12-28",
+   "event_type": "변경승인",
+   "district_label": "의왕고천",
+   "block": "A-1BL",
+   "project_name": "의왕고천 공공주택지구 내 A-1BL 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274040247000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-894%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%3C%EC%9D%98%EC%99%95%EA%B3%A0%EC%B2%9C+A-1BL%3E%29",
    "target_index": 0,
    "district": "의왕고천",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2017-12-28 변경승인(의왕고천 A-1BL)이며 기준 기간 안에 같은 블록의 최초승인 행이 없습니다. 본문은 선행 고시번호를 인용하지 않습니다. 기정 값(행복주택 2,200세대, 사업·대지면적 52,038.00㎡, 연면적 144,425.57㎡, 사업기간 2016.12~2020.08)은 2016-12-28 고시 제2016-976호(범위 밖 최초승인)의 적용값과 일치하지만 인용이 없어 범위 밖 선행으로 특정하지 않습니다.",
-   "basis": "본문 인용 없음, 기간 내 선행 없음. 값 일치만으로 범위 밖 선행을 추정하지 않아 보류합니다.",
-   "followup": "2016-12-28 고시 제2016-976호(제18916호, 2016.12.28)와 본 고시 기정 값을 전자관보 원문에서 재확인하고, 본 고시가 이를 인용하는지 확인합니다. 인용이 확인되면 '범위 밖 선행 고시'로 재판정하고, 인용이 없으면 보류를 유지합니다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2016-976호",
-     "date": "2016-12-28",
-     "relation": "범위 밖 최초승인, 기정 값·사업기간 일치, 본문 인용 없음"
-    }
-   ],
+   "project_id": "의왕고천|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-976",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-976호(2016.12.28)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001514274040247000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001514274040247000.txt",
      "lines": [
-      2,
-      29
+      3,
+      3
      ],
      "excerpts": [
-      "◉국토교통부고시제2017-894호",
-      "1. 사 업 명 : 의왕고천 공공주택지구 내 A-1BL 공공주택(행복주택)건설사업",
-      "     나. 사 업 면 적         52,038.00                좌동",
-      "     라. 연 면 적          144,425.57            144,952.84         증 527.27",
-      "5. 사업기간 : 2016. 12. ～ 2020. 08."
+      "공공주택(행복주택) 건설사업계획 변경승인 (의왕고천 A-1BL)"
      ]
     },
     {
@@ -42,25 +42,15 @@
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001515142947786000.txt",
      "lines": [
-      128,
-      149
+      129,
+      143
      ],
      "excerpts": [
-      "◉국토교통부고시제2016-976호",
-      "  마. 사 업 규 모 : 아파트 11개동(행복주택 2,200세대, 5~25층) 및 부대․복리시설",
-      "  라. 연 면 적 : 144,425.57㎡",
-      "5. 사업기간 : 2016. 12. ～ 2020. 08."
+      "공공주택(행복주택) 건설사업계획승인(의왕고천지구 A-1BL)",
+      "나. 사 업 면 적 : 52,038.00㎡"
      ]
     }
-   ],
-   "notice_no": "국토교통부고시 제2017-894호",
-   "date": "2017-12-28",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274040247000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-894%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%3C%EC%9D%98%EC%99%95%EA%B3%A0%EC%B2%9C+A-1BL%3E%29",
-   "event_type": "변경승인",
-   "district_label": "의왕고천",
-   "block": "A-1BL",
-   "project_name": "의왕고천 공공주택지구 내 A-1BL 공공주택(행복주택)건설사업",
-   "project_id": "의왕고천|A-1BL"
+   ]
   },
   {
    "content_id": "00000000000000001576716404053000",
@@ -100,37 +90,57 @@
   },
   {
    "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "의왕고천",
+   "block": "A1BL",
+   "project_name": "의왕고천 A1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "target_index": 0,
    "district": "의왕고천",
+   "project_id": "의왕고천|A1",
    "status": "연결",
-   "cycle": null,
-   "order": null,
-   "reason": "2020-05-29 변경승인 표의 의왕고천 A1BL 행입니다. 세대 2,200, 사업면적 52,038.00㎡와 사업시행기간 시작 '16.12, 종료 '20.08이 선행 2017-894 적용값과 일치합니다. 선행 2017-894가 연결 보류이므로 회차·차수는 확정하지 않습니다. 표의 두 번째 기간값 '20.10은 사업기간 종료와 구분되는 별도 기간으로 보고 비교하지 않았습니다.",
-   "basis": "인용 없음. 값과 사업기간 일치로 선행을 연결하되, 선행이 보류라 cycle/order는 null입니다.",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 2200.0,
+     "current_before": 2200.0,
+     "current_after": 2200.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52038.0,
+     "current_before": 52038.0,
+     "current_after": 52038.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52038.0,
+     "current_before": 52038.0,
+     "current_after": 52038.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 144952.84,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
    "predecessor": {
     "content_id": "00000000000000001514274040247000",
     "notice_no": "국토교통부고시 제2017-894호",
     "date": "2017-12-28",
-    "district": "의왕고천",
-    "target_index": 0
+    "target_index": 0,
+    "district": "의왕고천"
    },
-   "comparisons": [
-    {
-     "item": "세대수",
-     "선행_적용값": 2200,
-     "본문_기정": 2200
-    },
-    {
-     "item": "사업면적(㎡)",
-     "선행_적용값": 52038.0,
-     "본문_기정": 52038.0
-    },
-    {
-     "item": "사업기간",
-     "선행_적용값": "2016.12~2020.08",
-     "본문": "'16.12~'20.08"
-    }
-   ],
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001590553197199000",
@@ -141,10 +151,9 @@
       34
      ],
      "excerpts": [
-      "  의왕고천 A1BL",
-      " 공공주택(행복주택)                              52,038.00   52,038.00",
-      "                   공공주택지구 내 A-1BL                                2,200세대) 및 부대복리시설 '20.08. '20.10.",
-      "                   공공주택지구 내 A-1BL                                2,200세대) 및 부대복리시설 '20.08. '20.10."
+      "의왕고천 A1BL",
+      "공공주택지구 내 A-1BL                                2,200세대) 및 부대복리시설 '20.08. '20.10.",
+      "공공주택(행복주택)                              52,038.00   52,038.00"
      ]
     },
     {
@@ -152,23 +161,16 @@
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001514274040247000.txt",
      "lines": [
-      20,
-      29
+      3,
+      24
      ],
      "excerpts": [
-      "     나. 사 업 면 적         52,038.00                좌동",
-      "5. 사업기간 : 2016. 12. ～ 2020. 08."
+      "공공주택(행복주택) 건설사업계획 변경승인 (의왕고천 A-1BL)",
+      "마. 사 업 규 모 (행복주택 2,200세대, 5~25층)   (행복주택 2,200세대, 6~25층)   증 1개층",
+      "나. 사 업 면 적         52,038.00                좌동"
      ]
     }
-   ],
-   "notice_no": "국토교통부고시 제2020-410호",
-   "date": "2020-05-29",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
-   "event_type": "변경승인",
-   "district_label": "의왕고천",
-   "block": "A1BL",
-   "project_name": "의왕고천 A1BL 공공주택(행복주택) 건설사업",
-   "project_id": "의왕고천|A-1BL"
+   ]
   },
   {
    "content_id": "I0000000000000001620607897533000",

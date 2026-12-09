@@ -5,42 +5,52 @@
  "records": [
   {
    "content_id": "00000000000000001490312376839000",
+   "notice_no": "국토교통부고시 제2017-178호",
+   "date": "2017-03-27",
+   "event_type": "변경승인",
+   "district_label": "화성향남2",
+   "block": "A20BL",
+   "project_name": "화성향남2 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001490312280002000&tocId=00000000000000001490312376839000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-178%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%96%A5%EB%82%A82+A20BL%3E%29",
    "target_index": 0,
    "district": "화성향남2",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "변경승인이지만 기준 기간(2017-01-01 이후) 안에 A20BL의 최초승인 행이 없고, 본문이 선행 고시번호를 인용하지 않습니다. 당초 값(99세대, 사업면적 2,727㎡, 연면적 5,527.42㎡, 사업기간 2016.06~2019.05)의 출처를 특정할 수 없어 보류합니다.",
-   "basis": "파일 앞부분(1~18행)은 창원자은3 A-1BL 고시이므로 근거에서 뺐습니다. 본문에 범위 밖 인용도 없으므로 '범위 밖 선행 고시'로 판정하지 않았습니다.",
+   "project_id": "화성향남2|A20",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-423",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-423호(2016.07.01)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001490312376839000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001490312376839000.txt",
      "lines": [
-      19,
-      43
+      20,
+      20
      ],
      "excerpts": [
-      "◉국토교통부고시제2017-178호",
-      "                 공공주택(행복주택) 건설사업계획 변경승인(화성향남2 A20BL)",
-      "  나. 사 업 면 적(㎡)               2,727.00              좌 동         -",
-      "  라. 연 면 적(㎡)                 5,527.42             5,510.08   감 17.34",
-      "                     아파트    1개동(행복주택   99세대, 아파트 1개동(행복주택 99",
-      "5. 사업기간 : 2016. 06 ～ 2019. 05"
+      "공공주택(행복주택) 건설사업계획 변경승인(화성향남2 A20BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001467249456345000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001467249456345000.txt",
+     "lines": [
+      18,
+      30
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인(화성향남2지구 A20BL)",
+      "나. 사 업 면 적 : 2,727.00㎡"
      ]
     }
-   ],
-   "followup": "2016년 이전 화성향남2 A20BL 최초승인 고시(당초 99세대, 2,727㎡, 2016.06~2019.05)를 전자관보에서 찾아 값과 인용 여부를 확인합니다. 인용이 확인되면 범위 밖 선행 고시로 재판정합니다. 확인 전까지 보류합니다.",
-   "candidates": [],
-   "notice_no": "국토교통부고시 제2017-178호",
-   "date": "2017-03-27",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001490312280002000&tocId=00000000000000001490312376839000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-178%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%96%A5%EB%82%A82+A20BL%3E%29",
-   "event_type": "변경승인",
-   "district_label": "화성향남2",
-   "block": "A20BL",
-   "project_name": "화성향남2 공공주택(행복주택) 건설사업",
-   "project_id": "화성향남2|A20BL"
+   ]
   },
   {
    "content_id": "00000000000000001515399579707000",

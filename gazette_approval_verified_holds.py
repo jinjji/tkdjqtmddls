@@ -13,7 +13,10 @@ from gazette_approval_batches import GROUPED, WORKFLOW, verify
 from gazette_approval_startmonth_recheck import find_pred, load_groups
 
 LAYERS = ("approval-link", "approval-link-pilot", "approval-link-agent", "approval-link-auto")
-OUTSIDE = {("남양주장현5", "2017-75호"): ("2015-721", "2015-721호 최초승인과 세대수·면적 일치, 층수(11~22층 vs 10~21층)만 상이")}
+OUTSIDE = {
+    ("강릉유천", "2017-604호"): ("2015-695", "2015-695호(2015-09-24, A-1BL 변경승인)와 세대수 1,054·사업면적 34,874.8㎡ 일치"),
+    ("강릉유천", "2017-744호"): ("2015-694", "2015-694호(2015-09-24, B-2BL 변경승인)와 세대수 922·사업면적 57,111.3㎡ 일치"),
+    ("강릉유천", "2018-263호"): ("2015-713", "2015-713호(2015-10-02, A-2BL 변경승인)와 세대수 1,144·사업면적 58,272.2㎡ 일치"),("남양주장현5", "2017-75호"): ("2015-721", "2015-721호 최초승인과 세대수·면적 일치, 층수(11~22층 vs 10~21층)만 상이")}
 
 
 def latest_candidate(group, record):
@@ -68,6 +71,10 @@ def main():
                              basis="건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
                              reason=f"후보 고시 {cited}호가 기준 기간(2017-01-01) 이전이며 값이 일치한다. {flag}")
                     r.setdefault("project_id", f"{d}|{r['block'] or r['content_id'][-8:]}")
+                    if any(e.get("source_type") != "compiled_text" for e in r.get("evidence", [])):
+                        own = al.evidence_for(r["content_id"], list({d, *group.get("source_district_labels", [])}), [])
+                        if own:
+                            r["evidence"] = [own]
                     changed += 1
                     continue
                 hit = tol.decide(group, r)
@@ -102,8 +109,12 @@ def main():
             path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
             result = {"district": d, "notice_count": group["notice_count"], "target_count": group["target_count"],
                       "records": sorted(merged_records(d, groups).values(), key=lambda r: (r["date"], r["content_id"], r["target_index"]))}
-            db = sqlite3.connect(":memory:")
-            db.execute("CREATE TABLE official_pages (content_id, viewer_page, notice_no, date, official_url, text)")
+            dbp = WORKFLOW / "approval-link" / "official_review.sqlite"
+            if dbp.is_file():
+                db = sqlite3.connect(dbp)
+            else:
+                db = sqlite3.connect(":memory:")
+                db.execute("CREATE TABLE official_pages (content_id, viewer_page, notice_no, date, official_url, text)")
             try:
                 verify(group, result, db)
                 report["ok"] += changed

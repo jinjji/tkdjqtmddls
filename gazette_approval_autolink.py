@@ -324,7 +324,7 @@ def process_chain(group, ckey, rows, labels, resolved, unresolved, unscoped=(), 
                     predecessor=None, candidates=[],
                     reason=(f"전자관보 API로 찾은 기준 기간 이전 고시 {seed['ref']}호({seed['date']})의 본문 값이 "
                             "이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음"),
-                    evidence=[ev, cev])
+                    evidence=[ev, cev], review_flag=seed.get("flag"))
                 last = row
                 history.append(row)
                 continue

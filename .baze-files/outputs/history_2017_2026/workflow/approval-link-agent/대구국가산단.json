@@ -5,45 +5,53 @@
  "records": [
   {
    "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "대구국가산단",
+   "block": "A7-1BL",
+   "project_name": "대구국가산단 A7-1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "target_index": 0,
    "district": "대구국가산단",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "project_id": "대구국가산단|A71",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-989",
    "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-989호(2016.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "I0000000000000001624954479477000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
      "lines": [
-      1,
-      312
+      305,
+      305
      ],
      "excerpts": [
-      "◉국토교통부고시 제2021-931호",
-      " 설사업(행복주택)               외 1필지                                                          '22.02.   '22.03.",
-      "대구국가산단 A7-1BL",
-      "                 대구광역시 달성군 구지면 일원                              아파트 2개동(행복주택 500호)     '16.12.∼ '16.12.∼",
-      " 공공주택 건설사업                               11,926.00 11,926.00",
-      "                (대구국가산단 내(2단계) A7-1BL)                              및 부대복리시설           '21.12.   '24.12.",
-      " 설사업(행복주택)               외 1필지                                                          '22.02.   '22.03.",
-      "부산과학1 공공주택 건                                                   아파트 2개동(행복주택 540호)     ‘15.05.∼ ‘15.05.∼",
-      "                 부산광역시 강서구 지사동 1216      6,561.60   6,561.60"
+      "대구국가산단 A7-1BL"
+     ]
+    },
+    {
+     "content_id": "00000000000000001482843893323000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482843893323000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(대구국가산단 A7-1BL)",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 500세대, 19～20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 11,926.00㎡"
      ]
     }
-   ],
-   "candidates": [],
-   "reason": "A7-1BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "A7-1BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
-   "notice_no": "국토교통부고시 제2021-931호",
-   "date": "2021-07-02",
-   "event_type": "변경승인",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
-   "district_label": "대구국가산단",
-   "block": "A7-1BL",
-   "project_name": "대구국가산단 A7-1BL 공공주택 건설사업(행복주택)",
-   "project_id": "대구국가산단|A7-1BL"
+   ]
   },
   {
    "content_id": "I0000000000000001733987349803000",
@@ -117,7 +125,7 @@
    "district_label": "대구국가산단",
    "block": "A7-1BL",
    "project_name": "대구국가산단 A7-1BL 공공주택 건설사업(행복주택)",
-   "project_id": "대구국가산단|A7-1BL"
+   "project_id": "대구국가산단|A71"
   },
   {
    "content_id": "I0000000000000001776931436634000",
@@ -193,7 +201,7 @@
    "district_label": "대구국가산단",
    "block": "A7-1BL",
    "project_name": "대구국가산단 A7-1BL 공공주택 건설사업(행복주택)",
-   "project_id": "대구국가산단|A7-1BL"
+   "project_id": "대구국가산단|A71"
   }
  ]
 }

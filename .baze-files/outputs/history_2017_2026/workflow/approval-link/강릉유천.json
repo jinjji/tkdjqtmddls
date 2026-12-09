@@ -1,518 +1,511 @@
 {
-  "district": "강릉유천",
-  "notice_count": 7,
-  "target_count": 8,
-  "records": [
+ "district": "강릉유천",
+ "notice_count": 7,
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001504774044048000",
+   "notice_no": "국토교통부고시 제2017-604호",
+   "date": "2017-09-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001504774008016000&tocId=00000000000000001504774044048000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-604%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "district": "강릉유천",
+   "target_index": 0,
+   "district_label": "강릉유천",
+   "block": "A-1BL",
+   "confirmed_block": "A-1BL",
+   "project_name": "강릉유천 공공주택지구 내 A-1BL 공공주택건설사업",
+   "event_type": "변경승인",
+   "predecessor": null,
+   "cited_notice_no": "2015-695",
+   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
+   "comparisons": {},
+   "candidates": [],
+   "status": "범위 밖 선행 고시",
+   "project_id": "강릉유천|A-1BL",
+   "cycle": 1,
+   "order": 1,
+   "reason": "후보 고시 2015-695호가 기준 기간(2017-01-01) 이전이며 값이 일치한다. 2015-695호(2015-09-24, A-1BL 변경승인)와 세대수 1,054·사업면적 34,874.8㎡ 일치",
+   "followup": null,
+   "evidence": [
     {
-      "content_id": "00000000000000001504774044048000",
-      "notice_no": "국토교통부고시 제2017-604호",
-      "date": "2017-09-11",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001504774008016000&tocId=00000000000000001504774044048000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-604%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
-      "district": "강릉유천",
-      "target_index": 0,
-      "district_label": "강릉유천",
-      "block": "A-1BL",
-      "confirmed_block": "A-1BL",
-      "project_name": "강릉유천 공공주택지구 내 A-1BL 공공주택건설사업",
-      "event_type": "변경승인",
-      "predecessor": null,
-      "cited_notice_no": null,
-      "basis": null,
-      "comparisons": {},
-      "candidates": [],
-      "status": "연결 보류",
-      "project_id": "강릉유천|A-1BL",
-      "cycle": null,
-      "order": null,
-      "reason": "A-1BL 1,054세대의 사업기간 변경 고시입니다. 이 지구의 선행 사업 승인 원문과 직전 적용 기간을 특정하지 못했습니다.",
-      "followup": "기준 기간 이전 A-1BL 최초·변경승인 고시와 사업기간 2018.12 이전 상태를 전자관보에서 확인",
-      "evidence": [
-        {
-          "content_id": "00000000000000001504774044048000",
-          "viewer_pages": [
-            1
-          ],
-          "location": "관보 제19091호 26쪽, 제2017-604호 사업개요 A-1BL 행",
-          "excerpts": {
-            "1": [
-              "2017-604 호",
-              "A -1 BL",
-              "34,874.80",
-              "34,615.60",
-              "264 세 대",
-              "790 세 대"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "content_id": "00000000000000001513822556971000",
-      "notice_no": "국토교통부고시 제2017-744호",
-      "date": "2017-11-17",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
-      "district": "강릉유천",
-      "target_index": 0,
-      "district_label": "강릉유천",
-      "block": "B-1BL",
-      "confirmed_block": "B-1BL",
-      "project_name": "강릉유천 공공택지지구 내 B-1BL 공공주택건설사업",
-      "event_type": "변경승인",
-      "predecessor": null,
-      "cited_notice_no": null,
-      "basis": null,
-      "comparisons": {
-        "세대수": {
-          "unit": "세대",
-          "predecessor_applied": 363,
-          "current_before": 363,
-          "current_after": 363
-        },
-        "사업면적": {
-          "unit": "㎡",
-          "predecessor_applied": 22860.4,
-          "current_before": 22860.4,
-          "current_after": 22860.4
-        },
-        "대지면적": {
-          "unit": "㎡",
-          "predecessor_applied": 22648.3,
-          "current_before": 22648.3,
-          "current_after": 22648.3
-        }
-      },
-      "candidates": [
-        {
-          "content_id": "00000000000000001455174719382000",
-          "notice_no": "국토교통부고시 제2016-45호",
-          "date": "2016-02-15",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001455174614279000&tocId=00000000000000001455174719382000&isTocOrder=N",
-          "relation": "기준 기간 밖 동일 사업 변경승인"
-        }
-      ],
-      "status": "범위 밖 선행 고시",
-      "project_id": "강릉유천|B-1BL",
-      "cycle": null,
-      "order": null,
-      "reason": "2017-744호 B-1BL 행의 363세대, 사업면적 22,860.40㎡, 대지면적 22,648.30㎡가 2016-02-15 게재 제2016-45호의 B-1BL 변경 적용값과 일치합니다. 직접 선행 고시는 기준 기간 밖입니다.",
-      "evidence": [
-        {
-          "content_id": "00000000000000001513822556971000",
-          "viewer_pages": [
-            2
-          ],
-          "location": "관보 제19134호 27쪽, 제2017-744호 B-1BL 행",
-          "excerpts": {
-            "2": [
-              "강릉유천 공공 택 지지구",
-              "B- 1 BL",
-              "22,860.40",
-              "22,648.30",
-              "363 세대"
-            ]
-          }
-        },
-        {
-          "content_id": "00000000000000001455174719382000",
-          "viewer_pages": [
-            1
-          ],
-          "location": "관보 제18698호 25쪽, 제2016-45호 B-1BL 변경승인",
-          "excerpts": {
-            "1": [
-              "2016-45 호",
-              "B -1 BL",
-              "22,860.40",
-              "22,648.30",
-              "363 세 대"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "content_id": "00000000000000001513822556971000",
-      "notice_no": "국토교통부고시 제2017-744호",
-      "date": "2017-11-17",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
-      "district": "강릉유천",
-      "target_index": 1,
-      "district_label": "강릉유천",
-      "block": "B-2BL",
-      "confirmed_block": "B-2BL",
-      "project_name": "강릉유천 공공택지지구 내 B-2BL 공공주택건설사업",
-      "event_type": "변경승인",
-      "predecessor": null,
-      "cited_notice_no": null,
-      "basis": null,
-      "comparisons": {},
-      "candidates": [],
-      "status": "연결 보류",
-      "project_id": "강릉유천|B-2BL",
-      "cycle": null,
-      "order": null,
-      "reason": "B-2BL 922세대의 사업기간 변경 고시입니다. B-1BL과 사업면적·세대수를 혼합하지 않고 별도 사업으로 유지했습니다. 사업별 선행 승인 원문이 아직 확인되지 않았습니다.",
-      "followup": "기준 기간 이전 B-2BL 최초·변경승인 고시와 직전 사업기간을 확인",
-      "evidence": [
-        {
-          "content_id": "00000000000000001513822556971000",
-          "viewer_pages": [
-            2
-          ],
-          "location": "관보 제19134호 27쪽, 제2017-744호 B-2BL 행",
-          "excerpts": {
-            "2": [
-              "B- 2 BL",
-              "57,111.30",
-              "56,918.65",
-              "722 세대",
-              "200 세대"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "content_id": "00000000000000001537347811038000",
-      "notice_no": "국토교통부고시 제2018-263호",
-      "date": "2018-05-11",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
-      "district": "강릉유천",
-      "target_index": 0,
-      "district_label": "강릉유천",
-      "block": "A-2BL",
-      "confirmed_block": "A-2BL",
-      "project_name": "강릉유천 공공주택지구 내 A-2BL 공공주택건설사업",
-      "event_type": "변경승인",
-      "predecessor": null,
-      "cited_notice_no": null,
-      "basis": null,
-      "comparisons": {},
-      "candidates": [],
-      "status": "연결 보류",
-      "project_id": "강릉유천|A-2BL",
-      "cycle": null,
-      "order": null,
-      "reason": "A-2BL 1,144세대 사업기간 변경 고시입니다. 지구 안 다른 블록을 선행 대상으로 사용하지 않았으며 범위 이전의 사업별 승인 고시를 특정하지 못했습니다.",
-      "followup": "기준 기간 이전 A-2BL 최초·변경승인 고시와 직전 사업기간을 확인",
-      "evidence": [
-        {
-          "content_id": "00000000000000001537347811038000",
-          "viewer_pages": [
-            2
-          ],
-          "location": "관보 제19254호 32쪽, 제2018-263호 A-2BL 행",
-          "excerpts": {
-            "2": [
-              "강릉유천",
-              "A-2BL",
-              "58,272.20",
-              "58,047.20",
-              "1,144세대"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "content_id": "00000000000000001577753805603000",
-      "notice_no": "국토교통부고시 제2019-872호",
-      "date": "2020-01-02",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805603000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%3E%29",
-      "district": "강릉유천",
-      "target_index": 0,
-      "district_label": "강릉유천",
-      "block": "C-6BL",
-      "confirmed_block": "C-6BL",
-      "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
-      "event_type": "최초승인",
-      "predecessor": null,
-      "cited_notice_no": null,
-      "basis": null,
-      "comparisons": {},
-      "candidates": [],
-      "status": "이력 시작",
-      "project_id": "강릉유천|C-6BL|행복주택",
-      "cycle": 1,
-      "order": 0,
-      "reason": "2020-01-02 게재 제2019-872호에서 C-6BL 행복주택 225세대 최초승인을 확인했습니다.",
-      "evidence": [
-        {
-          "content_id": "00000000000000001577753805603000",
-          "viewer_pages": [
-            1
-          ],
-          "location": "관보 제19660호 40쪽, 제2019-872호 C-6BL 사업개요",
-          "excerpts": {
-            "1": [
-              "2019-872호",
-              "C-6BL",
-              "3,714.00㎡",
-              "12,641.21㎡",
-              "225세대"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "content_id": "00000000000000001597912437628000",
-      "notice_no": "국토교통부고시 제2020-581호",
-      "date": "2020-08-24",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
-      "district": "강릉유천",
-      "target_index": 0,
-      "district_label": "강릉유천",
-      "block": "C-6BL",
-      "confirmed_block": "C-6BL",
-      "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
-      "event_type": "변경승인",
-      "predecessor": {
-        "content_id": "00000000000000001577753805603000",
-        "notice_no": "국토교통부고시 제2019-872호",
-        "date": "2020-01-02",
-        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805603000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%3E%29",
-        "district": "강릉유천",
-        "target_index": 0
-      },
-      "cited_notice_no": null,
-      "basis": "양쪽 공식 원문 사업·적용값 대조",
-      "comparisons": {
-        "세대수": {
-          "unit": "세대",
-          "predecessor_applied": 225,
-          "current_before": 225,
-          "current_after": 225
-        },
-        "사업면적": {
-          "unit": "㎡",
-          "predecessor_applied": 3714,
-          "current_before": 3714,
-          "current_after": 3714
-        },
-        "대지면적": {
-          "unit": "㎡",
-          "predecessor_applied": 3714,
-          "current_before": 3714,
-          "current_after": 3714
-        }
-      },
-      "candidates": [],
-      "status": "연결",
-      "project_id": "강릉유천|C-6BL|행복주택",
-      "cycle": 1,
-      "order": 1,
-      "reason": "강릉유천 C-6BL 행복주택 225세대, 사업면적·대지면적 3,714.00㎡가 최초승인과 일치합니다. 사업비 및 주택도시기금이 변경된 고시입니다.",
-      "evidence": [
-        {
-          "content_id": "00000000000000001577753805603000",
-          "viewer_pages": [
-            1
-          ],
-          "location": "관보 제19660호 40쪽, 제2019-872호 C-6BL 사업개요",
-          "excerpts": {
-            "1": [
-              "2019-872호",
-              "C-6BL",
-              "3,714.00㎡",
-              "12,641.21㎡",
-              "225세대"
-            ]
-          }
-        },
-        {
-          "content_id": "00000000000000001597912437628000",
-          "viewer_pages": [
-            2
-          ],
-          "location": "관보 제19821호 51쪽, 제2020-581호 C-6BL 행",
-          "excerpts": {
-            "2": [
-              "강릉유천 C-6BL",
-              "3,714.00",
-              "225세대",
-              "26,986,269"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "content_id": "00000000000000001608531664754000",
-      "notice_no": "국토교통부고시 제2020-1007호",
-      "date": "2020-12-23",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531664754000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1007%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29",
-      "district": "강릉유천",
-      "target_index": 0,
-      "district_label": "강릉유천",
-      "block": "C-6BL",
-      "confirmed_block": "C-6BL",
-      "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
-      "event_type": "최초승인",
-      "predecessor": {
-        "content_id": "00000000000000001597912437628000",
-        "notice_no": "국토교통부고시 제2020-581호",
-        "date": "2020-08-24",
-        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
-        "district": "강릉유천",
-        "target_index": 0
-      },
-      "cited_notice_no": null,
-      "basis": "양쪽 공식 원문 및 현행 기정값 대조",
-      "comparisons": {
-        "세대수": {
-          "unit": "호",
-          "predecessor_applied": 225,
-          "current_before": 225,
-          "current_after": 196
-        },
-        "사업면적": {
-          "unit": "㎡",
-          "predecessor_applied": 3714,
-          "current_before": 3714,
-          "current_after": 3714
-        },
-        "대지면적": {
-          "unit": "㎡",
-          "predecessor_applied": 3714,
-          "current_before": 3714,
-          "current_after": 3714
-        }
-      },
-      "candidates": [],
-      "status": "연결",
-      "project_id": "강릉유천|C-6BL|행복주택",
-      "cycle": 1,
-      "order": 2,
-      "confirmed_event_type": "변경승인",
-      "reason": "제2020-1007호의 제목에는 승인으로 기재됐지만 본문은 변경승인이라고 명시합니다. 현행 기정 225호·사업면적과 대지면적 3,714.00㎡가 직전 제2020-581호와 일치하고, 196호·연면적 14,502.88㎡로 변경됐습니다.",
-      "evidence": [
-        {
-          "content_id": "00000000000000001597912437628000",
-          "viewer_pages": [
-            2
-          ],
-          "location": "관보 제19821호 51쪽, 제2020-581호 C-6BL 행",
-          "excerpts": {
-            "2": [
-              "강릉유천 C-6BL",
-              "3,714.00",
-              "225세대",
-              "26,986,269"
-            ]
-          }
-        },
-        {
-          "content_id": "00000000000000001608531664754000",
-          "viewer_pages": [
-            1
-          ],
-          "location": "관보 제19904호 119쪽, 제2020-1007호 사업개요 기정·변경 표",
-          "excerpts": {
-            "1": [
-              "2020-1007호",
-              "변경승인하였기에",
-              "3,714.00㎡",
-              "12,641.21㎡",
-              "14,502.88㎡",
-              "225호",
-              "196호"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "content_id": "I0000000000000001701845221825000",
-      "notice_no": "국토교통부고시 제2023-751호",
-      "date": "2023-12-11",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001701937268374000&tocId=I0000000000000001701845221825000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-751%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29%29",
-      "district": "강릉유천",
-      "target_index": 0,
-      "district_label": "강릉유천",
-      "block": "C-6BL",
-      "confirmed_block": "C-6BL",
-      "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
-      "event_type": "변경승인",
-      "predecessor": {
-        "content_id": "00000000000000001608531664754000",
-        "notice_no": "국토교통부고시 제2020-1007호",
-        "date": "2020-12-23",
-        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531664754000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1007%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29",
-        "district": "강릉유천",
-        "target_index": 0
-      },
-      "cited_notice_no": null,
-      "basis": "양쪽 공식 원문 및 현행 기정값 대조",
-      "comparisons": {
-        "세대수": {
-          "unit": "호",
-          "predecessor_applied": 196,
-          "current_before": 196,
-          "current_after": 196
-        },
-        "사업면적": {
-          "unit": "㎡",
-          "predecessor_applied": 3714,
-          "current_before": 3714,
-          "current_after": 3714.3
-        },
-        "대지면적": {
-          "unit": "㎡",
-          "predecessor_applied": 3714,
-          "current_before": 3714,
-          "current_after": 3714.3
-        },
-        "연면적": {
-          "unit": "㎡",
-          "predecessor_applied": 14502.88,
-          "current_before": 14502.88,
-          "current_after": 14502.88
-        }
-      },
-      "candidates": [],
-      "status": "연결",
-      "project_id": "강릉유천|C-6BL|행복주택",
-      "cycle": 1,
-      "order": 3,
-      "reason": "현행 기정 C-6BL 196호, 사업면적·대지면적 3,714.00㎡, 연면적 14,502.88㎡가 제2020-1007호 적용값과 일치합니다. 면적 0.30㎡와 사업시행자 대표자를 변경했습니다.",
-      "evidence": [
-        {
-          "content_id": "00000000000000001608531664754000",
-          "viewer_pages": [
-            1
-          ],
-          "location": "관보 제19904호 119쪽, 제2020-1007호 사업개요 기정·변경 표",
-          "excerpts": {
-            "1": [
-              "2020-1007호",
-              "변경승인하였기에",
-              "3,714.00㎡",
-              "12,641.21㎡",
-              "14,502.88㎡",
-              "225호",
-              "196호"
-            ]
-          }
-        },
-        {
-          "content_id": "I0000000000000001701845221825000",
-          "viewer_pages": [
-            1
-          ],
-          "location": "제2023-751호 공식 개별뷰어 1쪽, 사업개요 기정·변경 표",
-          "excerpts": {
-            "1": [
-              "2023-751호",
-              "C-6BL",
-              "3,714.00㎡",
-              "3,714.30㎡",
-              "14,502.88㎡",
-              "196호"
-            ]
-          }
-        }
-      ]
+     "content_id": "00000000000000001504774044048000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001504774044048000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      "강릉유천 공공주택지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 5개동(영구임대"
+     ]
     }
-  ]
+   ],
+   "prior_hold_reason": "A-1BL 1,054세대의 사업기간 변경 고시입니다. 이 지구의 선행 사업 승인 원문과 직전 적용 기간을 특정하지 못했습니다.",
+   "review_flag": "2015-695호(2015-09-24, A-1BL 변경승인)와 세대수 1,054·사업면적 34,874.8㎡ 일치"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "district": "강릉유천",
+   "target_index": 0,
+   "district_label": "강릉유천",
+   "block": "B-1BL",
+   "confirmed_block": "B-1BL",
+   "project_name": "강릉유천 공공택지지구 내 B-1BL 공공주택건설사업",
+   "event_type": "변경승인",
+   "predecessor": null,
+   "cited_notice_no": null,
+   "basis": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 363,
+     "current_before": 363,
+     "current_after": 363
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22860.4,
+     "current_before": 22860.4,
+     "current_after": 22860.4
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22648.3,
+     "current_before": 22648.3,
+     "current_after": 22648.3
+    }
+   },
+   "candidates": [
+    {
+     "content_id": "00000000000000001455174719382000",
+     "notice_no": "국토교통부고시 제2016-45호",
+     "date": "2016-02-15",
+     "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001455174614279000&tocId=00000000000000001455174719382000&isTocOrder=N",
+     "relation": "기준 기간 밖 동일 사업 변경승인"
+    }
+   ],
+   "status": "범위 밖 선행 고시",
+   "project_id": "강릉유천|B-1BL",
+   "cycle": null,
+   "order": null,
+   "reason": "2017-744호 B-1BL 행의 363세대, 사업면적 22,860.40㎡, 대지면적 22,648.30㎡가 2016-02-15 게재 제2016-45호의 B-1BL 변경 적용값과 일치합니다. 직접 선행 고시는 기준 기간 밖입니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "viewer_pages": [
+      2
+     ],
+     "location": "관보 제19134호 27쪽, 제2017-744호 B-1BL 행",
+     "excerpts": {
+      "2": [
+       "강릉유천 공공 택 지지구",
+       "B- 1 BL",
+       "22,860.40",
+       "22,648.30",
+       "363 세대"
+      ]
+     }
+    },
+    {
+     "content_id": "00000000000000001455174719382000",
+     "viewer_pages": [
+      1
+     ],
+     "location": "관보 제18698호 25쪽, 제2016-45호 B-1BL 변경승인",
+     "excerpts": {
+      "1": [
+       "2016-45 호",
+       "B -1 BL",
+       "22,860.40",
+       "22,648.30",
+       "363 세 대"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "district": "강릉유천",
+   "target_index": 1,
+   "district_label": "강릉유천",
+   "block": "B-2BL",
+   "confirmed_block": "B-2BL",
+   "project_name": "강릉유천 공공택지지구 내 B-2BL 공공주택건설사업",
+   "event_type": "변경승인",
+   "predecessor": null,
+   "cited_notice_no": "2015-694",
+   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
+   "comparisons": {},
+   "candidates": [],
+   "status": "범위 밖 선행 고시",
+   "project_id": "강릉유천|B-2BL",
+   "cycle": 1,
+   "order": 1,
+   "reason": "후보 고시 2015-694호가 기준 기간(2017-01-01) 이전이며 값이 일치한다. 2015-694호(2015-09-24, B-2BL 변경승인)와 세대수 922·사업면적 57,111.3㎡ 일치",
+   "followup": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "lines": [
+      77,
+      77
+     ],
+     "excerpts": [
+      "강릉유천 공공택지지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 5개동"
+     ]
+    }
+   ],
+   "prior_hold_reason": "B-2BL 922세대의 사업기간 변경 고시입니다. B-1BL과 사업면적·세대수를 혼합하지 않고 별도 사업으로 유지했습니다. 사업별 선행 승인 원문이 아직 확인되지 않았습니다.",
+   "review_flag": "2015-694호(2015-09-24, B-2BL 변경승인)와 세대수 922·사업면적 57,111.3㎡ 일치"
+  },
+  {
+   "content_id": "00000000000000001537347811038000",
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
+   "district": "강릉유천",
+   "target_index": 0,
+   "district_label": "강릉유천",
+   "block": "A-2BL",
+   "confirmed_block": "A-2BL",
+   "project_name": "강릉유천 공공주택지구 내 A-2BL 공공주택건설사업",
+   "event_type": "변경승인",
+   "predecessor": null,
+   "cited_notice_no": "2015-713",
+   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
+   "comparisons": {},
+   "candidates": [],
+   "status": "범위 밖 선행 고시",
+   "project_id": "강릉유천|A-2BL",
+   "cycle": 1,
+   "order": 1,
+   "reason": "후보 고시 2015-713호가 기준 기간(2017-01-01) 이전이며 값이 일치한다. 2015-713호(2015-10-02, A-2BL 변경승인)와 세대수 1,144·사업면적 58,272.2㎡ 일치",
+   "followup": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001537347811038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
+     "lines": [
+      152,
+      152
+     ],
+     "excerpts": [
+      "강릉유천                                                                      아파트"
+     ]
+    }
+   ],
+   "prior_hold_reason": "A-2BL 1,144세대 사업기간 변경 고시입니다. 지구 안 다른 블록을 선행 대상으로 사용하지 않았으며 범위 이전의 사업별 승인 고시를 특정하지 못했습니다.",
+   "review_flag": "2015-713호(2015-10-02, A-2BL 변경승인)와 세대수 1,144·사업면적 58,272.2㎡ 일치"
+  },
+  {
+   "content_id": "00000000000000001577753805603000",
+   "notice_no": "국토교통부고시 제2019-872호",
+   "date": "2020-01-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805603000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%3E%29",
+   "district": "강릉유천",
+   "target_index": 0,
+   "district_label": "강릉유천",
+   "block": "C-6BL",
+   "confirmed_block": "C-6BL",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
+   "event_type": "최초승인",
+   "predecessor": null,
+   "cited_notice_no": null,
+   "basis": null,
+   "comparisons": {},
+   "candidates": [],
+   "status": "이력 시작",
+   "project_id": "강릉유천|C-6BL|행복주택",
+   "cycle": 1,
+   "order": 0,
+   "reason": "2020-01-02 게재 제2019-872호에서 C-6BL 행복주택 225세대 최초승인을 확인했습니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805603000",
+     "viewer_pages": [
+      1
+     ],
+     "location": "관보 제19660호 40쪽, 제2019-872호 C-6BL 사업개요",
+     "excerpts": {
+      "1": [
+       "2019-872호",
+       "C-6BL",
+       "3,714.00㎡",
+       "12,641.21㎡",
+       "225세대"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "notice_no": "국토교통부고시 제2020-581호",
+   "date": "2020-08-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "district": "강릉유천",
+   "target_index": 0,
+   "district_label": "강릉유천",
+   "block": "C-6BL",
+   "confirmed_block": "C-6BL",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
+   "event_type": "변경승인",
+   "predecessor": {
+    "content_id": "00000000000000001577753805603000",
+    "notice_no": "국토교통부고시 제2019-872호",
+    "date": "2020-01-02",
+    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805603000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%3E%29",
+    "district": "강릉유천",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "양쪽 공식 원문 사업·적용값 대조",
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 225,
+     "current_before": 225,
+     "current_after": 225
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714,
+     "current_before": 3714,
+     "current_after": 3714
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714,
+     "current_before": 3714,
+     "current_after": 3714
+    }
+   },
+   "candidates": [],
+   "status": "연결",
+   "project_id": "강릉유천|C-6BL|행복주택",
+   "cycle": 1,
+   "order": 1,
+   "reason": "강릉유천 C-6BL 행복주택 225세대, 사업면적·대지면적 3,714.00㎡가 최초승인과 일치합니다. 사업비 및 주택도시기금이 변경된 고시입니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805603000",
+     "viewer_pages": [
+      1
+     ],
+     "location": "관보 제19660호 40쪽, 제2019-872호 C-6BL 사업개요",
+     "excerpts": {
+      "1": [
+       "2019-872호",
+       "C-6BL",
+       "3,714.00㎡",
+       "12,641.21㎡",
+       "225세대"
+      ]
+     }
+    },
+    {
+     "content_id": "00000000000000001597912437628000",
+     "viewer_pages": [
+      2
+     ],
+     "location": "관보 제19821호 51쪽, 제2020-581호 C-6BL 행",
+     "excerpts": {
+      "2": [
+       "강릉유천 C-6BL",
+       "3,714.00",
+       "225세대",
+       "26,986,269"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608531664754000",
+   "notice_no": "국토교통부고시 제2020-1007호",
+   "date": "2020-12-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531664754000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1007%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29",
+   "district": "강릉유천",
+   "target_index": 0,
+   "district_label": "강릉유천",
+   "block": "C-6BL",
+   "confirmed_block": "C-6BL",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
+   "event_type": "최초승인",
+   "predecessor": {
+    "content_id": "00000000000000001597912437628000",
+    "notice_no": "국토교통부고시 제2020-581호",
+    "date": "2020-08-24",
+    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+    "district": "강릉유천",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "양쪽 공식 원문 및 현행 기정값 대조",
+   "comparisons": {
+    "세대수": {
+     "unit": "호",
+     "predecessor_applied": 225,
+     "current_before": 225,
+     "current_after": 196
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714,
+     "current_before": 3714,
+     "current_after": 3714
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714,
+     "current_before": 3714,
+     "current_after": 3714
+    }
+   },
+   "candidates": [],
+   "status": "연결",
+   "project_id": "강릉유천|C-6BL|행복주택",
+   "cycle": 1,
+   "order": 2,
+   "confirmed_event_type": "변경승인",
+   "reason": "제2020-1007호의 제목에는 승인으로 기재됐지만 본문은 변경승인이라고 명시합니다. 현행 기정 225호·사업면적과 대지면적 3,714.00㎡가 직전 제2020-581호와 일치하고, 196호·연면적 14,502.88㎡로 변경됐습니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001597912437628000",
+     "viewer_pages": [
+      2
+     ],
+     "location": "관보 제19821호 51쪽, 제2020-581호 C-6BL 행",
+     "excerpts": {
+      "2": [
+       "강릉유천 C-6BL",
+       "3,714.00",
+       "225세대",
+       "26,986,269"
+      ]
+     }
+    },
+    {
+     "content_id": "00000000000000001608531664754000",
+     "viewer_pages": [
+      1
+     ],
+     "location": "관보 제19904호 119쪽, 제2020-1007호 사업개요 기정·변경 표",
+     "excerpts": {
+      "1": [
+       "2020-1007호",
+       "변경승인하였기에",
+       "3,714.00㎡",
+       "12,641.21㎡",
+       "14,502.88㎡",
+       "225호",
+       "196호"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001701845221825000",
+   "notice_no": "국토교통부고시 제2023-751호",
+   "date": "2023-12-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001701937268374000&tocId=I0000000000000001701845221825000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-751%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29%29",
+   "district": "강릉유천",
+   "target_index": 0,
+   "district_label": "강릉유천",
+   "block": "C-6BL",
+   "confirmed_block": "C-6BL",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
+   "event_type": "변경승인",
+   "predecessor": {
+    "content_id": "00000000000000001608531664754000",
+    "notice_no": "국토교통부고시 제2020-1007호",
+    "date": "2020-12-23",
+    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531664754000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1007%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29",
+    "district": "강릉유천",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "양쪽 공식 원문 및 현행 기정값 대조",
+   "comparisons": {
+    "세대수": {
+     "unit": "호",
+     "predecessor_applied": 196,
+     "current_before": 196,
+     "current_after": 196
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714,
+     "current_before": 3714,
+     "current_after": 3714.3
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714,
+     "current_before": 3714,
+     "current_after": 3714.3
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 14502.88,
+     "current_before": 14502.88,
+     "current_after": 14502.88
+    }
+   },
+   "candidates": [],
+   "status": "연결",
+   "project_id": "강릉유천|C-6BL|행복주택",
+   "cycle": 1,
+   "order": 3,
+   "reason": "현행 기정 C-6BL 196호, 사업면적·대지면적 3,714.00㎡, 연면적 14,502.88㎡가 제2020-1007호 적용값과 일치합니다. 면적 0.30㎡와 사업시행자 대표자를 변경했습니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608531664754000",
+     "viewer_pages": [
+      1
+     ],
+     "location": "관보 제19904호 119쪽, 제2020-1007호 사업개요 기정·변경 표",
+     "excerpts": {
+      "1": [
+       "2020-1007호",
+       "변경승인하였기에",
+       "3,714.00㎡",
+       "12,641.21㎡",
+       "14,502.88㎡",
+       "225호",
+       "196호"
+      ]
+     }
+    },
+    {
+     "content_id": "I0000000000000001701845221825000",
+     "viewer_pages": [
+      1
+     ],
+     "location": "제2023-751호 공식 개별뷰어 1쪽, 사업개요 기정·변경 표",
+     "excerpts": {
+      "1": [
+       "2023-751호",
+       "C-6BL",
+       "3,714.00㎡",
+       "3,714.30㎡",
+       "14,502.88㎡",
+       "196호"
+      ]
+     }
+    }
+   ]
+  }
+ ]
 }

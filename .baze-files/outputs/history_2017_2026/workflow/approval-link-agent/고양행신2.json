@@ -5,49 +5,53 @@
  "records": [
   {
    "content_id": "00000000000000001537347811038000",
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "event_type": "변경승인",
+   "district_label": "고양행신(2)",
+   "block": "A-4BL",
+   "project_name": "고양행신(2) 택지개발지구 내 A-4BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
    "target_index": 0,
    "district": "고양행신2",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "project_id": "고양행신2|A4",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-356",
    "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-356호(2016.06.20)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001537347811038000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
      "lines": [
-      32,
-      95
+      86,
+      86
      ],
      "excerpts": [
-      "◉국토교통부고시제2018-263호",
-      "                                                                       450세대) 및 부대복리시설     ∼19.06",
-      "                        공공주택건설 사업계획 변경승인(광주용산 등 24개 블록)",
-      "    고양행신(2)",
-      "  택지개발지구 내",
-      "                  경기도 고양시 덕양구 행신동 1064번지                                아파트 2개동(행복주택        '15.09",
-      "      A-4BL                                     6,512.40    6,512.40",
-      "                   고양행신2 택지개발지구 내 A-4BL                                276세대) 및 부대복리시설     ∼'19.03.",
-      " 공공주택(행복주택)                                                                              361세대) 및 부대복리시설   ∼‘19.08",
-      "                        공공주택건설 사업계획 변경승인(광주용산 등 24개 블록)",
-      "  부천옥길 A4BL           경기도 부천시 소사구                                       아파트 2개동(행복주택",
-      "                                                                                            ‘16.09.",
-      "  공공주택(행복)          범박동․옥길동․계수동 일원             6,935.00    6,935.00       270세대) 및"
+      "고양행신(2)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001466061475520000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001466061475520000.txt",
+     "lines": [
+      20,
+      37
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경 승인(고양행신2)",
+      "마. 사 업 규 모       아파트 2개동(행복주택 276세대, 아파트 2개동(행복주택 276세대,    -",
+      "나. 사 업 면 적(㎡)             6,512.40             좌동           -"
      ]
     }
-   ],
-   "candidates": [],
-   "reason": "A-4BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "A-4BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
-   "notice_no": "국토교통부고시 제2018-263호",
-   "date": "2018-05-11",
-   "event_type": "변경승인",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
-   "district_label": "고양행신(2)",
-   "block": "A-4BL",
-   "project_name": "고양행신(2) 택지개발지구 내 A-4BL 공공주택(행복주택) 건설사업",
-   "project_id": "고양행신2|A-4BL"
+   ]
   },
   {
    "content_id": "00000000000000001534982773210000",
@@ -124,7 +128,7 @@
    "district_label": "고양행신2",
    "block": "A-4BL",
    "project_name": "고양행신2 A-4BL 공공주택건설사업",
-   "project_id": "고양행신2|A-4BL"
+   "project_id": "고양행신2|A4"
   },
   {
    "content_id": "00000000000000001541116971448000",
@@ -199,7 +203,7 @@
    "district_label": "고양행신2",
    "block": "A-4BL",
    "project_name": "고양행신2 A-4BL 공공주택건설사업(행복주택) 96",
-   "project_id": "고양행신2|A-4BL"
+   "project_id": "고양행신2|A4"
   }
  ]
 }

@@ -3,6 +3,56 @@
  "target_count": 20,
  "records": [
   {
+   "content_id": "00000000000000001515399580631000",
+   "notice_no": "국토교통부고시 제2017-1018호",
+   "date": "2018-01-04",
+   "event_type": "변경승인",
+   "district_label": "하남감일",
+   "block": "A-6BL",
+   "project_name": "경기도 하남시 하남감일 공공주택지구 내 A-6 블록 아파트 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399580631000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-1018%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC%EC%A7%80%EA%B5%AC+A-6BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "하남감일",
+   "project_id": "하남감일|A6",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-337",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-337호(2016.06.13)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515399580631000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399580631000.txt",
+     "lines": [
+      28,
+      28
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(하남감일지구 A-6BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001465461414869000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001465461414869000.txt",
+     "lines": [
+      7,
+      23
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 변경승인(하남감일 A6BL)",
+      "마. 사 업 규 모 아파트          5개동(행복주택 672세대,",
+      "나. 사 업 면 적(㎡)              22,937.00         좌 동     -"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001522301952942000",
    "notice_no": "국토교통부고시 제2018-197호",
    "date": "2018-03-30",
@@ -157,6 +207,140 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001553838014696000",
+   "notice_no": "국토교통부고시 제2019-149호",
+   "date": "2019-04-02",
+   "event_type": "변경승인",
+   "district_label": "하남감일",
+   "block": "A2BL",
+   "project_name": "하남감일 지구 내 A2BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001553838012211000&tocId=00000000000000001553838014696000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-149%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC+A2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "하남감일",
+   "project_id": "하남감일|A2",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-987",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-987호(2016.12.28)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001553838014696000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001553838014696000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시 제2019-149호 | 2019-04-02 | 국토교통부고시제2019-149호(공공주택〈행복주택〉 건설사업계획 변경승인〈하남감일 A2BL〉)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515142948378000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515142948378000.txt",
+     "lines": [
+      20,
+      34
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인(하남감일 A2BL)",
+      "마. 사 업 규 모 : 아파트 3개동(행복주택 425세대, 8～20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 11,749.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001557448720133000",
+   "notice_no": "국토교통부고시 제2019-222호",
+   "date": "2019-05-13",
+   "event_type": "변경승인",
+   "district_label": "하남감일",
+   "block": "A6BL",
+   "project_name": "하남감일 A6BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557448719523000&tocId=00000000000000001557448720133000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-222%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC+A6BL%3E%29",
+   "target_index": 0,
+   "district": "하남감일",
+   "project_id": "하남감일|A6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 672.0,
+     "current_before": 672.0,
+     "current_after": 672.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22937.0,
+     "current_before": 22937.0,
+     "current_after": 22937.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22937.0,
+     "current_before": 22937.0,
+     "current_after": 22937.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41108.22,
+     "current_before": 41108.22,
+     "current_after": 41107.05
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001515399580631000",
+    "notice_no": "국토교통부고시 제2017-1018호",
+    "date": "2018-01-04",
+    "target_index": 0,
+    "district": "하남감일"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001557448720133000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001557448720133000.txt",
+     "lines": [
+      26,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(하남감일 A6BL)",
+      "아파트 4개동(행복주택 672세대,",
+      "나. 사 업 면 적(㎡)              22,937.00             좌 동                   -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515399580631000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399580631000.txt",
+     "lines": [
+      28,
+      50
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(하남감일지구 A-6BL)",
+      "마. 규 모               아파트 5개동(행복주택 672세대, 12～21 아파트 4개동(행복주택 672세대, 10～18",
+      "나. 사 업 면 적(㎡)                 22,937.00                  좌 동                 -"
+     ]
+    }
+   ]
   }
  ],
  "unresolved": [
@@ -181,11 +365,6 @@
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
-   "content_id": "00000000000000001515399580631000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "00000000000000001521523763866000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
@@ -201,17 +380,7 @@
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
-   "content_id": "00000000000000001553838014696000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "00000000000000001555373333609000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001557448720133000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },

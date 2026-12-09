@@ -1,0 +1,158 @@
+{
+ "district": "광주첨단",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001516091720621000",
+   "notice_no": "국토교통부고시 제2018-40호",
+   "date": "2018-01-18",
+   "event_type": "변경승인",
+   "district_label": "광주첨단",
+   "block": "H-1BL",
+   "project_name": "광주첨단 H-1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001516091717807000&tocId=00000000000000001516091720621000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%B2%A8%EB%8B%A8+H-1BL%3E%29",
+   "target_index": 0,
+   "district": "광주첨단",
+   "project_id": "광주첨단|H1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-1007",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-1007호(2015.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001516091720621000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001516091720621000.txt",
+     "lines": [
+      33,
+      33
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(광주첨단 H-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001451273865597000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273865597000.txt",
+     "lines": [
+      1,
+      7
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1007호(공공주택건설사업계획승인<광주첨단 H-1BL>) | 2015.12.29",
+      "제18668호관보2015.12.29.(화요일)468라.연면적:7,670.60㎡마.사업규모:아파트1개동(행복주택100세대,10층)및부대.복리시설바.구조:철근콘크리트라멘구조4.사업비:14,570,082",
+      "제18668호관보2015.12.29.(화요일)467◉국토교통부고시제2015-1004호공공주택(행복주택,국민임대)건설사업계획승인(충남도청(내포)RH10BL)『공공주택건설등에관한특별법』제35조제1항의규"
+     ]
+    }
+   ],
+   "review_flag": null
+  },
+  {
+   "content_id": "00000000000000001516665184862000",
+   "notice_no": "국토교통부고시 제2018-50호",
+   "date": "2018-01-24",
+   "event_type": "변경승인",
+   "district_label": "광주첨단",
+   "block": "H-2BL",
+   "project_name": "광주첨단 H-2BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001516665183720000&tocId=00000000000000001516665184862000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-50%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%B2%A8%EB%8B%A8+H-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "광주첨단",
+   "project_id": "광주첨단|H2",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-1007",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-1007호(2015.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001516665184862000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001516665184862000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(광주첨단 H-2BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001451273865597000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273865597000.txt",
+     "lines": [
+      1,
+      7
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1007호(공공주택건설사업계획승인<광주첨단 H-1BL>) | 2015.12.29",
+      "제18668호관보2015.12.29.(화요일)468라.연면적:7,670.60㎡마.사업규모:아파트1개동(행복주택100세대,10층)및부대.복리시설바.구조:철근콘크리트라멘구조4.사업비:14,570,082"
+     ]
+    }
+   ],
+   "review_flag": "후보 3개 중 최근 고시 선택(2015-1007, 2015-1008, 2015-1009)"
+  },
+  {
+   "content_id": "00000000000000001516665184995000",
+   "notice_no": "국토교통부고시 제2018-51호",
+   "date": "2018-01-24",
+   "event_type": "변경승인",
+   "district_label": "광주첨단",
+   "block": "H-3BL",
+   "project_name": "광주첨단지구 H-3BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001516665183720000&tocId=00000000000000001516665184995000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-51%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%B2%A8%EB%8B%A8+H-3BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "광주첨단",
+   "project_id": "광주첨단|H3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-1009",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-1009호(2015.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001516665184995000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001516665184995000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(광주첨단 H-2BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001451273865763000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273865763000.txt",
+     "lines": [
+      1,
+      7
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1009호(공공주택건설사업계획승인<광주첨단 H-3BL>) | 2015.12.29",
+      "제18668호관보2015.12.29.(화요일)469구분주요(개정)내용제1장총칙1.2관계법령및기준1.2.1법령과기준1)관계법령및기준명칭변경-건설기술관리법→건설기술진흥법,소음ᆞ진동규제법→소음ᆞ진동관리법"
+     ]
+    }
+   ],
+   "review_flag": null
+  }
+ ]
+}

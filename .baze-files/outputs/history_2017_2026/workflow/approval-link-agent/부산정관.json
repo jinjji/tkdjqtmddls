@@ -1,0 +1,108 @@
+{
+ "district": "부산정관",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001484554098532000",
+   "notice_no": "국토교통부고시 제2017-43호",
+   "date": "2017-01-18",
+   "event_type": "변경승인",
+   "district_label": "부산정관",
+   "block": "A-1BL",
+   "project_name": "부산정관 택지개발사업지구 내 A-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484554055686000&tocId=00000000000000001484554098532000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-43%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "부산정관",
+   "project_id": "부산정관|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-289",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-289호(2015.05.18)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001484554098532000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001484554098532000.txt",
+     "lines": [
+      24,
+      24
+     ],
+     "excerpts": [
+      "부산정관 택지개발사업지구 부산광역시 기장군 정관면 일원 부산정관 75,038.90           75,038.90 1,9아파트   16개동(국민임대 '13.12.∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001431667701478000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001431667701478000.txt",
+     "lines": [
+      1,
+      5
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-289호(공공주택건설사업계획 변경승인<부산정관 A-1BL>) | 2015.05.18",
+      "제18513호관보2015.5.18.(월요일)2883.사업개요구분당초변경비고가.대지위치경기도수원시권선구호매실동,금곡동일원수원호매실공공주택지구내B-2BL좌동-나.사업면적(㎡)58,266.0058,292"
+     ]
+    }
+   ],
+   "review_flag": null
+  },
+  {
+   "content_id": "00000000000000001548979410250000",
+   "notice_no": "국토교통부고시 제2019-58호",
+   "date": "2019-02-07",
+   "event_type": "변경승인",
+   "district_label": "부산정관",
+   "block": "A-4BL",
+   "project_name": "부산정관지구 A-4BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001548979409316000&tocId=00000000000000001548979410250000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-58%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%B6%80%EC%82%B0%EC%A0%95%EA%B4%80+A-4BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "부산정관",
+   "project_id": "부산정관|A4",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-1019",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-1019호(2016.12.30)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001548979410250000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001548979410250000.txt",
+     "lines": [
+      28,
+      28
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 변경승인 (부산정관 A-4BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001482981092709000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482981092709000.txt",
+     "lines": [
+      46,
+      74
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(부산정관 A-4BL)",
+      "5        (               856         ,       아파트 개동 행복주택 세대",
+      ".                                            22,309.70                                   좌 동"
+     ]
+    }
+   ],
+   "review_flag": "후보 2개 중 최근 고시 선택(2016-701, 2016-1019)"
+  }
+ ]
+}

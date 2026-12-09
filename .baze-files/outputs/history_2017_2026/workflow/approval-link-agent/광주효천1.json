@@ -5,15 +5,25 @@
  "records": [
   {
    "content_id": "00000000000000001513932561019000",
+   "notice_no": "국토교통부고시 제2017-849호",
+   "date": "2017-12-22",
+   "event_type": "변경승인",
+   "district_label": "광주효천1지구",
+   "block": "A-3BL",
+   "project_name": "광주효천1지구 A-3BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513932558650000&tocId=00000000000000001513932561019000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-849%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C1+A-3BL%3E%29",
    "target_index": 0,
    "district": "광주효천1",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "A-3BL 변경승인(사업면적 7,000㎡, 연면적 15,581.97→16,162.65㎡, 400세대)이지만, 같은 블록의 최초승인이 기준 목록에 없고 본문에도 선행 고시 인용이 없어 선행을 특정하지 못합니다. 범위 밖 선행 여부도 본문만으로는 확인되지 않습니다.",
-   "basis": "본문 최상단 인용 없음(범위 밖 증빙 불가). 같은 지구 A-3BL 행이 카드에 이 한 건뿐이라 직전 후보가 없습니다.",
-   "followup": "2016년 광주효천1 A-3BL(행복주택) 최초승인 고시를 전자관보 2차에서 찾습니다. 게재일이 2017-01-01 이전이면 범위 밖 선행 고시로 전환하고 그 원문 쪽·발췌를 기록합니다. 찾지 못하면 기준 기간 내 목록 누락으로 보고 보류를 유지합니다.",
+   "project_id": "광주효천1|A3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-916",
+   "predecessor": null,
    "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-916호(2016.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001513932561019000",
@@ -21,26 +31,26 @@
      "source_path": "data/pdf_text/00000000000000001513932561019000.txt",
      "lines": [
       16,
-      36
+      16
      ],
      "excerpts": [
-      "                 공공주택(행복주택) 건설사업계획 변경승인(광주효천1 A-3BL)",
-      "  나. 사 업 면 적(㎡)              7,000.00          좌 동         -",
-      "  다. 연 면 적(㎡)               15,581.97         16,162.65 증 580.68",
-      "  다. 연 면 적(㎡)               15,581.97         16,162.65 증 580.68",
-      "  라. 사 업 규 모 (행복주택 400세대, 17,18층) 및            좌 동         -",
-      "5. 사업기간 : 2016. 12. ～ 2020. 03."
+      "공공주택(행복주택) 건설사업계획 변경승인(광주효천1 A-3BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001482843892378000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482843892378000.txt",
+     "lines": [
+      3,
+      14
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(광주효천1 A-3BL)",
+      "나. 사 업 면 적 : 7,000㎡"
      ]
     }
-   ],
-   "notice_no": "국토교통부고시 제2017-849호",
-   "date": "2017-12-22",
-   "event_type": "변경승인",
-   "block": "A-3BL",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513932558650000&tocId=00000000000000001513932561019000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-849%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C1+A-3BL%3E%29",
-   "district_label": "광주효천1지구",
-   "project_name": "광주효천1지구 A-3BL 공공주택 건설사업(행복주택)",
-   "project_id": "광주효천1|A-3BL"
+   ]
   },
   {
    "content_id": "00000000000000001514855170262000",

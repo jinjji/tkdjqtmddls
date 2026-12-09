@@ -1,0 +1,486 @@
+{
+ "district": "화성봉담2",
+ "notice_count": 9,
+ "target_count": 10,
+ "records": [
+  {
+   "content_id": "00000000000000001488885965153000",
+   "notice_no": "국토교통부고시 제2017-119호",
+   "date": "2017-03-09",
+   "event_type": "변경승인",
+   "district_label": "화성봉담2",
+   "block": "A-6BL",
+   "project_name": "화성봉담2 A-6BL 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001488885927946000&tocId=00000000000000001488885965153000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-119%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+A-6BL%3E%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|A6",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-56",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-56호(2016.02.18)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001488885965153000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001488885965153000.txt",
+     "lines": [
+      37,
+      37
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 변경승인(화성봉담2 A-6BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001455669649010000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001455669649010000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획승인(화성봉담2 A-6BL)",
+      "마. 사 업 규 모 : 아파트 3개동(행복주택 602세대, 17∼24층) 및 부대 복리시설",
+      "나. 사 업 면 적 : 15,939.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001490917226322000",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001490917226322000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001490917226322000.txt",
+     "lines": [
+      17,
+      18
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-196호",
+      "                        주택건설사업계획 변경승인"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "저장 텍스트에서 A-3BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "A-3BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2017-196호",
+   "date": "2017-04-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001490917194721000&tocId=00000000000000001490917226322000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-196%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "화성봉담2",
+   "block": "A-3BL",
+   "project_name": "화성봉담2 공공주택지구 내 A-3BL 공공주택건설사업",
+   "project_id": "화성봉담2|A-3BL"
+  },
+  {
+   "content_id": "00000000000000001490917226322000",
+   "target_index": 1,
+   "district": "화성봉담2",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001490917226322000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001490917226322000.txt",
+     "lines": [
+      1,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-196호",
+      "   화성봉담2     경기도 화성시 봉담읍 상리, 수영리,                          아파트 8개동(국민임대 '08.12.",
+      " 공공주택지구 내   동화리 일원 화성봉담2 공공주택지구 내     55,970.00 55,970.00 972세대, 영구임대 ∼'18.",
+      "    A-3BL            A-3BL                                416세대) 및 부대복리시설      03.",
+      " 공공주택건설사업",
+      "   화성봉담2     경기도 화성시 봉담읍 상리, 수영리,                          아파트 6개동(국민임대 '09.06.",
+      " 공공주택지구 내   동화리 일원 화성봉담2 공공주택지구 내     37,380.00 37,380.00     1,028세대) 및",
+      "    A-4BL            A-4BL                                    부대복리시설      ∼'18.03",
+      " 공공주택건설사업",
+      "    A-3BL            A-3BL                                416세대) 및 부대복리시설      03.",
+      "  제18981호                   관             보                 2017. 4. 3.(월요일)",
+      "   사업명칭              소재지              사업면적 대지면적                  사업규모     사업시행"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "A-4BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "A-4BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2017-196호",
+   "date": "2017-04-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001490917194721000&tocId=00000000000000001490917226322000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-196%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "화성봉담2",
+   "block": "A-4BL",
+   "project_name": "화성봉담2 공공주택지구 내 A-4BL 공공주택건설사업",
+   "project_id": "화성봉담2|A-4BL"
+  },
+  {
+   "content_id": "00000000000000001495091642954000",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001495091642954000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001495091642954000.txt",
+     "lines": [
+      39,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-307호",
+      "                화성봉담2 A-1블럭 공공주택건설사업계획 변경 승인"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "A-1블럭의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "A-1블럭의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2017-307호",
+   "date": "2017-05-22",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001495091597490000&tocId=00000000000000001495091642954000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-307%ED%98%B8%28%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+A-1%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "화성봉담2",
+   "block": "A-1블럭",
+   "project_name": "화성봉담2 A-1블럭 공공주택건설사업",
+   "project_id": "화성봉담2|A-1블럭"
+  },
+  {
+   "content_id": "00000000000000001514855170696000",
+   "notice_no": "국토교통부고시 제2017-962호",
+   "date": "2018-01-03",
+   "event_type": "승인취소",
+   "district_label": "화성봉담2",
+   "block": "C-3BL",
+   "project_name": "화성봉담2 보금자리주택지구 내 C-3BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170696000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-962%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%E3%80%88%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+C-3BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|C3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1378",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1378호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855170696000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170696000.txt",
+     "lines": [
+      17,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인취소(화성봉담2 C-3BL)",
+      "국토해양부 고시 제2009-1378호(‘10.01.05)호로 승인 고시한 화성봉담2 보금자리주택지구 내 C-3BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001514855170771000",
+   "notice_no": "국토교통부고시 제2017-963호",
+   "date": "2018-01-03",
+   "event_type": "최초승인",
+   "district_label": "화성봉담2",
+   "block": "S-1블록",
+   "project_name": "화성봉담2 S-1블럭 공공주택건설사업(공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170771000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-963%ED%98%B8%28%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+S-1%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%E3%80%88%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%EB%A6%AC%EC%B8%A0%E3%80%89+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|S1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855170771000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170771000.txt",
+     "lines": [
+      17,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인취소(화성봉담2 C-3BL)",
+      "마. 사 업 규 모 : 아파트 11개동(공임리츠 1,456세대, 22～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 72,841.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001573433109952000",
+   "notice_no": "국토교통부고시 제2019-608호",
+   "date": "2019-11-12",
+   "event_type": "승인취소",
+   "district_label": "화성봉담2",
+   "block": "A-1BL",
+   "project_name": "화성봉담2 택지개발사업지구 내 A-1BL 공공주택(보금자리)주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001573433108320000&tocId=00000000000000001573433109952000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-608%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2010-660",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-660호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001573433109952000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573433109952000.txt",
+     "lines": [
+      30,
+      31
+     ],
+     "excerpts": [
+      "공공주택(보금자리)건설 사업계획 승인 취소(화성봉담2 A-1BL)",
+      "국토해양부고시 제2010-660호(2010.09.27)로 승인(변경) 고시된 화성봉담2 택지개발사업지구 내"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001573433110086000",
+   "notice_no": "국토교통부고시 제2019-609호",
+   "date": "2019-11-12",
+   "event_type": "최초승인",
+   "district_label": "화성봉담2",
+   "block": "A-2BL",
+   "project_name": "화성봉담2지구 A-2BL 공공주택사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001573433108320000&tocId=00000000000000001573433110086000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-609%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42%EC%A7%80%EA%B5%AC+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001573433110086000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573433110086000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(화성봉담2지구 A-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(456세대, 25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,636.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001587617202205000",
+   "notice_no": "국토교통부고시 제2020-348호",
+   "date": "2020-04-27",
+   "event_type": "변경승인",
+   "district_label": "화성봉담2",
+   "block": "A-2BL",
+   "project_name": "화성봉담2지구 A-2BL(신혼희망타운) 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001587617201725000&tocId=00000000000000001587617202205000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-348%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42%EC%A7%80%EA%B5%AC+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 456.0,
+     "current_before": 456.0,
+     "current_after": 456.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22636.0,
+     "current_before": 22636.0,
+     "current_after": 22636.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22636.0,
+     "current_before": 22636.0,
+     "current_after": 22636.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55698.31,
+     "current_before": 55698.31,
+     "current_after": 55720.68
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001573433110086000",
+    "notice_no": "국토교통부고시 제2019-609호",
+    "date": "2019-11-12",
+    "target_index": 0,
+    "district": "화성봉담2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001587617202205000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001587617202205000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(화성봉담2지구 A-2BL)",
+      "총 456세대(공공분양 304세대,",
+      "나. 사업면적(㎡)                22,636.00                      좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001573433110086000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573433110086000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(화성봉담2지구 A-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(456세대, 25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,636.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "화성봉담2",
+   "block": "S-1BL",
+   "project_name": "화성봉담2 S-1BL 공공주택(공공임대) 건설사업(공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|S1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1456.0,
+     "current_before": 1456.0,
+     "current_after": 1456.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 72841.0,
+     "current_before": 72841.0,
+     "current_after": 72841.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 72841.0,
+     "current_before": 72841.0,
+     "current_after": 72841.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 165334.66,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514855170771000",
+    "notice_no": "국토교통부고시 제2017-963호",
+    "date": "2018-01-03",
+    "target_index": 0,
+    "district": "화성봉담2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      326,
+      329
+     ],
+     "excerpts": [
+      "화성봉담2 S-1BL",
+      "건설사업                 내 S-1BL                                  1,456세대) 및 부대복리시설 '20.08.        '20.10.",
+      "72,841.00   72,841.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514855170771000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170771000.txt",
+     "lines": [
+      17,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인취소(화성봉담2 C-3BL)",
+      "마. 사 업 규 모 : 아파트 11개동(공임리츠 1,456세대, 22～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 72,841.00㎡"
+     ]
+    }
+   ]
+  }
+ ]
+}

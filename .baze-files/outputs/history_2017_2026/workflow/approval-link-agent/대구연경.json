@@ -133,39 +133,52 @@
   },
   {
    "content_id": "00000000000000001540269704510000",
+   "notice_no": "국토교통부고시 제2018-621호",
+   "date": "2018-10-24",
+   "event_type": "변경승인",
+   "district_label": "대구연경",
+   "block": "S-1BL",
+   "project_name": "대구연경 S-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001540269703943000&tocId=00000000000000001540269704510000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-621%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8C%80%EA%B5%AC%EC%97%B0%EA%B2%BD+S-1BL%E3%80%89%29",
    "target_index": 0,
    "district": "대구연경",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "변경승인 고시이나 본문에 선행 고시번호 인용이 없고, 기준 기간 내 S-1BL 최초승인 행도 없다. 기정 값(1,754세대·104,533㎡·225,188.94㎡)에 대응하는 선행을 찾지 못해 보류한다.",
-   "basis": "본문 기정 값 및 사업기간(2011. 12. ~ 2021. 3.) 대조",
-   "followup": "본문은 선행 고시를 인용하지 않고 사업기간이 2011년부터다. 2011년 전후 S-1BL 최초승인 고시(국토해양부 고시 등)를 전자관보 원문에서 찾아 인용 번호와 기정 값을 대조한다. 범위 밖으로 확인되면 '범위 밖 선행 고시'로 재분류한다.",
+   "project_id": "대구연경|S1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2014-736",
+   "predecessor": null,
    "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2014-736호(2014.12.02)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001540269704510000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001540269704510000.txt",
      "lines": [
-      2,
-      29
+      3,
+      3
      ],
      "excerpts": [
-      "◉국토교통부고시제2018-621호",
-      " 마. 사업규모          (10년임대,공공분양 1,754세대,           (10년임대,공공분양 1,812세대,",
-      " 마. 사업규모          (10년임대,공공분양 1,754세대,           (10년임대,공공분양 1,812세대,",
-      "5. 사업기간 : 2011. 12. ~ 2021. 3."
+      "공공주택건설사업계획 변경승인(대구연경 S-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001417395897353000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001417395897353000.txt",
+     "lines": [
+      1,
+      79
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2014-736호(대구연경 공공주택지구 지정변경 및 지구계획변경 승인) | 2014.12.02",
+      "제18400호관보2014.12.2.(화요일)113도면번호가구번호면적(㎡)획지비고기정변경기정변경기정변경위치면적(㎡)위치면적(㎡)기정변경계-399,831392,252-399,831-392,252---B"
      ]
     }
-   ],
-   "notice_no": "국토교통부고시 제2018-621호",
-   "date": "2018-10-24",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001540269703943000&tocId=00000000000000001540269704510000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-621%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8C%80%EA%B5%AC%EC%97%B0%EA%B2%BD+S-1BL%E3%80%89%29",
-   "event_type": "변경승인",
-   "district_label": "대구연경",
-   "block": "S-1BL",
-   "project_name": "대구연경 S-1BL 공공주택건설사업"
+   ]
   }
  ]
 }
