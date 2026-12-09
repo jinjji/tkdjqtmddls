@@ -19,6 +19,16 @@ OUTSIDE = {
     ("강릉유천", "2018-263호"): ("2015-713", "2015-713호(2015-10-02, A-2BL 변경승인)와 세대수 1,144·사업면적 58,272.2㎡ 일치"),("남양주장현5", "2017-75호"): ("2015-721", "2015-721호 최초승인과 세대수·면적 일치, 층수(11~22층 vs 10~21층)만 상이")}
 
 
+# 구조화 값이 사슬로 이어지는 검증 보류: (지구, 고시 번호 끝) -> None(이력 시작) 또는 선행 고시 번호 끝
+CHAINS = {
+    ("강화신문", "2017-865호"): (None, "최초승인, 같은 지구 단일 사업"),
+    ("강화신문", "2018-512호"): ("2017-865호", "사업면적 9,900 일치, 변경 후 9,959"),
+    ("강화신문", "2021-914호"): ("2018-512호", "사업면적 9,959·연면적 6,363.18 일치"),
+    ("강화신문", "2022-385호"): ("2021-914호", "세대수 130·사업면적 9,894.1 일치"),
+    ("강화신문", "2024-289호"): ("2022-385호", "세대수 130·사업면적 9,894.1 일치"),
+}
+
+
 def latest_candidate(group, record):
     notices = {n["content_id"]: n for n in group["notices"]}
     best = None
@@ -75,6 +85,30 @@ def main():
                         own = al.evidence_for(r["content_id"], list({d, *group.get("source_district_labels", [])}), [])
                         if own:
                             r["evidence"] = [own]
+                    changed += 1
+                    continue
+                ckey = (d, n["notice_no"].split("제")[-1].strip())
+                if ckey in CHAINS:
+                    pred_no, note = CHAINS[ckey]
+                    labels = list({d, *group.get("source_district_labels", [])})
+                    own = al.evidence_for(r["content_id"], labels, [])
+                    flag = "본문 텍스트 재확인 필요: 구조화 값 사슬로 연결(" + note + ")"
+                    r.update(prior_hold_reason=r.get("reason"), followup=None, candidates=[], review_flag=flag,
+                             basis="건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)")
+                    if own:
+                        r["evidence"] = [own]
+                    if not r.get("project_id"):
+                        r["project_id"] = f"{d}|{r['block'] or '1BL'}"
+                    if pred_no is None:
+                        r.update(status="이력 시작", predecessor=None, cycle=1, order=0, reason=f"같은 지구의 첫 승인이다. {note}")
+                    else:
+                        pn = next(x for x in group["notices"] if x["notice_no"].endswith(pred_no))
+                        r.update(status="연결", predecessor={"content_id": pn["content_id"], "notice_no": pn["notice_no"],
+                                 "date": pn["date"], "district": d, "target_index": 0}, cycle=None, order=None,
+                                 reason=f"직전 {pn['notice_no']}와 값이 이어진다. {note}")
+                        pe = al.evidence_for(pn["content_id"], labels, [])
+                        if pe:
+                            r["evidence"].append(pe)
                     changed += 1
                     continue
                 hit = tol.decide(group, r)
