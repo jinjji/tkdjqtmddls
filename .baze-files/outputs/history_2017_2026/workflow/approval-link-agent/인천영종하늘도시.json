@@ -1,0 +1,2127 @@
+{
+ "district": "인천영종하늘도시",
+ "notice_count": 25,
+ "target_count": 31,
+ "records": [
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결 보류",
+   "reason": "A10BL 602세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                   아파트 7개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        43,963.00 43,963.00 (공공분양 602세대) 및    ‘12.12",
+      "   A10BL       영종하늘도시내 A10BL                                부대복리시설        ～‘22.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "A10BL 602세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종하늘도시",
+   "block": "A10BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A10BL 공공주택건설사업",
+   "project_id": "인천영종하늘도시|A10BL"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 1,
+   "district": "인천영종하늘도시",
+   "status": "연결 보류",
+   "reason": "A24BL 638세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                   아파트 8개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        46,631.00 46,631.00 (공공분양 638세대) 및   ‘12.12",
+      "   A24BL       영종하늘도시내 A24BL                                부대복리시설        ～‘22.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "A24BL 638세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종하늘도시",
+   "block": "A24BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A24BL 공공주택건설사업",
+   "project_id": "인천영종하늘도시|A24BL"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 2,
+   "district": "인천영종하늘도시",
+   "status": "연결 보류",
+   "reason": "A40BL 860세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                  아파트 11개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        63,271.00 63,271.00 (공공분양 860세대) 및   ‘12.12",
+      "   A40BL       영종하늘도시내 A40BL                                부대복리시설        ～‘21.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "A40BL 860세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종하늘도시",
+   "block": "A40BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A40BL 공공주택건설사업",
+   "project_id": "인천영종하늘도시|A40BL"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 3,
+   "district": "인천영종하늘도시",
+   "status": "연결 보류",
+   "reason": "A42BL 914세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      41
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                   아파트 7개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        50,700.00 50,700.00 (공공분양 914세대) 및   ‘12.12",
+      "   A42BL       영종하늘도시내 A42BL                                부대복리시설        ～‘21.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "A42BL 914세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종하늘도시",
+   "block": "A42BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A42BL 공공주택건설사업",
+   "project_id": "인천영종하늘도시|A42BL"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 4,
+   "district": "인천영종하늘도시",
+   "status": "연결 보류",
+   "reason": "A62BL 792세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      45
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                  아파트 11개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        58,316.00 58,316.00 (공공분양 792세대) 및   ‘12.12",
+      "   A62BL       영종하늘도시내 A62BL                                부대복리시설        ～‘22.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "A62BL 792세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종하늘도시",
+   "block": "A62BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A62BL 공공주택건설사업",
+   "project_id": "인천영종하늘도시|A62BL"
+  },
+  {
+   "content_id": "00000000000000001516345442480000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결 보류",
+   "reason": "A49BL 행복주택 450세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001516345442480000",
+     "source_path": "data/pdf_text/00000000000000001516345442480000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      60
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-47호",
+      "                    공공주택건설사업계획변경승인(인천영종 A49BL)",
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 영종하늘도시개발사업지구 내 A49BL 공공주택건설",
+      " 사업계획을 승인하였기에 다음과 같이 고시합니다.",
+      "   2018년 1월 23일",
+      "              국토교통부장관",
+      "1. 사 업 명 : 인천영종 A49BL 공공주택(행복주택)건설사업",
+      "2. 사업시행자",
+      "     구분                    당초                           변경",
+      "                                                한국토지주택공사 사장 박 상 우",
+      "                                                한국토지주택공사 사장 박 상 우",
+      "가. 명칭 및 대표자                               (주)국민행복주택 제2호 위탁관리부동산투자회사 대표",
+      "                                                한국토지주택공사 사장 박 상 우",
+      "                                                              한정수",
+      "                                                 경상남도 진주시 충의로 19",
+      "나. 주소             경상남도 진주시 충의로 19",
+      "                                            경기도 성남시 분당구 성남대로 54번길3(구미동)",
+      "3. 사업개요",
+      " 가. 대 지 위 치 : 인천광역시 중구 운서동, 운남동, 운북동, 중산동 일원 영종하늘도시개발사업지구",
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 영종하늘도시개발사업지구 내 A49BL 공공주택건설",
+      " 나. 사 업 면 적 : 13,469.60㎡",
+      " 다. 대 지 면 적 : 13,469.60㎡",
+      "                                     24",
+      "  제19180호                       관            보           2018. 1. 23.(화요일)",
+      " 라. 연 면     적 : 26,282.14㎡(변경전 25,059.91㎡, 증 1,222.23㎡)",
+      " 마. 사 업 규 모 : 아파트 2개동(행복주택 450세대, 18～25층) 및 부대․복리시설",
+      " 바. 사 업 비 : 50,886,531천원 (주택도시기금 17,878,500천원)",
+      "4. 사업기간 : 2016. 12. ～ 2020. 04.",
+      "5. 법 제35조 제4항에 따라 고시 또는 공고가 의제되는 사항 : 해당사항 없음",
+      "6. 기 타 : 관계 도서는 인천광역시청 건축계획과 및 한국토지주택공사 인천지역본부 (032-890-5363)",
+      "  에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "A49BL 행복주택 450세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-47호",
+   "date": "2018-01-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001516345440358000&tocId=00000000000000001516345442480000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-47%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A49BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A49BL",
+   "project_name": "인천영종 A49BL 공공주택(행복주택)건설사업",
+   "project_id": "인천영종하늘도시|A49BL"
+  },
+  {
+   "content_id": "00000000000000001537347811038000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결 보류",
+   "reason": "A-2BL 행복주택 990세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001537347811038000",
+     "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      32,
+      107
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-263호",
+      "영종하늘도시개발사업지구",
+      "                                                                        아파트5개동(행복주택",
+      "     내 A-2BL     인천시 중구 운서동,운남동,운북동 중산동 일원                                                  ‘16.08.",
+      "                                               23,581.00   23,581.00      990세대) 및",
+      " 공공주택(행복주택)       영종하늘도시 개발사업지구 내 A-2BL                                                    ∼‘18.12.",
+      " 국민임대) 건설사업                                                                              264세대) 및 부대복리시설"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "A-2BL 행복주택 990세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "영종하늘도시",
+   "block": "A-2BL",
+   "project_name": "영종하늘도시개발사업지구 내 A-2BL 공공주택(행복주택) 건설사업",
+   "project_id": "인천영종하늘도시|A-2BL"
+  },
+  {
+   "content_id": "00000000000000001546560843534000",
+   "notice_no": "국토교통부고시 제2018-1024호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "인천영종",
+   "block": "A67BL",
+   "project_name": "인천영종 A67BL 공공주택건설사업(국민임대) 30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843534000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1024%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A67BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A67",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843534000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843534000.txt",
+     "lines": [
+      35,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A67BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(국민임대 457세대, 6～23층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,888.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577925523513000",
+   "notice_no": "국토교통부고시 제2019-989호",
+   "date": "2020-01-03",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A67BL",
+   "project_name": "인천영종 A67BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523513000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-989%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A67BL%3E%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A67",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 457.0,
+     "current_before": 457.0,
+     "current_after": 457.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22888.0,
+     "current_before": 22888.0,
+     "current_after": 22888.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22888.0,
+     "current_before": 22888.0,
+     "current_after": 22888.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33181.16,
+     "current_before": 33181.16,
+     "current_after": 34119.24
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546560843534000",
+    "notice_no": "국토교통부고시 제2018-1024호",
+    "date": "2019-01-07",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925523513000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523513000.txt",
+     "lines": [
+      17,
+      37
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천영종 A67BL)",
+      "아파트 3개동 (국민 457세대, 아파트 3개동 (국민 457세대,",
+      "나. 사업면적(㎡)                 22,888.00                       좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546560843534000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843534000.txt",
+     "lines": [
+      35,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A67BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(국민임대 457세대, 6～23층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,888.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A40BL 860세대·63,271㎡와 당초 종료월 2021.03이 일치한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      2,
+      284
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-410호",
+      " 인천영종 A40BL",
+      "                  인천광역시 중구 중산동 일원                                 아파트 11개동(공공분양 '12.12.∼ '12.12.∼",
+      "공공주택(공공분양)                               63,271.00   63,271.00",
+      "                   영종하늘도시 내 A40BL                                860세대) 및 부대복리시설 '21.03. '24.12.",
+      "                공공주택건설 사업계획 변경승인(순천도시첨단 등 61개 블록)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                  아파트 11개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        63,271.00 63,271.00 (공공분양 860세대) 및   ‘12.12",
+      "   A40BL       영종하늘도시내 A40BL                                부대복리시설        ～‘21.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001513822556971000",
+    "target_index": 2,
+    "date": "2017-11-17",
+    "notice_no": "국토교통부고시 제2017-744호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A40BL",
+   "project_name": "인천영종 A40BL 공공주택(공공분양) 건설사업",
+   "project_id": "인천영종하늘도시|A40BL"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A67BL",
+   "project_name": "인천영종 A67BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A67",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 457.0,
+     "current_before": 457.0,
+     "current_after": 457.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22888.0,
+     "current_before": 22888.0,
+     "current_after": 22888.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22888.0,
+     "current_before": 22888.0,
+     "current_after": 22888.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 34119.24,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577925523513000",
+    "notice_no": "국토교통부고시 제2019-989호",
+    "date": "2020-01-03",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      86,
+      88
+     ],
+     "excerpts": [
+      "인천영종 A67BL    운남동, 운복동, 중산동",
+      "아파트 3개동(국민임대 457호) 89,260,686 `18. 12.",
+      "8      공공주택건설사업      일원    영종하늘도시 22,888.00      22,888.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925523513000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523513000.txt",
+     "lines": [
+      17,
+      37
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천영종 A67BL)",
+      "아파트 3개동 (국민 457세대, 아파트 3개동 (국민 457세대,",
+      "나. 사업면적(㎡)                 22,888.00                       좌 동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608509782762000",
+   "notice_no": "국토교통부고시 제2020-991호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "인천영종",
+   "block": "A37BL",
+   "project_name": "인천영종 택지개발사업지구 내 A37BL 국민임대주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782762000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-991%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A37BL%29%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A37",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-354",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-354호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782762000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782762000.txt",
+     "lines": [
+      36,
+      38
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천영종 A37BL)",
+      "국토교통부고시 제2015-354호(2015.6.3.)로 승인 고시된 인천영종 택지개발사업지구 내 A37BL 공공"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609217115996000",
+   "notice_no": "국토교통부고시 제2020-1099호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "인천영종",
+   "block": "A33BL",
+   "project_name": "인천영종 A33BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115996000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1099%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A33BL%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A33",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115996000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115996000.txt",
+     "lines": [
+      18,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A33BL)",
+      "ㅇ 사 업 규 모 : 공공분양 10개동(447호, 7∼20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 33,467.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217116038000",
+   "notice_no": "국토교통부고시 제2020-1100호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "인천영종",
+   "block": "A60BL",
+   "project_name": "인천영종 A60BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217116038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1100%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A60BL%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A60",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217116038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116038000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A60BL)",
+      "ㅇ 사 업 규 모 : 공공분양 9개동(675호, 8∼25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 41,624.90㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001616738081501000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A42BL 기정 914세대·50,700㎡가 이전 변경 행과 일치하며 930세대는 이번 변경 적용값이다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001616738081501000",
+     "source_path": "data/pdf_text/I0000000000000001616738081501000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      42
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-271호",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-42BL)",
+      "『공공주택 특별법』제35조제1항에 따라 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택",
+      "건설사업 계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "      2021년 3월 31일",
+      "                국토교통부장관",
+      "1. 사 업 명 : 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업",
+      "2. 사업시행자",
+      "ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 직무대행 장충모",
+      "                     ㈜서한 대표 조종수",
+      "                     동양종합건설(주) 대표 최종해, 변영식",
+      "ㅇ 주 소 : 경상남도 진주시 충의로 19(충무공동)",
+      "            대구광역시 수성구 명덕로 415, 수성동2가, 서한빌딩",
+      "            대구광역시 달서구 달구벌대로 1611(감삼동)",
+      "3. 사업개요",
+      "      구 분                  기 정                      변 경          비 고",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-42BL)",
+      "가. 대지위치                                             좌 동            -",
+      "                     영종하늘도시 내 A-42BL",
+      "나. 사업면적",
+      "                        50,700.00                 50,701.20     증 1.20",
+      "(㎡)",
+      " 다. 대지면적",
+      "                        50,700.00                 50,701.20     증 1.20",
+      "(㎡)",
+      " 라. 연 면 적",
+      "                        137,154.01                143,544.53   증 6,390.52",
+      "(㎡)",
+      "                       아파트 6개동                   아파트 9개동",
+      "마. 사업규모         (공공분양 914세대, 27∼37층)    (공공분양 930세대, 22∼29층)       -",
+      "                      및 부대ㆍ복리시설                 및 부대ㆍ복리시설",
+      "바. 구 조               철근콘크리트 벽식구조                     좌동            -",
+      "4. 사 업 비 : 279,947,895천원(주택도시기금 69,750,000천원)",
+      "5. 사업기간 : 사업승인고시일 ∼ 2024.03.",
+      " 6. 기 타 : 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에 비치하여",
+      "토지소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      41
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                   아파트 7개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        50,700.00 50,700.00 (공공분양 914세대) 및   ‘12.12",
+      "   A42BL       영종하늘도시내 A42BL                                부대복리시설        ～‘21.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001513822556971000",
+    "target_index": 3,
+    "date": "2017-11-17",
+    "notice_no": "국토교통부고시 제2017-744호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-271호",
+   "date": "2021-03-31",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001617007725026000&tocId=I0000000000000001616738081501000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD+%EC%98%81%EC%A2%85%EC%A7%80%EA%B5%AC+A-42BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천경제자유구역 영종",
+   "block": "A-42BL",
+   "project_name": "인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업",
+   "project_id": "인천영종하늘도시|A42BL"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A67BL",
+   "project_name": "인천영종 A67BL 공공주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A67",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 457.0,
+     "current_before": 457.0,
+     "current_after": 457.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22888.0,
+     "current_before": 22888.0,
+     "current_after": 22888.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22888.0,
+     "current_before": 22888.0,
+     "current_after": 22888.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 34119.24,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001603690752265000",
+    "notice_no": "국토교통부고시 제2020-756호",
+    "date": "2020-10-28",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      99,
+      103
+     ],
+     "excerpts": [
+      "인천영종 A67BL   인천광역시 중구 운서동, 운남동,",
+      "업         영종하늘도시 개발사업지구 내                               457호) 및 부대복리시설",
+      "22,888.00 22,888.00                        ∼       ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      86,
+      88
+     ],
+     "excerpts": [
+      "인천영종 A67BL    운남동, 운복동, 중산동",
+      "아파트 3개동(국민임대 457호) 89,260,686 `18. 12.",
+      "8      공공주택건설사업      일원    영종하늘도시 22,888.00      22,888.00"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001623911984872000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A40BL 기정 860세대·63,271㎡가 직전 기간 변경의 사업값과 일치한다. 종료월 2024.02는 현행 적용값이다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623911984872000",
+     "source_path": "data/pdf_text/I0000000000000001623911984872000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      44
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-882호",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-40BL)",
+      " 공공주택 특별법 제35조제1항에 따라 인천경제자유구역 영종지구 A-40BL 민간참여 공공주택",
+      "건설사업 계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "      2021년 6월 22일",
+      "                국토교통부장관",
+      "1. 사 업 명 : 인천경제자유구역 영종지구 A-40BL 민간참여 공공주택 건설사업",
+      "ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김현준",
+      "                                 한신공영(주) 대표 전재식",
+      "                                 우미건설(주) 대표 배영한",
+      "                                 이수건설(주) 대표 제민호",
+      "                                 (주)우석건설 대표 박해상, 김영삼",
+      "ㅇ 주 소 : 경상남도 진주시 충의로 19(충무공동)",
+      "            경기도 용인시 처인구 백암면 덕평로82",
+      "            전라남도 장성군 장성읍 영천로 144, 2층",
+      "            서울특별시 서초구 사평대로 84(반포동, 이수화학)",
+      "            충청남도 공주시 관골1길 49, 2층(신관동)",
+      "2. 사업개요",
+      "      구 분                  기 정                      변 경            비 고",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-40BL)",
+      "가. 대지위치                                             좌 동              -",
+      "                     영종하늘도시 내 A-40BL",
+      "나. 사업면적",
+      "                        63,271.00                 63,272.60       증 1.60",
+      "(㎡)",
+      " 다. 대지면적",
+      "                        63,271.00                 63,272.60       증 1.60",
+      "(㎡)",
+      " 라. 연 면 적",
+      "                        129,635.66                134,316.77     증 4,681.11",
+      "(㎡)",
+      "                       아파트 11개동                아파트 12개동",
+      "마. 사업규모         (공공분양 860세대, 13∼20층)      (공공분양 870세대, 14∼22층)       -",
+      "                      및 부대ㆍ복리시설               및 부대ㆍ복리시설",
+      "바. 구 조                철근콘크리트 벽식구조                    좌동              -",
+      "3. 사 업 비 : 283,702,341천원(주택도시기금 65,250,000천원)",
+      "4. 사업기간 : 사업승인고시일 ∼ 2024.02.",
+      "5. 기 타 : 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에",
+      "비치하여 토지소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      2,
+      284
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-410호",
+      " 인천영종 A40BL",
+      "                  인천광역시 중구 중산동 일원                                 아파트 11개동(공공분양 '12.12.∼ '12.12.∼",
+      "공공주택(공공분양)                               63,271.00   63,271.00",
+      "                   영종하늘도시 내 A40BL                                860세대) 및 부대복리시설 '21.03. '24.12.",
+      "                공공주택건설 사업계획 변경승인(순천도시첨단 등 61개 블록)"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001590553197199000",
+    "target_index": 0,
+    "date": "2020-05-29",
+    "notice_no": "국토교통부고시 제2020-410호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-882호",
+   "date": "2021-06-22",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001624005553472000&tocId=I0000000000000001623911984872000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD+%EC%98%81%EC%A2%85%EC%A7%80%EA%B5%AC+A-40BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천경제자유구역 영종",
+   "block": "A-40BL",
+   "project_name": "인천경제자유구역 영종지구 A-40BL 민간참여 공공주택 건설사업 ᄋ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김현준 한신공영(주) 대표 전재식 우미건설(주) 대표 배영한 이수건설(주) 대표 제민호 (주)우석건설 대표 박해상, 김영삼 ᄋ 주 소 : 경상남도 진주시 충의로 19(충무공동) 경기도 용인시 처인구 백암면 덕평로82 전라남도 장성군 장성읍 영천로 144, 2층 서울특별시 서초구 사평대로 84(반포동, 이수화학) 충청남도 공주시 관골1길 49, 2층(신관동)",
+   "project_id": "인천영종하늘도시|A40BL"
+  },
+  {
+   "content_id": "I0000000000000001625530694908000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A10BL 기정 602세대·43,963㎡와 종료월 2022.03이 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001625530694908000",
+     "source_path": "data/pdf_text/I0000000000000001625530694908000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-946호",
+      "           공공주택건설 사업계획 변경승인(인천 영종하늘도시 내 A10BL)",
+      "『공공주택 특별법』제35조제1항에 따라 인천 영종하늘도시 내 A10BL 공공주택 건설(공공분양) 사",
+      "업계획을 변경승인 하였기에 다음과 같이 고시합니다.",
+      "   2021년 7월 09일",
+      "              국토교통부장관",
+      "1. 사 업 명 : 인천 영종하늘도시 내 A10BL",
+      "2. 사업시행자",
+      "ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김현준",
+      "ㅇ 주 소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "     구 분                 당 초                   변 경                 비 고",
+      "                  인천광역시 중구 중산동 일원",
+      "가. 대지 위치                                       좌동                   -",
+      "           공공주택건설 사업계획 변경승인(인천 영종하늘도시 내 A10BL)",
+      "나. 사업면적(m²)            43,963.00             43,962.00             감 1",
+      "다. 대지면적(m²)            43,963.00             43,962.00             감 1",
+      "라. 연면적(m²)             87,838.20             92,262.62        증 4,424.42",
+      "                  아파트 7개동(공공분양 602세   아파트 7개동(공공분양 600세",
+      "마. 사업 규모                                                            -",
+      "                    대) 및 부대ㆍ복리시설         대) 및 부대ㆍ복리시설",
+      "바. 구조               철근콘크리트 벽식구조                좌동                   -",
+      "4. 사 업 비",
+      "(변경전) : 159,896,771천원 (주택도시기금 45,150,000천원)",
+      "(변경후) : 221,476,385천원 (주택도시기금 45,000,000천원)",
+      "5. 사업기간 :",
+      "(변경전) : 2012.02 ∼ 2022. 03. (변경후) : 2012.12 ∼ 2024. 03.(사용검사예정일)",
+      "6. 기 타 : 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5800)에",
+      "비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                   아파트 7개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        43,963.00 43,963.00 (공공분양 602세대) 및    ‘12.12",
+      "   A10BL       영종하늘도시내 A10BL                                부대복리시설        ～‘22.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001513822556971000",
+    "target_index": 0,
+    "date": "2017-11-17",
+    "notice_no": "국토교통부고시 제2017-744호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-946호",
+   "date": "2021-07-09",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625642925060000&tocId=I0000000000000001625530694908000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C+%EC%98%81%EC%A2%85%ED%95%98%EB%8A%98%EB%8F%84%EC%8B%9C+%EB%82%B4+A10BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천 영종하늘도시 내",
+   "block": "A10BL",
+   "project_name": "인천 영종하늘도시 내 A10BL",
+   "project_id": "인천영종하늘도시|A10BL"
+  },
+  {
+   "content_id": "I0000000000000001640740647098000",
+   "notice_no": "국토교통부고시 제2021-1498호",
+   "date": "2022-01-03",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A60BL",
+   "project_name": "인천영종 A60BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640740647098000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A60BL%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A60",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 675.0,
+     "current_before": 675.0,
+     "current_after": 675.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41624.9,
+     "current_before": 41624.9,
+     "current_after": 41624.9
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41624.9,
+     "current_before": 41624.9,
+     "current_after": 41624.9
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 105195.17,
+     "current_before": 105195.17,
+     "current_after": 104729.66
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609217116038000",
+    "notice_no": "국토교통부고시 제2020-1100호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640740647098000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640740647098000.txt",
+     "lines": [
+      3,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천영종 A60BL)",
+      "아파트 9개동 675세대",
+      "나. 사업면적(㎡)             41,624.90                       좌 동           -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217116038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116038000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A60BL)",
+      "ㅇ 사 업 규 모 : 공공분양 9개동(675호, 8∼25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 41,624.90㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001640741291827000",
+   "notice_no": "국토교통부고시 제2021-1500호",
+   "date": "2022-01-03",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A33BL",
+   "project_name": "인천영종 A33BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640741291827000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A33BL%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A33",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 447.0,
+     "current_before": 447.0,
+     "current_after": 447.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33467.0,
+     "current_before": 33467.0,
+     "current_after": 33467.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33467.0,
+     "current_before": 33467.0,
+     "current_after": 33467.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 71501.06,
+     "current_before": 71501.06,
+     "current_after": 71618.17
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609217115996000",
+    "notice_no": "국토교통부고시 제2020-1099호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640741291827000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640741291827000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천영종 A33BL)",
+      "마. 사업규모            (공공분양 447세대, 7∼20층) 및   (공공분양 447호, 11∼19층) 및 부    감 2개동",
+      "나. 사업면적(㎡)                33,467.00                  좌동                  -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115996000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115996000.txt",
+     "lines": [
+      18,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A33BL)",
+      "ㅇ 사 업 규 모 : 공공분양 10개동(447호, 7∼20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 33,467.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001641027968102000",
+   "notice_no": "국토교통부고시 제2021-1543호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "인천영종",
+   "block": "A37BL",
+   "project_name": "인천영종 A37BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641027968102000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A37BL%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A37",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-991호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641027968102000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641027968102000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A37BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(공공분양 514세대, 10~20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 37,696.80㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001645601799641000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A24BL 638세대·46,631㎡와 기정 종료월 2022.03이 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001645601799641000",
+     "source_path": "data/pdf_text/I0000000000000001645601799641000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      24
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-106호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천영종하늘도시 공공주택지구 내 A24BL 및 A62BL에 대하",
+      "                                                    아파트 8 개동       '12.12. '12.12.",
+      "공공주택지구 내    인천광역시 중구 중산동 일원   46,631.0",
+      "                                         46,631.00 ( 공공분양 638 세대) 및 ∼     ∼",
+      "  A24BL       영종하늘도시내 A24BL       0",
+      "                                                     부대복리시설        '22.03. '28.06.",
+      "           공공주택건설 사업계획 변경승인(인천영종 A24BL, A62BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                   아파트 8개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        46,631.00 46,631.00 (공공분양 638세대) 및   ‘12.12",
+      "   A24BL       영종하늘도시내 A24BL                                부대복리시설        ～‘22.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001513822556971000",
+    "target_index": 1,
+    "date": "2017-11-17",
+    "notice_no": "국토교통부고시 제2017-744호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-106호",
+   "date": "2022-02-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001645690252414000&tocId=I0000000000000001645601799641000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A24BL%2C+A62BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종하늘도시",
+   "block": "A24BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A24BL 공공주택건설사업",
+   "project_id": "인천영종하늘도시|A24BL"
+  },
+  {
+   "content_id": "I0000000000000001645601799641000",
+   "target_index": 1,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A62BL 792세대·58,316㎡와 기정 종료월 2022.03이 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001645601799641000",
+     "source_path": "data/pdf_text/I0000000000000001645601799641000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-106호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천영종하늘도시 공공주택지구 내 A24BL 및 A62BL에 대하",
+      "                                                    아파트 11 개동      '12.12. '12.12.",
+      "공공주택지구 내    인천광역시 중구 중산동 일원   58,316.0",
+      "                                         58,316.00 ( 공공분양 792 세대) 및 ∼     ∼",
+      "  A62BL       영종하늘도시내 A62BL       0",
+      "                                                     부대복리시설        '22.03. '28.06.",
+      "           공공주택건설 사업계획 변경승인(인천영종 A24BL, A62BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      15,
+      45
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      " 인천영종하늘도시                                                  아파트 11개동",
+      " 공공주택지구 내     인천광역시 중구 중산동 일원        58,316.00 58,316.00 (공공분양 792세대) 및   ‘12.12",
+      "   A62BL       영종하늘도시내 A62BL                                부대복리시설        ～‘22.03"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001513822556971000",
+    "target_index": 4,
+    "date": "2017-11-17",
+    "notice_no": "국토교통부고시 제2017-744호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-106호",
+   "date": "2022-02-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001645690252414000&tocId=I0000000000000001645601799641000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A24BL%2C+A62BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종하늘도시",
+   "block": "A62BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A62BL 공공주택건설사업",
+   "project_id": "인천영종하늘도시|A62BL"
+  },
+  {
+   "content_id": "I0000000000000001652998155256000",
+   "notice_no": "국토교통부고시 제2022-272호",
+   "date": "2022-05-25",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A-37BL",
+   "project_name": "인천영종 A-37BL 공공주택 건설사업(공공분양) (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001653287321768000&tocId=I0000000000000001652998155256000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A-37BL%2C+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A37",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 514.0,
+     "current_before": 514.0,
+     "current_after": 514.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37696.8,
+     "current_before": 37696.8,
+     "current_after": 37696.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37696.8,
+     "current_before": 37696.8,
+     "current_after": 37696.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 79425.06,
+     "current_before": 79425.06,
+     "current_after": 79757.98
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001641027968102000",
+    "notice_no": "국토교통부고시 제2021-1543호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001652998155256000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001652998155256000.txt",
+     "lines": [
+      3,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (인천영종 A-37BL, 공공분양)",
+      "아파트 8개동 (공공분양 514세대, 지하1         아파트 9개동 (공공분양 514세대, 지하1",
+      "사업면적             37,696.80㎡                           좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641027968102000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641027968102000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천영종 A37BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(공공분양 514세대, 10~20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 37,696.80㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001663738676118000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A42BL 930세대·50,701.20㎡·연면적 143,544.53㎡ 및 종료월 2024.03이 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001663738676118000",
+     "source_path": "data/pdf_text/I0000000000000001663738676118000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      50
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-532호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택",
+      "건설 사업계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "     2022년 09월 26일",
+      "                  국토교통부장관",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-42BL)",
+      " 1. 사 업 명 : 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "     구분                      기    정                               변   경               비고",
+      "시행자의 명칭 한국토지주택공사 사장 직무대행 장충모 한국토지주택공사 사장 직무대행 이정관",
+      "   및         ㈜서한 대표 조종수         ㈜서한 대표 조종수, 정우필",
+      " 대표자 성명 동양종합건설(주) 대표 최종해, 변영식 동양종합건설(주) 대표 최종해, 변영식",
+      "                   경상남도 진주시 충의로 19(충무공동)",
+      "                   대구광역시 수성구 명덕로 415,",
+      " 소 재        지                                                     좌   동",
+      "                     수성동2가, 서한빌딩",
+      "                      대구광역시 달서구",
+      "                    달구벌대로 1611(감삼동)",
+      " 3. 사업개요",
+      "     구분                      기    정                               변   경               비고",
+      " 『공공주택 특별법』제35조제1항에 따라 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택",
+      " 대지위치                                                 좌   동",
+      "                영종하늘도시 내 A-42BL",
+      " 사업면적               50,701.20㎡                        좌 동",
+      " 대지면적               50,701.20㎡                        좌 동",
+      " 연 면 적             143,544.53㎡                      143,690.82㎡           증 146.29㎡",
+      "            아파트 9개동 (공공분양 930세대, 22층~29층)",
+      " 사업규모                                                 좌   동",
+      "                  및 부대․복리시설",
+      " 구      조        철근콘크리트 벽식구조                          좌   동",
+      " 4. 사 업 비 : 279,947,895천원 (주택도시기금 69,750,000천원) (변경없음)",
+      " 5. 사업기간 : (기 정) 사업승인고시일 ∼ 2024.03.",
+      "                (변 경) 사업승인고시일 ∼ 2024.05. (증 2개월)",
+      " 6. 기       타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(032-890-536",
+      "                3)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다.",
+      "                                            - 1 -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001616738081501000",
+     "source_path": "data/pdf_text/I0000000000000001616738081501000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      42
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-271호",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-42BL)",
+      "『공공주택 특별법』제35조제1항에 따라 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택",
+      "건설사업 계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "      2021년 3월 31일",
+      "                국토교통부장관",
+      "1. 사 업 명 : 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업",
+      "2. 사업시행자",
+      "ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 직무대행 장충모",
+      "                     ㈜서한 대표 조종수",
+      "                     동양종합건설(주) 대표 최종해, 변영식",
+      "ㅇ 주 소 : 경상남도 진주시 충의로 19(충무공동)",
+      "            대구광역시 수성구 명덕로 415, 수성동2가, 서한빌딩",
+      "            대구광역시 달서구 달구벌대로 1611(감삼동)",
+      "3. 사업개요",
+      "      구 분                  기 정                      변 경          비 고",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-42BL)",
+      "가. 대지위치                                             좌 동            -",
+      "                     영종하늘도시 내 A-42BL",
+      "나. 사업면적",
+      "                        50,700.00                 50,701.20     증 1.20",
+      "(㎡)",
+      " 다. 대지면적",
+      "                        50,700.00                 50,701.20     증 1.20",
+      "(㎡)",
+      " 라. 연 면 적",
+      "                        137,154.01                143,544.53   증 6,390.52",
+      "(㎡)",
+      "                       아파트 6개동                   아파트 9개동",
+      "마. 사업규모         (공공분양 914세대, 27∼37층)    (공공분양 930세대, 22∼29층)       -",
+      "                      및 부대ㆍ복리시설                 및 부대ㆍ복리시설",
+      "바. 구 조               철근콘크리트 벽식구조                     좌동            -",
+      "4. 사 업 비 : 279,947,895천원(주택도시기금 69,750,000천원)",
+      "5. 사업기간 : 사업승인고시일 ∼ 2024.03.",
+      " 6. 기 타 : 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에 비치하여",
+      "토지소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001616738081501000",
+    "target_index": 0,
+    "date": "2021-03-31",
+    "notice_no": "국토교통부고시 제2021-271호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-532호",
+   "date": "2022-09-26",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001663813939608000&tocId=I0000000000000001663738676118000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD+%EC%98%81%EC%A2%85%EC%A7%80%EA%B5%AC+A-42BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천경제자유구역 영종",
+   "block": "A-42BL",
+   "project_name": "인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업 (변경없음)",
+   "project_id": "인천영종하늘도시|A42BL"
+  },
+  {
+   "content_id": "I0000000000000001714452399893000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A42BL 930세대·50,701.20㎡·143,690.82㎡ 및 종료월 2024.05가 일치하며 경미한 변경이다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001714452399893000",
+     "source_path": "data/pdf_text/I0000000000000001714452399893000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-229호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택",
+      "건설 사업계획의 경미한 변경사항을 다음과 같이 고시합니다.",
+      "   2024년 05월 03일",
+      "              국토교통부장관",
+      "    공공주택건설 사업계획 경미한 변경(인천경제자유구역 영종지구 A-42BL)",
+      " 1. 사 업 명 : 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업 (변경없음)",
+      " 2. 사업시행자(변경)",
+      "    구분                기    정                          변 경           비고",
+      "             한국토지주택공사 사장 직무대행 이정관             한국토지주택공사 사장 이한준",
+      "시행자의 명칭",
+      "   및            ㈜서한 대표 조종수, 정우필                        좌동",
+      " 대표자 성명",
+      "             동양종합건설(주) 대표 최종해, 변영식                      -",
+      "              경상남도 진주시 충의로 19(충무공동)                    좌동",
+      "               대구광역시 수성구 명덕로 415,",
+      " 소 재     지                                             좌동",
+      "                  수성동2가, 서한빌딩",
+      "                  대구광역시 달서구",
+      "◉국토교통부고시 제2024-229호",
+      "                달구벌대로 1611(감삼동)",
+      " 3. 사업개요(변경없음)",
+      "   구분                                      내 용",
+      "  대지위치                      인천경제자유구역 영종지구 영종하늘도시 내 A-42BL",
+      "  사업면적                                   50,701.20㎡",
+      "  대지면적                                   50,701.20㎡",
+      "  연 면 적                                  143,690.82㎡",
+      "  사업규모                    아파트 9개동 (공공분양 930세대, 22층~29층) 및 부대․복리시설",
+      "  구   조                               철근콘크리트 벽식구조",
+      " 4. 사 업 비 : 279,947,895천원 (주택도시기금 69,750,000천원) (변경없음)",
+      " 5. 사업기간 : 사업승인고시일 ∼ 2024.05. (변경없음)",
+      " 6. 기    타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(032-890-",
+      "             5363)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다.",
+      " ※ 경미한 변경내역 : 조경면적 변경(23,477.28㎡→23,512.58㎡). 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001663738676118000",
+     "source_path": "data/pdf_text/I0000000000000001663738676118000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      50
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-532호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택",
+      "건설 사업계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "     2022년 09월 26일",
+      "                  국토교통부장관",
+      "        공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-42BL)",
+      " 1. 사 업 명 : 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "     구분                      기    정                               변   경               비고",
+      "시행자의 명칭 한국토지주택공사 사장 직무대행 장충모 한국토지주택공사 사장 직무대행 이정관",
+      "   및         ㈜서한 대표 조종수         ㈜서한 대표 조종수, 정우필",
+      " 대표자 성명 동양종합건설(주) 대표 최종해, 변영식 동양종합건설(주) 대표 최종해, 변영식",
+      "                   경상남도 진주시 충의로 19(충무공동)",
+      "                   대구광역시 수성구 명덕로 415,",
+      " 소 재        지                                                     좌   동",
+      "                     수성동2가, 서한빌딩",
+      "                      대구광역시 달서구",
+      "                    달구벌대로 1611(감삼동)",
+      " 3. 사업개요",
+      "     구분                      기    정                               변   경               비고",
+      " 『공공주택 특별법』제35조제1항에 따라 인천경제자유구역 영종지구 A-42BL 민간참여 공공주택",
+      " 대지위치                                                 좌   동",
+      "                영종하늘도시 내 A-42BL",
+      " 사업면적               50,701.20㎡                        좌 동",
+      " 대지면적               50,701.20㎡                        좌 동",
+      " 연 면 적             143,544.53㎡                      143,690.82㎡           증 146.29㎡",
+      "            아파트 9개동 (공공분양 930세대, 22층~29층)",
+      " 사업규모                                                 좌   동",
+      "                  및 부대․복리시설",
+      " 구      조        철근콘크리트 벽식구조                          좌   동",
+      " 4. 사 업 비 : 279,947,895천원 (주택도시기금 69,750,000천원) (변경없음)",
+      " 5. 사업기간 : (기 정) 사업승인고시일 ∼ 2024.03.",
+      "                (변 경) 사업승인고시일 ∼ 2024.05. (증 2개월)",
+      " 6. 기       타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(032-890-536",
+      "                3)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다.",
+      "                                            - 1 -"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001663738676118000",
+    "target_index": 0,
+    "date": "2022-09-26",
+    "notice_no": "국토교통부고시 제2022-532호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-229호",
+   "date": "2024-05-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001714551132966000&tocId=I0000000000000001714452399893000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-229%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천경제자유구역 영종",
+   "block": "A-42BL",
+   "project_name": "인천경제자유구역 영종지구 A-42BL 민간참여 공공주택 건설사업 (변경없음)",
+   "project_id": "인천영종하늘도시|A42BL"
+  },
+  {
+   "content_id": "I0000000000000001721190545999000",
+   "notice_no": "국토교통부고시 제2024-386호",
+   "date": "2024-07-22",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A33BL",
+   "project_name": "인천영종 A33BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001721290092741000&tocId=I0000000000000001721190545999000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-386%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A33",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 447.0,
+     "current_before": 447.0,
+     "current_after": 447.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33467.0,
+     "current_before": 33467.0,
+     "current_after": 33467.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33467.0,
+     "current_before": 33467.0,
+     "current_after": 33467.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 71618.17,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640741291827000",
+    "notice_no": "국토교통부고시 제2021-1500호",
+    "date": "2022-01-03",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001721190545999000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001721190545999000.txt",
+     "lines": [
+      39,
+      42
+     ],
+     "excerpts": [
+      "인천영종 A33BL     인천광역시 중구                                                            사업승인 사업승인",
+      "447호, 11~19층)    김현준    이한준",
+      "공공주택 건설사업     중산동 영종하늘도시     33,467.00   33,467.00                                 고시일~ 고시일~"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640741291827000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640741291827000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천영종 A33BL)",
+      "마. 사업규모            (공공분양 447세대, 7∼20층) 및   (공공분양 447호, 11∼19층) 및 부    감 2개동",
+      "나. 사업면적(㎡)                33,467.00                  좌동                  -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001721190545999000",
+   "notice_no": "국토교통부고시 제2024-386호",
+   "date": "2024-07-22",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A60BL",
+   "project_name": "인천영종 A60BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001721290092741000&tocId=I0000000000000001721190545999000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-386%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 1,
+   "district": "인천영종하늘도시",
+   "project_id": "인천영종하늘도시|A60",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 675.0,
+     "current_before": 675.0,
+     "current_after": 675.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41624.9,
+     "current_before": 41624.9,
+     "current_after": 41624.9
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41624.9,
+     "current_before": 41624.9,
+     "current_after": 41624.9
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 104729.66,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640740647098000",
+    "notice_no": "국토교통부고시 제2021-1498호",
+    "date": "2022-01-03",
+    "target_index": 0,
+    "district": "인천영종하늘도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001721190545999000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001721190545999000.txt",
+     "lines": [
+      39,
+      50
+     ],
+     "excerpts": [
+      "인천영종 A33BL     인천광역시 중구                                                            사업승인 사업승인",
+      "(영종하늘도시                                675세대) 및       김현준    이한준",
+      "공공주택 건설사업                    41,624.90   41,624.90                                 고시일~ 고시일~"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640740647098000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640740647098000.txt",
+     "lines": [
+      3,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천영종 A60BL)",
+      "아파트 9개동 675세대",
+      "나. 사업면적(㎡)             41,624.90                       좌 동           -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001732260978130000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A33BL 447세대·33,467㎡ 및 종료월 2025.03이 직전 변경 행과 일치하며 경미한 변경이다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001732260978130000",
+     "source_path": "data/pdf_text/I0000000000000001732260978130000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-663호",
+      " 『공공주택 특별법』제35조제1항 및 『주택법』제15조제4항의 규정에 따라 인천영종 A33BL 공공",
+      "주택건설 사업계획의 경미한 사항 변경을 다음과 같이 고시합니다.",
+      "   2024년 11월 27일",
+      "              국토교통부장관",
+      "              공공주택건설 사업계획 경미한 변경(인천영종 A33BL)",
+      "1. 사 업 명 : 인천영종 A33BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이 한 준",
+      " ㅇ 주   소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "       구분              기정                     변경     비고",
+      "                   인천광역시 중구 중산동",
+      "가. 대지위치                                       좌동      -",
+      "                 영종하늘도시 내 A33BL",
+      "나. 사업면적(㎡)           33,467.00                좌동      -",
+      "다. 대지면적(㎡)           33,467.00                좌동      -",
+      "라. 연 면 적(㎡)          71,618.17                좌동      -",
+      "                    아파트 8개동",
+      "마. 사업규모         (공공분양 447호, 11∼19층)           좌동      -",
+      "                    및 부대·복리시설",
+      "바. 구    조          철근콘크리트 벽식구조                좌동      -",
+      "4. 사 업 비 : 181,050,278천원 (주택도시기금 : 33,525,000천원)",
+      "5. 사업기간 : 사업승인고시일 ∼ 2025.03.",
+      "6. 기 타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(032-890-5363)에",
+      "        비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다.",
+      " ※ 건축면적 변경 : 5,801.86㎡ → 5,888.22㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001721190545999000",
+     "source_path": "data/pdf_text/I0000000000000001721190545999000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      43
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-386호",
+      " 인천영종 A33BL     인천광역시 중구                                                            사업승인 사업승인",
+      "                                                      8개동(공공분양          LH     LH",
+      " 공공주택 건설사업     중산동 영종하늘도시     33,467.00   33,467.00                                 고시일~ 고시일~",
+      "                                                      447호, 11~19층)    김현준    이한준",
+      "   (공공분양)        내 A33BL                                                             `24.08. `25.03.",
+      "                   B2BL)                               및 부대·복리시설"
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 3,
+   "predecessor": {
+    "content_id": "I0000000000000001721190545999000",
+    "target_index": 0,
+    "date": "2024-07-22",
+    "notice_no": "국토교통부고시 제2024-386호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-663호",
+   "date": "2024-11-27",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732517891286000&tocId=I0000000000000001732260978130000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-663%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천영종",
+   "block": "A33BL",
+   "project_name": "인천영종 A33BL 공공주택 건설사업(공공분양)",
+   "project_id": "인천영종하늘도시|A33"
+  },
+  {
+   "content_id": "I0000000000000001762151464065000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A24BL 기정 638세대·46,631㎡ 및 종료월 2028.06이 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001762151464065000",
+     "source_path": "data/pdf_text/I0000000000000001762151464065000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      47
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-641호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 영종하늘도시 내 A-24BL 공공주택 건설사업",
+      "(공공분양) 계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "   2025년 11월 06일",
+      "                 국토교통부장관",
+      "                 공공주택건설 사업계획 변경승인(인천영종 A-24BL)",
+      "1. 사 업 명 : 인천영종 A-24BL 공동주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "       구    분                 기       정               변       경       비      고",
+      " 가. 시행자의 명칭 및           한국토지주택공사                한국토지주택공사",
+      "    대표자 성명                사장 김현준               사장 직무대행 이상욱",
+      "                      경상남도 진주시 충의로 19",
+      " 나. 주 소                                               좌동",
+      "                          (충무공동)",
+      "3. 사업개요",
+      "       구    분                 기       정               변       경       비      고",
+      "                  인천광역시 중구 중산동 일원",
+      " 가. 대지위치                                            좌 동                 -",
+      "                  (영종하늘도시 내 A-24BL)",
+      " 나. 사업면적(㎡)            46,631.00                 46,628.90           감 2.1",
+      " 다. 대지면적(㎡)               46,631.00              46,628.90           감 2.1",
+      " 라. 연 면 적(㎡)              92,478.32               100,231.76    증 7,753.44",
+      "                  공동주택 8개동(공공분양 638세대, 공동주택 8개동(공공분양 641세대,",
+      "                                                                세대수 증 3",
+      " 마. 사업규모          지하1층, 지상11～25층 이하) 및 부대‧ 지하1층, 지상14～22층 이하) 및",
+      "                                                                 층수 변경",
+      "                  복리시설                     부대‧복리시설",
+      " 바. 구       조            철근콘크리트                     좌 동                 -",
+      " 아. 사업비(천원)             170,272,535             375,653,778       증)205,381,243",
+      "  (주택도시기금)              (47,850,000)            (48,075,000)        (225,000)",
+      "4. 사업기간 : 2012.12. ～ 2028.06.",
+      "5. 기       타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(1600-1004)",
+      "                에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001645601799641000",
+     "source_path": "data/pdf_text/I0000000000000001645601799641000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      24
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-106호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천영종하늘도시 공공주택지구 내 A24BL 및 A62BL에 대하",
+      "                                                    아파트 8 개동       '12.12. '12.12.",
+      "공공주택지구 내    인천광역시 중구 중산동 일원   46,631.0",
+      "                                         46,631.00 ( 공공분양 638 세대) 및 ∼     ∼",
+      "  A24BL       영종하늘도시내 A24BL       0",
+      "                                                     부대복리시설        '22.03. '28.06.",
+      "           공공주택건설 사업계획 변경승인(인천영종 A24BL, A62BL)"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001645601799641000",
+    "target_index": 0,
+    "date": "2022-02-28",
+    "notice_no": "국토교통부고시 제2022-106호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-641호",
+   "date": "2025-11-06",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001762247009757000&tocId=I0000000000000001762151464065000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-641%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A-24BL",
+   "project_name": "인천영종 A-24BL 공동주택 건설사업(공공분양)",
+   "project_id": "인천영종하늘도시|A24BL"
+  },
+  {
+   "content_id": "I0000000000000001772000134239000",
+   "target_index": 0,
+   "district": "인천영종하늘도시",
+   "status": "연결",
+   "reason": "A62BL 기정 792세대·58,316㎡ 및 종료월 2028.06이 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001772000134239000",
+     "source_path": "data/pdf_text/I0000000000000001772000134239000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      48
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2026-102호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천경제자유구역 영종하늘도시 내 A62BL 건설",
+      "사업(공공분양) 계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "   2026년 03월 03일",
+      "                 국토교통부장관",
+      "                공공주택 건설사업 사업계획 변경승인(인천영종 A62BL)",
+      "1. 사 업 명 : 인천영종 A62BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "      구 분                기 정                     변 경                     비 고",
+      " 가. 시행자의 명칭           한국토지주택공사                   좌 동                      -",
+      " 나. 대표자 성명             사장 김현준                사장 직무대행 조경숙                  -",
+      "                    경상남도 진주시 충의로 19",
+      " 다. 주소                                              좌 동                    -",
+      "                        (충무공동)",
+      "3. 사업개요",
+      "      구 분                기 정                     변 경                     비 고",
+      "                   인천광역시 중구 중산동 일원",
+      " 가. 대지위치                                            좌 동                    -",
+      "                   (영종하늘도시 내 A62BL)",
+      " 나. 사업면적(m2)             58,316.00                58,335.60             증) 19.6",
+      " 다. 대지면적(m2)             58,316.00                58,335.60             증) 19.6",
+      " 라. 연 면 적(m2)            119,921.99              125,248.08           증) 5,326.09",
+      "                   공동주택 11개 동(공공분양 공동주택 11개 동(공공분양",
+      " 마. 사업규모           792세대, 지하1층, 지상 10~24층) 792세대, 지하1층, 지상 15~20층)         -",
+      "                   및 부대·복리시설               및 부대·복리시설",
+      " 바. 구       조            철근콘크리트                     좌 동                    -",
+      " 사. 사 업 비(천원)           208,485,294              495,176,776         증) 286,691,482",
+      "   (주택도시기금)             (59,400,000)             (72,180,000)        증) 12,780,000",
+      "                      사업승인고시일 ~                사업승인고시일 ~",
+      " 아. 사업기간                                                               증) 18개월",
+      "                        2028.6.                  2029.12.",
+      "4. 기    타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(1600-1004)에",
+      "  비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001645601799641000",
+     "source_path": "data/pdf_text/I0000000000000001645601799641000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-106호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천영종하늘도시 공공주택지구 내 A24BL 및 A62BL에 대하",
+      "                                                    아파트 11 개동      '12.12. '12.12.",
+      "공공주택지구 내    인천광역시 중구 중산동 일원   58,316.0",
+      "                                         58,316.00 ( 공공분양 792 세대) 및 ∼     ∼",
+      "  A62BL       영종하늘도시내 A62BL       0",
+      "                                                     부대복리시설        '22.03. '28.06.",
+      "           공공주택건설 사업계획 변경승인(인천영종 A24BL, A62BL)"
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001645601799641000",
+    "target_index": 1,
+    "date": "2022-02-28",
+    "notice_no": "국토교통부고시 제2022-106호",
+    "district": "인천영종하늘도시"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2026-102호",
+   "date": "2026-03-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001772092685391000&tocId=I0000000000000001772000134239000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-102%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%98%81%EC%A2%85+A62BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "인천영종",
+   "block": "A62BL",
+   "project_name": "인천영종 A62BL 공공주택 건설사업(공공분양)",
+   "project_id": "인천영종하늘도시|A62BL"
+  }
+ ]
+}
