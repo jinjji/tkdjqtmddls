@@ -1,0 +1,235 @@
+{
+  "district": "강원횡성",
+  "notice_count": 4,
+  "target_count": 4,
+  "records": [
+    {
+      "content_id": "00000000000000001605161113809000",
+      "notice_no": "국토교통부고시 제2020-812호",
+      "date": "2020-11-16",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605161113298000&tocId=00000000000000001605161113809000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-812%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EA%B0%95%EC%9B%90%ED%9A%A1%EC%84%B1%3E%29",
+      "district": "강원횡성",
+      "target_index": 0,
+      "district_label": "강원횡성",
+      "block": "1BL",
+      "confirmed_block": "1BL",
+      "project_name": "강원횡성 마을정비형 공공주택사업",
+      "project_id": "강원횡성|우천면 양적리 55-1|공공주택사업 60호",
+      "location": "강원도 횡성군 우천면 양적리 55-1번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 동일 사업·기정/변경값 대조",
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "최초승인 본문 텍스트에서 사업명과 양적리 55-1번지 사업을 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001605161113809000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113809000.txt",
+          "lines": [
+            39,
+            55
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2020-812호",
+            "ㅇ 대 지 위 치 : 강원도 횡성군 우천면 양적리 55-1번지 일원"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001682471007122000",
+      "notice_no": "국토교통부고시 제2023-223호",
+      "date": "2023-05-01",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001682576592984000&tocId=I0000000000000001682471007122000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-223%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EC%9B%90%ED%9A%A1%EC%84%B1%29%29",
+      "district": "강원횡성",
+      "target_index": 0,
+      "district_label": "강원횡성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원횡성 마을정비형 공공주택사업",
+      "project_id": "강원횡성|우천면 양적리 55-1|공공주택사업 60호",
+      "location": "강원도 횡성군 우천면 양적리 55-1번지 일원",
+      "predecessor": {
+        "content_id": "00000000000000001605161113809000",
+        "notice_no": "국토교통부고시 제2020-812호",
+        "date": "2020-11-16",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605161113298000&tocId=00000000000000001605161113809000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-812%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EA%B0%95%EC%9B%90%ED%9A%A1%EC%84%B1%3E%29",
+        "district": "강원횡성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 동일 사업·기정/변경값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "동일 지구 사업의 후속 고시입니다. 위치, 세대수 및 사업개요의 기정값을 직전 고시와 대조했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001682471007122000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001682471007122000.txt",
+          "lines": [
+            1,
+            35
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2023-223호",
+            "가. 대지위치               강원도 횡성군 우천면 양적리 55-1번지 일원",
+            "행복주택 20세대) 및 부대․복리시설"
+          ]
+        },
+        {
+          "content_id": "00000000000000001605161113809000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113809000.txt",
+          "lines": [
+            39,
+            55
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2020-812호",
+            "ㅇ 대 지 위 치 : 강원도 횡성군 우천면 양적리 55-1번지 일원"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001714697255330000",
+      "notice_no": "국토교통부고시 제2024-239호",
+      "date": "2024-05-09",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001715065099900000&tocId=I0000000000000001714697255330000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-239%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원횡성",
+      "target_index": 0,
+      "district_label": "강원횡성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원횡성 마을정비형 공공주택사업",
+      "project_id": "강원횡성|우천면 양적리 55-1|공공주택사업 60호",
+      "location": "강원도 횡성군 우천면 양적리 55-1번지 일원",
+      "predecessor": {
+        "content_id": "I0000000000000001682471007122000",
+        "notice_no": "국토교통부고시 제2023-223호",
+        "date": "2023-05-01",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001682576592984000&tocId=I0000000000000001682471007122000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-223%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EC%9B%90%ED%9A%A1%EC%84%B1%29%29",
+        "district": "강원횡성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 동일 사업·기정/변경값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "동일 지구 사업의 후속 고시입니다. 위치, 세대수 및 사업개요의 기정값을 직전 고시와 대조했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001714697255330000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001714697255330000.txt",
+          "lines": [
+            1,
+            30
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-239호",
+            "나. 사업면적(㎡)           4,823.50㎡             4,778㎡",
+            "라. 연 면 적(㎡)         3,292.07㎡             3,391.94㎡",
+            "나. 사업면적(㎡)           4,823.50㎡             4,778㎡",
+            "라. 연 면 적(㎡)         3,292.07㎡             3,391.94㎡",
+            "60호) 및 부대․복리시설"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001682471007122000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001682471007122000.txt",
+          "lines": [
+            1,
+            35
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2023-223호",
+            "가. 대지위치               강원도 횡성군 우천면 양적리 55-1번지 일원",
+            "행복주택 20세대) 및 부대․복리시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001765504623788000",
+      "notice_no": "국토교통부고시 제2025-749호",
+      "date": "2025-12-17",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001765787081824000&tocId=I0000000000000001765504623788000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-749%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원횡성",
+      "target_index": 0,
+      "district_label": "강원횡성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원횡성 마을정비형 공공주택사업",
+      "project_id": "강원횡성|우천면 양적리 55-1|공공주택사업 60호",
+      "location": "강원도 횡성군 우천면 양적리 55-1번지 일원",
+      "predecessor": {
+        "content_id": "I0000000000000001714697255330000",
+        "notice_no": "국토교통부고시 제2024-239호",
+        "date": "2024-05-09",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001715065099900000&tocId=I0000000000000001714697255330000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-239%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+        "district": "강원횡성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 동일 사업·기정/변경값 대조",
+      "cycle": 1,
+      "order": 3,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "동일 지구 사업의 후속 고시입니다. 위치, 세대수 및 사업개요의 기정값을 직전 고시와 대조했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001765504623788000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001765504623788000.txt",
+          "lines": [
+            1,
+            35
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2025-749호",
+            "나. 사업면적(㎡)            4,778.00           좌동",
+            "라. 연면적(㎡)             3,391.94           좌동",
+            "60호) 및 부대·복리시설         좌동"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001714697255330000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001714697255330000.txt",
+          "lines": [
+            1,
+            30
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-239호",
+            "나. 사업면적(㎡)           4,823.50㎡             4,778㎡",
+            "라. 연 면 적(㎡)         3,292.07㎡             3,391.94㎡",
+            "나. 사업면적(㎡)           4,823.50㎡             4,778㎡",
+            "라. 연 면 적(㎡)         3,292.07㎡             3,391.94㎡",
+            "60호) 및 부대․복리시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    }
+  ]
+}

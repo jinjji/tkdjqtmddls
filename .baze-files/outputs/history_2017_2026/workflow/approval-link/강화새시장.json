@@ -1,0 +1,414 @@
+{
+  "district": "강화새시장",
+  "notice_count": 7,
+  "target_count": 7,
+  "records": [
+    {
+      "content_id": "00000000000000001528680876951000",
+      "notice_no": "국토교통부고시 제2017-864호",
+      "date": "2017-12-26",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513937442170000&tocId=00000000000000001528680876951000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-864%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%3C%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%3E%29",
+      "event_type": "최초승인",
+      "district_label": "강화새시장",
+      "block": "1BL",
+      "project_name": "강화새시장 마을정비형 공공주택사업 256",
+      "district": "강화새시장",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "project_id": "강화새시장|강화읍신문리226|행복주택40호",
+      "confirmed_block": "1BL",
+      "reason": "강화읍 신문리 226번지 일원, 40세대 규모의 강화새시장 마을정비형 행복주택 최초승인이다. 본문 면적과 규모를 확인했다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001528680876951000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001528680876951000.txt",
+          "lines": [
+            63,
+            77
+          ],
+          "excerpts": [
+            "신문리 226번지 일원",
+            "3,032.00",
+            "2,600.83",
+            "40세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001538024781795000",
+      "notice_no": "국토교통부고시 제2018-569호",
+      "date": "2018-09-27",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001537492231063000&tocId=00000000000000001538024781795000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-569%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%E3%80%88%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%E3%80%89%29",
+      "event_type": "변경승인",
+      "district_label": "강화새시장",
+      "block": "1BL",
+      "project_name": "강화새시장 마을정비형 공공주택사업",
+      "district": "강화새시장",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "00000000000000001528680876951000",
+        "notice_no": "국토교통부고시 제2017-864호",
+        "date": "2017-12-26",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513937442170000&tocId=00000000000000001528680876951000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-864%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%3C%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%3E%29",
+        "district": "강화새시장",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "명시적 선행 고시 인용 및 사업개요 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 3032.0,
+          "current_before": 3032.0,
+          "current_after": 3003.0
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 2600.83,
+          "current_before": 2600.83,
+          "current_after": 2614.47
+        },
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 40,
+          "current_before": 40,
+          "current_after": 40
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "강화새시장|강화읍신문리226|행복주택40호",
+      "confirmed_block": "1BL",
+      "reason": "본문이 제2017-864호(2017.12.26.)에 따른 같은 강화새시장 마을정비형 사업이라고 명시한다. 신문리 226번지, 40세대와 기정 면적 3,032.00㎡·연면적 2,600.83㎡가 2017년 본문과 이어지며, 변경 적용 사업면적은 3,003.00㎡다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001538024781795000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001538024781795000.txt",
+          "lines": [
+            22,
+            42
+          ],
+          "excerpts": [
+            "제2017-864",
+            "신문리 226번지 일원",
+            "3,032.00㎡",
+            "3,003.00㎡",
+            "2,600.83㎡",
+            "2,614.47㎡",
+            "40세대"
+          ]
+        },
+        {
+          "content_id": "00000000000000001528680876951000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001528680876951000.txt",
+          "lines": [
+            63,
+            77
+          ],
+          "excerpts": [
+            "신문리 226번지 일원",
+            "3,032.00",
+            "2,600.83",
+            "40세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001549845192950000",
+      "notice_no": "국토교통부고시 제2019-67호",
+      "date": "2019-02-12",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001549845188809000&tocId=00000000000000001549845192950000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-67%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%EC%A7%80%EA%B5%AC%E3%80%89%29",
+      "event_type": "변경승인",
+      "district_label": "강화새시장",
+      "block": "1BL",
+      "project_name": "강화새시장 마을정비형 공공주택사업",
+      "district": "강화새시장",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "00000000000000001538024781795000",
+        "notice_no": "국토교통부고시 제2018-569호",
+        "date": "2018-09-27",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001537492231063000&tocId=00000000000000001538024781795000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-569%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%E3%80%88%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%E3%80%89%29",
+        "district": "강화새시장",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 사업개요 기정·변경값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 3003.0,
+          "current_before": 3003.0,
+          "current_after": 3037.0
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 3003.0,
+          "current_before": 3003.0,
+          "current_after": 3037.0
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 2614.47,
+          "current_before": 2614.47,
+          "current_after": 2614.47
+        },
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 40,
+          "current_before": 40,
+          "current_after": 40
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "강화새시장|강화읍신문리226|행복주택40호",
+      "confirmed_block": "1BL",
+      "reason": "같은 사업명과 신문리 226번지, 40세대이며 제2018-569호 변경 적용 사업·대지면적 3,003.00㎡ 및 연면적 2,614.47㎡가 이번 고시의 기정값과 일치한다. 사업·대지면적 변경 적용값은 3,037.00㎡다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001549845192950000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001549845192950000.txt",
+          "lines": [
+            23,
+            38
+          ],
+          "excerpts": [
+            "신문리 226번지 일원",
+            "3,003.00",
+            "3,037.00",
+            "2,614.47",
+            "40세"
+          ]
+        },
+        {
+          "content_id": "00000000000000001538024781795000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001538024781795000.txt",
+          "lines": [
+            29,
+            42
+          ],
+          "excerpts": [
+            "신문리 226번지 일원",
+            "3,003.00㎡",
+            "2,614.47㎡",
+            "40세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001611551468030000",
+      "notice_no": "국토교통부고시 제2021-47호",
+      "date": "2021-01-27",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001611551467645000&tocId=00000000000000001611551468030000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-47%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+      "event_type": "변경승인",
+      "district_label": "강화새시장",
+      "block": "",
+      "project_name": "강화새시장 마을정비형 공공주택건설사업(행복주택)",
+      "district": "강화새시장",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": null,
+      "order": null,
+      "comparisons": {},
+      "candidates": [
+        {
+          "notice_no": "국토교통부고시 제2019-67호",
+          "content_id": "00000000000000001549845192950000",
+          "reason": "시간상 직전 강화새시장 후보이나 주소 표기 충돌로 연결 미확정"
+        }
+      ],
+      "status": "연결 보류",
+      "project_id": null,
+      "confirmed_block": null,
+      "reason": "본문의 사업명·규모는 강화새시장 행복주택 이력과 유사하지만, 제2019-67호까지 반복 확인되는 신문리 226번지와 266번지가 다르다. 주소 충돌을 정정 오기로 단정할 원문 근거가 없어 선행 관계를 확정하지 않는다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001611551468030000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001611551468030000.txt",
+          "lines": [
+            15,
+            30
+          ],
+          "excerpts": [
+            "강화새시장 마을정비형 공공주택건설사업(행복주택)",
+            "신문리",
+            "266번지 일원",
+            "3,037.00",
+            "2,743.94",
+            "40세대"
+          ]
+        }
+      ],
+      "followup": "전자관보에서 이 고시와 제2019-67호, 제2021-47호, 제2022-385호, 제2023-27호(해당 시)의 사업개요 주소·별표를 직접 대조한다. 신문리 226/266 표기의 원문 이미지와 정정 고시 유무를 확인하고, 주소가 같은 사업을 가리키는지 확인한 뒤 그 대상의 직전 적용 면적·연면적·세대수 및 고시 순서를 재검토한다."
+    },
+    {
+      "content_id": "I0000000000000001656392143367000",
+      "notice_no": "국토교통부고시 제2022-385호",
+      "date": "2022-07-01",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656392143367000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+A-5BL+%EB%93%B1+9%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+      "event_type": "변경승인",
+      "district_label": "강화새시장 마을정비형",
+      "block": "",
+      "project_name": "강화새시장 마을정비형 공공주택건설사업(행복주택)",
+      "district": "강화새시장",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": null,
+      "order": null,
+      "comparisons": {},
+      "candidates": [
+        {
+          "notice_no": "국토교통부고시 제2021-47호",
+          "content_id": "00000000000000001611551468030000",
+          "reason": "시간상 직전 강화새시장 후보이나 주소 표기 충돌로 연결 미확정"
+        }
+      ],
+      "status": "연결 보류",
+      "project_id": null,
+      "confirmed_block": null,
+      "reason": "본문의 사업명·규모는 강화새시장 행복주택 이력과 유사하지만, 이전 고시에서 확인되는 신문리 226번지와 현행 또는 중간 고시의 266번지 표기가 충돌한다. 주소 충돌을 정정 오기로 단정할 원문 근거가 없어 선행 관계를 확정하지 않는다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001656392143367000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001656392143367000.txt",
+          "lines": [
+            45,
+            51
+          ],
+          "excerpts": [
+            "강화새시장",
+            "신문리",
+            "226번지 일원",
+            "3,037.00",
+            "행복 40호"
+          ]
+        }
+      ],
+      "followup": "전자관보에서 이 고시와 제2019-67호, 제2021-47호, 제2022-385호, 제2023-27호(해당 시)의 사업개요 주소·별표를 직접 대조한다. 신문리 226/266 표기의 원문 이미지와 정정 고시 유무를 확인하고, 주소가 같은 사업을 가리키는지 확인한 뒤 그 대상의 직전 적용 면적·연면적·세대수 및 고시 순서를 재검토한다."
+    },
+    {
+      "content_id": "I0000000000000001673339468221000",
+      "notice_no": "국토교통부고시 제2023-27호",
+      "date": "2023-01-13",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673413868371000&tocId=I0000000000000001673339468221000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-27%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%28%EB%B3%80%EA%B2%BD%29+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%29%29",
+      "event_type": "변경승인",
+      "district_label": "강화새시장 공공주택지구",
+      "block": "",
+      "project_name": "강화새시장 마을정비형 공공주택건설사업(행복주택)",
+      "district": "강화새시장",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": null,
+      "order": null,
+      "comparisons": {},
+      "candidates": [
+        {
+          "notice_no": "국토교통부고시 제2022-385호",
+          "content_id": "I0000000000000001656392143367000",
+          "reason": "시간상 직전 강화새시장 후보이나 주소 표기 충돌로 연결 미확정"
+        }
+      ],
+      "status": "연결 보류",
+      "project_id": null,
+      "confirmed_block": null,
+      "reason": "본문의 사업명·규모는 강화새시장 행복주택 이력과 유사하지만, 이전 고시에서 확인되는 신문리 226번지와 현행 또는 중간 고시의 266번지 표기가 충돌한다. 주소 충돌을 정정 오기로 단정할 원문 근거가 없어 선행 관계를 확정하지 않는다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001673339468221000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001673339468221000.txt",
+          "lines": [
+            7,
+            29
+          ],
+          "excerpts": [
+            "강화새시장 마을정비형 공공주택건설사업(행복주택)",
+            "신문리",
+            "226번지 일원",
+            "3,037.00",
+            "2,989.00",
+            "40세대"
+          ]
+        }
+      ],
+      "followup": "전자관보에서 이 고시와 제2019-67호, 제2021-47호, 제2022-385호, 제2023-27호(해당 시)의 사업개요 주소·별표를 직접 대조한다. 신문리 226/266 표기의 원문 이미지와 정정 고시 유무를 확인하고, 주소가 같은 사업을 가리키는지 확인한 뒤 그 대상의 직전 적용 면적·연면적·세대수 및 고시 순서를 재검토한다."
+    },
+    {
+      "content_id": "I0000000000000001689240527385000",
+      "notice_no": "국토교통부고시 제2023-428호",
+      "date": "2023-07-19",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001689574227026000&tocId=I0000000000000001689240527385000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-428%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%28%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+      "event_type": "경미한 변경",
+      "district_label": "강화새시장",
+      "block": "",
+      "project_name": "강화새시장 마을정비형 공공주택건설사업",
+      "district": "강화새시장",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": null,
+      "order": null,
+      "comparisons": {},
+      "candidates": [
+        {
+          "notice_no": "국토교통부고시 제2023-27호",
+          "content_id": "I0000000000000001673339468221000",
+          "reason": "시간상 직전 강화새시장 후보이나 주소 표기 충돌로 연결 미확정"
+        }
+      ],
+      "status": "연결 보류",
+      "project_id": null,
+      "confirmed_block": null,
+      "reason": "본문의 사업명·규모는 강화새시장 행복주택 이력과 유사하지만, 이전 고시에서 확인되는 신문리 226번지와 현행 또는 중간 고시의 266번지 표기가 충돌한다. 주소 충돌을 정정 오기로 단정할 원문 근거가 없어 선행 관계를 확정하지 않는다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001689240527385000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001689240527385000.txt",
+          "lines": [
+            9,
+            29
+          ],
+          "excerpts": [
+            "강화새시장 마을정비형 공공주택건설사업",
+            "신문리",
+            "266번지 일원",
+            "2,989.00",
+            "2,964.80",
+            "40세대"
+          ]
+        }
+      ],
+      "followup": "전자관보에서 이 고시와 제2019-67호, 제2021-47호, 제2022-385호, 제2023-27호(해당 시)의 사업개요 주소·별표를 직접 대조한다. 신문리 226/266 표기의 원문 이미지와 정정 고시 유무를 확인하고, 주소가 같은 사업을 가리키는지 확인한 뒤 그 대상의 직전 적용 면적·연면적·세대수 및 고시 순서를 재검토한다."
+    }
+  ]
+}

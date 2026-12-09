@@ -1,0 +1,408 @@
+{
+  "district": "강원정선",
+  "notice_count": 4,
+  "target_count": 4,
+  "records": [
+    {
+      "content_id": "00000000000000001605161113764000",
+      "notice_no": "국토교통부고시 제2020-811호",
+      "date": "2020-11-16",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605161113298000&tocId=00000000000000001605161113764000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-811%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EA%B0%95%EC%9B%90%EC%A0%95%EC%84%A0%3E%29",
+      "district": "강원정선",
+      "target_index": 0,
+      "district_label": "강원정선",
+      "block": "1BL",
+      "project_name": "강원정선 마을정비형 공공주택사업",
+      "event_type": "최초승인",
+      "location": "강원도 정선군 정선읍 봉양리 65번지 일원",
+      "confirmed_block": "1BL",
+      "status": "이력 시작",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "comparisons": {},
+      "candidates": [],
+      "cycle": 1,
+      "order": 0,
+      "project_id": "강원정선|봉양리65|마을정비형 공공주택",
+      "review_stage": "텍스트 1차",
+      "reason": "최초승인 본문에서 봉양리 65번지 일원, 사업면적·대지면적 6,676.00㎡, 연면적 5,727.65㎡, 국민임대 70세대 및 행복주택 30세대를 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001605161113764000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113764000.txt",
+          "lines": [
+            31,
+            46
+          ],
+          "excerpts": [
+            "제2020-811호",
+            "강원정선 마을정비형 공공주택사업",
+            "봉양리 65번지 일원",
+            "6,676.00㎡",
+            "5,727.65㎡",
+            "국민임대 70세대, 행복주택 30세대"
+          ]
+        },
+        {
+          "content_id": "00000000000000001605161113764000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113764000.txt",
+          "lines": [
+            108,
+            114
+          ],
+          "excerpts": [
+            "합계     6,676"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001685067326260000",
+      "notice_no": "국토교통부고시 제2023-272호",
+      "date": "2023-06-01",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001685425158356000&tocId=I0000000000000001685067326260000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-272%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EC%9B%90%EC%A0%95%EC%84%A0%29%29",
+      "district": "강원정선",
+      "target_index": 0,
+      "district_label": "강원정선",
+      "block": "",
+      "project_name": "강원정선 마을정비형 공공주택사업",
+      "event_type": "변경승인",
+      "location": "좌동",
+      "confirmed_block": "",
+      "status": "연결",
+      "predecessor": {
+        "content_id": "00000000000000001605161113764000",
+        "notice_no": "국토교통부고시 제2020-811호",
+        "date": "2020-11-16",
+        "district": "강원정선",
+        "target_index": 0,
+        "project_name": "강원정선 마을정비형 공공주택사업",
+        "block": "1BL"
+      },
+      "cited_notice_no": null,
+      "basis": "저장 텍스트의 사업 식별 및 기정값 대조",
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "candidate_applied": 100,
+          "current_before": 100,
+          "current_after": 100
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "candidate_applied": 6676,
+          "current_before": 6676,
+          "current_after": 6676
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "candidate_applied": 6676,
+          "current_before": 6676,
+          "current_after": 6676
+        },
+        "연면적": {
+          "unit": "㎡",
+          "candidate_applied": 5727.65,
+          "current_before": 5727.65,
+          "current_after": 5776.63
+        }
+      },
+      "candidates": [],
+      "cycle": 1,
+      "order": 1,
+      "project_id": "강원정선|봉양리65|마을정비형 공공주택",
+      "review_stage": "텍스트 1차",
+      "reason": "제2023-272호는 동일 사업·위치·100세대를 확인하고, 2020년 적용값인 사업면적·대지면적 6,676.00㎡를 유지하면서 연면적을 5,727.65㎡에서 5,776.63㎡로 변경했습니다. 동일 블록(1BL)과 위치, 규모 및 비교값이 맞아 최초승인에 연결했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001685067326260000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001685067326260000.txt",
+          "lines": [
+            1,
+            7
+          ],
+          "excerpts": [
+            "제2023-272호",
+            "강원정선 마을정비형 공공주택사업"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001685067326260000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001685067326260000.txt",
+          "lines": [
+            16,
+            31
+          ],
+          "excerpts": [
+            "봉양리",
+            "6,676.00",
+            "5,727.65",
+            "5,776.63",
+            "2024. 11"
+          ]
+        },
+        {
+          "content_id": "00000000000000001605161113764000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113764000.txt",
+          "lines": [
+            31,
+            46
+          ],
+          "excerpts": [
+            "제2020-811호",
+            "강원정선 마을정비형 공공주택사업",
+            "봉양리 65번지 일원",
+            "6,676.00㎡",
+            "5,727.65㎡",
+            "국민임대 70세대, 행복주택 30세대"
+          ]
+        },
+        {
+          "content_id": "00000000000000001605161113764000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113764000.txt",
+          "lines": [
+            108,
+            114
+          ],
+          "excerpts": [
+            "합계     6,676"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001730080140463000",
+      "notice_no": "국토교통부고시 제2024-569호",
+      "date": "2024-10-31",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730189700787000&tocId=I0000000000000001730080140463000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-569%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원정선",
+      "target_index": 0,
+      "district_label": "강원정선",
+      "block": "",
+      "project_name": "강원정선 마을정비형 공공주택사업",
+      "event_type": "변경승인",
+      "location": "강원도 정선군 정선읍 봉양리 65번지 일원",
+      "confirmed_block": "",
+      "status": "연결",
+      "predecessor": {
+        "content_id": "I0000000000000001685067326260000",
+        "notice_no": "국토교통부고시 제2023-272호",
+        "date": "2023-06-01",
+        "district": "강원정선",
+        "target_index": 0,
+        "project_name": "강원정선 마을정비형 공공주택사업",
+        "block": ""
+      },
+      "cited_notice_no": null,
+      "basis": "저장 텍스트의 사업 식별 및 기정값 대조",
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "candidate_applied": 100,
+          "current_before": 100,
+          "current_after": 100
+        },
+        "연면적": {
+          "unit": "㎡",
+          "candidate_applied": 5776.63,
+          "current_before": 5776.63,
+          "current_after": 5776.63
+        },
+        "사업종료월": {
+          "unit": "연월",
+          "candidate_applied": "2024-11",
+          "current_before": "2024-11",
+          "current_after": "2025-06"
+        }
+      },
+      "candidates": [],
+      "cycle": 1,
+      "order": 2,
+      "project_id": "강원정선|봉양리65|마을정비형 공공주택",
+      "review_stage": "텍스트 1차",
+      "reason": "제2024-569호 본문은 동일 사업·위치·규모의 사업개요를 변경 없이 기재하고 연면적 5,776.63㎡를 유지합니다. 사업기간만 2023년 변경승인의 변경기간 2024년 11월에서 2025년 6월로 연장되어 직전 유효 승인에 연결했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001730080140463000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730080140463000.txt",
+          "lines": [
+            1,
+            9
+          ],
+          "excerpts": [
+            "제2024-569호",
+            "강원정선 마을정비형 공공주택사업"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730080140463000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730080140463000.txt",
+          "lines": [
+            13,
+            32
+          ],
+          "excerpts": [
+            "봉양리 65번지 일원",
+            "6,676.00",
+            "5,776.63",
+            "2025. 06"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001685067326260000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001685067326260000.txt",
+          "lines": [
+            1,
+            7
+          ],
+          "excerpts": [
+            "제2023-272호",
+            "강원정선 마을정비형 공공주택사업"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001685067326260000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001685067326260000.txt",
+          "lines": [
+            16,
+            31
+          ],
+          "excerpts": [
+            "봉양리",
+            "6,676.00",
+            "5,727.65",
+            "5,776.63",
+            "2024. 11"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001750651653497000",
+      "notice_no": "국토교통부고시 제2025-338호",
+      "date": "2025-06-26",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001750751774920000&tocId=I0000000000000001750651653497000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-338%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원정선",
+      "target_index": 0,
+      "district_label": "강원정선",
+      "block": "",
+      "project_name": "강원정선 마을정비형 공공주택사업",
+      "event_type": "변경승인",
+      "location": "좌동",
+      "confirmed_block": "",
+      "status": "연결",
+      "predecessor": {
+        "content_id": "I0000000000000001730080140463000",
+        "notice_no": "국토교통부고시 제2024-569호",
+        "date": "2024-10-31",
+        "district": "강원정선",
+        "target_index": 0,
+        "project_name": "강원정선 마을정비형 공공주택사업",
+        "block": ""
+      },
+      "cited_notice_no": null,
+      "basis": "저장 텍스트의 사업 식별 및 기정값 대조",
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "candidate_applied": 100,
+          "current_before": 100,
+          "current_after": 100
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "candidate_applied": 6676,
+          "current_before": 6676,
+          "current_after": 6626.4
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "candidate_applied": 6676,
+          "current_before": 6676,
+          "current_after": 6626.4
+        },
+        "연면적": {
+          "unit": "㎡",
+          "candidate_applied": 5776.63,
+          "current_before": 5776.63,
+          "current_after": 5776.63
+        }
+      },
+      "candidates": [],
+      "cycle": 1,
+      "order": 3,
+      "project_id": "강원정선|봉양리65|마을정비형 공공주택",
+      "review_stage": "텍스트 1차",
+      "reason": "제2025-338호는 동일 사업·위치·100세대를 확인하고 제2024-569호의 적용값인 사업면적·대지면적 6,676.00㎡에서 6,626.4㎡로 변경하며 연면적 5,776.63㎡를 유지합니다. 직전 상태의 적용값이 일치하여 제2024-569호에 연결했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001750651653497000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001750651653497000.txt",
+          "lines": [
+            1,
+            9
+          ],
+          "excerpts": [
+            "제2025-338호",
+            "강원정선 마을정비형 공공주택사업"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001750651653497000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001750651653497000.txt",
+          "lines": [
+            13,
+            25
+          ],
+          "excerpts": [
+            "봉양리",
+            "6,676.00m2",
+            "6,626.4m2",
+            "5,776.63m2"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730080140463000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730080140463000.txt",
+          "lines": [
+            1,
+            9
+          ],
+          "excerpts": [
+            "제2024-569호",
+            "강원정선 마을정비형 공공주택사업"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730080140463000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730080140463000.txt",
+          "lines": [
+            13,
+            32
+          ],
+          "excerpts": [
+            "봉양리 65번지 일원",
+            "6,676.00",
+            "5,776.63",
+            "2025. 06"
+          ]
+        }
+      ]
+    }
+  ]
+}

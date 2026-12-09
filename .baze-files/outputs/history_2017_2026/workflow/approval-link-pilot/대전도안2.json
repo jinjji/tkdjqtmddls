@@ -1,0 +1,146 @@
+{
+  "district": "대전도안2",
+  "notice_count": 2,
+  "target_count": 2,
+  "records": [
+    {
+      "content_id": "00000000000000001483063922429000",
+      "notice_no": "국토교통부고시 제2016-1042호",
+      "date": "2017-01-02",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063922429000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1042%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C%3C%EB%8C%80%EC%A0%84%EB%8F%84%EC%95%882%3E%29",
+      "event_type": "최초승인",
+      "district_label": "대전도안2",
+      "block": "21BL",
+      "project_name": "대전도안2 택지개발사업지구 내 21BL 공공주택(행복주택) 건설사업",
+      "district": "대전도안2",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "project_id": "대전도안2|21BL",
+      "reason": "2017-01-02 게재된 원문에서 대전도안2 21BL 행복주택의 건설사업계획 승인 확인.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001483063922429000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "관보 제18919호 73~74쪽, 1. 사업명·3. 사업개요",
+          "excerpts": {
+            "1": [
+              "2016-1042",
+              "578-2",
+              "5,860.00"
+            ],
+            "2": [
+              "14,017.06",
+              "238 세대"
+            ]
+          }
+        }
+      ],
+      "confirmed_block": "21BL"
+    },
+    {
+      "content_id": "00000000000000001510035015015000",
+      "notice_no": "국토교통부고시 제2017-732호",
+      "date": "2017-11-09",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001510034983608000&tocId=00000000000000001510035015015000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-732%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EC%A0%84%EB%8F%84%EC%95%882+21BL%3E%29",
+      "event_type": "변경승인",
+      "district_label": "대전도안2",
+      "block": "21BL",
+      "project_name": "대전도안2 택지개발사업지구 내 21BL 공공주택(행복주택) 건설사업",
+      "district": "대전도안2",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "00000000000000001483063922429000",
+        "notice_no": "국토교통부고시 제2016-1042호",
+        "date": "2017-01-02",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063922429000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1042%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C%3C%EB%8C%80%EC%A0%84%EB%8F%84%EC%95%882%3E%29",
+        "district": "대전도안2",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 원문 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 238,
+          "current_before": 238,
+          "current_after": 238
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5860,
+          "current_before": 5860,
+          "current_after": 5860
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5860,
+          "current_before": 5860,
+          "current_after": 5860
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 14017.06,
+          "current_before": 14017.06,
+          "current_after": 13976.98
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "대전도안2|21BL",
+      "reason": "양쪽 원문의 대전도안2 21BL, 원신흥동 578-2 및 사업명이 일치합니다. 현행 당초값 238세대·사업면적 및 대지면적 5,860㎡·연면적 14,017.06㎡가 선행 승인 적용값과 일치하며, 다른 선행 후보는 기준 목록에서 확인되지 않습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001510035015015000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "관보 제19128호 11~12쪽, 1. 사업명·3. 사업개요 당초/변경 표",
+          "excerpts": {
+            "1": [
+              "2017-732",
+              "사업지구 내 21BL",
+              "578-2",
+              "5,860.00",
+              "238 세 대",
+              "14,017.06",
+              "13,976.98"
+            ]
+          }
+        },
+        {
+          "content_id": "00000000000000001483063922429000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "관보 제18919호 73~74쪽, 1. 사업명·3. 사업개요",
+          "excerpts": {
+            "1": [
+              "2016-1042",
+              "578-2",
+              "5,860.00"
+            ],
+            "2": [
+              "14,017.06",
+              "238 세대"
+            ]
+          }
+        }
+      ],
+      "confirmed_block": "21BL"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "district": "경북청도",
+  "notice_count": 2,
+  "target_count": 2,
+  "records": [
+    {
+      "content_id": "I0000000000000001672186810498000",
+      "notice_no": "국토교통부고시 제2022-869호",
+      "date": "2023-01-02",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672296668129000&tocId=I0000000000000001672186810498000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-869%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EA%B2%BD%EB%B6%81%EC%B2%AD%EB%8F%84%29+%29",
+      "district": "경북청도",
+      "target_index": 0,
+      "district_label": "경북청도",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북청도 행복주택 및 생활혁신센터 복합개발사업",
+      "project_id": "경북청도|행복주택 및 생활혁신센터 복합개발사업|청도읍 고수리 498",
+      "location": "경상북도 청도군 청도읍 고수리 498번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "최초승인 본문에서 사업명, 고수리 498번지 일원, 행복주택 90호와 사업·대지면적 5,595.83㎡를 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001672186810498000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001672186810498000.txt",
+          "lines": [
+            7,
+            15
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북청도 행복주택 및 생활혁신센터 복합개발사업",
+            "ㅇ 대지위치 : 경상북도 청도군 청도읍 고수리 498번지 일원",
+            "ㅇ 사업규모 : 공동주택 1개동(행복주택 90호, 지하1층~지상11층) 및 생활혁신센터, 기타부대시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001743745399955000",
+      "notice_no": "국토교통부고시 제2025-180호",
+      "date": "2025-04-09",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001744010666839000&tocId=I0000000000000001743745399955000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-180%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "경북청도",
+      "target_index": 0,
+      "district_label": "경북청도",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북청도 행복주택 및 생활혁신센터 복합개발사업",
+      "project_id": "경북청도|행복주택 및 생활혁신센터 복합개발사업|청도읍 고수리 498",
+      "location": "좌 동",
+      "predecessor": {
+        "content_id": "I0000000000000001672186810498000",
+        "notice_no": "국토교통부고시 제2022-869호",
+        "date": "2023-01-02",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672296668129000&tocId=I0000000000000001672186810498000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-869%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EA%B2%BD%EB%B6%81%EC%B2%AD%EB%8F%84%29+%29",
+        "district": "경북청도",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "사업명": {
+          "current": "경북청도 행복주택 및 생활혁신센터 복합개발사업",
+          "predecessor": "경북청도 행복주택 및 생활혁신센터 복합개발사업"
+        },
+        "위치": {
+          "current": "좌 동 (고수리 498번지 일원, 줄 19-21)",
+          "predecessor": "청도읍 고수리 498번지 일원"
+        },
+        "세대수": {
+          "current_before": 90,
+          "predecessor": 90
+        },
+        "사업면적_㎡": {
+          "current_before": 5595.83,
+          "predecessor": 5595.83
+        },
+        "대지면적_㎡": {
+          "current_before": 5595.83,
+          "predecessor": 5595.83
+        },
+        "연면적_㎡": {
+          "current_before": 15717.84,
+          "predecessor": "미기재"
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "같은 사업명과 좌동 위치에 더해 변경표의 기정 90세대, 사업·대지면적 5,595.83㎡, 연면적 15,717.84㎡가 최초승인 본문과 일치합니다. 대상 목록상 기간 내 해당 사업 고시는 이 두 건이며, 변경 적용값은 42세대·5,604.00㎡·10,164.97㎡입니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001743745399955000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001743745399955000.txt",
+          "lines": [
+            10,
+            36
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북청도 행복주택 및 생활혁신센터 복합개발사업",
+            "가. 대지위치                                         좌 동",
+            "나. 사업면적(㎡)            5,595.83                 5,604.00           증 8.17",
+            "다. 대지면적(㎡)            5,595.83                 5,604.00           증 8.17",
+            "라. 연 면 적(㎡)           15,717.84                10,164.97        감 5,552.87",
+            "(행복주택 90세대,               (행복주택 42세대,         감 48세대,"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001672186810498000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001672186810498000.txt",
+          "lines": [
+            7,
+            15
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북청도 행복주택 및 생활혁신센터 복합개발사업",
+            "ㅇ 대지위치 : 경상북도 청도군 청도읍 고수리 498번지 일원",
+            "ㅇ 사업규모 : 공동주택 1개동(행복주택 90호, 지하1층~지상11층) 및 생활혁신센터, 기타부대시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    }
+  ]
+}

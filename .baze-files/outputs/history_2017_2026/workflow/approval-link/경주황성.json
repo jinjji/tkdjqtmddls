@@ -1,0 +1,228 @@
+{
+  "district": "경주황성",
+  "notice_count": 3,
+  "target_count": 3,
+  "records": [
+    {
+      "content_id": "00000000000000001609121315630000",
+      "notice_no": "국토교통부고시 제2020-1112호",
+      "date": "2020-12-29",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121315630000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1112%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%ED%99%A9%EC%84%B1+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+      "district": "경주황성",
+      "target_index": 0,
+      "district_label": "경주황성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주황성 고령자 복지주택 건설사업 (영구임대)",
+      "event_type": "최초승인",
+      "project_id": "경주황성|황성동 1068-9,10|고령자 복지주택 영구임대",
+      "location": "경상북도 경주시 황성동 1068-9,10번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "경주황성 고령자 복지주택 영구임대의 최초승인이다. 경주황성 지구, 황성동 1068-9,10번지, 영구임대 137세대가 원문에서 확인되며 이력 시작으로 기록한다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001609121315630000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001609121315630000.txt",
+          "lines": [
+            25,
+            44
+          ],
+          "excerpts": [
+            "제2020-1112호",
+            "경주황성 고령자 복지주택 건설사업 (영구임대)",
+            "경상북도 경주시 황성동 1068-9,10번지 일원",
+            "영구임대 137세대"
+          ],
+          "location": "고시 머리글 및 사업명·위치·사업규모"
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001673339812231000",
+      "notice_no": "국토교통부고시 제2023-28호",
+      "date": "2023-01-13",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673413868371000&tocId=I0000000000000001673339812231000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-28%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%ED%99%A9%EC%84%B1+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+      "district": "경주황성",
+      "target_index": 0,
+      "district_label": "경주황성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주황성 고령자 복지주택 건설사업 (영구임대)",
+      "event_type": "변경승인",
+      "project_id": "경주황성|황성동 1068-9,10|고령자 복지주택 영구임대",
+      "location": "경상북도 경주시 황성동 1068-9,10번지 일원",
+      "predecessor": {
+        "content_id": "00000000000000001609121315630000",
+        "notice_no": "국토교통부고시 제2020-1112호",
+        "date": "2020-12-29",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121315630000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1112%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%ED%99%A9%EC%84%B1+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+        "district": "경주황성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "고시별 사업행 동일성 및 변경 기정값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "predecessor_applied": 137,
+          "current_before": 137,
+          "current_after": 137,
+          "unit": "세대"
+        },
+        "사업면적": {
+          "predecessor_applied": 4950.0,
+          "current_before": 4950.0,
+          "current_after": 4951.2,
+          "unit": "㎡"
+        },
+        "대지면적": {
+          "predecessor_applied": 4950.0,
+          "current_before": 4950.0,
+          "current_after": 4951.2,
+          "unit": "㎡"
+        },
+        "연면적": {
+          "predecessor_applied": 8157.27,
+          "current_before": 8157.27,
+          "current_after": 8469.86,
+          "unit": "㎡"
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "사업명·지구·위치·137세대가 이어지고, 변경 고시의 기정 사업면적 4,950.00㎡·대지면적 4,950.00㎡·연면적 8,157.27㎡가 최초승인 값과 일치한다. 동일 사업의 변경승인으로 연결한다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001609121315630000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001609121315630000.txt",
+          "lines": [
+            25,
+            44
+          ],
+          "excerpts": [
+            "제2020-1112호",
+            "경주황성 고령자 복지주택 건설사업 (영구임대)",
+            "경상북도 경주시 황성동 1068-9,10번지 일원",
+            "영구임대 137세대"
+          ],
+          "location": "고시 머리글 및 사업명·위치·사업규모"
+        },
+        {
+          "content_id": "I0000000000000001673339812231000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001673339812231000.txt",
+          "lines": [
+            1,
+            27
+          ],
+          "excerpts": [
+            "제2023-28호",
+            "경주황성 고령자 복지주택 건설사업 (영구임대)",
+            "경상북도 경주시 황성동",
+            "4,950.00              4,951.20",
+            "8,157.27              8,469.86",
+            "(영구임대 137세대, 15층이하)"
+          ],
+          "location": "고시 머리글, 사업명·대지위치·기정/변경 사업개요"
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001736756001866000",
+      "notice_no": "국토교통부고시 제2025-14호",
+      "date": "2025-01-16",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001736922486195000&tocId=I0000000000000001736756001866000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-14%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "경주황성",
+      "target_index": 0,
+      "district_label": "경주황성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주황성 고령자복지주택 건설사업(영구임대)",
+      "event_type": "변경승인",
+      "project_id": "경주황성|황성동 1068-9,10|고령자 복지주택 영구임대",
+      "location": "경상북도 경주시 황성동 1068-9,10 일원",
+      "predecessor": {
+        "content_id": "I0000000000000001673339812231000",
+        "notice_no": "국토교통부고시 제2023-28호",
+        "date": "2023-01-13",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673413868371000&tocId=I0000000000000001673339812231000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-28%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%ED%99%A9%EC%84%B1+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+        "district": "경주황성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "고시별 사업행 동일성 및 변경 기정값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {
+        "사업면적": {
+          "predecessor_applied": 4951.2,
+          "current_before": 4951.2,
+          "current_after": 4951.2,
+          "unit": "㎡"
+        },
+        "대지면적": {
+          "predecessor_applied": 4951.2,
+          "current_before": 4951.2,
+          "current_after": 4951.2,
+          "unit": "㎡"
+        },
+        "세대수": {
+          "predecessor_applied": 137,
+          "current_before": 137,
+          "current_after": 137,
+          "unit": "세대"
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "복수 사업 고시의 경주황성 행에서 사업명, 황성동 1068-9,10 일원, 영구임대 137세대와 변경 대상이 사업기간임을 확인했다. 제2023-28호 변경 적용 면적 4,951.20㎡가 이번 고시의 기정 사업면적·대지면적과 맞고 날짜도 앞서므로 같은 사업의 변경승인으로 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001673339812231000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001673339812231000.txt",
+          "lines": [
+            1,
+            27
+          ],
+          "excerpts": [
+            "제2023-28호",
+            "경주황성 고령자 복지주택 건설사업 (영구임대)",
+            "경상북도 경주시 황성동",
+            "4,950.00              4,951.20",
+            "8,157.27              8,469.86",
+            "(영구임대 137세대, 15층이하)"
+          ],
+          "location": "고시 머리글, 사업명·대지위치·기정/변경 사업개요"
+        },
+        {
+          "content_id": "I0000000000000001736756001866000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001736756001866000.txt",
+          "lines": [
+            31,
+            46
+          ],
+          "excerpts": [
+            "경주황성",
+            "황성동",
+            "4,951.20",
+            "영구임대 137세대",
+            "사업기간 변경. 끝."
+          ],
+          "location": "복수 사업 사업개요 중 경주황성 행 및 변경내역"
+        }
+      ]
+    }
+  ]
+}

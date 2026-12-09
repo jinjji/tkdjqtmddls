@@ -1,0 +1,226 @@
+{
+  "district": "강진동성",
+  "notice_count": 4,
+  "target_count": 4,
+  "records": [
+    {
+      "content_id": "00000000000000001514274039200000",
+      "notice_no": "국토교통부고시 제2017-872호",
+      "date": "2017-12-28",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274039200000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1+%EA%B3%A0%EC%8B%9C%3C%EA%B0%95%EC%A7%84%EB%8F%99%EC%84%B1%3E%29",
+      "district": "강진동성",
+      "target_index": 0,
+      "district_label": "강진동성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강진동성 마을정비형 공공주택사업 182",
+      "project_id": "강진동성|강진읍 동성리 232 일원|150세대",
+      "location": "전라남도 강진군 강진읍 동성리 232 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 지구·사업명·주소 및 기정/변경 항목 대조",
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "최초승인 고시의 사업명·동성리 소재지·150세대를 기준으로 이력 시작을 기록했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001514274039200000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001514274039200000.txt",
+          "lines": [
+            40,
+            60
+          ],
+          "excerpts": [
+            "공공주택사업 승인 및 지형도면등 고시(강진동성)",
+            "ㅇ 대 지 위 치 : 전라남도 강진군 강진읍 동성리 232 일원",
+            "ㅇ 사 업 규 모 : 아파트 2개동(150세대, 5∼8층) 및 부대․복리시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "00000000000000001531267173720000",
+      "notice_no": "국토교통부고시 제2018-428호",
+      "date": "2018-07-12",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531267172549000&tocId=00000000000000001531267173720000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-428%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B0%95%EC%A7%84%EB%8F%99%EC%84%B1%E3%80%89%29",
+      "district": "강진동성",
+      "target_index": 0,
+      "district_label": "강진동성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강진동성 마을정비형 공공주택사업",
+      "project_id": "강진동성|강진읍 동성리 232 일원|150세대",
+      "location": "전라남도 강진군 강진읍 동성리 232 일원",
+      "predecessor": {
+        "content_id": "00000000000000001514274039200000",
+        "notice_no": "국토교통부고시 제2017-872호",
+        "date": "2017-12-28",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274039200000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1+%EA%B3%A0%EC%8B%9C%3C%EA%B0%95%EC%A7%84%EB%8F%99%EC%84%B1%3E%29",
+        "district": "강진동성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 지구·사업명·주소 및 기정/변경 항목 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "동일 사업명과 좌동 소재지, 게재 순서를 확인했습니다. 후속 고시의 변경 항목을 직전 이력에 연결했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001531267173720000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001531267173720000.txt",
+          "lines": [
+            25,
+            45
+          ],
+          "excerpts": [
+            "공공주택건설사업계획 변경승인(강진동성)",
+            "동성리 232번지 일원"
+          ]
+        },
+        {
+          "content_id": "00000000000000001514274039200000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001514274039200000.txt",
+          "lines": [
+            40,
+            60
+          ],
+          "excerpts": [
+            "공공주택사업 승인 및 지형도면등 고시(강진동성)",
+            "ㅇ 대 지 위 치 : 전라남도 강진군 강진읍 동성리 232 일원",
+            "ㅇ 사 업 규 모 : 아파트 2개동(150세대, 5∼8층) 및 부대․복리시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "00000000000000001607651826307000",
+      "notice_no": "국토교통부고시 제2020-920호",
+      "date": "2020-12-14",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001607651825400000&tocId=00000000000000001607651826307000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-920%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B0%95%EC%A7%84%EB%8F%99%EC%84%B1+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+      "district": "강진동성",
+      "target_index": 0,
+      "district_label": "강진동성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강진동성 마을정비형 공공주택사업",
+      "project_id": "강진동성|강진읍 동성리 232 일원|150세대",
+      "location": "전라남도 강진군 강진읍 동성리 232 일원",
+      "predecessor": {
+        "content_id": "00000000000000001531267173720000",
+        "notice_no": "국토교통부고시 제2018-428호",
+        "date": "2018-07-12",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531267172549000&tocId=00000000000000001531267173720000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-428%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B0%95%EC%A7%84%EB%8F%99%EC%84%B1%E3%80%89%29",
+        "district": "강진동성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 지구·사업명·주소 및 기정/변경 항목 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "동일 사업명과 좌동 소재지, 게재 순서를 확인했습니다. 후속 고시의 변경 항목을 직전 이력에 연결했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001607651826307000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001607651826307000.txt",
+          "lines": [
+            3,
+            23
+          ],
+          "excerpts": [
+            "공공주택건설 사업계획 변경승인 (강진동성 마을정비형)",
+            "아파트 2개동(150세대, 5∼8층)"
+          ]
+        },
+        {
+          "content_id": "00000000000000001531267173720000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001531267173720000.txt",
+          "lines": [
+            25,
+            45
+          ],
+          "excerpts": [
+            "공공주택건설사업계획 변경승인(강진동성)",
+            "동성리 232번지 일원"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001667905947179000",
+      "notice_no": "국토교통부고시 제2022-646호",
+      "date": "2022-11-14",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001668060093654000&tocId=I0000000000000001667905947179000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B0%95%EC%A7%84%EB%8F%99%EC%84%B1+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%29",
+      "district": "강진동성",
+      "target_index": 0,
+      "district_label": "강진동성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강진동성 마을정비형 공공주택사업(국민+영구+행복)",
+      "project_id": "강진동성|강진읍 동성리 232 일원|150세대",
+      "location": "전라남도 강진군 강진읍 동성리 232 일원",
+      "predecessor": {
+        "content_id": "00000000000000001607651826307000",
+        "notice_no": "국토교통부고시 제2020-920호",
+        "date": "2020-12-14",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001607651825400000&tocId=00000000000000001607651826307000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-920%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B0%95%EC%A7%84%EB%8F%99%EC%84%B1+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+        "district": "강진동성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 지구·사업명·주소 및 기정/변경 항목 대조",
+      "cycle": 1,
+      "order": 3,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "동일 사업명과 좌동 소재지, 게재 순서를 확인했습니다. 후속 고시의 변경 항목을 직전 이력에 연결했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001667905947179000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001667905947179000.txt",
+          "lines": [
+            2,
+            22
+          ],
+          "excerpts": [
+            "『공공주택 특별법』제35조제1항의 규정에 따라 강진동성 마을정비형 공공주택건설 사업계획을",
+            "동성리 232 일원",
+            "아파트 2개동 150세대(5∼8층)"
+          ]
+        },
+        {
+          "content_id": "00000000000000001607651826307000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001607651826307000.txt",
+          "lines": [
+            3,
+            23
+          ],
+          "excerpts": [
+            "공공주택건설 사업계획 변경승인 (강진동성 마을정비형)",
+            "아파트 2개동(150세대, 5∼8층)"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    }
+  ]
+}

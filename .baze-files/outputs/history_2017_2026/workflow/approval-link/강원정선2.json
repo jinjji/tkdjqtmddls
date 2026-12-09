@@ -1,0 +1,171 @@
+{
+  "district": "강원정선2",
+  "notice_count": 3,
+  "target_count": 3,
+  "records": [
+    {
+      "content_id": "I0000000000000001735028710003000",
+      "notice_no": "국토교통부고시 제2024-924호",
+      "date": "2024-12-30",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735028710003000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-924%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원정선2",
+      "target_index": 0,
+      "district_label": "강원정선2",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원정선2 마을정비형 공공주택 건설사업",
+      "project_id": "강원정선2|북평리 694-22번지|통합공공임대 80호",
+      "location": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업·기정 및 변경값 대조",
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "최초승인 텍스트에서 사업명·위치·면적과 통합공공임대 80호를 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001735028710003000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001735028710003000.txt",
+          "lines": [
+            9,
+            18
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 강원정선2 마을정비형 공공주택 건설사업",
+            "◦ 대지위치 : 강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+            "◦ 사업면적 : 6,517.00㎡",
+            "◦ 연면적 : 5,408.76㎡",
+            "◦ 사업규모 : 아파트 3개동(통합공공임대 80호, 지하 1층, 지상 5~7층) 및 부대복리시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001764807353862000",
+      "notice_no": "국토교통부고시 제2025-713호",
+      "date": "2025-12-09",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001764918344962000&tocId=I0000000000000001764807353862000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-713%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원정선2",
+      "target_index": 0,
+      "district_label": "강원정선2",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원정선2 마을정비형 공공주택 건설사업",
+      "project_id": "강원정선2|북평리 694-22번지|통합공공임대 80호",
+      "location": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+      "predecessor": {
+        "content_id": "I0000000000000001735028710003000",
+        "notice_no": "국토교통부고시 제2024-924호",
+        "date": "2024-12-30",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735028710003000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-924%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+        "district": "강원정선2",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업·기정 및 변경값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "같은 사업의 후속 변경 또는 정정이며 위치와 80호가 일치합니다. 정정 텍스트의 연면적 변경 정정을 반영했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001764807353862000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001764807353862000.txt",
+          "lines": [
+            9,
+            22
+          ],
+          "excerpts": [
+            "1. 사 업 명(변경없음) : 강원정선2 마을정비형 공공주택 건설사업",
+            "◦ 대지위치 : 강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+            "◦ 연면적(변경) : (기정) 5,408.76㎡         (변경) 5,414.48㎡",
+            "◦ 연면적(변경) : (기정) 5,408.76㎡         (변경) 5,414.48㎡",
+            "◦ 사업규모 : 아파트 3개동(통합공공임대 80호, 지하 1층, 지상 5~7층) 및 부대복리시설"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001735028710003000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001735028710003000.txt",
+          "lines": [
+            9,
+            18
+          ],
+          "excerpts": [
+            "◦ 연면적 : 5,408.76㎡"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001765502073153000",
+      "notice_no": "국토교통부고시 제2025-748호",
+      "date": "2025-12-17",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001765787081824000&tocId=I0000000000000001765502073153000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-748%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원정선2",
+      "target_index": 0,
+      "district_label": "강원정선2",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원정선2 마을정비형 공공주택 건설사업",
+      "project_id": "강원정선2|북평리 694-22번지|통합공공임대 80호",
+      "location": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+      "predecessor": {
+        "content_id": "I0000000000000001764807353862000",
+        "notice_no": "국토교통부고시 제2025-713호",
+        "date": "2025-12-09",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001764918344962000&tocId=I0000000000000001764807353862000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-713%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+        "district": "강원정선2",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업·기정 및 변경값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "같은 사업의 후속 변경 또는 정정이며 위치와 80호가 일치합니다. 정정 텍스트의 연면적 변경 정정을 반영했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001765502073153000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001765502073153000.txt",
+          "lines": [
+            1,
+            18
+          ],
+          "excerpts": [
+            "○ 국토교통부고시제2025-748호(공공주택건설 사업계획 변경승인(강원정선2 마을정비형)",
+            "◦연면적(변경):(기정)5,408.76㎡      ◦연면적(변경):(기정)5,408.76㎡ 정정(5,414.48㎡ →",
+            "◦연면적(변경):(기정)5,408.76㎡      ◦연면적(변경):(기정)5,408.76㎡ 정정(5,414.48㎡ →",
+            "(변경)5,414.48㎡               (변경)5,435.27㎡              5,435.27㎡)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001764807353862000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001764807353862000.txt",
+          "lines": [
+            17,
+            23
+          ],
+          "excerpts": [
+            "◦ 연면적(변경) : (기정) 5,408.76㎡         (변경) 5,414.48㎡",
+            "◦ 사업규모 : 아파트 3개동(통합공공임대 80호, 지하 1층, 지상 5~7층) 및 부대복리시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    }
+  ]
+}

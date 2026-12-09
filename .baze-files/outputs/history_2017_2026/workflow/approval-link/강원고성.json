@@ -1,0 +1,334 @@
+{
+  "district": "강원고성",
+  "notice_count": 4,
+  "target_count": 4,
+  "records": [
+    {
+      "content_id": "00000000000000001605161113717000",
+      "notice_no": "국토교통부고시 제2020-810호",
+      "date": "2020-11-16",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605161113298000&tocId=00000000000000001605161113717000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-810%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EA%B0%95%EC%9B%90%EA%B3%A0%EC%84%B1%3E%29",
+      "district": "강원고성",
+      "target_index": 0,
+      "district_label": "강원고성",
+      "block": "1BL",
+      "confirmed_block": "1BL",
+      "project_name": "강원고성 마을정비형 공공주택사업",
+      "event_type": "최초승인",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "cycle": 1,
+      "order": 0,
+      "project_id": "강원고성|1BL|거진리410|100세대",
+      "review_stage": "Luna 1차",
+      "reason": "2020-11-16 게재 제2020-810호 원문에서 강원고성 마을정비형 공공주택사업 100세대 최초승인을 확인했습니다. 거진리 410번지와 면적, 영구임대 20·국민임대 60·행복주택 20세대를 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001605161113717000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "제19877호 176쪽, 제2020-810호 머리글·사업개요",
+          "excerpts": {
+            "1": [
+              "2020-810호",
+              "2020년 11월 16일",
+              "강원고성 마을정비형 공공주택사업",
+              "거진리 410번지",
+              "8,342.00㎡",
+              "5,992.96㎡",
+              "국민임대 60세대",
+              "행복주택 20세대"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001649833565203000",
+      "notice_no": "국토교통부고시 제2022-196호",
+      "date": "2022-04-18",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649917449765000&tocId=I0000000000000001649833565203000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B0%95%EC%9B%90%EA%B3%A0%EC%84%B1%29",
+      "district": "강원고성",
+      "target_index": 0,
+      "district_label": "강원고성",
+      "block": "",
+      "confirmed_block": "1BL",
+      "project_name": "강원고성 마을정비형 공공주택사업",
+      "event_type": "변경승인",
+      "predecessor": {
+        "content_id": "00000000000000001605161113717000",
+        "notice_no": "국토교통부고시 제2020-810호",
+        "date": "2020-11-16",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605161113298000&tocId=00000000000000001605161113717000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-810%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EA%B0%95%EC%9B%90%EA%B3%A0%EC%84%B1%3E%29",
+        "district": "강원고성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 공식 원문 사업 및 기정값 대조",
+      "comparisons": {
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8342,
+          "current_before": 8342,
+          "current_after": 8313
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8342,
+          "current_before": 8342,
+          "current_after": 8313
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5992.96,
+          "current_before": 5992.96,
+          "current_after": 5966.19
+        },
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 100,
+          "current_before": 100,
+          "current_after": 100
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "project_id": "강원고성|1BL|거진리410|100세대",
+      "review_stage": "Luna 1차",
+      "reason": "사업명·거진리 410번지·100세대 구성이 같습니다. 제2022-196호의 기정 사업면적·대지면적 8,342㎡와 연면적 5,992.96㎡가 최초승인 값과 일치합니다. 사업면적·대지면적·연면적과 사업기간이 변경됐습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001605161113717000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "제19877호 176쪽, 제2020-810호 머리글·사업개요",
+          "excerpts": {
+            "1": [
+              "2020-810호",
+              "2020년 11월 16일",
+              "강원고성 마을정비형 공공주택사업",
+              "거진리 410번지",
+              "8,342.00㎡",
+              "5,992.96㎡",
+              "국민임대 60세대",
+              "행복주택 20세대"
+            ]
+          }
+        },
+        {
+          "content_id": "I0000000000000001649833565203000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "제2022-196호 공식 개별뷰어 1쪽, 사업개요 기정·변경 표 및 사업기간",
+          "excerpts": {
+            "1": [
+              "2022-196호",
+              "강원고성 마을정비형 공공주택사업",
+              "8,342.00 8,313.00",
+              "5,992.96 5,966.19",
+              "2023. 05.",
+              "2024. 06."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001717047590250000",
+      "notice_no": "국토교통부고시 제2024-293호",
+      "date": "2024-06-04",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001717139730291000&tocId=I0000000000000001717047590250000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-293%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원고성",
+      "target_index": 0,
+      "district_label": "강원고성",
+      "block": "",
+      "confirmed_block": "1BL",
+      "project_name": "강원고성 마을정비형 공공주택사업",
+      "event_type": "변경승인",
+      "predecessor": {
+        "content_id": "I0000000000000001649833565203000",
+        "notice_no": "국토교통부고시 제2022-196호",
+        "date": "2022-04-18",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649917449765000&tocId=I0000000000000001649833565203000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B0%95%EC%9B%90%EA%B3%A0%EC%84%B1%29",
+        "district": "강원고성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 공식 원문 사업 및 기정값 대조",
+      "comparisons": {
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8313,
+          "current_before": 8313,
+          "current_after": 8313
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8313,
+          "current_before": 8313,
+          "current_after": 8313
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5966.19,
+          "current_before": 5966.19,
+          "current_after": 5966.19
+        },
+        "세대수": {
+          "unit": "호",
+          "predecessor_applied": 100,
+          "current_before": 100,
+          "current_after": 100
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "project_id": "강원고성|1BL|거진리410|100세대",
+      "review_stage": "Luna 1차",
+      "reason": "현행 제2024-293호의 사업명과 거진리 410번지 일원이 일치합니다. 제2022-196호 변경 후 사업면적 8,313㎡와 연면적 5,966.19㎡가 현행 기정값과 일치합니다. 대표자와 사업기간만 변경됐습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001649833565203000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "제2022-196호 공식 개별뷰어 1쪽, 사업개요 기정·변경 표 및 사업기간",
+          "excerpts": {
+            "1": [
+              "2022-196호",
+              "강원고성 마을정비형 공공주택사업",
+              "8,342.00 8,313.00",
+              "5,992.96 5,966.19",
+              "2023. 05.",
+              "2024. 06."
+            ]
+          }
+        },
+        {
+          "content_id": "I0000000000000001717047590250000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "제2024-293호 공식 개별뷰어 1쪽, 사업개요",
+          "excerpts": {
+            "1": [
+              "2024-293호",
+              "강원고성 마을정비형 공공주택사업",
+              "8,313.00 좌동",
+              "5,966.19 좌동",
+              "2024. 06.",
+              "2025. 06.",
+              "강원특별자치도 고성군 거진읍 거진리"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001743488225227000",
+      "notice_no": "국토교통부고시 제2025-176호",
+      "date": "2025-04-04",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001743577049192000&tocId=I0000000000000001743488225227000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-176%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원고성",
+      "target_index": 0,
+      "district_label": "강원고성",
+      "block": "1BL",
+      "confirmed_block": "1BL",
+      "project_name": "강원고성 마을정비형 공공주택사업",
+      "event_type": "경미한 변경",
+      "predecessor": {
+        "content_id": "I0000000000000001717047590250000",
+        "notice_no": "국토교통부고시 제2024-293호",
+        "date": "2024-06-04",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001717139730291000&tocId=I0000000000000001717047590250000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-293%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+        "district": "강원고성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 공식 원문 및 경미한 변경 기정값 대조",
+      "comparisons": {
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8313,
+          "current_before": 8313,
+          "current_after": 8360
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8313,
+          "current_before": 8313,
+          "current_after": 8360
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5966.19,
+          "current_before": 5966.19,
+          "current_after": 5966.19
+        },
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 100,
+          "current_before": 100,
+          "current_after": 100
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "project_id": "강원고성|1BL|거진리410|100세대",
+      "review_stage": "Luna 1차",
+      "confirmed_event_type": "경미한 변경",
+      "reason": "제2025-176호는 경미한 변경으로 명시돼 차수를 유지합니다. 현행 기정 면적 8,313㎡와 연면적 5,966.19㎡가 직전 적용값과 일치하고, 면적 증가와 건폐율·용적률이 변경됐습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001717047590250000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "제2024-293호 공식 개별뷰어 1쪽, 사업개요",
+          "excerpts": {
+            "1": [
+              "2024-293호",
+              "강원고성 마을정비형 공공주택사업",
+              "8,313.00 좌동",
+              "5,966.19 좌동",
+              "2024. 06.",
+              "2025. 06.",
+              "강원특별자치도 고성군 거진읍 거진리"
+            ]
+          }
+        },
+        {
+          "content_id": "I0000000000000001743488225227000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "제2025-176호 공식 개별뷰어 1쪽, 사업개요 기정·변경 표",
+          "excerpts": {
+            "1": [
+              "2025-176호",
+              "경미한 변경",
+              "강원고성 마을정비형 공공주택사업",
+              "8,313.00m",
+              "8,360.00m",
+              "5,966.19m",
+              "2025.06."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

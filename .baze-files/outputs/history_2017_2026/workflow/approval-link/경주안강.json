@@ -1,0 +1,225 @@
+{
+  "district": "경주안강",
+  "notice_count": 3,
+  "target_count": 3,
+  "records": [
+    {
+      "content_id": "00000000000000001577925523144000",
+      "notice_no": "국토교통부고시 제2019-955호",
+      "date": "2020-01-03",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523144000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-955%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EA%B2%BD%EC%A3%BC%EC%95%88%EA%B0%95+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%3E%29",
+      "district": "경주안강",
+      "target_index": 0,
+      "district_label": "경주안강",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주안강 고령자복지주택 건설공사(영구임대)",
+      "event_type": "최초승인",
+      "project_id": "경주안강|안강읍 산대리 2020번지|고령자복지주택 영구임대 103세대",
+      "location": "경상북도 경주시 안강읍 산대리 2020번지",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "제2019-955호 텍스트에서 경주안강 고령자복지주택(영구임대)의 최초승인, 산대리 2020번지, 사업·대지면적 각 4,995㎡, 연면적 5,841.16㎡ 및 103세대를 확인했다. 이 사업의 이력 시작으로 판정한다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001577925523144000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001577925523144000.txt",
+          "lines": [
+            9,
+            23
+          ],
+          "excerpts": [
+            "경주안강 고령자복지주택 건설공사(영구임대)",
+            "경상북도 경주시 안강읍 산대리 2020번지",
+            "4,995.00㎡",
+            "5,841.16㎡",
+            "영구임대 103세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001616742919878000",
+      "notice_no": "국토교통부고시 제266호",
+      "date": "2021-03-31",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001617007725026000&tocId=I0000000000000001616742919878000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%EC%95%88%EA%B0%95+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+      "district": "경주안강",
+      "target_index": 0,
+      "district_label": "경주안강",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주안강 고령자복지주택 건설공사(영구임대)",
+      "event_type": "변경승인",
+      "project_id": "경주안강|안강읍 산대리 2020번지|고령자복지주택 영구임대 103세대",
+      "location": "좌 동",
+      "predecessor": {
+        "content_id": "00000000000000001577925523144000",
+        "notice_no": "국토교통부고시 제2019-955호",
+        "date": "2020-01-03",
+        "district": "경주안강",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업 식별 및 기정·변경 적용값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 103,
+          "current_before": 103,
+          "current_after": 103
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4995,
+          "current_before": 4995,
+          "current_after": 4995
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4995,
+          "current_before": 4995,
+          "current_after": 4995
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5841.16,
+          "current_before": 5841.16,
+          "current_after": 5971.56
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "사업명·지구·산대리 2020번지·영구임대 103세대가 제2019-955호와 일치한다. 제266호 본문 표의 기정 사업면적·대지면적 각 4,995㎡, 연면적 5,841.16㎡와 세대수 103세대가 선행 적용값에 맞고, 연면적을 5,971.56㎡로 변경한다. 제2019-955호 이후의 같은 사업 변경승인으로 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001616742919878000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001616742919878000.txt",
+          "lines": [
+            8,
+            33
+          ],
+          "excerpts": [
+            "경주안강 고령자복지주택 건설공사(영구임대)",
+            "산대",
+            "4,995.00㎡",
+            "5,841.16㎡",
+            "5,971.56㎡",
+            "103세대"
+          ]
+        },
+        {
+          "content_id": "00000000000000001577925523144000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001577925523144000.txt",
+          "lines": [
+            9,
+            23
+          ],
+          "excerpts": [
+            "경주안강 고령자복지주택 건설공사(영구임대)",
+            "산대리 2020번지",
+            "4,995.00㎡",
+            "5,841.16㎡",
+            "영구임대 103세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001656392143367000",
+      "notice_no": "국토교통부고시 제2022-385호",
+      "date": "2022-07-01",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656392143367000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+A-5BL+%EB%93%B1+9%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+      "district": "경주안강",
+      "target_index": 0,
+      "district_label": "경주안강",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주안강 고령자복지주택 건설공사(영구임대)",
+      "event_type": "변경승인",
+      "project_id": "경주안강|안강읍 산대리 2020번지|고령자복지주택 영구임대 103세대",
+      "location": "경상북도 경주시 안강읍 산대리 2020번지",
+      "predecessor": {
+        "content_id": "I0000000000000001616742919878000",
+        "notice_no": "국토교통부고시 제266호",
+        "date": "2021-03-31",
+        "district": "경주안강",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업 식별 및 변경 범위·적용값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 103,
+          "current_before": 103,
+          "current_after": 103
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4995,
+          "current_before": 4995,
+          "current_after": 4995
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4995,
+          "current_before": 4995,
+          "current_after": 4995
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "경주안강 고령자복지주택 건설공사(영구임대), 산대리 2020번지, 사업·대지면적 각 4,995㎡ 및 103세대가 제266호의 적용값과 일치한다. 제2022-385호의 복수 사업 표에서 경주안강 행을 분리해 확인했으며, 고시 서문은 변경 범위를 사업시행자 대표자명과 사업기간으로 적고 해당 행에서 사업기간이 2022.12.에서 2023.02.로 바뀌었다. 제266호 이후의 같은 사업 변경승인으로 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001656392143367000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001656392143367000.txt",
+          "lines": [
+            3,
+            31
+          ],
+          "excerpts": [
+            "사업시행자 대표자명, 사업기간",
+            "경주안강",
+            "산대리",
+            "4,995.00",
+            "영구임대 103호",
+            "2022. 12.",
+            "2023. 02."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001616742919878000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001616742919878000.txt",
+          "lines": [
+            8,
+            33
+          ],
+          "excerpts": [
+            "경주안강 고령자복지주택 건설공사(영구임대)",
+            "산대",
+            "4,995.00㎡",
+            "5,841.16㎡",
+            "5,971.56㎡",
+            "103세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

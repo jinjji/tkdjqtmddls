@@ -1,0 +1,144 @@
+{
+  "district": "경기연천",
+  "notice_count": 2,
+  "target_count": 2,
+  "records": [
+    {
+      "content_id": "00000000000000001562114065975000",
+      "notice_no": "국토교통부고시 제2019-346호",
+      "date": "2019-07-04",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001562114064070000&tocId=00000000000000001562114065975000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-346%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EA%B8%B0%EC%97%B0%EC%B2%9C+2BL+%EC%A7%80%EC%97%AD%EC%88%98%EC%9A%94%EB%A7%9E%EC%B6%A4%ED%98%95%3E%29",
+      "event_type": "최초승인",
+      "district_label": "경기연천",
+      "block": "2BL",
+      "project_name": "경기연천 2BL 지역수요맞춤형 공공주택 건설사업(국민임대)",
+      "district": "경기연천",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "project_id": "경기연천|2BL|옥산리860",
+      "reason": "원문 정리 텍스트에서 경기연천 옥산 도시개발사업지구 내 2BL의 최초 사업계획 승인과 140세대 사업개요를 확인했습니다. 기준 목록 및 본 지구 대상 행에서 더 이른 동일 사업 승인은 확인되지 않아 이력 시작으로 기록합니다.",
+      "followup": null,
+      "evidence": [
+        {
+          "content_id": "00000000000000001562114065975000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001562114065975000.txt",
+          "lines": [
+            32,
+            52
+          ],
+          "excerpts": [
+            "국토교통부고시제2019-346호",
+            "경기연천 옥산 도시개발사업지구 내 2BL 공공주택",
+            "건설 사업계획을 승인하였기에",
+            "경기연천 2BL 지역수요맞춤형 공공주택 건설사업(국민임대)",
+            "경기도 연천군 연천읍 옥산리 860번지 일원",
+            "아파트 2개동(140세대",
+            "아파트 2개동(140세대, 지상7∼15층)"
+          ]
+        }
+      ],
+      "confirmed_block": "2BL"
+    },
+    {
+      "content_id": "00000000000000001609824001042000",
+      "notice_no": "국토교통부고시 제2020-1192호",
+      "date": "2021-01-06",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824001042000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1192%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EA%B8%B0%EC%97%B0%EC%B2%9C+2BL+%EC%A7%80%EC%97%AD%EC%88%98%EC%9A%94%EB%A7%9E%EC%B6%A4%ED%98%95%29",
+      "event_type": "변경승인",
+      "district_label": "경기연천",
+      "block": "2BL",
+      "project_name": "경기연천 2BL 지역수요맞춤형 공공주택 건설사업(국민임대)",
+      "district": "경기연천",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "00000000000000001562114065975000",
+        "notice_no": "국토교통부고시 제2019-346호",
+        "date": "2019-07-04",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001562114064070000&tocId=00000000000000001562114065975000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-346%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EA%B8%B0%EC%97%B0%EC%B2%9C+2BL+%EC%A7%80%EC%97%AD%EC%88%98%EC%9A%94%EB%A7%9E%EC%B6%A4%ED%98%95%3E%29",
+        "district": "경기연천",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리 텍스트 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 140,
+          "current_before": 140,
+          "current_after": 140
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8660,
+          "current_before": 8660,
+          "current_after": 8660
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8660,
+          "current_before": 8660,
+          "current_after": 8660
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 9912.54,
+          "current_before": 9912.59,
+          "current_after": 10364.24
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "경기연천|2BL|옥산리860",
+      "reason": "두 텍스트에서 경기연천 옥산 도시개발사업지구 내 2BL, 사업명, 연천읍 옥산리 860번지 및 140세대가 이어집니다. 변경 고시 당초 사업면적·대지면적 8,660㎡는 최초승인 적용값과 일치합니다. 연면적은 9,912.59㎡ 대 9,912.54㎡로 0.05㎡ 차이가 있으나 사업 식별과 면적·세대수, 게재 순서가 일치하고 이 차이가 다른 선행 후보를 가리키지 않아 연결했습니다. 변경 후 연면적은 10,364.24㎡입니다.",
+      "followup": null,
+      "evidence": [
+        {
+          "content_id": "00000000000000001609824001042000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001609824001042000.txt",
+          "lines": [
+            2,
+            23
+          ],
+          "excerpts": [
+            "국토교통부고시제2020-1192호",
+            "경기연천 옥산도시개발사업지구 내 2BL 공공주택",
+            "경기연천 2BL 지역수요맞춤형 공공주택 건설사업(국민임대)",
+            "8,660.00",
+            "9,912.59",
+            "10,364.24"
+          ]
+        },
+        {
+          "content_id": "00000000000000001562114065975000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001562114065975000.txt",
+          "lines": [
+            32,
+            52
+          ],
+          "excerpts": [
+            "국토교통부고시제2019-346호",
+            "경기연천 옥산 도시개발사업지구 내 2BL 공공주택",
+            "건설 사업계획을 승인하였기에",
+            "경기연천 2BL 지역수요맞춤형 공공주택 건설사업(국민임대)",
+            "경기도 연천군 연천읍 옥산리 860번지 일원",
+            "아파트 2개동(140세대",
+            "아파트 2개동(140세대, 지상7∼15층)"
+          ]
+        }
+      ],
+      "confirmed_block": "2BL"
+    }
+  ]
+}

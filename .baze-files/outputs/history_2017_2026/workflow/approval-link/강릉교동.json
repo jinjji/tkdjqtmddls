@@ -1,0 +1,431 @@
+{
+  "district": "강릉교동",
+  "notice_count": 5,
+  "target_count": 5,
+  "records": [
+    {
+      "content_id": "00000000000000001483063922338000",
+      "notice_no": "국토교통부고시 제2016-1040호",
+      "date": "2017-01-02",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063922338000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1040%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99H-1BL%3E+%EB%B0%8F%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+      "district": "강릉교동",
+      "target_index": 0,
+      "district_label": "강릉교동",
+      "block": "H-1BL",
+      "confirmed_block": "H-1BL",
+      "project_name": "강릉교동 (H-1BL) 행복주택 건설사업",
+      "event_type": "최초승인",
+      "project_id": "강릉교동|H-1BL|포남동 행복주택 180세대",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "cycle": 1,
+      "order": 0,
+      "reason": "2017-01-02 게재 제2016-1040호에서 강릉교동 H-1BL 행복주택 180세대 최초승인을 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001483063922338000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽, 2쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2016-1040 호",
+              "2017 년 1 월 2 일"
+            ],
+            "2": [
+              "강 릉 교 동 (H-1 B L) 행 복 주 택 건 설사업",
+              "포 남 동 652-2",
+              "4,445.70",
+              "7,816.27",
+              "180 세대"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001609217115306000",
+      "notice_no": "국토교통부고시 제2020-1081호",
+      "date": "2020-12-30",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115306000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1081%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99H-1BL%29+%EB%B0%8F%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+      "district": "강릉교동",
+      "target_index": 0,
+      "district_label": "강릉교동",
+      "block": "H-1BL",
+      "confirmed_block": "H-1BL",
+      "project_name": "강릉교동 (H-1BL) 공공주택(행복주택) 건설사업",
+      "event_type": "변경승인",
+      "project_id": "강릉교동|H-1BL|포남동 행복주택 180세대",
+      "predecessor": {
+        "content_id": "00000000000000001483063922338000",
+        "notice_no": "국토교통부고시 제2016-1040호",
+        "date": "2017-01-02",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063922338000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1040%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99H-1BL%3E+%EB%B0%8F%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+        "district": "강릉교동",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 공식 원문 사업·기정값 대조",
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 180,
+          "current_before": 180,
+          "current_after": 180
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4445.7,
+          "current_before": 4445.7,
+          "current_after": 5927.2
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4445.7,
+          "current_before": 4445.7,
+          "current_after": 4786.5
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 7816.27,
+          "current_before": 7816.27,
+          "current_after": 11815.77
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "강릉교동 H-1BL 행복주택 180세대가 동일합니다. 당초 사업면적·대지면적 4,445.70㎡와 연면적 7,816.27㎡가 최초승인 적용값과 일치합니다. 최초승인의 19층은 최고층 표현이며 변경고시의 당초 18~19층과 비교 범위가 다릅니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001483063922338000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽, 2쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2016-1040 호",
+              "2017 년 1 월 2 일"
+            ],
+            "2": [
+              "강 릉 교 동 (H-1 B L) 행 복 주 택 건 설사업",
+              "포 남 동 652-2",
+              "4,445.70",
+              "7,816.27",
+              "180 세대"
+            ]
+          }
+        },
+        {
+          "content_id": "00000000000000001609217115306000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽, 2쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2020-1081호",
+              "4,445.70 5,927.20",
+              "4,445.70 4,786.50",
+              "7,816.27 11,815.77",
+              "180세대"
+            ],
+            "2": [
+              "15,286,795천원",
+              "25,562,706천원"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001612921927141000",
+      "notice_no": "국토교통부고시 제2021-182호",
+      "date": "2021-02-16",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001612921925850000&tocId=00000000000000001612921927141000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-182%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%EC%A4%91%EC%9D%BC%EB%B6%80%EC%A0%95%EC%A0%95%28%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99H-1BL%29",
+      "district": "강릉교동",
+      "target_index": 0,
+      "district_label": "강릉교동",
+      "block": "H-1BL",
+      "confirmed_block": "H-1BL",
+      "project_name": "강릉교동H-1BL 공공주택(행복주택) 건설사업",
+      "event_type": "정정고시",
+      "project_id": "강릉교동|H-1BL|포남동 행복주택 180세대",
+      "predecessor": {
+        "content_id": "00000000000000001609217115306000",
+        "notice_no": "국토교통부고시 제2020-1081호",
+        "date": "2020-12-30",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115306000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1081%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99H-1BL%29+%EB%B0%8F%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+        "district": "강릉교동",
+        "target_index": 0
+      },
+      "cited_notice_no": "제2020-1081호",
+      "basis": "정정 원문의 선행 고시번호·날짜 인용",
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "정정 원문이 제2020-1081호(2020-12-30)를 직접 인용하고, 분할된 포남동 652-2의 지번을 652-12로 정정했습니다. 건설사업계획의 승인 차수는 유지합니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001609217115306000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽, 2쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2020-1081호",
+              "4,445.70 5,927.20",
+              "4,445.70 4,786.50",
+              "7,816.27 11,815.77",
+              "180세대"
+            ],
+            "2": [
+              "15,286,795천원",
+              "25,562,706천원"
+            ]
+          }
+        },
+        {
+          "content_id": "00000000000000001612921927141000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽 사업명·사업개요·정정 사유",
+          "excerpts": {
+            "1": [
+              "2021-182호",
+              "제2020-1081호(2020.12.30.)",
+              "652-2 → 652-2, 652-12",
+              "2,995.4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001620262115715000",
+      "notice_no": "국토교통부고시 제2021-686호",
+      "date": "2021-05-11",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001620349632341000&tocId=I0000000000000001620262115715000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EA%B3%A0%EC%8B%9C%28%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99%29",
+      "district": "강릉교동",
+      "target_index": 0,
+      "district_label": "강릉교동",
+      "block": "H-1",
+      "confirmed_block": "H-1BL",
+      "project_name": "(변경없음) : 강릉교동(H-1BL) 공공주택(행복주택) 건설사업",
+      "event_type": "변경승인",
+      "project_id": "강릉교동|H-1BL|포남동 행복주택 180세대",
+      "predecessor": {
+        "content_id": "00000000000000001612921927141000",
+        "notice_no": "국토교통부고시 제2021-182호",
+        "date": "2021-02-16",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001612921925850000&tocId=00000000000000001612921927141000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-182%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%EC%A4%91%EC%9D%BC%EB%B6%80%EC%A0%95%EC%A0%95%28%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99H-1BL%29",
+        "district": "강릉교동",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 공식 원문 및 정정 지번 대조",
+      "comparisons": {
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5927.2,
+          "current_before": 5927.2,
+          "current_after": 5923.1
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4786.5,
+          "current_before": 4786.5,
+          "current_after": 4781.7
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 11815.77,
+          "current_before": 11815.77,
+          "current_after": 11815.77
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "confirmed_event_type": "경미한 변경",
+      "reason": "본문에 경미한 변경사항이라고 명시되어 있습니다. 원문 사업명은 H-1BL이며 취합표 블록 H-1은 원문 H-1BL로 확인했습니다. 당초 사업면적 5,927.20㎡, 대지면적 4,786.50㎡, 연면적 11,815.77㎡가 제2020-1081호 적용값과 일치하며 제2021-182호 정정된 652-12에서 652-16으로 지번이 분할됩니다. 차수는 1차를 유지합니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001609217115306000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽, 2쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2020-1081호",
+              "4,445.70 5,927.20",
+              "4,445.70 4,786.50",
+              "7,816.27 11,815.77",
+              "180세대"
+            ],
+            "2": [
+              "15,286,795천원",
+              "25,562,706천원"
+            ]
+          }
+        },
+        {
+          "content_id": "00000000000000001612921927141000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽 사업명·사업개요·정정 사유",
+          "excerpts": {
+            "1": [
+              "2021-182호",
+              "제2020-1081호(2020.12.30.)",
+              "652-2 → 652-2, 652-12",
+              "2,995.4"
+            ]
+          }
+        },
+        {
+          "content_id": "I0000000000000001620262115715000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽, 2쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2021-686호",
+              "경미한 변경사항",
+              "강릉교동 (H-1BL)",
+              "5,927.20 5,923.10",
+              "4,786.50 4,781.70",
+              "11,815.77 좌동",
+              "180 세"
+            ],
+            "2": [
+              "652-12",
+              "652-16",
+              "652-18"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001664839436601000",
+      "notice_no": "국토교통부고시 제2022-569호",
+      "date": "2022-10-07",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001664937418448000&tocId=I0000000000000001664839436601000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B3%A0%EC%84%B1%EC%84%9C%EC%99%B8+%EB%93%B1+7%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+      "district": "강릉교동",
+      "target_index": 0,
+      "district_label": "강릉교동",
+      "block": "H-1BL",
+      "confirmed_block": "H-1BL",
+      "project_name": "강릉교동(H-1BL) 공공주택(행복주택) 건설사업",
+      "event_type": "변경승인",
+      "project_id": "강릉교동|H-1BL|포남동 행복주택 180세대",
+      "predecessor": {
+        "content_id": "I0000000000000001620262115715000",
+        "notice_no": "국토교통부고시 제2021-686호",
+        "date": "2021-05-11",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001620349632341000&tocId=I0000000000000001620262115715000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EA%B3%A0%EC%8B%9C%28%EA%B0%95%EB%A6%89%EA%B5%90%EB%8F%99%29",
+        "district": "강릉교동",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 공식 원문 사업·기정 상태 대조",
+      "comparisons": {
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5923.1,
+          "current_before": 5923.1,
+          "current_after": 5923.1
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4781.7,
+          "current_before": 4781.7,
+          "current_after": 4781.7
+        },
+        "세대수": {
+          "unit": "호",
+          "predecessor_applied": 180,
+          "current_before": 180,
+          "current_after": 180
+        },
+        "사업기간종료": {
+          "unit": "년월",
+          "predecessor_applied": "2022-12",
+          "current_before": "2022-12",
+          "current_after": "2025-02"
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "reason": "복수 사업 표의 강릉교동 H-1BL 행에서 포남동 652-16, 사업면적 5,923.10㎡, 대지면적 4,781.70㎡, 180호를 확인했습니다. 제2021-686호 변경 적용값과 같고 사업기간의 기정 종료 2022-12도 일치합니다. 대표자와 사업기간 변경승인이므로 변경승인 2차입니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001620262115715000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽, 2쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2021-686호",
+              "경미한 변경사항",
+              "강릉교동 (H-1BL)",
+              "5,927.20 5,923.10",
+              "4,786.50 4,781.70",
+              "11,815.77 좌동",
+              "180 세"
+            ],
+            "2": [
+              "652-12",
+              "652-16",
+              "652-18"
+            ]
+          }
+        },
+        {
+          "content_id": "I0000000000000001664839436601000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "대한민국 전자관보 개별뷰어 1쪽 사업명·사업개요",
+          "excerpts": {
+            "1": [
+              "2022-569호",
+              "강릉교동(H-1BL)",
+              "652-16번지 일원",
+              "5,923.10",
+              "4,781.70",
+              "180호",
+              "2025.02."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

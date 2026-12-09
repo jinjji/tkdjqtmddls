@@ -1,0 +1,153 @@
+{
+  "district": "강원인제",
+  "notice_count": 2,
+  "target_count": 2,
+  "records": [
+    {
+      "content_id": "I0000000000000001731309954578000",
+      "notice_no": "국토교통부고시 제2024-614호",
+      "date": "2024-11-15",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731481126536000&tocId=I0000000000000001731309954578000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-614%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원인제",
+      "target_index": 0,
+      "district_label": "강원인제",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원인제 마을정비형 공공주택 건설사업",
+      "event_type": "최초승인",
+      "project_id": "강원인제|북면 원통리 717번지 일원|마을정비형 공공주택 65세대",
+      "location": "강원특별자치도 인제군 북면 원통리 717번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "2024년 11월 15일 게재된 이 사업의 최초승인이다. 사업명, 원통리 717번지 일원, 통합공공임대 65세대, 사업면적·대지면적 4,962㎡ 및 연면적 4,676.10㎡를 확인했다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001731309954578000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731309954578000.txt",
+          "lines": [
+            9,
+            18
+          ],
+          "excerpts": [
+            "강원인제 마을정비형 공공주택 건설사업",
+            "인제군 북면 원통리 717번지 일원",
+            "4,962.00㎡",
+            "4,676.10㎡",
+            "통합공공임대 65세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001764636286817000",
+      "notice_no": "국토교통부고시 제2025-706호",
+      "date": "2025-12-05",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001764743789944000&tocId=I0000000000000001764636286817000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-706%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원인제",
+      "target_index": 0,
+      "district_label": "강원인제",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강원인제 마을정비형 공공주택 건설사업",
+      "event_type": "변경승인",
+      "project_id": "강원인제|북면 원통리 717번지 일원|마을정비형 공공주택 65세대",
+      "location": "강원특별자치도 인제군 북면 원통리 716-3, 717, 718번지",
+      "predecessor": {
+        "content_id": "I0000000000000001731309954578000",
+        "notice_no": "국토교통부고시 제2024-614호",
+        "date": "2024-11-15",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731481126536000&tocId=I0000000000000001731309954578000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-614%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+        "district": "강원인제",
+        "target_index": 0
+      },
+      "cited_notice_no": "국토부 고시 제2024-614호",
+      "basis": "현행 고시의 기정값 및 동일 사업 식별 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "predecessor_applied": 65,
+          "current_before": 65,
+          "current_after": 65,
+          "unit": "세대"
+        },
+        "사업면적": {
+          "predecessor_applied": 4962,
+          "current_before": 4962,
+          "current_after": 4970,
+          "unit": "㎡"
+        },
+        "대지면적": {
+          "predecessor_applied": 4962,
+          "current_before": 4962,
+          "current_after": 4970,
+          "unit": "㎡"
+        },
+        "연면적": {
+          "predecessor_applied": 4676.1,
+          "current_before": 4676.1,
+          "current_after": 4657.54,
+          "unit": "㎡"
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "현행 고시는 동일 사업명과 최초승인 기정 사업면적 4,962㎡를 싣고, 변경 전 위치·사업면적·대지면적·연면적·65세대가 제2024-614호와 일치한다. 현행 고시는 제2024-614호(2024.11.15.)를 기정 기준으로 명시하고 2025년 12월 5일 게재되어 선후가 분명하다. 위치 및 면적 변경은 분할측량 결과에 따른 면적 8㎡ 증가로 설명된다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001764636286817000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001764636286817000.txt",
+          "lines": [
+            9,
+            24
+          ],
+          "excerpts": [
+            "강원인제 마을정비형 공공주택 건설사업",
+            "통합공공임대 65세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001764636286817000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001764636286817000.txt",
+          "lines": [
+            17,
+            21
+          ],
+          "excerpts": [
+            "원통리 717번지 일원",
+            "원통리 716-3, 717, 718번지",
+            "4,962.00m2",
+            "4,970.00m2",
+            "4,676.10m2",
+            "4,657.54m2"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001731309954578000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731309954578000.txt",
+          "lines": [
+            9,
+            18
+          ],
+          "excerpts": [
+            "강원인제 마을정비형 공공주택 건설사업",
+            "인제군 북면 원통리 717번지 일원",
+            "4,962.00㎡",
+            "4,676.10㎡",
+            "통합공공임대 65세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "district": "부산모라",
+  "notice_count": 5,
+  "target_count": 5,
+  "records": [
+    {
+      "content_id": "00000000000000001484726002532000",
+      "notice_no": "국토교통부고시 제2017-40호",
+      "date": "2017-01-20",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484725960826000&tocId=00000000000000001484726002532000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%EB%93%B1%29",
+      "event_type": "최초승인",
+      "district_label": "부산모라",
+      "block": "",
+      "project_name": "부산모라 공공주택(행복주택) 건설사업",
+      "district": "부산모라",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "project_id": "부산모라|모라동1366-2",
+      "confirmed_block": "B-9BL",
+      "reason": "모라동 1366-2 390세대 행복주택의 최초승인입니다. 원문 사업개요에는 블록 표기가 없고 같은 고시 별첨의 공동주택 변경사항에서 B-9블럭을 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001484726002532000",
+          "viewer_pages": [
+            1,
+            2,
+            3
+          ],
+          "location": "관보 제18933호 168~170쪽, 1. 사업명·3. 사업개요·별첨 공동주택 변경사항",
+          "excerpts": {
+            "1": [
+              "2017-40"
+            ],
+            "2": [
+              "1366 - 2",
+              "7,296.50",
+              "19,024.50",
+              "390 세대"
+            ],
+            "3": [
+              "B- 9 블럭"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001547442821001000",
+      "notice_no": "국토교통부고시 제2019-24호",
+      "date": "2019-01-15",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001547442811837000&tocId=00000000000000001547442821001000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-24%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%B6%80%EC%82%B0%EB%AA%A8%EB%9D%BC%E3%80%89%29",
+      "event_type": "변경승인",
+      "district_label": "부산모라",
+      "block": "B-9BL",
+      "project_name": "부산모라지구 공공주택(행복주택) 건설사업",
+      "district": "부산모라",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "00000000000000001484726002532000",
+        "notice_no": "국토교통부고시 제2017-40호",
+        "date": "2017-01-20",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484725960826000&tocId=00000000000000001484726002532000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%EB%93%B1%29",
+        "district": "부산모라",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 원문 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 390,
+          "current_before": 390,
+          "current_after": 390
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 7296.5,
+          "current_before": 7296.5,
+          "current_after": 7296.5
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 7296.5,
+          "current_before": 7296.5,
+          "current_after": 7296.5
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 19024.5,
+          "current_before": 19024.5,
+          "current_after": 17689.13
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "부산모라|모라동1366-2",
+      "confirmed_block": "B-9BL",
+      "reason": "같은 행복주택 사업명·모라동 1366-2와 기정 390세대·사업면적·대지면적·연면적이 제2017-40호 적용값과 일치합니다. 별첨의 도시관리계획 정정과 본문의 건설사업계획 변경승인을 구별했습니다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001547442821001000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "관보 제19420호 365~366쪽, 1. 사업명·3. 사업개요·별첨 공동주택 정정사항",
+          "excerpts": {
+            "1": [
+              "2019-24",
+              "1366-2",
+              "7,296.50",
+              "19,024.50",
+              "17,689.13",
+              "390세대"
+            ],
+            "2": [
+              "B-9BL"
+            ]
+          }
+        },
+        {
+          "content_id": "00000000000000001484726002532000",
+          "viewer_pages": [
+            1,
+            2,
+            3
+          ],
+          "location": "관보 제18933호 168~170쪽, 1. 사업명·3. 사업개요·별첨 공동주택 변경사항",
+          "excerpts": {
+            "1": [
+              "2017-40"
+            ],
+            "2": [
+              "1366 - 2",
+              "7,296.50",
+              "19,024.50",
+              "390 세대"
+            ],
+            "3": [
+              "B- 9 블럭"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001624954479477000",
+      "notice_no": "국토교통부고시 제2021-931호",
+      "date": "2021-07-02",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+      "event_type": "변경승인",
+      "district_label": "부산모라지구",
+      "block": "",
+      "project_name": "부산모라지구 공공주택 건설사업(행복주택)",
+      "district": "부산모라",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "00000000000000001547442821001000",
+        "notice_no": "국토교통부고시 제2019-24호",
+        "date": "2019-01-15",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001547442811837000&tocId=00000000000000001547442821001000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-24%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%B6%80%EC%82%B0%EB%AA%A8%EB%9D%BC%E3%80%89%29",
+        "district": "부산모라",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 원문 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 390,
+          "current_before": 390,
+          "current_after": 390
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 7296.5,
+          "current_before": 7296.5,
+          "current_after": 7296.5
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 7296.5,
+          "current_before": 7296.5,
+          "current_after": 7296.5
+        },
+        "사업기간 종료": {
+          "unit": "년월",
+          "predecessor_applied": "2021-02",
+          "current_before": "2021-02",
+          "current_after": "2021-07"
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "부산모라|모라동1366-2",
+      "confirmed_block": null,
+      "reason": "54개 사업 중 부산모라 행의 이름·모라동 1366-2·390호·사업면적과 대지면적 7,296.50㎡가 일치합니다. 당초 사업기간 종료 2021.02도 제2019-24호와 같습니다. 제2017-40호는 같은 이력의 최초승인이고, 직전 적용 상태는 제2019-24호입니다. 원문 해당 행의 블록은 미기재입니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001624954479477000",
+          "viewer_pages": [
+            1,
+            3
+          ],
+          "location": "공식 뷰어 1·3쪽, 머리글 및 2. 사업개요의 부산모라 행",
+          "excerpts": {
+            "1": [
+              "제2021-931호",
+              "사업시행기간"
+            ],
+            "3": [
+              "1366-2",
+              "7,296.50",
+              "390호",
+              "‘21.02.",
+              "‘21.07."
+            ]
+          }
+        },
+        {
+          "content_id": "00000000000000001547442821001000",
+          "viewer_pages": [
+            1,
+            2
+          ],
+          "location": "관보 제19420호 365~366쪽, 1. 사업명·3. 사업개요·별첨 공동주택 정정사항",
+          "excerpts": {
+            "1": [
+              "2019-24",
+              "1366-2",
+              "7,296.50",
+              "19,024.50",
+              "17,689.13",
+              "390세대"
+            ],
+            "2": [
+              "B-9BL"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001715055191760000",
+      "notice_no": "국토교통부고시 제2024-243호",
+      "date": "2024-05-10",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001715151766247000&tocId=I0000000000000001715055191760000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-243%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "event_type": "최초승인",
+      "district_label": "부산모라",
+      "block": "",
+      "project_name": "부산모라 복합개발사업(통합공공임대)",
+      "district": "부산모라",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "project_id": "부산모라|모라동656-6",
+      "confirmed_block": null,
+      "reason": "모라동 656-6 일원에 위치한 94세대 부산모라 복합개발사업의 최초승인입니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001715055191760000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "공식 뷰어 1쪽, 1. 사업명·3. 사업개요",
+          "excerpts": {
+            "1": [
+              "제2024-243호",
+              "656-6",
+              "4,004.60",
+              "10,692.68",
+              "94세대"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001734416942138000",
+      "notice_no": "국토교통부고시 제2024-806호",
+      "date": "2024-12-20",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734510131512000&tocId=I0000000000000001734416942138000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-806%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "event_type": "변경승인",
+      "district_label": "부산모라",
+      "block": "",
+      "project_name": "부산모라 복합개발사업(통합공공임대)",
+      "district": "부산모라",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "I0000000000000001715055191760000",
+        "notice_no": "국토교통부고시 제2024-243호",
+        "date": "2024-05-10",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001715151766247000&tocId=I0000000000000001715055191760000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-243%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+        "district": "부산모라",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 원문 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 94,
+          "current_before": 94,
+          "current_after": 94
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4004.6,
+          "current_before": 4004.6,
+          "current_after": 3993.5
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4004.6,
+          "current_before": 4004.6,
+          "current_after": 3993.5
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 10692.68,
+          "current_before": 10692.68,
+          "current_after": 10456.27
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "부산모라|모라동656-6",
+      "confirmed_block": null,
+      "reason": "복합개발사업명과 모라동 656-6, 기정 94세대·사업면적·대지면적·연면적이 제2024-243호 적용값과 일치합니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001734416942138000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "공식 뷰어 1쪽, 1. 사업명·3. 사업개요 기정/변경 표",
+          "excerpts": {
+            "1": [
+              "제2024-806호",
+              "656-6",
+              "4,004.60",
+              "3,993.50",
+              "10,692.68",
+              "10,456.27",
+              "94세대"
+            ]
+          }
+        },
+        {
+          "content_id": "I0000000000000001715055191760000",
+          "viewer_pages": [
+            1
+          ],
+          "location": "공식 뷰어 1쪽, 1. 사업명·3. 사업개요",
+          "excerpts": {
+            "1": [
+              "제2024-243호",
+              "656-6",
+              "4,004.60",
+              "10,692.68",
+              "94세대"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

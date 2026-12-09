@@ -1,0 +1,320 @@
+{
+  "district": "거창숙박시설",
+  "notice_count": 4,
+  "target_count": 4,
+  "records": [
+    {
+      "content_id": "I0000000000000001703307744417000",
+      "notice_no": "국토교통부고시 제2023-924호",
+      "date": "2023-12-29",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703307744417000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-924%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B1%B0%EC%B0%BD%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4+%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%29%29",
+      "event_type": "최초승인",
+      "district_label": "거창숙박시설 정비사업",
+      "block": "",
+      "project_name": "거창숙박시설 정비사업 공공임대주택",
+      "district": "거창숙박시설",
+      "target_index": 0,
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "project_id": "거창숙박시설|거창읍대평리1005-12외1필지",
+      "confirmed_block": null,
+      "reason": "이 사업의 최초승인입니다. 사업명, 거창읍 대평리 1005-12 외 1필지, 통합공공임대 40세대와 655㎡·3,216.97㎡를 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001703307744417000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001703307744417000.txt",
+          "lines": [
+            4,
+            23
+          ],
+          "excerpts": [
+            "거창숙박시설 정비사업 공공임대주택",
+            "대평리 1005-12 외 1필지",
+            "사 업 면 적 : 655.00㎡",
+            "3,216.97㎡",
+            "통합공공임대 40세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001729660781336000",
+      "notice_no": "국토교통부고시 제2024-564호",
+      "date": "2024-10-28",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001729758029339000&tocId=I0000000000000001729660781336000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-564%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "event_type": "변경승인",
+      "district_label": "거창숙박시설 정비사업",
+      "block": "",
+      "project_name": "거창 숙박시설 정비사업 공공임대주택 신축공사",
+      "district": "거창숙박시설",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "I0000000000000001703307744417000",
+        "notice_no": "국토교통부고시 제2023-924호",
+        "date": "2023-12-29",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703307744417000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-924%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B1%B0%EC%B0%BD%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4+%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%29%29",
+        "district": "거창숙박시설",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 고시 텍스트 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 40,
+          "current_before": 40,
+          "current_after": 40
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 655,
+          "current_before": 655,
+          "current_after": 655
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 655,
+          "current_before": 655,
+          "current_after": 655
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 3216.97,
+          "current_before": 3216.97,
+          "current_after": 3188.54
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "거창숙박시설|거창읍대평리1005-12외1필지",
+      "confirmed_block": null,
+      "reason": "사업명과 대평리 1005-12 외 1필지, 시행자, 40세대 및 네 가지 기정값이 제2023-924호 적용값과 일치합니다. 연면적 변경은 3,188.54㎡입니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001729660781336000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001729660781336000.txt",
+          "lines": [
+            2,
+            29
+          ],
+          "excerpts": [
+            "거창숙박시설 정비사업 공공주택 건설사업계획을",
+            "변경승인하였기에",
+            "거창 숙박시설 정비사업 공공임대주택 신축공사",
+            "3,216.97m²             3,188.54m²",
+            "통합공공임대 40세대",
+            "사업승인 고시일 ～ 2025. 12.    사업승인 고시일 ～ 2026. 10."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001703307744417000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001703307744417000.txt",
+          "lines": [
+            4,
+            23
+          ],
+          "excerpts": [
+            "거창숙박시설 정비사업 공공임대주택",
+            "대평리 1005-12 외 1필지",
+            "사 업 면 적 : 655.00㎡",
+            "3,216.97㎡",
+            "통합공공임대 40세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001769150587079000",
+      "notice_no": "국토교통부고시 제2026-53호",
+      "date": "2026-01-28",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001769411566980000&tocId=I0000000000000001769150587079000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-53%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EA%B1%B0%EC%B0%BD+%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4%29%29",
+      "event_type": "변경승인",
+      "district_label": "거창 숙박시설",
+      "block": "",
+      "project_name": "거창 숙박시설 정비사업 공공임대주택 신축공사",
+      "district": "거창숙박시설",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "I0000000000000001729660781336000",
+        "notice_no": "국토교통부고시 제2024-564호",
+        "date": "2024-10-28",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001729758029339000&tocId=I0000000000000001729660781336000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-564%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+        "district": "거창숙박시설",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 고시 텍스트 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 40,
+          "current_before": 40,
+          "current_after": 40
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 655,
+          "current_before": 655,
+          "current_after": 997
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 655,
+          "current_before": 655,
+          "current_after": 655
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 3188.54,
+          "current_before": 3188.54,
+          "current_after": 3048.92
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "거창숙박시설|거창읍대평리1005-12외1필지",
+      "confirmed_block": null,
+      "reason": "사업명·위치·40세대가 이어지고, 사업면적·대지면적·연면적의 기정값(655㎡·655㎡·3,188.54㎡)이 제2024-564호 적용값과 일치합니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001769150587079000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001769150587079000.txt",
+          "lines": [
+            2,
+            37
+          ],
+          "excerpts": [
+            "거창 숙박시설 정비사업 공공주택 건설사업계획을",
+            "변경승인하였기에",
+            "거창 숙박시설 정비사업 공공임대주택 신축공사",
+            "655.00             997.00",
+            "3,188.54           3,048.92",
+            "통합공공임대 40세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001729660781336000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001729660781336000.txt",
+          "lines": [
+            2,
+            29
+          ],
+          "excerpts": [
+            "거창숙박시설 정비사업 공공주택 건설사업계획을",
+            "변경승인하였기에",
+            "거창 숙박시설 정비사업 공공임대주택 신축공사",
+            "3,216.97m²             3,188.54m²",
+            "통합공공임대 40세대",
+            "사업승인 고시일 ～ 2025. 12.    사업승인 고시일 ～ 2026. 10."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001791874209106000",
+      "notice_no": "국토교통부고시 제2026-560호",
+      "date": "2026-10-16",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001791957157692000&tocId=I0000000000000001791874209106000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-560%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B1%B0%EC%B0%BD+%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4%29%29",
+      "event_type": "변경승인",
+      "district_label": "거창 숙박시설",
+      "block": "",
+      "project_name": "거창 숙박시설 정비사업 공공임대주택 신축공사",
+      "district": "거창숙박시설",
+      "target_index": 0,
+      "predecessor": {
+        "content_id": "I0000000000000001769150587079000",
+        "notice_no": "국토교통부고시 제2026-53호",
+        "date": "2026-01-28",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001769411566980000&tocId=I0000000000000001769150587079000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-53%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EA%B1%B0%EC%B0%BD+%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4%29%29",
+        "district": "거창숙박시설",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 고시 텍스트 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 40,
+          "current_before": 40,
+          "current_after": 40
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 997,
+          "current_before": 997,
+          "current_after": 997
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 655,
+          "current_before": 655,
+          "current_after": 655
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 3048.92,
+          "current_before": 3048.92,
+          "current_after": 3048.92
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "project_id": "거창숙박시설|거창읍대평리1005-12외1필지",
+      "confirmed_block": null,
+      "reason": "같은 사업명·위치·40세대이며 사업면적 997㎡, 대지면적 655㎡, 연면적 3,048.92㎡의 기정값이 제2026-53호 적용값과 일치합니다. 변경표에 이 값들의 변경은 없습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001791874209106000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001791874209106000.txt",
+          "lines": [
+            2,
+            40
+          ],
+          "excerpts": [
+            "거창숙박시설 정비사업 공공주택 건설사업계획을",
+            "변경승인하였기에",
+            "거창 숙박시설 정비사업 공공임대주택 신축공사",
+            "997.00m²                  〃",
+            "3,048.92m²                〃",
+            "통합공공임대 40세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001769150587079000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001769150587079000.txt",
+          "lines": [
+            2,
+            37
+          ],
+          "excerpts": [
+            "거창 숙박시설 정비사업 공공주택 건설사업계획을",
+            "변경승인하였기에",
+            "거창 숙박시설 정비사업 공공임대주택 신축공사",
+            "655.00             997.00",
+            "3,188.54           3,048.92",
+            "통합공공임대 40세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

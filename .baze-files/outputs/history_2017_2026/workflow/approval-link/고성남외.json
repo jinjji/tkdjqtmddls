@@ -1,0 +1,246 @@
+{
+  "district": "고성남외",
+  "notice_count": 3,
+  "target_count": 3,
+  "records": [
+    {
+      "content_id": "00000000000000001545971757320000",
+      "notice_no": "국토교통부고시 제2018-915호",
+      "date": "2018-12-31",
+      "event_type": "최초승인",
+      "district": "고성남외",
+      "target_index": 0,
+      "project_id": "고성남외|서외리251-2",
+      "district_label": "고성남외",
+      "block": "1BL",
+      "project_name": "고성남외 마을정비형 공공주택사업",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "고성남외 마을정비형 공공주택사업의 최초승인으로 확인된다.",
+      "followup": null,
+      "evidence": [
+        {
+          "content_id": "00000000000000001545971757320000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001545971757320000.txt",
+          "excerpts": [
+            "◉국토교통부고시제2018-915호",
+            "공공주택건설 사업계획 승인 및 지형도면 등(고성남외)",
+            "『공공주택 특별법』제35조제1항에 따라 고성남외 공공주택건설 사업계획(마을정비형)을 승인하고,",
+            "1. 사 업 명 : 고성남외 마을정비형 공공주택사업",
+            "ㅇ 대 지 위 치 : 경상남도 고성군 고성읍 서외리 251-2번지 일원",
+            "ㅇ 사 업 면 적 : 8,640.00㎡",
+            "ㅇ 대 지 면 적 : 8,640.00㎡",
+            "ㅇ 사 업 규 모 : 아파트 2개동(110세대, 8층) 및 부대․복리시설",
+            "5. 사업기간 : 사업승인고시일 ～ 2021. 12."
+          ],
+          "lines": [
+            13,
+            32
+          ]
+        }
+      ],
+      "confirmed_block": "1BL",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545971752137000&tocId=00000000000000001545971757320000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-915%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%E3%80%88%EA%B3%A0%EC%84%B1%EB%82%A8%EC%99%B8%E3%80%89%29"
+    },
+    {
+      "content_id": "00000000000000001605161113669000",
+      "notice_no": "국토교통부고시 제2020-809호",
+      "date": "2020-11-16",
+      "event_type": "변경승인",
+      "district": "고성남외",
+      "target_index": 0,
+      "project_id": "고성남외|서외리251-2",
+      "district_label": "고성남외",
+      "block": null,
+      "project_name": "고성남외 마을정비형 공공주택 건설사업",
+      "predecessor": {
+        "content_id": "00000000000000001545971757320000",
+        "notice_no": "국토교통부고시 제2018-915호",
+        "date": "2018-12-31",
+        "district": "고성남외",
+        "target_index": 0,
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545971752137000&tocId=00000000000000001545971757320000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-915%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%E3%80%88%EA%B3%A0%EC%84%B1%EB%82%A8%EC%99%B8%E3%80%89%29"
+      },
+      "cited_notice_no": null,
+      "basis": "저장된 고시 텍스트 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 110,
+          "current_before": 110,
+          "current_after": 110
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8640,
+          "current_before": 8640,
+          "current_after": 8620
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8640,
+          "current_before": 8640,
+          "current_after": 8620
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5747.73,
+          "current_before": 5747.73,
+          "current_after": 6456.45
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "사업명·서외리 251-2·110세대가 선행 최초승인과 일치한다. 사업면적·대지면적의 당초 8,640㎡와 연면적 당초 5,747.73㎡도 선행 적용값과 일치한다.",
+      "followup": null,
+      "evidence": [
+        {
+          "content_id": "00000000000000001605161113669000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113669000.txt",
+          "excerpts": [
+            "『공공주택 특별법』제35조제1항에 따라 고성남외 마을정비형 공공주택사업을 변경승인하고, 같은",
+            "1. 사 업 명 : 고성남외 마을정비형 공공주택 건설사업",
+            "나. 사업면적(㎡)                      8,640.00                 8,620.00               -",
+            "다. 대지면적(㎡)                      8,640.00                 8,620.00               -",
+            "라. 연 면 적(㎡)                     5,747.73                 6,456.45            증 708.72",
+            "아파트 2개동(110세대, 8층) 및",
+            "마. 사업규모                                                  좌 동                     -"
+          ],
+          "lines": [
+            21,
+            38
+          ]
+        },
+        {
+          "content_id": "00000000000000001545971757320000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001545971757320000.txt",
+          "excerpts": [
+            "◉국토교통부고시제2018-915호",
+            "『공공주택 특별법』제35조제1항에 따라 고성남외 공공주택건설 사업계획(마을정비형)을 승인하고,",
+            "2018년 12월 31일",
+            "1. 사 업 명 : 고성남외 마을정비형 공공주택사업",
+            "ㅇ 대 지 위 치 : 경상남도 고성군 고성읍 서외리 251-2번지 일원",
+            "ㅇ 사 업 면 적 : 8,640.00㎡",
+            "ㅇ 대 지 면 적 : 8,640.00㎡",
+            "ㅇ 연       면 적 : 5,747.73㎡",
+            "ㅇ 사 업 규 모 : 아파트 2개동(110세대, 8층) 및 부대․복리시설"
+          ],
+          "lines": [
+            13,
+            29
+          ]
+        }
+      ],
+      "confirmed_block": null,
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605161113298000&tocId=00000000000000001605161113669000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-809%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EA%B3%A0%EC%84%B1%EB%82%A8%EC%99%B8%3E%29"
+    },
+    {
+      "content_id": "I0000000000000001669187360091000",
+      "notice_no": "국토교통부고시 제2022-683호",
+      "date": "2022-11-29",
+      "event_type": "변경승인",
+      "district": "고성남외",
+      "target_index": 0,
+      "project_id": "고성남외|서외리251-2",
+      "district_label": "고성남외",
+      "block": null,
+      "project_name": "고성남외 마을정비형 공공주택 건설사업",
+      "predecessor": {
+        "content_id": "00000000000000001605161113669000",
+        "notice_no": "국토교통부고시 제2020-809호",
+        "date": "2020-11-16",
+        "district": "고성남외",
+        "target_index": 0,
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605161113298000&tocId=00000000000000001605161113669000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-809%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EA%B3%A0%EC%84%B1%EB%82%A8%EC%99%B8%3E%29"
+      },
+      "cited_notice_no": null,
+      "basis": "저장된 고시 텍스트 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 110,
+          "current_before": 110,
+          "current_after": 110
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8620,
+          "current_before": 8620,
+          "current_after": 8620
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 8620,
+          "current_before": 8620,
+          "current_after": 8620
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 6456.45,
+          "current_before": 6456.45,
+          "current_after": 6456.45
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "사업명·서외리 251-2·110세대가 직전 변경승인과 일치한다. 사업면적·대지면적 8,620㎡와 연면적 6,456.45㎡가 직전 적용값과 일치하고 사업개요는 변경없음으로 기재된다.",
+      "followup": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001669187360091000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001669187360091000.txt",
+          "excerpts": [
+            "1. 사 업 명 : 고성남외 마을정비형 공공주택 건설사업",
+            "가. 대지위치             경상남도 고성군 고성읍 서외리                 좌동",
+            "나. 사업면적(㎡)                      8,620                좌동",
+            "다. 대지면적(㎡)                      8,620                좌동",
+            "라. 연 면 적(㎡)                6,456.45                  좌동",
+            "아파트 2개동 110세대(영구 30, 국민 60,",
+            "마. 사업규모                                              좌동"
+          ],
+          "lines": [
+            7,
+            25
+          ]
+        },
+        {
+          "content_id": "00000000000000001605161113669000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001605161113669000.txt",
+          "excerpts": [
+            "◉국토교통부고시제2020-809호",
+            "『공공주택 특별법』제35조제1항에 따라 고성남외 마을정비형 공공주택사업을 변경승인하고, 같은",
+            "2020년 11월 16일",
+            "1. 사 업 명 : 고성남외 마을정비형 공공주택 건설사업",
+            "구       분               기      정                  변     경             비       고",
+            "나. 사업면적(㎡)                      8,640.00                 8,620.00               -",
+            "다. 대지면적(㎡)                      8,640.00                 8,620.00               -",
+            "라. 연 면 적(㎡)                     5,747.73                 6,456.45            증 708.72",
+            "아파트 2개동(110세대, 8층) 및",
+            "마. 사업규모                                                  좌 동                     -"
+          ],
+          "lines": [
+            19,
+            38
+          ]
+        }
+      ],
+      "confirmed_block": null,
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001669358227922000&tocId=I0000000000000001669187360091000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-683%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EA%B3%A0%EC%84%B1%EB%82%A8%EC%99%B8+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29"
+    }
+  ]
+}

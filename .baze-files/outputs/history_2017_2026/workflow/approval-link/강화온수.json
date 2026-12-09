@@ -1,0 +1,295 @@
+{
+  "district": "강화온수",
+  "notice_count": 4,
+  "target_count": 4,
+  "records": [
+    {
+      "content_id": "00000000000000001546402928043000",
+      "notice_no": "국토교통부고시 제2018-958호",
+      "date": "2019-01-03",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546402926303000&tocId=00000000000000001546402928043000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-958%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%E3%80%88%EA%B0%95%ED%99%94%EC%98%A8%EC%88%98%E3%80%89%29",
+      "district": "강화온수",
+      "target_index": 0,
+      "district_label": "강화온수",
+      "block": "1BL",
+      "confirmed_block": "1BL",
+      "project_name": "강화온수 마을정비형 공공주택사업",
+      "event_type": "최초승인",
+      "project_id": "강화온수|길상면 온수리 30-1번지 일원|마을정비형 공공주택 140세대",
+      "location": "인천광역시 강화군 길상면 온수리 30번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "제2018-958호에서 강화온수 마을정비형 공공주택사업의 최초승인을 확인했다. 온수리 30번지 일원, 9,900㎡, 연면적 7,286.85㎡, 140세대가 기재되어 이 사업의 이력 시작으로 판정한다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001546402928043000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001546402928043000.txt",
+          "lines": [
+            8,
+            20
+          ],
+          "excerpts": [
+            "강화온수 마을정비형 공공주택사업",
+            "온수리 30번지 일원",
+            "9,900.00㎡",
+            "7,286.85㎡",
+            "140세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001603690752180000",
+      "notice_no": "국토교통부고시 제2020-754호",
+      "date": "2020-10-28",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752180000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-754%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B0%95%ED%99%94%EC%98%A8%EC%88%98%29",
+      "district": "강화온수",
+      "target_index": 0,
+      "district_label": "강화온수",
+      "block": "1BL",
+      "confirmed_block": "1BL",
+      "project_name": "강화온수 마을정비형 공공주택사업",
+      "event_type": "변경승인",
+      "project_id": "강화온수|길상면 온수리 30-1번지 일원|마을정비형 공공주택 140세대",
+      "location": "인천광역시 강화군 길상면 온수리 30-1번지 일원",
+      "predecessor": {
+        "content_id": "00000000000000001546402928043000",
+        "notice_no": "국토교통부고시 제2018-958호",
+        "date": "2019-01-03",
+        "district": "강화온수",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업·기정값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 140,
+          "current_before": 140,
+          "current_after": 140
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 9900,
+          "current_before": 9900,
+          "current_after": 9851
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 9900,
+          "current_before": 9900,
+          "current_after": 9851
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 7286.85,
+          "current_before": 7286.85,
+          "current_after": 7547.59
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "사업명·140세대가 같고 2018년 승인 위치 온수리 30번지와 2020년 변경 위치 온수리 30-1번지가 이어진다. 2020년 기정 사업면적·대지면적 9,900㎡와 연면적 7,286.85㎡가 최초승인값과 일치하여 제2018-958호에 연결한다.",
+      "evidence": [
+        {
+          "content_id": "00000000000000001603690752180000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001603690752180000.txt",
+          "lines": [
+            8,
+            20
+          ],
+          "excerpts": [
+            "강화온수 마을정비형 공공주택사업",
+            "온수리 30-1번지 일원",
+            "기정 – 9,900㎡ / 변경 - 9,851㎡",
+            "기정 - 7,286.85㎡ / 변경 - 7,547.59㎡",
+            "140세대"
+          ]
+        },
+        {
+          "content_id": "00000000000000001546402928043000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001546402928043000.txt",
+          "lines": [
+            8,
+            20
+          ],
+          "excerpts": [
+            "온수리 30번지 일원",
+            "9,900.00㎡",
+            "7,286.85㎡",
+            "140세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001679449115536000",
+      "notice_no": "국토교통부고시 제2023-157호",
+      "date": "2023-03-27",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001679552725668000&tocId=I0000000000000001679449115536000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-157%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%ED%99%94%EC%98%A8%EC%88%98+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+      "district": "강화온수",
+      "target_index": 0,
+      "district_label": "강화온수",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강화온수 마을정비형 공공주택사업 (영구·국민·행복)",
+      "event_type": "변경승인",
+      "project_id": "강화온수|길상면 온수리 30-1번지 일원|마을정비형 공공주택 140세대",
+      "location": "인천광역시 강화군 길상면 온수리 30-1번지 일원",
+      "predecessor": {
+        "content_id": "00000000000000001603690752180000",
+        "notice_no": "국토교통부고시 제2020-754호",
+        "date": "2020-10-28",
+        "district": "강화온수",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업·기정값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 140,
+          "current_before": 140,
+          "current_after": 140
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 9851,
+          "current_before": 9851,
+          "current_after": 9851
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 9851,
+          "current_before": 9851,
+          "current_after": 9851
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 7547.59,
+          "current_before": 7547.59,
+          "current_after": 7551.07
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "강화온수 사업명과 온수리 30-1번지, 140세대가 동일하다. 2023년 기정 사업·대지면적 9,851㎡와 기정 연면적 7,547.59㎡가 제2020-754호 변경 적용값과 일치하고, 연면적 변경값은 7,551.07㎡로 확인되어 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001679449115536000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text_supplement/I0000000000000001679449115536000.txt",
+          "lines": [
+            10,
+            39
+          ],
+          "excerpts": [
+            "강화온수 마을정비형 공공주택사업",
+            "온수리 30-1번지 일원",
+            "9,851.00",
+            "7,547.59  7,551.07",
+            "행복주택 70세대",
+            "(기정) 사업승인 고시일 ~ 2023. 10."
+          ]
+        },
+        {
+          "content_id": "00000000000000001603690752180000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001603690752180000.txt",
+          "lines": [
+            8,
+            20
+          ],
+          "excerpts": [
+            "온수리 30-1번지 일원",
+            "9,851㎡",
+            "7,547.59㎡",
+            "140세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001766989476540000",
+      "notice_no": "국토교통부고시 제2025-950호",
+      "date": "2026-01-02",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767085619189000&tocId=I0000000000000001766989476540000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-950%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%ED%99%94%EC%98%A8%EC%88%98+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EC%99%B8+1%EA%B0%9C%EC%86%8C%29%29",
+      "district": "강화온수",
+      "target_index": 0,
+      "district_label": "강화온수",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "강화온수 마을정비형 공공주택사업(영구·국민·행복)",
+      "event_type": "변경승인",
+      "project_id": "강화온수|길상면 온수리 30-1번지 일원|마을정비형 공공주택 140세대",
+      "location": "인천광역시 강화군 길상면 온수리 30-1번지 일원",
+      "predecessor": {
+        "content_id": "I0000000000000001679449115536000",
+        "notice_no": "국토교통부고시 제2023-157호",
+        "date": "2023-03-27",
+        "district": "강화온수",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업·사업기간 대조",
+      "cycle": 1,
+      "order": 3,
+      "comparisons": {
+        "사업기간": {
+          "unit": "월",
+          "predecessor_applied": "2025. 12.",
+          "current_before": "2025.12.",
+          "current_after": "2029.12."
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "2025-950호의 복수 사업 표에서 강화온수 사업명·온수리 30-1번지·유형별 140세대가 별도 행에 귀속된다. 변경내역은 사업시행자 대표자와 사업기간이며, 당초 종료 2025년 12월이 제2023-157호의 변경 사업기간 종료와 일치하고 변경 종료가 2029년 12월로 기재되어 직전 이력에 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001766989476540000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001766989476540000.txt",
+          "lines": [
+            10,
+            35
+          ],
+          "excerpts": [
+            "강화온수",
+            "온수리30-1번지",
+            "행복주택 70세대,",
+            "2025.12.",
+            "2029.12.",
+            "변경내역 : 사업시행자 대표자 및 사업기간 변경"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001679449115536000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text_supplement/I0000000000000001679449115536000.txt",
+          "lines": [
+            38,
+            39
+          ],
+          "excerpts": [
+            "(기정) 사업승인 고시일 ~ 2023. 10.",
+            "(변경) 사업승인 고시일 ~ 2025. 12."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "district": "강진호계",
+  "notice_count": 2,
+  "target_count": 2,
+  "records": [
+    {
+      "district": "강진호계",
+      "content_id": "I0000000000000001664511457530000",
+      "target_index": 0,
+      "notice_no": "국토교통부고시 제2022-563호",
+      "date": "2022-10-06",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001664858182780000&tocId=I0000000000000001664511457530000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%28%EA%B0%95%EC%A7%84%ED%98%B8%EA%B3%84%29",
+      "project_id": "강진호계|군동면 호계리 890번지 일원|행복주택 100세대",
+      "status": "이력 시작",
+      "reason": "최초승인 고시에서 강진호계 행복주택 사업, 군동면 호계리 890번지 일원, 행복주택 100세대와 사업면적·대지면적 7,527㎡를 확인해 이력 시작으로 기록했습니다.",
+      "predecessor": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001664511457530000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001664511457530000.txt",
+          "lines": [1, 20],
+          "excerpts": [
+            "국토교통부고시 제2022-563호",
+            "1. 사 업 명 : 강진호계 공공주택 건설사업 (행복주택)",
+            "ㅇ 대 지 위 치 : 전라남도 강진군 군동면 호계리 890번지 일원",
+            "ㅇ 사 업 면 적 : 7,527.00㎡",
+            "ㅇ 사 업 규 모 : 아파트 2개동 (행복주택 100세대, 11층 이하) 및 부대 복리시설"
+          ]
+        }
+      ],
+      "followup": null
+    },
+    {
+      "district": "강진호계",
+      "content_id": "I0000000000000001766134536846000",
+      "target_index": 0,
+      "notice_no": "국토교통부고시 제2025-824호",
+      "date": "2025-12-24",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766391536861000&tocId=I0000000000000001766134536846000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-824%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "project_id": "강진호계|군동면 호계리 890번지 일원|행복주택 100세대",
+      "status": "연결",
+      "reason": "2025년 변경승인 표의 강진호계 행에서 동일 소재지와 행복주택 100세대를 확인했고, 사업면적·대지면적은 기정·변경 모두 7,527㎡입니다. 변경내역은 사업시행자 대표자와 사업기간으로 특정되며, 선행 고시 제2022-563호의 최초승인 사업과 일치합니다. 연면적은 변경 고시 표에 없어 대조값으로 사용하지 않았습니다.",
+      "predecessor": {
+        "content_id": "I0000000000000001664511457530000",
+        "notice_no": "국토교통부고시 제2022-563호",
+        "date": "2022-10-06",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001664858182780000&tocId=I0000000000000001664511457530000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%28%EA%B0%95%EC%A7%84%ED%98%B8%EA%B3%84%29",
+        "district": "강진호계",
+        "target_index": 0
+      },
+      "evidence": [
+        {
+          "content_id": "I0000000000000001766134536846000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001766134536846000.txt",
+          "lines": [1, 44],
+          "excerpts": [
+            "국토교통부고시 제2025-824호",
+            "강진호계 등 2개소",
+            "군동면 호계리",
+            "공공주택 건설사업",
+            "100세대, 11층 이하)",
+            "7,527.00",
+            "※ 변경내역 : 사업시행자 대표자 및 사업시행기간 변경. 끝."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001664511457530000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001664511457530000.txt",
+          "lines": [1, 20],
+          "excerpts": [
+            "국토교통부고시 제2022-563호",
+            "1. 사 업 명 : 강진호계 공공주택 건설사업 (행복주택)",
+            "전라남도 강진군 군동면 호계리 890번지 일원",
+            "7,527.00㎡",
+            "행복주택 100세대"
+          ]
+        }
+      ],
+      "followup": null
+    }
+  ]
+}

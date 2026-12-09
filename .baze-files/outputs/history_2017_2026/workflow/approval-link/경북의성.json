@@ -1,0 +1,366 @@
+{
+  "district": "경북의성",
+  "notice_count": 6,
+  "target_count": 6,
+  "records": [
+    {
+      "content_id": "I0000000000000001641045157838000",
+      "notice_no": "국토교통부고시 제2021-1558호",
+      "date": "2022-01-06",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641045157838000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%29",
+      "district": "경북의성",
+      "target_index": 0,
+      "district_label": "경북의성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북의성 공공주택 건설사업 (국민임대)",
+      "project_id": "경북의성|국민임대|용기리 483→1163",
+      "location": "경상북도 의성군 안계면 용기리 483번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "최초승인 고시에서 국민임대 42세대, 용기리 483번지와 사업·대지면적 3,943.00㎡를 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001641045157838000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001641045157838000.txt",
+          "lines": [
+            16,
+            20
+          ],
+          "excerpts": [
+            "ㅇ 대 지 위 치 : 경상북도 의성군 안계면 용기리 483번지 일원",
+            "ㅇ 사 업 면 적 : 3,943.00㎡",
+            "ㅇ 대 지 면 적 : 3,943.00㎡",
+            "ㅇ 연     면 적 : 2,530.27㎡",
+            "ㅇ 사 업 규 모 : 공동주택 2개동(국민임대 42세대, 지상6층), 부대시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001660107536346000",
+      "notice_no": "국토교통부고시 제2022-462호",
+      "date": "2022-08-16",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660193346842000&tocId=I0000000000000001660107536346000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C+%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1%29",
+      "district": "경북의성",
+      "target_index": 0,
+      "district_label": "경북의성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북의성 공공주택건설사업 (행복주택)",
+      "project_id": "경북의성|행복주택|용기리 484-34→1164",
+      "location": "경상북도 의성군 안계면 용기리 484-34번지 일원",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "최초승인 고시에서 행복주택 98세대, 용기리 484-34번지, 사업면적 6,411.40㎡와 대지면적 6,193.00㎡를 확인했습니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001660107536346000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001660107536346000.txt",
+          "lines": [
+            12,
+            22
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택건설사업 (행복주택)",
+            "ㅇ 대지위치 : 경상북도 의성군 안계면 용기리 484-34번지 일원",
+            "ㅇ 사업면적 : 6,411.40㎡ (도로면적 218.40㎡ 포함)",
+            "ㅇ 대지면적 : 6,193.00㎡",
+            "ㅇ 연 면 적 : 5,045.13㎡",
+            "ㅇ 사업규모 : 공동주택 3개동 (행복주택 98세대, 7층 이하) 및 부대·복리시설"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001697077290199000",
+      "notice_no": "국토교통부고시 제2023-576호",
+      "date": "2023-10-17",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697173625609000&tocId=I0000000000000001697077290199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-576%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
+      "district": "경북의성",
+      "target_index": 0,
+      "district_label": "경북의성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북의성 공공주택건설사업 (행복주택) (변경없음)",
+      "project_id": "경북의성|행복주택|용기리 484-34→1164",
+      "location": "경상북도 의성군 안계면 용기리 484-34번지 일원",
+      "predecessor": {
+        "content_id": "I0000000000000001660107536346000",
+        "notice_no": "국토교통부고시 제2022-462호",
+        "date": "2022-08-16",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660193346842000&tocId=I0000000000000001660107536346000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C+%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1%29",
+        "district": "경북의성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "같은 행복주택 사업의 경미한 변경입니다. 변경없음 사업명과 좌동 위치, 당초 98세대 및 면적이 2022년 최초승인 적용값과 일치합니다. 경미한 변경이므로 승인 차수는 유지합니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001697077290199000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697077290199000.txt",
+          "lines": [
+            7,
+            33
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택건설사업 (행복주택) (변경없음)",
+            "3. 사업개요 (변경)",
+            "가. 대지위치                                          (좌 동)              -",
+            "다. 대지면적(㎡)              6,193.00                  6,052.80        감 140.20",
+            "라. 연 면 적(㎡)                5,045.13               5,042.63         감 2.50",
+            "마. 사업규모                                          (좌 동)              -"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001660107536346000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001660107536346000.txt",
+          "lines": [
+            16,
+            20
+          ],
+          "excerpts": [
+            "(의성군청) 경상북도 의성군 의성읍 군청길 31",
+            "3. 사업개요",
+            "ㅇ 대지위치 : 경상북도 의성군 안계면 용기리 484-34번지 일원",
+            "ㅇ 사업면적 : 6,411.40㎡ (도로면적 218.40㎡ 포함)",
+            "ㅇ 대지면적 : 6,193.00㎡"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001702425263691000",
+      "notice_no": "국토교통부고시 제2023-782호",
+      "date": "2023-12-18",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001702542242441000&tocId=I0000000000000001702425263691000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-782%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%29%29",
+      "district": "경북의성",
+      "target_index": 0,
+      "district_label": "경북의성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북의성 공공주택 건설사업 (국민임대)",
+      "project_id": "경북의성|국민임대|용기리 483→1163",
+      "location": "좌 동",
+      "predecessor": {
+        "content_id": "I0000000000000001641045157838000",
+        "notice_no": "국토교통부고시 제2021-1558호",
+        "date": "2022-01-06",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641045157838000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%29",
+        "district": "경북의성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "국민임대 사업의 변경승인입니다. 사업명이 동일하고 위치는 좌동이며, 당초 42세대와 사업·대지면적 3,943.00㎡, 연면적 2,530.27㎡가 최초승인 값에 대응합니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001702425263691000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001702425263691000.txt",
+          "lines": [
+            14,
+            30
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택 건설사업 (국민임대)",
+            "3. 사업개요 (변경)",
+            "구분                  당초                변경            비고",
+            "대지위치                                    좌 동             -",
+            "사업면적(㎡)                3,943.00           3,818.30      감 124.7",
+            "대지면적(㎡)                  3,943.00         3,818.30      감 124.7",
+            "연면적(㎡)                   2,530.27         2,530.42      증0.15",
+            "사업규모                                    좌 동             -"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001641045157838000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001641045157838000.txt",
+          "lines": [
+            10,
+            22
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택 건설사업 (국민임대)",
+            "ㅇ 대 지 면 적 : 3,943.00㎡",
+            "ㅇ 연     면 적 : 2,530.27㎡",
+            "ㅇ 사 업 규 모 : 공동주택 2개동(국민임대 42세대, 지상6층), 부대시설",
+            "ㅇ 구        조 : 철근콘크리트 벽식구조, 철근콘크리트 라멘조",
+            "4. 사 업 비 : 8,922,093천원 (주택도시기금 2,200,924천원)"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001732261250189000",
+      "notice_no": "국토교통부고시 제2024-664호",
+      "date": "2024-11-28",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732604584438000&tocId=I0000000000000001732261250189000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-664%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "경북의성",
+      "target_index": 0,
+      "district_label": "경북의성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북의성 공공주택 건설사업 (국민임대) (변경없음)",
+      "project_id": "경북의성|국민임대|용기리 483→1163",
+      "location": "경상북도 의성군 안계면 용기리 1163번지",
+      "predecessor": {
+        "content_id": "I0000000000000001702425263691000",
+        "notice_no": "국토교통부고시 제2023-782호",
+        "date": "2023-12-18",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001702542242441000&tocId=I0000000000000001702425263691000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-782%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%29%29",
+        "district": "경북의성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "국민임대 경미한 변경의 사업명과 42세대가 이어지고, 기정 사업·대지면적 3,818.30㎡ 및 연면적 2,530.42㎡가 제2023-782호 변경 후 값과 일치합니다. 위치는 구획정리 전 용기리 483번지에서 구획정리 후 1163번지로 기록되어 있어 위치 변경 표기도 증빙에 보존했습니다. 경미한 변경이므로 차수는 유지합니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001732261250189000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001732261250189000.txt",
+          "lines": [
+            9,
+            30
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택 건설사업 (국민임대) (변경없음)",
+            "가. 대지위치                                               구획정리",
+            "용기리 483번지 일원         용기리 1163번지",
+            "나. 사업면적             3,818.30㎡          3,818.10㎡      감 0.2㎡",
+            "다. 대지면적             3,818.30㎡          3,818.10㎡      감 0.2㎡",
+            "라. 연 면 적            2,530.42㎡            좌 동",
+            "사. 사업규모       (국민임대 42세대, 지상6층),         좌 동"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001702425263691000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001702425263691000.txt",
+          "lines": [
+            14,
+            30
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택 건설사업 (국민임대)",
+            "3. 사업개요 (변경)",
+            "구분                  당초                변경            비고",
+            "대지위치                                    좌 동             -",
+            "사업면적(㎡)                3,943.00           3,818.30      감 124.7",
+            "대지면적(㎡)                  3,943.00         3,818.30      감 124.7",
+            "연면적(㎡)                   2,530.27         2,530.42      증0.15",
+            "사업규모                                    좌 동             -"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    },
+    {
+      "content_id": "I0000000000000001732261541403000",
+      "notice_no": "국토교통부고시 제2024-665호",
+      "date": "2024-11-28",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732604584438000&tocId=I0000000000000001732261541403000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-665%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "경북의성",
+      "target_index": 0,
+      "district_label": "경북의성",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경북의성 공공주택건설사업 (행복주택) (변경없음)",
+      "project_id": "경북의성|행복주택|용기리 484-34→1164",
+      "location": "경상북도 의성군 안계면 용기리 1164번지",
+      "predecessor": {
+        "content_id": "I0000000000000001697077290199000",
+        "notice_no": "국토교통부고시 제2023-576호",
+        "date": "2023-10-17",
+        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697173625609000&tocId=I0000000000000001697077290199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-576%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
+        "district": "경북의성",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "정리 텍스트의 사업 식별 및 기정·변경값 대조",
+      "cycle": 1,
+      "order": 2,
+      "comparisons": {},
+      "candidates": [],
+      "status": "연결",
+      "reason": "행복주택 경미한 변경입니다. 사업명과 98세대가 이어지고, 기정 사업·대지면적 6,052.80㎡ 및 연면적 5,042.63㎡가 제2023-576호 변경 후 값과 일치합니다. 위치는 구획정리 전 용기리 484-34번지에서 구획정리 후 1164번지로 기록되어 있어 위치 변경 표기도 증빙에 보존했습니다. 경미한 변경이므로 차수는 유지합니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001732261541403000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001732261541403000.txt",
+          "lines": [
+            9,
+            30
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택건설사업 (행복주택) (변경없음)",
+            "가. 대지위치                                                  구획정리",
+            "용기리 484-34번지 일원             용기리 1164번지",
+            "나. 사업면적              6,052.80㎡               6,062.80㎡   증 10.00㎡",
+            "다. 대지면적              6,052.80㎡               6,062.80㎡   증 10.00㎡",
+            "라. 연 면 적             5,042.63㎡                 좌동",
+            "사. 사업규모        (행복주택 98세대, 지상4~7층),            좌동"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001697077290199000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697077290199000.txt",
+          "lines": [
+            7,
+            33
+          ],
+          "excerpts": [
+            "1. 사 업 명 : 경북의성 공공주택건설사업 (행복주택) (변경없음)",
+            "3. 사업개요 (변경)",
+            "가. 대지위치                                          (좌 동)              -",
+            "나. 사업면적(㎡)                                                        감 358.60",
+            "다. 대지면적(㎡)              6,193.00                  6,052.80        감 140.20",
+            "라. 연 면 적(㎡)                5,045.13               5,042.63         감 2.50",
+            "마. 사업규모                                          (좌 동)              -"
+          ]
+        }
+      ],
+      "review_stage": "텍스트 1차"
+    }
+  ]
+}

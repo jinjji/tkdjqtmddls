@@ -1,0 +1,396 @@
+{
+  "district": "경주내남",
+  "notice_count": 5,
+  "target_count": 5,
+  "records": [
+    {
+      "content_id": "I0000000000000001651643807674000",
+      "notice_no": "국토교통부고시 제2022-246호",
+      "date": "2022-05-10",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001651815009318000&tocId=I0000000000000001651643807674000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+      "district": "경주내남",
+      "target_index": 0,
+      "district_label": "경주내남",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대)",
+      "event_type": "최초승인",
+      "project_id": "경주내남|내남면 이조리 148-1|고령자 복지주택 영구임대 90세대",
+      "location": "경상북도 경주시 내남면 이조리 148-1",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {},
+      "candidates": [],
+      "status": "이력 시작",
+      "reason": "제2022-246호 원문에서 경주내남 고령자 복지주택(영구임대 90세대)의 최초승인, 이조리 148-1, 사업·대지면적 4,955㎡ 및 연면적 5,926.17㎡를 확인했다. 이 사업의 이력 시작으로 판정한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001651643807674000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001651643807674000.txt",
+          "lines": [
+            11,
+            23
+          ],
+          "excerpts": [
+            "경주내남 고령자 복지주택 건설사업 (영구임대)",
+            "경상북도 경주시 내남면 이조리 148-1",
+            "4,955.00㎡",
+            "5,926.17㎡",
+            "영구임대 90세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001670398658847000",
+      "notice_no": "국토교통부고시 제2022-735호",
+      "date": "2022-12-12",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670398658847000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-735%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C+%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+      "district": "경주내남",
+      "target_index": 0,
+      "district_label": "경주내남",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주내남 고령자복지주택 건설사업(영구임대)",
+      "event_type": "경미한 변경",
+      "project_id": "경주내남|내남면 이조리 148-1|고령자 복지주택 영구임대 90세대",
+      "location": "경상북도 경주시 내남면 이조리 148-1",
+      "predecessor": {
+        "content_id": "I0000000000000001651643807674000",
+        "notice_no": "국토교통부고시 제2022-246호",
+        "date": "2022-05-10",
+        "district": "경주내남",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업 식별 및 적용값 대조",
+      "cycle": 1,
+      "order": 0,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 90,
+          "current_before": 90,
+          "current_after": 90
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4955,
+          "current_before": 4955,
+          "current_after": 5017
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4955,
+          "current_before": 4955,
+          "current_after": 4955
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5926.17,
+          "current_before": 5926.17,
+          "current_after": 5926.17
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "사업명·위치(내남면 이조리 148-1)·90세대가 제2022-246호와 같다. 제2022-735호는 본문에서 경미한 변경으로 확인되며 기정 사업면적 4,955㎡, 대지면적 4,955㎡, 연면적 5,926.17㎡가 선행 적용값과 일치한다. 사업면적만 5,017㎡로 변경되었고 경미한 변경이므로 승인 차수는 유지하여 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001670398658847000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001670398658847000.txt",
+          "lines": [
+            10,
+            37
+          ],
+          "excerpts": [
+            "경주내남 고령자복지주택 건설사업(영구임대)",
+            "이조리 148-1",
+            "4,955.00㎡",
+            "5,017.00㎡",
+            "5,926.17㎡",
+            "영구임대 90세대",
+            "경미한 사항"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001651643807674000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001651643807674000.txt",
+          "lines": [
+            11,
+            23
+          ],
+          "excerpts": [
+            "경주내남 고령자 복지주택 건설사업 (영구임대)",
+            "경상북도 경주시 내남면 이조리 148-1",
+            "4,955.00㎡",
+            "5,926.17㎡",
+            "영구임대 90세대"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001694671224300000",
+      "notice_no": "국토교통부고시 제2023-532호",
+      "date": "2023-09-19",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001694754575592000&tocId=I0000000000000001694671224300000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-532%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+      "district": "경주내남",
+      "target_index": 0,
+      "district_label": "경주내남",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "event_type": "변경승인",
+      "project_id": "경주내남|내남면 이조리 148-1|고령자 복지주택 영구임대 90세대",
+      "location": "경상북도 경주시 내남면 이조리 148-1",
+      "predecessor": {
+        "content_id": "I0000000000000001670398658847000",
+        "notice_no": "국토교통부고시 제2022-735호",
+        "date": "2022-12-12",
+        "district": "경주내남",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업 식별 및 적용값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 90,
+          "current_before": 90,
+          "current_after": 90
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5017,
+          "current_before": 5017,
+          "current_after": 4955
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4955,
+          "current_before": 4955,
+          "current_after": 4955
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 5926.17,
+          "current_before": 5926.17,
+          "current_after": 6090.16
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "제2023-532호에서 같은 사업·위치·90세대를 확인했다. 기정 사업면적 5,017㎡, 대지면적 4,955㎡, 연면적 5,926.17㎡가 제2022-735호 변경 적용값과 일치한다. 변경 사업면적 4,955㎡와 연면적 6,090.16㎡를 기록하고 1차 변경승인으로 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001694671224300000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001694671224300000.txt",
+          "lines": [
+            6,
+            35
+          ],
+          "excerpts": [
+            "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+            "이조리 148-1",
+            "5017.00㎡",
+            "4955.00㎡",
+            "5,926.17㎡",
+            "6,090.16㎡"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001670398658847000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001670398658847000.txt",
+          "lines": [
+            10,
+            37
+          ],
+          "excerpts": [
+            "경주내남 고령자복지주택 건설사업(영구임대)",
+            "이조리 148-1",
+            "4,955.00㎡",
+            "5,017.00㎡",
+            "5,926.17㎡",
+            "영구임대 90세대",
+            "경미한 사항"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001762315433037000",
+      "notice_no": "국토교통부고시 제2025-646호",
+      "date": "2025-11-10",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001762412200549000&tocId=I0000000000000001762315433037000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-646%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "경주내남",
+      "target_index": 0,
+      "district_label": "경주내남",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "event_type": "변경승인",
+      "project_id": "경주내남|내남면 이조리 148-1|고령자 복지주택 영구임대 90세대",
+      "location": "좌동",
+      "predecessor": {
+        "content_id": "I0000000000000001694671224300000",
+        "notice_no": "국토교통부고시 제2023-532호",
+        "date": "2023-09-19",
+        "district": "경주내남",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업 식별 및 적용값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "사업기간": {
+          "unit": "월",
+          "predecessor_applied": "2025.12.",
+          "current_before": "2025.12.",
+          "current_after": "2026.12."
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "제2025-646호는 같은 사업과 이조리 148-1번지 일원을 확인하고 사업기간을 기정 2025년 12월에서 2026년 12월로 변경한다. 사업개요는 변경없음으로 표시되어 제2023-532호의 사업면적 4,955㎡·대지면적 4,955㎡·연면적 6,090.16㎡ 상태가 유지된다. 기간 변경 승인으로 직전 이력에 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001762315433037000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001762315433037000.txt",
+          "lines": [
+            9,
+            41
+          ],
+          "excerpts": [
+            "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+            "148-1번지 일원",
+            "4,955.00",
+            "6,090.16",
+            "2025. 12.",
+            "2026. 12."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001694671224300000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001694671224300000.txt",
+          "lines": [
+            6,
+            35
+          ],
+          "excerpts": [
+            "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+            "이조리 148-1",
+            "5017.00㎡",
+            "4955.00㎡",
+            "5,926.17㎡",
+            "6,090.16㎡"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001795156464729000",
+      "notice_no": "국토교통부고시 제2026-657호",
+      "date": "2026-11-25",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001795413327924000&tocId=I0000000000000001795156464729000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-657%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+      "district": "경주내남",
+      "target_index": 0,
+      "district_label": "경주내남",
+      "block": "",
+      "confirmed_block": null,
+      "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "event_type": "변경승인",
+      "project_id": "경주내남|내남면 이조리 148-1|고령자 복지주택 영구임대 90세대",
+      "location": "좌동",
+      "predecessor": {
+        "content_id": "I0000000000000001762315433037000",
+        "notice_no": "국토교통부고시 제2025-646호",
+        "date": "2025-11-10",
+        "district": "경주내남",
+        "target_index": 0
+      },
+      "cited_notice_no": null,
+      "basis": "양쪽 정리된 고시 텍스트의 사업 식별 및 적용값 대조",
+      "cycle": 1,
+      "order": 1,
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "predecessor_applied": 90,
+          "current_before": 90,
+          "current_after": 90
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4955,
+          "current_before": 4955,
+          "current_after": 4940.74
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "predecessor_applied": 4955,
+          "current_before": 4955,
+          "current_after": 4940.74
+        },
+        "연면적": {
+          "unit": "㎡",
+          "predecessor_applied": 6090.16,
+          "current_before": 6090.16,
+          "current_after": 6090.16
+        }
+      },
+      "candidates": [],
+      "status": "연결",
+      "reason": "제2026-657호에서 동일한 사업명·이조리 148-1번지 일원·90세대를 확인했다. 기정 사업면적·대지면적 4,955㎡와 연면적 6,090.16㎡가 직전 상태와 일치하며 사업면적과 대지면적을 각각 4,940.74㎡로 변경한다. 사업기간은 2026년 12월로 유지되어 직전 제2025-646호에 연결한다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001795156464729000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001795156464729000.txt",
+          "lines": [
+            12,
+            45
+          ],
+          "excerpts": [
+            "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+            "148-1번지 일원",
+            "4,955.00",
+            "4,940.740",
+            "6,090.16",
+            "2026. 12."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001762315433037000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001762315433037000.txt",
+          "lines": [
+            9,
+            41
+          ],
+          "excerpts": [
+            "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+            "148-1번지 일원",
+            "4,955.00",
+            "6,090.16",
+            "2025. 12.",
+            "2026. 12."
+          ]
+        }
+      ]
+    }
+  ]
+}

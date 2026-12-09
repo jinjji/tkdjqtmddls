@@ -1,0 +1,269 @@
+{
+  "district": "강원삼척",
+  "notice_count": 2,
+  "target_count": 2,
+  "records": [
+    {
+      "content_id": "I0000000000000001697764616638000",
+      "notice_no": "공공주택본부고시 제2023-594호",
+      "date": "2023-10-25",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001698040405390000&tocId=I0000000000000001697764616638000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EB%B3%B8%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-594%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EC%9B%90%EC%82%BC%EC%B2%99+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+      "district": "강원삼척",
+      "target_index": 0,
+      "district_label": "강원삼척",
+      "block": "",
+      "project_name": "강원삼척 마을정비형 공공주택건설사업(통합공공임대)",
+      "event_type": "최초승인",
+      "location": "강원도 삼척시 도계읍 도계리 283-2번지 일원",
+      "confirmed_block": "",
+      "status": "이력 시작",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": null,
+      "comparisons": {},
+      "candidates": [],
+      "cycle": 1,
+      "order": 0,
+      "project_id": "강원삼척|도계리283-2|마을정비형 통합공공임대",
+      "review_stage": "텍스트 1차",
+      "reason": "사업계획 승인 본문에서 도계리 283-2번지 일원의 마을정비형 통합공공임대 120세대를 확인했습니다. 블록은 미기재입니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001697764616638000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697764616638000.txt",
+          "lines": [
+            1,
+            6
+          ],
+          "excerpts": [
+            "공공주택본부고시 제2023-594호",
+            "2023년 10월 25일",
+            "공공주택건설 사업계획 승인(강원삼척 마을정비형)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001697764616638000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697764616638000.txt",
+          "lines": [
+            9,
+            21
+          ],
+          "excerpts": [
+            "강원삼척 마을정비형 공공주택건설사업(통합공공임대)",
+            "한국토지주택공사 사장 이한준",
+            "강원도 삼척시 도계읍 도계리 283-2번지 일원",
+            "7,946.00㎡",
+            "7,699.45㎡",
+            "통합공공임대 120세대",
+            "30,527,326천원",
+            "2027.03."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001733202334386000",
+      "notice_no": "국토교통부고시 제2024-727호",
+      "date": "2024-12-09",
+      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733390353095000&tocId=I0000000000000001733202334386000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-727%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+      "district": "강원삼척",
+      "target_index": 0,
+      "district_label": "강원삼척 마을정비형",
+      "block": "",
+      "project_name": "강원삼척 마을정비형 공공주택 건설사업(통합공공임대)",
+      "event_type": "변경승인",
+      "location": "강원특별자치도 삼척시 도계읍 도계리 283-2번지 일원",
+      "confirmed_block": "",
+      "status": "연결 보류",
+      "predecessor": null,
+      "cited_notice_no": null,
+      "basis": "저장 텍스트와 수기 검토의 사업 식별 및 기정값 대조",
+      "comparisons": {
+        "세대수": {
+          "unit": "세대",
+          "candidate_applied": 120,
+          "current_before": 120,
+          "current_after": 120
+        },
+        "사업면적": {
+          "unit": "㎡",
+          "candidate_applied": 7946,
+          "current_before": 7946,
+          "current_after": 7813
+        },
+        "대지면적": {
+          "unit": "㎡",
+          "candidate_applied": 7946,
+          "current_before": 7946,
+          "current_after": 7813
+        },
+        "연면적": {
+          "unit": "㎡",
+          "candidate_applied": 7699.45,
+          "current_before": 7699.45,
+          "current_after": 7682.83
+        },
+        "사업비": {
+          "unit": "천원",
+          "candidate_applied": 30527326,
+          "current_before": 30527326,
+          "current_after": 36329306
+        },
+        "사업종료월": {
+          "unit": "연월",
+          "candidate_applied": "2027-03",
+          "current_before": "2027-03",
+          "current_after": "2028-08"
+        },
+        "도계리 282-10 공부면적": {
+          "unit": "㎡",
+          "candidate_applied": 1250,
+          "current_before": 1284,
+          "current_after": 1117
+        },
+        "도계리 282-10 편입면적": {
+          "unit": "㎡",
+          "candidate_applied": 1151,
+          "current_before": 1151,
+          "current_after": 1117
+        }
+      },
+      "candidates": [
+        {
+          "content_id": "I0000000000000001697764616638000",
+          "notice_no": "공공주택본부고시 제2023-594호",
+          "date": "2023-10-25",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001698040405390000&tocId=I0000000000000001697764616638000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EB%B3%B8%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-594%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EC%9B%90%EC%82%BC%EC%B2%99+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+          "district": "강원삼척",
+          "target_index": 0,
+          "reason": "기준 목록과 로컬 텍스트에서 확인된 같은 사업의 최초승인입니다. 토지명세 기정값 차이의 해소가 필요합니다."
+        }
+      ],
+      "cycle": null,
+      "order": null,
+      "project_id": "강원삼척|도계리283-2|마을정비형 통합공공임대",
+      "review_stage": "텍스트 1차",
+      "reason": "제2023-594호와 사업명·시행자·대표 지번이 같고 세대수, 사업면적, 대지면적, 연면적, 사업비 및 종료월의 기정값이 일치합니다. 양쪽 토지명세의 편입면적 합계 7,946㎡와 도계리 282-10 편입면적 1,151㎡도 일치하지만, 해당 필지의 공부면적은 최초승인 1,250㎡와 변경승인 기정 1,284㎡로 차이가 납니다. 저장 텍스트에서 차이의 원인을 확인할 수 없어 직전 연결과 차수를 보류합니다.",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001733202334386000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001733202334386000.txt",
+          "lines": [
+            1,
+            11
+          ],
+          "excerpts": [
+            "국토교통부고시 제2024-727호",
+            "2024년 12월 09일",
+            "공공주택건설 사업계획 변경승인 (강원삼척지구 마을정비형)",
+            "강원삼척 마을정비형 공공주택 건설사업(통합공공임대)",
+            "한국토지주택공사 사장 이한준"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001733202334386000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001733202334386000.txt",
+          "lines": [
+            15,
+            30
+          ],
+          "excerpts": [
+            "변경전",
+            "변경후",
+            "강원특별자치도 삼척시 도계읍",
+            "도계리 283-2번지 일원",
+            "좌동",
+            "7,946.00㎡",
+            "7,813.00㎡",
+            "7,699.45㎡",
+            "7,682.83㎡",
+            "120세대",
+            "30,527,326천원",
+            "36,329,306천원",
+            "2027.03.",
+            "2028.08."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001697764616638000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697764616638000.txt",
+          "lines": [
+            1,
+            6
+          ],
+          "excerpts": [
+            "공공주택본부고시 제2023-594호",
+            "2023년 10월 25일",
+            "공공주택건설 사업계획 승인(강원삼척 마을정비형)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001697764616638000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697764616638000.txt",
+          "lines": [
+            9,
+            21
+          ],
+          "excerpts": [
+            "강원삼척 마을정비형 공공주택건설사업(통합공공임대)",
+            "한국토지주택공사 사장 이한준",
+            "강원도 삼척시 도계읍 도계리 283-2번지 일원",
+            "7,946.00㎡",
+            "7,699.45㎡",
+            "통합공공임대 120세대",
+            "30,527,326천원",
+            "2027.03."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001697764616638000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697764616638000.txt",
+          "lines": [
+            34,
+            50
+          ],
+          "excerpts": [
+            "공부 편입",
+            "11,698 7,946",
+            "도계리 282-10 대 1,250 1,151"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001733202334386000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001733202334386000.txt",
+          "lines": [
+            41,
+            56
+          ],
+          "excerpts": [
+            "공부 편입",
+            "기정 도계리 282-10 대    1,284   1,151",
+            "변경 도계리 282-10 대    1,117   1,117"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001733202334386000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001733202334386000.txt",
+          "lines": [
+            146,
+            148
+          ],
+          "excerpts": [
+            "11,698 7,946",
+            "7,813   7,813"
+          ]
+        }
+      ],
+      "followup": "전자관보 2차에서 제2023-594호 별첨1과 제2024-727호 붙임1의 도계리 282-10 행 및 합계 행을 직접 열어 공부·편입면적의 열과 기정·변경 구분을 확인합니다. 원문에서도 1,250㎡와 1,284㎡가 다르면 두 게재일 사이의 정정·변경 고시와 해당 필지의 지적 변동을 확인해 34㎡ 차이 및 중간 승인 여부를 검증하고, 원문 쪽·발췌로 직전 관계를 재판정합니다."
+    }
+  ]
+}
