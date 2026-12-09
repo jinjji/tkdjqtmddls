@@ -35,11 +35,12 @@
    ],
    "notice_no": "국토교통부고시 제2017-849호",
    "date": "2017-12-22",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513932558650000&tocId=00000000000000001513932561019000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-849%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C1+A-3BL%3E%29",
    "event_type": "변경승인",
-   "district_label": "광주효천1지구",
    "block": "A-3BL",
-   "project_name": "광주효천1지구 A-3BL 공공주택 건설사업(행복주택)"
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513932558650000&tocId=00000000000000001513932561019000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-849%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C1+A-3BL%3E%29",
+   "district_label": "광주효천1지구",
+   "project_name": "광주효천1지구 A-3BL 공공주택 건설사업(행복주택)",
+   "project_id": "광주효천1|A-3BL"
   },
   {
    "content_id": "00000000000000001514855170262000",
@@ -81,19 +82,13 @@
    "content_id": "I0000000000000001623396604496000",
    "target_index": 0,
    "district": "광주효천1",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": 1,
-   "order": null,
-   "reason": "광주효천1 A-1BL 행은 사업면적 29,757㎡, 710호로 2017-952호 승인값(29,787㎡, 711세대)과 맞지 않고, 기정 사업기간 시작 '18.12.도 2017-952호 2017.12와 다릅니다. 중간 변경 고시가 있었을 가능성이 있으나 본문에서 확인되지 않아 직전 연결을 보류합니다.",
-   "basis": "본문은 30개 블록 표이며 사업기간 변경 고시입니다. 대지면적·세대·기간 시작 세 값이 2017-952호와 충돌하고 일치 값이 없습니다.",
-   "followup": "2017-952호 이후 2021-06 이전의 광주효천1 A-1BL 변경 고시를 검색합니다(면적 29,787→29,757, 세대 711→710, 기간 시작 2017.12→2018.12 변화 확인). 찾지 못하면 2021-866호 표의 행 값이 원문과 맞는지 전자관보 2차에서 해당 쪽을 확인합니다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2017-952호",
-     "date": "2018-01-03",
-     "relation": "직전 후보(면적·세대·기간 시작 충돌)"
-    }
-   ],
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2017-952호와 연결한다. 일부 값 상이: 세대수 711→710, 사업면적 29,787→29,757",
+   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001623396604496000",
@@ -129,11 +124,22 @@
    ],
    "notice_no": "국토교통부고시 제2021-866호",
    "date": "2021-06-16",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
-   "district_label": "광주효천1",
+   "prior_hold_reason": "광주효천1 A-1BL 행은 사업면적 29,757㎡, 710호로 2017-952호 승인값(29,787㎡, 711세대)과 맞지 않고, 기정 사업기간 시작 '18.12.도 2017-952호 2017.12와 다릅니다. 중간 변경 고시가 있었을 가능성이 있으나 본문에서 확인되지 않아 직전 연결을 보류합니다.",
+   "prior_hold_followup": "2017-952호 이후 2021-06 이전의 광주효천1 A-1BL 변경 고시를 검색합니다(면적 29,787→29,757, 세대 711→710, 기간 시작 2017.12→2018.12 변화 확인). 찾지 못하면 2021-866호 표의 행 값이 원문과 맞는지 전자관보 2차에서 해당 쪽을 확인합니다.",
+   "review_flag": "일부 값 상이: 세대수 711→710, 사업면적 29,787→29,757",
+   "predecessor": {
+    "content_id": "00000000000000001514855170262000",
+    "notice_no": "국토교통부고시 제2017-952호",
+    "date": "2018-01-03",
+    "district": "광주효천1",
+    "target_index": 0
+   },
    "block": "A-1BL",
-   "project_name": "광주효천1 A-1BL 공동주택 건설사업(국민임대)"
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "district_label": "광주효천1",
+   "project_name": "광주효천1 A-1BL 공동주택 건설사업(국민임대)",
+   "project_id": "광주효천1|A1"
   }
  ]
 }

@@ -29,7 +29,11 @@
    "predecessor": null,
    "followup": "A-1BL 공공주택 384세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "event_type": "변경승인",
+   "block": "A-1BL"
   },
   {
    "content_id": "00000000000000001513822556971000",
@@ -59,7 +63,11 @@
    "predecessor": null,
    "followup": "A-3BL 공공주택 351세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "event_type": "변경승인",
+   "block": "A-3BL"
   },
   {
    "content_id": "00000000000000001517224251858000",
@@ -109,7 +117,11 @@
    "predecessor": null,
    "followup": "Ca-1BL 296세대·11,091㎡의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-64호",
+   "date": "2018-01-31",
+   "event_type": "변경승인",
+   "block": "Ca-1BL"
   },
   {
    "content_id": "00000000000000001517224251950000",
@@ -158,7 +170,11 @@
    "predecessor": null,
    "followup": "Ca-2BL 298세대·11,186㎡의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-65호",
+   "date": "2018-01-31",
+   "event_type": "변경승인",
+   "block": "Ca-2BL"
   },
   {
    "content_id": "00000000000000001542845068688000",
@@ -202,7 +218,11 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2013-921호"
+   "cited_notice_no": "국토교통부고시 제2013-921호",
+   "notice_no": "국토교통부고시 제2018-696호",
+   "date": "2018-11-22",
+   "event_type": "승인취소",
+   "block": "Aa-12BL"
   },
   {
    "content_id": "00000000000000001546932582784000",
@@ -247,14 +267,18 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2012-1096호"
+   "cited_notice_no": "국토교통부고시 제2012-1096호",
+   "notice_no": "국토교통부고시 제2019-2호",
+   "date": "2019-01-10",
+   "event_type": "승인취소",
+   "block": "Aab-5BL"
   },
   {
    "content_id": "00000000000000001546932582908000",
    "target_index": 0,
    "district": "평택고덕",
-   "status": "연결 보류",
-   "reason": "A-1BL 표기는 같지만 새 고시의 383세대·23,557㎡는 이전 384세대·23,932㎡와 다르고 재승인 근거가 확인되지 않는다.",
+   "status": "이력 시작",
+   "reason": "새 회차의 시작으로 본다. 최초승인이나 앞선 회차가 열려 있음: 세대수 384→383 등 달라 재승인으로 판단",
    "evidence": [
     {
      "content_id": "00000000000000001546932582908000",
@@ -306,19 +330,19 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 0,
    "predecessor": null,
-   "followup": "Aab-5BL 취소와 A-1BL 신규 승인 사이의 획지 변경 관계 및 기존 A-1BL의 취소 여부를 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001513822556971000",
-     "target_index": 0,
-     "date": "2017-11-17",
-     "notice_no": "국토교통부고시 제2017-744호"
-    }
-   ]
+   "followup": null,
+   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-3호",
+   "date": "2019-01-10",
+   "event_type": "최초승인",
+   "prior_hold_reason": "A-1BL 표기는 같지만 새 고시의 383세대·23,557㎡는 이전 384세대·23,932㎡와 다르고 재승인 근거가 확인되지 않는다.",
+   "prior_hold_followup": "Aab-5BL 취소와 A-1BL 신규 승인 사이의 획지 변경 관계 및 기존 A-1BL의 취소 여부를 확인한다.",
+   "review_flag": "최초승인이나 앞선 회차가 열려 있음: 세대수 384→383 등 달라 재승인으로 판단",
+   "block": "A-1BL"
   },
   {
    "content_id": "00000000000000001602130270259000",
@@ -413,7 +437,11 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "confirmed_event_type": "변경승인"
+   "confirmed_event_type": "변경승인",
+   "notice_no": "국토교통부고시 제2020-713호",
+   "date": "2020-10-13",
+   "event_type": "최초승인",
+   "block": "A57-1BL"
   },
   {
    "content_id": "00000000000000001608187535324000",
@@ -509,14 +537,18 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-983호",
+   "date": "2020-12-21",
+   "event_type": "변경승인",
+   "block": "A-2BL"
   },
   {
    "content_id": "00000000000000001609217115952000",
    "target_index": 0,
    "district": "평택고덕",
-   "status": "연결 보류",
-   "reason": "A-3BL 표기는 같지만 새 496세대·24,787㎡와 이전 351세대·24,952㎡의 승인 관계가 확인되지 않는다.",
+   "status": "이력 시작",
+   "reason": "새 회차의 시작으로 본다. 최초승인이나 앞선 회차가 열려 있음: 세대수 351→496 등 달라 재승인으로 판단",
    "evidence": [
     {
      "content_id": "00000000000000001609217115952000",
@@ -568,19 +600,19 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 0,
    "predecessor": null,
-   "followup": "구 A-3BL 취소 여부와 새 승인 획지의 동일성을 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001513822556971000",
-     "target_index": 1,
-     "date": "2017-11-17",
-     "notice_no": "국토교통부고시 제2017-744호"
-    }
-   ]
+   "followup": null,
+   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-1098호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "prior_hold_reason": "A-3BL 표기는 같지만 새 496세대·24,787㎡와 이전 351세대·24,952㎡의 승인 관계가 확인되지 않는다.",
+   "prior_hold_followup": "구 A-3BL 취소 여부와 새 승인 획지의 동일성을 확인한다.",
+   "review_flag": "최초승인이나 앞선 회차가 열려 있음: 세대수 351→496 등 달라 재승인으로 판단",
+   "block": "A-3BL"
   },
   {
    "content_id": "00000000000000001609217116498000",
@@ -679,7 +711,11 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-1114호",
+   "date": "2020-12-30",
+   "event_type": "변경승인",
+   "block": "A-58BL"
   },
   {
    "content_id": "I0000000000000001624954479477000",
@@ -711,7 +747,11 @@
    "predecessor": null,
    "followup": "Aa-10BL 공공분양 795호의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "block": "Aa-10BL"
   },
   {
    "content_id": "I0000000000000001624954479477000",
@@ -743,7 +783,11 @@
    "predecessor": null,
    "followup": "Aa-6BL 행복주택 1,600호의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "block": "Aa-6BL"
   },
   {
    "content_id": "I0000000000000001624954479477000",
@@ -775,7 +819,11 @@
    "predecessor": null,
    "followup": "Aa-8BL 공공분양 706호의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "block": "Aa-8BL"
   },
   {
    "content_id": "I0000000000000001624954479477000",
@@ -807,7 +855,11 @@
    "predecessor": null,
    "followup": "Ab-12BL 공공임대 411호의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "block": "Ab-12BL"
   },
   {
    "content_id": "I0000000000000001624954479477000",
@@ -839,7 +891,11 @@
    "predecessor": null,
    "followup": "Ab-22BL 공공임대 514호의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "block": "Ab-22BL"
   },
   {
    "content_id": "I0000000000000001626746818341000",
@@ -938,7 +994,11 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-969호",
+   "date": "2021-07-23",
+   "event_type": "변경승인",
+   "block": "A-7BL"
   },
   {
    "content_id": "I0000000000000001640740371185000",
@@ -1032,7 +1092,11 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-1497호",
+   "date": "2022-01-03",
+   "event_type": "변경승인",
+   "block": "A-57-2BL"
   },
   {
    "content_id": "I0000000000000001669868928690000",
@@ -1112,7 +1176,11 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-709호",
+   "date": "2022-12-06",
+   "event_type": "경미한 변경",
+   "block": "A57-1BL"
   },
   {
    "content_id": "I0000000000000001670399147296000",
@@ -1225,7 +1293,11 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-737호",
+   "date": "2022-12-12",
+   "event_type": "변경승인",
+   "block": "A-58BL"
   },
   {
    "content_id": "I0000000000000001678843975106000",
@@ -1292,7 +1364,11 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2013-867호"
+   "cited_notice_no": "국토교통부고시 제2013-867호",
+   "notice_no": "국토교통부고시 제2023-149호",
+   "date": "2023-03-20",
+   "event_type": "승인취소",
+   "block": "Ab-22BL"
   },
   {
    "content_id": "I0000000000000001694671031039000",
@@ -1397,7 +1473,11 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-531호",
+   "date": "2023-09-19",
+   "event_type": "경미한 변경",
+   "block": "A-58BL"
   },
   {
    "content_id": "I0000000000000001703475554783000",
@@ -1464,7 +1544,11 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2013-866호"
+   "cited_notice_no": "국토교통부고시 제2013-866호",
+   "notice_no": "국토교통부고시 제2023-888호",
+   "date": "2023-12-29",
+   "event_type": "승인취소",
+   "block": "Ab-12BL"
   },
   {
    "content_id": "I0000000000000001785375639609000",
@@ -1547,7 +1631,11 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "confirmed_event_type": "변경승인"
+   "confirmed_event_type": "변경승인",
+   "notice_no": "국토교통부고시 제2026-416호",
+   "date": "2026-08-04",
+   "event_type": "최초승인",
+   "block": "A-65BL"
   },
   {
    "content_id": "I0000000000000001785376077814000",
@@ -1632,7 +1720,11 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "confirmed_event_type": "변경승인"
+   "confirmed_event_type": "변경승인",
+   "notice_no": "국토교통부고시 제2026-417호",
+   "date": "2026-08-04",
+   "event_type": "최초승인",
+   "block": "Abc-12BL"
   }
  ]
 }
