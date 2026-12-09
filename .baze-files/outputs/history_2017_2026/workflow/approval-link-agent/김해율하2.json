@@ -1,0 +1,100 @@
+{
+ "district": "김해율하2",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001521523764077000",
+   "target_index": 0,
+   "district": "김해율하2",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001521523764077000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001521523764077000.txt",
+     "lines": [
+      5,
+      27
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-618호",
+      "                      공공주택건설사업계획 변경승인(김해율하2 A-1BL)",
+      " 『공공주택 특별법』제35조제1항에 따라 김해율하2 택지개발지구 내 A-1BL 공공주택건설사업계획",
+      "1. 사 업 명 : 김해율하2 택지개발지구 내 A-1BL 공공주택 건설사업",
+      "3. 사업개요",
+      "  가. 대지위치                율하리, 장유리 일원                좌동              -",
+      "  나. 사업면적(㎡)                  78,230.00           54,087.00    감) 24,143.00",
+      "  다. 대지면적(㎡)                  78,230.00           53,635.00    감) 24,595.00",
+      "  라. 연 면 적(㎡)                157,146.13           101,579.72   감) 55,566.41",
+      "5. 사업기간 : 2012. 12. ∼ 2019. 12."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "A-1BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "A-1BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2017-618호",
+   "date": "2017-09-19",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001505698461208000&tocId=00000000000000001521523764077000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-618%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B9%80%ED%95%B4%EC%9C%A8%ED%95%982+A-1BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "김해율하2",
+   "block": "A-1BL",
+   "project_name": "김해율하2 택지개발지구 내 A-1BL 공공주택 건설사업",
+   "project_id": "김해율하2|A-1BL"
+  },
+  {
+   "content_id": "00000000000000001558672852536000",
+   "notice_no": "국토교통부고시 제2019-260호",
+   "date": "2019-05-27",
+   "event_type": "변경승인",
+   "district_label": "김해율하2",
+   "block": "B-1BL",
+   "project_name": "김해율하2 택지개발사업지구 내 B-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001558672851500000&tocId=00000000000000001558672852536000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-260%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EA%B9%80%ED%95%B4%EC%9C%A8%ED%95%982+B-1BL%3E%29",
+   "target_index": 0,
+   "district": "김해율하2",
+   "project_id": "김해율하2|B1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-765",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-765호(2016.11.24)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001558672852536000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001558672852536000.txt",
+     "lines": [
+      27,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경 승인(김해율하2 B-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001479874160978000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001479874160978000.txt",
+     "lines": [
+      27,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경 승인(김해율하2 B-1BL)",
+      "마. 사 업 규 모           아파트 10개동 (1244세대,      아파트 10개동 (1245세대, 증 1세대",
+      "나. 사 업 면 적(㎡)             71,538.00               좌 동             -"
+     ]
+    }
+   ]
+  }
+ ]
+}

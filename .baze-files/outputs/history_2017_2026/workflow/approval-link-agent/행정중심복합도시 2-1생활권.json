@@ -1,0 +1,145 @@
+{
+ "district": "행정중심복합도시 2-1생활권",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001483948505278000",
+   "target_index": 0,
+   "district": "행정중심복합도시 2-1생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001483948505278000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483948505278000.txt",
+     "lines": [
+      14,
+      38
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-23호",
+      "             공공주택 건설사업계획변경승인(행정중심복합도시 2-1생활권 M3BL)",
+      " 『공공주택 특별법』제35조 제1항의 규정에 따라 행정중심복합도시 2-1생활권 M3BL 공공주택건설",
+      "1. 사 업 명 : 행정중심복합도시 2-1생활권 M3BL 공공주택건설사업",
+      "3. 사업개요",
+      "  가. 대 지 위 치 행정중심복합도시 2-1생활권 내                      좌 동              -",
+      "  나. 사 업 면 적(㎡)             64,131.00               좌 동              -",
+      "  다. 대 지 면 적(㎡) 63,674.55(기부체납 456.45)              좌 동              -",
+      "  라. 연 면 적(㎡)              139,986.19            141,049.87      증 1,063.68",
+      "  마. 사 업 규 모         13～26층) 및 부대․복리시설 15～29층) 및 부대․복리시설 감 33세대",
+      "5. 사업기간 : 2012. 12. ～ 2020. 03."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "M3BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "M3BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2017-23호",
+   "date": "2017-01-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483948463008000&tocId=00000000000000001483948505278000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-23%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+2-1%EC%83%9D%ED%99%9C%EA%B6%8C+M3BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시 2-1생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 2-1생활권 M3BL 공공주택건설사업",
+   "project_id": "행정중심복합도시 2-1생활권|M3BL"
+  },
+  {
+   "content_id": "00000000000000001515144558257000",
+   "target_index": 0,
+   "district": "행정중심복합도시 2-1생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001515144558257000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515144558257000.txt",
+     "lines": [
+      18,
+      43
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-14호",
+      "                          공공주택건설사업계획 변경 승인(행정중심복합도시 2-1생활권 M6BL)",
+      " 『공공주택 특별법』제35조에 따라 행정중심복합도시 2-1생활권 M6BL 공공주택건설사업계획을 변",
+      "1. 사 업 명 : 행정중심복합도시 2-1생활권 M6BL 공공주택건설사업",
+      "3. 사업개요",
+      "   가. 대지위치 세종특별자치시         행정중심복합도시",
+      "   나. 사업면적           56,496.00㎡                좌 동                 -",
+      "   다. 대지면적           55,769.00㎡             55,972.17㎡       증) 203.17㎡",
+      "   라. 연 면 적          125,893.14㎡           137,830.04㎡       증) 11,936.90㎡",
+      "5. 사업기간"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "M6BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "M6BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2018-14호",
+   "date": "2018-01-09",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001515144554763000&tocId=00000000000000001515144558257000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-14%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C2-1%EC%83%9D%ED%99%9C%EA%B6%8C+M6BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시2-1생활권",
+   "block": "M6BL",
+   "project_name": "행정중심복합도시 2-1생활권 M6BL 공공주택건설사업",
+   "project_id": "행정중심복합도시 2-1생활권|M6BL"
+  },
+  {
+   "content_id": "00000000000000001557305115412000",
+   "notice_no": "국토교통부고시 제2019-216호",
+   "date": "2019-05-10",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시 2-1생활권",
+   "block": "M5BL",
+   "project_name": "행정중심복합도시 2-1생활권 M5BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557305114674000&tocId=00000000000000001557305115412000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-216%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+2-1%EC%83%9D%ED%99%9C%EA%B6%8C+M5BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 2-1생활권",
+   "project_id": "행정중심복합도시 2-1생활권|M5",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-791",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-791호(2016.12.01)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001557305115412000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001557305115412000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경 승인(행정중심복합도시 2-1생활권 M5BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001480486686922000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001480486686922000.txt",
+     "lines": [
+      26,
+      50
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획변경승인(행정중심복합도시 2-1생활권 M5BL)",
+      "마. 사 업 규 모          아파트 17개동 (1,652세대,      아파트 15개동 (1,258세대, 감 394세대",
+      "나. 사 업 면 적(㎡)             90,057.00                 73,557.00     감 16,500.00",
+      "다. 대 지 면 적(㎡) 89,345.94(기부체납 711.06)       72,616.43(기부체납 940.57) 감 16,729.51"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -19,6 +19,16 @@ NOTICE_REF = re.compile(r"제\s*(\d{4})\s*-\s*(\d+)\s*호")
 _text_cache = {}
 
 
+def _load_preseed():
+    path = WORKFLOW / "pre2017" / "preseed.json"
+    if not path.is_file():
+        return {}
+    return {(k.split("|")[0], int(k.split("|")[1])): v for k, v in json.loads(path.read_text(encoding="utf-8")).items()}
+
+
+PRESEED = _load_preseed()  # 전자관보 API로 찾은 2017년 이전 선행 고시(workflow/pre2017/preseed.json)
+
+
 def num(value):
     if value in (None, ""):
         return None
@@ -299,6 +309,25 @@ def process_chain(group, ckey, rows, labels, resolved, unresolved, unscoped=(), 
             last = row
             history.append(row)
             continue
+        if not last and (cid, row.get("target_index", 0)) in PRESEED:
+            seed = PRESEED[(cid, row.get("target_index", 0))]
+            ev = evidence_for(cid, labels, [])
+            cev = evidence_for(seed["cand_cid"], labels, [row.get(k) for k in ("units_before", "project_area_before", "site_area_before")])
+            if ev and cev:
+                cycle, order, open_cycle = 1, 1, True
+                state.clear()
+                apply_state(state, row)
+                if event == "승인취소":
+                    open_cycle = False
+                resolved[key] = make_record(
+                    group, row, ckey, "범위 밖 선행 고시", cycle=1, order=1, cited_notice_no=seed["ref"],
+                    predecessor=None, candidates=[],
+                    reason=(f"전자관보 API로 찾은 기준 기간 이전 고시 {seed['ref']}호({seed['date']})의 본문 값이 "
+                            "이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음"),
+                    evidence=[ev, cev])
+                last = row
+                history.append(row)
+                continue
         if not last:
             old_refs = sorted(r for r in refs if int(r.split("-")[0]) <= 2016)
             new_refs = [r for r in refs if int(r.split("-")[0]) >= 2017 and r != short_no(row["notice_no"])]

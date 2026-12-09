@@ -1,0 +1,136 @@
+{
+ "district": "고창황산",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001609892709852000",
+   "notice_no": "국토교통부고시 제2020-1225호",
+   "date": "2021-01-07",
+   "event_type": "변경승인",
+   "district_label": "고창황산",
+   "block": "",
+   "project_name": "고창황산 마을정비형 공공주택건설사업(영구임대 / 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709852000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1225%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B3%A0%EC%B0%BD%ED%99%A9%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+   "target_index": 0,
+   "district": "고창황산",
+   "project_id": "고창황산|c0",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-961",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-961호(2016.12.27)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709852000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709852000.txt",
+     "lines": [
+      36,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고창황산 마을정비형)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001482726454880000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482726454880000.txt",
+     "lines": [
+      24,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(고창황산)",
+      "나. 사 업 면 적 : 19,467.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "target_index": 0,
+   "district": "고창황산",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-866호"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "저장 텍스트에서 고창황산 마을정비형 공공주택 건설사업(국민임대,영구임대)의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "고창황산 마을정비형 공공주택 건설사업(국민임대,영구임대)의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "고창황산 마을정비형",
+   "block": "",
+   "project_name": "고창황산 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_id": "고창황산|04496000"
+  },
+  {
+   "content_id": "I0000000000000001695021844324000",
+   "target_index": 0,
+   "district": "고창황산",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001695021844324000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001695021844324000.txt",
+     "lines": [
+      1,
+      35
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-544호",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 고창황산 마을정비형 공공주택 건설사업 사업계획",
+      "           공공주택건설 사업계획 경미한 사항 변경(고창황산 마을정비형)",
+      "1. 사 업 명(변경없음) : 고창황산 마을정비형 공공주택 건설사업",
+      "3. 사업개요",
+      "  가. 대지위치       전라북도 고창군 고수면 일원             좌 동",
+      "  나. 사업면적(㎡)         18,450.00㎡           18,502.40㎡   증 52.4",
+      "  다. 대지면적(㎡)         18,450.00㎡           18,502.40㎡   증 52.4",
+      "  라. 연 면 적(㎡)         8,587.70㎡             좌   동",
+      "  마. 사업규모         국민임대 120세대, 5층)           좌 동",
+      "5. 사업기간(변경없음) : 사업승인 고시일 ～ 2023. 08.",
+      "6. 수용 또는 사용할 토지 등의 소재지․지번․면적․소유권 및 소유권외의 권리의 명세와 그 소유자 및",
+      "  나. 사업면적(㎡)         18,450.00㎡           18,502.40㎡   증 52.4"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "(변경없음) : 고창황산 마을정비형 공공주택 건설사업의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "(변경없음) : 고창황산 마을정비형 공공주택 건설사업의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2023-544호",
+   "date": "2023-09-22",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001695199590291000&tocId=I0000000000000001695021844324000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-544%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD+%EB%B3%80%EA%B2%BD%28%EA%B3%A0%EC%B0%BD%ED%99%A9%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+   "event_type": "경미한 변경",
+   "district_label": "고창황산",
+   "block": "",
+   "project_name": "(변경없음) : 고창황산 마을정비형 공공주택 건설사업",
+   "project_id": "고창황산|44324000"
+  }
+ ]
+}

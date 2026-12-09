@@ -1,0 +1,32 @@
+{
+ "district": "오산청호",
+ "records": [
+  {
+   "content_id": "00000000000000001488260177888000",
+   "target_index": 0,
+   "district": "오산청호",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001488260177888000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001488260177888000.txt",
+     "lines": [
+      17,
+      18
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-118호",
+      "공공주택(행 주택)건설사업계획 변경승인( 산청호 2BL)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "저장 텍스트에서 2BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "2BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다."
+  }
+ ]
+}

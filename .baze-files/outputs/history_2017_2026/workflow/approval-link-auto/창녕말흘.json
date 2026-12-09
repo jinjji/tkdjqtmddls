@@ -1,13 +1,58 @@
 {
  "district": "창녕말흘",
  "target_count": 3,
- "records": [],
- "unresolved": [
+ "records": [
   {
    "content_id": "00000000000000001612413970153000",
+   "notice_no": "국토교통부고시 제2021-79호",
+   "date": "2021-02-08",
+   "event_type": "변경승인",
+   "district_label": "창녕말흘지구",
+   "block": "",
+   "project_name": "창녕말흘지구 마을정비형 공공주택 건설사업(국민+영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001612413969414000&tocId=00000000000000001612413970153000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-79%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B0%BD%EB%85%95%EB%A7%90%ED%9D%98%EC%A7%80%EA%B5%AC+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
+   "district": "창녕말흘",
+   "project_id": "창녕말흘|c0",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-924",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-924호(2016.12.22)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001612413970153000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001612413970153000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(창녕말흘지구 마을정비형)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001482225198577000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482225198577000.txt",
+     "lines": [
+      3,
+      14
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(창녕말흘)",
+      "나. 사 업 면 적 : 9,531.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
   {
    "content_id": "I0000000000000001669187241369000",
    "target_index": 0,

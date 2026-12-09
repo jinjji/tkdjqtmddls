@@ -1,22 +1,68 @@
 {
  "district": "광주진월",
  "target_count": 3,
- "records": [],
- "unresolved": [
+ "records": [
   {
    "content_id": "00000000000000001487545984030000",
+   "notice_no": "국토교통부고시 제2017-96호",
+   "date": "2017-02-21",
+   "event_type": "변경승인",
+   "district_label": "광주진월",
+   "block": "A-5BL",
+   "project_name": "광주진월 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001487545940383000&tocId=00000000000000001487545984030000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-96%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%A7%84%EC%9B%94+A-5BL%3E%29",
    "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
+   "district": "광주진월",
+   "project_id": "광주진월|A5",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-457",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-457호(2016.07.11)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001487545984030000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001487545984030000.txt",
+     "lines": [
+      32,
+      32
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(광주진월 A-5BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001467880747656000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001467880747656000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인 및 지형도면(광주진월 A-5BL)",
+      "마. 사 업 규 모 : 아파트 3개동(행복주택 530세대, 10∼15층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 14,843.60㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
   {
    "content_id": "00000000000000001507620361507000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "00000000000000001541116971524000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
   }
  ]
 }
