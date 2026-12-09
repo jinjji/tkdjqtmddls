@@ -1,0 +1,94 @@
+{
+ "content_id": "00000000000000001574641272863000",
+ "notice_no": "국토교통부고시 제2019-661호",
+ "date": "2019-11-26",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-661호(공공주택건설 사업계획 승인 및 지형도면<공주월송 A-4BL>)",
+ "text_source": "data/pdf_text/00000000000000001574641272863000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "공주월송 A-4BL 공공주택건설사업(국민+영구+행복주택)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 29,
+   "location": {
+    "before": null,
+    "after": "충청남도 공주시 공주월송지구 내 A-4BL",
+    "lines": [
+     34
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 493711.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "493,711.70m2",
+    "note": null,
+    "lines": [
+     35
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 27452.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "27,452.60m2",
+    "note": null,
+    "lines": [
+     36
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 55802.85,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "55,802.85m2",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "scale": {
+    "lines": [
+     38
+    ],
+    "note": null,
+    "after": {
+     "units_total": 820,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 820,
+       "unit": "세대",
+       "raw": "행복주택 820세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동(국민+영구+행복주택 820세대, 16층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  244
+ ],
+ "mode": "single"
+}

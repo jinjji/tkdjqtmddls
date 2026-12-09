@@ -1,0 +1,102 @@
+{
+ "content_id": "I0000000000000001735026324978000",
+ "notice_no": "국토교통부고시 제2024-936호",
+ "date": "2024-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-936호(공공주택건설 사업계획 변경승인 (완주삼봉 S-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001735026324978000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "완주삼봉 S-1BL 공동주택 건설사업 (분양전환 공공임대)",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 9,
+   "location": null,
+   "project_area": {
+    "before": 1.0,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "전북특별자치도 완주군 삼례읍 수계리 일원 (완주삼봉지구 내 S-1BL) 35,026.70",
+    "after_raw": "좌 동 좌 동",
+    "note": null,
+    "lines": [
+     17,
+     18,
+     19,
+     21
+    ]
+   },
+   "site_area": {
+    "before": 35026.7,
+    "after": 35026.7,
+    "after_kind": "same",
+    "before_raw": "35,026.70",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 101841.09,
+    "after": 100224.56,
+    "after_kind": "value",
+    "before_raw": "101,841.09",
+    "after_raw": "100,224.56",
+    "note": "감 1,616.53",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 710,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 710,
+       "unit": "세대",
+       "raw": "710세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동 (총 710세대 지하2~지상 25층) 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "table"
+}

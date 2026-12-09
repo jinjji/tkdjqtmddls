@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001743401187407000",
+ "notice_no": "국토교통부고시 제2025-143호",
+ "date": "2025-04-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-143호(공공주택건설 사업계획 변경승인(성남복정1 C5BL))",
+ "text_source": "data/pdf_text/I0000000000000001743401187407000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남복정1 C5BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "C5"
+   ],
+   "name_line": 7,
+   "location": null,
+   "project_area": {
+    "before": 1.0,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "경기도 성남시 수정구 복정동, 창곡동 일원 (성남복정1 공공주택지구 내 C5BL) 7,985.00m2",
+    "after_raw": "좌동 좌동",
+    "note": null,
+    "lines": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     22
+    ]
+   },
+   "site_area": {
+    "before": 7985.0,
+    "after": 7985.0,
+    "after_kind": "same",
+    "before_raw": "7,985.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 33592.82,
+    "after": 33592.82,
+    "after_kind": "same",
+    "before_raw": "33,592.82m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 310,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 310,
+       "unit": "세대",
+       "raw": "행복주택 310세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(행복주택 310세대, 16층 이하) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001609217115952000",
+ "notice_no": "국토교통부고시 제2020-1098호",
+ "date": "2020-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1098호(공공주택건설 사업계획 승인(평택고덕 A-3BL)",
+ "text_source": "data/pdf_text/00000000000000001609217115952000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-3BL 공동주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 37,
+   "location": {
+    "before": null,
+    "after": "평택고덕 국제화계획지구 내 A-3BL",
+    "lines": [
+     46
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 24787.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,787.00m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24787.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,787.00m2",
+    "note": null,
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 63933.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "63,933.00m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50
+    ],
+    "note": null,
+    "after": {
+     "units_total": 496,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 496,
+       "unit": "세대",
+       "raw": "신혼희망타운 496세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(신혼희망타운 496세대, 15~20층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  31,
+  57
+ ],
+ "mode": "single"
+}

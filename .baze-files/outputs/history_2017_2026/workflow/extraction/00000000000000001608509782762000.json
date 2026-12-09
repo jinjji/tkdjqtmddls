@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001608509782762000",
+ "notice_no": "국토교통부고시 제2020-991호",
+ "date": "2020-12-22",
+ "type": "승인취소",
+ "title": "국토교통부고시제2020-991호(공공주택건설 사업계획 승인 취소(인천영종 A37BL))",
+ "text_source": "data/pdf_text/00000000000000001608509782762000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천영종 택지개발사업지구 내 A37BL 국민임대주택건설사업",
+   "blocks": [
+    "A37"
+   ],
+   "name_line": 46,
+   "location": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  61
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001531120424556000",
+ "notice_no": "국토교통부고시 제2018-424호",
+ "date": "2018-07-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-424호(공공주택건설 사업계획 변경승인〈의정부고산 S-3BL〉)",
+ "text_source": "data/pdf_text/00000000000000001531120424556000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": " 의정부고산 공공주택지구 내 S-3BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "S-3"
+   ],
+   "name_line": 16,
+   "location": {
+    "before": "경기도 의정부시 의정부고산 공공주택지구내 S-3BL",
+    "after": "경기도 의정부시 의정부고산 공공주택지구내 S-3BL",
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 59919.0,
+    "after": 59919.0,
+    "after_kind": "same",
+    "before_raw": "59,919.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 59919.0,
+    "after": 59919.0,
+    "after_kind": "same",
+    "before_raw": "59,919.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 150637.94,
+    "after": 155848.94,
+    "after_kind": "value",
+    "before_raw": "150,637.94",
+    "after_raw": "155,848.94",
+    "note": "증) 5,211",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1331,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1331,
+       "unit": "세대",
+       "raw": "공공분양 1,331세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 15,
+     "raw": "15개동(공공분양 1,331세대, 및 부대・복리시설)"
+    },
+    "before": {
+     "units_total": 1330,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1330,
+       "unit": "세대",
+       "raw": "공공분양 1,330세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 15,
+     "raw": "15개동(공공분양 1,330세대, 아파트 8∼24층) 및 부대・복리시설) 8∼25층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  10,
+  46
+ ],
+ "mode": "table"
+}

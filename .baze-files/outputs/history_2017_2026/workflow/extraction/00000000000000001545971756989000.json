@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001545971756989000",
+ "notice_no": "국토교통부고시 제2018-905호",
+ "date": "2018-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-905호(공공주택건설 사업계획 승인〈고양덕은 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001545971756989000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양덕은 A-1BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "고양덕은 도시개발구역 내 A-1BL(경기도 고양시 덕은동 일원)",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 16677.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "16,677.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 16677.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "16,677.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 29001.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "29,001.80m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 364,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 364,
+       "unit": "세대",
+       "raw": "국민임대 364세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(국민임대 364세대, 12층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  23
+ ],
+ "mode": "single"
+}

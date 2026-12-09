@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001730940980632000",
+ "notice_no": "국토교통부고시 제2024-601호",
+ "date": "2024-11-12",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2024-601호(공공주택건설 사업계획 경미한 변경 (홍천갈마곡 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001730940980632000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "홍천갈마곡 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "강원도 홍천군 홍천읍 갈마곡리 376-12 일원",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 7614.0,
+    "after": 7614.0,
+    "after_kind": "same",
+    "before_raw": "7,614.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 7614.0,
+    "after": 7614.0,
+    "after_kind": "same",
+    "before_raw": "7,614.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 5565.66,
+    "after": 5496.06,
+    "after_kind": "value",
+    "before_raw": "5,565.66m2",
+    "after_raw": "5,496.06m2",
+    "note": "감 69.60m2",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "note": "감 0.92% 감 0.53%",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "64.33% 13.58% 좌동"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "65.24% 14.11% 아파트 2개동(100세대, 지상9층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,67 @@
+{
+ "content_id": "I0000000000000001666153664749000",
+ "notice_no": "국토교통부고시 제2022-603호",
+ "date": "2022-10-25",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-603호(공공주택건설 사업계획 승인 (행정중심복합도시 6-3 L2BL))",
+ "text_source": "data/pdf_text/I0000000000000001666153664749000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 6-3 L2BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "L2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "산32 일원 (행정중심복합도시 6-3 내 L2BL)",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     26
+    ],
+    "note": "복리시설",
+    "after": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합임대",
+       "count": 500,
+       "unit": "세대",
+       "raw": "통합임대 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합임대"
+     ],
+     "buildings": null,
+     "raw": "(통합임대 500세대, 2~19층 이하) 및 부대"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

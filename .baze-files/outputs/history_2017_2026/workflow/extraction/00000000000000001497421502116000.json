@@ -1,0 +1,109 @@
+{
+ "content_id": "00000000000000001497421502116000",
+ "notice_no": "국토교통부고시 제2017-399호",
+ "date": "2017-06-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-399호(공공주택건설사업계획 변경 승인<양양물치강선 2BL>)",
+ "text_source": "data/pdf_text/00000000000000001497421502116000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양양물치강선 2BL 공공주택건설사업",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 35,
+   "location": {
+    "before": "강원도 양양군 양양물치강선 택지개발사업지구 내 2BL",
+    "after": "좌 동",
+    "lines": [
+     45,
+     46
+    ]
+   },
+   "project_area": {
+    "before": 13127.1,
+    "after": 13127.1,
+    "after_kind": "same",
+    "before_raw": "13,127.10",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": 13127.1,
+    "after": 13127.1,
+    "after_kind": "same",
+    "before_raw": "13,127.10",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": 25990.48,
+    "after": 27390.35,
+    "after_kind": "value",
+    "before_raw": "25,990.48",
+    "after_raw": "27,390.35",
+    "note": "증 1,399.87",
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50,
+     51
+    ],
+    "note": "8∼10층) -",
+    "after": {
+     "units_total": 190,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 190,
+       "unit": "세대",
+       "raw": "190세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동 190세대, 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 190,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 190,
+       "unit": "세대",
+       "raw": "190세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "190세대, 6∼10층) 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  29,
+  59
+ ],
+ "mode": "table"
+}

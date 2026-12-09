@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001733987997075000",
+ "notice_no": "국토교통부고시 제2024-774호",
+ "date": "2024-12-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-774호(공공주택건설 사업계획 변경승인 및 지형도면 고시 (함평기산))",
+ "text_source": "data/pdf_text/I0000000000000001733987997075000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "함평기산 공공주택 건설사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "전라남도 함평군 함평읍 기각리 775-1일원",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 3397.51,
+    "after": 3372.34,
+    "after_kind": "value",
+    "before_raw": "3,397.51",
+    "after_raw": "3,372.34",
+    "note": "감 25.17",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 3397.51,
+    "after": 3372.34,
+    "after_kind": "value",
+    "before_raw": "3,397.51",
+    "after_raw": "3,372.34",
+    "note": "감 25.17",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 4028.09,
+    "after": 4569.76,
+    "after_kind": "value",
+    "before_raw": "4,028.09",
+    "after_raw": "4,569.76",
+    "note": "증 541.67",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": "증 2개층",
+    "after": {
+     "units_total": 60,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 60,
+       "unit": "세대",
+       "raw": "통합공공임대 60세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (통합공공임대 60세대, 9층이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 60,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 60,
+       "unit": "세대",
+       "raw": "통합공공임대 60세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (통합공공임대 60세대, 7층이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  215
+ ],
+ "mode": "table"
+}

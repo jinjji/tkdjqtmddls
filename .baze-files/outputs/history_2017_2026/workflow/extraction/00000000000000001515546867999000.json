@@ -1,0 +1,108 @@
+{
+ "content_id": "00000000000000001515546867999000",
+ "notice_no": "국토교통부고시 제2018-19호",
+ "date": "2018-01-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-19호(안성아양 B-4블록 공공주택건설〈공공임대리츠〉 사업계획변경 승인)",
+ "text_source": "data/pdf_text/00000000000000001515546867999000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안성아양 택지개발사업지구 내 B-4BL 공공주택건설사업(공공임대리츠)",
+   "blocks": [
+    "B-4"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "경기도 안성시 옥산동, 석정동, 아양동, 도기동 일원 안성아양 택지개발사업지구 내 B-4블록",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 60455.0,
+    "after": 60455.0,
+    "after_kind": "same",
+    "before_raw": "60,455",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 60455.0,
+    "after": 60455.0,
+    "after_kind": "same",
+    "before_raw": "60,455",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 135274.82,
+    "after": 135301.47,
+    "after_kind": "value",
+    "before_raw": "135,274.82",
+    "after_raw": "135,301.47",
+    "note": "증 26.65",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 963,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공임대리츠",
+       "count": 963,
+       "unit": "세대",
+       "raw": "공공임대리츠 963세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대리츠"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공임대리츠 963세대, 21∼25층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  27
+ ],
+ "mode": "table"
+}

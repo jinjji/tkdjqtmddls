@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001609217115468000",
+ "notice_no": "국토교통부고시 제2020-1085호",
+ "date": "2020-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1085호(공공주택건설 사업계획 변경승인(평택고덕 A-54BL)",
+ "text_source": "data/pdf_text/00000000000000001609217115468000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-54BL 공공주택 건설사업",
+   "blocks": [
+    "A-54"
+   ],
+   "name_line": 28,
+   "location": {
+    "before": "평택고덕 국제화계획지구 내 A-54BL (경기도 평택시 서정동, 고덕면 일원)",
+    "after": "좌 동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 81650.0,
+    "after": 81650.0,
+    "after_kind": "same",
+    "before_raw": "81,650.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 81650.0,
+    "after": 81650.0,
+    "after_kind": "same",
+    "before_raw": "81,650.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 189695.07,
+    "after": 194619.01,
+    "after_kind": "value",
+    "before_raw": "189,695.07",
+    "after_raw": "194,619.01",
+    "note": "증 4,923.94",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1582,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1582,
+       "unit": "세대",
+       "raw": "공공분양 1,582세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1582,
+       "unit": "세대",
+       "raw": "1,582세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 22,
+     "raw": "아파트 22개동 1,582세대 (공공분양 1,582세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  54
+ ],
+ "mode": "table"
+}

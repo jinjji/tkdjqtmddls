@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001575857292137000",
+ "notice_no": "국토교통부고시 제2019-711호",
+ "date": "2019-12-10",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-711호(공공주택<국민·영구·행복>건설사업계획 승인 및 지형도면<화성남양뉴타운 B-10BL>)",
+ "text_source": "data/pdf_text/00000000000000001575857292137000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성남양뉴타운 B-10BL 공공주택(국민임대‧영구임대·행복주택) 건설사업",
+   "blocks": [
+    "B-10"
+   ],
+   "name_line": 45,
+   "location": {
+    "before": null,
+    "after": "화성시 남양읍 남양리, 북양리, 신남리 일원",
+    "lines": [
+     52
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 66516.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "66,516.60",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 66516.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "66,516.60",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 130191.04,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "130,191.04",
+    "note": null,
+    "lines": [
+     55
+    ]
+   },
+   "scale": {
+    "lines": [
+     56
+    ],
+    "note": "부대·복리시설",
+    "after": {
+     "units_total": 1778,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1778,
+       "unit": "세대",
+       "raw": "1778세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 10,
+     "raw": "아파트 10개동(1778세대, 20층) 및"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  294
+ ],
+ "mode": "table"
+}

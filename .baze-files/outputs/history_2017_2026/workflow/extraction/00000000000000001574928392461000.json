@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001574928392461000",
+ "notice_no": "국토교통부고시 제2019-681호",
+ "date": "2019-12-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-681호(공공주택건설 사업계획 변경승인<제주첨단과학기술단지 A23블록>)",
+ "text_source": "data/pdf_text/00000000000000001574928392461000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주첨단과학기술단지 A23블록 공공주택건설사업(공공임대 10년)",
+   "blocks": [
+    "A23"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": "제주특별자치도 제주시 월평동 717번지(제주첨단과학기술단지 A23블록)",
+    "after": "좌 동",
+    "lines": [
+     51,
+     52,
+     53
+    ]
+   },
+   "project_area": {
+    "before": 33728.7,
+    "after": 33728.7,
+    "after_kind": "same",
+    "before_raw": "33,728.70",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": 33728.7,
+    "after": 33262.2,
+    "after_kind": "value",
+    "before_raw": "33,728.70",
+    "after_raw": "33,262.20",
+    "note": null,
+    "lines": [
+     55
+    ]
+   },
+   "floor_area": {
+    "before": 57893.38,
+    "after": 56955.63,
+    "after_kind": "value",
+    "before_raw": "57,893.38",
+    "after_raw": "56,955.63",
+    "note": null,
+    "lines": [
+     56
+    ]
+   },
+   "scale": {
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 391,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 391,
+       "unit": "세대",
+       "raw": "391세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 14,
+     "raw": "아파트 14개동(391세대, 6층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  66
+ ],
+ "mode": "table"
+}

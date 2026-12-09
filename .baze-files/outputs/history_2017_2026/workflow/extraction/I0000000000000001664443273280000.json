@@ -1,0 +1,113 @@
+{
+ "content_id": "I0000000000000001664443273280000",
+ "notice_no": "국토교통부고시 제2022-554호",
+ "date": "2022-10-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-554호(공공주택건설 사업계획 변경승인 (부천원종 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001664443273280000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천원종 A-1BL 공공주택건설사업 (행복주택)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "부천원종 공공주택지구 내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 9951.0,
+    "after": 9951.0,
+    "after_kind": "same",
+    "before_raw": "9,951.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22,
+     23,
+     24
+    ]
+   },
+   "site_area": {
+    "before": 9951.0,
+    "after": 9951.0,
+    "after_kind": "same",
+    "before_raw": "9,951.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25,
+     26,
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 25705.41,
+    "after": 26351.88,
+    "after_kind": "value",
+    "before_raw": "25,705.41 아파트 4개동",
+    "after_raw": "26,351.88 아파트 4개동",
+    "note": "증 646.47",
+    "lines": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": 422,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 422,
+       "unit": "세대",
+       "raw": "행복주택 422세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "(행복주택 422세대, 8층~15층) 및 부대ᆞ복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

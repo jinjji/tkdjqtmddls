@@ -1,0 +1,113 @@
+{
+ "content_id": "00000000000000001547442821001000",
+ "notice_no": "국토교통부고시 제2019-24호",
+ "date": "2019-01-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-24호(공공주택건설 사업계획 변경승인〈부산모라〉)",
+ "text_source": "data/pdf_text/00000000000000001547442821001000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산모라지구 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 29,
+   "location": {
+    "before": "부산광역시 사상구 모라동 1366-2",
+    "after": "좌 동",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": 7296.5,
+    "after": 7296.5,
+    "after_kind": "same",
+    "before_raw": "7,296.50",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 7296.5,
+    "after": 7296.5,
+    "after_kind": "same",
+    "before_raw": "7,296.50",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 19024.5,
+    "after": 17689.13,
+    "after_kind": "value",
+    "before_raw": "19,024.50",
+    "after_raw": "17,689.13",
+    "note": "감 1,335.37",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": "감 3개층",
+    "after": {
+     "units_total": 390,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 390,
+       "unit": "세대",
+       "raw": "행복주택 390세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 390세대, 10~15층) 부대‧복리시설 및 지역편의시설"
+    },
+    "before": {
+     "units_total": 390,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 390,
+       "unit": "세대",
+       "raw": "행복주택 390세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 390세대, 12~18층) 부대‧복리시설 및 지역편의시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  100
+ ],
+ "mode": "table"
+}

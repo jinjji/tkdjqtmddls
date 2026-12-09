@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001782290822921000",
+ "notice_no": "국토교통부고시 제2026-324호",
+ "date": "2026-06-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-324호(공공주택건설 사업계획 변경승인(시흥거모 A-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001782290822921000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥거모 A-3BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 시흥시 거모동 일원 (시흥거모 공공주택지구 내 A-3BL)",
+    "after": "좌동",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 25211.0,
+    "after": 25211.0,
+    "after_kind": "same",
+    "before_raw": "25,211.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 25211.0,
+    "after": 25211.0,
+    "after_kind": "same",
+    "before_raw": "25,211.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 77678.5,
+    "after": 83513.97,
+    "after_kind": "value",
+    "before_raw": "77,678.50",
+    "after_raw": "83,513.97",
+    "note": "증 5,835.47",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": "감 1개동",
+    "after": {
+     "units_total": 813,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 813,
+       "unit": "세대",
+       "raw": "통합공공임대 813세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (통합공공임대 813세대 지하2층, 지상15~20층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 813,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 813,
+       "unit": "세대",
+       "raw": "통합공공임대 813세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (통합공공임대 813세대 지하1층, 지상12~20층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  56
+ ],
+ "mode": "table"
+}

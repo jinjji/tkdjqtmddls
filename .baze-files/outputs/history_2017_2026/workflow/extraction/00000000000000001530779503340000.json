@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001530779503340000",
+ "notice_no": "국토교통부고시 제2018-412호",
+ "date": "2018-07-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-412호(공공주택〈행복주택〉 건설사업계획승인〈고양장항지구 A-3BL〉)",
+ "text_source": "data/pdf_text/00000000000000001530779503340000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양장항지구 A-3BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 15,
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 일산동구 장항동, 일산서구 대화동 일원 고양장항 공공주택지구 내 A-3BL",
+    "lines": [
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 48471.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "48,471.00m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 48471.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "48,471.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 128712.69,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "128,712.69m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 2160,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 2160,
+       "unit": "호",
+       "raw": "2,160호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동 (행복2,160호, 13~29층) 및 부대 · 복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  9,
+  33
+ ],
+ "mode": "single"
+}

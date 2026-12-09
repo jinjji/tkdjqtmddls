@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001521523764077000",
+ "notice_no": "국토교통부고시 제2017-618호",
+ "date": "2017-09-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-618호(공공주택건설사업계획 변경승인<김해율하2 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001521523764077000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김해율하2 택지개발지구 내 A-1BL 공공주택 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "경상남도 김해시 장유면 율하리, 장유리 일원 김해율하2지구 내 A-1BL",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 78230.0,
+    "after": 54087.0,
+    "after_kind": "value",
+    "before_raw": "78,230.00",
+    "after_raw": "54,087.00",
+    "note": "감) 24,143.00",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 78230.0,
+    "after": 53635.0,
+    "after_kind": "value",
+    "before_raw": "78,230.00",
+    "after_raw": "53,635.00",
+    "note": "감) 24,595.00",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 157146.13,
+    "after": 101579.72,
+    "after_kind": "value",
+    "before_raw": "157,146.13",
+    "after_raw": "101,579.72",
+    "note": "감) 55,566.41",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 1442,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 1442,
+       "unit": "세대",
+       "raw": "국민임대 1,442세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(국민임대 1,442세대, 20∼23층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 2078,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 2078,
+       "unit": "세대",
+       "raw": "국민임대 2,078세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(국민임대 2,078세대, 20∼25층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  29
+ ],
+ "mode": "table"
+}

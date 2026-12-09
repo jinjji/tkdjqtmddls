@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001665967407872000",
+ "notice_no": "국토교통부고시 제2022-593호",
+ "date": "2022-10-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-593호(공공주택건설 사업계획 변경승인(행정중심복합도시 6-3생활권 M4BL))",
+ "text_source": "data/pdf_text/I0000000000000001665967407872000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 6-3생활권 M4BL 민간참여 공공주택건설사업(공공분양, 신혼희망) (변 경없음)",
+   "blocks": [
+    "M4"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "세종특별자치시 연기면 산울림 산7임 일원",
+    "after": "좌 동",
+    "lines": [
+     34,
+     35,
+     36
+    ]
+   },
+   "project_area": {
+    "before": 56287.0,
+    "after": 56287.0,
+    "after_kind": "same",
+    "before_raw": "56,287.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 56287.0,
+    "after": 56287.0,
+    "after_kind": "same",
+    "before_raw": "56,287.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 158319.53,
+    "after": 158319.53,
+    "after_kind": "same",
+    "before_raw": "158,319.53m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 16,
+     "raw": "아파트 16개동 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  54
+ ],
+ "mode": "table"
+}

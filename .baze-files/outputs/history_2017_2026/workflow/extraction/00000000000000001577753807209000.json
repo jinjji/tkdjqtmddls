@@ -1,0 +1,102 @@
+{
+ "content_id": "00000000000000001577753807209000",
+ "notice_no": "국토교통부고시 제2019-925호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-925호(공공주택건설 사업계획 승인<밀양부북 A2B>L)",
+ "text_source": "data/pdf_text/00000000000000001577753807209000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "밀양부북 공공주택지구 내 A2BL 공공주택(국민·영구임대) 건설사업",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "부북면 전사포리 일원 밀양부북 공공주택지구 내 A2BL",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 13105.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,105.00",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 13105.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,105.00",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 22628.51,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,628.51",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": "및 부대.복리시설",
+    "after": {
+     "units_total": 307,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 217,
+       "unit": "세대",
+       "raw": "국민임대 217세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 90,
+       "unit": "세대",
+       "raw": "영구임대 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 3,
+     "raw": "3개동(국민임대 217세대, 영구임대 90세대, 4~15층)"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  27
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001681696608576000",
+ "notice_no": "국토교통부고시 제2023-207호",
+ "date": "2023-04-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-207호(공공주택건설 사업계획 변경승인(평택소사벌 A-7BL))",
+ "text_source": "data/pdf_text/I0000000000000001681696608576000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택소사벌 A-7BL 공동주택 건설사업(행복주택)",
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "평택소사벌 A-7BL(평택시 비전동",
+    "after": "1030번지) 좌 동",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": 12710.0,
+    "after": 12710.0,
+    "after_kind": "same",
+    "before_raw": "12,710.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": 12710.0,
+    "after": 12710.0,
+    "after_kind": "same",
+    "before_raw": "12,710.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": 24373.9,
+    "after": 24369.89,
+    "after_kind": "value",
+    "before_raw": "24,373.90",
+    "after_raw": "24,369.89",
+    "note": "감 4.01",
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "20층이하 ) 좌 동"
+    },
+    "before": {
+     "units_total": 350,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 350,
+       "unit": "세대",
+       "raw": "행복주택 350세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 350세대, 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  27
+ ],
+ "mode": "table"
+}

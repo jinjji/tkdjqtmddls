@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001678859785929000",
+ "notice_no": "국토교통부고시 제2023-148호",
+ "date": "2023-03-20",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-148호(공공주택건설 사업계획 승인 (충북혁신 클러스터))",
+ "text_source": "data/pdf_text/I0000000000000001678859785929000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충북혁신 클러스터 공공주택 건설사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "충북 음성군 맹동면 동성리 535번지 일원(클러스터용지 14-5)",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 10000.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,000.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 10000.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,000.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 24349.39,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,349.39m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 300,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 300,
+       "unit": "세대",
+       "raw": "300세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(300세대, 지하2~지상10층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  419
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,108 @@
+{
+ "content_id": "00000000000000001576481870384000",
+ "notice_no": "국토교통부고시 제2019-759호",
+ "date": "2019-12-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-759호(공공주택건설 사업계획 변경승인<부산기장 A3BL>)",
+ "text_source": "data/pdf_text/00000000000000001576481870384000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산기장 A3BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A3"
+   ],
+   "name_line": 29,
+   "location": {
+    "before": "부산광역시 기장군 기장읍 청강리 일원 (부산기장 공공지원민간임대주택 공급촉진지구 A3BL)",
+    "after": "좌 동",
+    "lines": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ]
+   },
+   "project_area": {
+    "before": 3320.0,
+    "after": 3320.0,
+    "after_kind": "value",
+    "before_raw": "3,320.00",
+    "after_raw": "3,320.00",
+    "note": null,
+    "lines": [
+     41
+    ]
+   },
+   "site_area": {
+    "before": 3320.0,
+    "after": 3320.0,
+    "after_kind": "value",
+    "before_raw": "3,320.00",
+    "after_raw": "3,320.00",
+    "note": null,
+    "lines": [
+     42
+    ]
+   },
+   "floor_area": {
+    "before": 8340.54,
+    "after": 8444.06,
+    "after_kind": "value",
+    "before_raw": "8,340.54",
+    "after_raw": "8,444.06",
+    "note": "증 103.52m2",
+    "lines": [
+     43
+    ]
+   },
+   "scale": {
+    "lines": [
+     44,
+     45,
+     46
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 130,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 130,
+       "unit": "세대",
+       "raw": "130세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(130세대, 지하2층∼지상14층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  23,
+  54
+ ],
+ "mode": "table"
+}

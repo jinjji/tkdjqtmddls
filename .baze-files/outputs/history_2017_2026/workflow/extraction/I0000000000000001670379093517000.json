@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001670379093517000",
+ "notice_no": "국토교통부고시 제2022-726호",
+ "date": "2022-12-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-726호(공공주택건설 사업계획 (변경)승인(고창율계 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001670379093517000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고창율계 공공주택(고령자복지주택) 건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "전라북도 고창군 고창읍 율계리 118번지 일원",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 4977.14,
+    "after": 4977.14,
+    "after_kind": "same",
+    "before_raw": "4,977.14m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 4977.14,
+    "after": 4977.14,
+    "after_kind": "same",
+    "before_raw": "4,977.14m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 8657.1,
+    "after": 8657.1,
+    "after_kind": "same",
+    "before_raw": "8,657.10m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 및 부대 복리시설 철근콘크리트 벽식구조,"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

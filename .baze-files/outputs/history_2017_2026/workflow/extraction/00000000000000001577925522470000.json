@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001577925522470000",
+ "notice_no": "국토교통부고시 제2019-873호",
+ "date": "2020-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-873호(공공주택건설 사업계획 승인<고양삼송 A-24BL>)",
+ "text_source": "data/pdf_text/00000000000000001577925522470000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양삼송 A-24BL 민간참여 공공주택건설사업(중소기업전용주택, 행복주택)",
+   "blocks": [
+    "A-24"
+   ],
+   "name_line": 38,
+   "location": {
+    "before": null,
+    "after": "고양삼송 공공주택지구 내 A-24BL",
+    "lines": [
+     46
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 37510.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "37,510.00m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 37510.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "37,510.00m2",
+    "note": null,
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 65800.48,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "65,800.48m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50
+    ],
+    "note": null,
+    "after": {
+     "units_total": 947,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 947,
+       "unit": "세대",
+       "raw": "행복주택 947세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 16,
+     "raw": "아파트 16개동(행복주택 947세대, 5층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  57
+ ],
+ "mode": "single"
+}

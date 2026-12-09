@@ -1,0 +1,27 @@
+{
+ "content_id": "00000000000000001581900884448000",
+ "notice_no": "국토교통부고시 제2020-203호",
+ "date": "2020-02-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-203호(공공주택<행복주택> 건설사업계획 변경승인<제주첨단과학기술단지 A23BL>)",
+ "text_source": "data/pdf_text/00000000000000001581900884448000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "제주첨단과학기술단지 A23BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A23"
+   ],
+   "name_line": 38
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  64
+ ],
+ "mode": null
+}

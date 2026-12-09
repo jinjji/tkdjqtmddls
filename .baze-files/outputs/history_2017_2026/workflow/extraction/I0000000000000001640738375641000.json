@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001640738375641000",
+ "notice_no": "국토교통부고시 제2021-1490호",
+ "date": "2022-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1490호(공공주택건설 사업계획 변경승인(파주운정3 A24BL))",
+ "text_source": "data/pdf_text/I0000000000000001640738375641000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A24BL 공공주택건설사업(국민임대/영구임대)",
+   "blocks": [
+    "A24"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "파주운정3 택지개발지구 내 A24BL",
+    "after": "좌동",
+    "lines": [
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 37457.0,
+    "after": 37340.0,
+    "after_kind": "value",
+    "before_raw": "37,457.00",
+    "after_raw": "37,340.00",
+    "note": "감 117.00",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 37457.0,
+    "after": 37340.0,
+    "after_kind": "value",
+    "before_raw": "37,457.00",
+    "after_raw": "37,340.00",
+    "note": "감 117.00",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 81117.26,
+    "after": 79643.18,
+    "after_kind": "value",
+    "before_raw": "81,117.26",
+    "after_raw": "79,643.18",
+    "note": "감 1,474.08",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 806,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 806,
+       "unit": "세대",
+       "raw": "국민임대 806세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (국민임대 806세대, 영구임대 272세 대, 18층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 808,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 808,
+       "unit": "세대",
+       "raw": "국민임대 808세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (국민임대 808세대, 영구임대 270세 대, 20층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "table"
+}

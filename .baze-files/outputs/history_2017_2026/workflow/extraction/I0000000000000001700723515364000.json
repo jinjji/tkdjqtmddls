@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001700723515364000",
+ "notice_no": "국토교통부고시 제2023-688호",
+ "date": "2023-11-28",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-688호(공공주택(행복주택) 건설사업계획 변경(경미한 사항) 고시(정읍수성 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001700723515364000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 정읍수성 A-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "전라북도 정읍시 수성동 524-25, 524-20번지",
+    "after": "전라북도 정읍시 수성동 1065번지",
+    "lines": [
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 3390.0,
+    "after": 3355.4,
+    "after_kind": "value",
+    "before_raw": "3,390.00m2",
+    "after_raw": "3,355.40m2",
+    "note": "감 34.60",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 3390.0,
+    "after": 3355.4,
+    "after_kind": "value",
+    "before_raw": "3,390.00m2",
+    "after_raw": "3,355.40m2",
+    "note": "감 34.60",
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 9339.94,
+    "after": 9339.94,
+    "after_kind": "same",
+    "before_raw": "9,339.94m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 98,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 98,
+       "unit": "호",
+       "raw": "행복주택 98호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 98호, 지하1층~지상18층) 및 부대‧복리시설, 업무시설(1~3층)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  104
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,95 @@
+{
+ "content_id": "00000000000000001575351834690000",
+ "notice_no": "국토교통부고시 제2019-691호",
+ "date": "2019-12-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-691호(공공주택건설 사업계획 승인 및 지형도면 등<안양명학 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001575351834690000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안양명학 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "안양시 만안구 안양동 1287-2 외 1필지",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2652.13,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,652.13m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2652.13,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,652.13m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 6129.19,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,129.19m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17,
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 24,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "연립주택",
+       "count": 24,
+       "unit": "세대",
+       "raw": "연립주택 24세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "연립주택",
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "행복주택 1개동(연립주택 24세대, 4층), 지역자치센터(제1종 근린생활시설,3층), 공영주차장(지하2층)"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  101
+ ],
+ "mode": "single"
+}

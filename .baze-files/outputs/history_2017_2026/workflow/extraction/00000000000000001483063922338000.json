@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001483063922338000",
+ "notice_no": "국토교통부고시 제2016-1040호",
+ "date": "2017-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2016-1040호(공공주택<행복주택> 건설사업계획승인<강릉교동H-1BL> 및지형도면)",
+ "text_source": "data/pdf_text/00000000000000001483063922338000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "강릉교동 (H-1BL) 행복주택 건설사업",
+   "blocks": [
+    "H-1"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": null,
+    "after": "강원도 강릉시 포남동 652-2번지 일원",
+    "lines": [
+     46
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4445.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,445.70m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4445.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,445.70m2",
+    "note": null,
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 7816.27,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,816.27m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50
+    ],
+    "note": null,
+    "after": {
+     "units_total": 180,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 180,
+       "unit": "세대",
+       "raw": "180세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(180세대, 19층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  31,
+  126
+ ],
+ "mode": "single"
+}

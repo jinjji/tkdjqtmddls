@@ -1,0 +1,90 @@
+{
+ "content_id": "00000000000000001514855169753000",
+ "notice_no": "국토교통부고시 제2017-925호",
+ "date": "2018-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-925호(공공주택〈행복주택〉 건설사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001514855169753000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안동운흥 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경상북도 안동시 운흥동 271-5번지",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4957.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,957.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4957.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,957.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 11699.43,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,699.43m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17,
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 200세대, 지하1층/지상8~9층) / 부대복리시설 및 지역편 의시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  36
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001641184068640000",
+ "notice_no": "국토교통부고시 제2021-1577호",
+ "date": "2022-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1577호(공공주택건설 사업계획 승인(남양주왕숙 A-24BL))",
+ "text_source": "data/pdf_text/I0000000000000001641184068640000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 A-24BL 공공주택건설사업 (공공분양, 행복주택)",
+   "blocks": [
+    "A-24"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 연평리, 내곡리, 내각리, 진건읍 신월리, 진관리, 사능리, 퇴 계원읍 퇴계원리 일원",
+    "lines": [
+     15,
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 26755.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,755.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 26755.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,755.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 80699.06,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "80,699.06m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 592,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 592,
+       "unit": "세대",
+       "raw": "592세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동(592세대, 25층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  26
+ ],
+ "mode": "single"
+}

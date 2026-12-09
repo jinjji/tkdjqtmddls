@@ -1,0 +1,99 @@
+{
+ "content_id": "00000000000000001550734671542000",
+ "notice_no": "국토교통부고시 제2019-82호",
+ "date": "2019-02-25",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-82호(공공주택건설사업계획 변경승인〈오산청학〉)",
+ "text_source": "data/pdf_text/00000000000000001550734671542000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "오산청학 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 20,
+   "location": {
+    "before": "경기도 오산시 청학동 70번지 H-1BL",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 6303.0,
+    "after": 6139.2,
+    "after_kind": "value",
+    "before_raw": "6,303.00",
+    "after_raw": "6,139.20",
+    "note": "감 163.8",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 6265.0,
+    "after": 6101.2,
+    "after_kind": "value",
+    "before_raw": "6,265.00",
+    "after_raw": "6,101.20",
+    "note": "감 163.8",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 8291.62,
+    "after": 8282.73,
+    "after_kind": "value",
+    "before_raw": "8,291.62",
+    "after_raw": "8,282.73",
+    "note": "감 8.89",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동, 지상 9∼12층 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  14,
+  42
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001756975011819000",
+ "notice_no": "국토교통부고시 제2025-489호",
+ "date": "2025-09-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-489호(공공주택건설 사업계획 변경승인(행정중심복합도시 5-1 L13BL))",
+ "text_source": "data/pdf_text/I0000000000000001756975011819000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 5-1 L13BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "L13"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "세종특별자치시 합강동 263 (행정중심복합도시 5-1생활권 택지개발지구 내 L13BL)",
+    "after": "좌동",
+    "lines": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 8976.0,
+    "after": 8962.0,
+    "after_kind": "value",
+    "before_raw": "8,976.00",
+    "after_raw": "8,962.00",
+    "note": "감 14.00",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 8976.0,
+    "after": 8962.0,
+    "after_kind": "value",
+    "before_raw": "8,976.00",
+    "after_raw": "8,962.00",
+    "note": "감 14.00",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 19348.56,
+    "after": 19354.18,
+    "after_kind": "value",
+    "before_raw": "19,348.56",
+    "after_raw": "19,354.18",
+    "note": "증 5.62",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26,
+     27
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 200세대, 4층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

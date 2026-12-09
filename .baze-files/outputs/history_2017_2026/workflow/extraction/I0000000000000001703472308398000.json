@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001703472308398000",
+ "notice_no": "국토교통부고시 제2023-877호",
+ "date": "2023-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-877호(공공주택건설 사업계획 승인 (울산다운2 A-10BL))",
+ "text_source": "data/pdf_text/I0000000000000001703472308398000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 A-10BL 공공주택 건설사업",
+   "blocks": [
+    "A-10"
+   ],
+   "name_line": 7,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 44963.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "44,963.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 44963.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "44,963.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 122580.45,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "122,580.45m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 873,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 580,
+       "unit": "세대",
+       "raw": "공공분양 580세대"
+      },
+      {
+       "type": "분양전환공공임대",
+       "count": 293,
+       "unit": "세대",
+       "raw": "분양전환공공임대 293세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 873,
+       "unit": "세대",
+       "raw": "873세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "분양전환공공임대"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동(공공분양 580세대, 분양전환공공임대 293세대, 총 873세대 8~25층) 및 부대복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  26
+ ],
+ "mode": "single"
+}

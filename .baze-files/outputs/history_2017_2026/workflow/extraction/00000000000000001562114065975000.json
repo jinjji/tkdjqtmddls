@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001562114065975000",
+ "notice_no": "국토교통부고시 제2019-346호",
+ "date": "2019-07-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-346호(공공주택건설 사업계획 승인<경기연천 2BL 지역수요맞춤형>)",
+ "text_source": "data/pdf_text/00000000000000001562114065975000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경기연천 2BL 지역수요맞춤형 공공주택 건설사업(국민임대)",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 38,
+   "location": {
+    "before": null,
+    "after": "경기도 연천군 연천읍 옥산리 860번지 일원 옥산 도시개발사업지구 내 2BL",
+    "lines": [
+     47,
+     48
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 866000.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,660,00m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 866000.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,660,00m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 9912.54,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,912.54m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52
+    ],
+    "note": null,
+    "after": {
+     "units_total": 140,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 140,
+       "unit": "세대",
+       "raw": "140세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(140세대, 지상7∼15층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  58
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001628757314429000",
+ "notice_no": "국토교통부고시 제2021-1019호",
+ "date": "2021-08-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1019호(공공주택건설(행복주택) 건설사업계획 변경승인 및 지형도면 등(밀양가곡))",
+ "text_source": "data/pdf_text/I0000000000000001628757314429000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "밀양가곡 공공주택건설 사업계획(행복주택)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "경상남도 밀양시 가곡동 662-77번지 일 원",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 5875.0,
+    "after": 5978.0,
+    "after_kind": "value",
+    "before_raw": "5,875.00m2",
+    "after_raw": "5,978.00m2",
+    "note": "증 103",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 5875.0,
+    "after": 5978.0,
+    "after_kind": "value",
+    "before_raw": "5,875.00m2",
+    "after_raw": "5,978.00m2",
+    "note": "증 103",
+    "lines": [
+     23,
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 9114.27,
+    "after": 3309.0,
+    "after_kind": "value",
+    "before_raw": "9,114.27m2",
+    "after_raw": "(행복주택 3,309.00m2, 도시계획시설 6,081.53m2",
+    "note": "2,669.00m2) 증 3,032.74",
+    "lines": [
+     25,
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "1개층 증가",
+    "after": {
+     "units_total": 104,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 104,
+       "unit": "세대",
+       "raw": "행복주택 104세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 104세대, 16층 이하) 및 공공시설"
+    },
+    "before": {
+     "units_total": 104,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 104,
+       "unit": "세대",
+       "raw": "행복주택 104세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아일부 1개동(행복주택 104세대, 15층 이 하) 및 공공시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  342
+ ],
+ "mode": "table"
+}

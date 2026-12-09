@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001672015564411000",
+ "notice_no": "국토교통부고시 제2022-842호",
+ "date": "2022-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-842호(공공주택건설 사업계획 승인 (서귀포대정))",
+ "text_source": "data/pdf_text/I0000000000000001672015564411000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서귀포대정 공공주택 건설사업 (통합임대)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "제주특별자치도 서귀포시 대정읍 하모리 1085, 1087번지",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1508.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,508.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1508.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,508.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 2196.15,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,196.15m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 37,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 37,
+       "unit": "세대",
+       "raw": "통합공공임대 37세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (통합공공임대 37세대, 6층 이하) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "single"
+}

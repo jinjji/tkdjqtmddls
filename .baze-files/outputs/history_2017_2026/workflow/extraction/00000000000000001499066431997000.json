@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001499066431997000",
+ "notice_no": "국토교통부고시 제2017-451호",
+ "date": "2017-07-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-451호(공공주택<공공임대리츠> 건설사업계획승인<울산송정 B-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001499066431997000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산송정 B-3BL 공공임대주택 건설공사",
+   "blocks": [
+    "B-3"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": null,
+    "after": "울산광역시 송정동, 화봉동 일원 울산송정 택지개발지구 내 B-3BL 107",
+    "lines": [
+     46,
+     47
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 25930.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "25,930.00m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 25930.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "25,930.00m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 57879.05,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,879.05m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     53
+    ],
+    "note": null,
+    "after": {
+     "units_total": 404,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공임대",
+       "count": 404,
+       "unit": "세대",
+       "raw": "공공임대 404세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(공공임대 404세대 22~25층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  58
+ ],
+ "mode": "single"
+}

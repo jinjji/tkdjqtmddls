@@ -1,0 +1,118 @@
+{
+ "content_id": "I0000000000000001783557991071000",
+ "notice_no": "국토교통부고시 제2026-364호",
+ "date": "2026-07-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-364호(공공주택건설 사업계획 변경승인(부천대장 A-9BL))",
+ "text_source": "data/pdf_text/I0000000000000001783557991071000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-9"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 부천시 오정구 대장동 일원(부천대장 공공주택지구 내 A-9BL)",
+    "after": "좌 동",
+    "lines": [
+     39,
+     40,
+     41
+    ]
+   },
+   "project_area": {
+    "before": 27892.0,
+    "after": 27892.0,
+    "after_kind": "same",
+    "before_raw": "27,892.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": 27892.0,
+    "after": 27892.0,
+    "after_kind": "same",
+    "before_raw": "27,892.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": 81469.98,
+    "after": 83153.65,
+    "after_kind": "value",
+    "before_raw": "81,469.98",
+    "after_raw": "83,153.65",
+    "note": "증 1,683.67",
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45,
+     46,
+     47
+    ],
+    "note": "증 6세대",
+    "after": {
+     "units_total": 574,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공",
+       "count": 574,
+       "unit": "세대",
+       "raw": "분양전환 공공 574세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공"
+     ],
+     "buildings": 12,
+     "raw": "12개동(분양전환 공공 574세대 및 부대‧복리시설)"
+    },
+    "before": {
+     "units_total": 568,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "양전환 공공 아파트 임대",
+       "count": 568,
+       "unit": "세대",
+       "raw": "양전환 공공 아파트 임대 568세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "양전환 공공 아파트 임대",
+      "분양전환"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동(분양전환 공공 아파트 임대 568세대 및 부대‧복리시설) 임대"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  57
+ ],
+ "mode": "table"
+}

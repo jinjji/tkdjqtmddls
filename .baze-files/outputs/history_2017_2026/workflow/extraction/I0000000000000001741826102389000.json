@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001741826102389000",
+ "notice_no": "국토교통부고시 제2025-129호",
+ "date": "2025-03-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-129호(공공주택건설 사업계획 변경승인(전북장수 지역수요맞춤형))",
+ "text_source": "data/pdf_text/I0000000000000001741826102389000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 전북장수 1BL 지역수요맞춤형 공공주택건설사업(국민임대)",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "전라북도 장수군 장수읍 장수리 430-3번지 일원",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 7072.0,
+    "after": 7072.0,
+    "after_kind": "same",
+    "before_raw": "7,072.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 7072.0,
+    "after": 7072.0,
+    "after_kind": "same",
+    "before_raw": "7,072.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 8609.27,
+    "after": 8570.57,
+    "after_kind": "value",
+    "before_raw": "8,609.27",
+    "after_raw": "8,570.57",
+    "note": "감 38.70",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 120,
+       "unit": "호",
+       "raw": "국민임대 120호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(국민임대 120호, 9층 이하) 및 부대ᆞ복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

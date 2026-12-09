@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001577064614298000",
+ "notice_no": "국토교통부고시 제2019-825호",
+ "date": "2019-12-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-825호(공공주택건설 사업계획 변경승인<동탄신동 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577064614298000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "동탄신동 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 25,
+   "location": {
+    "before": "경기도 화성시 화성동탄2 택지개발지구 내 A57-1BL",
+    "after": "좌 동",
+    "lines": [
+     32,
+     33,
+     34
+    ]
+   },
+   "project_area": {
+    "before": 28330.0,
+    "after": 28330.0,
+    "after_kind": "same",
+    "before_raw": "28,330.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     35
+    ]
+   },
+   "site_area": {
+    "before": 28330.0,
+    "after": 28330.0,
+    "after_kind": "same",
+    "before_raw": "28,330.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     36
+    ]
+   },
+   "floor_area": {
+    "before": 53487.77,
+    "after": 52614.0,
+    "after_kind": "value",
+    "before_raw": "53,487.77",
+    "after_raw": "52,614.00",
+    "note": "감 873.77",
+    "lines": [
+     37
+    ]
+   },
+   "scale": {
+    "lines": [
+     38,
+     39,
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 850,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 850,
+       "unit": "세대",
+       "raw": "행복주택 850세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동 (행복주택 850세대, 6~20층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  48
+ ],
+ "mode": "table"
+}

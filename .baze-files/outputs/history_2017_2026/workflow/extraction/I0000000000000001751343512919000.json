@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001751343512919000",
+ "notice_no": "국토교통부고시 제2025-373호",
+ "date": "2025-07-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-373호(공공주택건설 사업계획 승인(평택고덕 Aa-20-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001751343512919000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 Aa-20-2BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "AA-20-2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 고덕동 일원(평택고덕국제화계획지구 내 Aa-20-2BL)",
+    "lines": [
+     24
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 13568.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,568.00m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 13568.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,568.00m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 31015.05,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "31,015.05m2",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": 328,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 328,
+       "unit": "세대",
+       "raw": "328세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(총 328세대, 지상 21층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001697077105033000",
+ "notice_no": "국토교통부고시 제2023-575호",
+ "date": "2023-10-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-575호(공공주택건설 변경사업계획 승인(화성비봉 A-4BL))",
+ "text_source": "data/pdf_text/I0000000000000001697077105033000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성비봉 공공주택지구 내 A-4BL 공동주택 건설공사(국민.영구임대)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "화성비봉 공공주택지구 내 A-4BL (경기도 화성시 비봉면 삼화리, 구포리 일원)",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 27515.0,
+    "after": 27515.0,
+    "after_kind": "same",
+    "before_raw": "27,515.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 27515.0,
+    "after": 27515.0,
+    "after_kind": "same",
+    "before_raw": "27,515.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 55532.41,
+    "after": 55556.96,
+    "after_kind": "value",
+    "before_raw": "55,532.41",
+    "after_raw": "55,556.96",
+    "note": "증 24.55",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 727,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 545,
+       "unit": "세대",
+       "raw": "국민임대 545세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 182,
+       "unit": "세대",
+       "raw": "영구임대 182세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (국민임대 545세대, 영구임대 182세대, 18층이하) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

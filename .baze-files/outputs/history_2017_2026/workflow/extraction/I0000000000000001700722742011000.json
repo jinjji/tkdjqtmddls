@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001700722742011000",
+ "notice_no": "국토교통부고시 제2023-684호",
+ "date": "2023-11-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-684호(공공주택건설 사업계획 변경 승인 (춘천후평))",
+ "text_source": "data/pdf_text/I0000000000000001700722742011000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "춘천후평 공공주택(행복주택) 건설사업 (변경없음)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "강원도 춘천시 후평동 333-13번지",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 5552.0,
+    "after": 5554.9,
+    "after_kind": "value",
+    "before_raw": "5,552.00m2",
+    "after_raw": "5,554.90m2",
+    "note": "(증) 2.9m2",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 4391.0,
+    "after": 4393.9,
+    "after_kind": "value",
+    "before_raw": "4,391.00m2",
+    "after_raw": "4,393.90m2",
+    "note": "(증) 2.9m2",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 13093.56,
+    "after": 13093.56,
+    "after_kind": "same",
+    "before_raw": "13,093.56m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 212,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 212,
+       "unit": "세대",
+       "raw": "행복주택 212세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 212세대, 15층이하) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

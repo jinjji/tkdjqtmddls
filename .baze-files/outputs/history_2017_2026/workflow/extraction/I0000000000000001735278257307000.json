@@ -1,0 +1,28 @@
+{
+ "content_id": "I0000000000000001735278257307000",
+ "notice_no": "국토교통부고시 제2024-1055호",
+ "date": "2025-01-02",
+ "type": "정정고시",
+ "title": "국토교통부고시제2024-1055호(공공주택건설 사업계획 승인(시흥거모 A-7BL) 중 정정)",
+ "text_source": "data/pdf_text/I0000000000000001735278257307000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "머리글을 찾지 못해 파일 앞부분을 사용",
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": null
+  }
+ ],
+ "section": "headless_prefix",
+ "section_lines": [
+  1,
+  13
+ ],
+ "mode": null
+}

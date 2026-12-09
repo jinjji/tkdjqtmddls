@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001587015974078000",
+ "notice_no": "국토교통부고시 제2020-332호",
+ "date": "2020-04-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-332호(공공주택<행복주택> 건설사업계획 변경승인 <판교창조경제밸리 A1BL>)",
+ "text_source": "data/pdf_text/00000000000000001587015974078000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "판교창조경제밸리 A1BL 공공주택(행복주택)건설사업",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "경기도 성남시 수정구 금토동 293-1일원 (판교창조경제밸리 A1BL)",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 6393.0,
+    "after": 6393.0,
+    "after_kind": "same",
+    "before_raw": "6,393",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 6393.0,
+    "after": 6393.0,
+    "after_kind": "same",
+    "before_raw": "6,393",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 29220.03,
+    "after": 29263.99,
+    "after_kind": "value",
+    "before_raw": "29,220.03",
+    "after_raw": "29,263.99",
+    "note": "증 43.96",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 281,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      },
+      {
+       "type": "오피스텔",
+       "count": 81,
+       "unit": "호",
+       "raw": "오피스텔 81호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "오피스텔"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 200세대, 10층)및 부대ᆞ복리시설, 오피스텔 1개동(오피스텔 81호, 9층), 및 근린생활시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  33
+ ],
+ "mode": "table"
+}

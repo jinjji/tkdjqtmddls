@@ -1,0 +1,104 @@
+{
+ "content_id": "00000000000000001483948505133000",
+ "notice_no": "국토교통부고시 제2017-22호",
+ "date": "2017-01-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-22호(공공주택<행복주택> 건설사업계획 변경 승인<서울가좌>",
+ "text_source": "data/pdf_text/00000000000000001483948505133000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": "가좌 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 33,
+   "location": {
+    "before": "서울특별시 마포구 성산동 134-2번지 일원",
+    "after": "좌 동",
+    "lines": [
+     40,
+     41
+    ]
+   },
+   "project_area": {
+    "before": 8543.49,
+    "after": 8524.0,
+    "after_kind": "value",
+    "before_raw": "8,543.49m2",
+    "after_raw": "8,524m2",
+    "note": "정정",
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": 8543.49,
+    "after": 8524.0,
+    "after_kind": "value",
+    "before_raw": "8,543.49m2",
+    "after_raw": "8,524m2",
+    "note": "정정",
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     44,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
+    ],
+    "note": "2017. 1. 11.(수요일) 좌 동 좌 동 2~3층 전용계단 삭제)",
+    "after": {
+     "units_total": 1500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "보",
+       "count": 1500,
+       "unit": "세대",
+       "raw": "보 1,500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "보"
+     ],
+     "buildings": null,
+     "raw": "18 보 1,500세대, (복합커뮤니센터 내부"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "관 24,379.33m2 아파트 5개동(행복주택 24∼29층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  57
+ ],
+ "mode": "table"
+}

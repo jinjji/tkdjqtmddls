@@ -1,0 +1,102 @@
+{
+ "content_id": "00000000000000001544077824456000",
+ "notice_no": "국토교통부고시 제2018-737호",
+ "date": "2018-12-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-737호(공공주택건설 사업계획 승인 및 지형도면<평택소사벌 A-5BL>)",
+ "text_source": "data/pdf_text/00000000000000001544077824456000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택소사벌 A-5BL 공공주택건설사업(국민임대·영구임대)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 34,
+   "location": {
+    "before": null,
+    "after": "평택소사벌 택지개발지구 내 A-5BL(경기도 평택시 비전동‧죽백동 일원)",
+    "lines": [
+     39
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 31921.9,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "31,921.90m2",
+    "note": null,
+    "lines": [
+     40
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 31921.9,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "31,921.90m2",
+    "note": null,
+    "lines": [
+     41
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 45935.82,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "45,935.82m2",
+    "note": null,
+    "lines": [
+     42
+    ]
+   },
+   "scale": {
+    "lines": [
+     43
+    ],
+    "note": null,
+    "after": {
+     "units_total": 618,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 514,
+       "unit": "세대",
+       "raw": "국민임대 514세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 104,
+       "unit": "세대",
+       "raw": "영구임대 104세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(국민임대 514세대, 영구임대 104세대, 22층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  194
+ ],
+ "mode": "single"
+}

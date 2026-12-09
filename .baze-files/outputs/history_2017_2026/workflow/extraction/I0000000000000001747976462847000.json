@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001747976462847000",
+ "notice_no": "국토교통부고시 제2025-257호",
+ "date": "2025-05-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-257호(공공주택건설 사업계획 변경 승인(울산다운2 A-5BL))",
+ "text_source": "data/pdf_text/I0000000000000001747976462847000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 A-5BL 공공주택 건설사업",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구내 A-5BL",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 28043.0,
+    "after": 28043.0,
+    "after_kind": "same",
+    "before_raw": "28,043.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 28043.0,
+    "after": 28043.0,
+    "after_kind": "same",
+    "before_raw": "28,043.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 68579.53,
+    "after": 68579.53,
+    "after_kind": "same",
+    "before_raw": "68,579.53",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 701,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 701,
+       "unit": "세대",
+       "raw": "701세대"
+      }
+     ],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(국민임대701세대, 지하2층~25층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

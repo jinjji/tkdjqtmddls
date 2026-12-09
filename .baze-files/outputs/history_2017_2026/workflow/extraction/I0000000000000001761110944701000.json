@@ -1,0 +1,27 @@
+{
+ "content_id": "I0000000000000001761110944701000",
+ "notice_no": "국토교통부고시 제2025-568호",
+ "date": "2025-10-27",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-568호(공공주택건설 사업계획 승인(평택고덕 A-65BL))",
+ "text_source": "data/pdf_text/I0000000000000001761110944701000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-65BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "A-65"
+   ],
+   "name_line": 9
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": null
+}

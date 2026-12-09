@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001782275434173000",
+ "notice_no": "국토교통부고시 제2026-330호",
+ "date": "2026-06-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-330호(공공주택건설 사업계획 변경승인(인천계양 A19BL))",
+ "text_source": "data/pdf_text/I0000000000000001782275434173000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천계양 A19BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "A19"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "인천광역시 계양구 박촌동 278-1번지 (인천계양 테크노밸리 공공주택지구 내 A19BL)",
+    "after": "좌 동",
+    "lines": [
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 21121.0,
+    "after": 21121.0,
+    "after_kind": "same",
+    "before_raw": "21,121.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 21121.0,
+    "after": 21121.0,
+    "after_kind": "same",
+    "before_raw": "21,121.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 56474.67,
+    "after": 54631.11,
+    "after_kind": "value",
+    "before_raw": "56,474.67",
+    "after_raw": "54,631.11",
+    "note": "감 1,843.56",
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 576,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 576,
+       "unit": "세대",
+       "raw": "통합공공임대 576세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 6,
+     "raw": "공동주택 6개동(통합공공임대 576세대, 14층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 576,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 576,
+       "unit": "세대",
+       "raw": "통합공공임대 576세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 6,
+     "raw": "공동주택 6개동(통합공공임대 576세대, 14층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  53
+ ],
+ "mode": "table"
+}

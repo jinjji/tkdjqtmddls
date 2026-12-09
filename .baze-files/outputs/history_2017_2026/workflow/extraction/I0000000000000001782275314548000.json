@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001782275314548000",
+ "notice_no": "국토교통부고시 제2026-329호",
+ "date": "2026-06-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-329호(공공주택건설 사업계획 변경승인(인천계양 A-18BL))",
+ "text_source": "data/pdf_text/I0000000000000001782275314548000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-18"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "인천시 계양구 귤현동, 동양동 및 부천시 대장동, 서울시 오곡동 일원 (인천계양테크노밸리공공주택지구내A-18BL)",
+    "after": "좌 동",
+    "lines": [
+     47,
+     48,
+     49
+    ]
+   },
+   "project_area": {
+    "before": 26002.0,
+    "after": 26002.0,
+    "after_kind": "same",
+    "before_raw": "26,002.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     50
+    ]
+   },
+   "site_area": {
+    "before": 26002.0,
+    "after": 26002.0,
+    "after_kind": "same",
+    "before_raw": "26,002.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     51
+    ]
+   },
+   "floor_area": {
+    "before": 73819.05,
+    "after": 82542.57,
+    "after_kind": "value",
+    "before_raw": "73,819.05",
+    "after_raw": "82,542.57",
+    "note": "증 8,723.52",
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     53,
+     54,
+     55
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 782,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 782,
+       "unit": "호",
+       "raw": "782호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 7,
+     "raw": "아파트 7개동 (782호, 지하2층∼15층) 및 부대·복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 9,
+     "raw": "아파트 9개동 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  65
+ ],
+ "mode": "table"
+}

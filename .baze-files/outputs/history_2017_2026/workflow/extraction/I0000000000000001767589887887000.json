@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001767589887887000",
+ "notice_no": "국토교통부고시 제2026-10호",
+ "date": "2026-01-08",
+ "type": "최초승인",
+ "title": "국토교통부고시제2026-10호(공공주택건설 사업계획 승인(화성봉담3 A-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001767589887887000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성봉담3 A-3BL 공공주택 건설사업(분양전환공공임대)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 봉담읍 일원(화성봉담3 공공주택지구 내 A-3BL)",
+    "lines": [
+     12
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 48152.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "48,152.00m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 48152.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "48,152.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 172287.85,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "172,287.85m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "scale": {
+    "lines": [
+     16
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1231,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환공공임대",
+       "count": 1231,
+       "unit": "세대",
+       "raw": "분양전환공공임대 1,231세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환공공임대"
+     ],
+     "buildings": 14,
+     "raw": "공동주택 14개동(분양전환공공임대 1,231세대, 7~35층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  23
+ ],
+ "mode": "single"
+}

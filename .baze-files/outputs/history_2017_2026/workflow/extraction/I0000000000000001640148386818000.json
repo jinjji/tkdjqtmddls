@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001640148386818000",
+ "notice_no": "국토교통부고시 제2021-1404호",
+ "date": "2021-12-27",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2021-1404호(공공주택(행복주택) 건설사업계획 변경(경미한 사항) 고시(목포용해5))",
+ "text_source": "data/pdf_text/I0000000000000001640148386818000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 목포용해5 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "전라남도 목포시 용해동 824번지 일원",
+    "after": "전라남도 목포시 용해동 1062번지 일원",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 10852.0,
+    "after": 10581.8,
+    "after_kind": "value",
+    "before_raw": "10,852.00",
+    "after_raw": "10,581.8",
+    "note": "감 270.2",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 10604.0,
+    "after": 10325.4,
+    "after_kind": "value",
+    "before_raw": "10,604.00",
+    "after_raw": "10,325.4",
+    "note": "감 278.6",
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 23593.01,
+    "after": 23556.13,
+    "after_kind": "value",
+    "before_raw": "23,593.01",
+    "after_raw": "23,556.13",
+    "note": "감 36.88",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택, 지상20층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 400,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 400,
+       "unit": "세대",
+       "raw": "행복주택 400세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 400세대, 20층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  298
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001705449762423000",
+ "notice_no": "국토교통부고시 제2024-54호",
+ "date": "2024-01-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-54호(공공주택건설 사업계획 변경승인 (서귀포대정))",
+ "text_source": "data/pdf_text/I0000000000000001705449762423000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서귀포대정 공공주택건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "제주특별자치도 서귀포시 대정읍 하모리 1085, 1087번지",
+    "after": "좌 동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 1508.0,
+    "after": 1503.22,
+    "after_kind": "value",
+    "before_raw": "1,508.00",
+    "after_raw": "1,503.22",
+    "note": "감 4.78",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 1508.0,
+    "after": 1503.22,
+    "after_kind": "value",
+    "before_raw": "1,508.00",
+    "after_raw": "1,503.22",
+    "note": "감 4.78",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 2196.15,
+    "after": 2049.75,
+    "after_kind": "value",
+    "before_raw": "2,196.15",
+    "after_raw": "2,049.75",
+    "note": "감 146.40",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 37,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 37,
+       "unit": "세대",
+       "raw": "통합공공임대 37세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (통합공공임대 37세대, 6층 이하), 부대시설 철근콘크리트 벽식구조,"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  56
+ ],
+ "mode": "table"
+}

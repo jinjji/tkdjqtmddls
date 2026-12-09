@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001605588752647000",
+ "notice_no": "국토교통부고시 제2020-824호",
+ "date": "2020-11-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-824호(공공주택건설 사업계획 변경승인(화성동탄2 A4-2BL)",
+ "text_source": "data/pdf_text/00000000000000001605588752647000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성동탄2 A4-2BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A4-2"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": "화성동탄2 택지주택지구 내 A4-2BL",
+    "after": "좌동",
+    "lines": [
+     38
+    ]
+   },
+   "project_area": {
+    "before": 46032.0,
+    "after": 46032.0,
+    "after_kind": "same",
+    "before_raw": "46,032.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "site_area": {
+    "before": 46032.0,
+    "after": 46032.0,
+    "after_kind": "same",
+    "before_raw": "46,032.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     40
+    ]
+   },
+   "floor_area": {
+    "before": 115754.37,
+    "after": 116412.81,
+    "after_kind": "value",
+    "before_raw": "115,754.37",
+    "after_raw": "116,412.81",
+    "note": "증 658.44",
+    "lines": [
+     41
+    ]
+   },
+   "scale": {
+    "lines": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1390,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 1031,
+       "unit": "세대",
+       "raw": "국민임대 1,031세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 359,
+       "unit": "세대",
+       "raw": "영구임대 359세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 13,
+     "raw": "아파트 13개동 (국민임대 1,031세대, 영구임대 359세대, 18층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  55
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,118 @@
+{
+ "content_id": "I0000000000000001711704418484000",
+ "notice_no": "국토교통부고시 제2024-179호",
+ "date": "2024-04-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-179호(공공주택건설 사업계획 변경승인(인천계양 A3BL))",
+ "text_source": "data/pdf_text/I0000000000000001711704418484000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천계양 A3BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A3"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "인천계양 테크노밸리 공공주택지구 내 A3BL",
+    "after": "좌동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 25597.0,
+    "after": 25597.0,
+    "after_kind": "same",
+    "before_raw": "25,597.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 25597.0,
+    "after": 25597.0,
+    "after_kind": "same",
+    "before_raw": "25,597.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 70303.73,
+    "after": 71467.77,
+    "after_kind": "value",
+    "before_raw": "70,303.73m2",
+    "after_raw": "71,467.77",
+    "note": "증 1,164.04",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 538,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공분",
+       "count": 359,
+       "unit": "세대",
+       "raw": "공분 359세대"
+      },
+      {
+       "type": "행복",
+       "count": 179,
+       "unit": "세대",
+       "raw": "행복 179세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공분",
+      "행복"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공분 359세대, 행복 179세대, 지하2층, 지상11~15층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  51
+ ],
+ "mode": "table"
+}

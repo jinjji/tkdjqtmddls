@@ -1,0 +1,121 @@
+{
+ "content_id": "I0000000000000001734417318669000",
+ "notice_no": "국토교통부고시 제2024-807호",
+ "date": "2024-12-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-807호(공공주택건설 사업계획 변경 승인 (산청신안) )",
+ "text_source": "data/pdf_text/I0000000000000001734417318669000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업(변경없음)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 3498.0,
+    "after": 3498.0,
+    "after_kind": "same",
+    "before_raw": "3,498.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2580.0,
+    "after_kind": "value",
+    "before_raw": "공공주택",
+    "after_raw": "2,580.00 좌 동",
+    "note": "-",
+    "lines": [
+     28,
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 918.0,
+    "after": 6005.78,
+    "after_kind": "value",
+    "before_raw": "공공청사 918.00 공공주택",
+    "after_raw": "좌 동 6,005.78 좌 동",
+    "note": "-",
+    "lines": [
+     30,
+     31,
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동 좌 동"
+    },
+    "before": {
+     "units_total": 82,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복",
+       "count": 52,
+       "unit": "세대",
+       "raw": "행복 52세대"
+      },
+      {
+       "type": "공공주택 국민",
+       "count": 30,
+       "unit": "세대",
+       "raw": "공공주택 국민 30세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복",
+      "공공주택 국민"
+     ],
+     "buildings": 1,
+     "raw": "공공청사 993.87 아파트 1개동(행복 52세대, 공공주택 국민 30세대, 12층이하) 및 부대‧복리시설 공공청사 공공청사 (면사무소)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  54
+ ],
+ "mode": "table"
+}

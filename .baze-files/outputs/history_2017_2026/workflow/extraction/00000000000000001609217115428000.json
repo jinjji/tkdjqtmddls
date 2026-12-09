@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001609217115428000",
+ "notice_no": "국토교통부고시 제2020-1084호",
+ "date": "2020-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1084호(공공주택건설 사업계획 변경승인(행정중심복합도시 6-3생활권 M2BL)",
+ "text_source": "data/pdf_text/00000000000000001609217115428000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 6-3생활권 M2BL 공공주택건설사업",
+   "blocks": [
+    "M2"
+   ],
+   "name_line": 40,
+   "location": {
+    "before": "세종특별자치시 행정중심복합도시 6-3생활권 M2BL",
+    "after": "좌 동",
+    "lines": [
+     51,
+     52,
+     53
+    ]
+   },
+   "project_area": {
+    "before": 50434.0,
+    "after": 50580.0,
+    "after_kind": "value",
+    "before_raw": "50,434.00",
+    "after_raw": "50,580.00",
+    "note": "증 146",
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": 50434.0,
+    "after": 50580.0,
+    "after_kind": "value",
+    "before_raw": "50,434.00",
+    "after_raw": "50,580.00",
+    "note": "증 146",
+    "lines": [
+     55
+    ]
+   },
+   "floor_area": {
+    "before": 144537.13,
+    "after": 143695.61,
+    "after_kind": "value",
+    "before_raw": "144,537.13",
+    "after_raw": "143,695.61",
+    "note": "감 841.52",
+    "lines": [
+     56
+    ]
+   },
+   "scale": {
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 995,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 995,
+       "unit": "세대",
+       "raw": "995세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 14,
+     "raw": "아파트 14개동 (995세대, 8∼29층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 995,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 995,
+       "unit": "세대",
+       "raw": "995세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 14,
+     "raw": "아파트 14개동 (995세대, 7∼29층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  66
+ ],
+ "mode": "table"
+}

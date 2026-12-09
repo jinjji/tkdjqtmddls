@@ -1,0 +1,127 @@
+{
+ "content_id": "I0000000000000001703762092325000",
+ "notice_no": "국토교통부고시 제2023-988호",
+ "date": "2024-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-988호(공공주택건설 사업계획 (1차)변경승인 (의왕청계2 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001703762092325000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕청계2 A-1BL 공동주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 의왕시 청계동, 포일동 일원 의왕청계2 공공주택지구 내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 24675.7,
+    "after": 24675.7,
+    "after_kind": "same",
+    "before_raw": "24,675.70m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 24675.7,
+    "after": 24675.7,
+    "after_kind": "same",
+    "before_raw": "24,675.70m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 64451.05,
+    "after": 64081.15,
+    "after_kind": "value",
+    "before_raw": "64,451.05m2",
+    "after_raw": "64,081.15m2",
+    "note": "증 369.90m2",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 480,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운 총",
+       "count": 480,
+       "unit": "세대",
+       "raw": "신혼희망타운 총 480세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 320,
+       "unit": "호",
+       "raw": "공공분양 320호"
+      },
+      {
+       "type": "행복주택",
+       "count": 160,
+       "unit": "호",
+       "raw": "행복주택 160호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운 총",
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (신혼희망타운 총 480세대, 공공분양 320호, 행복주택 160호, 지하2층, 지상7~25층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,95 @@
+{
+ "content_id": "00000000000000001608531664837000",
+ "notice_no": "국토교통부고시 제2020-1009호",
+ "date": "2020-12-23",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1009호(공공주택건설 사업계획 승인 (평택청북 B13BL 행복주택)",
+ "text_source": "data/pdf_text/00000000000000001608531664837000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택청북 B13BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "B13"
+   ],
+   "name_line": 46,
+   "location": {
+    "before": null,
+    "after": "평택청북 공공주택지구 내 B13BL",
+    "lines": [
+     51
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 7645.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,645.40m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 7645.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,645.40m2",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 18659.57,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "18,659.57m2",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "scale": {
+    "lines": [
+     59
+    ],
+    "note": null,
+    "after": {
+     "units_total": 260,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 260,
+       "unit": "세대",
+       "raw": "행복주택 260세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 260세대, 12층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  39,
+  912
+ ],
+ "mode": "single"
+}

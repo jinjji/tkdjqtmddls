@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001587976657437000",
+ "notice_no": "국토교통부고시 제2020-354호",
+ "date": "2020-04-29",
+ "type": "정정고시",
+ "title": "국토교통부고시제2020-354호(공공주택건설사업계획 승인중 일부사항 정정<광명너부대>)",
+ "text_source": "data/pdf_text/00000000000000001587976657437000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "광명너부대 공공임대주택 건설사업",
+   "blocks": [],
+   "name_line": 41
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  221
+ ],
+ "mode": null
+}

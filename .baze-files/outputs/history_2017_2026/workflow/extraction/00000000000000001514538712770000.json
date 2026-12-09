@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001514538712770000",
+ "notice_no": "국토교통부고시 제2017-987호",
+ "date": "2018-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-987호(공공주택<행복주택,영구임대) 건설사업계획승인<울산다운2 A-7BL>)",
+ "text_source": "data/pdf_text/00000000000000001514538712770000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 A-7BL 공공주택 건설공사",
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": 25,
+   "location": {
+    "before": null,
+    "after": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-7BL",
+    "lines": [
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 20600.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,600.00m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 20600.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,600.00m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 38999.39,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,999.39m2",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": 700,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택,영구임대",
+       "count": 700,
+       "unit": "세대",
+       "raw": "행복주택,영구임대 700세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택,영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택,영구임대 700세대 14~20층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  43
+ ],
+ "mode": "single"
+}

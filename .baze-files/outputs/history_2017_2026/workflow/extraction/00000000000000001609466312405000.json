@@ -1,0 +1,99 @@
+{
+ "content_id": "00000000000000001609466312405000",
+ "notice_no": "국토교통부고시 제2020-1156호",
+ "date": "2021-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1156호(공공주택건설 사업계획 승인(김포양곡 C-1BL))",
+ "text_source": "data/pdf_text/00000000000000001609466312405000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김포양곡 C-1BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "C-1"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": null,
+    "after": "경기도 김포시 양촌면 양곡리 일원 김포양곡 택지개발지구 내 C-1BL",
+    "lines": [
+     52,
+     53,
+     54
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 35471.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "35,471.60",
+    "note": "-",
+    "lines": [
+     55
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 35471.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "35,471.60",
+    "note": "-",
+    "lines": [
+     56
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 78257.69,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "78,257.69",
+    "note": "-",
+    "lines": [
+     57
+    ]
+   },
+   "scale": {
+    "lines": [
+     58,
+     59,
+     60
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 1134,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1134,
+       "unit": "세대",
+       "raw": "행복주택 1,134세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 9,
+     "raw": "9개동(행복주택 1,134세대, 7~20층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  150
+ ],
+ "mode": "table"
+}

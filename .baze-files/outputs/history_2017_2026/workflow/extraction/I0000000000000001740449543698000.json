@@ -1,0 +1,118 @@
+{
+ "content_id": "I0000000000000001740449543698000",
+ "notice_no": "국토교통부고시 제2025-87호",
+ "date": "2025-02-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-87호(공공주택건설 사업계획 변경승인(부천대장 A-7BL))",
+ "text_source": "data/pdf_text/I0000000000000001740449543698000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천대장 A-7BL 공동주택 건설사업(공공분양)",
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "부천대장 공공주택지구 내 A-7BL",
+    "after": "좌동",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": 22590.0,
+    "after": 22590.0,
+    "after_kind": "same",
+    "before_raw": "22,590.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 22590.0,
+    "after": 22590.0,
+    "after_kind": "same",
+    "before_raw": "22,590.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 67157.54,
+    "after": 66719.47,
+    "after_kind": "value",
+    "before_raw": "67,157.54",
+    "after_raw": "66,719.47",
+    "note": "감 438.07",
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": "감 1개층",
+    "after": {
+     "units_total": 473,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 473,
+       "unit": "세대",
+       "raw": "공공분양 473세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동 (공공분양 473세대, 지하2층, 지상8~15층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 473,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 473,
+       "unit": "세대",
+       "raw": "공공분양 473세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동 (공공분양 473세대, 지하2층, 지상9~15층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

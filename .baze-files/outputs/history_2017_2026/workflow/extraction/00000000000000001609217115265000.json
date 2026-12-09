@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001609217115265000",
+ "notice_no": "국토교통부고시 제2020-1080호",
+ "date": "2020-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1080호(공공주택 건설사업계획 승인(영광단주 공동주택)",
+ "text_source": "data/pdf_text/00000000000000001609217115265000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "영광단주 공동주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 39,
+   "location": {
+    "before": "전라남도 영광군 영광읍 단 주리 392-1번지 일원",
+    "after": "좌동",
+    "lines": [
+     50,
+     51,
+     52
+    ]
+   },
+   "project_area": {
+    "before": 8528.0,
+    "after": 8018.0,
+    "after_kind": "value",
+    "before_raw": "8,528",
+    "after_raw": "8,018",
+    "note": "감 510",
+    "lines": [
+     53
+    ]
+   },
+   "site_area": {
+    "before": 8201.0,
+    "after": 8018.0,
+    "after_kind": "value",
+    "before_raw": "8,201",
+    "after_raw": "8,018",
+    "note": "감 183",
+    "lines": [
+     54
+    ]
+   },
+   "floor_area": {
+    "before": 21019.39,
+    "after": 22589.8,
+    "after_kind": "value",
+    "before_raw": "21,019.39",
+    "after_raw": "22,589.80",
+    "note": "증 1,570.41",
+    "lines": [
+     55
+    ]
+   },
+   "scale": {
+    "lines": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 300,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 300,
+       "unit": "세대",
+       "raw": "300세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택300세대, 지상15층) 및 부대.복리시설, 근린생활시설"
+    },
+    "before": {
+     "units_total": 300,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 300,
+       "unit": "세대",
+       "raw": "300세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택300세대, 지상15층) 및 부대.복리시설, 근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  33,
+  69
+ ],
+ "mode": "table"
+}

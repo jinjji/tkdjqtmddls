@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001605234676731000",
+ "notice_no": "국토교통부고시 제2020-820호",
+ "date": "2020-11-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-820호(공공주택건설 사업계획 변경 승인<웹툰융합센터 및 부천영상 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001605234676731000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "웹툰융합센터 및 부천영상 공공주택(행복주택)",
+   "blocks": [],
+   "name_line": 33,
+   "location": {
+    "before": "경기도 부천시 상동 529-28번지 일원",
+    "after": "좌 동",
+    "lines": [
+     42,
+     43,
+     44
+    ]
+   },
+   "project_area": {
+    "before": 9612.9,
+    "after": 9612.9,
+    "after_kind": "same",
+    "before_raw": "9,612.90m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": 9612.9,
+    "after": 9612.9,
+    "after_kind": "same",
+    "before_raw": "9,612.90m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": 79452.02,
+    "after": 79290.66,
+    "after_kind": "value",
+    "before_raw": "79,452.02m2",
+    "after_raw": "79,290.66m2",
+    "note": "감)161.36m2",
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48,
+     49,
+     50
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 850,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 850,
+       "unit": "세대",
+       "raw": "행복주택 850세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "주택 2개동(행복주택 850세대, 25층), 업 무시설 1개동(12층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  60
+ ],
+ "mode": "table"
+}

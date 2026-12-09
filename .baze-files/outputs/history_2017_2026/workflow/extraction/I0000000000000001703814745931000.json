@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001703814745931000",
+ "notice_no": "국토교통부고시 제2023-1001호",
+ "date": "2024-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-1001호(공공주택건설 사업계획승인 (고양탄현 A3BL) )",
+ "text_source": "data/pdf_text/I0000000000000001703814745931000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양탄현 A3BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A3"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 일산서구 탄현동, 일산동 일원 (고양탄현 공공주택지구 내 A3BL)",
+    "lines": [
+     12
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 21991.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,991.00m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 21991.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,991.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 77001.34,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "77,001.34m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "scale": {
+    "lines": [
+     16
+    ],
+    "note": null,
+    "after": {
+     "units_total": 547,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 547,
+       "unit": "세대",
+       "raw": "공공분양 547세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(공공분양 547세대, 지하2층∼지상25층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  22
+ ],
+ "mode": "single"
+}

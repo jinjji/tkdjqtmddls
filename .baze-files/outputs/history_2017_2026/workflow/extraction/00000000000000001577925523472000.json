@@ -1,0 +1,114 @@
+{
+ "content_id": "00000000000000001577925523472000",
+ "notice_no": "국토교통부고시 제2019-988호",
+ "date": "2020-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-988호(공공주택건설 사업계획 변경승인<영양서부지구 마을정비형>)",
+ "text_source": "data/pdf_text/00000000000000001577925523472000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "영양서부지구 마을정비형 공공주택건설사업(국민임대, 행복주택)",
+   "blocks": [],
+   "name_line": 34,
+   "location": {
+    "before": "경상북도 영양군 영양읍 서부리 180-4번지 일원",
+    "after": "좌 동",
+    "lines": [
+     46,
+     47,
+     48
+    ]
+   },
+   "project_area": {
+    "before": 4121.0,
+    "after": 4203.8,
+    "after_kind": "value",
+    "before_raw": "4,121.00",
+    "after_raw": "4,203.80",
+    "note": "증 82.80",
+    "lines": [
+     49
+    ]
+   },
+   "site_area": {
+    "before": 4121.0,
+    "after": 4203.8,
+    "after_kind": "value",
+    "before_raw": "4,121.00",
+    "after_raw": "4,203.80",
+    "note": "증 82.80",
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": 8075.26,
+    "after": 9553.9,
+    "after_kind": "value",
+    "before_raw": "8,075.26",
+    "after_raw": "9,553.90",
+    "note": "증 1,478.64",
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52,
+     53,
+     54
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 110,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민",
+       "count": 68,
+       "unit": "세대",
+       "raw": "국민 68세대"
+      },
+      {
+       "type": "행복",
+       "count": 42,
+       "unit": "세대",
+       "raw": "행복 42세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민",
+      "행복"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (국민 68세대, 행복 42세대, 7~9층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  28,
+  114
+ ],
+ "mode": "table"
+}

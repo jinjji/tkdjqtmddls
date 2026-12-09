@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001565226891356000",
+ "notice_no": "국토교통부고시 제2019-422호",
+ "date": "2019-08-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-422호(공공주택 건설사업계획 변경승인<옹진백령지구 공공주택 건설사업>)",
+ "text_source": "data/pdf_text/00000000000000001565226891356000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "옹진백령 공공주택(영구임대) 건설사업(공공실버주택)",
+   "blocks": [],
+   "name_line": 52,
+   "location": {
+    "before": "인천광역시 옹진군 백령면 진촌리 959-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     59,
+     60,
+     61
+    ]
+   },
+   "project_area": {
+    "before": 4984.0,
+    "after": 5498.0,
+    "after_kind": "value",
+    "before_raw": "4,984.0",
+    "after_raw": "5,498.0",
+    "note": "증 514.0",
+    "lines": [
+     62
+    ]
+   },
+   "site_area": {
+    "before": 4984.0,
+    "after": 5498.0,
+    "after_kind": "value",
+    "before_raw": "4,984.0",
+    "after_raw": "5,498.0",
+    "note": "증 514.0",
+    "lines": [
+     63
+    ]
+   },
+   "floor_area": {
+    "before": 4019.4,
+    "after": 4988.055,
+    "after_kind": "value",
+    "before_raw": "4,019.40",
+    "after_raw": "4,988.055",
+    "note": "증 968.655",
+    "lines": [
+     64
+    ]
+   },
+   "scale": {
+    "lines": [
+     65,
+     66,
+     67,
+     68
+    ],
+    "note": "증 2세대",
+    "after": {
+     "units_total": 72,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 72,
+       "unit": "세대",
+       "raw": "영구임대 72세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (영구임대 72세대,4층) 및 실버복지관 철근콘크리트조 및"
+    },
+    "before": {
+     "units_total": 70,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 70,
+       "unit": "세대",
+       "raw": "영구임대 70세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (영구임대 70세대,4층) 및 실버복지관"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  46,
+  78
+ ],
+ "mode": "table"
+}

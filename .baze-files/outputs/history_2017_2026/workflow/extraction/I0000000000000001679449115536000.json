@@ -1,0 +1,79 @@
+{
+ "content_id": "I0000000000000001679449115536000",
+ "notice_no": "국토교통부고시 제2023-157호",
+ "date": "2023-03-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-157호(공공주택건설 사업계획 변경승인(강화온수 마을정비형))",
+ "text_source": "data/pdf_text_supplement/I0000000000000001679449115536000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": "강화온수 마을정비형 공공주택사업 (영구 • 국민 ·행복)",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "온수리 30-1번지",
+    "after": "강화군 길상면 좌동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": "국민임대 70세대, 부대•복리시설",
+    "after": {
+     "units_total": 20,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 20,
+       "unit": "세대",
+       "raw": "20세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "20세대, 좌 동 행복주택"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동 3~8층) 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  48
+ ],
+ "mode": "table"
+}

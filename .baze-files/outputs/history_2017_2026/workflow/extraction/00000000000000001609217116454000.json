@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001609217116454000",
+ "notice_no": "국토교통부고시 제2020-1110호",
+ "date": "2020-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1110호(공공주택 건설사업계획 승인 (청주지북 B-1BL)",
+ "text_source": "data/pdf_text/00000000000000001609217116454000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청주지북지구 B-1BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "B-1"
+   ],
+   "name_line": 32,
+   "location": {
+    "before": null,
+    "after": "충청북도 청주시 상당구 지북동 일원",
+    "lines": [
+     37
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 49066.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "49,066.00m2",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 49066.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "49,066.00m2",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 151231.21,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "151,231.21m2",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "scale": {
+    "lines": [
+     46
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1148,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1148,
+       "unit": "세대",
+       "raw": "행복주택 1,148세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "공공분양"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(공공분양+행복주택 1,148세대, 10~29층) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  26,
+  52
+ ],
+ "mode": "single"
+}

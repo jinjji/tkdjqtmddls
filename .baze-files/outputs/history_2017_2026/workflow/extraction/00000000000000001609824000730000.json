@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001609824000730000",
+ "notice_no": "국토교통부고시 제2020-1181호",
+ "date": "2021-01-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1181호(공공주택건설(행복주택) 사업계획 변경승인(전주덕진))",
+ "text_source": "data/pdf_text/00000000000000001609824000730000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "전주덕진 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 46,
+   "location": {
+    "before": "전라북도 전주시 덕진구 덕진동1가 1547-89번지",
+    "after": "좌 동",
+    "lines": [
+     58,
+     59,
+     60,
+     61
+    ]
+   },
+   "project_area": {
+    "before": 3578.0,
+    "after": 3578.0,
+    "after_kind": "same",
+    "before_raw": "3,578.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     62
+    ]
+   },
+   "site_area": {
+    "before": 3578.0,
+    "after": 3548.0,
+    "after_kind": "value",
+    "before_raw": "3,578.00",
+    "after_raw": "3,548.00",
+    "note": "감 30.00",
+    "lines": [
+     65
+    ]
+   },
+   "floor_area": {
+    "before": 5496.95,
+    "after": 8855.02,
+    "after_kind": "value",
+    "before_raw": "5,496.95",
+    "after_raw": "8,855.02",
+    "note": "증 3,358.07",
+    "lines": [
+     68
+    ]
+   },
+   "scale": {
+    "lines": [
+     70,
+     71,
+     72,
+     73
+    ],
+    "note": null,
+    "after": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 120,
+       "unit": "호",
+       "raw": "행복주택 120호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "1개동 (행복주택 120호, 9〜12층)"
+    },
+    "before": {
+     "units_total": 110,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 110,
+       "unit": "호",
+       "raw": "행복주택 110호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 110호, 아파트 8〜12층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  40,
+  81
+ ],
+ "mode": "table"
+}

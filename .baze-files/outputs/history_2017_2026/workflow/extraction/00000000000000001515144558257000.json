@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001515144558257000",
+ "notice_no": "국토교통부고시 제2018-14호",
+ "date": "2018-01-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-14호(공공주택건설사업계획 변경 승인〈행정중심복합도시2-1생활권 M6BL〉)",
+ "text_source": "data/pdf_text/00000000000000001515144558257000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 2-1생활권 M6BL 공공주택건설사업",
+   "blocks": [
+    "M6"
+   ],
+   "name_line": 24,
+   "location": {
+    "before": "행정중심복합도시 2-1생활권 내 M6BL",
+    "after": "좌 동",
+    "lines": [
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": 56496.0,
+    "after": 56496.0,
+    "after_kind": "same",
+    "before_raw": "56,496.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 55769.0,
+    "after": 55972.17,
+    "after_kind": "value",
+    "before_raw": "55,769.00m2",
+    "after_raw": "55,972.17m2",
+    "note": "증) 203.17m2",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 125893.14,
+    "after": 137830.04,
+    "after_kind": "value",
+    "before_raw": "125,893.14m2",
+    "after_raw": "137,830.04m2",
+    "note": "증) 11,936.90m2",
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": "1 - 9.(화요일)",
+    "after": {
+     "units_total": 1538,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 1538,
+       "unit": "세대",
+       "raw": "국민임대 1,538세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(국민임대 1,538세대, 및 부대.복리시설 112 보 2018. 1."
+    },
+    "before": {
+     "units_total": 1536,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 1536,
+       "unit": "세대",
+       "raw": "국민임대 1,536세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 9,
+     "raw": "9개동(국민임대 1,536세대, 12~27층) 및 부대・복리시설 4~29층) 관"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  18,
+  46
+ ],
+ "mode": "table"
+}

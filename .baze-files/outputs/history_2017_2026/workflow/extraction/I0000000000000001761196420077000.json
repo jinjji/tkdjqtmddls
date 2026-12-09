@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001761196420077000",
+ "notice_no": "국토교통부고시 제2025-612호",
+ "date": "2025-10-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-612호(공공주택건설 사업계획 변경 승인(김해진례 B1BL 분양전환공공임대))",
+ "text_source": "data/pdf_text/I0000000000000001761196420077000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(당 초) 김해진례 B1BL 공동주택 건설사업 (분양전환형 공공임대) (변 경) 김해진례 B1BL 공동주택 건설사업 (분양전환공공임대)",
+   "blocks": [
+    "B1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경상남도 김해시 진례면 송정리 일원 (김해진례지구 내 B1BL)",
+    "after": "좌동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 17289.0,
+    "after": 17289.0,
+    "after_kind": "same",
+    "before_raw": "17,289.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 17289.0,
+    "after": 17289.0,
+    "after_kind": "same",
+    "before_raw": "17,289.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 52436.26,
+    "after": 52012.92,
+    "after_kind": "value",
+    "before_raw": "52,436.26m2",
+    "after_raw": "52,012.92m2",
+    "note": "감 423.34",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "note": "일부동 층수 변경",
+    "after": {
+     "units_total": 382,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 382,
+       "unit": "세대",
+       "raw": "382세대"
+      }
+     ],
+     "housing_types": [
+      "분양전환",
+      "공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (분양전환공공임대 _382세대, 8~25층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 382,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 382,
+       "unit": "세대",
+       "raw": "382세대"
+      }
+     ],
+     "housing_types": [
+      "분양전환",
+      "공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (분양전환형 공공임대 _382세대, 8~25층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  54
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,109 @@
+{
+ "content_id": "00000000000000001575351834770000",
+ "notice_no": "국토교통부고시 제2019-696호",
+ "date": "2019-12-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-696호(공공주택건설 사업계획 변경승인[평택서정<고덕> Aa-6BL>])",
+ "text_source": "data/pdf_text/00000000000000001575351834770000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택서정[고덕] Aa-6BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "AA-6"
+   ],
+   "name_line": 21,
+   "location": {
+    "before": "경기도 평택시 고덕 택지개발사업 지구 내 Aa-6BL",
+    "after": "좌동",
+    "lines": [
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 39150.0,
+    "after": 39006.5,
+    "after_kind": "value",
+    "before_raw": "39,150.00",
+    "after_raw": "39,006.50",
+    "note": "감 143.50",
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 39150.0,
+    "after": 39006.5,
+    "after_kind": "value",
+    "before_raw": "39,150.00",
+    "after_raw": "39,006.50",
+    "note": "감 143.50",
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 90422.6,
+    "after": 90054.0,
+    "after_kind": "value",
+    "before_raw": "90,422.60",
+    "after_raw": "90,054.00",
+    "note": "감 368.60",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1600,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1600,
+       "unit": "세대",
+       "raw": "행복주택 1,600세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동 (행복주택 1,600세대, 14~25층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  15,
+  44
+ ],
+ "mode": "table"
+}

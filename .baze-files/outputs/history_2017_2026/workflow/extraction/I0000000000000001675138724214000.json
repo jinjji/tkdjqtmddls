@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001675138724214000",
+ "notice_no": "국토교통부고시 제2023-67호",
+ "date": "2023-02-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-67호(공공주택건설 사업계획 변경승인(부천상동지구 주-15BL))",
+ "text_source": "data/pdf_text/I0000000000000001675138724214000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천상동지구 주-15BL 행복주택건설사업",
+   "blocks": [
+    "15"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 부천시 원미구 상동 463-2번지",
+    "after": "좌동",
+    "lines": [
+     20
+    ]
+   },
+   "project_area": {
+    "before": 5467.8,
+    "after": 5467.8,
+    "after_kind": "same",
+    "before_raw": "5,467.80m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 5467.8,
+    "after": 5467.8,
+    "after_kind": "same",
+    "before_raw": "5,467.80m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 62610.75,
+    "after": 62597.65,
+    "after_kind": "value",
+    "before_raw": "62,610.75m2",
+    "after_raw": "62,597.65m2",
+    "note": "(감)13.10m2",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": 630,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 630,
+       "unit": "세대",
+       "raw": "행복주택 630세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 630세대, 30~34 층) 및 부대·복리시설, 공영주차장, 판매 시설,지역자치센터"
+    },
+    "before": {
+     "units_total": 630,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 630,
+       "unit": "세대",
+       "raw": "행복주택 630세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 630세대, 30~34 층) 및부대 복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  37
+ ],
+ "mode": "table"
+}

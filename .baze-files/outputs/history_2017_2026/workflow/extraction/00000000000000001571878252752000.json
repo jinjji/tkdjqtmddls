@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001571878252752000",
+ "notice_no": "국토교통부고시 제2019-589호",
+ "date": "2019-10-25",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-589호(공공주택건설사업계획 변경승인<인천가정지구 1BL>)",
+ "text_source": "data/pdf_text/00000000000000001571878252752000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천가정 공공주택지구 내 1BL 공공주택 건설사업",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 52,
+   "location": {
+    "before": null,
+    "after": "인천광역시 서구 가정동, 원창동, 신현동 일원 가정 공공주택지구지구내 1BL",
+    "lines": [
+     57
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 32299.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "32,299.20m2",
+    "note": null,
+    "lines": [
+     58
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 32299.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "32,299.20m2",
+    "note": null,
+    "lines": [
+     59
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 80547.58,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "80,547.58m2",
+    "note": null,
+    "lines": [
+     60
+    ]
+   },
+   "scale": {
+    "lines": [
+     61
+    ],
+    "note": null,
+    "after": {
+     "units_total": 616,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 616,
+       "unit": "세대",
+       "raw": "616세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 7,
+     "raw": "아파트 7개동(616세대, 25층) 및 부대복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  46,
+  68
+ ],
+ "mode": "single"
+}

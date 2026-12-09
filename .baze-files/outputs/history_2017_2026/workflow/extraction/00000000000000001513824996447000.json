@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001513824996447000",
+ "notice_no": "국토교통부고시 제2017-770호",
+ "date": "2017-11-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-770호(화성동탄<2> 택지개발사업지구 A77-2BL 주택건설사업계획승인)",
+ "text_source": "data/pdf_text/00000000000000001513824996447000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A77-2"
+   ],
+   "name_line": null,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 화성동탄(2) 택지개발사업지구 내 A77-2BL",
+    "lines": [
+     44
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 66720.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "66,720.00m2",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 66720.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "66,720.00m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 123462.71,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "123,462.71m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1768,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 538,
+       "unit": "세대",
+       "raw": "영구임대 538세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 1230,
+       "unit": "세대",
+       "raw": "국민임대 1,230세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(영구임대 538세대, 국민임대 1,230세대) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  52
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001575271317609000",
+ "notice_no": "국토교통부고시 제2019-695호",
+ "date": "2019-12-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-695호(공공주택건설 사업계획 변경승인<포항중앙 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001575271317609000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "포항중앙 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 28,
+   "location": {
+    "before": "경상북도 포항시 북구 동빈1가 90일원",
+    "after": "좌 동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 2780.0,
+    "after": 2780.0,
+    "after_kind": "same",
+    "before_raw": "2,780.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 2780.0,
+    "after": 2780.0,
+    "after_kind": "same",
+    "before_raw": "2,780.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 7909.26,
+    "after": 8058.83,
+    "after_kind": "value",
+    "before_raw": "7,909.26",
+    "after_raw": "8,058.83",
+    "note": "증 149.57",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 120,
+       "unit": "세대",
+       "raw": "행복주택 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 120세대, 11~13층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  51
+ ],
+ "mode": "table"
+}

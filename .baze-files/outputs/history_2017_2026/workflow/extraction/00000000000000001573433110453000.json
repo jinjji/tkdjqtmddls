@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001573433110453000",
+ "notice_no": "국토교통부고시 제2019-619호",
+ "date": "2019-11-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-619호(공공주택건설 사업계획 변경승인<경산하양 A-4BL>)",
+ "text_source": "data/pdf_text/00000000000000001573433110453000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경산하양 A-4BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 52,
+   "location": {
+    "before": "경산하양 택지개발지구 내 A-4BL (경산시 하양읍 양지리 131답 일원)",
+    "after": "좌동",
+    "lines": [
+     59,
+     60,
+     61
+    ]
+   },
+   "project_area": {
+    "before": 20795.0,
+    "after": 20795.0,
+    "after_kind": "same",
+    "before_raw": "20,795.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     62
+    ]
+   },
+   "site_area": {
+    "before": 20795.0,
+    "after": 20795.0,
+    "after_kind": "same",
+    "before_raw": "20,795.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     63
+    ]
+   },
+   "floor_area": {
+    "before": 51591.63,
+    "after": 52196.17,
+    "after_kind": "value",
+    "before_raw": "51,591.63",
+    "after_raw": "52,196.17",
+    "note": "증 604.54",
+    "lines": [
+     64
+    ]
+   },
+   "scale": {
+    "lines": [
+     65,
+     66,
+     67,
+     68,
+     69
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 723,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 603,
+       "unit": "세대",
+       "raw": "국민임대 603세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "영구임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (국민임대 603세대, 영구임대 120세대, 25층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  43,
+  78
+ ],
+ "mode": "table"
+}

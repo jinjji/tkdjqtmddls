@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001515399580727000",
+ "notice_no": "국토교통부고시 제2017-1020호",
+ "date": "2018-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-1020호(공공주택건설사업계획 승인〈김포마송 A-3BL〉)",
+ "text_source": "data/pdf_text/00000000000000001515399580727000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": null,
+   "location": {
+    "before": null,
+    "after": "경기도 김포시 통진읍 마송리 김포마송 택지개발사업지구 내 A-3BL",
+    "lines": [
+     19
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 40015.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "40,015.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 40015.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "40,015.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 76502.26,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "76,502.26m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1088,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 1088,
+       "unit": "세대",
+       "raw": "국민임대 1,088세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동(국민임대 1,088세대, 12∼15층) 및 부대 복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  7,
+  29
+ ],
+ "mode": "single"
+}

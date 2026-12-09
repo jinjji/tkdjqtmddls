@@ -1,0 +1,139 @@
+{
+ "content_id": "I0000000000000001778115096544000",
+ "notice_no": "국토교통부고시 제2026-220호",
+ "date": "2026-05-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-220호(공공주택건설 사업계획 변경승인(성남복정2 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001778115096544000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남복정2 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 성남시 수정구 신흥동 일원 성남복정2지구 A-1BL",
+    "after": "좌동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 57184.0,
+    "after": 57184.0,
+    "after_kind": "same",
+    "before_raw": "57,184.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 57184.0,
+    "after": 57184.0,
+    "after_kind": "same",
+    "before_raw": "57,184.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 145982.27,
+    "after": 131226.81,
+    "after_kind": "value",
+    "before_raw": "145,982.27",
+    "after_raw": "131,226.81",
+    "note": "감 14,755.46",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "note": "감 3개동",
+    "after": {
+     "units_total": 892,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 594,
+       "unit": "호",
+       "raw": "공공분양 594호"
+      },
+      {
+       "type": "행복주택",
+       "count": 298,
+       "unit": "호",
+       "raw": "행복주택 298호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 892,
+       "unit": "호",
+       "raw": "892호"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 22,
+     "raw": "아파트 22개동 (공공분양 594호, 행복주택 298호, 총 892호, 지상 8~18층)"
+    },
+    "before": {
+     "units_total": 1026,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 666,
+       "unit": "호",
+       "raw": "공공분양 666호"
+      },
+      {
+       "type": "행복주택360호, 총",
+       "count": 1026,
+       "unit": "호",
+       "raw": "행복주택360호, 총 1,026호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양",
+      "행복주택360호, 총"
+     ],
+     "buildings": 25,
+     "raw": "아파트 25개동 (공공분양 666호, 행복주택360호, 총 1,026호, 지상 7~14층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  47
+ ],
+ "mode": "table"
+}

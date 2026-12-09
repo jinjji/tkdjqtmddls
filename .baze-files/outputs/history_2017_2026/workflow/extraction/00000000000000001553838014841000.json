@@ -1,0 +1,27 @@
+{
+ "content_id": "00000000000000001553838014841000",
+ "notice_no": "국토교통부고시 제2019-152호",
+ "date": "2019-04-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-152호(공공주택건설 사업계획 변경승인〈장항국가생태산단 A-1BL〉)",
+ "text_source": "data/pdf_text_supplement/00000000000000001553838014841000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "장항국가생태산단 A-1BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 11
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  30
+ ],
+ "mode": null
+}

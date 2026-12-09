@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001520233673752000",
+ "notice_no": "국토교통부고시 제2018-139호",
+ "date": "2018-03-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-139호(공공주택〈행복주택〉 건설사업계획 변경승인 및 지형도면〈구리수택 행복주택〉)",
+ "text_source": "data/pdf_text/00000000000000001520233673752000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "구리수택 공공주택(행복주택) 건설사업 5",
+   "blocks": [],
+   "name_line": 57,
+   "location": {
+    "before": "경기도 구리시 수택동 852번지",
+    "after": "좌 동",
+    "lines": [
+     70
+    ]
+   },
+   "project_area": {
+    "before": 5146.8,
+    "after": 5146.8,
+    "after_kind": "same",
+    "before_raw": "5,146.80",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     71
+    ]
+   },
+   "site_area": {
+    "before": 5146.8,
+    "after": 5146.8,
+    "after_kind": "same",
+    "before_raw": "5,146.80",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     72
+    ]
+   },
+   "floor_area": {
+    "before": 34661.38,
+    "after": 37246.8,
+    "after_kind": "value",
+    "before_raw": "34,661.38",
+    "after_raw": "37,246.80",
+    "note": "증 2,585.42",
+    "lines": [
+     73
+    ]
+   },
+   "scale": {
+    "lines": [
+     74,
+     75,
+     76
+    ],
+    "note": null,
+    "after": null,
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "3개동(행복주택 400세 아파트 3개동(행복주택 394세 18층) 및 부대.복리시설, 대, 18층) 및 부대.복리시설, 근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  50,
+  245
+ ],
+ "mode": "table"
+}

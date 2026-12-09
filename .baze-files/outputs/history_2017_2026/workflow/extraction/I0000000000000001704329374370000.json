@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001704329374370000",
+ "notice_no": "국토교통부고시 제2024-16호",
+ "date": "2024-01-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-16호(공공주택건설 사업계획 변경승인 (진천문백 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001704329374370000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진천문백 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "충청북도 진천군 문백면 봉죽리 266번지 일원",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 13723.0,
+    "after": 13723.0,
+    "after_kind": "same",
+    "before_raw": "13,723.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 11611.0,
+    "after": 11611.0,
+    "after_kind": "same",
+    "before_raw": "11,611.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 8822.11,
+    "after": 8820.5,
+    "after_kind": "value",
+    "before_raw": "8,822.11",
+    "after_raw": "8,820.50",
+    "note": "감 1.61",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29
+    ],
+    "note": "감 16세대",
+    "after": {
+     "units_total": 154,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복",
+       "count": 154,
+       "unit": "세대",
+       "raw": "행복 154세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (국민+영구+행복 154세대, 6~8층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 170,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복",
+       "count": 170,
+       "unit": "세대",
+       "raw": "행복 170세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (국민+영구+행복 170세대, 6~8층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": "table"
+}

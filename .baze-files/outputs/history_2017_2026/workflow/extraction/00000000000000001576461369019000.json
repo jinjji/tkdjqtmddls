@@ -1,0 +1,129 @@
+{
+ "content_id": "00000000000000001576461369019000",
+ "notice_no": "국토교통부고시 제2019-762호",
+ "date": "2019-12-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-762호(공공주택건설 사업계획 변경승인<고양지축 S-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001576461369019000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양지축 S-1BL 공공주택건설사업(국민+영구임대)",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 22,
+   "location": {
+    "before": "경기도 고양시 덕양구 지축동 고양지축 공공주택지구 내 S-1BL",
+    "after": "좌 동",
+    "lines": [
+     29,
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": 37774.0,
+    "after": 37774.0,
+    "after_kind": "same",
+    "before_raw": "37,774.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 37774.0,
+    "after": 37774.0,
+    "after_kind": "same",
+    "before_raw": "37,774.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 82795.62,
+    "after": 82859.23,
+    "after_kind": "value",
+    "before_raw": "82,795.62",
+    "after_raw": "82,859.23",
+    "note": "증 63.61",
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 1382,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "국민 750",
+       "count": 632,
+       "unit": "세대",
+       "raw": "국민 750, 632세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1382,
+       "unit": "세대",
+       "raw": "1,382세대"
+      }
+     ],
+     "housing_types": [
+      "국민 750"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 1,382세대(국민 750, 632세대) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 1382,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "국민 750, 영구",
+       "count": 632,
+       "unit": "세대",
+       "raw": "국민 750, 영구 632세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1382,
+       "unit": "세대",
+       "raw": "1,382세대"
+      }
+     ],
+     "housing_types": [
+      "국민 750, 영구"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 1,382세대(국민 750, 영구 632세대) 및 부대.복리시설 영구"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  16,
+  47
+ ],
+ "mode": "table"
+}

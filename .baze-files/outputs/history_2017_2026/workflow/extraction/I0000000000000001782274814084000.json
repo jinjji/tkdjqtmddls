@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001782274814084000",
+ "notice_no": "국토교통부고시 제2026-327호",
+ "date": "2026-06-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-327호(공공주택건설 사업계획 변경 승인(인천계양 A-16BL))",
+ "text_source": "data/pdf_text/I0000000000000001782274814084000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-16"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "인천시 계양구 귤현동, 박촌동, 병방동 일원 (인천계양 테크노밸리 공공주택지구 내 A-16BL)",
+    "after": "좌 동",
+    "lines": [
+     45,
+     46,
+     47,
+     48,
+     49
+    ]
+   },
+   "project_area": {
+    "before": 1.0,
+    "after": 1.0,
+    "after_kind": "same",
+    "before_raw": "1 9 ,94 6 .0 0",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     50
+    ]
+   },
+   "site_area": {
+    "before": 1.0,
+    "after": 1.0,
+    "after_kind": "same",
+    "before_raw": "1 9 ,94 6 .0 0",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     52
+    ]
+   },
+   "floor_area": {
+    "before": 5.0,
+    "after": 6.0,
+    "after_kind": "value",
+    "before_raw": "5 7 ,42 9 .2 1",
+    "after_raw": "6 1 ,28 1 .7 7",
+    "note": "증 3,852.56",
+    "lines": [
+     54
+    ]
+   },
+   "scale": {
+    "lines": [
+     55,
+     56,
+     57
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 434,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공임대",
+       "count": 434,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 434세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (분양전환 공공임대 434세대 및 부대‧복리시설)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  69
+ ],
+ "mode": "table"
+}

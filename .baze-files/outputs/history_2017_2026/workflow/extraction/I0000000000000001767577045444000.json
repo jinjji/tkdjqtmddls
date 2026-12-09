@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001767577045444000",
+ "notice_no": "국토교통부고시 제2026-4호",
+ "date": "2026-01-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2026-4호(공공주택건설 사업계획 승인(의왕군포안산 A2-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001767577045444000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕군포안산 A2-2BL 공공주택 건설사업(공공임대)",
+   "blocks": [
+    "A2-2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 군포시 도마교동 일원(의왕군포안산 공공주택지구 내 A2-2BL)",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 53768.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,768.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 53768.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,768.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 149312.21,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "149,312.21m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20,
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1124,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공임대",
+       "count": 1124,
+       "unit": "세대",
+       "raw": "공공임대 1,124세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대"
+     ],
+     "buildings": 13,
+     "raw": "아파트 13개동(공공임대 1,124세대, 지하2층, 12~29층 이하) 및 부대·복리 시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "single"
+}

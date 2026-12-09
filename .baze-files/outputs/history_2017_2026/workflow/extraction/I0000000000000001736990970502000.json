@@ -1,0 +1,131 @@
+{
+ "content_id": "I0000000000000001736990970502000",
+ "notice_no": "국토교통부고시 제2025-20호",
+ "date": "2025-01-21",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-20호(공공주택건설 사업계획 변경승인(동작구 수방사))",
+ "text_source": "data/pdf_text/I0000000000000001736990970502000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "동작구 수방사 위탁개발사업 (공공주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "서울특별시 동작구 노량진동 154-7번지 일원",
+    "after": "좌동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 24179.0,
+    "after": 24170.6,
+    "after_kind": "value",
+    "before_raw": "24,179.00m2",
+    "after_raw": "24,170.60m2",
+    "note": "감) 8.40m2",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 20095.0,
+    "after": 20095.0,
+    "after_kind": "same",
+    "before_raw": "20,095.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 87636.21,
+    "after": 87636.21,
+    "after_kind": "same",
+    "before_raw": "87,636.21m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 556,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 263,
+       "unit": "세대",
+       "raw": "공공분양 263세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 85,
+       "unit": "세대",
+       "raw": "행복주택 85세대"
+      },
+      {
+       "type": "군관사",
+       "count": 208,
+       "unit": "세대",
+       "raw": "군관사 208세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 556,
+       "unit": "세대",
+       "raw": "556세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "행복주택",
+      "군관사"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (공공분양 263세대, 행복주택 85세대, 군관사 208세대 총 556세대 23~35층) 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  507
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,132 @@
+{
+ "content_id": "00000000000000001606365739878000",
+ "notice_no": "국토교통부고시 제2020-804호",
+ "date": "2020-11-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-804호(공공주택건설 사업계획 변경승인<밀양부북 A-2BL>)",
+ "text_source": "data/pdf_text/00000000000000001606365739878000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "밀양부북 공공주택지구 내 A-2BL 공공주택(국민·영구임대) 건설사업",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 49,
+   "location": {
+    "before": "경상남도 밀양시 부북면 전사포리 일원 밀양부북 공공주택지구 내 A2BL",
+    "after": "좌 동",
+    "lines": [
+     56,
+     57,
+     58
+    ]
+   },
+   "project_area": {
+    "before": 13105.0,
+    "after": 13105.0,
+    "after_kind": "same",
+    "before_raw": "13,105.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     59
+    ]
+   },
+   "site_area": {
+    "before": 13105.0,
+    "after": 13105.0,
+    "after_kind": "same",
+    "before_raw": "13,105.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     60
+    ]
+   },
+   "floor_area": {
+    "before": 22628.51,
+    "after": 22875.29,
+    "after_kind": "value",
+    "before_raw": "22,628.51",
+    "after_raw": "22,875.29",
+    "note": "증 246.78",
+    "lines": [
+     61
+    ]
+   },
+   "scale": {
+    "lines": [
+     62,
+     63,
+     64,
+     65
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 307,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 217,
+       "unit": "세대",
+       "raw": "국민임대 217세대"
+      },
+      {
+       "type": "영구 임대",
+       "count": 90,
+       "unit": "세대",
+       "raw": "영구 임대 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구 임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 217세대, 영구 임대 90세대, 6~15층) 및 부대.복리 시설"
+    },
+    "before": {
+     "units_total": 307,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 217,
+       "unit": "세대",
+       "raw": "국민임대 217세대"
+      },
+      {
+       "type": "영구 임대",
+       "count": 90,
+       "unit": "세대",
+       "raw": "영구 임대 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구 임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 217세대, 영구 임대 90세대, 4~15층) 및 부대.복리 시설 철근콘크리트 벽식구조 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  39,
+  75
+ ],
+ "mode": "table"
+}

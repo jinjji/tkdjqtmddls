@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001701836398326000",
+ "notice_no": "국토교통부고시 제2023-756호",
+ "date": "2023-12-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-756호(공공주택건설 사업계획 변경 승인(청주내덕))",
+ "text_source": "data/pdf_text/I0000000000000001701836398326000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 청주내덕(통합공공임대) 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "충청북도 청주시 청원구 내덕1동 620-5",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 6050.3,
+    "after": 6050.3,
+    "after_kind": "same",
+    "before_raw": "6,050.30",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 6050.3,
+    "after": 6050.3,
+    "after_kind": "same",
+    "before_raw": "6,050.30",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 4396.98,
+    "after": 4574.79,
+    "after_kind": "value",
+    "before_raw": "4,396.98",
+    "after_raw": "4,574.79",
+    "note": "증 177.81",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 80,
+       "unit": "세대",
+       "raw": "통합공공임대 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "연립주택 1개동 (통합공공임대 80세대, 1~4층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

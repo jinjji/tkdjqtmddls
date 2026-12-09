@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001617943010776000",
+ "notice_no": "국토교통부고시 제2021-306호",
+ "date": "2021-04-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-306호(공공주택건설사업계획 변경승인(서울번동3 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001617943010776000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울번동3 고령자복지주택 건설공사(영구임대/행복주택)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "서울특별시 강북구 오현로 208(번동주공3단지)",
+    "lines": [
+     20
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 37954.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "37,954.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 37954.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "37,954.00m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 82111.87,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "82,111.87m2(증축연면적 : 15,003.21→15,014.52m2)",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24
+    ],
+    "note": null,
+    "after": {
+     "units_total": 268,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 268,
+       "unit": "세대",
+       "raw": "268세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(268세대, 지하1층∼지상15층) 및 부대ᆞ복리시설 증축"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  36
+ ],
+ "mode": "single"
+}

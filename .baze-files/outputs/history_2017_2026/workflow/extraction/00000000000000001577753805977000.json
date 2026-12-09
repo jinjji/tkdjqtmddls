@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001577753805977000",
+ "notice_no": "국토교통부고시 제2019-883호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-883호(공공주택건설 사업계획 변경승인<완주삼례 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001577753805977000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "완주삼례 A-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 44,
+   "location": {
+    "before": "전라북도 완주군 삼례읍 삼례리 1688-5번지 일원",
+    "after": "좌 동",
+    "lines": [
+     54,
+     55,
+     56
+    ]
+   },
+   "project_area": {
+    "before": 13099.6,
+    "after": 13099.6,
+    "after_kind": "same",
+    "before_raw": "13,099.60",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     57
+    ]
+   },
+   "site_area": {
+    "before": 12952.51,
+    "after": 12952.51,
+    "after_kind": "same",
+    "before_raw": "12,952.51",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     58
+    ]
+   },
+   "floor_area": {
+    "before": 14719.13,
+    "after": 14341.74,
+    "after_kind": "value",
+    "before_raw": "14,719.13",
+    "after_raw": "14,341.74",
+    "note": "감 377.39",
+    "lines": [
+     59
+    ]
+   },
+   "scale": {
+    "lines": [
+     60,
+     61,
+     62
+    ],
+    "note": null,
+    "after": {
+     "units_total": 300,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 300,
+       "unit": "호",
+       "raw": "행복주택 300호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "(행복주택 300호, 10~15층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 300,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 300,
+       "unit": "호",
+       "raw": "행복주택 300호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 300호, 아파트 2개동 11~15층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  38,
+  68
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,134 @@
+{
+ "content_id": "I0000000000000001649834054608000",
+ "notice_no": "국토교통부고시 제2022-198호",
+ "date": "2022-04-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-198호(공공주택건설 사업계획 변경승인(서울독산13(광명하안13)고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001649834054608000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울독산13(광명하안13)고령자 복지주택 건설사업 (영구,행복)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "서울시 금천구 한내로 69-15(독산 LH13단지 내)",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 100920.7,
+    "after": 100920.7,
+    "after_kind": "same",
+    "before_raw": "100,920.70m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 100920.7,
+    "after": 100920.7,
+    "after_kind": "same",
+    "before_raw": "100,920.70m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 171999.36,
+    "after": 174430.62,
+    "after_kind": "value",
+    "before_raw": "171,999.36m2",
+    "after_raw": "174,430.62m2",
+    "note": "증 2,431.61m2",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": "증 10세대 /1개동 증축 증축동 하부",
+    "after": {
+     "units_total": 3302,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 3292,
+       "unit": "세대",
+       "raw": "영구임대 3,292세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 6,
+       "unit": "세대",
+       "raw": "영구임대 6세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 4,
+       "unit": "세대",
+       "raw": "행복주택 4세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 20,
+     "raw": "- 기존 : 아파트 20개동 (영구임대 3,292세대) - 증축 : 1개동(7층) 및 부대·복리시설 (영구임대 6세대, 행복주택 4세대) 철근콘크리트 벽식구조"
+    },
+    "before": {
+     "units_total": 3292,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 3292,
+       "unit": "세대",
+       "raw": "영구임대 3,292세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 20,
+     "raw": "아파트 20개동 (영구임대 3,292세대)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,41 @@
+{
+ "content_id": "00000000000000001500443010920000",
+ "notice_no": "국토교통부고시 제2017-489호",
+ "date": "2017-07-21",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-489호(공공주택<행복주택 등> 건설사업계획승인<양주덕정2>에 따른지형도면)",
+ "text_source": "data/pdf_text/00000000000000001500443010920000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [],
+   "name_line": null,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale_hint": {
+    "lines": [
+     19
+    ],
+    "raw": [
+     "5) 사 업 규 모 : 아파트 3개동(행복주택 216세대, 공공분양 155세대, 15∼25층) 및 부대 복리시설"
+    ]
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  296
+ ],
+ "mode": "single"
+}

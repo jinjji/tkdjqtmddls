@@ -1,0 +1,114 @@
+{
+ "content_id": "I0000000000000001623911984872000",
+ "notice_no": "국토교통부고시 제2021-882호",
+ "date": "2021-06-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-882호(공공주택건설 사업계획 변경승인(인천경제자유구역 영종지구 A-40BL))",
+ "text_source": "data/pdf_text/I0000000000000001623911984872000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천경제자유구역 영종지구 A-40BL 민간참여 공공주택 건설사업 ᄋ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김현준 한신공영(주) 대표 전재식 우미건설(주) 대표 배영한 이수건설(주) 대표 제민호 (주)우석건설 대표 박해상, 김영삼 ᄋ 주 소 : 경상남도 진주시 충의로 19(충무공동) 경기도 용인시 처인구 백암면 덕평로82 전라남도 장성군 장성읍 영천로 144, 2층 서울특별시 서초구 사평대로 84(반포동, 이수화학) 충청남도 공주시 관골1길 49, 2층(신관동)",
+   "blocks": [
+    "A-40"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "인천경제자유구역 영종지구 영종하늘도시 내 A-40BL",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 63271.0,
+    "after": 63272.6,
+    "after_kind": "value",
+    "before_raw": "63,271.00",
+    "after_raw": "63,272.60",
+    "note": "증 1.60",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "site_area": {
+    "before": 63271.0,
+    "after": 63272.6,
+    "after_kind": "value",
+    "before_raw": "63,271.00",
+    "after_raw": "63,272.60",
+    "note": "증 1.60",
+    "lines": [
+     29,
+     30,
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 129635.66,
+    "after": 134316.77,
+    "after_kind": "value",
+    "before_raw": "129,635.66 아파트 11개동",
+    "after_raw": "134,316.77 아파트 12개동",
+    "note": "증 4,681.11",
+    "lines": [
+     32,
+     33,
+     34,
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     36,
+     37
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 870,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 870,
+       "unit": "세대",
+       "raw": "공공분양 870세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": null,
+     "raw": "(공공분양 870세대, 14∼22층) 및 부대ᆞ복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "및 부대ᆞ복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

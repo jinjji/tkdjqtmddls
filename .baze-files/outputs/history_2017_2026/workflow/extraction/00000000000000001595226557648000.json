@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001595226557648000",
+ "notice_no": "국토교통부고시 제2020-518호",
+ "date": "2020-07-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-518호(공공주택건설 사업계획 변경승인<나라키움 남양주복합청사>)",
+ "text_source": "data/pdf_text/00000000000000001595226557648000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "나라키움 남양주복합청사 개발사업",
+   "blocks": [],
+   "name_line": 58,
+   "location": {
+    "before": "경기도 남양주시 다산동 672",
+    "after": "좌 동",
+    "lines": [
+     65,
+     66
+    ]
+   },
+   "project_area": {
+    "before": 5330.3,
+    "after": 5330.3,
+    "after_kind": "same",
+    "before_raw": "5,330.30",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     67
+    ]
+   },
+   "site_area": {
+    "before": 5330.3,
+    "after": 5330.3,
+    "after_kind": "same",
+    "before_raw": "5,330.30",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     69
+    ]
+   },
+   "floor_area": {
+    "before": 1042606.0,
+    "after": 10397.62,
+    "after_kind": "value",
+    "before_raw": "10,426,06",
+    "after_raw": "10,397.62",
+    "note": "감)28.44",
+    "lines": [
+     71
+    ]
+   },
+   "scale": {
+    "lines": [
+     72,
+     73,
+     74,
+     75
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 74,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 74,
+       "unit": "세대",
+       "raw": "행복주택 74세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "2개동(행복주택 74세대, 공 및 근린생활시설) 벽식구조(공동주택),"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  48,
+  84
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001688105984015000",
+ "notice_no": "국토교통부고시 제2023-379호",
+ "date": "2023-07-05",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-379호(공공주택건설 사업계획 변경(경미한 사항) 고시(예산주교 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001688105984015000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "예산주교 고령자복지주택 건설사업(영구임대) (변경없음)",
+   "blocks": [],
+   "name_line": 13,
+   "location": {
+    "before": "충청남도 예산군 예산읍 주교리 200-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 4992.0,
+    "after": 4997.1,
+    "after_kind": "value",
+    "before_raw": "4,992.00",
+    "after_raw": "4,997.10",
+    "note": "증 5.10",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 4992.0,
+    "after": 4997.1,
+    "after_kind": "value",
+    "before_raw": "4,992.00",
+    "after_raw": "4,997.10",
+    "note": "증 5.10",
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 9357.08,
+    "after": 9357.08,
+    "after_kind": "same",
+    "before_raw": "9,357.08",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  36
+ ],
+ "mode": "table"
+}

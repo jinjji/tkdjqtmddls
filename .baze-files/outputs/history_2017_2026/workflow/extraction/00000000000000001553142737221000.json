@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001553142737221000",
+ "notice_no": "국토교통부고시 제2019-135호",
+ "date": "2019-03-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-135호(공공주택〈행복주택〉 건설사업계획 변경승인〈대구읍내〉)",
+ "text_source": "data/pdf_text/00000000000000001553142737221000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구읍내 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 38,
+   "location": {
+    "before": "대구광역시 북구 읍내동 1343번지",
+    "after": "좌 동",
+    "lines": [
+     49,
+     50,
+     51
+    ]
+   },
+   "project_area": {
+    "before": 4250.2,
+    "after": 4250.2,
+    "after_kind": "same",
+    "before_raw": "4,250.20",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "site_area": {
+    "before": 4250.2,
+    "after": 4250.2,
+    "after_kind": "same",
+    "before_raw": "4,250.20",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "floor_area": {
+    "before": 28137.39,
+    "after": 23870.19,
+    "after_kind": "value",
+    "before_raw": "28,137.39",
+    "after_raw": "23,870.19",
+    "note": "감 4,267.20",
+    "lines": [
+     54
+    ]
+   },
+   "scale": {
+    "lines": [
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "note": null,
+    "after": {
+     "units_total": 252,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 252,
+       "unit": "세대",
+       "raw": "행복주택 252세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 252세대, 10층) 및 부대‧복리시설, 판매시설, 업무시설"
+    },
+    "before": {
+     "units_total": 400,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 400,
+       "unit": "세대",
+       "raw": "행복주택 400세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 400세대, 18층) 및 부대‧복리시설, 판매시설, 업무시설 철근콘크리트 기둥 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  67
+ ],
+ "mode": "table"
+}

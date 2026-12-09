@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001767745400634000",
+ "notice_no": "국토교통부고시 제2025-1002호",
+ "date": "2026-01-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-1002호(공공주택건설 사업계획 변경승인(군산신역세권 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001767745400634000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "군산신역세권 A-1BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "전북특별자치도 군산시 내흥동 1018 (군산신역세권 택지개발지구 내 A-1BL)",
+    "after": "좌 동",
+    "lines": [
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "사장 이한준",
+    "after_raw": "사장 직무대행 이상욱",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 31683.0,
+    "after": 31683.0,
+    "after_kind": "same",
+    "before_raw": "31,683.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 88295.11,
+    "after": 90251.69,
+    "after_kind": "value",
+    "before_raw": "88,295.11m2",
+    "after_raw": "90,251.69m2",
+    "note": "증 1,956.58m2",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 660,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 660,
+       "unit": "호",
+       "raw": "공공분양 660호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 9,
+     "raw": "공동주택 9개동 (공공분양 660호, 지하2층, 15~20층) 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

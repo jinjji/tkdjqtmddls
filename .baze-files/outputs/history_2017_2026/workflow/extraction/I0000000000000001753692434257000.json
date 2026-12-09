@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001753692434257000",
+ "notice_no": "국토교통부고시 제2025-424호",
+ "date": "2025-07-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-424호(공공주택건설 사업계획 변경 승인(남양주왕숙 A-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001753692434257000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 A-3BL 민간참여 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 남양주시 진건읍 연평리 일원 (남양주왕숙 공공주택지구 내 A-3BL)",
+    "after": "좌 동",
+    "lines": [
+     33,
+     34,
+     35
+    ]
+   },
+   "project_area": {
+    "before": 14784.0,
+    "after": 14784.0,
+    "after_kind": "same",
+    "before_raw": "14,784.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     36
+    ]
+   },
+   "site_area": {
+    "before": 14784.0,
+    "after": 14784.0,
+    "after_kind": "same",
+    "before_raw": "14,784.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     37
+    ]
+   },
+   "floor_area": {
+    "before": 43729.35,
+    "after": 38788.61,
+    "after_kind": "value",
+    "before_raw": "43,729.35m2",
+    "after_raw": "38,788.61m2",
+    "note": "감 4,940.74m2",
+    "lines": [
+     38
+    ]
+   },
+   "scale": {
+    "lines": [
+     39,
+     40,
+     41
+    ],
+    "note": "감 3개동",
+    "after": {
+     "units_total": 428,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 428,
+       "unit": "호",
+       "raw": "통합공공임대 428호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (통합공공임대 428호) 및 부대복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "아파트 6개동 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  51
+ ],
+ "mode": "table"
+}

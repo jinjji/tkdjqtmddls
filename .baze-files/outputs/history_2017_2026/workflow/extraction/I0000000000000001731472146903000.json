@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001731472146903000",
+ "notice_no": "국토교통부고시 제2024-619호",
+ "date": "2024-11-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-619호(공공주택건설 사업계획 변경승인(익산송학 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001731472146903000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "익산송학 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "전라북도 익산시 송학동 97-22, 97-24번지 일원",
+    "after": "좌동",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 1917.0,
+    "after": 1924.9,
+    "after_kind": "value",
+    "before_raw": "1,917.00",
+    "after_raw": "1,924.90",
+    "note": "증 7.9m2",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 1917.0,
+    "after": 1924.9,
+    "after_kind": "value",
+    "before_raw": "1,917.00",
+    "after_raw": "1,924.90",
+    "note": "증 7.9m2",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 7743.57,
+    "after": 7185.25,
+    "after_kind": "value",
+    "before_raw": "7,743.57",
+    "after_raw": "7,185.25",
+    "note": "감 558.32m2",
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22,
+     23,
+     24
+    ],
+    "note": "감 1층 근린생활시설 삭제",
+    "after": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 80세대 및 부대복리시설. 13층) 업무시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 업무시설 및 근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  65
+ ],
+ "mode": "table"
+}

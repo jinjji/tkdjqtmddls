@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001499066432942000",
+ "notice_no": "국토교통부고시 제2017-457호",
+ "date": "2017-07-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-457호(공공주택건설사업계획 승인<장성수산>)",
+ "text_source": "data/pdf_text/00000000000000001499066432942000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "장성수산 공공주택지구 공공주택건설사업",
+   "blocks": [],
+   "name_line": 33,
+   "location": {
+    "before": null,
+    "after": "전라남도 장성군 장성읍 수산리 191번지 일원",
+    "lines": [
+     38
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 11623.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,623.00m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 11623.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,623.00m2",
+    "note": null,
+    "lines": [
+     40
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 7859.31,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,859.31m2",
+    "note": null,
+    "lines": [
+     41
+    ]
+   },
+   "scale": {
+    "lines": [
+     42
+    ],
+    "note": null,
+    "after": {
+     "units_total": 150,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 150,
+       "unit": "세대",
+       "raw": "150세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(150세대, 6~8층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  49
+ ],
+ "mode": "single"
+}

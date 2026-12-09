@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001700700720010000",
+ "notice_no": "국토교통부고시 제2023-681호",
+ "date": "2023-11-28",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-681호(공공주택건설 사업계획 경미한 변경(파주운정3 A-24BL))",
+ "text_source": "data/pdf_text/I0000000000000001700700720010000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A24BL 공공주택건설사업(국민임대/영구임대)",
+   "blocks": [
+    "A24",
+    "A-24"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "파주운정3 택지개발지구 내 A24BL",
+    "after": "좌 동",
+    "lines": [
+     21
+    ]
+   },
+   "project_area": {
+    "before": 37340.0,
+    "after": 37340.0,
+    "after_kind": "same",
+    "before_raw": "37,340.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 37340.0,
+    "after": 37340.0,
+    "after_kind": "same",
+    "before_raw": "37,340.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 79643.18,
+    "after": 79643.18,
+    "after_kind": "same",
+    "before_raw": "79,643.18",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1078,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 806,
+       "unit": "세대",
+       "raw": "국민임대 806세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 272,
+       "unit": "세대",
+       "raw": "영구임대 272세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (국민임대 806세대, 영구임대 272세대, 18층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

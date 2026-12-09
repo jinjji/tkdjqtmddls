@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001630567509053000",
+ "notice_no": "국토교통부고시 제2021-1069호",
+ "date": "2021-09-07",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2021-1069호(공공주택건설 사업계획 경미한 변경 신고(파주운정3  A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001630567509053000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A-1BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 파주시 파주운정3지구 내",
+    "after": "좌동 A-1BL",
+    "lines": [
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 50015.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "50,015.00 좌동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 50015.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "50,015.00 좌동",
+    "note": "-",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 85953.43,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "85,953.43",
+    "note": "86,031.52 (증) 78.09",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 1282,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1282,
+       "unit": "세대",
+       "raw": "1,282세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "1,282세대) 좌동 내력벽식구조"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(국민임대 및 부대ᆞ복리시설 아파트 : 철근콘크리트"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,42 @@
+{
+ "content_id": "I0000000000000001664510836110000",
+ "notice_no": "국토교통부고시 제2022-561호",
+ "date": "2022-10-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-561호(공공주택건설 사업계획 승인 및 지형도면 고시 (정선사북) )",
+ "text_source": "data/pdf_text/I0000000000000001664510836110000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": "정선사북 공공주택 건설사업 (행복주택/국민임대)",
+   "blocks": [],
+   "name_line": 8,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale_hint": {
+    "lines": [
+     17
+    ],
+    "raw": [
+     "ᄋ (사업규모) 아파트 4개동(행복주택 120세대, 국민임대 30세대, 10층 이하) 및 부대 복리시설"
+    ]
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  73
+ ],
+ "mode": "single"
+}

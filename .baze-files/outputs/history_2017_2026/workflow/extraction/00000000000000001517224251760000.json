@@ -1,0 +1,124 @@
+{
+ "content_id": "00000000000000001517224251760000",
+ "notice_no": "국토교통부고시 제2018-63호",
+ "date": "2018-01-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-63호(공공주택〈행복주택〉 건설사업계획 변경승인〈여수관문 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001517224251760000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "여수관문 A-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 36,
+   "location": {
+    "before": "전라남도 여수시 관문동 251-2번지 일원",
+    "after": "좌 동",
+    "lines": [
+     49,
+     50,
+     51
+    ]
+   },
+   "project_area": {
+    "before": 3097.0,
+    "after": 3047.0,
+    "after_kind": "value",
+    "before_raw": "3,097.00",
+    "after_raw": "3,047.00",
+    "note": "감) 50.00",
+    "lines": [
+     52
+    ]
+   },
+   "site_area": {
+    "before": 3097.0,
+    "after": 3047.0,
+    "after_kind": "value",
+    "before_raw": "3,097.00",
+    "after_raw": "3,047.00",
+    "note": "감) 50.00",
+    "lines": [
+     53
+    ]
+   },
+   "floor_area": {
+    "before": 1773.33,
+    "after": 1907.6,
+    "after_kind": "value",
+    "before_raw": "1,773.33 57.26 310.92 13,538.52",
+    "after_raw": "1,907.60 62.61 337.30 14,115.42",
+    "note": "증) 134.27 증) 5.35 증) 26.38 증) 576.90",
+    "lines": [
+     54,
+     55,
+     56,
+     57
+    ]
+   },
+   "scale": {
+    "lines": [
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64
+    ],
+    "note": "- - 증) 2대",
+    "after": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "도시형생활주택 1개동 (행복주택 200세대, 15층) / 부대복리시설 좌 동 117대 -지상 1층 : 4대 -지상 2~3층 : 113대"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "도시형생활주택 2개동 (행복주택 200세대, 15층) / 부대복리시설 200 115대 -지상 1층 : 5대 -지상 2~3층 : 110대"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  97
+ ],
+ "mode": "table"
+}

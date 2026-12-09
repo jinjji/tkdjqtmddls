@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001733114972575000",
+ "notice_no": "국토교통부고시 제2024-709호",
+ "date": "2024-12-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-709호(공공주택건설 사업계획 승인(경산대임 A-9BL))",
+ "text_source": "data/pdf_text/I0000000000000001733114972575000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경산대임 A-9BL 공공주택건설사업",
+   "blocks": [
+    "A-9"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경상북도 경산시 대평동, 임당동 일원 경산대임 공공주택지구내 A-9BL",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 31806.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "31,806.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 31806.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "31,806.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 100000.73,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "100,000.73m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22
+    ],
+    "note": null,
+    "after": {
+     "units_total": 701,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 701,
+       "unit": "세대",
+       "raw": "701세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 13,
+     "raw": "아파트 13개동(총 701세대, 지상8∼29층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  28
+ ],
+ "mode": "single"
+}

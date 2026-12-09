@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001739781760998000",
+ "notice_no": "국토교통부고시 제2025-81호",
+ "date": "2025-02-21",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2025-81호(공공주택건설 사업계획 경미한 변경(청주산단1 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001739781760998000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청주산단1 행복주택 건설사업(변경없음)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "충청북도 청주시 흥덕구 송정동 140-41 일원",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 10623.0,
+    "after": 10580.359,
+    "after_kind": "value",
+    "before_raw": "10,623.00",
+    "after_raw": "10,580.359",
+    "note": "감 42.641",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 10623.0,
+    "after": 10580.359,
+    "after_kind": "value",
+    "before_raw": "10,623.00",
+    "after_raw": "10,580.359",
+    "note": "감 42.641",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 42406.06,
+    "after": 42386.58,
+    "after_kind": "value",
+    "before_raw": "42,406.06",
+    "after_raw": "42,386.58",
+    "note": "감 19.48",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 552,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "부대·복리시설 행복주택",
+       "count": 552,
+       "unit": "호",
+       "raw": "부대·복리시설 행복주택 552호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 552,
+       "unit": "호",
+       "raw": "552호"
+      }
+     ],
+     "housing_types": [
+      "부대·복리시설 행복주택"
+     ],
+     "buildings": 3,
+     "raw": "552호 / 아파트 3개동 및 부대·복리시설 행복주택 552호(17~22층), 근린생활시설(1층), 근로자복지관(4층) 철근콘크리트 벽식구조 및"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

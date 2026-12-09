@@ -1,0 +1,137 @@
+{
+ "content_id": "I0000000000000001766454544858000",
+ "notice_no": "국토교통부고시 제2025-866호",
+ "date": "2025-12-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-866호(공공주택건설 사업계획 변경승인(위례 A2-7BL 위탁개발사업))",
+ "text_source": "data/pdf_text/I0000000000000001766454544858000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "위례 A2-7BL 위탁개발사업 공동주택 건설사업 (신혼희망, 군관사)",
+   "blocks": [
+    "A2-7"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "서울특별시 송파구 거여동, 장지동, 경기도 성남시 수정구 창곡동, 복정동, 경기도 하남시 학암동, 감이동 일원 위례 택지개발 사업지구 내 A2-7BL",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 52722.0,
+    "after": 52722.0,
+    "after_kind": "same",
+    "before_raw": "52,722.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 52722.0,
+    "after": 52722.0,
+    "after_kind": "same",
+    "before_raw": "52,722.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 178625.79,
+    "after": 178625.79,
+    "after_kind": "same",
+    "before_raw": "178,625.79m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 2618,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총세대수",
+       "count": 1309,
+       "unit": "세대",
+       "raw": "복리시설 총세대수 1,309세대"
+      },
+      {
+       "type": "신혼희망 공공분양",
+       "count": 440,
+       "unit": "세대",
+       "raw": "신혼희망 공공분양 440세대"
+      },
+      {
+       "type": "타 운 행복주택",
+       "count": 219,
+       "unit": "세대",
+       "raw": "타 운 행복주택 219세대"
+      },
+      {
+       "type": "군 관 사",
+       "count": 650,
+       "unit": "세대",
+       "raw": "군 관 사 650세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "복리시설 총세대수",
+      "신혼희망 공공분양",
+      "타 운 행복주택",
+      "군 관 사"
+     ],
+     "buildings": 22,
+     "raw": "아파트 22개동(지하2층, 지상9~23층) 및 부대.복리시설 총세대수 1,309세대 신혼희망 공공분양 440세대 타 운 행복주택 219세대 군 관 사 650세대"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

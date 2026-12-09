@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001732767849456000",
+ "notice_no": "국토교통부고시 제2024-683호",
+ "date": "2024-12-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-683호(공공주택건설 사업계획 변경승인 (김해진례 C1BL, 공공분양/공공임대))",
+ "text_source": "data/pdf_text/I0000000000000001732767849456000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김해진례지구 C1BL 공공주택 건설사업",
+   "blocks": [
+    "C1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "김해시 진례면 송정리 일원 (김해진례지구 C1BL)",
+    "after": "좌동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 33035.0,
+    "after": 33035.0,
+    "after_kind": "same",
+    "before_raw": "33,035.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 33035.0,
+    "after": 33035.0,
+    "after_kind": "same",
+    "before_raw": "33,035.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 94618.45,
+    "after": 96227.91,
+    "after_kind": "value",
+    "before_raw": "94,618.45m2",
+    "after_raw": "96,227.91m2",
+    "note": "증 1,609.46m2",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 387,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 387,
+       "unit": "세대",
+       "raw": "387세대"
+      },
+      {
+       "count": 339,
+       "unit": "세대",
+       "raw": "339세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 10,
+     "raw": "10개동 (공분387세대, 공임339세대 B2~25층이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

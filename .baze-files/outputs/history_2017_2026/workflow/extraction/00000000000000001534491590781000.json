@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001534491590781000",
+ "notice_no": "국토교통부고시 제2018-509호",
+ "date": "2018-08-21",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-509호(공공주택<행복주택> 건설사업계획 승인<인천검단 AA18-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001534491590781000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA18-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "AA18-1"
+   ],
+   "name_line": 44,
+   "location": {
+    "before": null,
+    "after": "인천광역시 서구 원당동,당하동,불로동,마전동 일원 인천 검단신도시 택지개발지구 내 AA18-1BL",
+    "lines": [
+     49,
+     50
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 20937.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,937.00m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 20937.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,937.00m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 53299.45,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,299.45m2",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "scale": {
+    "lines": [
+     54
+    ],
+    "note": null,
+    "after": {
+     "units_total": 854,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 854,
+       "unit": "세대",
+       "raw": "행복주택 854세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 854세대, 10∼20층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  38,
+  64
+ ],
+ "mode": "single"
+}

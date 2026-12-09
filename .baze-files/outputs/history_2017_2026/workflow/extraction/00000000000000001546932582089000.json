@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001546932582089000",
+ "notice_no": "국토교통부고시 제2018-1039호",
+ "date": "2019-01-10",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1039호(화성동탄<2>지구 A-104BL 공공주택건설〈신혼희망타운〉사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001546932582089000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성동탄(2)지구 내 A-104BL 공공주택건설공사(신혼희망타운)",
+   "blocks": [
+    "A-104"
+   ],
+   "name_line": 26,
+   "location": {
+    "before": null,
+    "after": "화성동탄(2)지구 내 A-104BL",
+    "lines": [
+     31
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 57821.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,821.00m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 57821.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,821.00m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 142168.93,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "142,168.93m2",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1171,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 1171,
+       "unit": "세대",
+       "raw": "신혼희망타운 1171세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 15,
+     "raw": "아파트 15개동(신혼희망타운 1171세대, 20층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  20,
+  43
+ ],
+ "mode": "single"
+}

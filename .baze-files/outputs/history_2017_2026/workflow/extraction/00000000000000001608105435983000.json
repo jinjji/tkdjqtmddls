@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001608105435983000",
+ "notice_no": "국토교통부고시 제2020-972호",
+ "date": "2020-12-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-972호(공공주택건설 사업계획 변경승인(양주회천 A-18BL)",
+ "text_source": "data/pdf_text/00000000000000001608105435983000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양주회천 A-18BL 공공주택건설사업(공공분양)",
+   "blocks": [
+    "A-18"
+   ],
+   "name_line": 30,
+   "location": {
+    "before": "경기도 양주시 고암동, 덕계동, 산북동, 회정동 일원 택지개발사업) (양주회천 A-18BL)",
+    "after": "좌 동",
+    "lines": [
+     37,
+     38,
+     39,
+     40,
+     41
+    ]
+   },
+   "project_area": {
+    "before": 75011.0,
+    "after": 75011.0,
+    "after_kind": "same",
+    "before_raw": "75,011.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": 75011.0,
+    "after": 75011.0,
+    "after_kind": "same",
+    "before_raw": "75,011.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": 205049.25,
+    "after": 209384.55,
+    "after_kind": "value",
+    "before_raw": "205,049.25",
+    "after_raw": "209,384.55",
+    "note": "증 4,335.30",
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45,
+     46,
+     47
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 1304,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1304,
+       "unit": "세대",
+       "raw": "공공분양 1,304세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 16,
+     "raw": "아파트 16개동 (공공분양 1,304세대, 10∼28층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 1304,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1304,
+       "unit": "세대",
+       "raw": "공공분양 1,304세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 18,
+     "raw": "아파트 18개동 (공공분양 1,304세대, 11∼29층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  24,
+  58
+ ],
+ "mode": "table"
+}

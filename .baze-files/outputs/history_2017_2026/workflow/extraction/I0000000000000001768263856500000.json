@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001768263856500000",
+ "notice_no": "국토교통부고시 제2026-32호",
+ "date": "2026-01-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-32호(공공주택건설 사업계획 변경승인(성남낙생 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001768263856500000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남낙생 A-1BL 민간참여 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 성남시 동원동 일원 (성남낙생 공공택지지구 내 A-1BL)",
+    "after": "좌 동",
+    "lines": [
+     34,
+     35,
+     36
+    ]
+   },
+   "project_area": {
+    "before": 55986.0,
+    "after": 55986.0,
+    "after_kind": "same",
+    "before_raw": "55,986.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 55986.0,
+    "after": 55986.0,
+    "after_kind": "same",
+    "before_raw": "55,986.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 172556.39,
+    "after": 172556.39,
+    "after_kind": "same",
+    "before_raw": "172,556.39m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1400,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1400,
+       "unit": "세대",
+       "raw": "1,400세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 15,
+     "raw": "아파트 15개동(총 1,400세대, 지상 1~25층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  50
+ ],
+ "mode": "table"
+}

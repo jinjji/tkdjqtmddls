@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001577753806455000",
+ "notice_no": "국토교통부고시 제2019-899호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-899호(공공주택건설 사업계획 승인<부천괴안 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001577753806455000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천괴안 A-1BL 공공주택건설사업(행복주택) 65",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 40,
+   "location": {
+    "before": null,
+    "after": "부천괴안 공공주택지구 내 A-1BL",
+    "lines": [
+     48
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 11772.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,772.00m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 11772.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,772.00m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 32582.55,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "32,582.55m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52
+    ],
+    "note": null,
+    "after": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 500세대, 19층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  58
+ ],
+ "mode": "single"
+}

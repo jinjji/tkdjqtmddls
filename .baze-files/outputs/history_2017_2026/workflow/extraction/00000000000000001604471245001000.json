@@ -1,0 +1,131 @@
+{
+ "content_id": "00000000000000001604471245001000",
+ "notice_no": "국토교통부고시 제2020-779호",
+ "date": "2020-11-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-779호(공공주택건설 사업계획 승인(이천중리 A-1BL)",
+ "text_source": "data/pdf_text/00000000000000001604471245001000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "이천중리 A-1BL 공공주택건설사업(국민임대, 행복주택)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 55,
+   "location": {
+    "before": "이천중리 공공주택지구 내 A-1BL",
+    "after": "좌동",
+    "lines": [
+     66,
+     67,
+     68
+    ]
+   },
+   "project_area": {
+    "before": 24702.0,
+    "after": 24702.0,
+    "after_kind": "same",
+    "before_raw": "24,702.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     69
+    ]
+   },
+   "site_area": {
+    "before": 24702.0,
+    "after": 24702.0,
+    "after_kind": "same",
+    "before_raw": "24,702.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     70
+    ]
+   },
+   "floor_area": {
+    "before": 43800.01,
+    "after": 50807.04,
+    "after_kind": "value",
+    "before_raw": "43,800.01",
+    "after_raw": "50,807.04",
+    "note": "증 7,007.03",
+    "lines": [
+     71
+    ]
+   },
+   "scale": {
+    "lines": [
+     72,
+     73,
+     74
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 658,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 258,
+       "unit": "세대",
+       "raw": "국민임대 258세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 400,
+       "unit": "세대",
+       "raw": "행복주택 400세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(국민임대 258세대, 행복주택 400세대 20층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 658,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 258,
+       "unit": "세대",
+       "raw": "국민임대 258세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 400,
+       "unit": "세대",
+       "raw": "행복주택 400세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 258세대, 행복주택 400세대 20층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  49,
+  83
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001570002848620000",
+ "notice_no": "국토교통부고시 제2019-538호",
+ "date": "2019-10-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-538호(공공주택건설 사업계획 변경승인<울릉도동지구>)",
+ "text_source": "data/pdf_text/00000000000000001570002848620000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울릉도동지구 공공주택건설사업",
+   "blocks": [],
+   "name_line": 25,
+   "location": {
+    "before": "경상북도 울릉군 울릉읍 도동리 247-8번지 일원",
+    "after": "좌 동",
+    "lines": [
+     32,
+     33,
+     34
+    ]
+   },
+   "project_area": {
+    "before": 10839.0,
+    "after": 10350.0,
+    "after_kind": "value",
+    "before_raw": "10,839.00",
+    "after_raw": "10,350.00",
+    "note": "감 489",
+    "lines": [
+     35
+    ]
+   },
+   "site_area": {
+    "before": 10839.0,
+    "after": 10350.0,
+    "after_kind": "value",
+    "before_raw": "10,839.00",
+    "after_raw": "10,350.00",
+    "note": "감 489",
+    "lines": [
+     36
+    ]
+   },
+   "floor_area": {
+    "before": 4360.38,
+    "after": 4360.38,
+    "after_kind": "same",
+    "before_raw": "4,360.38",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     37
+    ]
+   },
+   "scale": {
+    "lines": [
+     38,
+     39,
+     40
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 72,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 72,
+       "unit": "세대",
+       "raw": "국민임대 72세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(국민임대 72세대, 6~8층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  137
+ ],
+ "mode": "table"
+}

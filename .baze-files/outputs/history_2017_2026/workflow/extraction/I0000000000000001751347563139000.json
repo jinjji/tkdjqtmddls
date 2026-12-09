@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001751347563139000",
+ "notice_no": "국토교통부고시 제2025-381호",
+ "date": "2025-07-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-381호(공공주택건설 사업계획 승인(평택고덕 Ab-32BL))",
+ "text_source": "data/pdf_text/I0000000000000001751347563139000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 Ab-32BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "AB-32"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 고덕동 일원(평택고덕국제화계획지구 내 Ab-32BL)",
+    "lines": [
+     25
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 38323.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,323.00m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 38323.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,323.00m2",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 92377.38,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "92,377.38m2",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29
+    ],
+    "note": null,
+    "after": {
+     "units_total": 580,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 580,
+       "unit": "세대",
+       "raw": "580세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "아파트 6개동(총 580세대, 지상 19~21층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "single"
+}

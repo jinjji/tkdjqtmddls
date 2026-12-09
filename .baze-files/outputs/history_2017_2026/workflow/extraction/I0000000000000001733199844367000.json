@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001733199844367000",
+ "notice_no": "국토교통부고시 제2024-723호",
+ "date": "2024-12-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-723호(공공주택건설 사업계획 변경승인 (산청산청 공동주택))",
+ "text_source": "data/pdf_text/I0000000000000001733199844367000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "산청산청 공동주택 건설사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경상남도 산청군 산청읍 산청리 31번지 일원",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 2978.0,
+    "after": 2935.0,
+    "after_kind": "value",
+    "before_raw": "2,978.00m2",
+    "after_raw": "2,935.00m2",
+    "note": "감 43m2",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 2978.0,
+    "after": 2935.0,
+    "after_kind": "value",
+    "before_raw": "2,978.00m2",
+    "after_raw": "2,935.00m2",
+    "note": "감 43m2",
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 2056.36,
+    "after": 2045.25,
+    "after_kind": "value",
+    "before_raw": "2,056.36m2",
+    "after_raw": "2,045.25m2",
+    "note": "감 11.11m2",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 30,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대 총",
+       "count": 30,
+       "unit": "세대",
+       "raw": "통합공공임대 총 30세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대 총"
+     ],
+     "buildings": 2,
+     "raw": "연립주택 2개동 (통합공공임대 총 30세대, 지하1층, 지상1~4층) 및 부대시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  144
+ ],
+ "mode": "table"
+}

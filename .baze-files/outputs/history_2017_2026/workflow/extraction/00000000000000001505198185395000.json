@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001505198185395000",
+ "notice_no": "국토교통부고시 제2017-611호",
+ "date": "2017-09-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-611호(공공주택건설사업계획 변경승인<부산명지 B-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001505198185395000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산진해 경제자유구역 명지지구 B-1BL 공공주택건설사업",
+   "blocks": [
+    "B-1"
+   ],
+   "name_line": 43,
+   "location": {
+    "before": "강서구 명지동 일원 부산진해 경제자유구역 명지지구 내 B-1BL",
+    "after": "좌 동",
+    "lines": [
+     51,
+     52
+    ]
+   },
+   "project_area": {
+    "before": 58261.0,
+    "after": 58256.0,
+    "after_kind": "value",
+    "before_raw": "58,261.00",
+    "after_raw": "58,256.00",
+    "note": "감) 5",
+    "lines": [
+     53
+    ]
+   },
+   "site_area": {
+    "before": 58261.0,
+    "after": 58256.0,
+    "after_kind": "value",
+    "before_raw": "58,261.00",
+    "after_raw": "58,256.00",
+    "note": "감) 5",
+    "lines": [
+     54
+    ]
+   },
+   "floor_area": {
+    "before": 167134.3,
+    "after": 167134.3,
+    "after_kind": "same",
+    "before_raw": "167,134.30",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     55
+    ]
+   },
+   "scale": {
+    "lines": [
+     56,
+     57
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "19~21층) 좌 동"
+    },
+    "before": {
+     "units_total": 1201,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1201,
+       "unit": "세대",
+       "raw": "공공분양 1,201세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 11,
+     "raw": "11개동(공공분양 1,201세대, 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  37,
+  64
+ ],
+ "mode": "table"
+}

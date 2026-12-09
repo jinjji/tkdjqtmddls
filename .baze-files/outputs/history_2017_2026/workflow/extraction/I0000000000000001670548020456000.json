@@ -1,0 +1,115 @@
+{
+ "content_id": "I0000000000000001670548020456000",
+ "notice_no": "국토교통부고시 제2022-746호",
+ "date": "2022-12-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-746호(공공주택건설 사업계획 변경승인 (울산매곡))",
+ "text_source": "data/pdf_text/I0000000000000001670548020456000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산매곡 공공주택 건설사업(행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "울산광역시 북구 매곡동 884-5 (매곡3산업단지내)",
+    "after": "좌동",
+    "lines": [
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 2734.1,
+    "after": 2734.1,
+    "after_kind": "same",
+    "before_raw": "2,734.10m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 2734.1,
+    "after": 2734.1,
+    "after_kind": "same",
+    "before_raw": "2,734.10m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 17311.67,
+    "after": 16234.62,
+    "after_kind": "value",
+    "before_raw": "17,311.67m2",
+    "after_raw": "16,234.62m2",
+    "note": "(감)1,077.05m2",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "note": "(감)지상1개층",
+    "after": {
+     "units_total": 144,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 144,
+       "unit": "세대",
+       "raw": "행복주택 144세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 144세대, 17층) 및 부대복리시설, 공영주차장, 근린생활시설"
+    },
+    "before": {
+     "units_total": 144,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 144,
+       "unit": "세대",
+       "raw": "행복주택 144세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 144세대, 18층) 및 부대복리시설, 공영주차장, 근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

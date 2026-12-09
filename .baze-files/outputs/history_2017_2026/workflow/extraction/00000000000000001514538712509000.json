@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001514538712509000",
+ "notice_no": "국토교통부고시 제2017-979호",
+ "date": "2018-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-979호(공공주택<영구임대> 건설사업계획 승인<진도쌍정 공공실버주택>)",
+ "text_source": "data/pdf_text/00000000000000001514538712509000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진도쌍정 공공주택(영구임대) 건설사업(공공실버주택)",
+   "blocks": [],
+   "name_line": 33,
+   "location": {
+    "before": null,
+    "after": "전라남도 진도군 진도읍 쌍정리 157",
+    "lines": [
+     41
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2472.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,472.20m2",
+    "note": null,
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2472.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,472.20m2",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5376.49,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,376.49m2",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45
+    ],
+    "note": null,
+    "after": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 100,
+       "unit": "세대",
+       "raw": "영구임대 100세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(영구임대 100세대, 9층) 및 공공실버복지관(977.71m2) 등"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  62
+ ],
+ "mode": "single"
+}

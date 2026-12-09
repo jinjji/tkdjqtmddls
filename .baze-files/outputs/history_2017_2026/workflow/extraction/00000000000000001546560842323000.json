@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001546560842323000",
+ "notice_no": "국토교통부고시 제2018-988호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-988호(공공주택건설 사업계획 승인〈양산사송 A-8BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546560842323000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양산사송 A-8BL 공공주택건설사업(국민임대‧영구임대‧행복주택)",
+   "blocks": [
+    "A-8"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "양산사송 공공주택지구 내 A-8BL",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 26666.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,666.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 26666.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,666.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 61546.47,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "61,546.47m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17,
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 808,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 403,
+       "unit": "세대",
+       "raw": "국민임대 403세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 255,
+       "unit": "세대",
+       "raw": "영구임대 255세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 150,
+       "unit": "세대",
+       "raw": "행복주택 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(국민임대 403세대, 영구임대 255세대, 행복주택 150세대, 10층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  25
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001773019359009000",
+ "notice_no": "국토교통부고시 제2026-122호",
+ "date": "2026-03-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-122호(공공주택건설 사업계획 변경(진주평거 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001773019359009000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진주평거 고령자복지주택 건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "경상남도 진주시 평거동 359번지",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 4692.0,
+    "after": 4665.0,
+    "after_kind": "value",
+    "before_raw": "4,692.00m2",
+    "after_raw": "4,665.00m2",
+    "note": "감 27.00m2",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 4692.0,
+    "after": 4665.0,
+    "after_kind": "value",
+    "before_raw": "4,692.00m2",
+    "after_raw": "4,665.00m2",
+    "note": "감 27.00m2",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 9138.08,
+    "after": 9138.08,
+    "after_kind": "same",
+    "before_raw": "9,138.08m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     34,
+     35,
+     36,
+     37
+    ],
+    "note": "증 0.17% 증 0.94%",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "28.94% 163.37% 좌 동"
+    },
+    "before": {
+     "units_total": 140,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "영구",
+       "count": 104,
+       "unit": "세대",
+       "raw": "영구 104세대"
+      },
+      {
+       "type": "국민",
+       "count": 36,
+       "unit": "세대",
+       "raw": "국민 36세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 140,
+       "unit": "세대",
+       "raw": "140세대"
+      }
+     ],
+     "housing_types": [
+      "영구",
+      "국민"
+     ],
+     "buildings": 2,
+     "raw": "28.77% 162.43% 아파트 2개동, 140세대 (영구 104세대, 국민 36세대)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  50
+ ],
+ "mode": "table"
+}

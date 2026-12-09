@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001677032621883000",
+ "notice_no": "국토교통부고시 제2023-107호",
+ "date": "2023-02-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-107호(공공주택(행복주택) 건설사업계획 변경승인(울산다운2 A-6BL))",
+ "text_source": "data/pdf_text/I0000000000000001677032621883000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2(A-6BL) 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-6"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "울산다운2 공공주택지구 내 A-6BL",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 23486.0,
+    "after": 23486.0,
+    "after_kind": "same",
+    "before_raw": "23,486.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 23486.0,
+    "after": 23486.0,
+    "after_kind": "same",
+    "before_raw": "23,486.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 48289.22,
+    "after": 48486.66,
+    "after_kind": "value",
+    "before_raw": "48,289.22",
+    "after_raw": "48,486.66",
+    "note": "증 197.44",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 800,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 800,
+       "unit": "세대",
+       "raw": "행복주택 800세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 800세대 9~22층) 및 부대 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  35
+ ],
+ "mode": "table"
+}

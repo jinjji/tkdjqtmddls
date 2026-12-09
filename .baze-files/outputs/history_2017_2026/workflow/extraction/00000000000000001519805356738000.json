@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001519805356738000",
+ "notice_no": "국토교통부고시 제2018-130호",
+ "date": "2018-03-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-130호(공공주택 건설사업계획 변경승인<완도군내지구>)",
+ "text_source": "data/pdf_text/00000000000000001519805356738000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "완도군내지구 공공주택건설사업",
+   "blocks": [],
+   "name_line": 42,
+   "location": {
+    "before": "전라남도 완도군 완도읍 군내리 437번지 일원",
+    "after": "좌 동",
+    "lines": [
+     52,
+     53,
+     54
+    ]
+   },
+   "project_area": {
+    "before": 20922.0,
+    "after": 20922.0,
+    "after_kind": "same",
+    "before_raw": "20,922.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     55
+    ]
+   },
+   "site_area": {
+    "before": 20498.0,
+    "after": 20498.0,
+    "after_kind": "same",
+    "before_raw": "20,498.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     56
+    ]
+   },
+   "floor_area": {
+    "before": 22178.84,
+    "after": 23324.86,
+    "after_kind": "value",
+    "before_raw": "22,178.84",
+    "after_raw": "23,324.86",
+    "note": "증) 1,146.02",
+    "lines": [
+     57
+    ]
+   },
+   "scale": {
+    "lines": [
+     58,
+     59,
+     60,
+     61
+    ],
+    "note": null,
+    "after": {
+     "units_total": 410,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대·국민임대",
+       "count": 410,
+       "unit": "세대",
+       "raw": "영구임대·국민임대 410세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대·국민임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (영구임대·국민임대 410세대, 10∼15층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 410,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대·국민임대",
+       "count": 410,
+       "unit": "세대",
+       "raw": "영구임대·국민임대 410세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대·국민임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (영구임대·국민임대 410세대, 8∼14층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  36,
+  191
+ ],
+ "mode": "table"
+}

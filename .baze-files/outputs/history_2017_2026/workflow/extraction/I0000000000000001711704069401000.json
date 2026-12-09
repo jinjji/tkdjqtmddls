@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001711704069401000",
+ "notice_no": "국토교통부고시 제2024-178호",
+ "date": "2024-04-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-178호(공공주택건설 사업계획 변경승인(인천계양 A2BL))",
+ "text_source": "data/pdf_text/I0000000000000001711704069401000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천계양 A2BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "인천계양 테크노밸리 공공주택지구 내 A2BL",
+    "after": "좌동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 37154.0,
+    "after": 37154.0,
+    "after_kind": "same",
+    "before_raw": "37,154.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 37154.0,
+    "after": 37154.0,
+    "after_kind": "same",
+    "before_raw": "37,154.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 105932.22,
+    "after": 106023.75,
+    "after_kind": "value",
+    "before_raw": "105,932.22",
+    "after_raw": "106,023.75",
+    "note": "증 91.53",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 747,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 747,
+       "unit": "세대",
+       "raw": "공공분양 747세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (공공분양 747세대, 지하2층, 지상12∼15층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  50
+ ],
+ "mode": "table"
+}

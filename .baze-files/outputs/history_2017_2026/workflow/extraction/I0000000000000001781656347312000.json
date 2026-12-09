@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001781656347312000",
+ "notice_no": "국토교통부고시 제2026-292호",
+ "date": "2026-06-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-292호(공공주택건설 사업계획 변경승인(남양주왕숙 A-17BL))",
+ "text_source": "data/pdf_text/I0000000000000001781656347312000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 A-17BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-17"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 남양주시 진건읍 진관리 일원 (남양주왕숙 공공주택지구 내 A-17BL)",
+    "after": "좌동",
+    "lines": [
+     31,
+     32,
+     33
+    ]
+   },
+   "project_area": {
+    "before": 17880.0,
+    "after": 17880.0,
+    "after_kind": "same",
+    "before_raw": "17,880.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     34
+    ]
+   },
+   "site_area": {
+    "before": 17880.0,
+    "after": 17880.0,
+    "after_kind": "same",
+    "before_raw": "17,880.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 50921.68,
+    "after": 51151.41,
+    "after_kind": "value",
+    "before_raw": "50,921.68",
+    "after_raw": "51,151.41",
+    "note": "증 229.73",
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 379,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 379,
+       "unit": "세대",
+       "raw": "공공분양 379세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (공공분양 379세대, 9~29층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 379,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 379,
+       "unit": "세대",
+       "raw": "공공분양 379세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(공공분양 379세대, 12~29층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  51
+ ],
+ "mode": "table"
+}

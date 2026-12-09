@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001609288020941000",
+ "notice_no": "국토교통부고시 제2020-1141호",
+ "date": "2020-12-31",
+ "type": "승인취소",
+ "title": "국토교통부고시제2020-1141호(공공주택건설 사업계획 승인 취소(대구도남 B-1BL)",
+ "text_source": "data/pdf_text/00000000000000001609288020941000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구도남(B-1BL) 공공주택(공공분양) 건설사업",
+   "blocks": [
+    "B-1"
+   ],
+   "name_line": 9,
+   "location": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  19
+ ]
+}

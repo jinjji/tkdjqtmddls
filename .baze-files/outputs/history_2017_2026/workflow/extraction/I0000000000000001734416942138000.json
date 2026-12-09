@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001734416942138000",
+ "notice_no": "국토교통부고시 제2024-806호",
+ "date": "2024-12-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-806호(공공주택건설 사업계획 변경 승인 (부산모라) )",
+ "text_source": "data/pdf_text/I0000000000000001734416942138000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산모라 복합개발사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "부산시 사상구 모라동 656-6번지 일원",
+    "after": "좌동",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": 4004.6,
+    "after": 3993.5,
+    "after_kind": "value",
+    "before_raw": "4,004.60",
+    "after_raw": "3,993.50",
+    "note": "감 11.10",
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": 4004.6,
+    "after": 3993.5,
+    "after_kind": "value",
+    "before_raw": "4,004.60",
+    "after_raw": "3,993.50",
+    "note": "감 11.10",
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": 10692.68,
+    "after": 10456.27,
+    "after_kind": "value",
+    "before_raw": "10,692.68",
+    "after_raw": "10,456.27",
+    "note": "감 236.41",
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 94,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 94,
+       "unit": "세대",
+       "raw": "94세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(94세대, (지하1층~지상15층) 및 업무· 부대시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

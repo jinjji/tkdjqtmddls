@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001700723142202000",
+ "notice_no": "국토교통부고시 제2023-686호",
+ "date": "2023-11-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-686호(공공주택 건설사업계획 변경승인(제주삼도이동 H-2))",
+ "text_source": "data/pdf_text/I0000000000000001700723142202000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주삼도이동 H-2 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "제주특별자치도 제주시 삼도2동 1179-4",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 844.0,
+    "after": 854.1,
+    "after_kind": "value",
+    "before_raw": "844.00",
+    "after_raw": "854.10",
+    "note": "증 10.10",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 844.0,
+    "after": 854.1,
+    "after_kind": "value",
+    "before_raw": "844.00",
+    "after_raw": "854.10",
+    "note": "증 10.10",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 1919.43,
+    "after": 1919.43,
+    "after_kind": "same",
+    "before_raw": "1,919.43",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 34,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 34,
+       "unit": "세대",
+       "raw": "행복주택 34세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 34세대, 지상8층)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  36
+ ],
+ "mode": "table"
+}

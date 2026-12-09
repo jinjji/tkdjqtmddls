@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001517798085754000",
+ "notice_no": "국토교통부고시 제2018-78호",
+ "date": "2018-02-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-78호(공공주택건설사업계획 변경 승인〈원주태장 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001517798085754000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "원주태장 국민임대주택단지 예정지구 내 A-1BL 공공주택건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 20,
+   "location": {
+    "before": "강원도 원주시 태장동 산 145-48번지 일원",
+    "after": "좌동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 15965.0,
+    "after": 16217.0,
+    "after_kind": "value",
+    "before_raw": "15,965.00",
+    "after_raw": "16,217.00",
+    "note": "증 252.00",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 15965.0,
+    "after": 16217.0,
+    "after_kind": "value",
+    "before_raw": "15,965.00",
+    "after_raw": "16,217.00",
+    "note": "증 252.00",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 28085.75,
+    "after": 28606.98,
+    "after_kind": "value",
+    "before_raw": "28,085.75",
+    "after_raw": "28,606.98",
+    "note": "증 521.23",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 464,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 464,
+       "unit": "세대",
+       "raw": "국민임대 464세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(국민임대 464세대, 13~15층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 464,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 464,
+       "unit": "세대",
+       "raw": "국민임대 464세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(국민임대 464세대, 10~15층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  14,
+  1581
+ ],
+ "mode": "table"
+}

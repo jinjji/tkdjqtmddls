@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001735035901985000",
+ "notice_no": "국토교통부고시 제2024-944호",
+ "date": "2024-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-944호(공공주택건설 사업계획 승인 (파주운정 A-40BL))",
+ "text_source": "data/pdf_text/I0000000000000001735035901985000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정1,2 A-40BL 공공주택 건설사업 (공공분양)",
+   "blocks": [
+    "A-40"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 파주시 목동동 696 (파주운정1,2 택지개발지구 내 A-40BL)",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 30695.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,695.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 30695.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,695.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 69987.65,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "69,987.65m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22
+    ],
+    "note": null,
+    "after": {
+     "units_total": 419,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 419,
+       "unit": "세대",
+       "raw": "419세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동(총 419세대, 지하3층 ~ 지상10층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  365
+ ],
+ "mode": "single"
+}

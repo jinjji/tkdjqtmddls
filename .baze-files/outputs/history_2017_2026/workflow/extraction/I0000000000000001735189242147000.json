@@ -1,0 +1,112 @@
+{
+ "content_id": "I0000000000000001735189242147000",
+ "notice_no": "국토교통부고시 제2024-1017호",
+ "date": "2024-12-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-1017호(공공주택건설 사업계획 변경승인 (시흥하중 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001735189242147000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥하중 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "경기도 시흥시 하중동 일원 (시흥하중 공공주택지구 내 A-1BL)",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 25221.0,
+    "after": 25221.0,
+    "after_kind": "same",
+    "before_raw": "25,221.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 25221.0,
+    "after": 25221.0,
+    "after_kind": "same",
+    "before_raw": "25,221.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 83727.61,
+    "after": 82872.78,
+    "after_kind": "value",
+    "before_raw": "83,727.61m2",
+    "after_raw": "82,872.78m2",
+    "note": "감 854.83m2",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "감 6호",
+    "after": {
+     "units_total": 600,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 600,
+       "unit": "호",
+       "raw": "600호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동(600호, 3∼25층) 및 부대·복리시설"
+    },
+    "before": {
+     "units_total": 606,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 606,
+       "unit": "호",
+       "raw": "606호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동(606호, 3∼25층) 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}

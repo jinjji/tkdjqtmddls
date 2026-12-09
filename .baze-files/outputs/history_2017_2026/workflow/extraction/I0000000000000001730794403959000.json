@@ -1,0 +1,113 @@
+{
+ "content_id": "I0000000000000001730794403959000",
+ "notice_no": "국토교통부고시 제2024-599호",
+ "date": "2024-11-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-599호(공공주택건설 사업계획 변경승인(과천지식정보타운 S12BL 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001730794403959000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "과천지식정보타운 S12BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "S12"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 과천시 갈현동 일원 (과천지식정보타운 S12BL)",
+    "after": "좌동",
+    "lines": [
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": 34705.0,
+    "after": 33010.0,
+    "after_kind": "value",
+    "before_raw": "34,705.00",
+    "after_raw": "33,010.00",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 34705.0,
+    "after": 33010.0,
+    "after_kind": "value",
+    "before_raw": "34,705.00",
+    "after_raw": "33,010.00",
+    "note": "감 1,695.00",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 82565.04,
+    "after": 88515.3,
+    "after_kind": "value",
+    "before_raw": "82,565.04",
+    "after_raw": "88,515.30",
+    "note": "증",
+    "lines": [
+     29,
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": "5,950.26 -",
+    "after": {
+     "units_total": 1424,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1424,
+       "unit": "세대",
+       "raw": "행복주택 1,424세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 1,424세대, 29층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "아파트 6개동 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

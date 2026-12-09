@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001652681256616000",
+ "notice_no": "국토교통부고시 제2022-264호",
+ "date": "2022-05-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-264호(공공주택건설 사업계획 변경승인(충남도청 RH11BL))",
+ "text_source": "data/pdf_text/I0000000000000001652681256616000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충남도청(내포)신도시 RH11BL 공공주택(영구, 국민) 건설사업 (변경없음)",
+   "blocks": [
+    "RH11"
+   ],
+   "name_line": 15,
+   "location": {
+    "before": null,
+    "after": "충청남도 홍성군 홍북면, 예산군 삽교읍 일원",
+    "lines": [
+     24
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 35787.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "35,787.00m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 35787.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "35,787.00m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 67414.53,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "67,414.53m2",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": 822,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 822,
+       "unit": "세대",
+       "raw": "822세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동(822세대, 17~23층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  35
+ ],
+ "mode": "single"
+}

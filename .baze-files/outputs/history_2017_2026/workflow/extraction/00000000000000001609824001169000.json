@@ -1,0 +1,120 @@
+{
+ "content_id": "00000000000000001609824001169000",
+ "notice_no": "국토교통부고시 제2020-1195호",
+ "date": "2021-01-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1195호(공공주택건설 사업계획 변경승인(파주운정3 A37BL)",
+ "text_source": "data/pdf_text/00000000000000001609824001169000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A37BL 공공주택건설사업(국민+영구임대)",
+   "blocks": [
+    "A37"
+   ],
+   "name_line": 46,
+   "location": {
+    "before": "파주운정3 택지개발지구 내 A37BL (파주시 다율동 일원)",
+    "after": "좌 동",
+    "lines": [
+     57,
+     58,
+     59
+    ]
+   },
+   "project_area": {
+    "before": 61162.0,
+    "after": 60683.2,
+    "after_kind": "value",
+    "before_raw": "61,162.00",
+    "after_raw": "60,683.20",
+    "note": "감 478.8",
+    "lines": [
+     60
+    ]
+   },
+   "site_area": {
+    "before": 61162.0,
+    "after": 60683.2,
+    "after_kind": "value",
+    "before_raw": "61,162.00",
+    "after_raw": "60,683.20",
+    "note": "감 478.8",
+    "lines": [
+     61
+    ]
+   },
+   "floor_area": {
+    "before": 128153.93,
+    "after": 128096.69,
+    "after_kind": "value",
+    "before_raw": "128,153.93",
+    "after_raw": "128,096.690",
+    "note": "감 57.24",
+    "lines": [
+     62
+    ]
+   },
+   "scale": {
+    "lines": [
+     63,
+     64,
+     65
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 1810,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "국민 1,358, 영구",
+       "count": 452,
+       "unit": "세대",
+       "raw": "국민 1,358, 영구 452세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1810,
+       "unit": "세대",
+       "raw": "1,810세대"
+      }
+     ],
+     "housing_types": [
+      "국민 1,358, 영구"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 1,810세대 (국민 1,358, 영구 452세대) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 1810,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1810,
+       "unit": "세대",
+       "raw": "1,810세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동 1,810세대 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  40,
+  75
+ ],
+ "mode": "table"
+}

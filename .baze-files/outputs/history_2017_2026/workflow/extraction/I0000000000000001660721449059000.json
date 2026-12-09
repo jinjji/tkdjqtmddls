@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001660721449059000",
+ "notice_no": "국토교통부고시 제2022-480호",
+ "date": "2022-08-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-480호(공공주택건설 사업계획 (2차)변경승인 (파주운정3 A34BL))",
+ "text_source": "data/pdf_text/I0000000000000001660721449059000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정(3) A34BL 공공주택건설사업(행복주택 1,207호, 영구임대 241호)(변경없음)",
+   "blocks": [
+    "A34"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "경기도 파주시 다율동 일원 (파주운정3 택지개발지구 A34BL)",
+    "after": "좌 동",
+    "lines": [
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": 57055.0,
+    "after": 57055.0,
+    "after_kind": "same",
+    "before_raw": "57,055.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 57055.0,
+    "after": 57055.0,
+    "after_kind": "same",
+    "before_raw": "57,055.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 89500.66,
+    "after": 90069.37,
+    "after_kind": "value",
+    "before_raw": "89,500.66m2",
+    "after_raw": "90,069.37m2",
+    "note": "증568.71m2",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1448,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1448,
+       "unit": "세대",
+       "raw": "1,448세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 12,
+     "raw": "아파트 12개동 (1,448세대, 지하2층~지상15층)"
+    },
+    "before": {
+     "units_total": 1448,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1448,
+       "unit": "세대",
+       "raw": "1,448세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 12,
+     "raw": "아파트 12개동 (1,448세대, 지하1층~지상15층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

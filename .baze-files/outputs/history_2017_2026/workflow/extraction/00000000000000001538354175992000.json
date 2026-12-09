@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001538354175992000",
+ "notice_no": "국토교통부고시 제2018-572호",
+ "date": "2018-10-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-572호(공공주택건설 사업계획 승인〈시흥장현 A-6BL〉)",
+ "text_source": "data/pdf_text/00000000000000001538354175992000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥장현 A-6BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A-6"
+   ],
+   "name_line": 14,
+   "location": {
+    "before": null,
+    "after": "시흥장현 공공주택지구 내 A-6BL",
+    "lines": [
+     19
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 38838.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,838.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 38838.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,838.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 75534.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "75,534.60m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1058,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 708,
+       "unit": "세대",
+       "raw": "국민임대 708세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 350,
+       "unit": "세대",
+       "raw": "영구임대 350세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(국민임대 708세대, 영구임대 350세대, 25층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  8,
+  30
+ ],
+ "mode": "single"
+}

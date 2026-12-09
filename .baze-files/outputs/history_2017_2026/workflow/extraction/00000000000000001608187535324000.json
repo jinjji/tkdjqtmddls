@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001608187535324000",
+ "notice_no": "국토교통부고시 제2020-983호",
+ "date": "2020-12-21",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-983호(공공주택건설 사업계획 변경승인(평택고덕 A-2BL)",
+ "text_source": "data/pdf_text/00000000000000001608187535324000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-2BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 26,
+   "location": {
+    "before": "평택고덕 국제화계획지구 및 택지개발지구 내 A-2BL",
+    "after": "좌동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 20481.0,
+    "after": 20600.0,
+    "after_kind": "value",
+    "before_raw": "20,481.00",
+    "after_raw": "20,600.00",
+    "note": "증 119",
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 20481.0,
+    "after": 20600.0,
+    "after_kind": "value",
+    "before_raw": "20,481.00",
+    "after_raw": "20,600.00",
+    "note": "증 119",
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 37811.16,
+    "after": 37811.16,
+    "after_kind": "same",
+    "before_raw": "37,811.16",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 549,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 389,
+       "unit": "세대",
+       "raw": "국민임대 389세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 160,
+       "unit": "세대",
+       "raw": "영구임대 160세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(국민임대 389세대, 영구임대 160세대, 15∼22층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  20,
+  53
+ ],
+ "mode": "table"
+}

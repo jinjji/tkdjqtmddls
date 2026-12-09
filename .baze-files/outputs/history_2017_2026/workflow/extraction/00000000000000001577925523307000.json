@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001577925523307000",
+ "notice_no": "국토교통부고시 제2019-978호",
+ "date": "2020-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-978호(공공주택(국민·영구임대)건설 사업계획 변경승인<석문국가산단 A-4BL>)",
+ "text_source": "data/pdf_text/00000000000000001577925523307000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "석문국가산업단지 A-4BL 공공주택건설사업(국민.영구임대)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "충청남도 당진시 석문면 삼봉리, 고대면 성산리 일원",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 53696.8,
+    "after": 53696.8,
+    "after_kind": "same",
+    "before_raw": "53,696.80",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 53696.8,
+    "after": 53696.8,
+    "after_kind": "same",
+    "before_raw": "53,696.80",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 109345.16,
+    "after": 108043.68,
+    "after_kind": "value",
+    "before_raw": "109,345.16",
+    "after_raw": "108,043.68",
+    "note": "감 1,301.48",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  32
+ ],
+ "mode": "table"
+}

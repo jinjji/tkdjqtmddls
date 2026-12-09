@@ -1,0 +1,113 @@
+{
+ "content_id": "00000000000000001603869373335000",
+ "notice_no": "국토교통부고시 제2020-761호",
+ "date": "2020-10-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-761호(공공주택건설 사업계획 변경승인(산청옥산지구 마을정비형)",
+ "text_source": "data/pdf_text/00000000000000001603869373335000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "산청옥산지구 마을정비형 공공주택 건설사업(국민+행복+영구임대)",
+   "blocks": [],
+   "name_line": 28,
+   "location": {
+    "before": "경상남도 산청군 산청읍 옥산리 525번지 일원",
+    "after": "좌 동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 10228.8,
+    "after": 10228.8,
+    "after_kind": "same",
+    "before_raw": "10,228.800",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 10228.8,
+    "after": 10228.8,
+    "after_kind": "same",
+    "before_raw": "10,228.800",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 8055.32,
+    "after": 8246.69,
+    "after_kind": "value",
+    "before_raw": "8,055.320",
+    "after_raw": "8,246.690",
+    "note": "증 191.370",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "행복 30, 영구",
+       "count": 20,
+       "unit": "세대",
+       "raw": "행복 30, 영구 20세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 150,
+       "unit": "호",
+       "raw": "150호"
+      }
+     ],
+     "housing_types": [
+      "행복 30, 영구"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 150호(국민 100, 행복 30, 영구 20세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  56
+ ],
+ "mode": "table"
+}

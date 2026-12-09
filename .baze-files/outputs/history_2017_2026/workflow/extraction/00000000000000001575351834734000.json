@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001575351834734000",
+ "notice_no": "국토교통부고시 제2019-692호",
+ "date": "2019-12-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-692호(공공주택건설 사업계획 승인<광명너부대>)",
+ "text_source": "data/pdf_text/00000000000000001575351834734000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광명너부대 공공임대주택 건설사업",
+   "blocks": [],
+   "name_line": 58,
+   "location": {
+    "before": null,
+    "after": "경기도 광명시 광명도 776-16번지 일원",
+    "lines": [
+     67
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5828.43,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,828.43m2",
+    "note": null,
+    "lines": [
+     68
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 5828.43,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,828.43m2",
+    "note": null,
+    "lines": [
+     69
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 23882.35,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,882.35m2",
+    "note": null,
+    "lines": [
+     70
+    ]
+   },
+   "scale": {
+    "lines": [
+     71
+    ],
+    "note": null,
+    "after": {
+     "units_total": 240,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 240,
+       "unit": "세대",
+       "raw": "240세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(240세대, 지하2층∼지상20층) 및 부대.복리시설.공공시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  52,
+  77
+ ],
+ "mode": "single"
+}

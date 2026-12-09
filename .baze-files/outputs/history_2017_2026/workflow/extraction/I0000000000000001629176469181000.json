@@ -1,0 +1,103 @@
+{
+ "content_id": "I0000000000000001629176469181000",
+ "notice_no": "국토교통부고시 제2021-1028호",
+ "date": "2021-08-20",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2021-1028호(공공주택건설 사업계획 경미한 변경 신고 고시(오산세교2 A-15BL))",
+ "text_source": "data/pdf_text/I0000000000000001629176469181000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "오산세교2 A-15BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-15"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "오산세교2 택지개발지구 내 A-15BL",
+    "after": "좌동",
+    "lines": [
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 20149.0,
+    "after": 20149.0,
+    "after_kind": "same",
+    "before_raw": "20,149.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 20149.0,
+    "after": 20149.0,
+    "after_kind": "same",
+    "before_raw": "20,149.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 50721.23,
+    "after": 50755.39,
+    "after_kind": "value",
+    "before_raw": "50,721.23",
+    "after_raw": "50,755.39",
+    "note": "(증)34.16",
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 694세 대) 및 부대ᆞ복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  33
+ ],
+ "mode": "table"
+}

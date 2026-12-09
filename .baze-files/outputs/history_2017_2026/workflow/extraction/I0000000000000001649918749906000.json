@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001649918749906000",
+ "notice_no": "국토교통부고시 제2022-201호",
+ "date": "2022-04-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-201호(공공주택건설 사업계획 변경승인 (여주역세권 A-3BL, 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001649918749906000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "여주역세권 A-3BL 공공주택건설(행복주택)사업",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "여주시 교동 184-2 일원",
+    "after": "좌 동",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": 24699.0,
+    "after": 24699.0,
+    "after_kind": "same",
+    "before_raw": "24,699.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 24699.0,
+    "after": 24699.0,
+    "after_kind": "same",
+    "before_raw": "24,699.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 60472.42,
+    "after": 60439.43,
+    "after_kind": "value",
+    "before_raw": "60,472.42m2",
+    "after_raw": "60,439.43m2",
+    "note": "감 32.99m2",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "14~18층) 및 좌 동"
+    },
+    "before": {
+     "units_total": 705,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택, 근로자전용주택",
+       "count": 705,
+       "unit": "세대",
+       "raw": "행복주택, 근로자전용주택 705세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택, 근로자전용주택"
+     ],
+     "buildings": 7,
+     "raw": "7개동 (행복주택, 근로자전용주택 705세대, 지하1층,"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}

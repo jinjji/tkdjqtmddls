@@ -1,0 +1,112 @@
+{
+ "content_id": "00000000000000001509512110053000",
+ "notice_no": "국토교통부고시 제2017-718호",
+ "date": "2017-11-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-718호(아산탕정 1-A2블럭 공공주택건설<공공분양> 사업계획 변경승인)",
+ "text_source": "data/pdf_text/00000000000000001509512110053000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "아산탕정지구 1-A2블록 공공주택건설사업 32",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 89,
+   "location": {
+    "before": "충청남도 천안시 불당동, 신방동 및 아산시 배방면, 탕정면 일원 아산탕정 택지개발사업지구 내 1-A2블록",
+    "after": "좌 동",
+    "lines": [
+     102,
+     103,
+     104,
+     105
+    ]
+   },
+   "project_area": {
+    "before": 13703.0,
+    "after": 13703.0,
+    "after_kind": "same",
+    "before_raw": "13,703.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     106
+    ]
+   },
+   "site_area": {
+    "before": 13703.0,
+    "after": 13703.0,
+    "after_kind": "same",
+    "before_raw": "13,703.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     107
+    ]
+   },
+   "floor_area": {
+    "before": 35617.19,
+    "after": 34815.99,
+    "after_kind": "value",
+    "before_raw": "35,617.19",
+    "after_raw": "34,815.99",
+    "note": "감 801.20",
+    "lines": [
+     108
+    ]
+   },
+   "scale": {
+    "lines": [
+     109,
+     110,
+     111
+    ],
+    "note": "27~29층) -",
+    "after": {
+     "units_total": 227,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 227,
+       "unit": "세대",
+       "raw": "227세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(227세대, 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 223,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 223,
+       "unit": "세대",
+       "raw": "223세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "및2개동(223세대,부대.복리시설 23~29층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  83,
+  116
+ ],
+ "mode": "table"
+}

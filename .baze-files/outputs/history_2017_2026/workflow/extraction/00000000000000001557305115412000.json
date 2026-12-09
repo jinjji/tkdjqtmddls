@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001557305115412000",
+ "notice_no": "국토교통부고시 제2019-216호",
+ "date": "2019-05-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-216호(공공주택건설사업계획 변경 승인〈행정중심복합도시 2-1생활권 M5BL〉)",
+ "text_source": "data/pdf_text/00000000000000001557305115412000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 2-1생활권 M5BL 공공주택건설사업",
+   "blocks": [
+    "M5"
+   ],
+   "name_line": 30,
+   "location": {
+    "before": "세종특별자치시 한솔동 일원 행정중심복합도시 2-1생활권 내 M5BL",
+    "after": "좌 동",
+    "lines": [
+     41,
+     42,
+     43
+    ]
+   },
+   "project_area": {
+    "before": 73557.0,
+    "after": 73557.0,
+    "after_kind": "same",
+    "before_raw": "73,557.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     44
+    ]
+   },
+   "site_area": {
+    "before": 72616.43,
+    "after": 72616.43,
+    "after_kind": "same",
+    "before_raw": "72,616.43(기부체납 940.57)",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     45
+    ]
+   },
+   "floor_area": {
+    "before": 186441.58,
+    "after": 186493.97,
+    "after_kind": "value",
+    "before_raw": "186,441.58",
+    "after_raw": "186,493.97",
+    "note": "증 52.39",
+    "lines": [
+     46
+    ]
+   },
+   "scale": {
+    "lines": [
+     47,
+     48,
+     49
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1258,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1258,
+       "unit": "세대",
+       "raw": "1,258세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 15,
+     "raw": "아파트 15개동 (1,258세대, 13~29층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  24,
+  61
+ ],
+ "mode": "table"
+}

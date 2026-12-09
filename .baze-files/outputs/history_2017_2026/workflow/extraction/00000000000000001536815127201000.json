@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001536815127201000",
+ "notice_no": "국토교통부고시 제2018-555호",
+ "date": "2018-09-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-555호(공공주택건설 사업계획 변경승인〈천안부성 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001536815127201000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안부성 A-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "천안시 서북구 부대동 240-4번지 일원 도시개발사업지 내 A-1BL",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 16500.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "16,500.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 16500.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "16,500.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 40998.79,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "40,998.79m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19,
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 650,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 650,
+       "unit": "호",
+       "raw": "행복주택 650호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 650호, 지하1 ~ 지상20층) 및 부대.복리시설 / 19개동(지하 1 ~ 지상 2층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  27
+ ],
+ "mode": "single"
+}

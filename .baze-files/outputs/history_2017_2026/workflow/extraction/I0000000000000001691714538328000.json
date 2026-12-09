@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001691714538328000",
+ "notice_no": "국토교통부고시 제2023-472호",
+ "date": "2023-08-17",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-472호(공공주택건설사업계획 경미한 변경 및 지형도면 고시 (진주옥봉 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001691714538328000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진주옥봉 A-1BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "옥봉동 700-1외 22",
+    "after": "좌 동",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": 15099.3,
+    "after": 15105.1,
+    "after_kind": "value",
+    "before_raw": "15,099.30",
+    "after_raw": "15,105.1",
+    "note": "증 5.8",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 12666.1,
+    "after": 12671.0,
+    "after_kind": "value",
+    "before_raw": "12,666.10",
+    "after_raw": "12,671.0",
+    "note": "증 4.9",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 32355.89,
+    "after": 32355.89,
+    "after_kind": "same",
+    "before_raw": "32,355.89",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "(행복주택 500세대, 7~15층 ) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  300
+ ],
+ "mode": "table"
+}

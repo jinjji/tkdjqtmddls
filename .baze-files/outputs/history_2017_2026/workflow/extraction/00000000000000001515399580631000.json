@@ -1,0 +1,122 @@
+{
+ "content_id": "00000000000000001515399580631000",
+ "notice_no": "국토교통부고시 제2017-1018호",
+ "date": "2018-01-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-1018호(공공주택<행복주택> 건설사업계획 변경승인〈하남감일지구 A-6BL〉)",
+ "text_source": "data/pdf_text/00000000000000001515399580631000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경기도 하남시 하남감일 공공주택지구 내 A-6 블록 아파트 건설사업(행복주택)",
+   "blocks": [
+    "A-6"
+   ],
+   "name_line": 33,
+   "location": {
+    "before": "경기도 하남시 하남감일 공공주택지구 내 A-6BL",
+    "after": "좌 동",
+    "lines": [
+     44,
+     45,
+     46
+    ]
+   },
+   "project_area": {
+    "before": 22937.0,
+    "after": 22937.0,
+    "after_kind": "same",
+    "before_raw": "22,937.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": 22937.0,
+    "after": 22937.0,
+    "after_kind": "same",
+    "before_raw": "22,937.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": 36020.65,
+    "after": 41108.22,
+    "after_kind": "value",
+    "before_raw": "36,020.65",
+    "after_raw": "41,108.22",
+    "note": "증 5,087.57",
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57
+    ],
+    "note": "10~18 -",
+    "after": {
+     "units_total": 672,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 672,
+       "unit": "세대",
+       "raw": "행복주택 672세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 672세대, 층) 및 부대.복리시설 1. 4.(목요일)"
+    },
+    "before": {
+     "units_total": 672,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 672,
+       "unit": "세대",
+       "raw": "행복주택 672세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(행복주택 672세대, 12~21 층) 및 부대.복리시설 120 관 보 2018."
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  61
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001576481870267000",
+ "notice_no": "국토교통부고시 제2019-756호",
+ "date": "2019-12-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-756호공공주택건설 사업계획 변경승인<경산하양 A-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001576481870267000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경산하양 A-3BL 공공주택건설사업 (행복주택)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 24,
+   "location": {
+    "before": "경상북도 경산시 하양읍 경산하양 택지개발사업지구 내 A-3BL",
+    "after": "좌 동",
+    "lines": [
+     31,
+     32,
+     33
+    ]
+   },
+   "project_area": {
+    "before": 17932.0,
+    "after": 17135.73,
+    "after_kind": "value",
+    "before_raw": "17,932.00",
+    "after_raw": "17,135.73",
+    "note": "감 796.27",
+    "lines": [
+     34
+    ]
+   },
+   "site_area": {
+    "before": 17932.0,
+    "after": 17135.73,
+    "after_kind": "value",
+    "before_raw": "17,932.00",
+    "after_raw": "17,135.73",
+    "note": "감 796.27",
+    "lines": [
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 42612.99,
+    "after": 46378.86,
+    "after_kind": "value",
+    "before_raw": "42,612.99",
+    "after_raw": "46,378.86",
+    "note": "감 3,765.87",
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "note": "감 아파트1개동 감 54세대",
+    "after": {
+     "units_total": 765,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 765,
+       "unit": "세대",
+       "raw": "행복주택 765세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "4개동 (행복주택 765세대, 13~24층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 797,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 797,
+       "unit": "세대",
+       "raw": "행복주택 797세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (행복주택 797세대, 아파트 9~24층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  18,
+  47
+ ],
+ "mode": "table"
+}

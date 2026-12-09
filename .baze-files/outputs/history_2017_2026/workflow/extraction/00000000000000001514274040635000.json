@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001514274040635000",
+ "notice_no": "국토교통부고시 제2017-900호",
+ "date": "2017-12-28",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-900호(공공주택사업 승인 및 지형도면등 고시<광주농성>)",
+ "text_source": "data/pdf_text/00000000000000001514274040635000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주농성 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "광주광역시 서구 농성1동 336번지 일원",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5382.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,382.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 5382.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,382.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 3067.65,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,067.65m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 60,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 60,
+       "unit": "세대",
+       "raw": "60세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(60세대, 4~6층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  169
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,158 @@
+{
+ "content_id": "I0000000000000001730355060143000",
+ "notice_no": "국토교통부고시 제2024-582호",
+ "date": "2024-11-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-582호(공공주택건설 사업계획 변경승인(천안쌍용 고령자복지))",
+ "text_source": "data/pdf_text/I0000000000000001730355060143000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안쌍용 고령자복지주택 (행복주택, 영구)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "충청남도 천안시 서북구 쌍용동 1178",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 2971.1,
+    "after": 2971.1,
+    "after_kind": "same",
+    "before_raw": "2,971.10m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 2971.1,
+    "after": 2971.1,
+    "after_kind": "same",
+    "before_raw": "2,971.10m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 14068.49,
+    "after": 13902.97,
+    "after_kind": "value",
+    "before_raw": "14,068.49m2",
+    "after_raw": "13,902.97m2",
+    "note": "감 165.52m2",
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "영구임대(청년 30세대, 고령자 20세대→고령자 50세대)",
+    "after": {
+     "units_total": 100,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 50,
+       "unit": "세대",
+       "raw": "50세대"
+      },
+      {
+       "count": 30,
+       "unit": "세대",
+       "raw": "30세대"
+      },
+      {
+       "count": 20,
+       "unit": "세대",
+       "raw": "20세대"
+      },
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 ((영구임대-고령자(50세대), 행복주택-청년(30세대), 신혼부부(20세대)), 총 100세대 , 지하3층 ~지상13층) 사회복지시설, 행정복지센터"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 30,
+       "unit": "세대",
+       "raw": "30세대"
+      },
+      {
+       "count": 20,
+       "unit": "세대",
+       "raw": "20세대"
+      },
+      {
+       "count": 30,
+       "unit": "세대",
+       "raw": "30세대"
+      },
+      {
+       "count": 20,
+       "unit": "세대",
+       "raw": "20세대"
+      },
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 ((영구임대-청년(30세대), 고령자(20세대), 행복주택-청년(30세대), 신혼부부(20세대)), 총 100세대 , 13층 이하) 및 사회복지시설, 행정복지센터 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,27 @@
+{
+ "content_id": "I0000000000000001647247928764000",
+ "notice_no": "국토교통부고시 제2022-137호",
+ "date": "2022-03-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-137호(공공주택건설 사업계획 변경승인(청주동남 A-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001647247928764000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "청주동남지구 택지개발사업 내 A-3BL 공공주택건설사업",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 10
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  31
+ ],
+ "mode": null
+}

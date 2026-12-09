@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001626841422386000",
+ "notice_no": "국토교통부고시 제2021-977호",
+ "date": "2021-07-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-977호(공공주택건설 사업계획 변경승인(시흥장현 A-5BL))",
+ "text_source": "data/pdf_text/I0000000000000001626841422386000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥장현 A-5BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "경기도 시흥시 장현동 일원 시 흥장현 공공주택지구 내 A-5BL",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 22044.0,
+    "after": 21995.0,
+    "after_kind": "value",
+    "before_raw": "22,044.00",
+    "after_raw": "21,995.00",
+    "note": "감 49",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 22044.0,
+    "after": 21995.0,
+    "after_kind": "value",
+    "before_raw": "22,044.00",
+    "after_raw": "21,995.00",
+    "note": "감 49",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 43514.0,
+    "after": 43535.42,
+    "after_kind": "value",
+    "before_raw": "43,514.00",
+    "after_raw": "43,535.42",
+    "note": "증 21.42",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  32
+ ],
+ "mode": "table"
+}

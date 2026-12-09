@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001732260598294000",
+ "notice_no": "국토교통부고시 제2024-662호",
+ "date": "2024-11-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-662호(공공주택건설 사업계획 변경 승인(충남도청(내포) 신도시 RH12BL))",
+ "text_source": "data/pdf_text/I0000000000000001732260598294000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충남도청(내포) 신도시 RH12BL 공공주택 건설사업",
+   "blocks": [
+    "RH12"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "충청남도 홍성군 홍북읍 일원",
+    "after": "좌동",
+    "lines": [
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 93472.0,
+    "after": 93472.0,
+    "after_kind": "same",
+    "before_raw": "93,472.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 93472.0,
+    "after": 93472.0,
+    "after_kind": "same",
+    "before_raw": "93,472.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 288789.84,
+    "after": 290119.17,
+    "after_kind": "value",
+    "before_raw": "288,789.84m2",
+    "after_raw": "290,119.17m2",
+    "note": "증 1,329.33m2",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1706,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공임대",
+       "count": 1706,
+       "unit": "세대",
+       "raw": "공공임대 1,706세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대"
+     ],
+     "buildings": 19,
+     "raw": "아파트 19개동 (공공임대 1,706세대, 15∼26층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001627361060683000",
+ "notice_no": "국토교통부고시 제2021-988호",
+ "date": "2021-07-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-988호(공공주택건설사업계획 변경승인(보령웅천지구  마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001627361060683000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "보령웅천지구 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "충청남도 보령시 웅천읍 대창리 724-6번지 일원",
+    "after": "충청남도 보령시 웅천읍 대창리 975번지 일원",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 4767.0,
+    "after": 4739.4,
+    "after_kind": "value",
+    "before_raw": "4,767.00",
+    "after_raw": "4,739.40",
+    "note": "감 27.6",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 4589.0,
+    "after": 4739.4,
+    "after_kind": "value",
+    "before_raw": "4,589.00",
+    "after_raw": "4,739.40",
+    "note": "증 150.40",
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 4755.62,
+    "after": 4717.82,
+    "after_kind": "value",
+    "before_raw": "4,755.62",
+    "after_raw": "4,717.82",
+    "note": "감 37.8",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 20,
+       "unit": "세대",
+       "raw": "국민임대 20세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 80세대, 국민임대 20세대, 8층) 및 부대‧ 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,125 @@
+{
+ "content_id": "I0000000000000001733397792011000",
+ "notice_no": "국토교통부고시 제2024-755호",
+ "date": "2024-12-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-755호(공공주택건설 사업계획 변경승인 (원주무실 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001733397792011000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "원주무실 A-2BL 공동주택 건설사업 (공공분양‧분양전환 공공임대)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "강원특별자치도 원주시 무실동, 판부면, 흥업면 일원 (원주무실지구 내 A-2BL)",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 28115.0,
+    "after": 28115.0,
+    "after_kind": "same",
+    "before_raw": "28,115.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 28115.0,
+    "after": 28115.0,
+    "after_kind": "same",
+    "before_raw": "28,115.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 87800.1,
+    "after": 87713.11,
+    "after_kind": "value",
+    "before_raw": "87,800.10",
+    "after_raw": "87,713.11",
+    "note": "감 86.99",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 560,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 295,
+       "unit": "세대",
+       "raw": "공공분양 295세대"
+      },
+      {
+       "type": "분양전환 공공임대",
+       "count": 265,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 265세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 560,
+       "unit": "세대",
+       "raw": "560세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "분양전환 공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (공공분양 295세대, 분양전환 공공임대 265세대, 총 560세대 15~25층) 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

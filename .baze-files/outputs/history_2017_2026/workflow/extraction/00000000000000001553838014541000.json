@@ -1,0 +1,27 @@
+{
+ "content_id": "00000000000000001553838014541000",
+ "notice_no": "국토교통부고시 제2019-148호",
+ "date": "2019-04-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-148호(공공주택〈행복주택〉건설사업계획 변경승인〈인천검단 AA-9BL〉)",
+ "text_source": "data/pdf_text_supplement/00000000000000001553838014541000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "인천검단 택지개발사업지구 내 AA-9BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "AA-9"
+   ],
+   "name_line": 11
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  33
+ ],
+ "mode": null
+}

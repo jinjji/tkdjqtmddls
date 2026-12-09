@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001534817552246000",
+ "notice_no": "국토교통부고시 제2018-514호",
+ "date": "2018-08-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-514호(공공주택건설 사업계획 변경승인〈제천청전 공공실버주택〉)",
+ "text_source": "data/pdf_text/00000000000000001534817552246000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제천청전 공공주택(영구임대) 건설사업(공공실버주택)",
+   "blocks": [],
+   "name_line": 60,
+   "location": {
+    "before": "충청북도 제천시 청전동 21-4번지 일원",
+    "after": "좌동",
+    "lines": [
+     67,
+     68,
+     69
+    ]
+   },
+   "project_area": {
+    "before": 2686.0,
+    "after": 2686.0,
+    "after_kind": "same",
+    "before_raw": "2,686.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     70
+    ]
+   },
+   "site_area": {
+    "before": 2686.0,
+    "after": 2686.0,
+    "after_kind": "same",
+    "before_raw": "2,686.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     71
+    ]
+   },
+   "floor_area": {
+    "before": 5549.08,
+    "after": 5713.68,
+    "after_kind": "value",
+    "before_raw": "5,549.08",
+    "after_raw": "5,713.68",
+    "note": "증 164.60",
+    "lines": [
+     72
+    ]
+   },
+   "scale": {
+    "lines": [
+     73,
+     74,
+     75
+    ],
+    "note": null,
+    "after": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 90,
+       "unit": "세대",
+       "raw": "영구임대 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "1개동 (영구임대 90세대, 10층) 및 실버복지관(1,047.40m2) 등"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 90,
+       "unit": "세대",
+       "raw": "영구임대 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (영구임대 90세대, 아파트 10층) 및 실버복지관(1,022.56m2) 등"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  50,
+  151
+ ],
+ "mode": "table"
+}

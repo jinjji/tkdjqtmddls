@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001577925523513000",
+ "notice_no": "국토교통부고시 제2019-989호",
+ "date": "2020-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-989호(공공주택건설 사업계획 변경승인<인천영종 A67BL>)",
+ "text_source": "data/pdf_text/00000000000000001577925523513000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천영종 A67BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A67"
+   ],
+   "name_line": 22,
+   "location": {
+    "before": "인천광역시 중구 운서동, 운남동, 운복동, 중산동 일원 영종하늘도시 개발사업지구 내 A67BL",
+    "after": "좌 동",
+    "lines": [
+     29,
+     30,
+     31,
+     32,
+     33
+    ]
+   },
+   "project_area": {
+    "before": 22888.0,
+    "after": 22888.0,
+    "after_kind": "same",
+    "before_raw": "22,888.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "site_area": {
+    "before": 22888.0,
+    "after": 22888.0,
+    "after_kind": "same",
+    "before_raw": "22,888.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 33181.16,
+    "after": 34119.24,
+    "after_kind": "value",
+    "before_raw": "33,181.16",
+    "after_raw": "34,119.24",
+    "note": "증 938.08",
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "note": null,
+    "after": {
+     "units_total": 457,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민",
+       "count": 457,
+       "unit": "세대",
+       "raw": "국민 457세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민"
+     ],
+     "buildings": null,
+     "raw": "(국민 457세대, 17~20층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 457,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민",
+       "count": 457,
+       "unit": "세대",
+       "raw": "국민 457세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (국민 457세대, 아파트 3개동 6~23층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  16,
+  49
+ ],
+ "mode": "table"
+}

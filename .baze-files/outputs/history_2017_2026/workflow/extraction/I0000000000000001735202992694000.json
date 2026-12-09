@@ -1,0 +1,115 @@
+{
+ "content_id": "I0000000000000001735202992694000",
+ "notice_no": "국토교통부고시 제2024-1038호",
+ "date": "2024-12-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-1038호(공공주택건설 사업계획 변경승인(담양담양))",
+ "text_source": "data/pdf_text/I0000000000000001735202992694000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "담양담양 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "전라남도 담양군 담양읍 지침리 149-4일원",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 1794.0,
+    "after": 1515.0,
+    "after_kind": "value",
+    "before_raw": "1,794.00",
+    "after_raw": "1,515.00",
+    "note": "감 279.00",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 1794.0,
+    "after": 1515.0,
+    "after_kind": "value",
+    "before_raw": "1,794.00",
+    "after_raw": "1,515.00",
+    "note": "감 279.00",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 2740.01,
+    "after": 2370.9,
+    "after_kind": "value",
+    "before_raw": "2,740.01",
+    "after_raw": "2,370.90",
+    "note": "감 369.11",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "note": "감 1층 주민이용시설 삭제",
+    "after": {
+     "units_total": 40,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대주택",
+       "count": 40,
+       "unit": "세대",
+       "raw": "통합공공임대주택 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(통합공공임대주택 40세대, 7층) 및 부대복리시설"
+    },
+    "before": {
+     "units_total": 40,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대주택",
+       "count": 40,
+       "unit": "세대",
+       "raw": "통합공공임대주택 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(통합공공임대주택 40세대, 8층) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  67
+ ],
+ "mode": "table"
+}

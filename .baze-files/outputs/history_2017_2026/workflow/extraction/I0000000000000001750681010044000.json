@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001750681010044000",
+ "notice_no": "국토교통부고시 제2025-285호",
+ "date": "2025-06-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-285호(공공주택건설 사업계획 변경승인(화성동탄2 C-14BL))",
+ "text_source": "data/pdf_text/I0000000000000001750681010044000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성동탄2 C-14BL 민간참여 공공주택건설사업 (분양전환형 공공임대)",
+   "blocks": [
+    "C-14"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "화성시 오산동 967-1365 택지개발지구 내 C-14BL)",
+    "after": "좌 동",
+    "lines": [
+     31,
+     32,
+     33
+    ]
+   },
+   "project_area": {
+    "before": 19548.4,
+    "after": 19548.4,
+    "after_kind": "same",
+    "before_raw": "19,548.40",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     34
+    ]
+   },
+   "site_area": {
+    "before": 19548.4,
+    "after": 19548.4,
+    "after_kind": "same",
+    "before_raw": "19,548.40",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 117914.67,
+    "after": 117942.25,
+    "after_kind": "value",
+    "before_raw": "117,914.67",
+    "after_raw": "117,942.25",
+    "note": "증 27.58",
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 610,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 610,
+       "unit": "세대",
+       "raw": "610세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(총 610세대, 지상37~46층) 및 부대·복리시설/ 오피스텔 1개동(총 240실, 지상 26층) 및 부대·복리시설, 판매시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  52
+ ],
+ "mode": "table"
+}

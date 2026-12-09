@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001606365739835000",
+ "notice_no": "국토교통부고시 제2020-802호",
+ "date": "2020-11-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-802호(공공주택<행복주택>건설 사업계획 변경승인<천안부성 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001606365739835000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안부성 A-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "천안시 서북구 부대동 246번지 일원 도시개발사업 A-1 BL",
+    "after": "좌 동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 16500.0,
+    "after": 16500.0,
+    "after_kind": "value",
+    "before_raw": "16,500.00",
+    "after_raw": "16,500.00",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 16500.0,
+    "after": 16500.0,
+    "after_kind": "value",
+    "before_raw": "16,500.00",
+    "after_raw": "16,500.00",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 40998.79,
+    "after": 48528.63,
+    "after_kind": "value",
+    "before_raw": "40,998.79",
+    "after_raw": "48,528.63",
+    "note": "증 7,529.84m2",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "note": null,
+    "after": {
+     "units_total": 730,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 730,
+       "unit": "호",
+       "raw": "730호"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 14,
+     "raw": "아파트 4개(행복주택730호, 지하1층~지상20층) 및 부대복리시설14개동 (지하1층~지상2층)"
+    },
+    "before": {
+     "units_total": 650,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 650,
+       "unit": "호",
+       "raw": "650호"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 19,
+     "raw": "아파트 4개(행복주택650호, 지하1층~지상20층) 및 부대복리시설19개동 (지하1층~지상2층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  38
+ ],
+ "mode": "table"
+}

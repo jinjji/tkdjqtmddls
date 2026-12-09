@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001577951816386000",
+ "notice_no": "국토교통부고시 제2019-1006호",
+ "date": "2020-01-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-1006호(공공주택건설 사업계획 변경승인 및 지형도면 등<화천신읍 마을정비형>)",
+ "text_source": "data/pdf_text/00000000000000001577951816386000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화천신읍 마을정비형 공공주택건설사업(국민임대·영구임대)",
+   "blocks": [],
+   "name_line": 45,
+   "location": {
+    "before": "강원도 화천군 화천읍 신읍리 648-1 일원",
+    "after": "좌동",
+    "lines": [
+     51,
+     52,
+     53
+    ]
+   },
+   "project_area": {
+    "before": 8574.0,
+    "after": 8580.0,
+    "after_kind": "value",
+    "before_raw": "8,574.00m2",
+    "after_raw": "8,580.00m2",
+    "note": "증 6.00m2",
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": 8574.0,
+    "after": 8580.0,
+    "after_kind": "value",
+    "before_raw": "8,574.00m2",
+    "after_raw": "8,580.00m2",
+    "note": "증 6.00m2",
+    "lines": [
+     55
+    ]
+   },
+   "floor_area": {
+    "before": 6511.48,
+    "after": 6667.75,
+    "after_kind": "value",
+    "before_raw": "6,511.48m2",
+    "after_raw": "6,667.75m2",
+    "note": "증 156.27m2",
+    "lines": [
+     56
+    ]
+   },
+   "scale": {
+    "lines": [
+     57,
+     58,
+     60,
+     62,
+     63,
+     64,
+     65
+    ],
+    "note": "증 2.06% 감 4.01% 보 2020. 1. 6.(월요일) 좌동",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "73.53% 13.57% 33 관"
+    },
+    "before": {
+     "units_total": 120,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 120,
+       "unit": "세대",
+       "raw": "120세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "71.47% 17.58% 아파트 2개동(120세대, 7∼9층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  38,
+  278
+ ],
+ "mode": "table"
+}

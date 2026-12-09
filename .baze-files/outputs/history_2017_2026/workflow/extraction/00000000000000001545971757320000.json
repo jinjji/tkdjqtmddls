@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001545971757320000",
+ "notice_no": "국토교통부고시 제2018-915호",
+ "date": "2018-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-915호(공공주택건설 사업계획 승인 및 지형도면 등〈고성남외〉)",
+ "text_source": "data/pdf_text/00000000000000001545971757320000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고성남외 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 20,
+   "location": {
+    "before": null,
+    "after": "경상남도 고성군 고성읍 서외리 251-2번지 일원",
+    "lines": [
+     25
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 8640.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,640.00m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 8640.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,640.00m2",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5747.73,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,747.73m2",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29
+    ],
+    "note": null,
+    "after": {
+     "units_total": 110,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 110,
+       "unit": "세대",
+       "raw": "110세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(110세대, 8층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  13,
+  291
+ ],
+ "mode": "single"
+}

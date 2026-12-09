@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001577753807544000",
+ "notice_no": "국토교통부고시 제2019-973호",
+ "date": "2020-01-02",
+ "type": "승인취소",
+ "title": "국토교통부고시제2019-973호(공공주택 건설사업계획 승인 취소<과천지식정보타운 S3B>L)",
+ "text_source": "data/pdf_text/00000000000000001577753807544000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "과천지식정보타운 공공주택지구내 S3BL 공공주택건설사업",
+   "blocks": [
+    "S3"
+   ],
+   "name_line": 8,
+   "location": "경기도 과천시 갈현동, 문원동 일원"
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  19
+ ]
+}

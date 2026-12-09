@@ -1,0 +1,112 @@
+{
+ "content_id": "I0000000000000001681262318148000",
+ "notice_no": "국토교통부고시 제2023-200호",
+ "date": "2023-04-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-200호(공공주택건설 사업계획 변경승인 및 지형도면 등 고시(동해천곡 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001681262318148000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "동해천곡 고령자복지주택 건설사업(영구임대, 행복주택)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "동해시 천곡동 산6번지 일원",
+    "after": "좌 동",
+    "lines": [
+     30
+    ]
+   },
+   "project_area": {
+    "before": 18749.0,
+    "after": 18397.0,
+    "after_kind": "value",
+    "before_raw": "18,749m2",
+    "after_raw": "18,397m2",
+    "note": "감 352",
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 16545.0,
+    "after": 16193.0,
+    "after_kind": "value",
+    "before_raw": "16,545m2,",
+    "after_raw": "16,193m2",
+    "note": "감 352",
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 24765.28,
+    "after": 25095.4,
+    "after_kind": "value",
+    "before_raw": "24,765.28m2,",
+    "after_raw": "25,095.40m2",
+    "note": "감 330.12",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "고령자복지주택",
+       "count": 402,
+       "unit": "호",
+       "raw": "고령자복지주택 402호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "호",
+       "raw": "200호"
+      }
+     ],
+     "housing_types": [
+      "고령자복지주택"
+     ],
+     "buildings": 4,
+     "raw": "4개동(고령자복지주택 402호(영구202 행복200호), 15층이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  288
+ ],
+ "mode": "table"
+}

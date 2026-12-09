@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001776931436634000",
+ "notice_no": "국토교통부고시 제2026-213호",
+ "date": "2026-04-28",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2026-213호(공공주택건설 사업계획 경미한 변경신고(대구국가산단 A7-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001776931436634000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구국가산단 A7-1BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "A7-1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "대구광역시 달성군 구지면 일원 (대구국가산단 내(2단계) A7-1BL)",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 11926.0,
+    "after": 11943.4,
+    "after_kind": "value",
+    "before_raw": "11,926.00",
+    "after_raw": "11,943.40",
+    "note": "증 17.40",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 11926.0,
+    "after": 11943.4,
+    "after_kind": "value",
+    "before_raw": "11,926.00",
+    "after_raw": "11,943.40",
+    "note": "증 17.40",
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 32140.77,
+    "after": 32140.77,
+    "after_kind": "same",
+    "before_raw": "32,140.77",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 448,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 448,
+       "unit": "세대",
+       "raw": "448세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동 (448세대, 지하1층~20층) 및 부대ᆞ복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001515399579952000",
+ "notice_no": "국토교통부고시 제2017-967호",
+ "date": "2018-01-04",
+ "type": "승인취소",
+ "title": "국토교통부고시제2017-967호(공공주택건설사업계획 승인 취소)",
+ "text_source": "data/pdf_text/00000000000000001515399579952000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천서창2 공공주택지구 내 14BL 공공주택건설사업",
+   "blocks": [
+    "14"
+   ],
+   "name_line": 34,
+   "location": "인천광역시 남동구 서창동, 논현동, 운연동 일원"
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  26,
+  45
+ ]
+}

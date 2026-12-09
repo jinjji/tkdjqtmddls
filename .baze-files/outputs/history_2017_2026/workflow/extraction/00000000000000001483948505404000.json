@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001483948505404000",
+ "notice_no": "국토교통부고시 제2017-24호",
+ "date": "2017-01-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-24호(공공주택건설사업계획 변경 승인<인천용마루 3BL>)",
+ "text_source": "data/pdf_text/00000000000000001483948505404000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천용마루 주거환경개선 사업지구 내 3BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "3"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "인청광역시 남구 숭의동 및 용현동 일원 용마루 주거환경 개선사업지구 내 3BL",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 26651.6,
+    "after": 26651.6,
+    "after_kind": "same",
+    "before_raw": "26,651.60m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 26651.6,
+    "after": 26651.6,
+    "after_kind": "same",
+    "before_raw": "26,651.60m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 84146.21,
+    "after": 84146.21,
+    "after_kind": "value",
+    "before_raw": "84,146.21m2",
+    "after_raw": "84,146.21m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "note": "및 *",
+    "after": {
+     "units_total": 1500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1500,
+       "unit": "세대",
+       "raw": "행복주택 1,500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(행복주택 1,500세대, 24∼29층) 부대.복리시설(난방방식 변경 )"
+    },
+    "before": {
+     "units_total": 1500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1500,
+       "unit": "세대",
+       "raw": "행복주택 1,500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(행복주택 1,500세대, 24∼29층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  29
+ ],
+ "mode": "table"
+}

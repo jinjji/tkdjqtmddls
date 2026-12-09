@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001765182523407000",
+ "notice_no": "국토교통부고시 제2025-726호",
+ "date": "2025-12-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-726호(공공주택건설 사업계획 변경승인(성남복정1 C1BL, 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001765182523407000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남복정1 C1BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "C1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 성남시 수정구복정동, 창곡동 일원 성남복정1 공공주택지구 내 C1BL",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 7556.0,
+    "after": 7556.0,
+    "after_kind": "same",
+    "before_raw": "7,556.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 7556.0,
+    "after": 7556.0,
+    "after_kind": "same",
+    "before_raw": "7,556.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 28000.57,
+    "after": 28518.44,
+    "after_kind": "value",
+    "before_raw": "28,000.57m2",
+    "after_raw": "28,518.44m2",
+    "note": "증 517.87m2",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": "감 1개동 감 24세대",
+    "after": {
+     "units_total": 272,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 272,
+       "unit": "세대",
+       "raw": "행복주택 272세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(행복주택 272세대, 지하1층~지상 15층) 및 부대‧복리시설 · 근린생활시설"
+    },
+    "before": {
+     "units_total": 296,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 296,
+       "unit": "세대",
+       "raw": "행복주택 296세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(행복주택 296세대, 지하1층~지상 15층) 및 부대‧복리시설 · 근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  50
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,114 @@
+{
+ "content_id": "I0000000000000001649053778338000",
+ "notice_no": "국토교통부고시 제2022-182호",
+ "date": "2022-04-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-182호(공공주택건설 사업계획 변경승인 (인천석남 어울림센터, 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001649053778338000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천석남 어울림센터 공공주택건설사업 (행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "인천광역시 서구 석남동 481-1번지",
+    "after": "좌 동",
+    "lines": [
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": 2975.8,
+    "after": 2975.8,
+    "after_kind": "value",
+    "before_raw": "2,975.80",
+    "after_raw": "2,975.80",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 2975.8,
+    "after": 2975.8,
+    "after_kind": "value",
+    "before_raw": "2,975.80",
+    "after_raw": "2,975.80",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 11323.88,
+    "after": 11224.62,
+    "after_kind": "value",
+    "before_raw": "11,323.88",
+    "after_raw": "11,224.62",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37
+    ],
+    "note": "15",
+    "after": {
+     "units_total": 110,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 110,
+       "unit": "세대",
+       "raw": "행복주택 110세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 110세대, 층 이하) 및 부대ᆞ복리시설 복합문화시설, 근린생활시설"
+    },
+    "before": {
+     "units_total": 109,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 109,
+       "unit": "세대",
+       "raw": "행복주택 109세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 109세대, 14층 이하) 및 부대ᆞ복리시설 복합문화시설, 근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

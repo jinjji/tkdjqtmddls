@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001778487816974000",
+ "notice_no": "국토교통부고시 제2026-227호",
+ "date": "2026-05-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-227호(공공주택건설 사업계획 변경승인(장항국가생태 산업단지 내 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001778487816974000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "장항국가생태 산업단지 내 A-2BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "충청남도 서천군 마서면, 장항읍 일원(장항국가생태 산업단지 내 A-2BL)",
+    "after": "좌 동",
+    "lines": [
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": 20132.0,
+    "after": 20132.0,
+    "after_kind": "same",
+    "before_raw": "20,132.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 20132.0,
+    "after": 20132.0,
+    "after_kind": "same",
+    "before_raw": "20,132.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 45598.7,
+    "after": 45598.7,
+    "after_kind": "same",
+    "before_raw": "45,598.70",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

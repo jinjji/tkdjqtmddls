@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001777531225610000",
+ "notice_no": "국토교통부고시 제2026-223호",
+ "date": "2026-05-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-223호(공공주택건설 사업계획 변경승인(양평공흥 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001777531225610000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양평공흥 고령자복지주택 공공주택 건설사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 양평군 양평읍 공흥리 551번지 일원",
+    "after": "좌 동",
+    "lines": [
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   "project_area": {
+    "before": 4645.0,
+    "after": 4645.0,
+    "after_kind": "same",
+    "before_raw": "4,645.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     33
+    ]
+   },
+   "site_area": {
+    "before": 4645.0,
+    "after": 4645.0,
+    "after_kind": "same",
+    "before_raw": "4,645.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 9194.52,
+    "after": 9551.41,
+    "after_kind": "value",
+    "before_raw": "9,194.52",
+    "after_raw": "9,551.41",
+    "note": "증 356.89",
+    "lines": [
+     37
+    ]
+   },
+   "scale": {
+    "lines": [
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 150,
+       "unit": "세대",
+       "raw": "통합공공임대 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (통합공공임대 150세대 지하1(데크)층 ~ 지상20층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  57
+ ],
+ "mode": "table"
+}

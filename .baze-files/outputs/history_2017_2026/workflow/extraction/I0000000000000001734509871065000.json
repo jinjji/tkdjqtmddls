@@ -1,0 +1,131 @@
+{
+ "content_id": "I0000000000000001734509871065000",
+ "notice_no": "국토교통부고시 제2024-831호",
+ "date": "2024-12-23",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-831호(공공주택건설 사업계획 변경승인 (구리갈매역세권 A-4BL))",
+ "text_source": "data/pdf_text/I0000000000000001734509871065000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "구리갈매역세권 A-4BL 공공주택 건설사업(공공분양, 분양전환 공공임대)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "경기도 구리시 갈매동 일원 (구리갈매역세권지구 내 A-4BL)",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 22065.0,
+    "after": 22065.0,
+    "after_kind": "same",
+    "before_raw": "22,065.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 22065.0,
+    "after": 22065.0,
+    "after_kind": "same",
+    "before_raw": "22,065.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 75457.44,
+    "after": 75984.8,
+    "after_kind": "value",
+    "before_raw": "75,457.44m2",
+    "after_raw": "75,984.80m2",
+    "note": "증 527.36m2",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": 561,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 251,
+       "unit": "세대",
+       "raw": "공공분양 251세대"
+      },
+      {
+       "type": "공공임대",
+       "count": 310,
+       "unit": "세대",
+       "raw": "공공임대 310세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양",
+      "공공임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 251세대, 공공임대 310세대, 14∼28층) 및 부대복리시설"
+    },
+    "before": {
+     "units_total": 561,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 251,
+       "unit": "세대",
+       "raw": "공공분양 251세대"
+      },
+      {
+       "type": "공공임대",
+       "count": 310,
+       "unit": "세대",
+       "raw": "공공임대 310세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양",
+      "공공임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 251세대, 공공임대 310세대, 13∼28층) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,79 @@
+{
+ "content_id": "00000000000000001608021434837000",
+ "notice_no": "국토교통부고시 제2020-948호",
+ "date": "2020-12-17",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-948호(공공주택건설 사업계획 승인(전주우아)",
+ "text_source": "data/pdf_text/00000000000000001608021434837000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "전주우아 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 42,
+   "location": {
+    "before": null,
+    "after": "전라북도 전주시 덕진구 우아동3가 746-45",
+    "lines": [
+     54
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 738.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "738.40m2",
+    "note": null,
+    "lines": [
+     56
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5414.16,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,414.16m2",
+    "note": null,
+    "lines": [
+     58
+    ]
+   },
+   "scale": {
+    "lines": [
+     60
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 80세대, 15층) 및 부대‧복리시설,"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  36,
+  74
+ ],
+ "mode": "single"
+}

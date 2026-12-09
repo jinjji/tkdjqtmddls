@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001541983235087000",
+ "notice_no": "국토교통부고시 제2018-667호",
+ "date": "2018-11-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-667호(공공주택건설 사업계획 변경승인〈동대구벤처〉)",
+ "text_source": "data/pdf_text/00000000000000001541983235087000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "동대구벤처 창업지원주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 40,
+   "location": {
+    "before": "대구광역시 동구 신천동 103번지 외 1필지",
+    "after": "대구광역시 동구 신천동 103번지",
+    "lines": [
+     53,
+     54,
+     55
+    ]
+   },
+   "project_area": {
+    "before": 3416.8,
+    "after": 1838.8,
+    "after_kind": "value",
+    "before_raw": "3,416.80",
+    "after_raw": "1,838.80",
+    "note": "감) 1,578.00",
+    "lines": [
+     56
+    ]
+   },
+   "site_area": {
+    "before": 3416.8,
+    "after": 1838.8,
+    "after_kind": "value",
+    "before_raw": "3,416.80",
+    "after_raw": "1,838.80",
+    "note": "감) 1,578.00",
+    "lines": [
+     57
+    ]
+   },
+   "floor_area": {
+    "before": 15158.65,
+    "after": 17032.26,
+    "after_kind": "value",
+    "before_raw": "15,158.65",
+    "after_raw": "17,032.26",
+    "note": "증) 1,873.61",
+    "lines": [
+     58
+    ]
+   },
+   "scale": {
+    "lines": [
+     59,
+     60,
+     61,
+     62,
+     63
+    ],
+    "note": "증) 지하1개층",
+    "after": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(100세대, 6~17층) 및 부대.복리시설 / 콘텐츠기업육성센터 (지하5층 ~ 지상5층)"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(100세대, 6~17층) 및 부대.복리시설 / 콘텐츠기업육성센터 (지하5층 ~ 지상4층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  70
+ ],
+ "mode": "table"
+}

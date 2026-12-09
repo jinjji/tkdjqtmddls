@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001745914146742000",
+ "notice_no": "국토교통부고시 제2025-219호",
+ "date": "2025-05-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-219호(공공주택건설 사업계획 변경승인 (충북혁신 B5BL))",
+ "text_source": "data/pdf_text/I0000000000000001745914146742000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충북혁신 B5BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "B5"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "충청북도 진천군 덕산읍 두촌리 일원 (충북 진천·음성 혁신도시 내 B5BL)",
+    "after": "좌동",
+    "lines": [
+     29,
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": 56280.5,
+    "after": 56280.5,
+    "after_kind": "same",
+    "before_raw": "56,280.50",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 56280.5,
+    "after": 56280.5,
+    "after_kind": "same",
+    "before_raw": "56,280.50",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 149614.12,
+    "after": 149614.12,
+    "after_kind": "same",
+    "before_raw": "149,614.12",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 934,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 934,
+       "unit": "세대",
+       "raw": "공공분양 934세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(공공분양 934세대 17∼20층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "table"
+}

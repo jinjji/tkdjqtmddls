@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001538026341003000",
+ "notice_no": "국토교통부고시 제2018-577호",
+ "date": "2018-09-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-577호(공공주택건설사업계획 변경승인〈하남감일 A-5BL〉)",
+ "text_source": "data/pdf_text/00000000000000001538026341003000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "하남감일 A-5BL 공공주택건설사업",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 25,
+   "location": {
+    "before": "경기도 하남시 감일동, 감이동 일원 하남감일 공공주택사업지구 내 A-5BL",
+    "after": "좌 동",
+    "lines": [
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   "project_area": {
+    "before": 30382.0,
+    "after": 30382.0,
+    "after_kind": "same",
+    "before_raw": "30,382.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 30382.0,
+    "after": 30382.0,
+    "after_kind": "same",
+    "before_raw": "30,382.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 71196.41,
+    "after": 69023.33,
+    "after_kind": "value",
+    "before_raw": "71,196.41",
+    "after_raw": "69,023.33",
+    "note": "감 2,173.08",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": null,
+    "after": {
+     "units_total": 617,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "년 공공임대",
+       "count": 617,
+       "unit": "세대",
+       "raw": "년 공공임대 617세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "년 공공임대"
+     ],
+     "buildings": 8,
+     "raw": "8개동 (10년 공공임대 617세대, 8~25층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 645,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "년 공공임대 아파트",
+       "count": 645,
+       "unit": "세대",
+       "raw": "년 공공임대 아파트 645세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "년 공공임대 아파트"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (10년 공공임대 아파트 645세대, 14~25층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  51
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001762151464065000",
+ "notice_no": "국토교통부고시 제2025-641호",
+ "date": "2025-11-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-641호(공공주택건설 사업계획 변경승인(인천영종 A-24BL))",
+ "text_source": "data/pdf_text/I0000000000000001762151464065000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천영종 A-24BL 공동주택 건설사업(공공분양)",
+   "blocks": [
+    "A-24"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 (영종하늘도시 내 A-24BL)",
+    "after": "좌 동",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 46631.0,
+    "after": 46628.9,
+    "after_kind": "value",
+    "before_raw": "46,631.00",
+    "after_raw": "46,628.90",
+    "note": "감 2.1",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 46631.0,
+    "after": 46628.9,
+    "after_kind": "value",
+    "before_raw": "46,631.00",
+    "after_raw": "46,628.90",
+    "note": "감 2.1",
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 92478.32,
+    "after": 100231.76,
+    "after_kind": "value",
+    "before_raw": "92,478.32",
+    "after_raw": "100,231.76",
+    "note": "증 7,753.44",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "세대수 증 3 층수 변경",
+    "after": {
+     "units_total": 641,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 641,
+       "unit": "세대",
+       "raw": "공공분양 641세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "8개동(공공분양 641세대, 지하1층, 지상14~22층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 638,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 638,
+       "unit": "세대",
+       "raw": "공공분양 638세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "공동주택 8개동(공공분양 638세대, 공동주택 지하1층, 지상11~25층 이하) 및 부대‧"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

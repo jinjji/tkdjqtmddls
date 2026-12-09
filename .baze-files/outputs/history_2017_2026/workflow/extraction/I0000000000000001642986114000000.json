@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001642986114000000",
+ "notice_no": "국토교통부고시 제2022-53호",
+ "date": "2022-01-27",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2022-53호(공공주택건설 사업계획 경미한 변경 신고 고시(남양주별내 A1-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001642986114000000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주별내 A1-1BL 공공주택 건설사업(통합공공임대주택)",
+   "blocks": [
+    "A1-1"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "남양주별내 택지개발지구 내 A1-1BL",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 23066.0,
+    "after": 23066.0,
+    "after_kind": "same",
+    "before_raw": "23,066.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 23066.0,
+    "after": 23066.0,
+    "after_kind": "same",
+    "before_raw": "23,066.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 53895.72,
+    "after": 52847.1,
+    "after_kind": "value",
+    "before_raw": "53,895.72",
+    "after_raw": "52,847.10",
+    "note": "감 1,048.62",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 741,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대주택",
+       "count": 741,
+       "unit": "세대",
+       "raw": "통합공공임대주택 741세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대주택"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (통합공공임대주택 741세대, 20층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

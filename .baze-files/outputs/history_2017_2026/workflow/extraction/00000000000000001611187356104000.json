@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001611187356104000",
+ "notice_no": "국토교통부고시 제2021-43호",
+ "date": "2021-01-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-43호(공공주택건설 사업계획 변경승인(양주회천 A-10(2)BL)",
+ "text_source": "data/pdf_text/00000000000000001611187356104000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양주회천 A-10(2)BL 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 41,
+   "location": {
+    "before": "경기도 양주시 회정동 773번지 일원 (양주신도시 택지개발사업지구 내 A-10(2)BL)",
+    "after": "좌동",
+    "lines": [
+     51,
+     52,
+     53
+    ]
+   },
+   "project_area": {
+    "before": 15980.0,
+    "after": 15980.0,
+    "after_kind": "same",
+    "before_raw": "15,980.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": 15980.0,
+    "after": 15980.0,
+    "after_kind": "same",
+    "before_raw": "15,980.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     55
+    ]
+   },
+   "floor_area": {
+    "before": 39540.93,
+    "after": 41133.9,
+    "after_kind": "value",
+    "before_raw": "39,540.93m2",
+    "after_raw": "41,133.90m2",
+    "note": "증)1,592.7",
+    "lines": [
+     56
+    ]
+   },
+   "scale": {
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "note": null,
+    "after": {
+     "units_total": 680,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 680,
+       "unit": "호",
+       "raw": "680호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "3개동(680호, 17∼28층) 및 부대·복리시설"
+    },
+    "before": {
+     "units_total": 680,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 680,
+       "unit": "호",
+       "raw": "680호"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "행복주택 3개동(680호, 15∼28층) 및 행복주택 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  66
+ ],
+ "mode": "table"
+}

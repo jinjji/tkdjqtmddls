@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001501146538842000",
+ "notice_no": "국토교통부고시 제2017-506호",
+ "date": "2017-07-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-506호(공공주택건설사업계획 변경승인<고양향동 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001501146538842000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양향동 공공주택지구 내 A-1BL 공공주택건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 13,
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 덕양구 향동동, 덕은동 일원 고양향동 공공주택지구 내 A-1BL",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 23210.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,210.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 23210.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,210.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 51415.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "51,415.40m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22
+    ],
+    "note": null,
+    "after": {
+     "units_total": 832,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 832,
+       "unit": "세대",
+       "raw": "832세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(832세대, 18~21층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  7,
+  27
+ ],
+ "mode": "single"
+}

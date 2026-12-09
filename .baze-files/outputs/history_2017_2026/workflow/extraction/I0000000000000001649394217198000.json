@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001649394217198000",
+ "notice_no": "국토교통부고시 제2022-186호",
+ "date": "2022-04-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-186호(공공주택건설사업계획 변경승인(화천신읍 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001649394217198000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화천신읍 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "강원도 화천군 화천읍 신읍리 648-1 일원",
+    "after": "좌동",
+    "lines": [
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 8580.0,
+    "after": 8580.0,
+    "after_kind": "same",
+    "before_raw": "8,580.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 8580.0,
+    "after": 8580.0,
+    "after_kind": "same",
+    "before_raw": "8,580.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 6667.75,
+    "after": 6667.75,
+    "after_kind": "same",
+    "before_raw": "6,667.75m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동 좌동 좌동"
+    },
+    "before": {
+     "units_total": 120,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 120,
+       "unit": "세대",
+       "raw": "120세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "73.53% 13.57% 아파트 2개동(120세대, 7∼9층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

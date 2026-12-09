@@ -1,0 +1,132 @@
+{
+ "content_id": "00000000000000001516091720494000",
+ "notice_no": "국토교통부고시 제2018-39호",
+ "date": "2018-01-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-39호(공공주택<행복주택> 건설사업계획 변경승인<판교창조경제밸리 A1BL>)",
+ "text_source": "data/pdf_text/00000000000000001516091720494000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "판교창조경제밸리 A1BL 공공주택(행복주택)건설사업",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "경기도 성남시 수정구 금토동 293-1일원 (판교창조경제밸리 A1BL)",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 6402.0,
+    "after": 6393.0,
+    "after_kind": "value",
+    "before_raw": "6,402",
+    "after_raw": "6,393",
+    "note": "감9",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 6402.0,
+    "after": 6393.0,
+    "after_kind": "value",
+    "before_raw": "6,402",
+    "after_raw": "6,393",
+    "note": "감9",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 27924.22,
+    "after": 29220.03,
+    "after_kind": "value",
+    "before_raw": "27,924.22",
+    "after_raw": "29,220.03",
+    "note": "증 1,295.81",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "note": "오피스텔 9층), 증 4",
+    "after": {
+     "units_total": 281,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      },
+      {
+       "type": "오피스텔",
+       "count": 81,
+       "unit": "호",
+       "raw": "오피스텔 81호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "오피스텔"
+     ],
+     "buildings": 1,
+     "raw": "1개동(행복주택 200세대, 10층)및 부대.복리시설, 오피스텔 1개동(오피스텔 81호, 및 근린생활시설"
+    },
+    "before": {
+     "units_total": 277,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      },
+      {
+       "type": "오피스텔",
+       "count": 77,
+       "unit": "호",
+       "raw": "오피스텔 77호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "오피스텔"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 200세대, 아파트 부대.복리시설, 오피스텔 1개동(오피스텔 77호, 9층), 업무시설 및 판매시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  31
+ ],
+ "mode": "table"
+}

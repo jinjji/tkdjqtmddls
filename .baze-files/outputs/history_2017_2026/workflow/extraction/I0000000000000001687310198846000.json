@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001687310198846000",
+ "notice_no": "국토교통부고시 제2023-338호",
+ "date": "2023-06-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-338호(공공주택건설 사업계획 변경승인(의왕고천 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001687310198846000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕고천지구 A-2BL 민간참여 공공주택 건설사업(신혼희망타운) ᄋ 시행자의 명칭 및 대표자 성명 (변경)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "한국토지주택공사 경상남도 진주시 충의로 19 (충무공동) 김현준 디엘이앤씨(주) 서울특별시 종로구 통일로 134(평동) 마창민 금호산업(주) 전라남도 나주시 시청길4 (송월동) 서재환 동부건설(주) 서울특별시 강남구 테헤란로 137(역삼동, 코레이트타워) 허상희 (주)청우건설 경기도 성남시 분당구 성남대로 381(정자동, 폴라리스빌딩) 구본일 정 내 A-2BL",
+    "after": "고 좌 동 좌 동 이한준 좌 동 좌 동 좌 동 금호건설(주) 서울특별시 종로구 우정국로 26 센트로폴리스 A동 좌 동 좌 동 좌 동 윤진오 (주)지우피엠씨 서울특별시 강남구 언주로 120, 9층 907호 (도곡동, 인스토피아) 좌 동 변 경 비 고 좌동 -",
+    "lines": [
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     21,
+     23,
+     24,
+     25,
+     27,
+     29,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     40,
+     41,
+     43,
+     45,
+     47,
+     48,
+     49,
+     51,
+     53,
+     55,
+     56,
+     57,
+     58,
+     59
+    ]
+   },
+   "project_area": {
+    "before": 38771.0,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "38,771.00",
+    "after_raw": "좌동 -",
+    "note": null,
+    "lines": [
+     60
+    ]
+   },
+   "site_area": {
+    "before": 38771.0,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "38,771.00",
+    "after_raw": "좌동 -",
+    "note": null,
+    "lines": [
+     61
+    ]
+   },
+   "floor_area": {
+    "before": 115107.534,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "115,107.534",
+    "after_raw": "좌동 -",
+    "note": null,
+    "lines": [
+     63
+    ]
+   },
+   "scale": {
+    "lines": [
+     65,
+     66,
+     67
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동 -"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  77
+ ],
+ "mode": "table"
+}

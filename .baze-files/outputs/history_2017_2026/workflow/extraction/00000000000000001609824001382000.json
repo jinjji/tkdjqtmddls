@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001609824001382000",
+ "notice_no": "국토교통부고시 제2020-1215호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1215호(공공주택건설 사업계획 승인(과천주암지구 C-1BL)",
+ "text_source": "data/pdf_text/00000000000000001609824001382000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "과천주암 C-1BL 공공주택 건설사업(신혼희망+공공분양)",
+   "blocks": [
+    "C-1"
+   ],
+   "name_line": 42,
+   "location": {
+    "before": null,
+    "after": "경기도 과천시 주암동, 과천동 일원 (과천주암지구 내 C-1BL)",
+    "lines": [
+     50,
+     51
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 50032.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "50,032.00m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 50032.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "50,032.00m2",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 171019.9,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "171,019.90m2",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "scale": {
+    "lines": [
+     55
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1330,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1330,
+       "unit": "호",
+       "raw": "1330호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 14,
+     "raw": "아파트 14개동(1330호, 10∼28층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  36,
+  61
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001660019494561000",
+ "notice_no": "국토교통부고시 제2022-458호",
+ "date": "2022-08-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-458호(공공주택건설 사업계획 변경승인(광주도산 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001660019494561000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주도산 공공주택지구 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "광주광역시 광산구 도산동 897번지 일원",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 3608.0,
+    "after": 3698.4,
+    "after_kind": "value",
+    "before_raw": "3,608.00",
+    "after_raw": "3,698.40",
+    "note": "증 90.4",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 3608.0,
+    "after": 3698.4,
+    "after_kind": "value",
+    "before_raw": "3,608.00",
+    "after_raw": "3,698.40",
+    "note": "증 90.4",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 2423.29,
+    "after": 2423.29,
+    "after_kind": "same",
+    "before_raw": "2,423.29",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  71
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001553142737286000",
+ "notice_no": "국토교통부고시 제2019-136호",
+ "date": "2019-03-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-136호(공공주택건설사업계획 변경승인〈화성동탄(2) A85BL〉)",
+ "text_source": "data/pdf_text/00000000000000001553142737286000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성동탄(2)지구 A85BL 공공주택건설사업",
+   "blocks": [
+    "A85"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": "경기도 화성시 동탄면 영천리 외 11개리 일원 화성동탄(2) 공공주택지구 내 A85BL",
+    "after": "좌 동",
+    "lines": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   "project_area": {
+    "before": 64157.0,
+    "after": 34133.0,
+    "after_kind": "value",
+    "before_raw": "64,157.00",
+    "after_raw": "34,133.00",
+    "note": "감 33,024",
+    "lines": [
+     43
+    ]
+   },
+   "site_area": {
+    "before": 64157.0,
+    "after": 34133.0,
+    "after_kind": "value",
+    "before_raw": "64,157.00",
+    "after_raw": "34,133.00",
+    "note": "감 33,024",
+    "lines": [
+     44
+    ]
+   },
+   "floor_area": {
+    "before": 149502.23,
+    "after": 82611.96,
+    "after_kind": "value",
+    "before_raw": "149,502.23",
+    "after_raw": "82,611.96",
+    "note": "감 66,890.27",
+    "lines": [
+     45
+    ]
+   },
+   "scale": {
+    "lines": [
+     46,
+     47,
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": 516,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 516,
+       "unit": "세대",
+       "raw": "공공분양 516세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (공공분양 516세대,17~20층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 1016,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1016,
+       "unit": "세대",
+       "raw": "공공분양 1,016세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동 (공공분양 1,016세대,13~20층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  56
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,113 @@
+{
+ "content_id": "00000000000000001577753806097000",
+ "notice_no": "국토교통부고시 제2019-886호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-886호(공공주택건설 사업계획 변경승인<천안역세권 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753806097000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안역세권 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 19,
+   "location": {
+    "before": "충청남도 천안시 서북구 와촌동 106-17번지",
+    "after": "좌 동",
+    "lines": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": 3481.0,
+    "after": 3479.8,
+    "after_kind": "value",
+    "before_raw": "3,481.00",
+    "after_raw": "3,479.80",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 3481.0,
+    "after": 3479.8,
+    "after_kind": "value",
+    "before_raw": "3,481.00",
+    "after_raw": "3,479.80",
+    "note": "따른 면적반영 예정지측량에",
+    "lines": [
+     33,
+     34,
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 17974.05,
+    "after": 19510.63,
+    "after_kind": "value",
+    "before_raw": "17,974.05",
+    "after_raw": "19,510.63",
+    "note": "따른 면적반영 증 1,536.58",
+    "lines": [
+     36,
+     37
+    ]
+   },
+   "scale": {
+    "lines": [
+     38,
+     39,
+     40
+    ],
+    "note": "증 3층",
+    "after": {
+     "units_total": 150,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 150,
+       "unit": "호",
+       "raw": "150호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "2개동 (150호, 4~18층) 및 교육연구, 업무시설(1~5층)"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 150,
+       "unit": "호",
+       "raw": "150호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 (150호, 3~15층) 아파트 및 업무시설(1~5층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  13,
+  48
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001507620361684000",
+ "notice_no": "국토교통부고시 제2017-659호",
+ "date": "2017-10-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-659호(공공주택<행복주택> 건설사업계획 변경승인<정읍첨단 A1-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001507620361684000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "정읍첨단 A1-3BL 공공주택(행복주택)건설사업",
+   "blocks": [
+    "A1-3"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "전라북도 정읍시 신정동 일원 정읍첨단과학 일반산업단지 내 A1-3BL",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 13945.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,945.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 13945.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,945.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 31493.19,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "31,493.19m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 600,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 600,
+       "unit": "세대",
+       "raw": "행복주택 600세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 600세대, 10~15층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  23
+ ],
+ "mode": "single"
+}

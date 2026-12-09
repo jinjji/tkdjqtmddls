@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001577064613880000",
+ "notice_no": "국토교통부고시 제2019-811호",
+ "date": "2019-12-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-811호(공공주택건설 사업계획 변경승인<울산신정 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577064613880000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산신정 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 30,
+   "location": {
+    "before": "울산광역시 남구 신정동 599-1번지",
+    "after": "좌 동",
+    "lines": [
+     39,
+     40,
+     41
+    ]
+   },
+   "project_area": {
+    "before": 1696.2,
+    "after": 1696.2,
+    "after_kind": "same",
+    "before_raw": "1,696.20",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": 1696.2,
+    "after": 1696.2,
+    "after_kind": "same",
+    "before_raw": "1,696.20",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": 11056.65,
+    "after": 11550.36,
+    "after_kind": "value",
+    "before_raw": "11,056.65",
+    "after_raw": "11,550.36",
+    "note": "증 493.71",
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51
+    ],
+    "note": null,
+    "after": {
+     "units_total": 101,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 101,
+       "unit": "호",
+       "raw": "행복주택 101호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 101호, 15층) 및 부대‧복리시설, 어린이집, 공용주차장, 공공도서관"
+    },
+    "before": {
+     "units_total": 101,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 101,
+       "unit": "호",
+       "raw": "행복주택 101호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 101호, 15층) 및 부대‧복리시설, 어린이집, 공용주차장"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  24,
+  62
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001538024781616000",
+ "notice_no": "국토교통부고시 제2018-567호",
+ "date": "2018-09-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-567호(공공주택건설사업계획 변경승인〈부산강서〉)",
+ "text_source": "data/pdf_text/00000000000000001538024781616000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산강서지구 공공주택(행복주택)건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "부산광역시 강서구 대저1동 2400-25, 2393-6번지",
+    "after": "좌 동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 1274.0,
+    "after": 1274.0,
+    "after_kind": "same",
+    "before_raw": "1,274.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 1274.0,
+    "after": 1274.0,
+    "after_kind": "same",
+    "before_raw": "1,274.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 2003.53,
+    "after": 1993.9,
+    "after_kind": "value",
+    "before_raw": "2,003.53",
+    "after_raw": "1,993.90",
+    "note": "감 9.63",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 40,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 40,
+       "unit": "세대",
+       "raw": "행복주택 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 40세대, 지상7층) 및 부대.복리시설, 제1종근린생활시설(도시재생지원센터)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  33
+ ],
+ "mode": "table"
+}

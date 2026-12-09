@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001734662395926000",
+ "notice_no": "국토교통부고시 제2024-863호",
+ "date": "2024-12-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-863호(공공주택건설 사업계획 변경승인(의왕월암 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001734662395926000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕월암 A-2BL 공공주택건설사업(영구임대, 행복주택) (변경없음)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "경기도 의왕시 월암동 일원 (의왕월암 공공주택지구 내 A-2BL)",
+    "after": "좌 동",
+    "lines": [
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": 20181.0,
+    "after": 20181.0,
+    "after_kind": "same",
+    "before_raw": "20,181.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 20181.0,
+    "after": 20181.0,
+    "after_kind": "same",
+    "before_raw": "20,181.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 61128.41,
+    "after": 61128.41,
+    "after_kind": "same",
+    "before_raw": "61,128.41m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 890,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 178,
+       "unit": "세대",
+       "raw": "영구임대 178세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 712,
+       "unit": "세대",
+       "raw": "행복주택 712세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (영구임대 178세대, 행복주택 712세대 20층 이하) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

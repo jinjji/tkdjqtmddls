@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001574323510069000",
+ "notice_no": "국토교통부고시 제2019-656호",
+ "date": "2019-11-25",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-656호(공공주택건설 사업계획 승인<파주와동 A1BL>)",
+ "text_source": "data/pdf_text/00000000000000001574323510069000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주와동 A1BL 공공주택건설사업〔신혼희망타운(공분·행복)〕",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "파주와동 공공지원민간임대주택 공급촉진지구 내 A1BL",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 13657.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,657.20m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 13415.86,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,415.86m2 (기부채납면적 241.34m2)",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 59852.14,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "59,852.14m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 434,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 434,
+       "unit": "세대",
+       "raw": "434세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동(434세대, 17~27층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  24
+ ],
+ "mode": "single"
+}

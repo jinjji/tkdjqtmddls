@@ -1,0 +1,109 @@
+{
+ "content_id": "00000000000000001487226868809000",
+ "notice_no": "국토교통부고시 제2017-64호",
+ "date": "2017-02-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-64호(공공주택<행복주택> 건설사업계획 변경 승인<울산남구>)",
+ "text_source": "data/pdf_text/00000000000000001487226868809000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산남구 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "울산광역시 남구 여천로12번길 50 (야음동 370-6번지)",
+    "after": "좌동",
+    "lines": [
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 2489.3,
+    "after": 2489.3,
+    "after_kind": "same",
+    "before_raw": "2,489.30",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 2489.3,
+    "after": 2489.3,
+    "after_kind": "same",
+    "before_raw": "2,489.30",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 8471.51,
+    "after": 8982.24,
+    "after_kind": "value",
+    "before_raw": "8,471.51",
+    "after_raw": "8,982.24",
+    "note": "증 510.73",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "100세대 및 부대시설"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 100,
+       "unit": "세대",
+       "raw": "행복주택 100세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "행복주택 100세대 및 부대시설 행복주택"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  27
+ ],
+ "mode": "table"
+}

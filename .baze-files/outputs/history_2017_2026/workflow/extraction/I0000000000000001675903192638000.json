@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001675903192638000",
+ "notice_no": "국토교통부고시 제2023-88호",
+ "date": "2023-02-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-88호(공공주택건설 사업계획 (1차)변경승인 (익산 제3일반산단))",
+ "text_source": "data/pdf_text/I0000000000000001675903192638000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "익산 제3일반산단 공공주택 건설사업(행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "전라북도 익산시 낭산면 용기리 1953번지 일원",
+    "after": "전라북도 익산시 낭산면 용기리 1953-1,2번지",
+    "lines": [
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 9248.0,
+    "after": 9247.9,
+    "after_kind": "value",
+    "before_raw": "9,248.00m2",
+    "after_raw": "9,247.90m2",
+    "note": "감 0.1m2",
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 9248.0,
+    "after": 9247.9,
+    "after_kind": "value",
+    "before_raw": "9,248.00m2",
+    "after_raw": "9,247.90m2",
+    "note": "감 0.1m2",
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 11524.04,
+    "after": 11467.59,
+    "after_kind": "value",
+    "before_raw": "11,524.04m2",
+    "after_raw": "11,467.59m2",
+    "note": "감 56.45m2",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "세대",
+       "raw": "200세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동 (200세대, 지상 8층~10층)"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "세대",
+       "raw": "200세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동 (200세대, 지상 7층~10층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}

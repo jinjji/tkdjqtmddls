@@ -1,0 +1,126 @@
+{
+ "content_id": "I0000000000000001754283934943000",
+ "notice_no": "국토교통부고시 제2025-435호",
+ "date": "2025-08-08",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-435호(공공주택건설 사업계획 변경승인(의왕월암 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001754283934943000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕월암 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 의왕시 월암동 일원 (의왕월암 공공주택지구 내 A-1BL)",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 29994.0,
+    "after": 29994.0,
+    "after_kind": "same",
+    "before_raw": "29,994.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 29994.0,
+    "after": 29994.0,
+    "after_kind": "same",
+    "before_raw": "29,994.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 87622.26,
+    "after": 87622.26,
+    "after_kind": "same",
+    "before_raw": "87,622.26",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 674,
+     "units_total_method": "신혼희망타운(하위 유형 합과 일치)",
+     "unit_pairs": [
+      {
+       "type": "복리시설 신혼희망타운",
+       "count": 674,
+       "unit": "세대",
+       "raw": "복리시설 신혼희망타운 674세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 446,
+       "unit": "세대",
+       "raw": "공공분양 446세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 228,
+       "unit": "세대",
+       "raw": "행복주택 228세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "복리시설 신혼희망타운",
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동(16~29층) 및 부대.복리시설 신혼희망타운 674세대(공공분양 446세대, 행복주택 228세대)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

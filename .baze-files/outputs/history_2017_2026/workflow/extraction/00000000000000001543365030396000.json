@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001543365030396000",
+ "notice_no": "국토교통부고시 제2018-707호",
+ "date": "2018-11-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-707호(공공주택건설 사업계획 변경승인〈춘천우두 A-2BL〉)",
+ "text_source": "data/pdf_text/00000000000000001543365030396000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "춘천우두 A-2BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "춘천우두 택지개발지구 내 A-2BL (강원도 춘천시 우두동 1088번지)",
+    "after": "좌 동",
+    "lines": [
+     14,
+     15,
+     16
+    ]
+   },
+   "project_area": {
+    "before": 22667.0,
+    "after": 22382.5,
+    "after_kind": "value",
+    "before_raw": "22,667.00",
+    "after_raw": "22,382.50",
+    "note": "감 284.50",
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": 22667.0,
+    "after": 22382.5,
+    "after_kind": "value",
+    "before_raw": "22,667.00",
+    "after_raw": "22,382.50",
+    "note": "감 284.50",
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": 34379.27,
+    "after": 35881.39,
+    "after_kind": "value",
+    "before_raw": "34,379.27",
+    "after_raw": "35,881.39",
+    "note": "증 1,502.12",
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20,
+     21,
+     22
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 492,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 492,
+       "unit": "세대",
+       "raw": "국민임대 492세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (국민임대 492세대) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 492,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 492,
+       "unit": "세대",
+       "raw": "국민임대 492세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (국민임대 492세대) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  29
+ ],
+ "mode": "table"
+}

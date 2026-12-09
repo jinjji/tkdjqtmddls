@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001608517033060000",
+ "notice_no": "국토교통부고시 제2020-710호",
+ "date": "2020-10-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-710호(공공주택건설 사업계획 변경승인 (위례지구 A3-3aBL)",
+ "text_source": "data/pdf_text/00000000000000001608517033060000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "위례지구 택지개발사업지구 내 A3-3a블럭 공공주택건설사업",
+   "blocks": [],
+   "name_line": 76,
+   "location": {
+    "before": "서울특별시 송파구 거여동, 장지동, 경기도 성남시 수정구 창곡동, 복 정동, 경기도 하남시 학암동, 감이 동 일원 위례지구 택지개발사업지 구 내 A3-3a BL",
+    "after": "좌 동",
+    "lines": [
+     86,
+     87,
+     88,
+     89,
+     90,
+     91
+    ]
+   },
+   "project_area": {
+    "before": 17656.0,
+    "after": 17656.0,
+    "after_kind": "same",
+    "before_raw": "17,656.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     92
+    ]
+   },
+   "site_area": {
+    "before": 17656.0,
+    "after": 17656.0,
+    "after_kind": "same",
+    "before_raw": "17,656.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     93
+    ]
+   },
+   "floor_area": {
+    "before": 54694.58,
+    "after": 54974.81,
+    "after_kind": "value",
+    "before_raw": "54,694.58",
+    "after_raw": "54,974.81",
+    "note": null,
+    "lines": [
+     94
+    ]
+   },
+   "scale": {
+    "lines": [
+     95,
+     96,
+     97
+    ],
+    "note": null,
+    "after": {
+     "units_total": 411,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "년 임대 및 공공분양",
+       "count": 411,
+       "unit": "세대",
+       "raw": "년 임대 및 공공분양 411세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "년 임대 및 공공분양"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(10년 임대 및 공공분양 411세대 14~25층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 411,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "년 임대",
+       "count": 411,
+       "unit": "세대",
+       "raw": "년 임대 411세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "년 임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(10년 임대 411세대 14~25층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  70,
+  102
+ ],
+ "mode": "table"
+}

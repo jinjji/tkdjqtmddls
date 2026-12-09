@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001578383329833000",
+ "notice_no": "국토교통부고시 제2020-2호",
+ "date": "2020-01-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-2호(공공주택건설 사업계획 승인<인천검단 AA34BL>)",
+ "text_source": "data/pdf_text/00000000000000001578383329833000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA34BL 공공주택 건설사업(국민임대)",
+   "blocks": [
+    "AA34"
+   ],
+   "name_line": 36,
+   "location": {
+    "before": null,
+    "after": "인천광역시 서구 인천검단지구 내 AA34BL",
+    "lines": [
+     41
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 55778.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "55,778.00m2",
+    "note": null,
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 55778.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "55,778.00m2",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 131803.61,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "131,803.61m2",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1746,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 1746,
+       "unit": "세대",
+       "raw": "국민임대 1,746세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 16,
+     "raw": "아파트 16개동(국민임대 1,746세대, 25층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  54
+ ],
+ "mode": "single"
+}

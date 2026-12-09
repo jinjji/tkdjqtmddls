@@ -1,0 +1,115 @@
+{
+ "content_id": "I0000000000000001640838441181000",
+ "notice_no": "국토교통부고시 제2021-1508호",
+ "date": "2022-01-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1508호(공공주택건설 사업계획 변경승인(철원철원 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001640838441181000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "철원철원 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "강원도 철원군 화지리 45-5번지 일원",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 3516.0,
+    "after": 3519.7,
+    "after_kind": "value",
+    "before_raw": "3,516.00",
+    "after_raw": "3,519.70",
+    "note": "증 3.70",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 3516.0,
+    "after": 3519.7,
+    "after_kind": "value",
+    "before_raw": "3,516.00",
+    "after_raw": "3,519.70",
+    "note": "증 3.70",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 5932.24,
+    "after": 6650.54,
+    "after_kind": "value",
+    "before_raw": "5,932.24",
+    "after_raw": "6,650.54",
+    "note": "증 718.30",
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     38,
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 90,
+       "unit": "세대",
+       "raw": "행복주택 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 90세대, 지하1층~지상12층 이하) 및 부대복리시설· 도시재생시설(보건소)"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 90,
+       "unit": "세대",
+       "raw": "90세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 90세대, 지하1층~지상9층) 및 부 대복리시설· 도시재생시설(보건소)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  57
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001778487571207000",
+ "notice_no": "국토교통부고시 제2026-226호",
+ "date": "2026-05-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-226호(공공주택건설 사업계획 변경승인(석문국가산업단지 내 B-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001778487571207000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "석문국가산업단지 내 B-3BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "B-3"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "충청남도 당진시 석문면 삼봉리, 고대면 성산리 일원 (석문국가산업단지 내 B-3BL)",
+    "after": "좌 동",
+    "lines": [
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 63144.0,
+    "after": 63144.0,
+    "after_kind": "same",
+    "before_raw": "63,144.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 63144.0,
+    "after": 63144.0,
+    "after_kind": "same",
+    "before_raw": "63,144.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 145742.4,
+    "after": 145742.4,
+    "after_kind": "same",
+    "before_raw": "145,742.40",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 13,
+     "raw": "아파트 13개동 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

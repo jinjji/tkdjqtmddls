@@ -1,0 +1,43 @@
+{
+ "content_id": "00000000000000001608021434755000",
+ "notice_no": "국토교통부고시 제2020-946호",
+ "date": "2020-12-17",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-946호(공공주택건설 사업계획 승인 및 지형도면(화성향남2 A22BL)",
+ "text_source": "data/pdf_text/00000000000000001608021434755000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": "화성향남2 A22BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A22"
+   ],
+   "name_line": 9,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale_hint": {
+    "lines": [
+     23
+    ],
+    "raw": [
+     "ᄋ 사 업 규 모 : 아파트 6개동(행복주택 445세대 16층 이하) 및 부대‧복리시설"
+    ]
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  1692
+ ],
+ "mode": "table"
+}

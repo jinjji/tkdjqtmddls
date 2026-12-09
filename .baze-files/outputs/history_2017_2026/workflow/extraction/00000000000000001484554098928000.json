@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001484554098928000",
+ "notice_no": "국토교통부고시 제2017-46호",
+ "date": "2017-01-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-46호(공공주택<행복주택> 건설사업계획 변경승인<화성동탄2지구 A82BL>)",
+ "text_source": "data/pdf_text/00000000000000001484554098928000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성동탄2지구 A82BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A82"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "경기도 화성시 동탄면 일원 화성동탄 지구 택지개발사업 내 (2) A82BL",
+    "after": "좌 동",
+    "lines": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 21756.0,
+    "after": 21756.0,
+    "after_kind": "same",
+    "before_raw": "21,756.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 21756.0,
+    "after": 21756.0,
+    "after_kind": "same",
+    "before_raw": "21,756.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 46645.68,
+    "after": 48384.98,
+    "after_kind": "value",
+    "before_raw": "46,645.68",
+    "after_raw": "48,384.98",
+    "note": "증 1,739.30",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24
+    ],
+    "note": null,
+    "after": {
+     "units_total": 820,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 820,
+       "unit": "세대",
+       "raw": "행복주택 820세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "3개동(행복주택 820세대, 17~20층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 820,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 820,
+       "unit": "세대",
+       "raw": "행복주택 820세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 820세대, 아파트 12~20층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  33
+ ],
+ "mode": "table"
+}

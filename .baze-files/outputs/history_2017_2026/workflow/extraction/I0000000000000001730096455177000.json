@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001730096455177000",
+ "notice_no": "국토교통부고시 제2024-570호",
+ "date": "2024-10-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-570호(공공주택건설 사업계획 변경승인(철원갈말2))",
+ "text_source": "data/pdf_text/I0000000000000001730096455177000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "철원갈말2(행복주택) 공동주택 건설사업 (변경없음)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "강원도 철원군 갈말읍 신철원리 641-6일원",
+    "after": "좌 동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 4722.94,
+    "after": 4444.99,
+    "after_kind": "value",
+    "before_raw": "4,722.94",
+    "after_raw": "4,444.99",
+    "note": "감 277.95",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 4722.94,
+    "after": 4444.99,
+    "after_kind": "value",
+    "before_raw": "4,722.94",
+    "after_raw": "4,444.99",
+    "note": "감 277.95",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 8775.12,
+    "after": 10003.84,
+    "after_kind": "value",
+    "before_raw": "8,775.12",
+    "after_raw": "10,003.84",
+    "note": "증 1,228.72",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 및 부대복리시설, 공공업무시설 철근콘크리트 라멘구조"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  80
+ ],
+ "mode": "table"
+}

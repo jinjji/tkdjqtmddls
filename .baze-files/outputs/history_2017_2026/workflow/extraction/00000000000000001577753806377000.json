@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001577753806377000",
+ "notice_no": "국토교통부고시 제2019-897호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-897호(공공주택건설 사업계획 승인<밀양가곡 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753806377000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "밀양가곡 공공주택건설 사업계획(행복주택)",
+   "blocks": [],
+   "name_line": 31,
+   "location": {
+    "before": null,
+    "after": "경상남도 밀양시 가곡동 662-77번지 일원",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5875.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,875.00m2",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 5875.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,875.00m2",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 9114.27,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,114.27m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     43
+    ],
+    "note": null,
+    "after": {
+     "units_total": 104,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 104,
+       "unit": "세대",
+       "raw": "행복주택 104세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 104세대, 15층 이하) 및 공공시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  49
+ ],
+ "mode": "single"
+}

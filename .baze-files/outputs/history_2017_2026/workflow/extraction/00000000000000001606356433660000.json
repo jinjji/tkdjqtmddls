@@ -1,0 +1,113 @@
+{
+ "content_id": "00000000000000001606356433660000",
+ "notice_no": "국토교통부고시 제2020-843호",
+ "date": "2020-11-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-843호(공공주택건설사업계획 변경승인 (대전용문 행복주택)",
+ "text_source": "data/pdf_text/00000000000000001606356433660000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전용문 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 31,
+   "location": {
+    "before": "대전광역시 서구 용문동 254-4번지 154",
+    "after": "좌 동 관 보",
+    "lines": [
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ]
+   },
+   "project_area": {
+    "before": 2501.8,
+    "after": 2507.5,
+    "after_kind": "value",
+    "before_raw": "2,501.80",
+    "after_raw": "2,507.50",
+    "note": "증 5.70",
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": 2501.8,
+    "after": 2507.5,
+    "after_kind": "value",
+    "before_raw": "2,501.80",
+    "after_raw": "2,507.50",
+    "note": "증 5.70",
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": 4374.64,
+    "after": 4480.73,
+    "after_kind": "value",
+    "before_raw": "4,374.64",
+    "after_raw": "4,480.73",
+    "note": "증 106.09",
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48,
+     49,
+     50
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 80,
+       "unit": "호",
+       "raw": "80호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 (80호, 지하2~13층)"
+    },
+    "before": {
+     "units_total": 80,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 80,
+       "unit": "호",
+       "raw": "80호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 (80호, 지하2~12층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  56
+ ],
+ "mode": "table"
+}

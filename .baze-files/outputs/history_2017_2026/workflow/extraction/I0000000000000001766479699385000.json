@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001766479699385000",
+ "notice_no": "국토교통부고시 제2025-838호",
+ "date": "2025-12-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-838호(공공주택건설 사업계획 변경 승인(의정부법조타운 S-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001766479699385000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "S-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 의정부시 고산동 일원 (의정부법조타운 공공주택지구 내 S2BL)",
+    "after": "좌 동",
+    "lines": [
+     33,
+     34,
+     35
+    ]
+   },
+   "project_area": {
+    "before": 25403.0,
+    "after": 26383.0,
+    "after_kind": "value",
+    "before_raw": "25,403.00m2",
+    "after_raw": "26,383.00m2",
+    "note": "증 980.00",
+    "lines": [
+     36
+    ]
+   },
+   "site_area": {
+    "before": 25403.0,
+    "after": 26383.0,
+    "after_kind": "value",
+    "before_raw": "25,403.00m2",
+    "after_raw": "26,383.00m2",
+    "note": "증 980.00",
+    "lines": [
+     37
+    ]
+   },
+   "floor_area": {
+    "before": 79004.91,
+    "after": 80993.22,
+    "after_kind": "value",
+    "before_raw": "79,004.91m2",
+    "after_raw": "80,993.22m2",
+    "note": "증 1,988.31",
+    "lines": [
+     38
+    ]
+   },
+   "scale": {
+    "lines": [
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "note": "감 4개동 증 21세대",
+    "after": {
+     "units_total": 560,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환공공임대",
+       "count": 560,
+       "unit": "세대",
+       "raw": "분양전환공공임대 560세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환공공임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(분양전환공공임대 560세대, 지하2층~지상 25층) 및 부대‧복리시설·근린생활시설"
+    },
+    "before": {
+     "units_total": 539,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환공공임대",
+       "count": 539,
+       "unit": "세대",
+       "raw": "분양전환공공임대 539세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환공공임대"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(분양전환공공임대 539세대, 지하2층~지상 25층) 및 부대‧복리시설·근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  52
+ ],
+ "mode": "table"
+}

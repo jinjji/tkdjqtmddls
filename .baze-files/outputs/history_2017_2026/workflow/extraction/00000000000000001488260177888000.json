@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001488260177888000",
+ "notice_no": "국토교통부고시 제2017-118호",
+ "date": "2017-03-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-118호(공공주택<행복주택>건설사업계획 변경승인<오산청호 2BL>)",
+ "text_source": "data/pdf_text/00000000000000001488260177888000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "산청호 2BL 공공주택(행 주택)건설사업 오                               복",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 30,
+   "location": {
+    "before": "경기도 산시 청호동 오 산청호지구 내 2BL) 오",
+    "after": "좌동",
+    "lines": [
+     41,
+     42,
+     43
+    ]
+   },
+   "project_area": {
+    "before": 11939.3,
+    "after": 11939.3,
+    "after_kind": "same",
+    "before_raw": "11,939.30m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "site_area": {
+    "before": 11939.3,
+    "after": 11939.3,
+    "after_kind": "same",
+    "before_raw": "11,939.30m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "floor_area": {
+    "before": 25088.65,
+    "after": 25233.67,
+    "after_kind": "value",
+    "before_raw": "25,088.65m2",
+    "after_raw": "25,233.67m2",
+    "note": "증145.02m2",
+    "lines": [
+     46
+    ]
+   },
+   "scale": {
+    "lines": [
+     47,
+     48,
+     49,
+     50
+    ],
+    "note": "세",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동 복"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "2개동(행 파트 주택 448 대, 복 15 ) 및 부대 리시설층"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  17,
+  60
+ ],
+ "mode": "table"
+}

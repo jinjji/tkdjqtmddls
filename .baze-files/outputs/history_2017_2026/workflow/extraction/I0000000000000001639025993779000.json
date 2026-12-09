@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001639025993779000",
+ "notice_no": "국토교통부고시 제2021-1328호",
+ "date": "2021-12-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1328호(공공주택(행복주택) 건설사업계획 변경승인(봉화해저지구))",
+ "text_source": "data/pdf_text/I0000000000000001639025993779000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "봉화해저지구 공공주택(행복주택)건설사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "경상북도 봉화군 봉화읍 해저리 104-2번지 일원",
+    "after": "경상북도 봉화군 봉화읍 해저리 1243번지 일원",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 6766.0,
+    "after": 6772.9,
+    "after_kind": "value",
+    "before_raw": "6,766.00",
+    "after_raw": "6,772.90",
+    "note": "증) 6.9m2",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 6656.0,
+    "after": 6.663,
+    "after_kind": "value",
+    "before_raw": "6,656.00",
+    "after_raw": "6.663.00",
+    "note": "증) 7.0m2",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 4104.5,
+    "after": 4104.5,
+    "after_kind": "same",
+    "before_raw": "4,104.50",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 90,
+       "unit": "세대",
+       "raw": "행복주택 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 90세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  37
+ ],
+ "mode": "table"
+}

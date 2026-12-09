@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001498090369223000",
+ "notice_no": "국토교통부고시 제2017-415호",
+ "date": "2017-06-23",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-415호(공공주택<행복주택>건설사업계획 변경 승인<의령동동 A-5BL>)",
+ "text_source": "data/pdf_text/00000000000000001498090369223000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의령동동 A-5BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 51,
+   "location": {
+    "before": "경상남도 의령군 의령읍 동동리·무전리 일원 (의령동동 택지개발지구 내 공동주택용지 A-5BL)",
+    "after": "좌동",
+    "lines": [
+     62,
+     63,
+     64,
+     65
+    ]
+   },
+   "project_area": {
+    "before": 13545.0,
+    "after": 13545.0,
+    "after_kind": "same",
+    "before_raw": "13,545.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     66
+    ]
+   },
+   "site_area": {
+    "before": 13545.0,
+    "after": 13545.0,
+    "after_kind": "same",
+    "before_raw": "13,545.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     67
+    ]
+   },
+   "floor_area": {
+    "before": 10154.6,
+    "after": 11132.28,
+    "after_kind": "value",
+    "before_raw": "10,154.60m2",
+    "after_raw": "11,132.28m2",
+    "note": "증 977.68m2",
+    "lines": [
+     68
+    ]
+   },
+   "scale": {
+    "lines": [
+     69,
+     70
+    ],
+    "note": "증 2세대",
+    "after": {
+     "units_total": 196,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 196,
+       "unit": "세대",
+       "raw": "행복주택 196세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "2개동(행복주택 196세대, 14~18층) 및 부대시설"
+    },
+    "before": {
+     "units_total": 194,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 194,
+       "unit": "세대",
+       "raw": "행복주택 194세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "2개동(행복주택 194세대, 아파트 14~18층) 및 부대시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  45,
+  77
+ ],
+ "mode": "table"
+}

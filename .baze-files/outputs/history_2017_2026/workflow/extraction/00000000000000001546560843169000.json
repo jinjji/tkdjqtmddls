@@ -1,0 +1,82 @@
+{
+ "content_id": "00000000000000001546560843169000",
+ "notice_no": "국토교통부고시 제2018-1008호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1008호(공공주택건설 사업계획 승인〈행정중심복합도시 UR2〉)",
+ "text_source": "data/pdf_text/00000000000000001546560843169000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 6-4생활권 UR2 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 69,
+   "location": {
+    "before": null,
+    "after": "세종특별자치시 연기면 해밀리 산 10-1임 일원(6-4생활권 UR2)",
+    "lines": [
+     78
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 16990.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "16,990.00m2",
+    "note": null,
+    "lines": [
+     79
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 16990.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "16,990.00m2",
+    "note": null,
+    "lines": [
+     80
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 76240.47,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "76,240.47m2",
+    "note": null,
+    "lines": [
+     81
+    ]
+   },
+   "scale": {
+    "lines": [
+     82
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "지하 2층, 지상 7층 주상복합 1개동 (1~2층 : 근린생활시설, 3~7층 : 행복주택)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  63,
+  89
+ ],
+ "mode": "single"
+}

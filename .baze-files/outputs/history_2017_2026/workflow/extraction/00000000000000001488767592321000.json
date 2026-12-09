@@ -1,0 +1,113 @@
+{
+ "content_id": "00000000000000001488767592321000",
+ "notice_no": "국토교통부고시 제2017-127호",
+ "date": "2017-03-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-127호(공공주택<행복주택, 국민임대>건설사업계획 변경승인<성남고등>)",
+ "text_source": "data/pdf_text/00000000000000001488767592321000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남고등 A-1BL 공공주택건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "성남시 성남고등 공공주택지구 내 A-1BL",
+    "after": "좌동",
+    "lines": [
+     20
+    ]
+   },
+   "project_area": {
+    "before": 40479.0,
+    "after": 40479.0,
+    "after_kind": "same",
+    "before_raw": "40,479.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 40479.0,
+    "after": 40479.0,
+    "after_kind": "same",
+    "before_raw": "40,479.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 91372.74,
+    "after": 92449.38,
+    "after_kind": "value",
+    "before_raw": "91,372.74m2",
+    "after_raw": "92,449.38m2",
+    "note": "증1,076.64m2",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1520,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1040,
+       "unit": "세대",
+       "raw": "행복주택 1,040세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 480,
+       "unit": "세대",
+       "raw": "국민임대 480세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대"
+     ],
+     "buildings": 11,
+     "raw": "11개동(행복주택 1,040세대, 국민임대 480세대, 11~15층) 및 부대 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  31
+ ],
+ "mode": "table"
+}

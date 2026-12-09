@@ -1,0 +1,80 @@
+{
+ "content_id": "I0000000000000001713852427268000",
+ "notice_no": "국토교통부고시 제2024-215호",
+ "date": "2024-04-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-215호(공공주택건설 사업계획 변경 승인(남양주진접2 B-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001713852427268000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주진접2 B-1BL 공공주건설사업(공공분양)",
+   "blocks": [
+    "B-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 내각리, 연평리 일원 남양주진접2 공공주택지구 내 B-1BL 나 사업면적 : 12,414.00m2",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 12414.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "12,414.00m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 36401.69,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "36,401.69m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24
+    ],
+    "note": null,
+    "after": {
+     "units_total": 236,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 236,
+       "unit": "호",
+       "raw": "236호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "공동주택 3개동(236호, 26~29층) 및 부대복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  33
+ ],
+ "mode": "single"
+}

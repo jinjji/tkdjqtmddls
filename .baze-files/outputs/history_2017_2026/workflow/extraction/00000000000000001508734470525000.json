@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001508734470525000",
+ "notice_no": "국토교통부고시 제2017-687호",
+ "date": "2017-10-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-687호(공공주택건설사업계획 변경승인<대구옥포지구 A-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001508734470525000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구옥포지구 A-3BL 공공주택건설사업",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 37,
+   "location": {
+    "before": "대구옥포 보금자리주택지구 내 A-3BL",
+    "after": "대구옥포 공공주택지구 내 A-3BL",
+    "lines": [
+     45,
+     46
+    ]
+   },
+   "project_area": {
+    "before": 34855.0,
+    "after": 34855.0,
+    "after_kind": "same",
+    "before_raw": "34,855.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": 34855.0,
+    "after": 128.0,
+    "after_kind": "value",
+    "before_raw": "관 34,855.00",
+    "after_raw": "128 보 좌 동",
+    "note": "2017. 10. 24.(화요일) -",
+    "lines": [
+     48,
+     50,
+     51
+    ]
+   },
+   "floor_area": {
+    "before": 71114.21,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "71,114.21",
+    "after_raw": null,
+    "note": "81,184.67 증 10,070.46",
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     53,
+     54,
+     55
+    ],
+    "note": "및 감 9세대",
+    "after": {
+     "units_total": 688,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 688,
+       "unit": "세대",
+       "raw": "688세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "공공분양 아파트 8개동(688세대, 10∼18층) 부대.복리시설"
+    },
+    "before": {
+     "units_total": 697,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 697,
+       "unit": "세대",
+       "raw": "697세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 11,
+     "raw": "공공분양 아파트 11개동(697세대, 10∼18층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  31,
+  60
+ ],
+ "mode": "table"
+}

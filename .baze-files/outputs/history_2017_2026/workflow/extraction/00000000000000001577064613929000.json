@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001577064613929000",
+ "notice_no": "국토교통부고시 제2019-812호",
+ "date": "2019-12-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-812호(공공주택건설 사업계획 변경승인<포항일월 1BL 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577064613929000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "포항일월 1BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 15,
+   "location": {
+    "before": "경상북도 포항시 남구 일월동 679-3번지 일원",
+    "after": "경상북도 포항시 남구 일월동 679-458번지 일원",
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 10184.0,
+    "after": 18508.0,
+    "after_kind": "value",
+    "before_raw": "10,184.00",
+    "after_raw": "18,508.00",
+    "note": "증) 8,324.00",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 9830.0,
+    "after": 18147.0,
+    "after_kind": "value",
+    "before_raw": "9,830.00",
+    "after_raw": "18,147.00",
+    "note": "증) 8,317.00",
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 10841.05,
+    "after": 24197.56,
+    "after_kind": "value",
+    "before_raw": "10,841.05",
+    "after_raw": "24,197.56",
+    "note": "증) 13,356.51",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34,
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": 460,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 460,
+       "unit": "세대",
+       "raw": "행복주택 460세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 460세대, 1~13층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 270,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 270,
+       "unit": "세대",
+       "raw": "행복주택 270세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 270세대, 1~20층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  8,
+  176
+ ],
+ "mode": "table"
+}

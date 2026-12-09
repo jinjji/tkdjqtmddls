@@ -1,0 +1,121 @@
+{
+ "content_id": "I0000000000000001780971023245000",
+ "notice_no": "국토교통부고시 제2026-270호",
+ "date": "2026-06-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-270호(공공주택건설 사업계획 변경승인(고양창릉 S-4BL))",
+ "text_source": "data/pdf_text/I0000000000000001780971023245000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양창릉 S-4BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "S-4"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 고양시 덕양구 원흥동, 동산동 일원 (고양창릉 공공주택지구 내 S-4BL)",
+    "after": "좌 동",
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 58343.0,
+    "after": 58343.0,
+    "after_kind": "same",
+    "before_raw": "58,343.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 58343.0,
+    "after": 58343.0,
+    "after_kind": "same",
+    "before_raw": "58,343.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 141585.43,
+    "after": 143534.63,
+    "after_kind": "value",
+    "before_raw": "141,585.43",
+    "after_raw": "143,534.63m2",
+    "note": "증 1,949.20m2",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "note": "사업규모 변경",
+    "after": {
+     "units_total": 1024,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1024,
+       "unit": "세대",
+       "raw": "공공분양 1,024세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 16,
+     "raw": "아파트 16개동 (공공분양 1,024세대, 지하2층~지상29층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 1024,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1024,
+       "unit": "호",
+       "raw": "공공분양 1,024호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 16,
+     "raw": "아파트 16개동 (공공분양 1,024호, 지하1층~지상29층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

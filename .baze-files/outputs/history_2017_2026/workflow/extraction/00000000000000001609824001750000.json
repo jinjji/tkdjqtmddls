@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001609824001750000",
+ "notice_no": "국토교통부고시 제2020-1227호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1227호(공공주택건설 사업계획 승인(제주아라 고령자복지주택)",
+ "text_source": "data/pdf_text/00000000000000001609824001750000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주아라 고령자복지주택 건설공사(영구임대)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "제주특별자치도 제주시 아라1동 6135번지",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 26475.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,475.80m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 26475.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,475.80m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 34411.51,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "34,411.51m2(증축연면적 : 1,975.76m2)",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 24,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "고령자복지주택",
+       "count": 24,
+       "unit": "세대",
+       "raw": "고령자복지주택 24세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "고령자복지주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(고령자복지주택 24세대, 6층 이하) 및 사회복지시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  26
+ ],
+ "mode": "single"
+}

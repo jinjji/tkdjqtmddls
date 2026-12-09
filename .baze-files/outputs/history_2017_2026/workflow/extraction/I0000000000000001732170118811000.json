@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001732170118811000",
+ "notice_no": "국토교통부고시 제2024-650호",
+ "date": "2024-11-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-650호(공공주택건설 사업계획 변경승인(울산다운2 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001732170118811000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 고령자복지주택 건설공사(영구임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "울산광역시 울주군 범서읍 척과리 일원 울산다운2 공공주택지구내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 6000.0,
+    "after": 6000.0,
+    "after_kind": "same",
+    "before_raw": "6,000.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 6000.0,
+    "after": 6000.0,
+    "after_kind": "same",
+    "before_raw": "6,000.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 9495.08,
+    "after": 9513.94,
+    "after_kind": "value",
+    "before_raw": "9,495.08",
+    "after_raw": "9,513.94",
+    "note": "증 18.86",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 및 사회복지시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  51
+ ],
+ "mode": "table"
+}

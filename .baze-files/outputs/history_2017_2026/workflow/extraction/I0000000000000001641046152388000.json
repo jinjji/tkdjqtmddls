@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001641046152388000",
+ "notice_no": "국토교통부고시 제2021-1561호",
+ "date": "2022-01-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1561호(공공주택건설 사업계획 변경승인(고양장항 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001641046152388000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양장항 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "경기도 고양시 일산동구 장항동 일원 (고양장항 공공주택지구 내 A-2BL)",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 22.245,
+    "after": 22.245,
+    "after_kind": "same",
+    "before_raw": "22.245.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 22.245,
+    "after": 22.245,
+    "after_kind": "same",
+    "before_raw": "22.245.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 82576.69,
+    "after": 83715.41,
+    "after_kind": "value",
+    "before_raw": "82,576.69",
+    "after_raw": "83,715.41",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 650,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 650,
+       "unit": "세대",
+       "raw": "신혼희망타운 650세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (신혼희망타운 650세대, 14∼29층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 650,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 650,
+       "unit": "세대",
+       "raw": "신혼희망타운 650세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (신혼희망타운 650세대, 12∼29층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,45 @@
+{
+ "content_id": "00000000000000001609824076881000",
+ "notice_no": "국토교통부고시 제2020-1200호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1200호(공공주택건설 사업계획 승인 및 지형도면 고시 등(국토지리정보원 공공청사 및 행복주택)",
+ "text_source": "data/pdf_text/00000000000000001609824076881000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": "국토지리정보원 공공청사 및 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 19,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale_hint": {
+    "lines": [
+     36,
+     829,
+     1503
+    ],
+    "raw": [
+     "ᄋ 사 업 규 모 : 아파트 1개동(행복주택 236호, 수원휴먼주택 4호, 19층) 및 부대‧복리시설,",
+     "설치한다. 단, 500세대 미만의 소규모 단",
+     "설치한다. 단, 500세대 미만의 소규모 단"
+    ]
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  2435
+ ],
+ "mode": "table"
+}

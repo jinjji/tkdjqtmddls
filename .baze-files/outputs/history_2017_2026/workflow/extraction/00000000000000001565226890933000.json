@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001565226890933000",
+ "notice_no": "국토교통부고시 제2019-419호",
+ "date": "2019-08-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-419호(공공주택 건설사업계획 변경승인<옹진백령지구 마을정비형공공주택사업>)",
+ "text_source": "data/pdf_text/00000000000000001565226890933000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "옹진백령지구 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 28,
+   "location": {
+    "before": "인천광역시 옹진군 백령면 진촌리 948-3번지 일원",
+    "after": "좌 동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 9155.0,
+    "after": 9161.9,
+    "after_kind": "value",
+    "before_raw": "9,155.0",
+    "after_raw": "9,161.9",
+    "note": "증 6.9",
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 9155.0,
+    "after": 9161.9,
+    "after_kind": "value",
+    "before_raw": "9,155.0",
+    "after_raw": "9,161.9",
+    "note": "증 6.9",
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 4071.61,
+    "after": 4591.341,
+    "after_kind": "value",
+    "before_raw": "4,071.61",
+    "after_raw": "4,591.341",
+    "note": "증 519.731",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동 철근콘크리트조 및"
+    },
+    "before": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 30,
+       "unit": "호",
+       "raw": "영구임대 30호"
+      },
+      {
+       "type": "국민임대",
+       "count": 50,
+       "unit": "호",
+       "raw": "국민임대 50호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (영구임대 30호, 국민임대 50호, 3∼4층) 및 부대.복리시설 철골구조, 철근콘크리트"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  55
+ ],
+ "mode": "table"
+}

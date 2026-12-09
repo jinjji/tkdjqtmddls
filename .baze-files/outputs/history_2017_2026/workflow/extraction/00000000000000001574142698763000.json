@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001574142698763000",
+ "notice_no": "국토교통부고시 제2019-649호",
+ "date": "2019-11-21",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-649호(공공주택건설사업계획 변경승인<양산사송지구 A-1블록>)",
+ "text_source": "data/pdf_text/00000000000000001574142698763000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양산사송 A-1블록 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 24,
+   "location": {
+    "before": "경상남도 양산시 동면 사송리, 내송리 양산사송 공공주택지구 내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     31,
+     32,
+     33
+    ]
+   },
+   "project_area": {
+    "before": 63359.0,
+    "after": 63359.0,
+    "after_kind": "same",
+    "before_raw": "63,359.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "site_area": {
+    "before": 63359.0,
+    "after": 63359.0,
+    "after_kind": "same",
+    "before_raw": "63,359.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 150623.23,
+    "after": 157018.75,
+    "after_kind": "value",
+    "before_raw": "150,623.23",
+    "after_raw": "157,018.75",
+    "note": null,
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1188,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1188,
+       "unit": "세대",
+       "raw": "1,188세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 18,
+     "raw": "아파트 18개동(1,188세대, 11∼20층) 및 부대복리시설"
+    },
+    "before": {
+     "units_total": 1188,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1188,
+       "unit": "세대",
+       "raw": "1,188세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 21,
+     "raw": "아파트 21개동(1,188세대, 8∼20층) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  18,
+  47
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001485849443757000",
+ "notice_no": "국토교통부고시 제2017-83호",
+ "date": "2017-02-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-83호(공공주택<행복주택> 건설사업계획 승인<인천산곡>)",
+ "text_source": "data/pdf_text/00000000000000001485849443757000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천산곡 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "인천광역시 부평구 산곡동 70-8번지 외 2필지",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 9854.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,854.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 9807.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,807.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 19582.22,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,582.22m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 350,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 350,
+       "unit": "세대",
+       "raw": "350세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(350세대, 7~20층) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  46
+ ],
+ "mode": "single"
+}

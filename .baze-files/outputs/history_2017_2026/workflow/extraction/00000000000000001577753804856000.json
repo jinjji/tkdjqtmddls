@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001577753804856000",
+ "notice_no": "국토교통부고시 제2019-838호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-838호(공공주택건설 사업계획 승인<양주회천 A-18BL>)",
+ "text_source": "data/pdf_text/00000000000000001577753804856000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양주회천지구 A-18BL 공공주택 건설사업",
+   "blocks": [
+    "A-18"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경기도 양주시 회정동 일원",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 75011.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "75,011.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 75011.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "75,011.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 205049.25,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "205,049.25m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1304,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 1304,
+       "unit": "세대",
+       "raw": "공공분양 1,304세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 18,
+     "raw": "공동주택 18개동(공공분양 1,304세대, 11~29층) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  24
+ ],
+ "mode": "single"
+}

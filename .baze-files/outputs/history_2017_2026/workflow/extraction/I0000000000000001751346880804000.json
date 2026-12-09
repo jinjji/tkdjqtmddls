@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001751346880804000",
+ "notice_no": "국토교통부고시 제2025-379호",
+ "date": "2025-07-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-379호(공공주택건설 사업계획 승인(화성동탄2 C-27BL))",
+ "text_source": "data/pdf_text/I0000000000000001751346880804000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성동탄2 C-27BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "C-27"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 동탄면 일원(화성동탄2 공공주택지구 내 C-27BL)",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 45583.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "45,583.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 45583.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "45,583.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 87184.62,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "87,184.62m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22,
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 90,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 473,
+       "unit": "세대",
+       "raw": "공공분양 473세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 90,
+       "unit": "호",
+       "raw": "90호"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공분양 473세대, 1~20층), 오피스텔 1개동(90호, 18층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  36
+ ],
+ "mode": "single"
+}

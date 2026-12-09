@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001736319205744000",
+ "notice_no": "국토교통부고시 제2025-10호",
+ "date": "2025-01-13",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-10호(공공주택건설 사업계획 승인(행정중심복합도시 5-2생활권 L3BL))",
+ "text_source": "data/pdf_text/I0000000000000001736319205744000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 5-2생활권 L3BL 공공주택건설사업 (통합공공임대)",
+   "blocks": [
+    "L3"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "세종특별자치시 연동면 다솜리 179-1임 일원 (행정중심복합도시 5-2생활권 내 L3BL)",
+    "lines": [
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 27136.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "27,136.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 27136.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "27,136.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 54041.17,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "54,041.17m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 619,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 619,
+       "unit": "세대",
+       "raw": "619세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동(총 619세대, 지하1층~지상15층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  35
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,48 @@
+{
+ "content_id": "00000000000000001612921927141000",
+ "notice_no": "국토교통부고시 제2021-182호",
+ "date": "2021-02-16",
+ "type": "정정고시",
+ "title": "국토교통부고시제2021-182호(공공주택(행복주택) 건설사업계획 변경승인 및 지형도면 고시 중일부정정(강릉교동H-1BL)",
+ "text_source": "data/pdf_text/00000000000000001612921927141000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "H-1"
+   ],
+   "name_line": null,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     60
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "B=9m, L=112m, A=1,140.7m2"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  70
+ ],
+ "mode": "single"
+}

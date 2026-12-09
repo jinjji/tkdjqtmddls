@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001697077290199000",
+ "notice_no": "국토교통부고시 제2023-576호",
+ "date": "2023-10-17",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-576호(공공주택건설 사업계획 경미한 변경 (경북의성 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001697077290199000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경북의성 공공주택건설사업 (행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "경상북도 의성군 안계면 용기리 484-34번지 일원 6,411.40",
+    "after": "6,052.80",
+    "lines": [
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": 218.4,
+    "after": 6052.8,
+    "after_kind": "value",
+    "before_raw": "(도로면적 218.40m2 포함) 6,193.00",
+    "after_raw": "(도로면적 제외) 6,052.80",
+    "note": "감 140.20",
+    "lines": [
+     29,
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 5045.13,
+    "after": 5042.63,
+    "after_kind": "value",
+    "before_raw": "5,045.13",
+    "after_raw": "5,042.63",
+    "note": "감 2.50",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34,
+     35
+    ],
+    "note": "-",
+    "after": null,
+    "before": {
+     "units_total": 98,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 98,
+       "unit": "호",
+       "raw": "행복주택 98호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "공동주택 3개동 (행복주택 98호, 4~7층) 및 부대·복리시설 철근콘크리트 벽식구조"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  167
+ ],
+ "mode": "table"
+}

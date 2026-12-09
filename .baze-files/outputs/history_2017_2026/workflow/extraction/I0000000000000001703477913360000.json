@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001703477913360000",
+ "notice_no": "국토교통부고시 제2023-897호",
+ "date": "2023-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-897호(공공주택건설 사업계획 승인(충남도청(내포) 신도시 RH12BL))",
+ "text_source": "data/pdf_text/I0000000000000001703477913360000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충남도청(내포) 신도시 RH12BL 공공주택 건설사업",
+   "blocks": [
+    "RH12"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "충청남도 홍성군 홍북읍 일원",
+    "lines": [
+     12
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 93472.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "93,472.00m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 93472.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "93,472.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 288789.84,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "288,789.84m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "scale": {
+    "lines": [
+     16
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1706,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공임대",
+       "count": 1706,
+       "unit": "세대",
+       "raw": "공공임대 1,706세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대"
+     ],
+     "buildings": 19,
+     "raw": "아파트 19개동(공공임대 1,706세대, 15∼26층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  22
+ ],
+ "mode": "single"
+}

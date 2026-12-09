@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001577925523226000",
+ "notice_no": "국토교통부고시 제2019-957호",
+ "date": "2020-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-957호(공공주택건설 사업계획 승인<영동부용 고령자복지주택>)",
+ "text_source": "data/pdf_text/00000000000000001577925523226000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "영동부용 고령자복지주택 건설공사(영구임대/국민임대)",
+   "blocks": [],
+   "name_line": 44,
+   "location": {
+    "before": null,
+    "after": "충북 영동군 영동읍 부용리 85번지 외1필지",
+    "lines": [
+     55
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,900.00m2",
+    "note": null,
+    "lines": [
+     56
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,900.00m2",
+    "note": null,
+    "lines": [
+     57
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 11802.61,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,802.61m2",
+    "note": null,
+    "lines": [
+     58
+    ]
+   },
+   "scale": {
+    "lines": [
+     59
+    ],
+    "note": null,
+    "after": {
+     "units_total": 208,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 168,
+       "unit": "세대",
+       "raw": "영구임대 168세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 40,
+       "unit": "세대",
+       "raw": "국민임대 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 168세대, 국민임대 40세대, 15층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  38,
+  65
+ ],
+ "mode": "single"
+}

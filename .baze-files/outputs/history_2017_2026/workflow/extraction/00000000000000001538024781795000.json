@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001538024781795000",
+ "notice_no": "국토교통부고시 제2018-569호",
+ "date": "2018-09-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-569호(공공주택사업 변경승인 및 지형도면 등 고시〈강화새시장〉)",
+ "text_source": "data/pdf_text/00000000000000001538024781795000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "강화새시장 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 29,
+   "location": {
+    "before": null,
+    "after": "인천광역시 강화군 강화읍 신문리 226번지 일원",
+    "lines": [
+     34
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 3032.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "(기정) 3,032.00m2",
+    "note": null,
+    "lines": [
+     35
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 3032.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "(기정) 3,032.00m2",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 2600.83,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "(기정) 2,600.83m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     41
+    ],
+    "note": null,
+    "after": {
+     "units_total": 40,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 40,
+       "unit": "세대",
+       "raw": "40세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(40세대, 6층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  364
+ ],
+ "mode": "single"
+}

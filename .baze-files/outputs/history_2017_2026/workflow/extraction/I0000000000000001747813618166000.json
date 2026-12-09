@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001747813618166000",
+ "notice_no": "국토교통부고시 제2025-254호",
+ "date": "2025-05-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-254호(대구죽전 공공주택건설 사업계획 변경 승인)",
+ "text_source": "data/pdf_text/I0000000000000001747813618166000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구죽전 행복주택 건설사업 (변경없음)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "대구광역시 달서구 죽전동 74-23일원",
+    "after": "(좌 동)",
+    "lines": [
+     23
+    ]
+   },
+   "project_area": {
+    "before": 2892.5,
+    "after": 2895.3,
+    "after_kind": "value",
+    "before_raw": "2,892.50",
+    "after_raw": "2,895.30",
+    "note": "증 2.80m2",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 2405.7,
+    "after": 2410.3,
+    "after_kind": "value",
+    "before_raw": "2,405.70",
+    "after_raw": "2,410.30",
+    "note": "증 4.60m2",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 486.8,
+    "after": 485.0,
+    "after_kind": "value",
+    "before_raw": "486.80 4,980.95",
+    "after_raw": "485.00 (좌 동)",
+    "note": "감 1.80m2 -",
+    "lines": [
+     26,
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": "감 0.11% 감 0.26% - 감 0.03% -",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "55.43 136.69 (좌 동) 16.56 (좌 동)"
+    },
+    "before": {
+     "units_total": 50,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 50,
+       "unit": "호",
+       "raw": "행복주택 50호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "55.54 136.95 399.06 16.59 아파트 1개동(행복주택 50호, 7층), 부대‧복리시설, 사회적경제지원센터"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  47
+ ],
+ "mode": "table"
+}

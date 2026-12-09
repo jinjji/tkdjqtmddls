@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001640593674579000",
+ "notice_no": "국토교통부고시 제2021-1466호",
+ "date": "2021-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1466호(공공주택건설 사업계획 변경승인 및 지형도면 고시(송파방이))",
+ "text_source": "data/pdf_text/I0000000000000001640593674579000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "송파방이 일자리연계형 창업지원주택 복합개발사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "서울특별시 송파구 방이동 52-2번지 일원",
+    "after": "좌동",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 11276.8,
+    "after": 11276.8,
+    "after_kind": "same",
+    "before_raw": "11,276.80",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 4346.7,
+    "after": 4346.7,
+    "after_kind": "same",
+    "before_raw": "복합시설 4,346.70m2 근린공원 6,930.10m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     23,
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 27284.37,
+    "after": 27544.42,
+    "after_kind": "value",
+    "before_raw": "복합시설 27,284.37m2 공영주차장 11,921.60m2",
+    "after_raw": "복합시설 27,544.42m2 공영주차장 11,911.39m2",
+    "note": "증 260.05 감 10.21",
+    "lines": [
+     26,
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": "증 57.24 -",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "근린공원 경로당 및 기계실 423.47m2 좌동"
+    },
+    "before": {
+     "units_total": 160,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 160,
+       "unit": "세대",
+       "raw": "행복주택 160세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "근린공원 경로당 및 기계실 366.23m2 복합시설 (아파트 2개동 (행복주택 160세대, 17층) 및 부대 복리시설, 공공시설, 창업지원시설, 근린생활시설) 및 공영주차장, 근린공원"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  399
+ ],
+ "mode": "table"
+}

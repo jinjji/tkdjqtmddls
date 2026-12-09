@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001689240780121000",
+ "notice_no": "국토교통부고시 제2023-429호",
+ "date": "2023-07-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-429호(공공주택건설 사업계획 변경승인(남해고현 고령자 복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001689240780121000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남해고현 고령자복지주택 건설사업(영구임대 60호)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경상남도 남해군 고현면 대사리 911-1,5,13,912-1,8,9,913번지 일원",
+    "after": "좌 동",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 4900.0,
+    "after": 4867.0,
+    "after_kind": "value",
+    "before_raw": "4,900.00",
+    "after_raw": "4,867.00",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 4900.0,
+    "after": 4871.0,
+    "after_kind": "value",
+    "before_raw": "4,900.00",
+    "after_raw": "4,871.00",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 4796.75,
+    "after": 4796.75,
+    "after_kind": "same",
+    "before_raw": "4,796.75",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 60,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 60,
+       "unit": "세대",
+       "raw": "영구임대 60세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "연립주택 2개동(영구임대 60세대, 4층 이하) 및 사회복지시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  102
+ ],
+ "mode": "table"
+}

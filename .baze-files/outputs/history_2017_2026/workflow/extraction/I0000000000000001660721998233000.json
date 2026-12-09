@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001660721998233000",
+ "notice_no": "국토교통부고시 제2022-481호",
+ "date": "2022-08-22",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2022-481호(공공주택건설 사업계획 경미한 변경 (행정중심복합도시 4-2생활권 M3BL))",
+ "text_source": "data/pdf_text/I0000000000000001660721998233000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업 (신혼희망타운) (변경없음)",
+   "blocks": [
+    "M3"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "세종특별자치시 금남면 집현리 785-20 일원",
+    "after": "좌 동",
+    "lines": [
+     17
+    ]
+   },
+   "project_area": {
+    "before": 28256.0,
+    "after": 28256.0,
+    "after_kind": "same",
+    "before_raw": "28,256.00m2",
+    "after_raw": "좌 동",
+    "note": "도로면적 257.00m2 포함",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 28256.0,
+    "after": 27999.0,
+    "after_kind": "value",
+    "before_raw": "28,256.00m2",
+    "after_raw": "27,999.00m2",
+    "note": "감257.00m2",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 77045.64,
+    "after": 77044.92,
+    "after_kind": "value",
+    "before_raw": "77,045.64m2",
+    "after_raw": "77,044.92m2",
+    "note": "감0.72m2",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "note": ". 공공분양 398호 . 행복주택 199호",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "20층) 좌 동"
+    },
+    "before": {
+     "units_total": 597,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 597,
+       "unit": "호",
+       "raw": "신혼희망타운 597호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 7,
+     "raw": "7개동 (신혼희망타운 597호, 12 ~ 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  32
+ ],
+ "mode": "table"
+}

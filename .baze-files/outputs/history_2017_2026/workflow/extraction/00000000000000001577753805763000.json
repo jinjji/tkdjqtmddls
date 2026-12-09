@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001577753805763000",
+ "notice_no": "국토교통부고시 제2019-878호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-878호(공공주택건설 사업계획 승인<인천가정2 A-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001577753805763000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천가정2 A-3BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 21,
+   "location": {
+    "before": null,
+    "after": "인천가정2 공공주택사업지구 내 A-3BL",
+    "lines": [
+     26
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 6500.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,500.00m2",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 6500.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,500.00m2",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 15751.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "15,751.00m2",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30
+    ],
+    "note": null,
+    "after": {
+     "units_total": 246,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 246,
+       "unit": "세대",
+       "raw": "행복주택 246세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "아파트 2동(행복주택 246세대, 20층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  15,
+  37
+ ],
+ "mode": "single"
+}

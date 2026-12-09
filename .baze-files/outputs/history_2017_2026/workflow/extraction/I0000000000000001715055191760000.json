@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001715055191760000",
+ "notice_no": "국토교통부고시 제2024-243호",
+ "date": "2024-05-10",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-243호(공공주택건설 사업계획 승인 (부산모라 복합개발사업) )",
+ "text_source": "data/pdf_text/I0000000000000001715055191760000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산모라 복합개발사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "부산시 사상구 모라동 656-6번지 일원",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4004.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,004.60m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4004.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,004.60m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 10692.68,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,692.68m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 94,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 94,
+       "unit": "세대",
+       "raw": "94세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(94세대, 지하1층∼지상15층) 및 업무.부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

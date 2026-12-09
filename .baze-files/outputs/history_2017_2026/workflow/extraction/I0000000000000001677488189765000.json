@@ -1,0 +1,124 @@
+{
+ "content_id": "I0000000000000001677488189765000",
+ "notice_no": "국토교통부고시 제2023-121호",
+ "date": "2023-03-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-121호(공공주택 건설사업계획 변경승인(전남곡성 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001677488189765000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "전남곡성 마을정비형 공공주택사업(영구·국민·행복)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "전라남도 곡성군 곡성읍 묘천리 44번지 일원",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   "project_area": {
+    "before": 9551.0,
+    "after": 9551.0,
+    "after_kind": "same",
+    "before_raw": "9,551.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": 9551.0,
+    "after": 9462.0,
+    "after_kind": "value",
+    "before_raw": "9,551.00",
+    "after_raw": "9,462.00",
+    "note": "감 89.00",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 6379.89,
+    "after": 6403.59,
+    "after_kind": "value",
+    "before_raw": "6,379.89",
+    "after_raw": "6,403.59",
+    "note": "증 23.70",
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 32,
+       "unit": "세대",
+       "raw": "영구임대 32세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 40,
+       "unit": "세대",
+       "raw": "국민임대 40세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 48,
+       "unit": "세대",
+       "raw": "행복주택 48세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대",
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (영구임대 32세대, 국민임대 40세대, 행복주택 48세대, 8층 이하) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  55
+ ],
+ "mode": "table"
+}

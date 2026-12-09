@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001775088463789000",
+ "notice_no": "국토교통부고시 제2026-165호",
+ "date": "2026-04-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-165호(공공주택건설 사업계획(변경) 승인(대전연축 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001775088463789000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전연축 A-1BL 공공주택 건설사업 (통합공공임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "대전광역시 대덕구 연축동 249번지 일원 (대전연축 도시개발사업구역 내 A-1BL)",
+    "after": "좌동",
+    "lines": [
+     25,
+     26,
+     27
+    ]
+   },
+   "project_area": {
+    "before": 16716.0,
+    "after": 16716.0,
+    "after_kind": "same",
+    "before_raw": "16,716.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": 16716.0,
+    "after": 16716.0,
+    "after_kind": "same",
+    "before_raw": "16,716.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 47985.11,
+    "after": 48174.55,
+    "after_kind": "value",
+    "before_raw": "47,985.11m2",
+    "after_raw": "48,174.55m2",
+    "note": "증 189.44",
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  44
+ ],
+ "mode": "table"
+}

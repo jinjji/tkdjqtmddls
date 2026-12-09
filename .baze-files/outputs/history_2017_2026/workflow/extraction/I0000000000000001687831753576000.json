@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001687831753576000",
+ "notice_no": "국토교통부고시 제2023-362호",
+ "date": "2023-06-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-362호(공공주택건설 사업계획 변경승인(인제서화 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001687831753576000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인제서화 고령자 복지주택 건설사업 (영구임대, 국민임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "강원도 인제군 서화면 천도리 586, 586-7번지 일원",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2638.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,638.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2638.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,638.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 6017.76,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "(기정) 6,017.76m2, (변경) 6,157.67m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20,
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 40,
+       "unit": "세대",
+       "raw": "40세대"
+      },
+      {
+       "count": 30,
+       "unit": "세대",
+       "raw": "30세대"
+      },
+      {
+       "count": 10,
+       "unit": "세대",
+       "raw": "10세대"
+      },
+      {
+       "count": 80,
+       "unit": "세대",
+       "raw": "80세대"
+      }
+     ],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동((영구임대-고령자(40세대), 국민임대-고령자(30세대), 국민임대-(10세대)_총 80세대, 11층 이하)) 및 사회복지시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  57
+ ],
+ "mode": "single"
+}

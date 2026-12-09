@@ -1,0 +1,57 @@
+{
+ "content_id": "I0000000000000001628573568364000",
+ "notice_no": "국토교통부고시 제2021-1015호",
+ "date": "2021-08-13",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2021-1015호(공공주택(행복주택) 건설사업계획 변경(경미한 사항)(산청신안 행복주택) )",
+ "text_source": "data/pdf_text/I0000000000000001628573568364000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 산청신안 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": 30,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "민임대",
+       "count": 30,
+       "unit": "세대",
+       "raw": "민임대 30세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "민임대"
+     ],
+     "buildings": null,
+     "raw": "좌동 - 민임대 30세대, 12층) 및 부대시설 면사무소(3층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  295
+ ],
+ "mode": "single"
+}

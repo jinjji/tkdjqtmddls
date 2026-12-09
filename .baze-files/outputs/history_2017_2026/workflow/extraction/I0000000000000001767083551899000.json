@@ -1,0 +1,25 @@
+{
+ "content_id": "I0000000000000001767083551899000",
+ "notice_no": "국토교통부고시 제2025-990호",
+ "date": "2026-01-07",
+ "type": "승인취소",
+ "title": "국토교통부고시제2025-990호(공공주택건설 사업계획 승인 취소(석문국가산단 B-6BL))",
+ "text_source": "data/pdf_text/I0000000000000001767083551899000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "석문국가산단 B-6BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "B-6"
+   ],
+   "name_line": 10,
+   "location": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  19
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001515399580322000",
+ "notice_no": "국토교통부고시 제2017-1005호",
+ "date": "2018-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-1005호(공공주택〈행복주택〉 건설사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001515399580322000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "당진우강송산지구 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "충청남도 당진시 우강면 송산리 689번지",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 9511.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,511.20m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 9511.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,511.20m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 14065.46,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,065.46m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 250,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 250,
+       "unit": "세대",
+       "raw": "행복주택 250세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 250세대, 지하1층/지상12~15층) / 부대복리시설 및 지역편의시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  141
+ ],
+ "mode": "single"
+}

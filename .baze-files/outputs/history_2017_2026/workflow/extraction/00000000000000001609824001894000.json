@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001609824001894000",
+ "notice_no": "국토교통부고시 제2020-1233호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1233호(공공주택건설사업계획 승인(안성삼죽)",
+ "text_source": "data/pdf_text/00000000000000001609824001894000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안성삼죽 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 39,
+   "location": {
+    "before": null,
+    "after": "경기도 안성시 삼죽면 용월리 398-1번지 일원",
+    "lines": [
+     44
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 8284.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,284.00m2",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 8284.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,284.00m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5339.94,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,339.94m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(100세대, 4층~8층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  33,
+  56
+ ],
+ "mode": "single"
+}

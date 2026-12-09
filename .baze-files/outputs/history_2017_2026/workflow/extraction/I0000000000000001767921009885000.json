@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001767921009885000",
+ "notice_no": "국토교통부고시 제2026-26호",
+ "date": "2026-01-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-26호(공공주택건설 사업계획 변경승인(인천계양 A9BL))",
+ "text_source": "data/pdf_text/I0000000000000001767921009885000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천계양 A9BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A9"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "인천광역시 계양구 귤현동, 동양동, 박촌동, 병방동, 상야동 일원 (인천계양 테크노밸리 공공주택지구 내 A9BL)",
+    "after": "인천광역시 계양구 동양동 일원 (인천계양 테크노밸리 공공주택지구 내 A9BL)",
+    "lines": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 22632.0,
+    "after": 22632.0,
+    "after_kind": "same",
+    "before_raw": "22,632.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 22632.0,
+    "after": 22632.0,
+    "after_kind": "same",
+    "before_raw": "22,632.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 67613.37,
+    "after": 66867.25,
+    "after_kind": "value",
+    "before_raw": "67,613.37m2",
+    "after_raw": "66,867.25m2",
+    "note": "감 746.12m2",
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": "감 2호",
+    "after": {
+     "units_total": 475,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 475,
+       "unit": "호",
+       "raw": "475호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 9,
+     "raw": "아파트 9개동(475호, 지하2층∼15층) 및 부대·복리시설"
+    },
+    "before": {
+     "units_total": 477,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 477,
+       "unit": "호",
+       "raw": "477호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 9,
+     "raw": "아파트 9개동(477호, 지하2층∼15층) 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  55
+ ],
+ "mode": "table"
+}

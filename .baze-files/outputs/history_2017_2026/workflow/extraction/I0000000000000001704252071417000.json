@@ -1,0 +1,28 @@
+{
+ "content_id": "I0000000000000001704252071417000",
+ "notice_no": "국토교통부고시 제2024-11호",
+ "date": "2024-01-08",
+ "type": "정정고시",
+ "title": "국토교통부고시제2024-11호(공공주택건설 사업계획 승인(하남교산지구 B-3BL) 중 정정)",
+ "text_source": "data/pdf_text/I0000000000000001704252071417000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "머리글을 찾지 못해 파일 앞부분을 사용",
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "B-3"
+   ],
+   "name_line": null
+  }
+ ],
+ "section": "headless_prefix",
+ "section_lines": [
+  1,
+  27
+ ],
+ "mode": null
+}

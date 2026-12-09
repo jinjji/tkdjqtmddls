@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001573628352609000",
+ "notice_no": "국토교통부고시 제2019-620호",
+ "date": "2019-11-15",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-620호(공공주택건설 사업계획 승인<김포마송 B-7BL>)",
+ "text_source": "data/pdf_text/00000000000000001573628352609000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김포마송 B-7BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "B-7"
+   ],
+   "name_line": 39,
+   "location": {
+    "before": null,
+    "after": "김포마송 택지개발지구 내 B-7BL",
+    "lines": [
+     44
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 22241.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,241.70m2",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 22241.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,241.70m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 57065.65,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,065.65m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": 712,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 712,
+       "unit": "세대",
+       "raw": "국민임대 712세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(국민임대 712세대, 16층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  33,
+  157
+ ],
+ "mode": "single"
+}

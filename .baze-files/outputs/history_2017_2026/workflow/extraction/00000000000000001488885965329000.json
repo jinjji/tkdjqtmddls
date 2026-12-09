@@ -1,0 +1,138 @@
+{
+ "content_id": "00000000000000001488885965329000",
+ "notice_no": "국토교통부고시 제2017-120호",
+ "date": "2017-03-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-120호(공공주택<행복주택, 국민임대, 영구임대>건설사업계획변경승인<군포송정 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001488885965329000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "군포송정 A-1BL 공공주택건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 23,
+   "location": {
+    "before": "군포시공공주택지구 군포송정 대야미동, 도마교동내",
+    "after": "A-1BL일원 좌동",
+    "lines": [
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 20219.8,
+    "after": 20219.8,
+    "after_kind": "same",
+    "before_raw": "20,219.80",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 20219.8,
+    "after": 20219.8,
+    "after_kind": "same",
+    "before_raw": "20,219.80",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 40610.89,
+    "after": 41123.78,
+    "after_kind": "value",
+    "before_raw": "40,610.89",
+    "after_raw": "41,123.78",
+    "note": "증 512.89",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "국민임대 15~25층)",
+    "after": {
+     "units_total": 120,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 480,
+       "unit": "세대",
+       "raw": "행복주택 480세대"
+      },
+      {
+       "type": "세대, 영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "세대, 영구임대 120세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 120,
+       "unit": "세대",
+       "raw": "120세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택",
+      "세대, 영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 480세대, 120세대, 영구임대 120세대, 및 부대 복리시설"
+    },
+    "before": {
+     "units_total": 600,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 480,
+       "unit": "세대",
+       "raw": "행복주택 480세대"
+      },
+      {
+       "type": "국민임대 영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "국민임대 영구임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대 영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 480세대, 국민임대 영구임대 120세대, 14~25층) 및 부대 복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  17,
+  45
+ ],
+ "mode": "table"
+}

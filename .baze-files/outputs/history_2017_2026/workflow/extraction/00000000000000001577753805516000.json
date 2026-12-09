@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001577753805516000",
+ "notice_no": "국토교통부고시 제2019-870호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-870호(공공주택건설 사업계획 변경승인<수서역세권 A2BL 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753805516000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수서역세권 공공주택지구 내 A2BL 공공주택건설사업",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 14,
+   "location": {
+    "before": "서울특별시 강남구 수서동, 자곡동 일원",
+    "after": "좌 동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 25519.0,
+    "after": 25519.0,
+    "after_kind": "same",
+    "before_raw": "25,519.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 25519.0,
+    "after": 25519.0,
+    "after_kind": "same",
+    "before_raw": "25,519.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 74331.09,
+    "after": 73422.52,
+    "after_kind": "value",
+    "before_raw": "74,331.09m2",
+    "after_raw": "73,422.52m2",
+    "note": "감 908.57m2",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29
+    ],
+    "note": "층수조정",
+    "after": {
+     "units_total": 1080,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1080,
+       "unit": "호",
+       "raw": "행복주택 1,080호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(행복주택 1,080호, 7~15층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 1080,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1080,
+       "unit": "호",
+       "raw": "행복주택 1,080호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 11,
+     "raw": "아파트 11개동(행복주택 1,080호, 5~17층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  8,
+  37
+ ],
+ "mode": "table"
+}

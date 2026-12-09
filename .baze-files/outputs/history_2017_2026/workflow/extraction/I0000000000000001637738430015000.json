@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001637738430015000",
+ "notice_no": "국토교통부고시 제2021-1282호",
+ "date": "2021-11-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1282호(공공주택건설 사업계획 승인 및 지형도면 등 고시(전남곡성 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001637738430015000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "전남곡성 마을정비형 공공주택건설사업(영구·국민임대, 행복주택)",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "전라남도 곡성군 곡성읍 묘천리 44번지 일원",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 9518.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,518.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 9518.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,518.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 6379.89,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,379.89m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20,
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 32,
+       "unit": "세대",
+       "raw": "영구임대 32세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 40,
+       "unit": "세대",
+       "raw": "국민임대 40세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 48,
+       "unit": "세대",
+       "raw": "행복주택 48세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대",
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 및 부대 복리시설 (영구임대 32세대, 국민임대 40세대, 행복주택 48세대, 8층 이하)"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  256
+ ],
+ "mode": "single"
+}

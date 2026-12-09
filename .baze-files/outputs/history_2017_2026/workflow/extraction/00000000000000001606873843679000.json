@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001606873843679000",
+ "notice_no": "국토교통부고시 제2020-865호",
+ "date": "2020-12-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-865호(공공주택건설 사업계획 변경승인(관악봉천 H-2BL)",
+ "text_source": "data/pdf_text/00000000000000001606873843679000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "관악봉천 H-2BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "H-2"
+   ],
+   "name_line": 47,
+   "location": {
+    "before": "서울특별시관악구 봉천동 180-5번지",
+    "after": "좌동",
+    "lines": [
+     57,
+     58,
+     59
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": 1296.0,
+    "after": 1301.0,
+    "after_kind": "value",
+    "before_raw": "1,296.00",
+    "after_raw": "1,301.00",
+    "note": "증 5.00",
+    "lines": [
+     60
+    ]
+   },
+   "floor_area": {
+    "before": 1712.61,
+    "after": 1308.91,
+    "after_kind": "value",
+    "before_raw": "1,712.61",
+    "after_raw": "1,308.91",
+    "note": "감 403.7",
+    "lines": [
+     61
+    ]
+   },
+   "scale": {
+    "lines": [
+     62,
+     63,
+     64
+    ],
+    "note": "감 10세대",
+    "after": {
+     "units_total": 36,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 36,
+       "unit": "세대",
+       "raw": "행복주택 36세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "공동주택(기숙사) 1개동 (행복주택 36세대, 4층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "공동주택(기숙사) 1개동 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  41,
+  90
+ ],
+ "mode": "table"
+}

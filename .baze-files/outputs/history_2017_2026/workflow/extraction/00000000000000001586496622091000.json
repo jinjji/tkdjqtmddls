@@ -1,0 +1,93 @@
+{
+ "content_id": "00000000000000001586496622091000",
+ "notice_no": "국토교통부고시 제2020-323호",
+ "date": "2020-04-13",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-323호(공공주택건설 사업계획 승인(전남곡성 지역수요맞춤형) 및 지형도면)",
+ "text_source": "data/pdf_text/00000000000000001586496622091000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "전남곡성 1BL 지역수요맞춤형 공공주택건설사업(국민임대)",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 54,
+   "location": {
+    "before": null,
+    "after": "전라남도 곡성군 옥과면 옥과리 236-4번지 일원",
+    "lines": [
+     59
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 9837.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,837.00m2",
+    "note": null,
+    "lines": [
+     60
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 9837.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,837.00m2",
+    "note": null,
+    "lines": [
+     61
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 8365.17,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,365.17m2",
+    "note": null,
+    "lines": [
+     62
+    ]
+   },
+   "scale": {
+    "lines": [
+     63
+    ],
+    "note": null,
+    "after": {
+     "units_total": 120,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 120,
+       "unit": "세대",
+       "raw": "120세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(120세대, 지상4∼6층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  44,
+  162
+ ],
+ "mode": "single"
+}

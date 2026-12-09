@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001577753806680000",
+ "notice_no": "국토교통부고시 제2019-906호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-906호(공공주택건설 사업계획 승인<제주삼도이동 H-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001577753806680000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주삼도이동 H-1BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "H-1"
+   ],
+   "name_line": 24,
+   "location": {
+    "before": null,
+    "after": "제주특별자치도 제주시 삼도이동 1172-3등 4필지",
+    "lines": [
+     29
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1582.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,582.00m2",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1582.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,582.00m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 4082.06,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,082.06m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": 60,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 60,
+       "unit": "세대",
+       "raw": "행복주택 60세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 60세대, 11층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  18,
+  41
+ ],
+ "mode": "single"
+}

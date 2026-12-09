@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001606376916089000",
+ "notice_no": "국토교통부고시 제2020-855호",
+ "date": "2020-11-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-855호(공공주택 건설사업계획 변경승인(서귀포성산)",
+ "text_source": "data/pdf_text/00000000000000001606376916089000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서귀포성산지구 국민임대주택 건설사업",
+   "blocks": [],
+   "name_line": 40,
+   "location": {
+    "before": "서귀포 성산읍 고성리 1141-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     47,
+     48,
+     49
+    ]
+   },
+   "project_area": {
+    "before": 26658.0,
+    "after": 26658.0,
+    "after_kind": "same",
+    "before_raw": "26,658.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "site_area": {
+    "before": 25375.0,
+    "after": 25375.0,
+    "after_kind": "same",
+    "before_raw": "25,375.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "floor_area": {
+    "before": 19506.72,
+    "after": 19286.86,
+    "after_kind": "value",
+    "before_raw": "19,506.72",
+    "after_raw": "19,286.86",
+    "note": "감 219.86",
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     53,
+     54,
+     55
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 346,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 346,
+       "unit": "세대",
+       "raw": "국민임대 346세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (국민임대 346세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  164
+ ],
+ "mode": "table"
+}

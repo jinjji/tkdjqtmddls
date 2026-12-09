@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001758785464334000",
+ "notice_no": "국토교통부고시 제2025-538호",
+ "date": "2025-09-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-538호(공공주택건설 사업계획 승인(서울 영등포 S-1BL) )",
+ "text_source": "data/pdf_text/I0000000000000001758785464334000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울 영등포 공공주택지구 S-1BL 공동주택 건설사업(통합공공임대, 공공분양)",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "서울 영등포 공공주택지구 S-1BL",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 3627.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,627.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 3627.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,627.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 47011.67,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "47,011.67m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20,
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 267,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 90,
+       "unit": "호",
+       "raw": "통합공공임대 90호"
+      },
+      {
+       "type": "공공분양",
+       "count": 177,
+       "unit": "호",
+       "raw": "공공분양 177호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대",
+      "공공분양"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(통합공공임대 90호, 공공분양 177호, 지상7층~지상44층) 및 부대.복리시설, 근린생활시설, 업무시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  27
+ ],
+ "mode": "single"
+}

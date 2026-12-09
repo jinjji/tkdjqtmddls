@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001732087136994000",
+ "notice_no": "국토교통부고시 제2024-648호",
+ "date": "2024-11-25",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-648호(공공주택건설 사업계획 변경 승인(충북혁신 B9BL))",
+ "text_source": "data/pdf_text/I0000000000000001732087136994000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충북혁신 B9BL 공공주택 건설사업 (공공분양)",
+   "blocks": [
+    "B9"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "충청북도음성군맹동면동성리533일원 (충북 진천·음성혁신도시 내 B9BL)",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 52580.0,
+    "after": 52580.0,
+    "after_kind": "same",
+    "before_raw": "52,580.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 52580.0,
+    "after": 52580.0,
+    "after_kind": "same",
+    "before_raw": "52,580.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 160540.0,
+    "after": 161534.58,
+    "after_kind": "value",
+    "before_raw": "160,540.00m2",
+    "after_raw": "161,534.58",
+    "note": "증 994.58",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 998,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 998,
+       "unit": "세대",
+       "raw": "공공분양 998세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동 (공공분양 998세대, 지하2층∼지상25층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

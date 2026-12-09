@@ -1,0 +1,130 @@
+{
+ "content_id": "00000000000000001608705348426000",
+ "notice_no": "국토교통부고시 제2020-1041호",
+ "date": "2020-12-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1041호(공공주택건설 사업계획 변경승인(청주산단1 행복주택)",
+ "text_source": "data/pdf_text/00000000000000001608705348426000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청주산단1 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 36,
+   "location": {
+    "before": "충청북도 청주시 흥덕구 송정동 140-41 일원",
+    "after": "좌동",
+    "lines": [
+     49,
+     50,
+     51
+    ]
+   },
+   "project_area": {
+    "before": 10623.0,
+    "after": 10623.0,
+    "after_kind": "same",
+    "before_raw": "10,623.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     52
+    ]
+   },
+   "site_area": {
+    "before": 10623.0,
+    "after": 10623.0,
+    "after_kind": "same",
+    "before_raw": "10,623.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     53
+    ]
+   },
+   "floor_area": {
+    "before": 41985.23,
+    "after": 42406.06,
+    "after_kind": "value",
+    "before_raw": "41,985.23",
+    "after_raw": "42,406.06",
+    "note": "증 420.83",
+    "lines": [
+     54
+    ]
+   },
+   "scale": {
+    "lines": [
+     55,
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 552,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "부대·복리시설 행복주택",
+       "count": 552,
+       "unit": "호",
+       "raw": "부대·복리시설 행복주택 552호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 552,
+       "unit": "호",
+       "raw": "552호"
+      }
+     ],
+     "housing_types": [
+      "부대·복리시설 행복주택"
+     ],
+     "buildings": 3,
+     "raw": "552호 / 아파트 3개동 및 부대·복리시설 행복주택 552호(17~22층), 근린생활시설(1층), 근로자복지관(4층)"
+    },
+    "before": {
+     "units_total": 552,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "부대·복리시설 행복주택",
+       "count": 552,
+       "unit": "호",
+       "raw": "부대·복리시설 행복주택 552호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 552,
+       "unit": "호",
+       "raw": "552호"
+      }
+     ],
+     "housing_types": [
+      "부대·복리시설 행복주택"
+     ],
+     "buildings": 3,
+     "raw": "552호 / 아파트 3개동 및 부대·복리시설 행복주택 552호(19~24층), 근린생활시설(1층), 근로자복지관(4층) 철근콘크리트 벽식구조 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  70
+ ],
+ "mode": "table"
+}

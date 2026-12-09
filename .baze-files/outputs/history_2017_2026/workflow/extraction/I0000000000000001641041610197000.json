@@ -1,0 +1,27 @@
+{
+ "content_id": "I0000000000000001641041610197000",
+ "notice_no": "국토교통부고시 제2021-1553호",
+ "date": "2022-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1553호(공공주택건설 사업계획 승인(성남금토 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001641041610197000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "성남금토 A-2BL 공공주택 건설사업(국민+영구임대)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 10
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": null
+}

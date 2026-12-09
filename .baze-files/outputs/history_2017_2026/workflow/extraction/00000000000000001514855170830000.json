@@ -1,0 +1,94 @@
+{
+ "content_id": "00000000000000001514855170830000",
+ "notice_no": "국토교통부고시 제2017-973호",
+ "date": "2018-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-973호(공공주택〈행복주택〉 건설사업계획 승인 및 지형도면〈화성상리〉)",
+ "text_source": "data/pdf_text/00000000000000001514855170830000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성상리지구 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 19,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 상리 봉담읍 616번지",
+    "lines": [
+     25
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 11071.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,071.40",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 11071.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,071.40",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 28218.25,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "28,218.25",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30
+    ],
+    "note": "1~20층)",
+    "after": {
+     "units_total": 450,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 450,
+       "unit": "세대",
+       "raw": "행복주택 450세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 450세대 및 부대ᆞ복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  13,
+  195
+ ],
+ "mode": "table"
+}

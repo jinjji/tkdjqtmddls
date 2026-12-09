@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001514855170407000",
+ "notice_no": "국토교통부고시 제2017-958호",
+ "date": "2018-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-958호(공공주택〈행복주택〉 건설사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001514855170407000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울잠실 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 25,
+   "location": {
+    "before": null,
+    "after": "서울특별시 송파구 잠실동 197-2, 197-6번지",
+    "lines": [
+     30
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1082.3,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,082.30m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1082.3,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,082.30m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 1630.22,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,630.22m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": 50,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 50,
+       "unit": "세대",
+       "raw": "행복주택 50세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 50세대, 지하1층/지상6층) / 부대복리시설 및 지역편의시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  55
+ ],
+ "mode": "single"
+}

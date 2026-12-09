@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001546560842216000",
+ "notice_no": "국토교통부고시 제2018-987호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-987호(공공주택건설 사업계획 승인〈울산다운2 A-5BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546560842216000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 A-5BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 24,
+   "location": {
+    "before": null,
+    "after": "울산다운2 공공주택지구 내 A-5BL",
+    "lines": [
+     29
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 28043.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "28,043.00m2",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 28043.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "28,043.00m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 60450.04,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "60,450.04m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": 701,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 701,
+       "unit": "세대",
+       "raw": "국민임대 701세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(국민임대 701세대, 25층 이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  18,
+  41
+ ],
+ "mode": "single"
+}

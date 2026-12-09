@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001785116238803000",
+ "notice_no": "국토교통부고시 제2026-399호",
+ "date": "2026-07-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-399호(공공주택건설 사업계획 변경승인(구리갈매역세권 A-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001785116238803000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "구리갈매역세권 A-3BL 공공주택 건설사업(분양전환공공임대)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 구리시 갈매동 일원 (구리갈매역세권 공공주택지구 내 A-3BL)",
+    "after": "좌 동",
+    "lines": [
+     31,
+     32,
+     33,
+     34
+    ]
+   },
+   "project_area": {
+    "before": 11762.0,
+    "after": 11762.0,
+    "after_kind": "same",
+    "before_raw": "11,762.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     35
+    ]
+   },
+   "site_area": {
+    "before": 11762.0,
+    "after": 11762.0,
+    "after_kind": "same",
+    "before_raw": "11,762.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     37
+    ]
+   },
+   "floor_area": {
+    "before": 38831.38,
+    "after": 38517.55,
+    "after_kind": "value",
+    "before_raw": "38,831.38",
+    "after_raw": "38,517.55",
+    "note": "감 313.83",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42,
+     43,
+     44
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 287,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환공공임대",
+       "count": 287,
+       "unit": "세대",
+       "raw": "분양전환공공임대 287세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환공공임대"
+     ],
+     "buildings": 5,
+     "raw": "공동주택 5개동 (분양전환공공임대 287세대, 12~20층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 287,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환공공임대",
+       "count": 287,
+       "unit": "세대",
+       "raw": "분양전환공공임대 287세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환공공임대"
+     ],
+     "buildings": 5,
+     "raw": "공동주택 5개동 (분양전환공공임대 287세대, 8~20층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  57
+ ],
+ "mode": "table"
+}

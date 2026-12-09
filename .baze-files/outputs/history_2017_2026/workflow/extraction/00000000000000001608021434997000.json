@@ -1,0 +1,132 @@
+{
+ "content_id": "00000000000000001608021434997000",
+ "notice_no": "국토교통부고시 제2020-953호",
+ "date": "2020-12-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-953호(공공주택건설 사업계획 변경승인(수원당수 A-4BL)",
+ "text_source": "data/pdf_text/00000000000000001608021434997000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수원당수 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 48,
+   "location": {
+    "before": "경기도 수원시 권선구 금곡동, 당수동 일원 공공주택지구 내 A-4BL)",
+    "after": "좌동",
+    "lines": [
+     55,
+     56,
+     57
+    ]
+   },
+   "project_area": {
+    "before": 28788.0,
+    "after": 28788.0,
+    "after_kind": "same",
+    "before_raw": "28,788.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     58
+    ]
+   },
+   "site_area": {
+    "before": 28788.0,
+    "after": 28788.0,
+    "after_kind": "same",
+    "before_raw": "28,788.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     59
+    ]
+   },
+   "floor_area": {
+    "before": 74661.63,
+    "after": 74541.57,
+    "after_kind": "value",
+    "before_raw": "74,661.63",
+    "after_raw": "74,541.57",
+    "note": null,
+    "lines": [
+     60
+    ]
+   },
+   "scale": {
+    "lines": [
+     61,
+     62,
+     63,
+     64,
+     65
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 610,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 610,
+       "unit": "세대",
+       "raw": "신혼희망타운 610세대"
+      },
+      {
+       "type": "복리시설 총",
+       "count": 610,
+       "unit": "세대",
+       "raw": "복리시설 총 610세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 406,
+       "unit": "세대",
+       "raw": "공공분양 406세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 204,
+       "unit": "세대",
+       "raw": "행복주택 204세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운",
+      "복리시설 총",
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 8,
+     "raw": "8개동(신혼희망타운 610세대, 15∼20층) 및 부대.복리시설 총 610세대(공공분양 406세대, 행복주택 204세대)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  39,
+  72
+ ],
+ "mode": "table"
+}

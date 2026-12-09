@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001606371404552000",
+ "notice_no": "국토교통부고시 제2020-27호",
+ "date": "2020-01-23",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-27호(공공주택건설 사업계획 변경승인<공주금흥>)",
+ "text_source": "data/pdf_text/00000000000000001606371404552000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "공주금흥 행복주택 건설사업 81",
+   "blocks": [],
+   "name_line": 45,
+   "location": {
+    "before": "충청남도 공주시 금흥동 311-3번지 일원",
+    "after": "충청남도 공주시 금흥동 311-8번지 일원",
+    "lines": [
+     54,
+     55,
+     56
+    ]
+   },
+   "project_area": {
+    "before": 77797.0,
+    "after": 7795.4,
+    "after_kind": "value",
+    "before_raw": "7,7797.00",
+    "after_raw": "7,795.40",
+    "note": "감 1.60",
+    "lines": [
+     57
+    ]
+   },
+   "site_area": {
+    "before": 77797.0,
+    "after": 7795.4,
+    "after_kind": "value",
+    "before_raw": "7,7797.00",
+    "after_raw": "7,795.40",
+    "note": "감 1.60",
+    "lines": [
+     58
+    ]
+   },
+   "floor_area": {
+    "before": 7777.86,
+    "after": 11716.83,
+    "after_kind": "value",
+    "before_raw": "7,777.86",
+    "after_raw": "11,716.83",
+    "note": "증 3,938.97",
+    "lines": [
+     59
+    ]
+   },
+   "scale": {
+    "lines": [
+     60
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "호",
+       "raw": "200호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(200호,12∼15층)"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "호",
+       "raw": "200호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(200호,11∼15층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  39,
+  214
+ ],
+ "mode": "table"
+}

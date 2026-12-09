@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001484726002532000",
+ "notice_no": "국토교통부고시 제2017-40호",
+ "date": "2017-01-20",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-40호(공공주택<행복주택> 건설사업계획 승인 및 지형도면 고시 등)",
+ "text_source": "data/pdf_text/00000000000000001484726002532000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산모라 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 37,
+   "location": {
+    "before": null,
+    "after": "부산광역시 사상구 모라동 1366-2",
+    "lines": [
+     45
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 7296.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,296.50m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 7296.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,296.50m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 19024.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,024.50m2",
+    "note": null,
+    "lines": [
+     48
+    ]
+   },
+   "scale": {
+    "lines": [
+     49
+    ],
+    "note": null,
+    "after": {
+     "units_total": 390,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 390,
+       "unit": "세대",
+       "raw": "행복주택 390세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 390세대, 12∼18층) / 부대복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  92
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001609892709679000",
+ "notice_no": "국토교통부고시 제2020-1214호",
+ "date": "2021-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1214호(공공주택건설 사업계획 승인(인천검단 AA13-2BL)",
+ "text_source": "data/pdf_text/00000000000000001609892709679000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA13-2BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "AA13-2"
+   ],
+   "name_line": 22,
+   "location": {
+    "before": null,
+    "after": "인천광역시 서구 원당동, 당하동, 블로동, 마전동 일원 인천검단지구 (인천검단 공공주택지구 내 AA13-2BL)",
+    "lines": [
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 57531.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,531.00m2",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 57531.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,531.00m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 149136.83,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "149,136.83m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": 964,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 964,
+       "unit": "세대",
+       "raw": "964세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 10,
+     "raw": "아파트 10개동(964세대, 20~25층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  16,
+  45
+ ],
+ "mode": "single"
+}

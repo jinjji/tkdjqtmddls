@@ -1,0 +1,110 @@
+{
+ "content_id": "00000000000000001544077824675000",
+ "notice_no": "국토교통부고시 제2018-741호",
+ "date": "2018-12-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-741호(공공주택건설 사업계획 변경승인<부산좌동 1BL>)",
+ "text_source": "data/pdf_text/00000000000000001544077824675000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산좌동 1BL 공공주택(행복주택)건설사업",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 36,
+   "location": {
+    "before": "부산광역시 해운대구 좌동 1427-1번지",
+    "after": "좌 동",
+    "lines": [
+     44
+    ]
+   },
+   "project_area": {
+    "before": 2261.4,
+    "after": 2261.4,
+    "after_kind": "same",
+    "before_raw": "2,261.40",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": 2261.4,
+    "after": 2261.4,
+    "after_kind": "same",
+    "before_raw": "2,261.40",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": 43.0,
+    "after": 8976.73,
+    "after_kind": "value",
+    "before_raw": "43 관 기 정 8,812.74",
+    "after_raw": "보 변 경 8,976.73",
+    "note": "비 고 증 163.99",
+    "lines": [
+     49,
+     51,
+     52,
+     53
+    ]
+   },
+   "scale": {
+    "lines": [
+     54,
+     55,
+     56
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 100,
+       "unit": "세대",
+       "raw": "행복주택 100세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 100세대, 15층) 및 부대복리시설, 업무시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  62
+ ],
+ "mode": "table"
+}

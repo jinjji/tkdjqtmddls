@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001577753806414000",
+ "notice_no": "국토교통부고시 제2019-898호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-898호(공공주택건설 사업계획 승인<부산대창 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753806414000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산대창 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 16,
+   "location": {
+    "before": null,
+    "after": "부산광역시 중구 대창동 일원",
+    "lines": [
+     21
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1778.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,778.50m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1778.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,778.50m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 13110.14,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,110.14m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 180,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 180,
+       "unit": "세대",
+       "raw": "행복주택 180세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "오피스텔 1개동(행복주택 180세대, 10,11,19층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  10,
+  33
+ ],
+ "mode": "single"
+}

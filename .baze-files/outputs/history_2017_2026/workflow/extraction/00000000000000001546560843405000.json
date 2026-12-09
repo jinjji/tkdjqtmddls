@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001546560843405000",
+ "notice_no": "국토교통부고시 제2018-1018호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1018호(공공주택건설 사업계획 승인〈서귀포중앙 행복주택〉)",
+ "text_source": "data/pdf_text/00000000000000001546560843405000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서귀포중앙 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 32,
+   "location": {
+    "before": null,
+    "after": "제주특별자치도 서귀포시 서귀동 269-4번지 일원",
+    "lines": [
+     38
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1704.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,704.80m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1704.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,704.80m2",
+    "note": null,
+    "lines": [
+     40
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 13294.62,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,294.62m2",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 80,
+       "unit": "세대",
+       "raw": "80세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(80세대, 9층이하) 및 공공업무시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  26,
+  51
+ ],
+ "mode": "single"
+}

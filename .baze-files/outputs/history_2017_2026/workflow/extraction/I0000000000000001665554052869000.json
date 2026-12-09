@@ -1,0 +1,115 @@
+{
+ "content_id": "I0000000000000001665554052869000",
+ "notice_no": "국토교통부고시 제2022-581호",
+ "date": "2022-10-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-581호(공공주택건설 사업계획 (2차)변경승인 및 지형도면 (변경)고시 (세종조치원))",
+ "text_source": "data/pdf_text/I0000000000000001665554052869000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "세종조치원 공공주택 건설사업(행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "세종특별자치시 조치원읍 원리 141-53, 151-3, 151-5",
+    "after": "세종특별자치시 조치원읍 원리 141-53, 141-73, 151-3,",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 4494.0,
+    "after": 4494.0,
+    "after_kind": "same",
+    "before_raw": "4,494.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 4494.0,
+    "after": 4494.0,
+    "after_kind": "same",
+    "before_raw": "4,494.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 13417.98,
+    "after": 12392.43,
+    "after_kind": "value",
+    "before_raw": "13,417.98",
+    "after_raw": "12,392.43",
+    "note": "감1,025.55",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "note": "세대수 감1호",
+    "after": {
+     "units_total": 151,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 151,
+       "unit": "세대",
+       "raw": "행복주택 151세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 151세대, 12∼13층) 및 부대.복리시설, 판매시설, 업무시설"
+    },
+    "before": {
+     "units_total": 152,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 152,
+       "unit": "세대",
+       "raw": "행복주택 152세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 152세대, 10∼12층) 및 부대.복리시설, 판매시설, 업무시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  171
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,122 @@
+{
+ "content_id": "I0000000000000001773375451340000",
+ "notice_no": "국토교통부고시 제2026-137호",
+ "date": "2026-03-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-137호(공공주택건설 사업계획 변경승인(부천종합운동장역세권 A2BL))",
+ "text_source": "data/pdf_text/I0000000000000001773375451340000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천종합운동장역세권 A2BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 부천시 오정구 여월동 98-5번지 일원 (부천종합운동장 일원 역세권 융·복합개발사업 도시개발구역 내 A2BL)",
+    "after": "좌 동",
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 19417.0,
+    "after": 20004.0,
+    "after_kind": "value",
+    "before_raw": "19,417.00",
+    "after_raw": "20,004.00",
+    "note": "증 587",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 19417.0,
+    "after": 20004.0,
+    "after_kind": "value",
+    "before_raw": "19,417.00",
+    "after_raw": "20,004.00",
+    "note": "증 587",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 54298.31,
+    "after": 54496.83,
+    "after_kind": "value",
+    "before_raw": "54,298.31",
+    "after_raw": "54,496.83",
+    "note": "증 198.52",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 550,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 550,
+       "unit": "세대",
+       "raw": "통합공공임대 550세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동 (통합공공임대 550세대, 지하3층∼지상13층) 및 부대·복리시설 철근콘크리트 벽식 및"
+    },
+    "before": {
+     "units_total": 527,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 527,
+       "unit": "세대",
+       "raw": "통합공공임대 527세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (통합공공임대 527세대, 지하3층∼지상13층) 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  52
+ ],
+ "mode": "table"
+}

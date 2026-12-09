@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001688455723423000",
+ "notice_no": "국토교통부고시 제2023-398호",
+ "date": "2023-07-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-398호(공공주택건설 사업계획 변경승인 (제주화북A22BL))",
+ "text_source": "data/pdf_text/I0000000000000001688455723423000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주화북A22BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "A22"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "제주특별자치도 제주시 화북동 1400번지 일원 (화북 상업지역 도시개발구역 내 A-22BL)",
+    "after": "좌동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 3390.0,
+    "after": 3440.0,
+    "after_kind": "value",
+    "before_raw": "3,390.00",
+    "after_raw": "3,440.00",
+    "note": "증 50",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 3390.0,
+    "after": 3440.0,
+    "after_kind": "value",
+    "before_raw": "3,390.00",
+    "after_raw": "3,440.00",
+    "note": "증 50",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 21479.58,
+    "after": 20590.11,
+    "after_kind": "value",
+    "before_raw": "21,479.58",
+    "after_raw": "20,590.11",
+    "note": "감 889.47",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": "세대수 감24호",
+    "after": {
+     "units_total": 272,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 272,
+       "unit": "세대",
+       "raw": "행복주택 272세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 272세대, 13층) 및 부대.복리시설, 판매시설, 노유자시설"
+    },
+    "before": {
+     "units_total": 296,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 296,
+       "unit": "세대",
+       "raw": "행복주택 296세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 296세대, 13층) 및 부대.복리시설, 판매시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

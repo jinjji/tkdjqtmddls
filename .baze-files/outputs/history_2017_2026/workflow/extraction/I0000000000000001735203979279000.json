@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001735203979279000",
+ "notice_no": "국토교통부고시 제2024-1033호",
+ "date": "2024-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-1033호(공공주택건설 사업계획 승인(과천과천 A-4BL))",
+ "text_source": "data/pdf_text/I0000000000000001735203979279000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "과천과천 A-4BL 공동주택 건설공사 (분양전환공공임대)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "과천과천 공공주택지구 내 A-4BL",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 23900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,900.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 23900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,900.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 91969.56,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "91,969.56m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 663,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 663,
+       "unit": "세대",
+       "raw": "663세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동(663세대, 8∼29층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  27
+ ],
+ "mode": "single"
+}

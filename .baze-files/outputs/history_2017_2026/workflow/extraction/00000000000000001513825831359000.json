@@ -1,0 +1,110 @@
+{
+ "content_id": "00000000000000001513825831359000",
+ "notice_no": "국토교통부고시 제2017-792호",
+ "date": "2017-12-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-792호(공공주택 건설사업계획 변경 승인<계룡대실 4BL>)",
+ "text_source": "data/pdf_text/00000000000000001513825831359000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "계룡대실도시개발지구 4BL 공공주택건설사업",
+   "blocks": [
+    "4"
+   ],
+   "name_line": 24,
+   "location": {
+    "before": "계룡시 농소리 일원 금암동, 두마면 7BL",
+    "after": "좌 동 4BL",
+    "lines": [
+     30,
+     31,
+     32
+    ]
+   },
+   "project_area": {
+    "before": 32544.0,
+    "after": 25785.0,
+    "after_kind": "value",
+    "before_raw": "32,544.00m2",
+    "after_raw": "25,785.00m2",
+    "note": "감) 6,579m2",
+    "lines": [
+     33
+    ]
+   },
+   "site_area": {
+    "before": 32544.0,
+    "after": 25785.0,
+    "after_kind": "value",
+    "before_raw": "32,544.00m2",
+    "after_raw": "25,785.00m2",
+    "note": "감) 6,579m2",
+    "lines": [
+     34
+    ]
+   },
+   "floor_area": {
+    "before": 41766.72,
+    "after": 61811.39,
+    "after_kind": "value",
+    "before_raw": "41,766.72m2",
+    "after_raw": "61,811.39m2",
+    "note": "증) 20,044.67m2",
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": "842호, 5.(화요일)",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동(국민,영구 16~20층) 및 부대・복리시설 43 2017. 12."
+    },
+    "before": {
+     "units_total": 626,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민,영구",
+       "count": 626,
+       "unit": "호",
+       "raw": "국민,영구 626호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민,영구"
+     ],
+     "buildings": 6,
+     "raw": "6개동(국민,영구 626호, 15~20층) 및 부대・복리시설 관 보"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  18,
+  47
+ ],
+ "mode": "table"
+}

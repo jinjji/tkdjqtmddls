@@ -1,0 +1,81 @@
+{
+ "content_id": "00000000000000001606110948605000",
+ "notice_no": "국토교통부고시 제2020-838호",
+ "date": "2020-11-25",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-838호(공공주택건설 사업계획 승인(판교 제2테크노밸리 G6BL)",
+ "text_source": "data/pdf_text/00000000000000001606110948605000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "판교 제2테크노밸리 G6BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "G6"
+   ],
+   "name_line": 34,
+   "location": {
+    "before": null,
+    "after": "경기도 성남시 수정구 시흥동, 금토동 일원 판교 제2테크노밸리 내 G6BL",
+    "lines": [
+     39
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 10224.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,224.00m2",
+    "note": null,
+    "lines": [
+     40
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 53101.64,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,101.64m2",
+    "note": null,
+    "lines": [
+     41
+    ]
+   },
+   "scale": {
+    "lines": [
+     42,
+     43
+    ],
+    "note": null,
+    "after": {
+     "units_total": 195,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 195,
+       "unit": "세대",
+       "raw": "195세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택(오피스텔) 195세대, 10층 이하) 및 부대‧복리시설, 기업성장센터 1개동 및 근린생활시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  28,
+  51
+ ],
+ "mode": "single"
+}

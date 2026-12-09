@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001746065602860000",
+ "notice_no": "국토교통부고시 제2025-209호",
+ "date": "2025-05-08",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2025-209호(공공주택건설 사업계획 경미한 변경(구리갈매역세권 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001746065602860000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "구리갈매역세권 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 구리시 갈매동 일원 (구리갈매역세권 공공주택지구 내 A-1BL)",
+    "after": "좌 동",
+    "lines": [
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": 65106.0,
+    "after": 65106.0,
+    "after_kind": "same",
+    "before_raw": "65,106.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 65106.0,
+    "after": 65106.0,
+    "after_kind": "same",
+    "before_raw": "65,106.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 223301.5,
+    "after": 223232.8,
+    "after_kind": "value",
+    "before_raw": "223,301.50m2",
+    "after_raw": "223,232.80m2",
+    "note": "감 68.70m2",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1791,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1791,
+       "unit": "호",
+       "raw": "1,791호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 18,
+     "raw": "아파트 18개동(1,791호, 8∼29층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  52
+ ],
+ "mode": "table"
+}

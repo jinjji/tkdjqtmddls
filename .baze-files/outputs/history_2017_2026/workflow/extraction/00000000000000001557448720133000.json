@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001557448720133000",
+ "notice_no": "국토교통부고시 제2019-222호",
+ "date": "2019-05-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-222호(공공주택건설사업계획 변경승인<하남감일 A6BL>)",
+ "text_source": "data/pdf_text/00000000000000001557448720133000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "하남감일 A6BL 공공주택건설사업",
+   "blocks": [
+    "A6"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": "경기도 하남시 감일동, 감이동 일원 하남감일 공공주택지구 내 A6BL",
+    "after": "좌 동",
+    "lines": [
+     46,
+     47,
+     48,
+     49,
+     50
+    ]
+   },
+   "project_area": {
+    "before": 22937.0,
+    "after": 22937.0,
+    "after_kind": "same",
+    "before_raw": "22,937.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     51
+    ]
+   },
+   "site_area": {
+    "before": 22937.0,
+    "after": 22937.0,
+    "after_kind": "same",
+    "before_raw": "22,937.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     52
+    ]
+   },
+   "floor_area": {
+    "before": 41108.22,
+    "after": 41107.05,
+    "after_kind": "value",
+    "before_raw": "41,108.22",
+    "after_raw": "41,107.05",
+    "note": "감 1.17",
+    "lines": [
+     53
+    ]
+   },
+   "scale": {
+    "lines": [
+     54,
+     55,
+     56
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 672,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 672,
+       "unit": "세대",
+       "raw": "행복주택 672세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 672세대, 10~18층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  63
+ ],
+ "mode": "table"
+}

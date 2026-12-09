@@ -1,0 +1,85 @@
+{
+ "content_id": "I0000000000000001703818805372000",
+ "notice_no": "국토교통부고시 제2023-1008호",
+ "date": "2024-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-1008호(공공주택건설 사업계획 승인 (안산장상 A-12BL))",
+ "text_source": "data/pdf_text/I0000000000000001703818805372000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안산장상 A-12BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-12"
+   ],
+   "name_line": 7,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 20343.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,343.00m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 20343.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,343.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 60904.78,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "60,904.78m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "scale": {
+    "lines": [
+     16
+    ],
+    "note": null,
+    "after": {
+     "units_total": 479,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 479,
+       "unit": "세대",
+       "raw": "공공분양 479세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공분양 479세대, 지하2층∼지상25층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  23
+ ],
+ "mode": "single"
+}

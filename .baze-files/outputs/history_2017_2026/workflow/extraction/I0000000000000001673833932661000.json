@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001673833932661000",
+ "notice_no": "국토교통부고시 제2023-39호",
+ "date": "2023-01-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-39호(공공주택건설 사업계획 변경승인 (청주지북 A-5BL))",
+ "text_source": "data/pdf_text/I0000000000000001673833932661000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청주지북 A-5BL 공공주택건설사업(행복주택) (변경없음)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "청주지북 공공지원민간임대주택 공급촉진지구 내 A-5BL",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 12765.0,
+    "after": 12765.0,
+    "after_kind": "same",
+    "before_raw": "12,765.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 12765.0,
+    "after": 12765.0,
+    "after_kind": "same",
+    "before_raw": "12,765.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 35023.64,
+    "after": 35052.02,
+    "after_kind": "value",
+    "before_raw": "35,023.64m2",
+    "after_raw": "35,052.02m2",
+    "note": "(증)28.38m2",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29
+    ],
+    "note": "(감)12세대",
+    "after": {
+     "units_total": 488,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 488,
+       "unit": "세대",
+       "raw": "행복주택 488세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 488세대, 지하1층~지상24층) 및 부대·복리시설"
+    },
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 500세대, 지하1층~지상25층) 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001761023332234000",
+ "notice_no": "국토교통부고시 제2025-563호",
+ "date": "2025-10-24",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-563호(춘천다원 공동4BL 공공주택 건설사업(통합공공임대) 사업계획 승인)",
+ "text_source": "data/pdf_text/I0000000000000001761023332234000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "춘천다원 공동4BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "4"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "강원도 춘천시 동내면 거두리 산159 일원 (춘천 다원지구 도시개발구역 내 공동4BL)",
+    "lines": [
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 23885.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,885.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 23885.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,885.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 55900.74,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "55,900.74m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 598,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 598,
+       "unit": "세대",
+       "raw": "통합공공임대 598세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 5,
+     "raw": "공동주택 5개동(통합공공임대 598세대, 지상 8∼20층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001660106793053000",
+ "notice_no": "국토교통부고시 제2022-463호",
+ "date": "2022-08-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-463호(공공주택건설 사업계획 (2차)변경승인(행정중심복합도시 6-3생활권 M1BL) )",
+ "text_source": "data/pdf_text/I0000000000000001660106793053000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 6-3생활권 M1BL 공공주택(행복주택)건설사업 (변경없음)",
+   "blocks": [
+    "M1"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "연기면 산울리 일원 6-3생활권 M1BL",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 7132.0,
+    "after": 7469.0,
+    "after_kind": "value",
+    "before_raw": "7,132.00m2",
+    "after_raw": "7,469.00m2",
+    "note": "증337.00m2",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 7132.0,
+    "after": 7469.0,
+    "after_kind": "value",
+    "before_raw": "7,132.00m2",
+    "after_raw": "7,469.00m2",
+    "note": "증337.00m2",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 17202.13,
+    "after": 17766.27,
+    "after_kind": "value",
+    "before_raw": "17,202.13m2",
+    "after_raw": "17,766.27m2",
+    "note": "증564.14m2",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "감32세대",
+    "after": {
+     "units_total": 238,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 238,
+       "unit": "세대",
+       "raw": "행복주택 238세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 238세대, 6∼10층) 및 부대ᆞ복리시설"
+    },
+    "before": {
+     "units_total": 270,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 270,
+       "unit": "세대",
+       "raw": "행복주택 270세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "2개동(행복주택 270세대) 부대ᆞ복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  50
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,95 @@
+{
+ "content_id": "00000000000000001483063922429000",
+ "notice_no": "국토교통부고시 제2016-1042호",
+ "date": "2017-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2016-1042호(공공주택<행복주택>건설사업계획승인 및 지형도면고시<대전도안2>)",
+ "text_source": "data/pdf_text/00000000000000001483063922429000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전도안2 택지개발사업지구 내 21BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "21"
+   ],
+   "name_line": 40,
+   "location": {
+    "before": null,
+    "after": "대전시 유성구 원신흥동 578-2 대전도안2 택지개발사업지구 내 21BL",
+    "lines": [
+     45
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5860.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,860.00m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 5860.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,860.00m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 14017.06,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,017.06m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52
+    ],
+    "note": null,
+    "after": {
+     "units_total": 238,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 238,
+       "unit": "세대",
+       "raw": "행복주택 238세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 238세대, 13~15층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  33,
+  372
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001573714689160000",
+ "notice_no": "국토교통부고시 제2019-633호",
+ "date": "2019-11-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-633호(공공주택건설 사업계획 변경승인<영덕영해지구>)",
+ "text_source": "data/pdf_text/00000000000000001573714689160000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "영덕영해지구 공공실버주택건설사업(영구임대)",
+   "blocks": [],
+   "name_line": 27,
+   "location": {
+    "before": "경상북도 영덕군 영해면 성내리 산 41-5번지 외2필지",
+    "after": "좌 동",
+    "lines": [
+     34,
+     35,
+     36
+    ]
+   },
+   "project_area": {
+    "before": 4991.1,
+    "after": 6109.9,
+    "after_kind": "value",
+    "before_raw": "4,991.10",
+    "after_raw": "6,109.90",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 4991.1,
+    "after": 6109.9,
+    "after_kind": "value",
+    "before_raw": "4,991.10",
+    "after_raw": "6,109.90",
+    "note": "증 1,118.80",
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 3403.45,
+    "after": 6187.6,
+    "after_kind": "value",
+    "before_raw": "3,403.45",
+    "after_raw": "6,187.60",
+    "note": "증 2,784.15",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": "증 72세대",
+    "after": {
+     "units_total": 124,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 124,
+       "unit": "세대",
+       "raw": "영구임대 124세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(영구임대 124세대, 4층) 및 실버복지관"
+    },
+    "before": {
+     "units_total": 52,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 52,
+       "unit": "세대",
+       "raw": "영구임대 52세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 52세대, 4층) 및 실버복지관"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  21,
+  101
+ ],
+ "mode": "table"
+}

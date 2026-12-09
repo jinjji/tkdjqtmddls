@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001756085501618000",
+ "notice_no": "국토교통부고시 제2025-469호",
+ "date": "2025-08-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-469호(공공주택건설 사업계획(2차) 변경승인(시흥하중지구 A-4BL))",
+ "text_source": "data/pdf_text/I0000000000000001756085501618000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥하중지구 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 시흥시 하중동 일원 (시흥하중 공공주택지구 내 A-4BL)",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 25660.0,
+    "after": 25660.0,
+    "after_kind": "same",
+    "before_raw": "25,660.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 25660.0,
+    "after": 25660.0,
+    "after_kind": "same",
+    "before_raw": "25,660.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 83821.31,
+    "after": 83797.75,
+    "after_kind": "value",
+    "before_raw": "83,821.31m2",
+    "after_raw": "83,797.75m2",
+    "note": "감 23.56m2",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 584,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 584,
+       "unit": "호",
+       "raw": "584호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동(584호, 7∼25층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  51
+ ],
+ "mode": "table"
+}

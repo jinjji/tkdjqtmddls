@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001626079281875000",
+ "notice_no": "국토교통부고시 제2021-955호",
+ "date": "2021-07-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-955호(공공주택 건설사업계획 변경승인(서귀포성산))",
+ "text_source": "data/pdf_text/I0000000000000001626079281875000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서귀포성산지구 공공주택건설사업(국민임대)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "서귀포 성산읍 고성리 1141-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 26658.0,
+    "after": 26695.6,
+    "after_kind": "value",
+    "before_raw": "26,658.00",
+    "after_raw": "26,695.60",
+    "note": "증 37.6m2",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 25375.0,
+    "after": 25412.3,
+    "after_kind": "value",
+    "before_raw": "25,375.00",
+    "after_raw": "25,412.30",
+    "note": "증 37.3m2",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 19286.86,
+    "after": 19286.86,
+    "after_kind": "same",
+    "before_raw": "19,286.86",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 346,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 346,
+       "unit": "세대",
+       "raw": "국민임대 346세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (국민임대 346세대) 및 부대ᆞ복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  202
+ ],
+ "mode": "table"
+}

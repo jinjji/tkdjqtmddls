@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001514274040247000",
+ "notice_no": "국토교통부고시 제2017-894호",
+ "date": "2017-12-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-894호(공공주택<행복주택> 건설사업계획 변경승인 <의왕고천 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001514274040247000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕고천 공공주택지구 내 A-1BL 공공주택(행복주택)건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "의왕경기도 의왕시 고천동 일원 고천 공공주택지구 내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 52038.0,
+    "after": 52038.0,
+    "after_kind": "same",
+    "before_raw": "52,038.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 52038.0,
+    "after": 52038.0,
+    "after_kind": "same",
+    "before_raw": "52,038.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 144425.57,
+    "after": 144952.84,
+    "after_kind": "value",
+    "before_raw": "144,425.57",
+    "after_raw": "144,952.84",
+    "note": "증 527.27",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "감 1개동 6~25층) 증 1개층",
+    "after": {
+     "units_total": 2200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 2200,
+       "unit": "세대",
+       "raw": "행복주택 2,200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (행복주택 2,200세대, 및 부대·복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  32
+ ],
+ "mode": "table"
+}

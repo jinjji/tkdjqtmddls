@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001577753806341000",
+ "notice_no": "국토교통부고시 제2019-896호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-896호(공공주택건설 사업계획 승인<대구침산 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753806341000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구침산 공공주택건설 사업계획(행복주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "대구광역시 북구 침산동 1663-344 일원",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1328.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,328.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1328.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,328.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 2400.44,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,400.44m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 28,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 28,
+       "unit": "세대",
+       "raw": "행복주택 28세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 28세대, 6층 이하) 및 공공시설(주차장 및 상가)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  24
+ ],
+ "mode": "single"
+}

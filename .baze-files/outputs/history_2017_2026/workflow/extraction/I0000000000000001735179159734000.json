@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001735179159734000",
+ "notice_no": "국토교통부고시 제2024-982호",
+ "date": "2024-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-982호(공공주택건설 사업계획 승인(남양주왕숙 A-9BL))",
+ "text_source": "data/pdf_text/I0000000000000001735179159734000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 A-9BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-9"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진건읍 일원(남양주왕숙 공공주택지구 내 A-9BL)",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 27593.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "27,593.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 27593.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "27,593.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 94956.61,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "94,956.61m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 688,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 688,
+       "unit": "세대",
+       "raw": "공공분양 688세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(공공분양 688세대 지하 2층~지상 29층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

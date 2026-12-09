@@ -1,0 +1,114 @@
+{
+ "content_id": "00000000000000001538024781729000",
+ "notice_no": "국토교통부고시 제2018-568호",
+ "date": "2018-09-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-568호(공공주택건설사업계획 변경승인〈합천핫들지구〉)",
+ "text_source": "data/pdf_text/00000000000000001538024781729000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "합천핫들 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 40,
+   "location": {
+    "before": "경상남도 합천군 합천읍 합천리 428-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     51,
+     52,
+     53
+    ]
+   },
+   "project_area": {
+    "before": 9901.0,
+    "after": 9901.0,
+    "after_kind": "same",
+    "before_raw": "9,901.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": 9901.0,
+    "after": 9901.0,
+    "after_kind": "same",
+    "before_raw": "9,901.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     55
+    ]
+   },
+   "floor_area": {
+    "before": 9440.32,
+    "after": 9830.74,
+    "after_kind": "value",
+    "before_raw": "9,440.32",
+    "after_raw": "9,830.74",
+    "note": "증 390.42",
+    "lines": [
+     56
+    ]
+   },
+   "scale": {
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 170,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 130,
+       "unit": "세대",
+       "raw": "국민임대 130세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 40,
+       "unit": "세대",
+       "raw": "영구임대 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (국민임대 130세대,영구임대 40세대, 4~8층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  66
+ ],
+ "mode": "table"
+}

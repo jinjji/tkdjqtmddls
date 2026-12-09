@@ -1,0 +1,109 @@
+{
+ "content_id": "00000000000000001577064613792000",
+ "notice_no": "국토교통부고시 제2019-809호",
+ "date": "2019-12-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-809호(공공주택건설 사업계획 변경승인<대전도안3 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577064613792000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전도안3 22BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "22"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "대전광역시 유성구 용계동 673-4~7",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 11910.6,
+    "after": 11910.6,
+    "after_kind": "same",
+    "before_raw": "11,910.60",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 11910.6,
+    "after": 11910.6,
+    "after_kind": "same",
+    "before_raw": "11,910.60",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 30476.52,
+    "after": 31810.42,
+    "after_kind": "value",
+    "before_raw": "30,476.52",
+    "after_raw": "31,810.42",
+    "note": "증 1,333.90",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 360,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 360,
+       "unit": "호",
+       "raw": "행복주택 360호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 360호, 12~18층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  32
+ ],
+ "mode": "table"
+}

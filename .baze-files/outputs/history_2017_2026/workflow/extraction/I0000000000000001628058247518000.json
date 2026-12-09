@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001628058247518000",
+ "notice_no": "국토교통부고시 제2021-1007호",
+ "date": "2021-08-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1007호(공공주택건설 사업계획 변경승인(파주운정3 A-23BL))",
+ "text_source": "data/pdf_text/I0000000000000001628058247518000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A-23BL 공공주택건설사업 (공공분양)",
+   "blocks": [
+    "A-23"
+   ],
+   "name_line": 13,
+   "location": {
+    "before": "경기도 파주시 동패동 파주운정3지구 내 A-23BL",
+    "after": "좌 동",
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 53554.0,
+    "after": 53554.0,
+    "after_kind": "same",
+    "before_raw": "53,554.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 53554.0,
+    "after": 53554.0,
+    "after_kind": "same",
+    "before_raw": "53,554.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 155540.44,
+    "after": 155520.1,
+    "after_kind": "value",
+    "before_raw": "155,540.44m2",
+    "after_raw": "155,520.10m2",
+    "note": "감 20.34",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1012,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1012,
+       "unit": "세대",
+       "raw": "1,012세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 13,
+     "raw": "아파트 13개동(1,012세대, 15~28층) 및 부대ᆞ복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  52
+ ],
+ "mode": "table"
+}

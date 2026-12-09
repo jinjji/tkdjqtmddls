@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001703206937815000",
+ "notice_no": "국토교통부고시 제2023-848호",
+ "date": "2023-12-28",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-848호(공공주택건설 사업계획 승인 (고양창릉 S-5BL))",
+ "text_source": "data/pdf_text/I0000000000000001703206937815000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양창릉 S-5BL 공동주택 건설사업 (공공분양)",
+   "blocks": [
+    "S-5"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 덕양구 원흥동, 동산동, 용두동, 도내동 일원 (고양창릉 공공주택지구 내 S-5BL)",
+    "lines": [
+     12,
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 39526.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "39,526.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 39526.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "39,526.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 110212.12,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "110,212.12m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 759,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 759,
+       "unit": "세대",
+       "raw": "공공분양 759세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 13,
+     "raw": "아파트 13개동(공공분양 759세대, 지하2층~지상19층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  24
+ ],
+ "mode": "single"
+}

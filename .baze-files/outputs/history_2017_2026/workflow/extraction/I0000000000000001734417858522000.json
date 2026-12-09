@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001734417858522000",
+ "notice_no": "국토교통부고시 제2024-808호",
+ "date": "2024-12-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-808호(공공주택건설 사업계획 변경승인 (과천주암지구 C-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001734417858522000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "과천주암 C-2BL 공공주택 건설사업(신혼희망)",
+   "blocks": [
+    "C-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 과천시 주암동, 과천동 일원 (과천주암지구 내 C-2BL)",
+    "after": "좌동",
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 42683.0,
+    "after": 42683.0,
+    "after_kind": "same",
+    "before_raw": "42,683.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 42683.0,
+    "after": 42683.0,
+    "after_kind": "same",
+    "before_raw": "42,683.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 130975.42,
+    "after": 137034.5,
+    "after_kind": "value",
+    "before_raw": "130,975.42",
+    "after_raw": "137,034.50",
+    "note": "증 6,059.08",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36,
+     37
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1030,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1030,
+       "unit": "호",
+       "raw": "1,030호"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 9,
+     "raw": "공공분양/행복주택 9개동 (1,030호, 10∼25층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}

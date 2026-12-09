@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001606367033885000",
+ "notice_no": "국토교통부고시 제2020-670호",
+ "date": "2020-10-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-670호(공공주택건설 사업계획 변경승인 (평택소사벌 A-7BL))",
+ "text_source": "data/pdf_text/00000000000000001606367033885000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택소사벌 A-7BL 공동주택 건설사업(행복주택)",
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": 43,
+   "location": {
+    "before": "평택소사벌지구 A-7BL (평택시 비전동 1030번지)",
+    "after": "좌동",
+    "lines": [
+     50,
+     51,
+     52
+    ]
+   },
+   "project_area": {
+    "before": 12710.0,
+    "after": 12710.0,
+    "after_kind": "same",
+    "before_raw": "12,710.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "site_area": {
+    "before": 12710.0,
+    "after": 12710.0,
+    "after_kind": "same",
+    "before_raw": "12,710.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "floor_area": {
+    "before": 23518.65,
+    "after": 24373.9,
+    "after_kind": "value",
+    "before_raw": "23,518.65",
+    "after_raw": "24,373.90",
+    "note": "증 855.25",
+    "lines": [
+     55
+    ]
+   },
+   "scale": {
+    "lines": [
+     56,
+     57,
+     58
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  37,
+  66
+ ],
+ "mode": "table"
+}

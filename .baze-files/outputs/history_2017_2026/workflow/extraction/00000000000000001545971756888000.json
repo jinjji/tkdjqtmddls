@@ -1,0 +1,131 @@
+{
+ "content_id": "00000000000000001545971756888000",
+ "notice_no": "국토교통부고시 제2018-903호",
+ "date": "2018-12-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-903호(공공주택건설 사업계획 변경승인〈아산탕정 2-A7BL〉)",
+ "text_source": "data/pdf_text/00000000000000001545971756888000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(기정) 아산탕정 2-A5BL 공공주택건설사업(국민임대‧영구임대) (변경) 아산탕정 2-A7BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A5",
+    "A7"
+   ],
+   "name_line": 32,
+   "location": {
+    "before": "아산탕정 택지개발사업지구 내 2-A5BL (충청남도 아산시 배방읍‧탕정면‧음봉면 일원)",
+    "after": "아산탕정 택지개발사업지구 내 2-A7BL (충청남도 아산시 배방읍‧탕정면‧음봉면 일원)",
+    "lines": [
+     41,
+     42,
+     43,
+     44
+    ]
+   },
+   "project_area": {
+    "before": 34913.0,
+    "after": 35873.0,
+    "after_kind": "value",
+    "before_raw": "34,913.00",
+    "after_raw": "35,873.00",
+    "note": "증 960.00m2",
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": 34913.0,
+    "after": 35873.0,
+    "after_kind": "value",
+    "before_raw": "34,913.00",
+    "after_raw": "35,873.00",
+    "note": "증 960.00m2",
+    "lines": [
+     47
+    ]
+   },
+   "floor_area": {
+    "before": 53905.91,
+    "after": 65903.1,
+    "after_kind": "value",
+    "before_raw": "53,905.91",
+    "after_raw": "65,903.10",
+    "note": "증 11,997.19m2",
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     51,
+     52,
+     53,
+     54
+    ],
+    "note": "증 102세대",
+    "after": {
+     "units_total": 783,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 783,
+       "unit": "세대",
+       "raw": "783세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "783세대, 부대.복리시설"
+    },
+    "before": {
+     "units_total": 1003,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 574,
+       "unit": "세대",
+       "raw": "국민임대 574세대"
+      },
+      {
+       "type": "국민임대 영구임대",
+       "count": 268,
+       "unit": "세대",
+       "raw": "국민임대 영구임대 268세대"
+      },
+      {
+       "type": "복리시설 영구임대",
+       "count": 161,
+       "unit": "세대",
+       "raw": "복리시설 영구임대 161세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "국민임대 영구임대",
+      "복리시설 영구임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동 (국민임대 574세대, 아파트 9개동 (국민임대 영구임대 268세대) 및 부대.복리시설 영구임대 161세대) 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  64
+ ],
+ "mode": "table"
+}

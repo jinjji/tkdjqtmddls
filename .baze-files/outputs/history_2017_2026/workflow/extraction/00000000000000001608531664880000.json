@@ -1,0 +1,27 @@
+{
+ "content_id": "00000000000000001608531664880000",
+ "notice_no": "국토교통부고시 제2020-1012호",
+ "date": "2020-12-23",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1012호(공공주택건설 사업계획 승인(해남해리 2BL)",
+ "text_source": "data/pdf_text/00000000000000001608531664880000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "해남해리 2BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 66
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  56,
+  88
+ ],
+ "mode": null
+}

@@ -1,0 +1,93 @@
+{
+ "content_id": "I0000000000000001735028710003000",
+ "notice_no": "국토교통부고시 제2024-924호",
+ "date": "2024-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-924호(공공주택건설 사업계획 승인 및 지형도면 등 고시(강원정선2 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001735028710003000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "강원정선2 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 6517.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,517.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 6517.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,517.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5408.76,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,408.76m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 80,
+       "unit": "호",
+       "raw": "통합공공임대 80호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(통합공공임대 80호, 지하 1층, 지상 5~7층) 및 부대복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  225
+ ],
+ "mode": "single"
+}

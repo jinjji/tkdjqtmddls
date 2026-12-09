@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001634710420009000",
+ "notice_no": "국토교통부고시 제2021-1169호",
+ "date": "2021-10-25",
+ "type": "정정고시",
+ "title": "국토교통부고시제2021-1169호(공공주택 건설사업계획 변경(정정) 승인(서울잠실))",
+ "text_source": "data/pdf_text/I0000000000000001634710420009000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울잠실 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "서울특별시 송파구 잠실동 197-2, 197-6번지",
+    "after": "좌 동",
+    "lines": [
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 1082.3,
+    "after": 1082.3,
+    "after_kind": "same",
+    "before_raw": "1,082.30m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 1082.3,
+    "after": 1082.3,
+    "after_kind": "same",
+    "before_raw": "1,082.30m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 1630.22,
+    "after": 1522.02,
+    "after_kind": "value",
+    "before_raw": "1,630.22m2",
+    "after_raw": "1,522.02m2",
+    "note": "감 108.20m2",
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": "부대복리 감 10세대",
+    "after": {
+     "units_total": 40,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 40,
+       "unit": "세대",
+       "raw": "행복주택 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 40세대, 지상6층) / 시설 및 지역편의시설"
+    },
+    "before": {
+     "units_total": 50,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 50,
+       "unit": "세대",
+       "raw": "행복주택 50세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 50세대) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}

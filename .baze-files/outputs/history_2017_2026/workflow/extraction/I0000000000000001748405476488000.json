@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001748405476488000",
+ "notice_no": "국토교통부고시 제2025-276호",
+ "date": "2025-06-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-276호(공공주택건설 사업계획 변경 승인(철원철원 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001748405476488000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "철원철원 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "강원도 철원군 화지리 45-5번지 일원",
+    "after": "좌 동",
+    "lines": [
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": 3519.7,
+    "after": 3484.6,
+    "after_kind": "value",
+    "before_raw": "3,519.70",
+    "after_raw": "3,484.6",
+    "note": "감 35.1",
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 3519.7,
+    "after": 3484.6,
+    "after_kind": "value",
+    "before_raw": "3,519.70",
+    "after_raw": "3,484.6",
+    "note": "감 35.1",
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 6650.54,
+    "after": 6721.67,
+    "after_kind": "value",
+    "before_raw": "6,650.54",
+    "after_raw": "6,721.67",
+    "note": "증 71.13",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 90,
+       "unit": "세대",
+       "raw": "행복주택 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 90세대, 지하1층~지상12층 이하) 및 부대복리시설· 도시재생시설(보건소)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

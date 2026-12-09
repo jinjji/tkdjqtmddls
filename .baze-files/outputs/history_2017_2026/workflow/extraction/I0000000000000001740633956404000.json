@@ -1,0 +1,26 @@
+{
+ "content_id": "I0000000000000001740633956404000",
+ "notice_no": "국토교통부고시제 제2025-97호",
+ "date": "2025-03-05",
+ "type": "정정고시",
+ "title": "국토교통부고시제제2025-97호(공공주택건설 사업계획 승인 및 지형도면 등 고시(정선여량 마을정비형) 중 정정)",
+ "text_source": "data/pdf_text/I0000000000000001740633956404000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "머리글을 찾지 못해 파일 앞부분을 사용",
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [],
+   "name_line": null
+  }
+ ],
+ "section": "headless_prefix",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": null
+}

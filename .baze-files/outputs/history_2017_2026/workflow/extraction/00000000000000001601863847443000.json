@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001601863847443000",
+ "notice_no": "국토교통부고시 제2020-669호",
+ "date": "2020-10-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-669호(공공주택건설 사업계획 승인(수원시 매산동 행정복지센터 복합개발사업)",
+ "text_source": "data/pdf_text/00000000000000001601863847443000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수원시 매산동 행정복지센터 복합개발사업",
+   "blocks": [],
+   "name_line": 61,
+   "location": {
+    "before": null,
+    "after": "경기도 수원시 팔달구 매산로2가 40-30번지 일원",
+    "lines": [
+     71
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1271.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,271.00m2",
+    "note": null,
+    "lines": [
+     72
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1271.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,271.00m2",
+    "note": null,
+    "lines": [
+     73
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 9255.21,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,255.21m2",
+    "note": null,
+    "lines": [
+     74
+    ]
+   },
+   "scale": {
+    "lines": [
+     75,
+     76
+    ],
+    "note": null,
+    "after": {
+     "units_total": 58,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "거복합시설 1동 행복주택",
+       "count": 58,
+       "unit": "호",
+       "raw": "거복합시설 1동 행복주택 58호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 58,
+       "unit": "호",
+       "raw": "58호"
+      }
+     ],
+     "housing_types": [
+      "거복합시설 1동 행복주택"
+     ],
+     "buildings": null,
+     "raw": "58호 / 주거복합시설 1동 행복주택 58호(5~12층), 근린생활시설(1층),공공청사(행정복지센터 2~3층), 지역특화시설(4~5층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  55,
+  82
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001508228954527000",
+ "notice_no": "국토교통부고시 제2017-675호",
+ "date": "2017-10-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-675호(공공주택<행복주택> 건설사업계획 변경승인 및 지형도면 승인)",
+ "text_source": "data/pdf_text/00000000000000001508228954527000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양주고읍(A-13BL) 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-13"
+   ],
+   "name_line": 68,
+   "location": {
+    "before": null,
+    "after": "경기도 양주시 광사동 717",
+    "lines": [
+     73
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 14360.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,360.50m2",
+    "note": null,
+    "lines": [
+     74
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 14360.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,360.50m2",
+    "note": null,
+    "lines": [
+     75
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 29041.53,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "29,041.53m2",
+    "note": null,
+    "lines": [
+     76
+    ]
+   },
+   "scale": {
+    "lines": [
+     77
+    ],
+    "note": null,
+    "after": {
+     "units_total": 508,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 508,
+       "unit": "세대",
+       "raw": "행복주택 508세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 508세대, 10∼15층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  58,
+  173
+ ],
+ "mode": "single"
+}

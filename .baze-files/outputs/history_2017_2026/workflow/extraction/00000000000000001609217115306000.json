@@ -1,0 +1,121 @@
+{
+ "content_id": "00000000000000001609217115306000",
+ "notice_no": "국토교통부고시 제2020-1081호",
+ "date": "2020-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1081호(공공주택(행복주택) 건설사업계획 변경승인(강릉교동H-1BL) 및지형도면)",
+ "text_source": "data/pdf_text/00000000000000001609217115306000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "강릉교동 (H-1BL) 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "H-1"
+   ],
+   "name_line": 33,
+   "location": {
+    "before": "강원도 강릉시 포남동 652-2, 652-8, 1109, 1197-10.",
+    "after": "강원도 강릉시 포남동 652-2, 652-8, 652-10, 1197-10, 1109-1, 1109-2, 1109-4. 1109-5",
+    "lines": [
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "project_area": {
+    "before": 4445.7,
+    "after": 5927.2,
+    "after_kind": "value",
+    "before_raw": "4,445.70",
+    "after_raw": "5,927.20",
+    "note": "증 1,481.50",
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": 4445.7,
+    "after": 4786.5,
+    "after_kind": "value",
+    "before_raw": "4,445.70",
+    "after_raw": "4,786.50",
+    "note": "증 340.80",
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": 7816.27,
+    "after": 11815.77,
+    "after_kind": "value",
+    "before_raw": "7,816.27",
+    "after_raw": "11,815.77",
+    "note": "증 3,999.5",
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50,
+     51,
+     52
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 180,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 180,
+       "unit": "세대",
+       "raw": "행복주택 180세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 180세대, 19층) 및 부대.복리시설,"
+    },
+    "before": {
+     "units_total": 180,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 180,
+       "unit": "세대",
+       "raw": "행복주택 180세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 180세대, 18∼19층) 및 부대.복리시설,"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  26,
+  137
+ ],
+ "mode": "table"
+}

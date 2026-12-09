@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001738646308309000",
+ "notice_no": "국토교통부고시 제2025-66호",
+ "date": "2025-02-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-66호(공공주택건설 사업계획 변경승인(위례지구 A1-14BL))",
+ "text_source": "data/pdf_text/I0000000000000001738646308309000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "위례지구 A1-14BL 공공주택 건설사업",
+   "blocks": [
+    "A1-14"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "서울특별시 송파구 거여동, 장지동 일원 위례택지개발지구 내 A1-14BL",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 21501.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,501.60m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 21501.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,501.60m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 71.688,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "71.688.70m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22
+    ],
+    "note": null,
+    "after": {
+     "units_total": 555,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양",
+       "count": 370,
+       "unit": "세대",
+       "raw": "분양 370세대"
+      },
+      {
+       "type": "임대",
+       "count": 185,
+       "unit": "세대",
+       "raw": "임대 185세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양",
+      "임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동(분양 370세대, 임대 185세대, 8~27층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  36
+ ],
+ "mode": "single"
+}

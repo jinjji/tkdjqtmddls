@@ -1,0 +1,112 @@
+{
+ "content_id": "00000000000000001577925523553000",
+ "notice_no": "국토교통부고시 제2019-991호",
+ "date": "2020-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-991호(공공주택건설 사업계획 승인<대구도남 A-2BL>)",
+ "text_source": "data/pdf_text/00000000000000001577925523553000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구도남 A-2BL 공공주택건설사업(행복주택‧국민임대)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "공공주택지구 내 A-2BL 북구 도남동, 국우동 일원)",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 34750.0,
+    "after": 34750.0,
+    "after_kind": "same",
+    "before_raw": "34,750.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 34750.0,
+    "after": 34750.0,
+    "after_kind": "same",
+    "before_raw": "34,750.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 87599.62,
+    "after": 88340.92,
+    "after_kind": "value",
+    "before_raw": "87,599.62",
+    "after_raw": "88,340.92",
+    "note": "증 741.30",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 1200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1200,
+       "unit": "세대",
+       "raw": "1,200세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 10,
+     "raw": "아파트 10개동 (1,200세대, 7~24층) 및 부대.복리시설 철근콘크리트 라멘구조"
+    },
+    "before": {
+     "units_total": 1200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1200,
+       "unit": "세대",
+       "raw": "1,200세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 10,
+     "raw": "아파트 10개동 (1,200세대, 7~25층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  34
+ ],
+ "mode": "table"
+}

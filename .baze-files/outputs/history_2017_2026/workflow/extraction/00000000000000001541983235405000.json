@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001541983235405000",
+ "notice_no": "국토교통부고시 제2018-670호",
+ "date": "2018-11-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-670호(공공주택건설 사업계획 변경승인 및 지형도면〈진주옥봉 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001541983235405000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진주옥봉 A-1BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 37,
+   "location": {
+    "before": "진주시 옥봉동 700-1외 7 경상남도",
+    "after": "진주시 옥봉동 700-1 외 22",
+    "lines": [
+     43
+    ]
+   },
+   "project_area": {
+    "before": 13448.0,
+    "after": 15158.5,
+    "after_kind": "value",
+    "before_raw": "13,448.00",
+    "after_raw": "15,158.50",
+    "note": "증 1,710.5",
+    "lines": [
+     44
+    ]
+   },
+   "site_area": {
+    "before": 13296.0,
+    "after": 12742.3,
+    "after_kind": "value",
+    "before_raw": "13,296.00",
+    "after_raw": "12,742.30",
+    "note": "감 553.7",
+    "lines": [
+     45
+    ]
+   },
+   "floor_area": {
+    "before": 30882.51,
+    "after": 32303.52,
+    "after_kind": "value",
+    "before_raw": "30,882.51",
+    "after_raw": "32,303.52",
+    "note": "증 1,421.01",
+    "lines": [
+     46
+    ]
+   },
+   "scale": {
+    "lines": [
+     47,
+     48,
+     49
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 500세대, 7~15층 ) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 500세대, 6~15층 ) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  868
+ ],
+ "mode": "table"
+}

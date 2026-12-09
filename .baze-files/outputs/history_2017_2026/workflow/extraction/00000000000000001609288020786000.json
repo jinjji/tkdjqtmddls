@@ -1,0 +1,80 @@
+{
+ "content_id": "00000000000000001609288020786000",
+ "notice_no": "국토교통부고시 제2020-1133호",
+ "date": "2020-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1133호(공공주택건설 사업계획 승인(익산송학 행복주택))",
+ "text_source": "data/pdf_text/00000000000000001609288020786000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "익산송학 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 26,
+   "location": {
+    "before": null,
+    "after": "전라북도 익산시 송학동 97-22, 97-24번지 일원",
+    "lines": [
+     31
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 1917.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,917.00m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 7743.57,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,743.57m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 80세대 및 부대‧복리시설, 14층) 업무시설 및 근린생활시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  20,
+  69
+ ],
+ "mode": "single"
+}

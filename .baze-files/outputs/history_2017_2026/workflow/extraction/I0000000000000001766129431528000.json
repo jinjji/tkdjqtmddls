@@ -1,0 +1,35 @@
+{
+ "content_id": "I0000000000000001766129431528000",
+ "notice_no": "국토교통부고시 제2025-814호",
+ "date": "2025-12-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-814호( 공공주택건설 사업계획 변경승인(대전대흥 행복주택(드림타운)))",
+ "text_source": "data/pdf_text/I0000000000000001766129431528000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": "대전대흥 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

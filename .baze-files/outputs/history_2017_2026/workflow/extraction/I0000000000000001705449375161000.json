@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001705449375161000",
+ "notice_no": "국토교통부고시 제2024-53호",
+ "date": "2024-01-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-53호(공공주택건설 사업계획 변경 승인 및 지형도면 등 고시(태백장성 국민임대주택))",
+ "text_source": "data/pdf_text/I0000000000000001705449375161000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "태백장성 공공주택건설사업 (국민임대)",
+   "blocks": [],
+   "name_line": 14,
+   "location": {
+    "before": "태백시 장성동 159-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     23
+    ]
+   },
+   "project_area": {
+    "before": 11160.9,
+    "after": 11298.4,
+    "after_kind": "value",
+    "before_raw": "11,160.90",
+    "after_raw": "11,298.40",
+    "note": "증 137.5",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 11160.9,
+    "after": 11298.4,
+    "after_kind": "value",
+    "before_raw": "11,160.90",
+    "after_raw": "11,298.40",
+    "note": "증 137.5",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 11779.19,
+    "after": 11810.71,
+    "after_kind": "value",
+    "before_raw": "11,779.19",
+    "after_raw": "11,810.71",
+    "note": "증 31.52",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동 부대시설"
+    },
+    "before": {
+     "units_total": 189,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 189,
+       "unit": "세대",
+       "raw": "국민임대 189세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 3,
+     "raw": "공동주택 3개동 (국민임대 189세대, 지상5~10층), 철근콘크리트 벽식구조,"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  188
+ ],
+ "mode": "table"
+}

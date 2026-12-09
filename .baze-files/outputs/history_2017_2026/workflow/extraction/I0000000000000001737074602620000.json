@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001737074602620000",
+ "notice_no": "국토교통부고시 제2025-26호",
+ "date": "2025-01-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-26호(공공주택건설 사업계획 변경승인(수원시 매산동 행정복지센터 복합개발사업))",
+ "text_source": "data/pdf_text/I0000000000000001737074602620000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수원시 매산동 행정복지센터 복합개발사업(행복주택)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 수원시 팔달구 매산로2가 40-30번지 일원",
+    "after": "좌동",
+    "lines": [
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "after_kind": "same",
+    "before_raw": "1,271.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "after_kind": "same",
+    "before_raw": "1,271.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 9150.75,
+    "after": 9196.682,
+    "after_kind": "value",
+    "before_raw": "9,150.750",
+    "after_raw": "9,196.682",
+    "note": "증 45.932",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 58,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 58,
+       "unit": "호",
+       "raw": "행복주택 58호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "행복주택 58호(5∼12층), 근린생활시설(1층), 공공청사(행정복지센터2∼3층), 지역특화시설(4∼5층)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

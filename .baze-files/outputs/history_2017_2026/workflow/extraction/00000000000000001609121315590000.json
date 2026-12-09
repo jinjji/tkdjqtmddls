@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001609121315590000",
+ "notice_no": "국토교통부고시 제2020-1111호",
+ "date": "2020-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1111호(공공주택건설 사업계획 승인(울산다운2 고령자복지주택)",
+ "text_source": "data/pdf_text/00000000000000001609121315590000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 고령자 복지주택 건설공사(영구임대)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "울산광역시 울주군 범서읍 척과리 일원 울산다운2 공공주택지구 내 A-1BL",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 6000.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,000.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 6000.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,000.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 9495.08,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,495.08m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 148,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 148,
+       "unit": "세대",
+       "raw": "영구임대 148세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 148세대, 14층 이하) 및 사회복지시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  24
+ ],
+ "mode": "single"
+}

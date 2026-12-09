@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001577925522794000",
+ "notice_no": "국토교통부고시 제2019-908호",
+ "date": "2020-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-908호(공공주택건설 사업계획 승인<제주화북 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577925522794000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주화북 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "제주특별자치도 제주시 화북동 1400번지 일원",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 3390.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,390.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 3390.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,390.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 21479.58,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,479.58m2 (아파트: 19,249.57, 상업시설: 2,230.01)",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 296,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 296,
+       "unit": "세대",
+       "raw": "행복주택 296세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 296세대, 13층 이하) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  24
+ ],
+ "mode": "single"
+}

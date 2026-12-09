@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001593676125030000",
+ "notice_no": "국토교통부고시 제2020-486호",
+ "date": "2020-07-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-486호공공주택건설 사업계획 승인(수원당수 A-5BL))",
+ "text_source": "data/pdf_text/00000000000000001593676125030000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수원당수 A-5BL(신혼희망타운) 공공주택 건설사업",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 64,
+   "location": {
+    "before": null,
+    "after": "경기도 수원시 권선구 금곡동, 당수동 일원",
+    "lines": [
+     70
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 30571.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,571.00m2",
+    "note": null,
+    "lines": [
+     74
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 30571.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,571.00m2",
+    "note": null,
+    "lines": [
+     75
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 92985.58,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "92,985.58m2",
+    "note": null,
+    "lines": [
+     77
+    ]
+   },
+   "scale": {
+    "lines": [
+     79
+    ],
+    "note": null,
+    "after": {
+     "units_total": 726,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 726,
+       "unit": "세대",
+       "raw": "신혼희망타운 726세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동(신혼희망타운 726세대, 13∼20층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  53,
+  89
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001782290155640000",
+ "notice_no": "국토교통부고시 제2026-323호",
+ "date": "2026-06-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-323호(공공주택건설 사업계획 변경승인(시흥거모 S-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001782290155640000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥거모 S-1BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "경기도 시흥시 거모동, 군자동 일원 (시흥거모 공공주택지구 내 S-1BL)",
+    "after": "좌동",
+    "lines": [
+     29,
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": 17025.0,
+    "after": 16897.0,
+    "after_kind": "value",
+    "before_raw": "17,025.00",
+    "after_raw": "16,897.00",
+    "note": "감 128.00",
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 17025.0,
+    "after": 16897.0,
+    "after_kind": "value",
+    "before_raw": "17,025.00",
+    "after_raw": "16,897.00",
+    "note": "감 128.00",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 46122.28,
+    "after": 46279.41,
+    "after_kind": "value",
+    "before_raw": "46,122.28",
+    "after_raw": "46,279.41",
+    "note": "증 157.13",
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 300,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 300,
+       "unit": "세대",
+       "raw": "공공분양 300세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (공공분양 300세대 지하2층, 지상14~20층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 300,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 300,
+       "unit": "세대",
+       "raw": "공공분양 300세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (공공분양 300세대 지하2층, 지상15~20층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  53
+ ],
+ "mode": "table"
+}

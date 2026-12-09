@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001600677907037000",
+ "notice_no": "국토교통부고시 제2020-655호",
+ "date": "2020-09-23",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-655호(민간참여 공공주택건설 사업계획 승인(화성남양뉴타운 B-11BL)",
+ "text_source": "data/pdf_text/00000000000000001600677907037000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성남양뉴타운 B-11BL 민간참여 공공주택건설사업(공공분양)",
+   "blocks": [
+    "B-11"
+   ],
+   "name_line": 64,
+   "location": {
+    "before": "경기도 화성시 남양동, 북양동, 신남동일원 (화성남양타운 도시개발사업지구 내 B-11BL)",
+    "after": "좌 동",
+    "lines": [
+     80,
+     81,
+     82
+    ]
+   },
+   "project_area": {
+    "before": 37765.0,
+    "after": 37760.7,
+    "after_kind": "value",
+    "before_raw": "37,765.00",
+    "after_raw": "37,760.70",
+    "note": "감 4.3",
+    "lines": [
+     83
+    ]
+   },
+   "site_area": {
+    "before": 37765.0,
+    "after": 37760.7,
+    "after_kind": "value",
+    "before_raw": "37,765.00",
+    "after_raw": "37,760.70",
+    "note": "감 4.3",
+    "lines": [
+     84
+    ]
+   },
+   "floor_area": {
+    "before": 89096.57,
+    "after": 91084.38,
+    "after_kind": "value",
+    "before_raw": "89,096.57",
+    "after_raw": "91,084.38",
+    "note": "증 1,987.81",
+    "lines": [
+     85
+    ]
+   },
+   "scale": {
+    "lines": [
+     86,
+     88,
+     89,
+     90
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 606,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 606,
+       "unit": "세대",
+       "raw": "공공분양 606세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 606세대, 17~18층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 654,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 654,
+       "unit": "세대",
+       "raw": "공공분양 654세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 654세대, 15~18층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  54,
+  97
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001676342038390000",
+ "notice_no": "국토교통부고시 제2023-94호",
+ "date": "2023-02-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-94호(공공주택건설 사업계획 변경승인(수서역세권 A1BL))",
+ "text_source": "data/pdf_text/I0000000000000001676342038390000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 수서역세권 공공주택지구 내 A1BL 공공주택건설사업",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "서울특별시 강남구 수서동, 자곡동 일원",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": 19327.0,
+    "after": 19297.0,
+    "after_kind": "value",
+    "before_raw": "19,327.00m2",
+    "after_raw": "19,297.00m2",
+    "note": "-30.00m2",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 4908.49,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "4,908.49m2 46,138.05m2",
+    "after_raw": "좌 동 좌 동",
+    "note": null,
+    "lines": [
+     23,
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     29,
+     31,
+     33,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "+0.04 +0.28 +3.65",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동 25.44% 176.51% 5,373.80m2 좌 동"
+    },
+    "before": {
+     "units_total": 830,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 830,
+       "unit": "호",
+       "raw": "행복주택 830호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "34,060.43m2 25.40% 176.23% 5,370.15m2 아파트 6개동(행복주택 830호) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

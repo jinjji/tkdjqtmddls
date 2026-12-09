@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001516665185087000",
+ "notice_no": "국토교통부고시 제2018-52호",
+ "date": "2018-01-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-52호(공공주택〈행복주택〉 건설사업계획 변경승인〈김포장기 B11BL〉 및지형도면)",
+ "text_source": "data/pdf_text/00000000000000001516665185087000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김포장기지구 B11BL 행복주택 건설사업",
+   "blocks": [
+    "B11"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": "경기도 김포시 장기동 1696번지 일원 김포장기 택지개발지구 내 B11BL",
+    "after": "좌 동",
+    "lines": [
+     38,
+     39,
+     40
+    ]
+   },
+   "project_area": {
+    "before": 11925.9,
+    "after": 11925.9,
+    "after_kind": "same",
+    "before_raw": "11,925.90",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     41
+    ]
+   },
+   "site_area": {
+    "before": 11925.9,
+    "after": 11925.9,
+    "after_kind": "same",
+    "before_raw": "11,925.90",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "floor_area": {
+    "before": 18884.73,
+    "after": 12381.08,
+    "after_kind": "value",
+    "before_raw": "18,884.73",
+    "after_raw": "12,381.08",
+    "note": "감 6,503.65",
+    "lines": [
+     43
+    ]
+   },
+   "scale": {
+    "lines": [
+     44,
+     45,
+     46
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 196,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 196,
+       "unit": "세대",
+       "raw": "행복주택 196세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(행복주택 196세대, 3층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 320,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 320,
+       "unit": "세대",
+       "raw": "행복주택 320세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 320세대, 5~10층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  24,
+  128
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001640908000644000",
+ "notice_no": "국토교통부고시 제2021-1525호",
+ "date": "2022-01-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1525호(공공주택건설 사업계획 승인(인천계양 A3BL))",
+ "text_source": "data/pdf_text/I0000000000000001640908000644000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천계양 A3BL 공동주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A3"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "인천계양 테크노밸리지구 내 A3BL",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 25597.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "25,597.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 25597.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "25,597.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 70303.73,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "70,303.73m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 538,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 538,
+       "unit": "세대",
+       "raw": "538세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동(538세대, 11~15층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

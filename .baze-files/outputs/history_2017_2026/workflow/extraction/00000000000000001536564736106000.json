@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001536564736106000",
+ "notice_no": "국토교통부고시 제2018-523호",
+ "date": "2018-08-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-523호(공공주택건설 사업계획 변경승인〈진도쌍정 공공실버주택〉)",
+ "text_source": "data/pdf_text/00000000000000001536564736106000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진도쌍정 공공주택(영구임대) 건설사업(공공실버주택)",
+   "blocks": [],
+   "name_line": 61,
+   "location": {
+    "before": "전라남도 진도군 진도읍 쌍정리 157",
+    "after": "좌동",
+    "lines": [
+     67,
+     68,
+     69
+    ]
+   },
+   "project_area": {
+    "before": 2472.2,
+    "after": 2472.2,
+    "after_kind": "same",
+    "before_raw": "2,472.20",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     70
+    ]
+   },
+   "site_area": {
+    "before": 2472.2,
+    "after": 2472.2,
+    "after_kind": "same",
+    "before_raw": "2,472.20",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     71
+    ]
+   },
+   "floor_area": {
+    "before": 5376.49,
+    "after": 5288.86,
+    "after_kind": "value",
+    "before_raw": "5,376.49",
+    "after_raw": "5,288.86",
+    "note": "감 87.63",
+    "lines": [
+     72
+    ]
+   },
+   "scale": {
+    "lines": [
+     73,
+     74,
+     75
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 100,
+       "unit": "세대",
+       "raw": "영구임대 100세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (영구임대 100세대, 5~9층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  55,
+  85
+ ],
+ "mode": "table"
+}

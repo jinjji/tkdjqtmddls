@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001731288968640000",
+ "notice_no": "국토교통부고시 제2024-607호",
+ "date": "2024-11-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-607호(공공주택건설 사업계획 변경승인 및 지형도면고시 (창녕영산) )",
+ "text_source": "data/pdf_text/I0000000000000001731288968640000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "창녕영산 공공주택 건설사업 (행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "경상남도 창녕군 영산면 서리 175번지 일원",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 8027.0,
+    "after": 8081.0,
+    "after_kind": "value",
+    "before_raw": "8,027.00",
+    "after_raw": "8,081.00",
+    "note": "증 54.00",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 7606.4,
+    "after": 7600.0,
+    "after_kind": "value",
+    "before_raw": "7,606.40",
+    "after_raw": "7,600.00",
+    "note": "감 6.40",
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 420.6,
+    "after": 481.0,
+    "after_kind": "value",
+    "before_raw": "420.60 8,581.40",
+    "after_raw": "481.00 8,819.96",
+    "note": "증 60.40 증 238.56",
+    "lines": [
+     28,
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 150,
+       "unit": "세대",
+       "raw": "행복주택 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 150세대, 12층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  216
+ ],
+ "mode": "table"
+}

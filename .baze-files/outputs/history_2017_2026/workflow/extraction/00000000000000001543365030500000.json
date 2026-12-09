@@ -1,0 +1,123 @@
+{
+ "content_id": "00000000000000001543365030500000",
+ "notice_no": "국토교통부고시 제2018-709호",
+ "date": "2018-11-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-709호(공공주택건설 사업계획 변경승인〈완주삼봉 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001543365030500000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "완주삼봉 공공주택지구 내 A-1BL 공공주택(행복주택 등) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 14,
+   "location": {
+    "before": "완주삼봉 공공주택지구 내 A-1BL (전라북도 완주군 삼례읍 수계리, 봉동읍 고천리 일원)",
+    "after": "좌 동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 30446.0,
+    "after": 31167.0,
+    "after_kind": "value",
+    "before_raw": "30,446.00",
+    "after_raw": "31,167.00",
+    "note": "증 721",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 30446.0,
+    "after": 31167.0,
+    "after_kind": "value",
+    "before_raw": "30,446.00",
+    "after_raw": "31,167.00",
+    "note": "증 721",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 64367.8,
+    "after": 64367.8,
+    "after_kind": "same",
+    "before_raw": "64,367.80",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1092,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 545,
+       "unit": "세대",
+       "raw": "행복주택 545세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 372,
+       "unit": "세대",
+       "raw": "국민임대 372세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 175,
+       "unit": "세대",
+       "raw": "영구임대 175세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 545세대, 국민임대 372세대, 영구임대 175세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  8,
+  38
+ ],
+ "mode": "table"
+}

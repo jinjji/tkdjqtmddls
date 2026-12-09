@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001546402928237000",
+ "notice_no": "국토교통부고시 제2018-961호",
+ "date": "2019-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-961호(공공주택건설 사업계획 승인 및 지형도면 등〈하동광평〉)",
+ "text_source": "data/pdf_text/00000000000000001546402928237000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "하동광평 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 54,
+   "location": {
+    "before": null,
+    "after": "경상남도 하동군 하동읍 광평리 2-1번지 일원(너뱅이들지구 BL28-1)",
+    "lines": [
+     63
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 6272.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,272.00m2",
+    "note": null,
+    "lines": [
+     64
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 6272.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,272.00m2",
+    "note": null,
+    "lines": [
+     65
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5540.18,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,540.18m2",
+    "note": null,
+    "lines": [
+     66
+    ]
+   },
+   "scale": {
+    "lines": [
+     67
+    ],
+    "note": null,
+    "after": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(100세대, 5∼14층) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  48,
+  411
+ ],
+ "mode": "single"
+}

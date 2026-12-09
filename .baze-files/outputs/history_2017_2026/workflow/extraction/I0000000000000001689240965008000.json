@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001689240965008000",
+ "notice_no": "국토교통부고시 제2023-432호",
+ "date": "2023-07-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-432호(공공주택건설 사업계획 변경승인(성남신촌 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001689240965008000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남신촌 A-2BL 민간참여 공공주택 건설사업(공공분양) (변경없음)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "성남신촌지구 내 A-2BL",
+    "after": "좌 동",
+    "lines": [
+     29
+    ]
+   },
+   "project_area": {
+    "before": 15193.0,
+    "after": 15193.0,
+    "after_kind": "same",
+    "before_raw": "15,193.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 15193.0,
+    "after": 15193.0,
+    "after_kind": "same",
+    "before_raw": "15,193.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 42263.22,
+    "after": 42257.18,
+    "after_kind": "value",
+    "before_raw": "42,263.22m2",
+    "after_raw": "42,257.18m2",
+    "note": "감 6.04m2",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 320,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 320,
+       "unit": "세대",
+       "raw": "320세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "아파트 6개동(320세대, 15층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  44
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001776750241313000",
+ "notice_no": "국토교통부고시 제2026-205호",
+ "date": "2026-04-24",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2026-205호(공공주택건설 사업계획 경미한 변경신고(인천가정2 A-2BL, 신혼희망타운))",
+ "text_source": "data/pdf_text/I0000000000000001776750241313000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천가정2 A-2BL 공동주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "인천광역시 서구 가정동 58-2",
+    "after": "좌 동",
+    "lines": [
+     27
+    ]
+   },
+   "project_area": {
+    "before": 35686.0,
+    "after": 35686.0,
+    "after_kind": "same",
+    "before_raw": "35,686.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": 35686.0,
+    "after": 35686.0,
+    "after_kind": "same",
+    "before_raw": "35,686.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 6317.73,
+    "after": 6348.96,
+    "after_kind": "value",
+    "before_raw": "6,317.73 107,580.36",
+    "after_raw": "6,348.96 107,611.59",
+    "note": "증 31.23m2 증 31.23m2",
+    "lines": [
+     30,
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 801,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 801,
+       "unit": "세대",
+       "raw": "신혼희망타운 801세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 11,
+     "raw": "아파트 11개동 (신혼희망타운 801세대, 10~24층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

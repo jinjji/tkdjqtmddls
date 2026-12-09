@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001735180600423000",
+ "notice_no": "국토교통부고시 제2024-991호",
+ "date": "2024-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-991호(공공주택건설 사업계획 승인(남양주왕숙 A-29BL))",
+ "text_source": "data/pdf_text/I0000000000000001735180600423000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 A-29BL 공공주택 건설사업(분양전환 공공임대)",
+   "blocks": [
+    "A-29"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 일원(남양주왕숙 공공주택지구 내 A-29BL)",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 42334.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,334.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 42334.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,334.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 123447.12,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "123,447.12m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20,
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 928,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공임대",
+       "count": 928,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 928세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공임대"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동(분양전환 공공임대 928세대, 지하2층 ~ 지상29층) 및 부대‧복리 시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  27
+ ],
+ "mode": "single"
+}

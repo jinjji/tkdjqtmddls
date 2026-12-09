@@ -1,0 +1,81 @@
+{
+ "content_id": "I0000000000000001640846935154000",
+ "notice_no": "국토교통부고시 제2021-1517호",
+ "date": "2022-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1517호(공공주택건설 사업계획 승인 (고양장항 S-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001640846935154000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양장항 S-2BL 공공주택 건설사업(통합공공임대주택)",
+   "blocks": [
+    "S-2"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 일산동구 장항동, 일산서구 대화동 일원",
+    "lines": [
+     20
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 26426.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,426.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 92536.77,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "92,536.77m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 945,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대주택",
+       "count": 945,
+       "unit": "세대",
+       "raw": "통합공공임대주택 945세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대주택"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(통합공공임대주택 945세대, 29층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  35
+ ],
+ "mode": "single"
+}

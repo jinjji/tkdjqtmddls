@@ -1,0 +1,96 @@
+{
+ "content_id": "I0000000000000001701836211566000",
+ "notice_no": "국토교통부고시 제2023-755호",
+ "date": "2023-12-11",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-755호(공공주택건설 사업계획 경미한 변경(인천검단 AA10-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001701836211566000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+   "blocks": [
+    "AA10-2"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "내 AA10-2BL (인천광역시 서구 원당동 일원)",
+    "lines": [
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 38625.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,625.00",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 38625.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,625.00",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 86567.69,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "86,567.69",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1152,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국임",
+       "count": 1152,
+       "unit": "호",
+       "raw": "국임 1,152호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국임"
+     ],
+     "buildings": null,
+     "raw": "(영구+국임 1,152호, 24층이하) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

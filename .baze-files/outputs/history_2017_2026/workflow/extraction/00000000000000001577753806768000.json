@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001577753806768000",
+ "notice_no": "국토교통부고시 제2019-909호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-909호(공공주택건설 사업계획 승인<천안신부 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753806768000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안신부 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 31,
+   "location": {
+    "before": null,
+    "after": "충남 천안시 신부동 72-16번지 일원",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 14909.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,909.00m2",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 14909.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,909.00m2",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 44148.73,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "44,148.73m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     44
+    ],
+    "note": null,
+    "after": {
+     "units_total": 700,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 700,
+       "unit": "세대",
+       "raw": "행복주택 700세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 700세대, 8∼20층 이하) 및 부대‧복리시설, 근로자복지관"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  50
+ ],
+ "mode": "single"
+}

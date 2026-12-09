@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001735027263980000",
+ "notice_no": "국토교통부고시 제2024-922호",
+ "date": "2024-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-922호(공공주택건설 사업계획 승인(남양주 양정역세권 S-8BL))",
+ "text_source": "data/pdf_text/I0000000000000001735027263980000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주 양정역세권 S-8BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "S-8"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 삼패동 231-1번지 일원 남양주 양정역세권 도시개발사업 내 S-8BL",
+    "lines": [
+     26,
+     27
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 23731.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,731.00m2",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 23731.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,731.00m2",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 75413.22,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "75,413.22m2",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31
+    ],
+    "note": null,
+    "after": {
+     "units_total": 739,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 739,
+       "unit": "세대",
+       "raw": "739세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동(총 739세대, 지상 11∼25층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "single"
+}

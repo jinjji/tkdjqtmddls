@@ -1,0 +1,150 @@
+{
+ "content_id": "I0000000000000001792028290050000",
+ "notice_no": "국토교통부고시 제2026-564호",
+ "date": "2026-10-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-564호(공공주택건설 사업계획 변경승인(안산신길2 A-6BL))",
+ "text_source": "data/pdf_text/I0000000000000001792028290050000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안산신길2 A-6BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-6"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 안산시 신길동 일원 (안산신길2 공공주택지구 내 A-6BL)",
+    "after": "좌동",
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 17427.0,
+    "after": 17269.0,
+    "after_kind": "value",
+    "before_raw": "17,427.00",
+    "after_raw": "17,269.00",
+    "note": "감 158",
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 17427.0,
+    "after": 17269.0,
+    "after_kind": "value",
+    "before_raw": "17,427.00",
+    "after_raw": "17,269.00",
+    "note": "감 158",
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 50568.09,
+    "after": 53118.97,
+    "after_kind": "value",
+    "before_raw": "50,568.09",
+    "after_raw": "53,118.97",
+    "note": "증 2,550.88",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": "증 2개동 감 4세대",
+    "after": {
+     "units_total": 376,
+     "units_total_method": "신혼희망타운(하위 유형 합과 일치)",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 376,
+       "unit": "세대",
+       "raw": "신혼희망타운 376세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 251,
+       "unit": "세대",
+       "raw": "공공분양 251세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 125,
+       "unit": "세대",
+       "raw": "행복주택 125세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운",
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (신혼희망타운 376세대 [공공분양 251세대, 행복주택 125세대], 지하2층, 지상8~20층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 380,
+     "units_total_method": "신혼희망타운(하위 유형 합과 일치)",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 380,
+       "unit": "세대",
+       "raw": "신혼희망타운 380세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 253,
+       "unit": "세대",
+       "raw": "공공분양 253세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 127,
+       "unit": "세대",
+       "raw": "행복주택 127세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운",
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (신혼희망타운 380세대 [공공분양 253세대, 행복주택 127세대], 지하2층, 지상8~20층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  52
+ ],
+ "mode": "table"
+}

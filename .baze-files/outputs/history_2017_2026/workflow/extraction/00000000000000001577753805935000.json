@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001577753805935000",
+ "notice_no": "국토교통부고시 제2019-882호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-882호(공공주택건설 사업계획 변경승인<서울금천 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753805935000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울금천 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "서울특별시 금천구 가산동 219-21번지 일원",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 3727.0,
+    "after": 3727.0,
+    "after_kind": "same",
+    "before_raw": "3,727.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 3727.0,
+    "after": 3727.0,
+    "after_kind": "same",
+    "before_raw": "3,727.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 17813.12,
+    "after": 17616.2,
+    "after_kind": "value",
+    "before_raw": "17,813.12",
+    "after_raw": "17,616.20",
+    "note": "감 196.92",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": null,
+    "after": {
+     "units_total": 282,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 282,
+       "unit": "세대",
+       "raw": "282세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 (282세대, 12~18층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 266,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 266,
+       "unit": "세대",
+       "raw": "266세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 (266세대, 12~25층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  37
+ ],
+ "mode": "table"
+}

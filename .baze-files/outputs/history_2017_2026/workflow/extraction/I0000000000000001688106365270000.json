@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001688106365270000",
+ "notice_no": "국토교통부고시 제2023-380호",
+ "date": "2023-07-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-380호(공공주택건설 사업계획 변경승인(밀양부북 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001688106365270000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "밀양부북 A-2BL 공공주택 건설사업(영구임대, 국민임대 307호)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 13,
+   "location": {
+    "before": null,
+    "after": "경상남도 밀양시 부북면 전사포리 일원 밀양부북 공공주택지구 내 A-2BL",
+    "lines": [
+     20
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 13105.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,105.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 13105.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,105.00m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 22875.29,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,875.29m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24
+    ],
+    "note": null,
+    "after": {
+     "units_total": 307,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 90,
+       "unit": "세대",
+       "raw": "영구임대 90세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 217,
+       "unit": "세대",
+       "raw": "국민임대 217세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(영구임대 90세대, 국민임대 217세대, 6~15층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  32
+ ],
+ "mode": "single"
+}

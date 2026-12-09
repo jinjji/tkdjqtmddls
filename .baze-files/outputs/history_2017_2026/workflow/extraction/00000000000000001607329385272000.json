@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001607329385272000",
+ "notice_no": "국토교통부고시 제2020-890호",
+ "date": "2020-12-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-890호(공공주택건설 사업계획 승인(부천원종 A-2BL 행복주택)",
+ "text_source": "data/pdf_text/00000000000000001607329385272000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천원종 A-2BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 39,
+   "location": {
+    "before": null,
+    "after": "부천원종 공공택지지구 내 A-2BL",
+    "lines": [
+     47
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 11083.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,083.00m2",
+    "note": null,
+    "lines": [
+     48
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 11083.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,083.00m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 29828.27,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "29,828.27m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "scale": {
+    "lines": [
+     51
+    ],
+    "note": null,
+    "after": {
+     "units_total": 472,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 472,
+       "unit": "세대",
+       "raw": "행복주택 472세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 472세대, 15층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  31,
+  61
+ ],
+ "mode": "single"
+}

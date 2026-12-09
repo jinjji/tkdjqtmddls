@@ -1,0 +1,63 @@
+{
+ "content_id": "I0000000000000001785110501647000",
+ "notice_no": "국토교통부고시 제2026-404호",
+ "date": "2026-07-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-404호(공공주택건설 사업계획 변경승인 및 지형도면고시(수원화서))",
+ "text_source": "data/pdf_text/I0000000000000001785110501647000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: scale"
+ ],
+ "targets": [
+  {
+   "project_name": "수원화서 공공주택 건설사업(행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 수원시 팔달구 화서동 643번지",
+    "after": "좌 동",
+    "lines": [
+     31,
+     32,
+     33
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": 7864.0,
+    "after": 7592.1,
+    "after_kind": "value",
+    "before_raw": "7,864.00m2",
+    "after_raw": "7,592.10m2",
+    "note": "감)271.90m2",
+    "lines": [
+     34
+    ]
+   },
+   "floor_area": {
+    "before": 48165.74,
+    "after": 44833.02,
+    "after_kind": "value",
+    "before_raw": "48,165.74m2",
+    "after_raw": "44,833.02m2",
+    "note": "감)3,332.72m2",
+    "lines": [
+     35
+    ]
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  522
+ ],
+ "mode": "table"
+}

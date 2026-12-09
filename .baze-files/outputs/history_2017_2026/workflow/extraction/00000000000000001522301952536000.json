@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001522301952536000",
+ "notice_no": "국토교통부고시 제2018-190호",
+ "date": "2018-03-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-190호(공공주택건설사업계획 변경승인〈괴산동부〉)",
+ "text_source": "data/pdf_text/00000000000000001522301952536000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "괴산동부 공공주택지구 공공주택건설사업",
+   "blocks": [],
+   "name_line": 36,
+   "location": {
+    "before": "충청북도 괴산군 괴산읍 동부리 171번지 일원",
+    "after": "좌 동",
+    "lines": [
+     43,
+     44,
+     45
+    ]
+   },
+   "project_area": {
+    "before": 9738.0,
+    "after": 9738.0,
+    "after_kind": "same",
+    "before_raw": "9,738.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     46
+    ]
+   },
+   "site_area": {
+    "before": 9738.0,
+    "after": 9738.0,
+    "after_kind": "same",
+    "before_raw": "9,738.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     47
+    ]
+   },
+   "floor_area": {
+    "before": 7916.09,
+    "after": 7904.19,
+    "after_kind": "value",
+    "before_raw": "7,916.09",
+    "after_raw": "7,904.19",
+    "note": "감) 11.9",
+    "lines": [
+     48
+    ]
+   },
+   "scale": {
+    "lines": [
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "note": "- 30.(금요일)",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동 371 보 2018. 3."
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "임대,행복주택, 국민임대",
+       "count": 150,
+       "unit": "세대",
+       "raw": "임대,행복주택, 국민임대 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "임대,행복주택, 국민임대",
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트2개동(영구임대,행복주택, 국민임대 150세대, 4∼8층) 및 부대.복리시설 관"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  64
+ ],
+ "mode": "table"
+}

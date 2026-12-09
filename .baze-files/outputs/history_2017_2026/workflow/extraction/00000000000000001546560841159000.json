@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001546560841159000",
+ "notice_no": "국토교통부고시 제2018-975호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-975호(공공주택건설 사업계획 승인〈남양주별내 A1-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546560841159000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주별내 A1-1BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A1-1"
+   ],
+   "name_line": 50,
+   "location": {
+    "before": null,
+    "after": "남양주별내 택지개발지구 내 A1-1BL",
+    "lines": [
+     55
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 23066.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,066.60m2",
+    "note": null,
+    "lines": [
+     56
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 23066.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,066.60m2",
+    "note": null,
+    "lines": [
+     57
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 46429.44,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "46,429.44m2",
+    "note": null,
+    "lines": [
+     58
+    ]
+   },
+   "scale": {
+    "lines": [
+     59
+    ],
+    "note": null,
+    "after": {
+     "units_total": 577,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 577,
+       "unit": "세대",
+       "raw": "국민임대 577세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(국민임대 577세대, 5∼20층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  41,
+  65
+ ],
+ "mode": "single"
+}

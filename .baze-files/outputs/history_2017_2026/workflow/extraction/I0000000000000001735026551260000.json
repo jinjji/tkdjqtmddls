@@ -1,0 +1,112 @@
+{
+ "content_id": "I0000000000000001735026551260000",
+ "notice_no": "국토교통부고시 제2024-937호",
+ "date": "2024-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-937호(공공주택건설 사업계획 변경승인 (의왕초평A-4BL))",
+ "text_source": "data/pdf_text/I0000000000000001735026551260000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕초평 A-4BL 민간참여 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 의왕시 초평동 일원 (의왕초평 공공지원 민간임대 촉진지구 내 A-4BL)",
+    "after": "좌 동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 15256.0,
+    "after": 15256.0,
+    "after_kind": "same",
+    "before_raw": "15,256.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 15256.0,
+    "after": 15256.0,
+    "after_kind": "same",
+    "before_raw": "15,256.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 34026.42,
+    "after": 33160.43,
+    "after_kind": "value",
+    "before_raw": "34,026.42",
+    "after_raw": "33,160.43",
+    "note": "감) 865.99",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43,
+     44
+    ],
+    "note": "최고층수 10층 증가",
+    "after": {
+     "units_total": 381,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 381,
+       "unit": "세대",
+       "raw": "381세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동 (381세대, 지하1층~지상22층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 381,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 381,
+       "unit": "세대",
+       "raw": "381세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동 (381세대, 지하2층~지상12층), 및 부대‧복리시설 조립식철골구조(모듈러공법) 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  56
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001546910711151000",
+ "notice_no": "국토교통부고시 제2018-874호",
+ "date": "2018-12-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-874호(공공주택건설 사업계획 변경승인 및 지형도면 고시〈청주개신〉)",
+ "text_source": "data/pdf_text/00000000000000001546910711151000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청주개신지구 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 51,
+   "location": {
+    "before": "충청북도 청주시 서원구 사창동 380-1일원 (국립 충북대학교 개신캠퍼스 내)",
+    "after": "좌 동",
+    "lines": [
+     62,
+     63,
+     64
+    ]
+   },
+   "project_area": {
+    "before": 4432.0,
+    "after": 4432.2,
+    "after_kind": "value",
+    "before_raw": "4,432.00",
+    "after_raw": "4,432.20",
+    "note": "증 0.20",
+    "lines": [
+     65
+    ]
+   },
+   "site_area": {
+    "before": 4382.0,
+    "after": 4382.2,
+    "after_kind": "value",
+    "before_raw": "4,382.00",
+    "after_raw": "4,382.20",
+    "note": "증 0.20",
+    "lines": [
+     66
+    ]
+   },
+   "floor_area": {
+    "before": 4733.62,
+    "after": 5878.76,
+    "after_kind": "value",
+    "before_raw": "4,733.62",
+    "after_raw": "5,878.76",
+    "note": "증 1,145.14",
+    "lines": [
+     67
+    ]
+   },
+   "scale": {
+    "lines": [
+     68,
+     69,
+     70
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 11층), 부대‧복리시설 및 교육연구지원시설"
+    },
+    "before": {
+     "units_total": 300,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 150,
+       "unit": "세대",
+       "raw": "행복주택 150세대"
+      },
+      {
+       "type": "복리시설",
+       "count": 150,
+       "unit": "세대",
+       "raw": "복리시설 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "복리시설"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 150세대, 9층), 부대‧복리시설 150세대, 및 교육연구지원시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  44,
+  699
+ ],
+ "mode": "table"
+}

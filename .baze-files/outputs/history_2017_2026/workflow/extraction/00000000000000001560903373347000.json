@@ -1,0 +1,27 @@
+{
+ "content_id": "00000000000000001560903373347000",
+ "notice_no": "국토교통부고시 제2019-301호",
+ "date": "2019-06-20",
+ "type": "정정고시",
+ "title": "국토교통부고시제2019-301호(공공주택건설사업계획 변경승인 내용 중 일부 정정<고흥남계 1BL>)",
+ "text_source": "data/pdf_text/00000000000000001560903373347000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "고흥남계 1BL 공공주택건설사업",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 40
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  68
+ ],
+ "mode": null
+}

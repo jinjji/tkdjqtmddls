@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001655969033775000",
+ "notice_no": "국토교통부고시 제2022-369호",
+ "date": "2022-06-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-369호(공공주택건설 사업계획 (2차)변경승인 (군산금암))",
+ "text_source": "data/pdf_text/I0000000000000001655969033775000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "군산금암 공공주택건설 사업계획 (행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "전라북도 군산시 금암동 73-2외 10필지",
+    "after": "좌 동",
+    "lines": [
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5363.4,
+    "after_kind": "value",
+    "before_raw": "-",
+    "after_raw": "5,363.40",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 5363.4,
+    "after": 5363.4,
+    "after_kind": "value",
+    "before_raw": "5,363.40",
+    "after_raw": "5,363.40",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 9715.9,
+    "after": 9720.11,
+    "after_kind": "value",
+    "before_raw": "9,715.90",
+    "after_raw": "9,720.11",
+    "note": "증4.21",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": null,
+    "after": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 150,
+       "unit": "세대",
+       "raw": "행복주택 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 150세대, 17층 이하) 및 부대‧복리시설, 영상미디어쉼터 (근린생활시설)"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 150,
+       "unit": "세대",
+       "raw": "행복주택 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 150세대, 20층 이하) 및 부대‧복리시설, 영상미디어쉼터(근린생활시설) 1개동"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}

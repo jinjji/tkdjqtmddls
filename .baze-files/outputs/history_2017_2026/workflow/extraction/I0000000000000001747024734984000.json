@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001747024734984000",
+ "notice_no": "국토교통부고시 제2025-237호",
+ "date": "2025-05-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-237호(공공주택건설 사업계획 변경승인(남양주왕숙 B-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001747024734984000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경)",
+   "blocks": [
+    "B-2"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "경기도 남양주시 진건읍 연평리 일원 남양주왕숙 공공주택지구지구 내 B2BL",
+    "after": "경기도 남양주시 진접읍 연평리 일원 (남양주왕숙 공공주택지구 내 B-2BL)",
+    "lines": [
+     39,
+     40,
+     41
+    ]
+   },
+   "project_area": {
+    "before": 34012.0,
+    "after": 34012.0,
+    "after_kind": "same",
+    "before_raw": "34,012.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": 34012.0,
+    "after": 34012.0,
+    "after_kind": "same",
+    "before_raw": "34,012.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": 96620.26,
+    "after": 93083.83,
+    "after_kind": "value",
+    "before_raw": "96,620.26m2",
+    "after_raw": "93,083.83m2",
+    "note": "(감) 3,536.43m2",
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45,
+     46,
+     47
+    ],
+    "note": "및 (감) 5개동",
+    "after": {
+     "units_total": 587,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 587,
+       "unit": "세대",
+       "raw": "공공분양 587세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(공공분양 587세대, 19~29층) 부대·복리시설"
+    },
+    "before": {
+     "units_total": 587,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 587,
+       "unit": "세대",
+       "raw": "공공분양 587세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(공공분양 587세대, 15~25층) 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  59
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001558316230649000",
+ "notice_no": "국토교통부고시 제2019-238호",
+ "date": "2019-05-21",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-238호(공공주택건설사업계획 변경승인 및 지형도면<진주옥봉 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001558316230649000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진주옥봉 A-1BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 47,
+   "location": {
+    "before": "진주시 옥봉동 700-1외 22",
+    "after": "좌 동",
+    "lines": [
+     56
+    ]
+   },
+   "project_area": {
+    "before": 15158.5,
+    "after": 15099.3,
+    "after_kind": "value",
+    "before_raw": "15,158.50",
+    "after_raw": "15,099.30",
+    "note": "감 59.2",
+    "lines": [
+     57
+    ]
+   },
+   "site_area": {
+    "before": 12742.3,
+    "after": 12683.1,
+    "after_kind": "value",
+    "before_raw": "12,742.30",
+    "after_raw": "12,683.10",
+    "note": "감 59.2",
+    "lines": [
+     58
+    ]
+   },
+   "floor_area": {
+    "before": 32303.52,
+    "after": 32355.89,
+    "after_kind": "value",
+    "before_raw": "32,303.52",
+    "after_raw": "32,355.89",
+    "note": "증 52.37",
+    "lines": [
+     59
+    ]
+   },
+   "scale": {
+    "lines": [
+     60,
+     61,
+     62
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 500세대, 7~15층 ) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  36,
+  377
+ ],
+ "mode": "table"
+}

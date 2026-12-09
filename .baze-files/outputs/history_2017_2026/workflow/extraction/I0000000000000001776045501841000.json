@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001776045501841000",
+ "notice_no": "국토교통부고시 제2026-192호",
+ "date": "2026-04-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-192호(공공주택건설 사업계획 변경승인(부천대장 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001776045501841000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 부천시 오정구 대장동 일원 (부천대장 공공주택지구 내 A-2BL)",
+    "after": "좌 동",
+    "lines": [
+     43,
+     44,
+     45
+    ]
+   },
+   "project_area": {
+    "before": 24891.0,
+    "after": 27418.0,
+    "after_kind": "value",
+    "before_raw": "24,891.00",
+    "after_raw": "27,418.00",
+    "note": "증 2,527.00",
+    "lines": [
+     46
+    ]
+   },
+   "site_area": {
+    "before": 24891.0,
+    "after": 27418.0,
+    "after_kind": "value",
+    "before_raw": "24,891.00",
+    "after_raw": "27,418.00",
+    "note": "증 2,527.00",
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": 70860.63,
+    "after": 79361.92,
+    "after_kind": "value",
+    "before_raw": "70,860.63",
+    "after_raw": "79,361.92",
+    "note": "증 8,501.29",
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50,
+     51,
+     52
+    ],
+    "note": "증 50호",
+    "after": {
+     "units_total": 548,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 548,
+       "unit": "호",
+       "raw": "548호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동(548호, 지하2층∼15층) 및 부대·복리시설"
+    },
+    "before": {
+     "units_total": 498,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 498,
+       "unit": "호",
+       "raw": "498호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 9,
+     "raw": "아파트 9개동(498호, 지하2층∼15층) 및 부대·복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  61
+ ],
+ "mode": "table"
+}

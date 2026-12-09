@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001607472994245000",
+ "notice_no": "국토교통부고시 제2020-910호",
+ "date": "2020-12-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-910호(공공주택건설 사업계획 변경승인(울산다운2 A-5BL)",
+ "text_source": "data/pdf_text/00000000000000001607472994245000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 A-5BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-5BL",
+    "after": "좌 동",
+    "lines": [
+     53,
+     54,
+     55,
+     56
+    ]
+   },
+   "project_area": {
+    "before": 28043.0,
+    "after": 28043.0,
+    "after_kind": "same",
+    "before_raw": "28,043.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     57
+    ]
+   },
+   "site_area": {
+    "before": 28043.0,
+    "after": 28043.0,
+    "after_kind": "same",
+    "before_raw": "28,043.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     59
+    ]
+   },
+   "floor_area": {
+    "before": 60450.04,
+    "after": 68579.53,
+    "after_kind": "value",
+    "before_raw": "60,450.04",
+    "after_raw": "68,579.53",
+    "note": "증 8,129.49",
+    "lines": [
+     61
+    ]
+   },
+   "scale": {
+    "lines": [
+     63,
+     64,
+     65,
+     66
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 701,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 701,
+       "unit": "세대",
+       "raw": "국민임대 701세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(국민임대 701세대, 지하 2층~25층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 701,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 701,
+       "unit": "세대",
+       "raw": "국민임대 701세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(국민임대 701세대, 지하 2층~25층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  76
+ ],
+ "mode": "table"
+}

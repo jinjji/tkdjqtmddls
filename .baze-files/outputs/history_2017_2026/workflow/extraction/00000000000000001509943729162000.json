@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001509943729162000",
+ "notice_no": "국토교통부고시 제2017-727호",
+ "date": "2017-11-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-727호(공공주택<행복주택> 건설사업계획 변경승인<안성아양지구 A2-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001509943729162000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안성아양 택지개발사업지구 내 A2-1BL 공공주택(행복주택)건설사업",
+   "blocks": [
+    "A2-1"
+   ],
+   "name_line": 18,
+   "location": {
+    "before": null,
+    "after": "경기도 안성시 옥산동, 석정동, 아양동, 도기동 일원 내 A2-1BL",
+    "lines": [
+     23
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 18293.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "18,293.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 18293.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "18,293.00m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 40125.36,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "40,125.36m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27
+    ],
+    "note": null,
+    "after": {
+     "units_total": 699,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 699,
+       "unit": "세대",
+       "raw": "행복주택 699세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 699세대, 21∼25층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  12,
+  33
+ ],
+ "mode": "single"
+}

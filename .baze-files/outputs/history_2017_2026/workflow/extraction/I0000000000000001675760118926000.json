@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001675760118926000",
+ "notice_no": "국토교통부고시 제2023-82호",
+ "date": "2023-02-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-82호(공공주택건설 사업계획 변경승인 (김제지평선 공동1-2BL, 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001675760118926000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김제지평선 공동1-2BL 공공주택건설(행복주택)사업 (변경없음)",
+   "blocks": [
+    "1-2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "전라북도 김제시 백산면 부거리 1595-3번지",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 6469.0,
+    "after": 6469.0,
+    "after_kind": "same",
+    "before_raw": "6,469.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 6469.0,
+    "after": 6469.0,
+    "after_kind": "same",
+    "before_raw": "6,469.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 7453.39,
+    "after": 7308.11,
+    "after_kind": "value",
+    "before_raw": "7,453.39m2",
+    "after_raw": "7,308.11m2",
+    "note": "감 145.28m2",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "note": null,
+    "after": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 120,
+       "unit": "세대",
+       "raw": "행복주택 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "2개동(행복주택 120세대, 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 120,
+       "unit": "세대",
+       "raw": "행복주택 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 120세대, 아파트 14층이하) 및 부대.복리시설 13층이하)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

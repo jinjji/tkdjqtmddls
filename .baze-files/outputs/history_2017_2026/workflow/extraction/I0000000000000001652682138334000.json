@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001652682138334000",
+ "notice_no": "국토교통부고시 제2022-263호",
+ "date": "2022-05-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-263호(공공주택건설 사업계획 변경승인 (양주옥정 A-25BL, 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001652682138334000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양주옥정 A-25BL 공공주택건설(행복주택)사업 (변경없음)",
+   "blocks": [
+    "A-25"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "옥정동 732-1번지 일원 (양주옥정지구 내",
+    "after": "A-25BL) 좌 동",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "after_kind": "same",
+    "before_raw": null,
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "after_kind": "same",
+    "before_raw": null,
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 78863.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "78,863.10m2",
+    "note": "증830.81m2",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "부대ᆞ복리시설 좌 동"
+    },
+    "before": {
+     "units_total": 1215,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1215,
+       "unit": "세대",
+       "raw": "행복주택 1,215세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 8,
+     "raw": "8개동(행복주택 1,215세대, 7~25층 이하) 및"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": "table"
+}

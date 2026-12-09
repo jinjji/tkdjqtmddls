@@ -1,0 +1,80 @@
+{
+ "content_id": "00000000000000001607329385360000",
+ "notice_no": "국토교통부고시 제2020-892호",
+ "date": "2020-12-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-892호(공공주택건설 사업계획 승인(울산매곡)",
+ "text_source": "data/pdf_text/00000000000000001607329385360000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산매곡 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 38,
+   "location": {
+    "before": null,
+    "after": "울산광역시 북구 매곡동 884-5 (매곡3산업단지내)",
+    "lines": [
+     49
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 2734.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,734.10m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 17311.67,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "17,311.67m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     54,
+     55
+    ],
+    "note": null,
+    "after": {
+     "units_total": 144,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 144,
+       "unit": "세대",
+       "raw": "행복주택 144세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 144세대, 18층) 및 부대‧복리시설, 공영주차장 및 근린생활시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  66
+ ],
+ "mode": "single"
+}

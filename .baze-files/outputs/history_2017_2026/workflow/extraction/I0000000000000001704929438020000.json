@@ -1,0 +1,80 @@
+{
+ "content_id": "I0000000000000001704929438020000",
+ "notice_no": "국토교통부고시 제2024-37호",
+ "date": "2024-01-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-37호(공공주택건설 사업계획 변경승인 (국토지리정보원 공공청사 및 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001704929438020000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "국토지리정보원 공공청사 및 행복주택 건설사업(변경없음)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경기도 수원시 영통구 원천동 111",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 46395.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "46,395.00m2(공공청사 및 공공업무시설 41,495.00m2, 행복주택 4,900.00m2)",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 42942.91,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,942.91m2(공공청사 및 공공업무시설 24,952.21m2, 행복주택 17,990.70m2)",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18,
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 240,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 240,
+       "unit": "호",
+       "raw": "행복주택 240호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 240호, 19층) 및 부대‧복리시설, 공공청사, 공공업무시설 및 근린생활시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  1121
+ ],
+ "mode": "single"
+}

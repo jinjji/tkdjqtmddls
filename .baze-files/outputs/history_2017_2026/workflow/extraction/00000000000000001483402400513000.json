@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001483402400513000",
+ "notice_no": "국토교통부고시 제2016-970호",
+ "date": "2017-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2016-970호(공공주택<행복주택> 건설사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001483402400513000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산명지 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "부산광역시 강서구 명지동 3227-2번지",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 8767.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,767.40m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 8767.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,767.40m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 19363.03,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,363.03m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 330,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 330,
+       "unit": "세대",
+       "raw": "행복주택 330세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 330세대, 14~15층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  23
+ ],
+ "mode": "single"
+}

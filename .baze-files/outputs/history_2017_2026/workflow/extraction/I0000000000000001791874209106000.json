@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001791874209106000",
+ "notice_no": "국토교통부고시 제2026-560호",
+ "date": "2026-10-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-560호(공공주택건설 사업계획 변경승인(거창 숙박시설))",
+ "text_source": "data/pdf_text/I0000000000000001791874209106000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "거창 숙박시설 정비사업 공공임대주택 신축공사",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "경상남도 거창군 거창읍 대평리 1005-12외 1필지",
+    "after": "좌동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 997.0,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "997.00m2",
+    "after_raw": "〃",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 655.0,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "655.00m2",
+    "after_raw": "〃",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 3048.92,
+    "after": null,
+    "after_kind": "value",
+    "before_raw": "3,048.92m2",
+    "after_raw": "〃",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "note": "- 감 1대",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "〃 33대"
+    },
+    "before": {
+     "units_total": 40,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 40,
+       "unit": "세대",
+       "raw": "통합공공임대 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (통합공공임대 40세대 및 근린생활시설) 34대"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}

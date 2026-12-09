@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001762822661751000",
+ "notice_no": "국토교통부고시 제2025-653호",
+ "date": "2025-11-14",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2025-653호(공공주택건설 사업계획 경미한 변경(인천산곡 공공주택))",
+ "text_source": "data/pdf_text/I0000000000000001762822661751000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천산곡 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "인천광역시 부평구 산곡동 70-8번지 외 2필지",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 9887.3,
+    "after": 9797.3,
+    "after_kind": "value",
+    "before_raw": "9,887.30",
+    "after_raw": "9,797.30",
+    "note": "감 90.0",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 9839.3,
+    "after": 9797.3,
+    "after_kind": "value",
+    "before_raw": "9,839.30",
+    "after_raw": "9,797.30",
+    "note": "감 42.0",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 19029.67,
+    "after": 19029.67,
+    "after_kind": "same",
+    "before_raw": "19,029.67",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 400,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 400,
+       "unit": "세대",
+       "raw": "행복주택 400세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 400세대) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

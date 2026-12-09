@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001519796631135000",
+ "notice_no": "국토교통부고시 제2018-95호",
+ "date": "2018-02-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-95호(공공주택<행복주택 등> 건설사업계획 변경승인 고시〈청원오창 1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001519796631135000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청원오창(1BL) 공공주택(행복주택, 국민임대) 건설사업",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 33,
+   "location": {
+    "before": "충청북도 청주시 청원구 오창읍 장대리 381번지 일원 청원오창 1BL",
+    "after": "좌 동",
+    "lines": [
+     40,
+     41,
+     42
+    ]
+   },
+   "project_area": {
+    "before": 26052.5,
+    "after": 26089.0,
+    "after_kind": "value",
+    "before_raw": "26,052.50",
+    "after_raw": "26,089.00",
+    "note": "증 36.5",
+    "lines": [
+     43
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 265.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "265 관 19,651.90",
+    "note": "보 2018. 2. 9.(금요일) 19,564.00 감 87.9",
+    "lines": [
+     45,
+     47,
+     48
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 54290.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "54,290.60",
+    "note": "좌 동 -",
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50,
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "note": "좌 동 -",
+    "after": {
+     "units_total": 326,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 326,
+       "unit": "세대",
+       "raw": "326세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "5개동 326세대, 및 (주택도시기금"
+    },
+    "before": {
+     "units_total": 468,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 468,
+       "unit": "세대",
+       "raw": "468세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택",
+      "국민임대"
+     ],
+     "buildings": null,
+     "raw": "아파트 (행복주택 국민임대468세대) 부대.복리시설 76,169,241천원"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  625
+ ],
+ "mode": "table"
+}

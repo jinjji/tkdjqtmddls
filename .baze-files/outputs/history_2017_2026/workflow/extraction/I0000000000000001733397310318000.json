@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001733397310318000",
+ "notice_no": "국토교통부고시 제2024-753호",
+ "date": "2024-12-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-753호(공공주택건설 사업계획 변경승인(인천검단 AA21BL))",
+ "text_source": "data/pdf_text/I0000000000000001733397310318000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA21BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "AA21"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "인천광역시 서구 원당동, 당하동, 불로동, 마전동 일원 인천검단지구 (인천검단 공공주택지구 내 AA21BL)",
+    "after": "좌동",
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 76060.0,
+    "after": 76060.0,
+    "after_kind": "same",
+    "before_raw": "76,060.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 76060.0,
+    "after": 76060.0,
+    "after_kind": "same",
+    "before_raw": "76,060.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 192614.4,
+    "after": 192614.4,
+    "after_kind": "same",
+    "before_raw": "192,614.40",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     35,
+     36,
+     37
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1224,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총 공공분양",
+       "count": 1224,
+       "unit": "세대",
+       "raw": "복리시설 총 공공분양 1,224세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1224,
+       "unit": "세대",
+       "raw": "1,224세대"
+      }
+     ],
+     "housing_types": [
+      "복리시설 총 공공분양"
+     ],
+     "buildings": 13,
+     "raw": "아파트 13개동(1,224세대,15~20층) 및 부대.복리시설 총 공공분양 1,224세대"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

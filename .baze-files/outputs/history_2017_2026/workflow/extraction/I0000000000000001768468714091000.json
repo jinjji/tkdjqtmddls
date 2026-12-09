@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001768468714091000",
+ "notice_no": "국토교통부고시 제2026-42호",
+ "date": "2026-01-21",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-42호(공공주택건설 사업계획 변경승인(고양창릉 S-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001768468714091000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양창릉 S-1BL 민간참여 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도고양시덕양구행신동313 일원 (고양창릉 공공주택지구 내 S-1BL)",
+    "after": "좌동",
+    "lines": [
+     25,
+     26,
+     27
+    ]
+   },
+   "project_area": {
+    "before": 22541.0,
+    "after": 22541.0,
+    "after_kind": "same",
+    "before_raw": "22,541.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": 22541.0,
+    "after": 22541.0,
+    "after_kind": "same",
+    "before_raw": "22,541.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 69246.18,
+    "after": 68439.44,
+    "after_kind": "value",
+    "before_raw": "69,246.18",
+    "after_raw": "68,439.44",
+    "note": "감 806.74",
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 494,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 494,
+       "unit": "세대",
+       "raw": "494세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "공동주택 4개동(494세대, 지하2층~지상29층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 494,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 494,
+       "unit": "세대",
+       "raw": "494세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 9,
+     "raw": "공동주택 9개동(494세대, 지하2층~지상29층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

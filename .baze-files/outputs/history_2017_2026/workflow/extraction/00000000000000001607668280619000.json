@@ -1,0 +1,71 @@
+{
+ "content_id": "00000000000000001607668280619000",
+ "notice_no": "국토교통부고시 제2020-936호",
+ "date": "2020-12-15",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-936호(공공주택건설 사업계획 승인 (남양주진접2 A-9BL)",
+ "text_source": "data/pdf_text_supplement/00000000000000001607668280619000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": "남양주진접2 A-9BL 공공주택 건설사업(국민임대+행복주택)",
+   "blocks": [
+    "A-9"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": null,
+    "lines": [
+     17
+    ]
+   },
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "note": "314세대, 아파트 4개동(국민임대 314세대, 행복주택 252세대, 11층 ~ 28층) 행복주택 252세대, 15층~ 25층) 및 부대•복리시설",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 5,
+     "raw": "5개동(국민임대"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "및 부대•복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  30
+ ],
+ "mode": "table"
+}

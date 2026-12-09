@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001609466312574000",
+ "notice_no": "국토교통부고시 제2020-1160호",
+ "date": "2021-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1160호(공공주택건설 사업계획 승인(파주교하지구 A-16BL)",
+ "text_source": "data/pdf_text/00000000000000001609466312574000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주교하지구 A-16BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "A-16"
+   ],
+   "name_line": 15,
+   "location": {
+    "before": null,
+    "after": "경기도 파주시 교하읍 파주교하택지개발지구내 A-16BL(파주시 문발동 558번지)",
+    "lines": [
+     20
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 12907.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "12,907.70m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 12907.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "12,907.70m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 22657.87,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,657.87m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24
+    ],
+    "note": null,
+    "after": {
+     "units_total": 320,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 320,
+       "unit": "세대",
+       "raw": "행복주택 320세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (행복주택 320세대, 8층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  9,
+  99
+ ],
+ "mode": "single"
+}

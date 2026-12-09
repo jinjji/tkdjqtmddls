@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001702425263691000",
+ "notice_no": "국토교통부고시 제2023-782호",
+ "date": "2023-12-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-782호(공공주택건설 사업계획 변경 승인 및 지형도면 등 고시(경북의성 국민임대주택))",
+ "text_source": "data/pdf_text/I0000000000000001702425263691000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경북의성 공공주택 건설사업 (국민임대)",
+   "blocks": [],
+   "name_line": 14,
+   "location": {
+    "before": "경상북도 의성군 안계면 용기리 483번지 일원",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 3943.0,
+    "after": 3818.3,
+    "after_kind": "value",
+    "before_raw": "3,943.00",
+    "after_raw": "3,818.30",
+    "note": "감 124.7",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 3943.0,
+    "after": 3818.3,
+    "after_kind": "value",
+    "before_raw": "3,943.00",
+    "after_raw": "3,818.30",
+    "note": "감 124.7",
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 2530.27,
+    "after": 2530.42,
+    "after_kind": "value",
+    "before_raw": "2,530.27",
+    "after_raw": "2,530.42",
+    "note": "증0.15",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 42,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 42,
+       "unit": "세대",
+       "raw": "국민임대 42세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "공동주택 2개동 (국민임대 42세대, 지상6층), 부대시설 철근콘크리트 벽식구조,"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  173
+ ],
+ "mode": "table"
+}

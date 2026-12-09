@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001780967646054000",
+ "notice_no": "국토교통부고시 제2026-263호",
+ "date": "2026-06-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-263호(공공주택건설 사업계획 변경승인(의정부법조타운 S2BL))",
+ "text_source": "data/pdf_text/I0000000000000001780967646054000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의정부법조타운 S2BL 민간참여 공공주택 건설사업(분양전환공공임대)",
+   "blocks": [
+    "S2"
+   ],
+   "name_line": 13,
+   "location": {
+    "before": "경기도의정부시고산동581번지일원 (의정부법조타운 공공주택지구 내S2BL)",
+    "after": "좌동",
+    "lines": [
+     34,
+     35,
+     36
+    ]
+   },
+   "project_area": {
+    "before": 26383.0,
+    "after": 26383.0,
+    "after_kind": "same",
+    "before_raw": "26,383.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 26383.0,
+    "after": 26383.0,
+    "after_kind": "same",
+    "before_raw": "26,383.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 80993.22,
+    "after": 81068.72,
+    "after_kind": "value",
+    "before_raw": "80,993.22",
+    "after_raw": "81,068.72",
+    "note": "증 75.50",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 560,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환공공임대",
+       "count": 560,
+       "unit": "세대",
+       "raw": "분양전환공공임대 560세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환공공임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(분양전환공공임대 560세대, 지하2층~지상25층) 및 부대·복리시설·근린생활시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  54
+ ],
+ "mode": "table"
+}

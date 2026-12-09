@@ -1,0 +1,94 @@
+{
+ "content_id": "00000000000000001514436099137000",
+ "notice_no": "국토교통부고시 제2017-911호",
+ "date": "2017-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-911호(공공주택(행복주택) 건설사업계획 승인 및 지형도면등)",
+ "text_source": "data/pdf_text/00000000000000001514436099137000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천논현3 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "인천광역시 남동구 논현동 581-1번지 일원",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5916.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,916.200m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4922.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,922.800m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 14574.08,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,574.080m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 260,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 260,
+       "unit": "세대",
+       "raw": "행복주택 260세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 260세대, 지하1층/지상16~20층)/부대복리시설 및 지역편의시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  714
+ ],
+ "mode": "single"
+}

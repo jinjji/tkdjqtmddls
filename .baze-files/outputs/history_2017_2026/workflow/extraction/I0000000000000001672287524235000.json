@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001672287524235000",
+ "notice_no": "국토교통부고시 제2022-889호",
+ "date": "2023-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-889호(공공주택건설 사업계획 승인(평택고덕 A-18-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001672287524235000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-18-2BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-18-2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 서정동, 장당동, 지제동 및 고덕면 일원 평택고덕국제화지구내 A-18-2BL",
+    "lines": [
+     12,
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 22972.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,972.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 22972.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,972.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 66969.3,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "66,969.30m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 512,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 512,
+       "unit": "호",
+       "raw": "공공분양 512호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(공공분양 512호, 24∼27층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  24
+ ],
+ "mode": "single"
+}

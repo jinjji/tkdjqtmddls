@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001546560843534000",
+ "notice_no": "국토교통부고시 제2018-1024호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1024호(공공주택건설 사업계획 승인〈인천영종 A67BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546560843534000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천영종 A67BL 공공주택건설사업(국민임대) 30",
+   "blocks": [
+    "A67"
+   ],
+   "name_line": 40,
+   "location": {
+    "before": null,
+    "after": "인천영종하늘도시 경제자유구역 내 A67BL(중구 운서동‧운남동‧운복동‧중산동 일원)",
+    "lines": [
+     48
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 22888.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,888.00m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 22888.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,888.00m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 33181.16,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "33,181.16m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52
+    ],
+    "note": null,
+    "after": {
+     "units_total": 457,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 457,
+       "unit": "세대",
+       "raw": "국민임대 457세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 457세대, 6~23층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  58
+ ],
+ "mode": "single"
+}

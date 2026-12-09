@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001575857292350000",
+ "notice_no": "국토교통부고시 제2019-719호",
+ "date": "2019-12-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-719호(공공주택건설 사업계획 변경승인<시흥장현 A-6BL>)",
+ "text_source": "data/pdf_text/00000000000000001575857292350000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥장현 A-6BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A-6"
+   ],
+   "name_line": 20,
+   "location": {
+    "before": "시흥장현 공공주택지구 내 A-6BL (경기도 시흥시 장현동 일원)",
+    "after": "좌동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 38838.0,
+    "after": 38838.0,
+    "after_kind": "same",
+    "before_raw": "38,838.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 38838.0,
+    "after": 38838.0,
+    "after_kind": "same",
+    "before_raw": "38,838.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 75534.6,
+    "after": 75720.23,
+    "after_kind": "value",
+    "before_raw": "75,534.60",
+    "after_raw": "75,720.23",
+    "note": "증 185.63",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1058,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 708,
+       "unit": "세대",
+       "raw": "국민임대 708세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 350,
+       "unit": "세대",
+       "raw": "영구임대 350세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동 (국민임대 708세대, 영구임대 350세대, 25층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  14,
+  47
+ ],
+ "mode": "table"
+}

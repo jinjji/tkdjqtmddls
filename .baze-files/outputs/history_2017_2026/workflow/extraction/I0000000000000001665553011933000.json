@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001665553011933000",
+ "notice_no": "국토교통부고시 제2022-580호",
+ "date": "2022-10-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-580호(공공주택건설 사업계획 (2차)변경승인 및 지형도면 고시 (천안신부))",
+ "text_source": "data/pdf_text/I0000000000000001665553011933000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안신부 공공주택 건설사업 (행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "충남 천안시 신부동 72-16번지 일원",
+    "after": "좌동",
+    "lines": [
+     20
+    ]
+   },
+   "project_area": {
+    "before": 15052.8,
+    "after": 14994.3,
+    "after_kind": "value",
+    "before_raw": "15,052.80",
+    "after_raw": "14,994.30",
+    "note": "감58.50",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 14732.83,
+    "after": 14727.3,
+    "after_kind": "value",
+    "before_raw": "14,732.83",
+    "after_raw": "14,727.30",
+    "note": "감5.53",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 51652.15,
+    "after": 57913.59,
+    "after_kind": "value",
+    "before_raw": "51,652.15",
+    "after_raw": "57,913.59",
+    "note": "증6,261.44",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": "지하3층 공영주차장 신설",
+    "after": {
+     "units_total": 700,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 700,
+       "unit": "호",
+       "raw": "행복주택 700호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 700호, 7~20층) 및 부대 복리시설, 공영주차장"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동 및 부대 복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  212
+ ],
+ "mode": "table"
+}

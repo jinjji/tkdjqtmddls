@@ -1,0 +1,147 @@
+{
+ "content_id": "I0000000000000001670399147296000",
+ "notice_no": "국토교통부고시 제2022-737호",
+ "date": "2022-12-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-737호(공공주택건설 사업계획 변경승인 (평택고덕 A-58BL, 국민+영구))",
+ "text_source": "data/pdf_text/I0000000000000001670399147296000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-58BL 공공주택건설(국민+영구)사업",
+   "blocks": [
+    "A-58"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 35531.0,
+    "after": 35582.0,
+    "after_kind": "value",
+    "before_raw": "35,531.00m2",
+    "after_raw": "35,582.00m2",
+    "note": "증 51m2",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 35531.0,
+    "after": 35582.0,
+    "after_kind": "value",
+    "before_raw": "35,531.00m2",
+    "after_raw": "35,582.00m2",
+    "note": "증 51m2",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 79291.7,
+    "after": 79188.89,
+    "after_kind": "value",
+    "before_raw": "79,291.70m2",
+    "after_raw": "79,188.89m2",
+    "note": "감 102.81m2",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "증 3호",
+    "after": {
+     "units_total": 383,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 912,
+       "unit": "세대",
+       "raw": "영구임대 912세대"
+      },
+      {
+       "type": "복리시설 고령자복지주택",
+       "count": 114,
+       "unit": "호",
+       "raw": "복리시설 고령자복지주택 114호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 383,
+       "unit": "세대",
+       "raw": "383세대"
+      }
+     ],
+     "housing_types": [
+      "영구임대",
+      "복리시설 고령자복지주택"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 383세대, 영구임대 912세대, 25층 이하) 및 부대 복리시설 고령자복지주택 114호(26Bm2) 포함"
+    },
+    "before": {
+     "units_total": 1396,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 383,
+       "unit": "세대",
+       "raw": "국민임대 383세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 909,
+       "unit": "세대",
+       "raw": "국민임대 909세대"
+      },
+      {
+       "type": "영구임대 중",
+       "count": 104,
+       "unit": "호",
+       "raw": "영구임대 중 104호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대 중"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (국민임대 383세대, 영구임대 (국민임대 909세대, 25층 이하) 및 부대 복리시설 ※ 영구임대 중 고령자복지주택 ※ 영구임대 중 104호(26Bm2) 포함"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

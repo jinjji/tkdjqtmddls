@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001703810542130000",
+ "notice_no": "국토교통부고시 제2023-990호",
+ "date": "2024-01-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-990호(공공주택건설 사업계획 변경승인 (판교 제2테크노밸리 G6BL))",
+ "text_source": "data/pdf_text/I0000000000000001703810542130000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "판교 제2테크노밸리 G6BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "G6"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "성남시 수정구 시흥 금토동 일원 판교 제2테 내 G6BL",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 10224.0,
+    "after": 10217.8,
+    "after_kind": "value",
+    "before_raw": "10,224.00m2",
+    "after_raw": "10,217.80m2",
+    "note": "감 6.20m2",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 10224.0,
+    "after": 10217.8,
+    "after_kind": "value",
+    "before_raw": "10,224.00m2",
+    "after_raw": "10,217.80m2",
+    "note": "감 6.20m2",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 53151.76,
+    "after": 51908.71,
+    "after_kind": "value",
+    "before_raw": "53,151.76m2",
+    "after_raw": "51,908.71m2",
+    "note": "감 1,243.05m2",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 195,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 195,
+       "unit": "세대",
+       "raw": "195세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "1개동(행복주택(오 피스텔) 195세대) 및 부대 ‧복리시설, 기업성장센터 및 근린생활시설 - 지하5층∼지상10층"
+    },
+    "before": {
+     "units_total": 195,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 195,
+       "unit": "세대",
+       "raw": "195세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "1개동(행복주택(오 - 아파트 피스텔) 195세대) 및 부대 ‧복리시설, 기업성장센터 및 근린생활시설 지하4층∼지상10층"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": "table"
+}

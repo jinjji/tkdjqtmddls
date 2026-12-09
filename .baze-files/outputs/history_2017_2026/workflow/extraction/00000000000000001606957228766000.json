@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001606957228766000",
+ "notice_no": "국토교통부고시 제2020-881호",
+ "date": "2020-12-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-881호(공공주택건설 사업계획 변경승인(광주농성지구 마을정비형)",
+ "text_source": "data/pdf_text/00000000000000001606957228766000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주농성 공공주택지구 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "광주광역시 서구 농성1동 336번지 일원",
+    "after": "좌동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 5377.0,
+    "after": 5377.0,
+    "after_kind": "same",
+    "before_raw": "5,377.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 5377.0,
+    "after": 5377.0,
+    "after_kind": "same",
+    "before_raw": "5,377.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 3067.65,
+    "after": 3408.89,
+    "after_kind": "value",
+    "before_raw": "3,067.65",
+    "after_raw": "3,408.89",
+    "note": "증 341.24",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 60,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 60,
+       "unit": "세대",
+       "raw": "행복주택 60세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 60세대, 지하1층∼지상6층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  52
+ ],
+ "mode": "table"
+}

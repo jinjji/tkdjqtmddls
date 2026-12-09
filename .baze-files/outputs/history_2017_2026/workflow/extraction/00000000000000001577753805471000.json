@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001577753805471000",
+ "notice_no": "국토교통부고시 제2019-869호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-869호(공공주택건설 사업계획 변경승인<수서역세권 A1BL 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753805471000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수서역세권 공공주택지구 내 A1BL 공공주택건설사업",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 32,
+   "location": {
+    "before": "서울특별시 강남구 수서동, 자곡동 일원",
+    "after": "좌 동",
+    "lines": [
+     39,
+     40,
+     41
+    ]
+   },
+   "project_area": {
+    "before": 19327.0,
+    "after": 19327.0,
+    "after_kind": "same",
+    "before_raw": "19,327.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": 19327.0,
+    "after": 19327.0,
+    "after_kind": "same",
+    "before_raw": "19,327.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": 49066.24,
+    "after": 46138.05,
+    "after_kind": "value",
+    "before_raw": "49,066.24m2",
+    "after_raw": "46,138.05m2",
+    "note": "감",
+    "lines": [
+     44,
+     45
+    ]
+   },
+   "scale": {
+    "lines": [
+     46,
+     47,
+     48,
+     49
+    ],
+    "note": "2,928.19m2 층수조정",
+    "after": {
+     "units_total": 830,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 830,
+       "unit": "호",
+       "raw": "행복주택 830호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(행복주택 830호, 6~15층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 830,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 830,
+       "unit": "호",
+       "raw": "행복주택 830호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(행복주택 830호, 5~16층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  26,
+  60
+ ],
+ "mode": "table"
+}

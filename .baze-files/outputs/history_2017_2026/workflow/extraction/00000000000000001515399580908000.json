@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001515399580908000",
+ "notice_no": "국토교통부고시 제2017-1022호",
+ "date": "2018-01-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-1022호(공공주택〈행복주택〉 건설사업계획 변경승인〈화성남양뉴타운 A5BL〉)",
+ "text_source": "data/pdf_text/00000000000000001515399580908000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성남양뉴타운 도시개발구역 A5BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A5"
+   ],
+   "name_line": 24,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 남양읍 북양리, 신남리 일원 화성남양뉴타운 도시개발구역 내 A5BL",
+    "lines": [
+     29
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 10405.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,405.00m2",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 10405.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,405.00m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 24106.59,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,106.59m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": 410,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 410,
+       "unit": "세대",
+       "raw": "행복주택 410세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 410세대, 15∼20층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  18,
+  41
+ ],
+ "mode": "single"
+}

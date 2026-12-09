@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001640307587780000",
+ "notice_no": "국토교통부고시 제2021-1435호",
+ "date": "2021-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1435호(공공주택건설 사업계획 승인 및 지형도면 등 고시(횡성우천2 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001640307587780000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "횡성우천2 행복주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "강원도 횡성군 우천면 양적리 54-2번지 일원",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 4601.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,601.70m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5496.45,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,496.45m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 80세대, 8층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  155
+ ],
+ "mode": "single"
+}

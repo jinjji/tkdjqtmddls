@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001652999362165000",
+ "notice_no": "국토교통부고시 제2022-273호",
+ "date": "2022-05-25",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2022-273호(공공주택건설 사업계획 경미한 변경(안양명학, 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001652999362165000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안양명학 공공주택 건설사업(행복주택) (변경없음)",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 안양시 만안구 안양동 1287-2 외 1필지",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 2652.13,
+    "after": 2652.13,
+    "after_kind": "same",
+    "before_raw": "2,652.13m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 2652.13,
+    "after": 2652.13,
+    "after_kind": "same",
+    "before_raw": "2,652.13m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 6129.19,
+    "after": 6122.88,
+    "after_kind": "value",
+    "before_raw": "6,129.19m2 (공동주택 1,004.28m2",
+    "after_raw": "6,122.88m2 (공동주택 997.97m2",
+    "note": "/ 감6.31m2",
+    "lines": [
+     25,
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "4,628.41) 좌동 / 좌동) 좌 동"
+    },
+    "before": {
+     "units_total": 24,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "연립주택",
+       "count": 24,
+       "unit": "세대",
+       "raw": "연립주택 24세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "연립주택",
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "/ 근린생활시설 496.50m2 / 공영주차장 행복주택 1개동(연립주택 24세대, 지상1∼4층), 지역자치센터(제1종 근린생활시설, 지상1∼3층), 공영주차장(지하주차장, 1∼2층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "table"
+}

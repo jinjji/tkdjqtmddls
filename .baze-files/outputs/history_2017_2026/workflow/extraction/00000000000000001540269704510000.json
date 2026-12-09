@@ -1,0 +1,119 @@
+{
+ "content_id": "00000000000000001540269704510000",
+ "notice_no": "국토교통부고시 제2018-621호",
+ "date": "2018-10-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-621호(공공주택건설사업계획 변경승인〈대구연경 S-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001540269704510000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구연경 S-1BL 공공주택건설사업",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "대구광역시 북구 서변동, 연경동 및 동구 지묘동 일원 대구연경 공공주택지구 내 S-1BL",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 104533.0,
+    "after": 104555.0,
+    "after_kind": "value",
+    "before_raw": "104,533.00",
+    "after_raw": "104,555.00",
+    "note": "증 22",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 104533.0,
+    "after": 104555.0,
+    "after_kind": "value",
+    "before_raw": "104,533.00",
+    "after_raw": "104,555.00",
+    "note": "증 22",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 225188.94,
+    "after": 227507.3,
+    "after_kind": "value",
+    "before_raw": "225,188.94",
+    "after_raw": "227,507.30",
+    "note": "증 2,318.36",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1812,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "년임대,공공분양",
+       "count": 1812,
+       "unit": "세대",
+       "raw": "년임대,공공분양 1,812세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "년임대,공공분양"
+     ],
+     "buildings": 22,
+     "raw": "아파트 22개동 (10년임대,공공분양 1,812세대, 15~18층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 1754,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "년임대,공공분양",
+       "count": 1754,
+       "unit": "세대",
+       "raw": "년임대,공공분양 1,754세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "년임대,공공분양"
+     ],
+     "buildings": 24,
+     "raw": "아파트 24개동 (10년임대,공공분양 1,754세대, 10~18층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  33
+ ],
+ "mode": "table"
+}

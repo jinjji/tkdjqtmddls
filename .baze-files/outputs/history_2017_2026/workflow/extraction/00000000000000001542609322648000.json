@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001542609322648000",
+ "notice_no": "국토교통부고시 제2018-690호",
+ "date": "2018-11-21",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-690호(공공주택건설 사업계획 변경승인 및 지형도면〈당진우강송산〉)",
+ "text_source": "data/pdf_text/00000000000000001542609322648000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "당진우강송산지구 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 37,
+   "location": {
+    "before": "충청남도 당진시 우강면송산리 689번지",
+    "after": "좌 동",
+    "lines": [
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "project_area": {
+    "before": 9511.2,
+    "after": 9511.2,
+    "after_kind": "same",
+    "before_raw": "9,511.20",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": 9511.2,
+    "after": 9299.1,
+    "after_kind": "value",
+    "before_raw": "9,511.20",
+    "after_raw": "9,299.10",
+    "note": "212.1m2 포함 감 212.10",
+    "lines": [
+     48,
+     49
+    ]
+   },
+   "floor_area": {
+    "before": 14065.45,
+    "after": 15534.2,
+    "after_kind": "value",
+    "before_raw": "14,065.45",
+    "after_raw": "15,534.20",
+    "note": "증 1,468.75",
+    "lines": [
+     50
+    ]
+   },
+   "scale": {
+    "lines": [
+     51,
+     52,
+     53
+    ],
+    "note": "5세대 증가",
+    "after": {
+     "units_total": 254,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 254,
+       "unit": "세대",
+       "raw": "행복주택 254세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 254세대, 12~15층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 250,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 250,
+       "unit": "세대",
+       "raw": "행복주택 250세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 250세대, 12~15층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  177
+ ],
+ "mode": "table"
+}

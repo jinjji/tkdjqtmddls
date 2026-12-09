@@ -1,0 +1,90 @@
+{
+ "content_id": "00000000000000001609217115749000",
+ "notice_no": "국토교통부고시 제2020-1093호",
+ "date": "2020-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1093호(공공주택건설 사업계획 승인(경산대임지구 B-1BL)",
+ "text_source": "data/pdf_text_supplement/00000000000000001609217115749000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경산대임지구 B-1BL 공공주택 건설공사(공공분양)",
+   "blocks": [
+    "B-1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "경상북도 경산시 경산대임 공공주택지구 내 B-1BL",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 15816.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "15,816.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 15816.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "15,816.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 38548.54,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,548.54m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 256,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 256,
+       "unit": "호",
+       "raw": "256호"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 6,
+     "raw": "공공분양 6개동(256호, 6~25층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  25
+ ],
+ "mode": "single"
+}

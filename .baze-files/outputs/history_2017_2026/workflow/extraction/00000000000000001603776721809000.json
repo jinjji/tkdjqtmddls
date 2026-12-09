@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001603776721809000",
+ "notice_no": "국토교통부고시 제2020-759호",
+ "date": "2020-10-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-759호(공공주택건설 사업계획 승인(강원 홍천북방 고령자 복지주택)",
+ "text_source": "data/pdf_text/00000000000000001603776721809000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "강원도 홍천북방 고령자 복지주택 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "강원도 홍천 북방면 하화계리 산6외 1필지",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 9078.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,078.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 9078.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,078.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 9057.63,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,057.63m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 128,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "고령자주택",
+       "count": 128,
+       "unit": "세대",
+       "raw": "고령자주택 128세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "고령자주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(고령자주택 128세대, 15층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  76
+ ],
+ "mode": "single"
+}

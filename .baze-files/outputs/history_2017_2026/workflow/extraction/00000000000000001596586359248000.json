@@ -1,0 +1,103 @@
+{
+ "content_id": "00000000000000001596586359248000",
+ "notice_no": "국토교통부고시 제2020-1036호",
+ "date": "2020-08-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1036호(민간참여 공공주택건설 사업계획 승인<고양삼송 A-24BL>)",
+ "text_source": "data/pdf_text/00000000000000001596586359248000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양삼송 A-24BL 민간참여 공공주택건설사업(중소기업전용주택, 행복주택)",
+   "blocks": [
+    "A-24"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": "공공주택지구 내 A-24BL",
+    "after": "좌 동",
+    "lines": [
+     62,
+     63,
+     64,
+     65
+    ]
+   },
+   "project_area": {
+    "before": 37510.0,
+    "after": 37.486,
+    "after_kind": "value",
+    "before_raw": "37,510.00",
+    "after_raw": "37.486.80",
+    "note": "감 23.2",
+    "lines": [
+     66
+    ]
+   },
+   "site_area": {
+    "before": 37510.0,
+    "after": 37486.8,
+    "after_kind": "value",
+    "before_raw": "37,510.00",
+    "after_raw": "37,486.80",
+    "note": "감 23.2",
+    "lines": [
+     68
+    ]
+   },
+   "floor_area": {
+    "before": 65800.48,
+    "after": 65914.56,
+    "after_kind": "value",
+    "before_raw": "65,800.48",
+    "after_raw": "65,914.56",
+    "note": "증 114.08",
+    "lines": [
+     70
+    ]
+   },
+   "scale": {
+    "lines": [
+     72,
+     73,
+     74,
+     75,
+     76
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 16,
+     "raw": "아파트 16개동 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  83
+ ],
+ "mode": "table"
+}

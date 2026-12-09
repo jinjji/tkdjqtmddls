@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001733989671426000",
+ "notice_no": "국토교통부고시 제2024-782호",
+ "date": "2024-12-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-782호(공공주택건설 사업계획 변경승인 (과천주암지구 C-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001733989671426000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "과천주암 C-1BL 공공주택 건설사업(신혼희망+공공분양)",
+   "blocks": [
+    "C-1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 과천시 주암동, 과천동 일원(과천주암지구 내 C-1BL)",
+    "after": "좌동",
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 50032.0,
+    "after": 50032.0,
+    "after_kind": "same",
+    "before_raw": "50,032.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 50032.0,
+    "after": 50032.0,
+    "after_kind": "same",
+    "before_raw": "50,032.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 171019.9,
+    "after": 171394.47,
+    "after_kind": "value",
+    "before_raw": "171,019.90",
+    "after_raw": "171,394.47",
+    "note": "증 374.57",
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41
+    ],
+    "note": "증 8세대 증 129,747,642 (증 453,596)",
+    "after": {
+     "units_total": 1338,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1338,
+       "unit": "호",
+       "raw": "1,338호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 14,
+     "raw": "아파트 14개동 (1,338호, 17~28층) 및 부대‧복리시설 658,917,629 (78,749,988)"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 14,
+     "raw": "아파트 14개동 및 부대‧복리시설 529,169,987 (78,296,392)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,102 @@
+{
+ "content_id": "I0000000000000001730944611970000",
+ "notice_no": "국토교통부고시 제2024-604호",
+ "date": "2024-11-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-604호(공공주택건설 사업계획 변경승인 (충북혁신 클러스터))",
+ "text_source": "data/pdf_text/I0000000000000001730944611970000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충북혁신 클러스터 공공주택 건설사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "충북 음성군 맹동면 동성리 535번지 일원 (클러스터용지 14-5)",
+    "after": "좌동",
+    "lines": [
+     22,
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 10000000.0,
+    "after": 10000000.0,
+    "after_kind": "same",
+    "before_raw": "10,000,000",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 10000000.0,
+    "after": 10000000.0,
+    "after_kind": "same",
+    "before_raw": "10,000,000",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 24349.39,
+    "after": 24677.28,
+    "after_kind": "value",
+    "before_raw": "24,349.39",
+    "after_raw": "24,677.28",
+    "note": "증 327.89",
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  61
+ ],
+ "mode": "table"
+}

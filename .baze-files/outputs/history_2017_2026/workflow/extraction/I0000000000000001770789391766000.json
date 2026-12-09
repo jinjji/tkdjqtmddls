@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001770789391766000",
+ "notice_no": "국토교통부고시 제2026-86호",
+ "date": "2026-02-19",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2026-86호(공공주택건설 사업계획 경미한 변경신고(포항흥해 국민임대))",
+ "text_source": "data/pdf_text/I0000000000000001770789391766000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "포항흥해 공공주택 건설사업(국민임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경상북도 포항시 북구 흥해읍 학성리 229번지 일원 14,826.00",
+    "after": "좌동 14,811.90",
+    "lines": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 12879.0,
+    "after": 12857.4,
+    "after_kind": "value",
+    "before_raw": "(공동주택 12,879.00,",
+    "after_raw": "(공동주택 12,857.40,",
+    "note": "(공동주택 감 21.60,",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 1916.0,
+    "after": 1923.5,
+    "after_kind": "value",
+    "before_raw": "도로 1,916.00, 하수도 31.00) 12,879.00",
+    "after_raw": "도로 1,923.50, 하수도 31.00) 12,857.40",
+    "note": "도로 증 7.50) 감 21.60",
+    "lines": [
+     22,
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 13094.19,
+    "after": 13094.19,
+    "after_kind": "same",
+    "before_raw": "13,094.19",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "세대",
+       "raw": "200세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(200세대, 지상8~9층) 및 부대시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  235
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001589187453013000",
+ "notice_no": "국토교통부고시 제2020-378호",
+ "date": "2020-05-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-378호(공공주택건설 사업계획 변경승인<화성남양뉴타운 A5BL>)",
+ "text_source": "data/pdf_text/00000000000000001589187453013000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성남양뉴타운 도시개발구역 A5BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A5"
+   ],
+   "name_line": 19,
+   "location": {
+    "before": "화성남양뉴타운 도시개발구역 내 A5BL",
+    "after": "좌동",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 10405.0,
+    "after": 10409.9,
+    "after_kind": "value",
+    "before_raw": "10,405.00",
+    "after_raw": "10,409.90",
+    "note": "증 4.90",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 10405.0,
+    "after": 10409.9,
+    "after_kind": "value",
+    "before_raw": "10,405.00",
+    "after_raw": "10,409.90",
+    "note": "증 4.90",
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 24090.84,
+    "after": 24090.84,
+    "after_kind": "same",
+    "before_raw": "24,090.84",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  13,
+  42
+ ],
+ "mode": "table"
+}

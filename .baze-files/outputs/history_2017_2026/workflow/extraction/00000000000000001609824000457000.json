@@ -1,0 +1,42 @@
+{
+ "content_id": "00000000000000001609824000457000",
+ "notice_no": "국토교통부고시 제2020-1150호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1150호(공공주택건설 사업계획 승인 및 지형도면 고시(송파방이)",
+ "text_source": "data/pdf_text/00000000000000001609824000457000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": "송파방이 일자리연계형 창업지원주택 복합개발사업",
+   "blocks": [],
+   "name_line": 519,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale_hint": {
+    "lines": [
+     531
+    ],
+    "raw": [
+     "ᄋ 사 업 규 모 : 복합시설 (아파트 2개동 (행복주택 160세대, 17층) 및 부대‧복리시설, 공공시설,"
+    ]
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  504,
+  1143
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,103 @@
+{
+ "content_id": "I0000000000000001695347520434000",
+ "notice_no": "국토교통부고시 제2023-552호",
+ "date": "2023-09-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-552호(공공주택(행복주택)건설 사업계획 변경승인(수서역세권 A2BL))",
+ "text_source": "data/pdf_text/I0000000000000001695347520434000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수서역세권 공공주택지구 내 A2BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "서울특별시 강남구 수서동, 자곡동 일원",
+    "after": "좌 동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": 25519.0,
+    "after": 25504.0,
+    "after_kind": "value",
+    "before_raw": "25,519.00m2",
+    "after_raw": "25,504.00m2",
+    "note": "-15.00m2",
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 7145.24,
+    "after": 7140.36,
+    "after_kind": "value",
+    "before_raw": "7,145.24m2 73,422.52m2",
+    "after_raw": "7,140.36m2 좌 동",
+    "note": "-4.88m2",
+    "lines": [
+     25,
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": "+0.12 +528.83",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동 좌 동 206.36% 6,678.29m2 좌 동"
+    },
+    "before": {
+     "units_total": 1080,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 1080,
+       "unit": "호",
+       "raw": "행복주택 1,080호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 10,
+     "raw": "52,630.91m2 28.00% 206.24% 6,149.46m2 아파트 10개동(행복주택 1,080호) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

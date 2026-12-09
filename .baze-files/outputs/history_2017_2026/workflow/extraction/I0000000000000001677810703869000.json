@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001677810703869000",
+ "notice_no": "국토교통부고시 제2023-128호",
+ "date": "2023-03-08",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-128호(공공주택건설 사업계획 경미한 변경 (위례A2-6BL))",
+ "text_source": "data/pdf_text/I0000000000000001677810703869000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "위례 A2-6BL 민간참여 공공주택건설사업(공공분양, 신혼희망)",
+   "blocks": [
+    "A2-6"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 성남시 수정구 창곡동 512 (위례A2-6BL)",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 33284.0,
+    "after": 33284.0,
+    "after_kind": "same",
+    "before_raw": "33,284.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 33284.0,
+    "after": 33284.0,
+    "after_kind": "same",
+    "before_raw": "33,284.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 113480.69,
+    "after": 113516.29,
+    "after_kind": "value",
+    "before_raw": "113,480.69",
+    "after_raw": "113,516.29",
+    "note": "증 35.60",
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 800,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 800,
+       "unit": "세대",
+       "raw": "800세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동 800세대 및 부대⋅복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  47
+ ],
+ "mode": "table"
+}

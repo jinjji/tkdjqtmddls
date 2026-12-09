@@ -1,0 +1,114 @@
+{
+ "content_id": "I0000000000000001685067326260000",
+ "notice_no": "국토교통부고시 제2023-272호",
+ "date": "2023-06-01",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-272호(공공주택 건설사업계획 변경승인(강원정선))",
+ "text_source": "data/pdf_text/I0000000000000001685067326260000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "강원정선 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "강원도 정선군 정선읍 봉양리 65번지 일원",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 6676.0,
+    "after": 6676.0,
+    "after_kind": "same",
+    "before_raw": "6,676.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 6676.0,
+    "after": 6676.0,
+    "after_kind": "same",
+    "before_raw": "6,676.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 5727.65,
+    "after": 5776.63,
+    "after_kind": "value",
+    "before_raw": "5,727.65",
+    "after_raw": "5,776.63",
+    "note": "증 48.98",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 70,
+       "unit": "세대",
+       "raw": "국민임대 70세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 30,
+       "unit": "세대",
+       "raw": "행복주택 30세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 70세대, 행복주택 30세대 15층이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

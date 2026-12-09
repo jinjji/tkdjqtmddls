@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001770881906716000",
+ "notice_no": "국토교통부고시 제2026-87호",
+ "date": "2026-02-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-87호(공공주택건설 사업계획 변경승인(양주회천 A25BL))",
+ "text_source": "data/pdf_text/I0000000000000001770881906716000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양주회천 A25BL 공공주택 건설사업",
+   "blocks": [
+    "A25"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "양주신도시(옥정·회천) 택지개발지구 내 A25BL",
+    "after": "좌동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 58036.0,
+    "after": 58036.0,
+    "after_kind": "same",
+    "before_raw": "58,036.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 58036.0,
+    "after": 58036.0,
+    "after_kind": "same",
+    "before_raw": "58,036.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": 106893.5,
+    "after": 106902.61,
+    "after_kind": "value",
+    "before_raw": "106,893.50m2",
+    "after_raw": "106,902.61m2",
+    "note": "증 9.11m2",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1474,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 1002,
+       "unit": "세대",
+       "raw": "국민임대 1,002세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 472,
+       "unit": "세대",
+       "raw": "영구임대 472세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(국민임대 1,002세대, 영구임대 472세대, 25층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

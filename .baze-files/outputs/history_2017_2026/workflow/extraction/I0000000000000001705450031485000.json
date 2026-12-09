@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001705450031485000",
+ "notice_no": "국토교통부고시 제2024-55호",
+ "date": "2024-01-22",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2024-55호(공공주택건설(행복주택) 사업계획 경미한 사항 변경 고시(음성읍내))",
+ "text_source": "data/pdf_text/I0000000000000001705450031485000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "음성읍내 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "충청북도 음성군 음성읍 읍내리 613-12",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 1601.2,
+    "after": 1601.2,
+    "after_kind": "same",
+    "before_raw": "1,601.20",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 1601.2,
+    "after": 1601.2,
+    "after_kind": "same",
+    "before_raw": "1,601.20",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 7011.26,
+    "after": 7015.35,
+    "after_kind": "value",
+    "before_raw": "7,011.26",
+    "after_raw": "7,015.35",
+    "note": "증 4.09",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 56,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "거복합시설 1동 행복주택",
+       "count": 56,
+       "unit": "호",
+       "raw": "거복합시설 1동 행복주택 56호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "거복합시설 1동 행복주택"
+     ],
+     "buildings": null,
+     "raw": "주거복합시설 1동 행복주택 56호(4∼13층) 도시재생시설(1∼3층)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  37
+ ],
+ "mode": "table"
+}

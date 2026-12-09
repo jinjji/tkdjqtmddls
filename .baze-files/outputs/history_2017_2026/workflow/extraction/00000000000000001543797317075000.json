@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001543797317075000",
+ "notice_no": "국토교통부고시 제2018-716호",
+ "date": "2018-12-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-716호(공공주택건설 사업계획 변경승인〈여수서교〉)",
+ "text_source": "data/pdf_text/00000000000000001543797317075000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "여수서교 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 54,
+   "location": {
+    "before": "전라남도 여수시 서교동 153번지 일원",
+    "after": "좌 동",
+    "lines": [
+     63,
+     64,
+     65
+    ]
+   },
+   "project_area": {
+    "before": 2717.58,
+    "after": 2717.58,
+    "after_kind": "same",
+    "before_raw": "2,717.58",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     66
+    ]
+   },
+   "site_area": {
+    "before": 2660.0,
+    "after": 2660.0,
+    "after_kind": "same",
+    "before_raw": "2,660.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     67
+    ]
+   },
+   "floor_area": {
+    "before": 14507.09,
+    "after": 16646.07,
+    "after_kind": "value",
+    "before_raw": "14,507.09",
+    "after_raw": "16,646.07",
+    "note": "증 2,138.98",
+    "lines": [
+     68
+    ]
+   },
+   "scale": {
+    "lines": [
+     69,
+     70,
+     71
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 200세대, 23층) / 부대복리시설 및 판매시설"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 200세대, 25층) / 부대복리시설 및 판매시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  44,
+  78
+ ],
+ "mode": "table"
+}

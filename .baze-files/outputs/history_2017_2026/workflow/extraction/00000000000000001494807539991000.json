@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001494807539991000",
+ "notice_no": "국토교통부고시 제2017-293호",
+ "date": "2017-05-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-293호(공공주택 건설사업계획 변경승인<인천가정지구 1BL>)",
+ "text_source": "data/pdf_text/00000000000000001494807539991000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천가정 택지개발지구 내 1BL 공공주택 건설사업",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 33,
+   "location": {
+    "before": "경기도 인천시 인천가정 택지개발지구 내 1BL",
+    "after": "좌 동",
+    "lines": [
+     39,
+     40
+    ]
+   },
+   "project_area": {
+    "before": 32305.0,
+    "after": 32299.2,
+    "after_kind": "value",
+    "before_raw": "32,305.00m2",
+    "after_raw": "32,299.20m2",
+    "note": "감 5.8",
+    "lines": [
+     41
+    ]
+   },
+   "site_area": {
+    "before": 32305.0,
+    "after": 32299.2,
+    "after_kind": "value",
+    "before_raw": "32,305.00m2",
+    "after_raw": "32,299.20m2",
+    "note": "감 5.8",
+    "lines": [
+     42
+    ]
+   },
+   "floor_area": {
+    "before": 73464.54,
+    "after": 81321.45,
+    "after_kind": "value",
+    "before_raw": "73,464.54m2",
+    "after_raw": "81,321.45m2",
+    "note": "증7,856.91",
+    "lines": [
+     43
+    ]
+   },
+   "scale": {
+    "lines": [
+     44,
+     45,
+     46
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 616,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 616,
+       "unit": "세대",
+       "raw": "공공분양 616세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "7개동(공공분양 616세대, 18∼25층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 510,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양 아파트",
+       "count": 510,
+       "unit": "세대",
+       "raw": "공공분양 아파트 510세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양 아파트"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(공공분양 아파트 510세대, 16∼20층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  52
+ ],
+ "mode": "table"
+}

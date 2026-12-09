@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001760925652687000",
+ "notice_no": "국토교통부고시 제2025-581호",
+ "date": "2025-10-24",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-581호(공공주택건설 사업계획 승인(광명하안2 S-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001760925652687000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광명하안2 S-2BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "S-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 광명시 하안동 일원(광명하안2 공공주택지구 내 S-2BL)",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 7797.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,797.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 7797.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,797.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 19629.02,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,629.02m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 127,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 127,
+       "unit": "세대",
+       "raw": "공공분양 127세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 4,
+     "raw": "공동주택 4개동(공공분양 127세대, 7~12층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

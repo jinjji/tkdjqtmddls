@@ -1,0 +1,121 @@
+{
+ "content_id": "I0000000000000001640751912311000",
+ "notice_no": "국토교통부고시 제2021-1504호",
+ "date": "2022-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1504호(공공주택건설 사업계획 변경승인 및 지형도면 등 고시(진천이월 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001640751912311000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진천이월 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "충청북도 진천군 이월면 송림리 767-2번지 일원",
+    "after": "좌동",
+    "lines": [
+     14,
+     15
+    ]
+   },
+   "project_area": {
+    "before": 12119.0,
+    "after": 12397.0,
+    "after_kind": "value",
+    "before_raw": "12,119.00m2",
+    "after_raw": "12,397.00m2",
+    "note": "증 278.00m2",
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": 12119.0,
+    "after": 12119.0,
+    "after_kind": "same",
+    "before_raw": "12,119.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": 9174.56,
+    "after": 9175.77,
+    "after_kind": "value",
+    "before_raw": "9,174.56m2",
+    "after_raw": "9,175.77m2",
+    "note": "증 1.21m2",
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "note": "증 0.01%",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "73.12% 좌동 좌동"
+    },
+    "before": {
+     "units_total": 170,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민",
+       "count": 82,
+       "unit": "세대",
+       "raw": "국민 82세대"
+      },
+      {
+       "type": "영구",
+       "count": 20,
+       "unit": "세대",
+       "raw": "영구 20세대"
+      },
+      {
+       "type": "행복",
+       "count": 68,
+       "unit": "세대",
+       "raw": "행복 68세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민",
+      "영구",
+      "행복"
+     ],
+     "buildings": 3,
+     "raw": "73.11% 15.60% 아파트 3개동(국민 82세대, 영구 20세대, 행복 68세대, 6∼8층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  324
+ ],
+ "mode": "table"
+}

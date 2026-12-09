@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001766551517180000",
+ "notice_no": "국토교통부고시 제2025-931호",
+ "date": "2025-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-931호(공공주택건설 사업계획 변경승인(남양주왕숙 A-25BL))",
+ "text_source": "data/pdf_text/I0000000000000001766551517180000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 A-25BL 공공주택 건설사업(분양전환 공공임대)",
+   "blocks": [
+    "A-25"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 남양주시 진접읍 진관리 일원 (경기도 남양주왕숙 공공주택지구 내 A-25BL)",
+    "after": "좌 동",
+    "lines": [
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 50407.0,
+    "after": 50407.0,
+    "after_kind": "same",
+    "before_raw": "50,407.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 50407.0,
+    "after": 50407.0,
+    "after_kind": "same",
+    "before_raw": "50,407.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 167788.68,
+    "after": 168100.57,
+    "after_kind": "value",
+    "before_raw": "167,788.68m2",
+    "after_raw": "168,100.57m2",
+    "note": "증 311.89m2",
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": "증 13호",
+    "after": {
+     "units_total": 1298,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공임대",
+       "count": 1298,
+       "unit": "호",
+       "raw": "분양전환 공공임대 1,298호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공임대"
+     ],
+     "buildings": 9,
+     "raw": "공동주택 9개동 (분양전환 공공임대 1,298호, 지하3층, 13∼28층) 및 부대복리시설"
+    },
+    "before": {
+     "units_total": 1285,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공임대",
+       "count": 1285,
+       "unit": "호",
+       "raw": "분양전환 공공임대 1,285호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공임대"
+     ],
+     "buildings": 9,
+     "raw": "공동주택 9개동 (분양전환 공공임대 1,285호, 지하3층, 13∼28층) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  50
+ ],
+ "mode": "table"
+}

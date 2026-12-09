@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001543797317197000",
+ "notice_no": "국토교통부고시 제2018-717호",
+ "date": "2018-12-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-717호(공공주택건설 사업계획 변경승인〈의왕포일2〉)",
+ "text_source": "data/pdf_text/00000000000000001543797317197000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕포일2 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 35,
+   "location": {
+    "before": "경기도 의왕시 포일동 678번지 (의왕포일2 택지개발지구내)",
+    "after": "좌 동",
+    "lines": [
+     42,
+     43,
+     44
+    ]
+   },
+   "project_area": {
+    "before": 2085.0,
+    "after": 2085.0,
+    "after_kind": "same",
+    "before_raw": "2,085.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": 2085.0,
+    "after": 2085.0,
+    "after_kind": "same",
+    "before_raw": "2,085.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": 7145.49,
+    "after": 6924.36,
+    "after_kind": "value",
+    "before_raw": "7,145.49",
+    "after_raw": "6,924.36",
+    "note": "감 221.13",
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48,
+     49,
+     50
+    ],
+    "note": null,
+    "after": {
+     "units_total": 110,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 110,
+       "unit": "세대",
+       "raw": "행복주택 110세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (행복주택 110세대, 14,15층) 및 부대시설"
+    },
+    "before": {
+     "units_total": 110,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 110,
+       "unit": "세대",
+       "raw": "행복주택 110세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (행복주택 110세대, 15층) 및 부대시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  28,
+  108
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001764636286817000",
+ "notice_no": "국토교통부고시 제2025-706호",
+ "date": "2025-12-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-706호(공공주택건설 사업계획 변경승인(강원인제 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001764636286817000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 강원인제 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "강원특별자치도 인제군 북면 원통리 717번지 일원",
+    "after": "강원특별자치도 인제군 북면 원통리 716-3, 717, 718번지",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 4962.0,
+    "after": 4970.0,
+    "after_kind": "value",
+    "before_raw": "4,962.00m2",
+    "after_raw": "4,970.00m2",
+    "note": "증 8m2",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 4962.0,
+    "after": 4970.0,
+    "after_kind": "value",
+    "before_raw": "4,962.00m2",
+    "after_raw": "4,970.00m2",
+    "note": "증 8m2",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 4676.1,
+    "after": 4657.54,
+    "after_kind": "value",
+    "before_raw": "4,676.10m2",
+    "after_raw": "4,657.54m2",
+    "note": "감 18.56m2",
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  212
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001766547548304000",
+ "notice_no": "국토교통부고시 제2024-175호",
+ "date": "2025-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-175호(공공주택건설 사업계획 승인(의왕군포안산 S1-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001766547548304000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕군포안산 S1-3BL 민간참여 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "S1-3"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 의왕시 초평동 517~2 일원(의왕군포안산 공공주택지구 내 S1-3BL)",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 58747.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "58,747.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 58747.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "58,747.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 147903.43,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "147,903.43m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26
+    ],
+    "note": null,
+    "after": {
+     "units_total": 968,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 968,
+       "unit": "세대",
+       "raw": "공공분양 968세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동(공공분양 968세대, 15~29층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  33
+ ],
+ "mode": "single"
+}

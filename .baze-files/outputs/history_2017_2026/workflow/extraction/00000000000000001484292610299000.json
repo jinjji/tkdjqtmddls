@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001484292610299000",
+ "notice_no": "국토교통부고시 제2017-34호",
+ "date": "2017-01-17",
+ "type": "정정고시",
+ "title": "국토교통부고시제2017-34호(공공주택건설사업계획 승인고시 중 일부 정정<진천광혜원2지구 1BL>)",
+ "text_source": "data/pdf_text/00000000000000001484292610299000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진천광혜원2지구 1BL 공공주택건설사업",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 44,
+   "location": {
+    "before": null,
+    "after": "충청북도 진천군 광혜원면 광혜원리 73번지 일원",
+    "lines": [
+     50
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 23760.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,760.20",
+    "note": "(도로 등 541.60 포함)",
+    "lines": [
+     51
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 23218.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,218.60",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 54134.06,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "54,134.06",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "scale": {
+    "lines": [
+     54
+    ],
+    "note": null,
+    "after": {
+     "units_total": 876,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 876,
+       "unit": "세대",
+       "raw": "876세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동 (876세대, 17~20층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  309
+ ],
+ "mode": "table"
+}

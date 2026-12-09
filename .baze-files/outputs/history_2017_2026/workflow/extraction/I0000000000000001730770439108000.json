@@ -1,0 +1,90 @@
+{
+ "content_id": "I0000000000000001730770439108000",
+ "notice_no": "국토교통부고시 제2024-586호",
+ "date": "2024-11-08",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-586호(공공주택건설 사업계획 승인 (화천화천) )",
+ "text_source": "data/pdf_text/I0000000000000001730770439108000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화천화천 공공주택건설사업(통합공공임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "강원도 화천군 화천읍 하리 59-6",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2099.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,099.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2099.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,099.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 8952.29,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,952.29m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18,
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 72,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 72,
+       "unit": "세대",
+       "raw": "통합공공임대 72세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (통합공공임대 72세대, 지하1층~지상15층) 및 부대.복리시설 업무시설(화천읍사무소)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "single"
+}

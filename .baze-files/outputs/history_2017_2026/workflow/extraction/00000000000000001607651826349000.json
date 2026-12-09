@@ -1,0 +1,113 @@
+{
+ "content_id": "00000000000000001607651826349000",
+ "notice_no": "국토교통부고시 제2020-922호",
+ "date": "2020-12-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-922호(공공주택건설 사업계획 변경승인(영암남풍지구 마을정비형)",
+ "text_source": "data/pdf_text/00000000000000001607651826349000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "영암남풍 마을정비형 공공주택사업(국민+영구+행복)",
+   "blocks": [],
+   "name_line": 40,
+   "location": {
+    "before": "영암군 영암읍 남풍리 25-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     52,
+     53,
+     54
+    ]
+   },
+   "project_area": {
+    "before": 15147.0,
+    "after": 15147.0,
+    "after_kind": "same",
+    "before_raw": "15,147.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     55
+    ]
+   },
+   "site_area": {
+    "before": 15147.0,
+    "after": 15147.0,
+    "after_kind": "same",
+    "before_raw": "15,147.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     56
+    ]
+   },
+   "floor_area": {
+    "before": 7704.54,
+    "after": 8081.45,
+    "after_kind": "value",
+    "before_raw": "7,704.54",
+    "after_raw": "8,081.45",
+    "note": "증 376.91",
+    "lines": [
+     57
+    ]
+   },
+   "scale": {
+    "lines": [
+     58,
+     59,
+     60
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "영구 30, 행복",
+       "count": 30,
+       "unit": "세대",
+       "raw": "영구 30, 행복 30세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 150,
+       "unit": "호",
+       "raw": "150호"
+      }
+     ],
+     "housing_types": [
+      "영구 30, 행복"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 150호(국민 90, 영구 30, 행복 30세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  69
+ ],
+ "mode": "table"
+}

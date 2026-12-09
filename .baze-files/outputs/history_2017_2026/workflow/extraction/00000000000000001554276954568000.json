@@ -1,0 +1,27 @@
+{
+ "content_id": "00000000000000001554276954568000",
+ "notice_no": "국토교통부고시 제2019-156호",
+ "date": "2019-04-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-156호(공공주택건설 사업계획 변경승인〈파주운정3지구 A1BL〉)",
+ "text_source": "data/pdf_text_supplement/00000000000000001554276954568000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "파주운정3지구 A1BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 11
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  32
+ ],
+ "mode": null
+}

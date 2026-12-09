@@ -1,0 +1,110 @@
+{
+ "content_id": "00000000000000001540269704687000",
+ "notice_no": "국토교통부고시 제2018-622호",
+ "date": "2018-10-24",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-622호(공공주택건설사업계획승인〈하남미사 A25BL〉)",
+ "text_source": "data/pdf_text/00000000000000001540269704687000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "하남미사 공공주택지구 내 A25BL 공공주택건설사업(공공임대리츠)",
+   "blocks": [
+    "A25"
+   ],
+   "name_line": 40,
+   "location": {
+    "before": "경기도 하남시 망월동, 풍산동, 선동, 덕풍동 일원 하남미사 공공주택지구 내 A25BL",
+    "after": "좌 동",
+    "lines": [
+     51,
+     52,
+     53
+    ]
+   },
+   "project_area": {
+    "before": 34741.0,
+    "after": 34742.7,
+    "after_kind": "value",
+    "before_raw": "34,741.00",
+    "after_raw": "34,742.70",
+    "note": "증 1.7",
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": 34741.0,
+    "after": 34742.7,
+    "after_kind": "value",
+    "before_raw": "34,741.00",
+    "after_raw": "34,742.70",
+    "note": "증 1.7",
+    "lines": [
+     55
+    ]
+   },
+   "floor_area": {
+    "before": 103156.94,
+    "after": 103156.94,
+    "after_kind": "same",
+    "before_raw": "103,156.94",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     56
+    ]
+   },
+   "scale": {
+    "lines": [
+     57,
+     58,
+     59,
+     60
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 688,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공임대",
+       "count": 688,
+       "unit": "세대",
+       "raw": "공공임대 688세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (공공임대 688세대, 22~29층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  65
+ ],
+ "mode": "table"
+}

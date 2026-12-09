@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001577753806263000",
+ "notice_no": "국토교통부고시 제2019-893호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-893호(공공주택건설 사업계획 승인<나라키움 영등포복합청사>)",
+ "text_source": "data/pdf_text/00000000000000001577753806263000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "나라키움 영등포복합청사(행복주택/공공업무시설)",
+   "blocks": [],
+   "name_line": 40,
+   "location": {
+    "before": null,
+    "after": "서울특별시 영등포구 버드나루로 114 (당산동)",
+    "lines": [
+     49
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 734.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "734.00m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 734.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "734.00m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 6399.22,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,399.22m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     53
+    ],
+    "note": null,
+    "after": {
+     "units_total": 65,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 65,
+       "unit": "세대",
+       "raw": "행복주택 65세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "복합건축물 1개동(행복주택 65세대. 공공업무시설 및 근린생활시설)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  59
+ ],
+ "mode": "single"
+}

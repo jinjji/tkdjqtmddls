@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001694671031039000",
+ "notice_no": "국토교통부고시 제2023-531호",
+ "date": "2023-09-19",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-531호(공공주택건설 사업계획 경미한 변경(평택고덕 A-58BL))",
+ "text_source": "data/pdf_text/I0000000000000001694671031039000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-58BL 공공주택건설(국민+영구)사업",
+   "blocks": [
+    "A-58"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL",
+    "lines": [
+     12
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 35582.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "35,582.00m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 35582.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "35,582.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 79188.89,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "79,188.89m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "scale": {
+    "lines": [
+     16,
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1409,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 383,
+       "unit": "세대",
+       "raw": "국민임대 383세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 912,
+       "unit": "세대",
+       "raw": "영구임대 912세대"
+      },
+      {
+       "type": "구임대 중 고령자복지주택",
+       "count": 114,
+       "unit": "호",
+       "raw": "구임대 중 고령자복지주택 114호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대",
+      "구임대 중 고령자복지주택"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (국민임대 383세대, 영구임대 912세대, 25층 이하) 및 부대‧복리시설 ※ 영구임대 중 고령자복지주택 114호(26Bm2) 포함"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  29
+ ],
+ "mode": "single"
+}

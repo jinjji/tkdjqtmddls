@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001653625083636000",
+ "notice_no": "국토교통부고시 제2022-292호",
+ "date": "2022-06-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-292호(공공주택건설 사업계획 변경승인(예산주교 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001653625083636000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "예산주교 고령자복지주택 건설공사(영구임대) (변경없음)",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "충청남도 예산군 예산읍 주교리 200-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 4992.0,
+    "after": 4992.0,
+    "after_kind": "same",
+    "before_raw": "4,992.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 4992.0,
+    "after": 4992.0,
+    "after_kind": "same",
+    "before_raw": "4,992.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 9357.08,
+    "after": 9357.08,
+    "after_kind": "same",
+    "before_raw": "9,357.08m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

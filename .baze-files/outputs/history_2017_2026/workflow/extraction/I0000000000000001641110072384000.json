@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001641110072384000",
+ "notice_no": "국토교통부고시 제2021-1538호",
+ "date": "2022-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1538호(공공주택건설 사업계획 승인(부천역곡 A1BL))",
+ "text_source": "data/pdf_text/I0000000000000001641110072384000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천역곡 A1BL 공공주택건설사업(영구임대, 행복주택)",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "부천역곡 공공주택지구 내 A1BL",
+    "lines": [
+     19
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 30609.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,609.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 30609.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,609.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 81208.9,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "81,208.90m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1131,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 280,
+       "unit": "세대",
+       "raw": "영구임대 280세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 851,
+       "unit": "세대",
+       "raw": "행복주택 851세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(영구임대 280세대 / 행복주택 851세대, 8∼25층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  35
+ ],
+ "mode": "single"
+}

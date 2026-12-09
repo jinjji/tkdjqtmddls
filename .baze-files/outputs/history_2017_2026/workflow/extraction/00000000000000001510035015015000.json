@@ -1,0 +1,108 @@
+{
+ "content_id": "00000000000000001510035015015000",
+ "notice_no": "국토교통부고시 제2017-732호",
+ "date": "2017-11-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-732호(공공주택<행복주택> 건설사업계획 변경승인<대전도안2 21BL>)",
+ "text_source": "data/pdf_text/00000000000000001510035015015000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전도안2 택지개발사업지구 내 21BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "21"
+   ],
+   "name_line": 36,
+   "location": {
+    "before": "대전시 유성구 원신흥동 578-2 대전도안2 택재개발사업지구내 21BL",
+    "after": "좌동",
+    "lines": [
+     42,
+     43,
+     44
+    ]
+   },
+   "project_area": {
+    "before": 5860.0,
+    "after": 5860.0,
+    "after_kind": "same",
+    "before_raw": "5,860.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": 5860.0,
+    "after": 5860.0,
+    "after_kind": "same",
+    "before_raw": "5,860.00m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": 14017.06,
+    "after": 13976.98,
+    "after_kind": "value",
+    "before_raw": "14,017.06m2",
+    "after_raw": "13,976.98m2",
+    "note": "감 40.08m2",
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48,
+     49
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 238,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 238,
+       "unit": "세대",
+       "raw": "행복주택 238세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 238세대,13~15층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  57
+ ],
+ "mode": "table"
+}

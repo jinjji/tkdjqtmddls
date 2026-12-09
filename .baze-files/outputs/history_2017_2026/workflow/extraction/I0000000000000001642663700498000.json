@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001642663700498000",
+ "notice_no": "국토교통부고시 제2022-50호",
+ "date": "2022-01-25",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-50호(공공주택건설 사업계획 변경승인(서울양원 S-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001642663700498000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울양원 S-2BL 아파트 건설공사 (신혼희망타운)",
+   "blocks": [
+    "S-2"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "서울시 중랑구 양원역로10길 47 (서울양원 공공주택지구 내 S-2BL)",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 14656.0,
+    "after": 14615.4,
+    "after_kind": "value",
+    "before_raw": "14,656.00",
+    "after_raw": "14,615.40",
+    "note": "감 40.6m2",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 14656.0,
+    "after": 14615.4,
+    "after_kind": "value",
+    "before_raw": "14,656.00",
+    "after_raw": "14,615.40",
+    "note": "감 40.6m2",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 46.187,
+    "after": 46.187,
+    "after_kind": "same",
+    "before_raw": "46.187.84",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "note": "증 0.6% 증 0.06% -",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "216.10 23.18 좌동"
+    },
+    "before": {
+     "units_total": 403,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 403,
+       "unit": "세대",
+       "raw": "403세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "215.50 23.12 아파트 4개동 403세대, 19∼29층) 및 부 대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  33
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001546932582635000",
+ "notice_no": "국토교통부고시 제2018-1046호",
+ "date": "2019-01-10",
+ "type": "승인취소",
+ "title": "국토교통부고시제2018-1046호(공공주택건설사업계획 승인취소)",
+ "text_source": "data/pdf_text/00000000000000001546932582635000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양지축 공공주택지구 내 A-1블럭 공공주택건설사업(공공분양)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 26,
+   "location": "고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 A-1BL"
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  35
+ ]
+}

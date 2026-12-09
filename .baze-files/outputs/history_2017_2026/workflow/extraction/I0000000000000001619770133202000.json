@@ -1,0 +1,118 @@
+{
+ "content_id": "I0000000000000001619770133202000",
+ "notice_no": "국토교통부고시 제2021-683호",
+ "date": "2021-05-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-683호(공공주택건설사업계획 변경승인(진주평거 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001619770133202000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진주평거 고령자복지주택 건설공사(영구임대, 국민임대)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "경상남도 진주시 평거동 359번지",
+    "after": "좌 동",
+    "lines": [
+     22,
+     23,
+     24
+    ]
+   },
+   "project_area": {
+    "before": 4979.0,
+    "after": 4979.0,
+    "after_kind": "same",
+    "before_raw": "4,979.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": 4979.0,
+    "after": 4979.0,
+    "after_kind": "same",
+    "before_raw": "4,979.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 8124.12,
+    "after": 9151.55,
+    "after_kind": "value",
+    "before_raw": "8,124.12m2",
+    "after_raw": "9,151.55m2",
+    "note": "증 1,024.43",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "104세대,",
+    "after": {
+     "units_total": 36,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대 국민임대",
+       "count": 36,
+       "unit": "세대",
+       "raw": "영구임대 국민임대 36세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대 국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 국민임대 36세대 12층 이하) 및 부 대ᆞ복리시설"
+    },
+    "before": {
+     "units_total": 140,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 140,
+       "unit": "세대",
+       "raw": "영구임대 140세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 140세대, 8 층 이하) 및 부대ᆞ복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  47
+ ],
+ "mode": "table"
+}

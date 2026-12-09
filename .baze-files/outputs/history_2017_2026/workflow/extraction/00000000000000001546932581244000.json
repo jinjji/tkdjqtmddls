@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001546932581244000",
+ "notice_no": "국토교통부고시 제2018-939호",
+ "date": "2019-01-10",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-939호(공공주택건설 사업계획 승인〈계룡대실 2블록〉)",
+ "text_source": "data/pdf_text/00000000000000001546932581244000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "계룡대실 2블록 공공주택건설사업 (공공분양)",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 36,
+   "location": {
+    "before": null,
+    "after": "계룡대실 도시개발구역 내 2블록",
+    "lines": [
+     44
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 24706.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,706.00m2",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24706.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,706.00m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 74549.33,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "74,549.33m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "scale": {
+    "lines": [
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": 615,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 615,
+       "unit": "세대",
+       "raw": "615세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 10,
+     "raw": "아파트 10개동(615세대, 25층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  30,
+  55
+ ],
+ "mode": "single"
+}

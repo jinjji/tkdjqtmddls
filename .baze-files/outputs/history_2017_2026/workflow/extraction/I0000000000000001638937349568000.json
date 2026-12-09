@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001638937349568000",
+ "notice_no": "국토교통부고시 제2021-1337호",
+ "date": "2021-12-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1337호(공공주택건설 사업계획 변경승인(양산사송 A-5BL))",
+ "text_source": "data/pdf_text/I0000000000000001638937349568000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양산사송 A-5BL 공공주택건설사업(국민+영구임대)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "양산시 동면 사송리, 내송리 일원 공공주택지구 내 A-5BL",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "after_kind": "same",
+    "before_raw": "36,590.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "after_kind": "same",
+    "before_raw": "36,590.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 66438.26,
+    "after": 64789.96,
+    "after_kind": "value",
+    "before_raw": "66,438.26",
+    "after_raw": "64,789.96",
+    "note": "감 1,648.30",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "감 35세대",
+    "after": {
+     "units_total": 464,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민 521, 영구",
+       "count": 464,
+       "unit": "세대",
+       "raw": "국민 521, 영구 464세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민 521, 영구"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (국민 521, 영구 464세대, 지하1층∼지상20층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 499,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민 521, 영구",
+       "count": 499,
+       "unit": "세대",
+       "raw": "국민 521, 영구 499세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민 521, 영구"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (국민 521, 영구 499세대, 지하1층∼ 지상20층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": "table"
+}

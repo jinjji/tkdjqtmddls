@@ -1,0 +1,114 @@
+{
+ "content_id": "I0000000000000001673833667895000",
+ "notice_no": "국토교통부고시 제2023-38호",
+ "date": "2023-01-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-38호(공공주택건설 사업계획 변경승인 (대구죽전))",
+ "text_source": "data/pdf_text/I0000000000000001673833667895000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구죽전 행복주택 건설사업 (변경없음)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "대구광역시 달서구 죽전동 74-23 일원",
+    "after": "좌 동",
+    "lines": [
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 2761.93,
+    "after": 2892.5,
+    "after_kind": "value",
+    "before_raw": "2,761.93m2",
+    "after_raw": "2,892.50m2",
+    "note": "증130.57m2",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 2291.0,
+    "after": 2405.7,
+    "after_kind": "value",
+    "before_raw": "2,291.00m2",
+    "after_raw": "2,405.70m2",
+    "note": "증114.70m2",
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 4416.23,
+    "after": 4980.95,
+    "after_kind": "value",
+    "before_raw": "4,416.23m2",
+    "after_raw": "4,980.95m2",
+    "note": "증564.72m2",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 50,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 50,
+       "unit": "호",
+       "raw": "행복주택 50호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 50호, 7층), 부대 복리시설, 사회적경제지원센터"
+    },
+    "before": {
+     "units_total": 50,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 50,
+       "unit": "호",
+       "raw": "50호"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "50호 / 아파트 1개동(행복주택 7층), 부대 복리시설, 사회적경제지원센터"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

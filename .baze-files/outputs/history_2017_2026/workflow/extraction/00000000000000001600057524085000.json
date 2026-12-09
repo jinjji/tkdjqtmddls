@@ -1,0 +1,141 @@
+{
+ "content_id": "00000000000000001600057524085000",
+ "notice_no": "국토교통부고시 제2020-629호",
+ "date": "2020-09-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-629호(공공주택건설 사업계획 변경승인<고양지축 A-2BL>)",
+ "text_source": "data/pdf_text/00000000000000001600057524085000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양지축 A-2BL(신혼희망타운) 공공주택 건설사업",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 14,
+   "location": {
+    "before": "경기도 고양시 덕양구 지축동일원 A-2BL",
+    "after": "좌동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 25585.0,
+    "after": 25585.0,
+    "after_kind": "same",
+    "before_raw": "25,585.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 25585.0,
+    "after": 25585.0,
+    "after_kind": "same",
+    "before_raw": "25,585.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 75033.56,
+    "after": 76912.34,
+    "after_kind": "value",
+    "before_raw": "75,033.56",
+    "after_raw": "76,912.34",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": 583,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총",
+       "count": 583,
+       "unit": "세대",
+       "raw": "복리시설 총 583세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 389,
+       "unit": "세대",
+       "raw": "공공분양 389세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 194,
+       "unit": "세대",
+       "raw": "행복주택 194세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "복리시설 총",
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(14~21층) 및 부대.복리시설 총 583세대(공공분양 389세대, 행복주택 194세대)"
+    },
+    "before": {
+     "units_total": 579,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 579,
+       "unit": "세대",
+       "raw": "공공분양 579세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 579,
+       "unit": "세대",
+       "raw": "579세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동 (579세대) 및 부대.복리시설 (공공분양 579세대)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  8,
+  41
+ ],
+ "mode": "table"
+}

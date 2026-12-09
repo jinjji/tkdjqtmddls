@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001609824001212000",
+ "notice_no": "국토교통부고시 제2020-1197호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1197호(공공주택건설 사업계획 승인(의왕월암 A-2BL 영구임대, 행복주택)",
+ "text_source": "data/pdf_text/00000000000000001609824001212000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕월암 A-2BL 공공주택건설사업(영구임대, 행복주택)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": null,
+    "after": "의왕월암 공공주택지구 내 A-2BL",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 20181.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,181.00m2",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 20181.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,181.00m2",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 61128.41,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "61,128.41m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": 890,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 178,
+       "unit": "세대",
+       "raw": "영구임대 178세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 712,
+       "unit": "세대",
+       "raw": "행복주택 712세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동(영구임대 178세대, 행복주택 712세대, 20층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  47
+ ],
+ "mode": "single"
+}

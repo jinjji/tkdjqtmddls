@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001793319344360000",
+ "notice_no": "국토교통부고시 제2026-600호",
+ "date": "2026-11-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-600호(공공주택건설 사업계획 변경승인(남양주왕숙2 A-6BL))",
+ "text_source": "data/pdf_text/I0000000000000001793319344360000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙2 A-6BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-6"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "남양주시 일패동, 이패동 일원 공공주택지구 내 A-6BL)",
+    "after": "좌 동",
+    "lines": [
+     37,
+     38,
+     39
+    ]
+   },
+   "project_area": {
+    "before": 21303.0,
+    "after": 23136.0,
+    "after_kind": "value",
+    "before_raw": "21,303.00",
+    "after_raw": "23,136.00",
+    "note": "증 1,833.00",
+    "lines": [
+     40
+    ]
+   },
+   "site_area": {
+    "before": 21303.0,
+    "after": 23136.0,
+    "after_kind": "value",
+    "before_raw": "21,303.00",
+    "after_raw": "23,136.00",
+    "note": "증 1,833.00",
+    "lines": [
+     41
+    ]
+   },
+   "floor_area": {
+    "before": 68083.43,
+    "after": 74878.52,
+    "after_kind": "value",
+    "before_raw": "68,083.43",
+    "after_raw": "74,878.52",
+    "note": "증 6,795.09",
+    "lines": [
+     42
+    ]
+   },
+   "scale": {
+    "lines": [
+     43,
+     44,
+     45,
+     46,
+     47
+    ],
+    "note": "증 1개동, 증 42세대",
+    "after": {
+     "units_total": 510,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 510,
+       "unit": "세대",
+       "raw": "공공분양 510세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 510세대, 8~29층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 7,
+     "raw": "아파트 7개동 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  64
+ ],
+ "mode": "table"
+}

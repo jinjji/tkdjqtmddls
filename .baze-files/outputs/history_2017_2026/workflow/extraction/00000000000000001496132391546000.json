@@ -1,0 +1,35 @@
+{
+ "content_id": "00000000000000001496132391546000",
+ "notice_no": "국토교통부고시 제2017-333호",
+ "date": "2017-06-01",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-333호(주택건설사업계획 변경승인)",
+ "text_source": "data/pdf_text/00000000000000001496132391546000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [],
+   "name_line": null,
+   "location": null,
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  29,
+  52
+ ],
+ "mode": "table"
+}

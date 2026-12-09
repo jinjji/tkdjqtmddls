@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001577753806852000",
+ "notice_no": "국토교통부고시 제2019-911호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-911호(공공주택건설 사업계획 승인<청주우암 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753806852000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청주우암 청춘허브센터 복합개발사업(행복주택)",
+   "blocks": [],
+   "name_line": 39,
+   "location": {
+    "before": null,
+    "after": "충청북도 청주시 청원구 우암동 349-6 일원",
+    "lines": [
+     48
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 3033.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,033.10m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 3033.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,033.10m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 15612.32,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "15,612.32m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52
+    ],
+    "note": null,
+    "after": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 120,
+       "unit": "세대",
+       "raw": "행복주택 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 120세대, 15층) 및 청춘허브센터"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  33,
+  73
+ ],
+ "mode": "single"
+}

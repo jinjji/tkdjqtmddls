@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001704764289735000",
+ "notice_no": "국토교통부고시 제2024-30호",
+ "date": "2024-01-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-30호(공공주택건설 사업계획 변경승인(서울강서지구))",
+ "text_source": "data/pdf_text/I0000000000000001704764289735000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울강서지구(신혼희망) 민간참여 공공주택건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "서울특별시 강서구 화곡동 980-19번지 일원 (강서지구)",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 19498.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,498.20m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 16165.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "16,165.80m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 65948.99,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "65,948.99m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26
+    ],
+    "note": null,
+    "after": {
+     "units_total": 523,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 523,
+       "unit": "호",
+       "raw": "523호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동 (523호) 및 부대.복리시설, 근린생활시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "single"
+}

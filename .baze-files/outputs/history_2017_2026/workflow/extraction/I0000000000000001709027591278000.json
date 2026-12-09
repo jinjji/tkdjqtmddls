@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001709027591278000",
+ "notice_no": "국토교통부고시 제2024-120호",
+ "date": "2024-03-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-120호(공공주택건설 사업계획 변경 승인(제주일도이동))",
+ "text_source": "data/pdf_text/I0000000000000001709027591278000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주일도이동 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "제주특별자치도 제주시 일도이동 161번지 일원",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 2917.4,
+    "after": 2917.4,
+    "after_kind": "same",
+    "before_raw": "2,917.40",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 2917.4,
+    "after": 2917.4,
+    "after_kind": "same",
+    "before_raw": "2,917.40",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 17236.72,
+    "after": 17237.76,
+    "after_kind": "value",
+    "before_raw": "17,236.72",
+    "after_raw": "17,237.76",
+    "note": "증 1.04",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 및 부대복리시설, 공공청사"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

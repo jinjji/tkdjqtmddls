@@ -1,0 +1,112 @@
+{
+ "content_id": "I0000000000000001640740371185000",
+ "notice_no": "국토교통부고시 제2021-1497호",
+ "date": "2022-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1497호(공공주택건설 사업계획 변경승인(평택고덕 A-57-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001640740371185000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-57-2BL 공공주택건설사업(신혼희망타운)",
+   "blocks": [
+    "A-57-2"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "경기도 평택시 고덕면 일원 평 택고덕국제화지구 내 A-57-2BL",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 17685.0,
+    "after": 17685.0,
+    "after_kind": "same",
+    "before_raw": "17,685.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 17685.0,
+    "after": 17685.0,
+    "after_kind": "same",
+    "before_raw": "17,685.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 50727.27,
+    "after": 49028.98,
+    "after_kind": "value",
+    "before_raw": "50,727.27",
+    "after_raw": "49,028.98",
+    "note": "감 1,698.29",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 129,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "세 대, 행복주택",
+       "count": 129,
+       "unit": "세대",
+       "raw": "세 대, 행복주택 129세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "세 대, 행복주택",
+      "공공분양"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(공공분양 256세 대, 행복주택 129세대, 25층 이 하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

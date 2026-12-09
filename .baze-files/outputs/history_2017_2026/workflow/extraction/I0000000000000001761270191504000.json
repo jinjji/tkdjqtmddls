@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001761270191504000",
+ "notice_no": "국토교통부고시 제2025-613호",
+ "date": "2025-10-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-613호(공공주택건설 사업계획 변경승인(평택고덕 A-35BL))",
+ "text_source": "data/pdf_text/I0000000000000001761270191504000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-35BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "A-35"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 평택시 고덕동, 고덕면 일원 (평택고덕국제화계획지구 내 A-35BL)",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 52914.0,
+    "after": 52914.0,
+    "after_kind": "same",
+    "before_raw": "52,914.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 52914.0,
+    "after": 52914.0,
+    "after_kind": "same",
+    "before_raw": "52,914.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 119510.02,
+    "after": 119503.87,
+    "after_kind": "value",
+    "before_raw": "119,510.02",
+    "after_raw": "119,503.87",
+    "note": "감 6.15",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 753,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 753,
+       "unit": "세대",
+       "raw": "753세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동(총 753세대, 지상 20층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "table"
+}

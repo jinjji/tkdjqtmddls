@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001791874616237000",
+ "notice_no": "국토교통부고시 제2026-561호",
+ "date": "2026-10-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-561호(공공주택건설 사업계획 변경승인(완도중도 고령자복지주택 건설사업(민간참여)))",
+ "text_source": "data/pdf_text/I0000000000000001791874616237000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "완도중도 고령자복지주택 건설사업(민간참여)",
+   "blocks": [],
+   "name_line": 13,
+   "location": {
+    "before": "전라남도 완도군 완도읍 중도리 760-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   "project_area": {
+    "before": 6873.0,
+    "after": 6847.0,
+    "after_kind": "value",
+    "before_raw": "6,873",
+    "after_raw": "6,847",
+    "note": "감 26",
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 6780.0,
+    "after": 6754.0,
+    "after_kind": "value",
+    "before_raw": "6,780",
+    "after_raw": "6,754",
+    "note": "감 26",
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 7303.79,
+    "after": 7202.28,
+    "after_kind": "value",
+    "before_raw": "7,303.79",
+    "after_raw": "7,202.28",
+    "note": "감 101.51",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 90,
+       "unit": "세대",
+       "raw": "90세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트1개동(90세대, 지상 14층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  187
+ ],
+ "mode": "table"
+}

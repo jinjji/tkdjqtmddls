@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001752048532237000",
+ "notice_no": "국토교통부고시 제2025-389호",
+ "date": "2025-07-14",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-389호(공공주택건설 사업계획 변경승인(행정중심복합도시 5-1생활권 L1BL))",
+ "text_source": "data/pdf_text/I0000000000000001752048532237000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "L1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "세종특별자치시 합강동 202번지 일원 (행정중심복합도시 5-1생활권 L1BL)",
+    "after": "좌동",
+    "lines": [
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 54886.0,
+    "after": 54886.0,
+    "after_kind": "same",
+    "before_raw": "54,886.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 54886.0,
+    "after": 54886.0,
+    "after_kind": "same",
+    "before_raw": "54,886.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 122933.72,
+    "after": 122756.43,
+    "after_kind": "value",
+    "before_raw": "122,933.72",
+    "after_raw": "122,756.43",
+    "note": "감 177.29",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "note": "감 15세대",
+    "after": {
+     "units_total": 641,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 641,
+       "unit": "세대",
+       "raw": "641세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 22,
+     "raw": "아파트 22개동 (641세대, 지하2~지상15층) 및 부대‧복리시설, 비주거시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 22,
+     "raw": "아파트 22개동 및 부대‧복리시설, 비주거시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  43
+ ],
+ "mode": "table"
+}

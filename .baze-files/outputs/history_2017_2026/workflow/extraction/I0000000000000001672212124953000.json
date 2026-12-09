@@ -1,0 +1,83 @@
+{
+ "content_id": "I0000000000000001672212124953000",
+ "notice_no": "국토교통부고시 제2022-875호",
+ "date": "2023-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-875호(공공주택건설 사업계획 승인(충남내포 RM2BL))",
+ "text_source": "data/pdf_text/I0000000000000001672212124953000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충남도청(내포) 신도시 RM2BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "RM2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "충청남도 홍성군 홍성읍⦁예산군 삽교읍 일원 충남도청(내포) 신도시개발사업지 구 내 RM2BL",
+    "lines": [
+     14,
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 67879.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "67,879.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 67879.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "67,879.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 176777.03,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "176,777.03m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 17,
+     "raw": "아파트 17개동(지하2층, 지상10~20층) 및 부대 복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  26
+ ],
+ "mode": "single"
+}

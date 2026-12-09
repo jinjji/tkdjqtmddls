@@ -1,0 +1,118 @@
+{
+ "content_id": "I0000000000000001769142997549000",
+ "notice_no": "국토교통부고시 제2026-51호",
+ "date": "2026-01-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-51호(공공주택건설 사업계획 변경승인(화성병점복합타운 주상1BL))",
+ "text_source": "data/pdf_text/I0000000000000001769142997549000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성병점복합타운 주상1BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 화성시 병점동, 진안동 일원(화성병점복합타운 주상1BL)",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 17435.7,
+    "after": 17435.7,
+    "after_kind": "same",
+    "before_raw": "17,435.70",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 17435.7,
+    "after": 17435.7,
+    "after_kind": "same",
+    "before_raw": "17,435.70",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 121295.36,
+    "after": 123345.38,
+    "after_kind": "value",
+    "before_raw": "121,295.36",
+    "after_raw": "123,345.38",
+    "note": "증 2,050.02",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 780,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 726,
+       "unit": "세대",
+       "raw": "공공분양 726세대"
+      },
+      {
+       "type": "오피스텔",
+       "count": 54,
+       "unit": "호",
+       "raw": "오피스텔 54호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양",
+      "오피스텔"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동, 오피스텔1개동 (공공분양 726세대, 오피스텔 54호, 지하 3층~지상 21층) 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001513825831042000",
+ "notice_no": "국토교통부고시 제2017-785호",
+ "date": "2017-12-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-785호(공공주택<행복주택> 건설사업계획 변경승인[화성동탄<2> A77-1BL])",
+ "text_source": "data/pdf_text/00000000000000001513825831042000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A77-1"
+   ],
+   "name_line": null,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 동탄면 일원 화성동탄(2) 택지개발사업지구 내 A77-1BL",
+    "lines": [
+     30
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 24171.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,171.00m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24171.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,171.00m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 54512.68,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "54,512.68m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": 900,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 900,
+       "unit": "세대",
+       "raw": "행복주택 900세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(행복주택 900세대, 15∼19층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  41
+ ],
+ "mode": "single"
+}

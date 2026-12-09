@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001562114065763000",
+ "notice_no": "국토교통부고시 제2019-341호",
+ "date": "2019-07-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-341호(공공주택건설 사업계획 변경승인<행정중심복합도시4-2생활권 M5블록>)",
+ "text_source": "data/pdf_text/00000000000000001562114065763000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 4-2생활권 M5블록 공공주택건설사업(민간참여)",
+   "blocks": [
+    "M5"
+   ],
+   "name_line": 28,
+   "location": {
+    "before": "행정중심복합도시 4-2 생활권 M5블록 (세종특별자치시 금남면 집현리 일원)",
+    "after": "좌 동",
+    "lines": [
+     38,
+     39,
+     40
+    ]
+   },
+   "project_area": {
+    "before": 29055.0,
+    "after": 29055.0,
+    "after_kind": "same",
+    "before_raw": "29,055.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     41
+    ]
+   },
+   "site_area": {
+    "before": 29055.0,
+    "after": 29055.0,
+    "after_kind": "same",
+    "before_raw": "29,055.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "floor_area": {
+    "before": 74787.71,
+    "after": 74258.39,
+    "after_kind": "value",
+    "before_raw": "74,787.71",
+    "after_raw": "74,258.39",
+    "note": "감 529.32",
+    "lines": [
+     43
+    ]
+   },
+   "scale": {
+    "lines": [
+     44,
+     45,
+     46
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 499,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 499,
+       "unit": "세대",
+       "raw": "499세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 7,
+     "raw": "아파트 7개동 (499세대, 29층 이하) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  55
+ ],
+ "mode": "table"
+}

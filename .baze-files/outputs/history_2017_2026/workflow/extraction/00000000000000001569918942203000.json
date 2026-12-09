@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001569918942203000",
+ "notice_no": "국토교통부고시 제2019-531호",
+ "date": "2019-10-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-531호(공공주택건설 사업계획 승인<부산기장 A2BL>)",
+ "text_source": "data/pdf_text/00000000000000001569918942203000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산기장 A2BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 37,
+   "location": {
+    "before": null,
+    "after": "부산기장 공공지원민간임대주택 공급촉진지구 내 A2BL",
+    "lines": [
+     42
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 30664.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,664.00m2",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 30664.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,664.00m2",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 99333.51,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "99,333.510m2",
+    "note": null,
+    "lines": [
+     45
+    ]
+   },
+   "scale": {
+    "lines": [
+     46
+    ],
+    "note": null,
+    "after": {
+     "units_total": 728,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 728,
+       "unit": "세대",
+       "raw": "신혼희망타운 728세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동(신혼희망타운 728세대, 9~25층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  31,
+  54
+ ],
+ "mode": "single"
+}

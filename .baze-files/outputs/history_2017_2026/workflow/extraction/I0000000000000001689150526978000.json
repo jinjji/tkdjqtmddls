@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001689150526978000",
+ "notice_no": "국토교통부고시 제2023-424호",
+ "date": "2023-07-18",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-424호(공공주택건설 사업계획 승인(천안쌍용 고령자복지))",
+ "text_source": "data/pdf_text/I0000000000000001689150526978000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안쌍용 고령자복지(행복주택, 영구)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "충청남도 천안시 서북구 쌍용동 1178",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2971.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,971.10m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2971.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,971.10m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 14068.49,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,068.49m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19,
+     20,
+     21,
+     22
+    ],
+    "note": null,
+    "after": {
+     "units_total": 100,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 30,
+       "unit": "세대",
+       "raw": "30세대"
+      },
+      {
+       "count": 20,
+       "unit": "세대",
+       "raw": "20세대"
+      },
+      {
+       "count": 30,
+       "unit": "세대",
+       "raw": "30세대"
+      },
+      {
+       "count": 20,
+       "unit": "세대",
+       "raw": "20세대"
+      },
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동((영구임대-청년(30세대), 고령자(20세대), 행복주택-청년(30세대), 신혼부부(20세대)_총 100세대, 13층 이 하)) 및 사회복지시설, 행정복지센터"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "after",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  75
+ ],
+ "mode": "single"
+}

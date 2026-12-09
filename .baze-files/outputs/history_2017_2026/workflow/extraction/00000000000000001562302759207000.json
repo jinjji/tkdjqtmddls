@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001562302759207000",
+ "notice_no": "국토교통부고시 제2019-366호",
+ "date": "2019-07-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-366호(공공주택건설 사업계획 승인 및 지형도면 등<석문국가산단 A-4BL>)",
+ "text_source": "data/pdf_text/00000000000000001562302759207000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "석문국가산업단지 A-4BL 공공주택 건설사업 97",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": null,
+    "after": "충청남도 당진시 석문면 삼봉리, 고대면 성산리 일원",
+    "lines": [
+     49
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 53696.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,696.80m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 53696.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,696.80m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 109345.16,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "109,345.16m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     53
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1428,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1428,
+       "unit": "세대",
+       "raw": "1,428세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "아파트 8개동(1,428세대, 15∼18층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  59
+ ],
+ "mode": "single"
+}

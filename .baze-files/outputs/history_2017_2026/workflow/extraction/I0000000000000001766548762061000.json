@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001766548762061000",
+ "notice_no": "국토교통부고시 제2025-879호",
+ "date": "2025-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-879호(공공주택건설 사업계획 승인(남양주왕숙 PM-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001766548762061000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 PM-3BL 민간참여 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "PM-3"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 일원(남양주왕숙 공공주택지구 내 PM-3BL)",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 46104.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "46,104.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 46104.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "46,104.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 173285.16,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "173,285.16m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1391,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 1391,
+       "unit": "세대",
+       "raw": "통합공공임대 1,391세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 5,
+     "raw": "공동주택 5개동(통합공공임대 1,391세대, 27층 이하) 및 부대‧복리시설, 공공복합시설(근린생활시설 및 공공업무시설)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "single"
+}

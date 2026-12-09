@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001640908345897000",
+ "notice_no": "국토교통부고시 제2021-1527호",
+ "date": "2022-01-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1527호(공공주택건설 사업계획 승인(의왕청계2 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001640908345897000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕청계2 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "의왕청계2지구 내 A-1BL",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 24675.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,675.70m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24675.7,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,675.70m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 64451.05,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "64,451.05m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 480,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 480,
+       "unit": "세대",
+       "raw": "신혼희망타운 480세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동(신혼희망타운 480세대, 7~25층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

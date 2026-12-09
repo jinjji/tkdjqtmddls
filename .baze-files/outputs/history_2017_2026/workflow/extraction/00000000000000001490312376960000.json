@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001490312376960000",
+ "notice_no": "국토교통부고시 제2017-180호",
+ "date": "2017-03-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-180호(공공주택<행복주택> 건설사업계획 변경승인<화성발안>)",
+ "text_source": "data/pdf_text/00000000000000001490312376960000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성발안 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "경기도 화성시 향남읍 구문 천리 925-2번지",
+    "after": "좌 동",
+    "lines": [
+     14,
+     15
+    ]
+   },
+   "project_area": {
+    "before": 8932.36,
+    "after": 8932.36,
+    "after_kind": "same",
+    "before_raw": "8,932.36",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": 8932.36,
+    "after": 8932.36,
+    "after_kind": "same",
+    "before_raw": "8,932.36",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": 34349.59,
+    "after": 35173.23,
+    "after_kind": "value",
+    "before_raw": "34,349.59",
+    "after_raw": "35,173.23",
+    "note": "증 823.64",
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19,
+     20,
+     21
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "2개동(행복주택 608세 21~26층) 및 판매시설(3 층) 및 부대 복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 609세 아파트 대, 21~26층) 및 판매시설(3 대, 층) 및 부대 복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  27
+ ],
+ "mode": "table"
+}

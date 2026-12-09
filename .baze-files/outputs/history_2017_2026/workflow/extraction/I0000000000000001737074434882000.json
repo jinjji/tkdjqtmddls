@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001737074434882000",
+ "notice_no": "국토교통부고시 제2025-28호",
+ "date": "2025-01-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-28호(공공주택건설 사업계획 변경승인(문산선유5 2BL))",
+ "text_source": "data/pdf_text/I0000000000000001737074434882000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "문산선유5 2BL 공공주택 건설사업(국민임대, 행복주택)",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 파주시 문산읍 선유리 398-2번지 일원",
+    "after": "좌동",
+    "lines": [
+     24,
+     25,
+     26,
+     27
+    ]
+   },
+   "project_area": {
+    "before": 24231.1,
+    "after": 24231.1,
+    "after_kind": "same",
+    "before_raw": "24,231.10",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": 24231.1,
+    "after": 24231.1,
+    "after_kind": "same",
+    "before_raw": "24,231.10",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 53437.07,
+    "after": 53437.07,
+    "after_kind": "same",
+    "before_raw": "53,437.07",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 720,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 420,
+       "unit": "호",
+       "raw": "국민임대 420호"
+      },
+      {
+       "type": "행복주택",
+       "count": 300,
+       "unit": "호",
+       "raw": "행복주택 300호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(국민임대 420호, 행복주택 300호) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

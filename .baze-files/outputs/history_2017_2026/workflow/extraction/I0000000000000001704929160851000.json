@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001704929160851000",
+ "notice_no": "국토교통부고시 제2024-36호",
+ "date": "2024-01-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-36호(공공주택건설 사업계획 변경 승인(청주수곡 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001704929160851000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 청주수곡 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "충청북도 청주시 수곡1동 77-2번지 일원",
+    "after": "좌동",
+    "lines": [
+     15,
+     16
+    ]
+   },
+   "project_area": {
+    "before": 2541.83,
+    "after": 2542.7,
+    "after_kind": "value",
+    "before_raw": "2,541.83",
+    "after_raw": "2,542.7",
+    "note": "증 0.87",
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": 2541.83,
+    "after": 2542.7,
+    "after_kind": "value",
+    "before_raw": "2,541.83",
+    "after_raw": "2,542.7",
+    "note": "증 0.87",
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": 8757.01,
+    "after": 8780.67,
+    "after_kind": "value",
+    "before_raw": "8,757.01",
+    "after_raw": "8,780.67",
+    "note": "증 24.17",
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 80세대 11층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  31
+ ],
+ "mode": "table"
+}

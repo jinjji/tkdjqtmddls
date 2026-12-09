@@ -1,0 +1,110 @@
+{
+ "content_id": "00000000000000001556259287593000",
+ "notice_no": "국토교통부고시 제2019-191호",
+ "date": "2019-04-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-191호(공공주택건설사업계획 변경승인〈고양향동 S-2BL〉)",
+ "text_source": "data/pdf_text/00000000000000001556259287593000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양향동 공공주택지구 내 S-2BL 공공주택건설사업(공공임대리츠)",
+   "blocks": [
+    "S-2"
+   ],
+   "name_line": 20,
+   "location": {
+    "before": "경기도 고양시 향동동 고양향동 공공택지지구 내 S-2블럭",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 20678.0,
+    "after": 20678.0,
+    "after_kind": "same",
+    "before_raw": "20,678m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 20678.0,
+    "after": 20678.0,
+    "after_kind": "same",
+    "before_raw": "20,678m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 55179.25,
+    "after": 55179.22,
+    "after_kind": "value",
+    "before_raw": "55,179.25m2",
+    "after_raw": "55,179.22m2",
+    "note": "감 0.03m2",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 403,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공임대리츠",
+       "count": 403,
+       "unit": "세대",
+       "raw": "공공임대리츠 403세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대리츠"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (공공임대리츠 403세대, 24~29층) 및부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  14,
+  44
+ ],
+ "mode": "table"
+}

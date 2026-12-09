@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001743034273244000",
+ "notice_no": "국토교통부고시 제2025-164호",
+ "date": "2025-04-01",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2025-164호(공공주택 건설사업계획 경미한 변경(광주선운2 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001743034273244000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주선운2 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "광주광역시 광산구 선암동, 운수동, 소촌동 일원 (광주선운2 공공주택지구 내 A-1BL)",
+    "after": "좌 동",
+    "lines": [
+     14,
+     15,
+     16
+    ]
+   },
+   "project_area": {
+    "before": 37542.0,
+    "after": 37542.0,
+    "after_kind": "same",
+    "before_raw": "37,542.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": 37542.0,
+    "after": 37542.0,
+    "after_kind": "same",
+    "before_raw": "37,542.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": 109152.21,
+    "after": 109152.21,
+    "after_kind": "same",
+    "before_raw": "109,152.21",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 828,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 828,
+       "unit": "세대",
+       "raw": "신혼희망타운 828세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동 (신혼희망타운 828세대, 24∼25층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  32
+ ],
+ "mode": "table"
+}

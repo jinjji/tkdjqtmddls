@@ -1,0 +1,109 @@
+{
+ "content_id": "00000000000000001538701661746000",
+ "notice_no": "국토교통부고시 제2018-62호",
+ "date": "2018-01-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-62호(공공주택〈행복주택〉 건설사업계획 변경승인〈경북도청 이전신도시 B-1BL 획지4〉)",
+ "text_source": "data/pdf_text/00000000000000001538701661746000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경북도청 이전신도시 B-1BL 획지4 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "B-1"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": "경상북도 예천군 호명면 일원 (경북도청 이전신도시 B-1BL 획지4)",
+    "after": "좌 동",
+    "lines": [
+     38,
+     39,
+     40
+    ]
+   },
+   "project_area": {
+    "before": 12000.0,
+    "after": 12000.0,
+    "after_kind": "same",
+    "before_raw": "12,000.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     41
+    ]
+   },
+   "site_area": {
+    "before": 12000.0,
+    "after": 12000.0,
+    "after_kind": "same",
+    "before_raw": "12,000.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "floor_area": {
+    "before": 32475.86,
+    "after": 31921.83,
+    "after_kind": "value",
+    "before_raw": "32,475.86",
+    "after_raw": "31,921.83",
+    "note": "감 554.03",
+    "lines": [
+     43
+    ]
+   },
+   "scale": {
+    "lines": [
+     44,
+     45,
+     46
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 500세대, 12~25층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  56
+ ],
+ "mode": "table"
+}

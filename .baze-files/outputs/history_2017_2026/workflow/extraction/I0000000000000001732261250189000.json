@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001732261250189000",
+ "notice_no": "국토교통부고시 제2024-664호",
+ "date": "2024-11-28",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2024-664호(공공주택건설 사업계획 경미한 변경 (경북의성 국민임대주택))",
+ "text_source": "data/pdf_text/I0000000000000001732261250189000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경북의성 공공주택 건설사업 (국민임대) (변경없음)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경상북도 의성군 안계면 용기리 483번지 일원",
+    "after": "경상북도 의성군 안계면 용기리 1163번지",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 3818.3,
+    "after": 3818.1,
+    "after_kind": "value",
+    "before_raw": "3,818.30m2",
+    "after_raw": "3,818.10m2",
+    "note": "감 0.2m2",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 3818.3,
+    "after": 3818.1,
+    "after_kind": "value",
+    "before_raw": "3,818.30m2",
+    "after_raw": "3,818.10m2",
+    "note": "감 0.2m2",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 2530.42,
+    "after": 2530.42,
+    "after_kind": "same",
+    "before_raw": "2,530.42m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     27,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동 좌 동 좌 동"
+    },
+    "before": {
+     "units_total": 42,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 42,
+       "unit": "세대",
+       "raw": "국민임대 42세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "59.39% 14.64% 공동주택 2개동 (국민임대 42세대, 지상6층), 부대시설 철근콘크리트 벽식구조,"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

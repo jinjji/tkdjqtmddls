@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001603092170240000",
+ "notice_no": "국토교통부고시 제2020-729호",
+ "date": "2020-10-21",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-729호(공공주택(국민임대)건설 사업계획 변경승인(인천검단 AA34BL)",
+ "text_source": "data/pdf_text/00000000000000001603092170240000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA34BL 공공주택 건설사업(국민임대)",
+   "blocks": [
+    "AA34"
+   ],
+   "name_line": 34,
+   "location": {
+    "before": "서구 인천검단지구 내 AA34BL",
+    "after": "좌동",
+    "lines": [
+     40,
+     41,
+     42
+    ]
+   },
+   "project_area": {
+    "before": 55778.0,
+    "after": 55778.0,
+    "after_kind": "same",
+    "before_raw": "55,778.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "site_area": {
+    "before": 55778.0,
+    "after": 55778.0,
+    "after_kind": "same",
+    "before_raw": "55,778.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "floor_area": {
+    "before": 131803.61,
+    "after": 131692.0,
+    "after_kind": "value",
+    "before_raw": "131,803.61",
+    "after_raw": "131,692.00",
+    "note": "감 111.61",
+    "lines": [
+     45
+    ]
+   },
+   "scale": {
+    "lines": [
+     46,
+     47,
+     48
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 16,
+     "raw": "아파트 16개동 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  28,
+  58
+ ],
+ "mode": "table"
+}

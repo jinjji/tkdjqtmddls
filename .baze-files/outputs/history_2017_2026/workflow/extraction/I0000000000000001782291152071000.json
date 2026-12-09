@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001782291152071000",
+ "notice_no": "국토교통부고시 제2026-321호",
+ "date": "2026-06-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-321호(공공주택건설 사업계획 변경승인(남양주왕숙 S-18BL))",
+ "text_source": "data/pdf_text/I0000000000000001782291152071000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 S-18BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "S-18"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "경기도 남양주시 진접읍 연평리 일원 (남양주왕숙 공공주택지구 내 S-18BL)",
+    "after": "좌동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 36886.0,
+    "after": 36886.0,
+    "after_kind": "same",
+    "before_raw": "36,886.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 36886.0,
+    "after": 36886.0,
+    "after_kind": "same",
+    "before_raw": "36,886.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 101834.0,
+    "after": 108341.95,
+    "after_kind": "value",
+    "before_raw": "101,834.00",
+    "after_raw": "108,341.95",
+    "note": "증 6,507.95",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 965,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 965,
+       "unit": "세대",
+       "raw": "통합공공임대 965세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (통합공공임대 965세대 지하2층, 지상12~29층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 1067,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 1067,
+       "unit": "세대",
+       "raw": "통합공공임대 1,067세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (통합공공임대 1,067세대 지하1층, 지상12~29층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  57
+ ],
+ "mode": "table"
+}

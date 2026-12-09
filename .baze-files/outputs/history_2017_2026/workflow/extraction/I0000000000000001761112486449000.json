@@ -1,0 +1,27 @@
+{
+ "content_id": "I0000000000000001761112486449000",
+ "notice_no": "국토교통부고시 제2025-569호",
+ "date": "2025-10-28",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-569호(공공주택건설 사업계획 승인(밀양부북 S-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001761112486449000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "밀양부북 S-2BL 민간참여 공공주택 건설사업 (공공분양)",
+   "blocks": [
+    "S-2"
+   ],
+   "name_line": 9
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  53
+ ],
+ "mode": null
+}

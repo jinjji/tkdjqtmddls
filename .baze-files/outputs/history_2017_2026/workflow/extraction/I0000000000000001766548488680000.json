@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001766548488680000",
+ "notice_no": "국토교통부고시 제2025-878호",
+ "date": "2025-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-878호(공공주택건설 사업계획 승인(남양주왕숙 PM-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001766548488680000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 PM-2BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "PM-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진건읍 일원(남양주왕숙 공공주택지구 내 PM-2BL)",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 21784.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,784.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 21784.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,784.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 84004.15,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "84,004.15m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18,
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 657,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 657,
+       "unit": "세대",
+       "raw": "통합공공임대 657세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 4,
+     "raw": "공동주택 4개동(통합공공임대 657세대, 8~27층 이하), 부대‧복리시설 및 공공복합시설 2개동(5층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  26
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001546910711093000",
+ "notice_no": "국토교통부고시 제2018-873호",
+ "date": "2018-12-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-873호(공공주택건설 사업계획 변경승인 및 지형도면 고시〈창원반계〉)",
+ "text_source": "data/pdf_text/00000000000000001546910711093000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "창원반계 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 29,
+   "location": {
+    "before": "경상남도 창원시 의창구 팔용동 216번지",
+    "after": "좌 동",
+    "lines": [
+     40,
+     41,
+     42
+    ]
+   },
+   "project_area": {
+    "before": 15926.6,
+    "after": 15926.6,
+    "after_kind": "same",
+    "before_raw": "15,926.60",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "site_area": {
+    "before": 15926.6,
+    "after": 15926.6,
+    "after_kind": "same",
+    "before_raw": "15,926.60",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "floor_area": {
+    "before": 35641.44,
+    "after": 32814.64,
+    "after_kind": "value",
+    "before_raw": "35,641.44",
+    "after_raw": "32,814.64",
+    "note": "감 2,826.80",
+    "lines": [
+     45
+    ]
+   },
+   "scale": {
+    "lines": [
+     46,
+     47,
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 316,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 316,
+       "unit": "세대",
+       "raw": "행복주택 316세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 316세대, 12~15층) 및 부대‧복리시설, 업무시설(사무실) 및 근린생활시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  489
+ ],
+ "mode": "table"
+}

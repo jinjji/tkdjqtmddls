@@ -1,0 +1,103 @@
+{
+ "content_id": "00000000000000001577753806977000",
+ "notice_no": "국토교통부고시 제2019-915호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-915호(공공주택사업 변경승인 및 지형도면 등<철원동송 마을정비형>)",
+ "text_source": "data/pdf_text/00000000000000001577753806977000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "철원동송 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 33,
+   "location": {
+    "before": "강원도 철원군 동송읍 이평리 839-2번지 일원",
+    "after": "좌동",
+    "lines": [
+     40,
+     41,
+     42
+    ]
+   },
+   "project_area": {
+    "before": 8135.0,
+    "after": 7754.0,
+    "after_kind": "value",
+    "before_raw": "8,135.00",
+    "after_raw": "7,754.00",
+    "note": "감 381",
+    "lines": [
+     43
+    ]
+   },
+   "site_area": {
+    "before": 8135.0,
+    "after": 7754.0,
+    "after_kind": "value",
+    "before_raw": "8,135.00",
+    "after_raw": "7,754.00",
+    "note": "감 381",
+    "lines": [
+     44
+    ]
+   },
+   "floor_area": {
+    "before": 5382.27,
+    "after": 5779.09,
+    "after_kind": "value",
+    "before_raw": "5,382.27",
+    "after_raw": "5,779.09",
+    "note": "증 396.82",
+    "lines": [
+     45
+    ]
+   },
+   "scale": {
+    "lines": [
+     46,
+     47,
+     48
+    ],
+    "note": null,
+    "after": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "호",
+       "raw": "100호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(100호, 7층 이하) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동, 지상 1∼8층 판매시설 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  27,
+  430
+ ],
+ "mode": "table"
+}

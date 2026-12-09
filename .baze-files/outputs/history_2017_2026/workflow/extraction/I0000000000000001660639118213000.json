@@ -1,0 +1,115 @@
+{
+ "content_id": "I0000000000000001660639118213000",
+ "notice_no": "국토교통부고시 제2022-470호",
+ "date": "2022-08-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-470호(공공주택건설 사업계획 변경승인 (부천괴안 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001660639118213000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천괴안 A-1BL 공공주택건설(행복주택)사업 (변경없음)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "부천괴안 공공주택지구 내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": 11772.0,
+    "after": 11744.0,
+    "after_kind": "value",
+    "before_raw": "11,772.00m2",
+    "after_raw": "11,744.00m2",
+    "note": "감28.00m2",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 11772.0,
+    "after": 11744.0,
+    "after_kind": "value",
+    "before_raw": "11,772.00m2",
+    "after_raw": "11,744.00m2",
+    "note": "감28.00m2",
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 32582.55,
+    "after": 35633.05,
+    "after_kind": "value",
+    "before_raw": "32,582.55m2",
+    "after_raw": "35,633.05m2",
+    "note": "증3,050.50m2",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "note": "감1세대",
+    "after": {
+     "units_total": 499,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 499,
+       "unit": "세대",
+       "raw": "행복주택 499세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 499세대, 13~19층) 및 부대ᆞ복리시설"
+    },
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 500세대, 19층 이하) 및 부대ᆞ복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

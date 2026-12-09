@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001660019799471000",
+ "notice_no": "국토교통부고시 제2022-459호",
+ "date": "2022-08-12",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-459호(공공주택건설 사업계획 승인(남해고현 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001660019799471000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남해고현(영구 60호) 고령자복지주택 건설사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "경상남도 남해군 고현면 대사리 911-1,5,13,912-1,8,9,913번지 일원",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,900.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,900.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 4796.75,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,796.75m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 60,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 60,
+       "unit": "세대",
+       "raw": "영구임대 60세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "연립주택 2개동(영구임대 60세대, 4층 이하) 및 사회복지시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  73
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,97 @@
+{
+ "content_id": "I0000000000000001682472761932000",
+ "notice_no": "국토교통부고시 제2023-228호",
+ "date": "2023-05-01",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-228호(공공주택건설 사업계획 변경승인(예산주교 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001682472761932000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "예산주교 고령자복지주택 건설사업(영구임대)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "충청남도 예산군 예산읍 주교리 200-1번지 일원",
+    "lines": [
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4992.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,992.00m2",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4992.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,992.00m2",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 9357.08,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "9,357.08m2",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 144,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 144,
+       "unit": "세대",
+       "raw": "영구임대 144세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(영구임대 144세대, 10층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  42
+ ],
+ "mode": "table"
+}

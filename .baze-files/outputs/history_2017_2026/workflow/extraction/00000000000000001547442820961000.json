@@ -1,0 +1,114 @@
+{
+ "content_id": "00000000000000001547442820961000",
+ "notice_no": "국토교통부고시 제2019-23호",
+ "date": "2019-01-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-23호(공공주택건설 사업계획 변경승인〈보령웅천지구〉)",
+ "text_source": "data/pdf_text/00000000000000001547442820961000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "보령웅천지구 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 53,
+   "location": {
+    "before": "충청남도 보령시 웅천읍 대창리 724-6번지 일원",
+    "after": "좌 동",
+    "lines": [
+     64,
+     65,
+     66
+    ]
+   },
+   "project_area": {
+    "before": 4750.0,
+    "after": 4767.0,
+    "after_kind": "value",
+    "before_raw": "4,750.00",
+    "after_raw": "4,767.00",
+    "note": "증 17.00",
+    "lines": [
+     67
+    ]
+   },
+   "site_area": {
+    "before": 4750.0,
+    "after": 4589.0,
+    "after_kind": "value",
+    "before_raw": "4,750.00",
+    "after_raw": "4,589.00",
+    "note": "감 161.00",
+    "lines": [
+     68
+    ]
+   },
+   "floor_area": {
+    "before": 4728.14,
+    "after": 4755.62,
+    "after_kind": "value",
+    "before_raw": "4,728.14",
+    "after_raw": "4,755.62",
+    "note": "증 27.48",
+    "lines": [
+     69
+    ]
+   },
+   "scale": {
+    "lines": [
+     70,
+     71,
+     72
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 20,
+       "unit": "세대",
+       "raw": "국민임대 20세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 80세대, 국민임대 20세대, 8층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  47,
+  79
+ ],
+ "mode": "table"
+}

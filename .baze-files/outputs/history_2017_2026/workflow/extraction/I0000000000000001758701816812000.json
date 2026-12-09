@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001758701816812000",
+ "notice_no": "국토교통부고시 제2025-545호",
+ "date": "2025-09-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-545호(공공주택건설 사업계획 변경승인(강동천호 공공청사 및 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001758701816812000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "강동천호 공공청사 및 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "서울특별시 강동구 천호동 555번지 일원",
+    "after": "좌동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 2366.2,
+    "after": 2363.4,
+    "after_kind": "value",
+    "before_raw": "2,366.20",
+    "after_raw": "2,363.40",
+    "note": "감 2.8",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 1926.3,
+    "after": 1926.5,
+    "after_kind": "value",
+    "before_raw": "1,926.30",
+    "after_raw": "1,926.50",
+    "note": "증 0.2",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 15579.85,
+    "after": 15579.85,
+    "after_kind": "same",
+    "before_raw": "15,579.85",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 94,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 94,
+       "unit": "세대",
+       "raw": "행복주택 94세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 94세대, 14층 이하) 및 부대복리시설, 복합시설(근린 생활시설, 공공청사, 업무시설)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

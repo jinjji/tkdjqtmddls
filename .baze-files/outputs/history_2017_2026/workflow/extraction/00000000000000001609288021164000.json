@@ -1,0 +1,90 @@
+{
+ "content_id": "00000000000000001609288021164000",
+ "notice_no": "국토교통부고시 제2020-1149호",
+ "date": "2020-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1149호(공공주택건설 사업계획 승인(청주수곡 행복주택)",
+ "text_source": "data/pdf_text/00000000000000001609288021164000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "청주수곡 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 44,
+   "location": {
+    "before": null,
+    "after": "충청북도 청주시 서원구 수곡1동 77-2",
+    "lines": [
+     49
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2541.83,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,541.83m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2541.83,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,541.83m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 8757.01,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,757.01m2",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "scale": {
+    "lines": [
+     53,
+     54
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "행복주택 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 80세대, 지하2~지상11층) , 근린생활시설(1층) 및 업무시설 (2층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  60
+ ],
+ "mode": "single"
+}

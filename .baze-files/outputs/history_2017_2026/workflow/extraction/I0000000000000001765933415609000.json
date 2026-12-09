@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001765933415609000",
+ "notice_no": "국토교통부고시 제2025-769호",
+ "date": "2025-12-29",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-769호(공공주택건설 사업계획 변경승인(부산과학1))",
+ "text_source": "data/pdf_text/I0000000000000001765933415609000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산과학1 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": "부산광역시 강서구 지사동 1216번지 (부산과학 일반산업단지 내 부산과학1블럭)",
+    "after": "좌 동",
+    "lines": [
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 6561.6,
+    "after": 6561.6,
+    "after_kind": "same",
+    "before_raw": "6,561.60",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 6561.6,
+    "after": 6561.6,
+    "after_kind": "same",
+    "before_raw": "6,561.60",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 36442.7,
+    "after": 36442.7,
+    "after_kind": "same",
+    "before_raw": "36,442.70",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 540,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 540,
+       "unit": "세대",
+       "raw": "행복주택 540세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 540세대, 최고 9~18층) 및 근린생활시설, 주민편의시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

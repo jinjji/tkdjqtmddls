@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001541983234984000",
+ "notice_no": "국토교통부고시 제2018-666호",
+ "date": "2018-11-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-666호(공공주택건설 사업계획 변경승인〈대구복현 행복주택〉)",
+ "text_source": "data/pdf_text/00000000000000001541983234984000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구복현 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "대구광역시 북구 복현동 37번지 외 4개 필지 (지번 : 복현동 37, 33-1, 625-2, 625-3, 산19-1)",
+    "after": "대구광역시 북구 복현동 37번지 외 4개 필지 (지번 : 복현동 37, 33-1, 625-2, 625-3, 37-7)",
+    "lines": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 4491.0,
+    "after": 4347.85,
+    "after_kind": "value",
+    "before_raw": "4,491.00",
+    "after_raw": "4,347.85",
+    "note": "감 143.15",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 4491.0,
+    "after": 4347.85,
+    "after_kind": "value",
+    "before_raw": "4,491.00",
+    "after_raw": "4,347.85",
+    "note": "감 143.15",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 8934.9,
+    "after": 9352.91,
+    "after_kind": "value",
+    "before_raw": "8,934.90",
+    "after_raw": "9,352.91",
+    "note": "증 418.01",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 197,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 197,
+       "unit": "세대",
+       "raw": "행복주택 197세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 197세대,9∼12층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 180,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 180,
+       "unit": "세대",
+       "raw": "행복주택 180세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 180세대,8∼12층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  33
+ ],
+ "mode": "table"
+}

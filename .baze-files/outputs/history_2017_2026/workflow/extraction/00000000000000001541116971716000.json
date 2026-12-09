@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001541116971716000",
+ "notice_no": "국토교통부고시 제2018-649호",
+ "date": "2018-11-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-649호(공공주택건설 사업계획 변경승인〈제주혁신〉)",
+ "text_source": "data/pdf_text/00000000000000001541116971716000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주혁신 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "제주특별자치도 서귀포시 서호동 1615-3번지 일원(제주혁신도시 내)",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 7096.0,
+    "after": 7096.0,
+    "after_kind": "same",
+    "before_raw": "7,096.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 7096.0,
+    "after": 7096.0,
+    "after_kind": "same",
+    "before_raw": "7,096.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 10004.66,
+    "after": 10048.19,
+    "after_kind": "value",
+    "before_raw": "10,004.66",
+    "after_raw": "10,048.19",
+    "note": "증 43.53",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동, 지상10층 판매시설 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  37
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001521523763866000",
+ "notice_no": "국토교통부고시 제2017-615호",
+ "date": "2017-09-19",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-615호(하남감일 A-1블럭 공공주택건설<10년임대> 사업계획 변경승인)",
+ "text_source": "data/pdf_text/00000000000000001521523763866000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "하남감일지구 내 A-1블럭 공공주택 건설사업 (10년임대) 154",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 52,
+   "location": {
+    "before": null,
+    "after": "경기도 하남시 감일동, 감이동 일원",
+    "lines": [
+     61
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 29258.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "29,258.00m2",
+    "note": null,
+    "lines": [
+     62
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 29258.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "29,258.00m2",
+    "note": null,
+    "lines": [
+     63
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 81909.54,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "81,909.54m2",
+    "note": null,
+    "lines": [
+     64
+    ]
+   },
+   "scale": {
+    "lines": [
+     65
+    ],
+    "note": null,
+    "after": {
+     "units_total": 669,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "년임대",
+       "count": 669,
+       "unit": "세대",
+       "raw": "년임대 669세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "년임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(10년임대 669세대, 18∼27층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  46,
+  70
+ ],
+ "mode": "single"
+}

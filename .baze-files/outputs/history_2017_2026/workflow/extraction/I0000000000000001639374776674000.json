@@ -1,0 +1,79 @@
+{
+ "content_id": "I0000000000000001639374776674000",
+ "notice_no": "국토교통부고시 제2021-1350호",
+ "date": "2021-12-16",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1350호(공공주택건설 사업계획 승인(인천용현 행복주택(창업지원주택)))",
+ "text_source": "data/pdf_text/I0000000000000001639374776674000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천용현 행복주택(창업지원주택) 건설사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "인천광역시 미추홀구 용현동 664-3번지 일원",
+    "lines": [
+     17
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 7617.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,617.50m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 21751.86,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,751.86m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 158,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 158,
+       "unit": "세대",
+       "raw": "행복주택 158세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 158세대, 10층) 및 부대‧복리시설·근린생활시설·창업지원시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  26
+ ],
+ "mode": "single"
+}

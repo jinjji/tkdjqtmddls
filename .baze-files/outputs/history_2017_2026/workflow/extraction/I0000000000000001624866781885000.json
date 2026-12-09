@@ -1,0 +1,27 @@
+{
+ "content_id": "I0000000000000001624866781885000",
+ "notice_no": "국토교통부고시 제2021-922호",
+ "date": "2021-07-01",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-922호(공공주택(행복주택) 건설사업계획 변경승인(김포마송 B-5BL) 및 지형도면 고시)",
+ "text_source": "data/pdf_text/I0000000000000001624866781885000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "김포마송 B-5BL 공공주택(행복주택) 건설공사",
+   "blocks": [
+    "B-5"
+   ],
+   "name_line": 14
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  143
+ ],
+ "mode": null
+}

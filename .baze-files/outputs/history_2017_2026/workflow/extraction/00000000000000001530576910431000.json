@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001530576910431000",
+ "notice_no": "국토교통부고시 제2018-397호",
+ "date": "2018-07-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-397호(공공주택건설 사업계획 승인〈파주운정3 A4BL〉)",
+ "text_source": "data/pdf_text/00000000000000001530576910431000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A4BL 아파트 건설공사 (공공임대리츠)",
+   "blocks": [
+    "A4"
+   ],
+   "name_line": 52,
+   "location": {
+    "before": null,
+    "after": "파주운정3 택지개발사업지구 내 A4BL",
+    "lines": [
+     61
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 71290.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "71,290.00m2",
+    "note": null,
+    "lines": [
+     62
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 71290.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "71,290.00m2",
+    "note": null,
+    "lines": [
+     63
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 180155.15,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "180,155.15m2",
+    "note": null,
+    "lines": [
+     64
+    ]
+   },
+   "scale": {
+    "lines": [
+     65
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1422,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1422,
+       "unit": "세대",
+       "raw": "1,422세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 13,
+     "raw": "아파트 13개동(1,422세대, 26층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  46,
+  71
+ ],
+ "mode": "single"
+}

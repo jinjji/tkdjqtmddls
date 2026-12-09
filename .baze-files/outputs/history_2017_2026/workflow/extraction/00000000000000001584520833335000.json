@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001584520833335000",
+ "notice_no": "국토교통부고시 제2020-284호",
+ "date": "2020-03-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-284호(공공주택건설 사업계획 변경승인<군산신역세권 A-3B>)",
+ "text_source": "data/pdf_text/00000000000000001584520833335000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "군산신역세권 A-3BL 공공주택건설사업(국민+영구임대)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 50,
+   "location": {
+    "before": "전라북도 군산시 군산신역세권 10 관 보 내 A-3BL",
+    "after": "좌 동 2020. 3. 20.(금요일)",
+    "lines": [
+     57,
+     58,
+     59,
+     60,
+     61,
+     62
+    ]
+   },
+   "project_area": {
+    "before": 38961.0,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "38,961.00 좌 동",
+    "after_raw": null,
+    "note": null,
+    "lines": [
+     63
+    ]
+   },
+   "site_area": {
+    "before": 38961.0,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "38,961.00 좌 동",
+    "after_raw": null,
+    "note": null,
+    "lines": [
+     64
+    ]
+   },
+   "floor_area": {
+    "before": 77716.0,
+    "after": 742.02,
+    "after_kind": "value",
+    "before_raw": "77,716.00 78,458.02",
+    "after_raw": "증 742.02",
+    "note": null,
+    "lines": [
+     65
+    ]
+   },
+   "scale": {
+    "lines": [
+     66,
+     67,
+     68,
+     69
+    ],
+    "note": null,
+    "after": null,
+    "before": {
+     "units_total": 1108,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1108,
+       "unit": "호",
+       "raw": "1,108호"
+      },
+      {
+       "count": 1108,
+       "unit": "호",
+       "raw": "1,108호"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "6개동 1,108호 아파트 6개동 1,108호 및 부대‧복리시설 (11~19층) 및 부대‧복리시설 구조시스템(아파트)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  44,
+  77
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,120 @@
+{
+ "content_id": "00000000000000001546932581407000",
+ "notice_no": "국토교통부고시 제2018-1014호",
+ "date": "2019-01-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-1014호(공공주택건설사업계획 변경승인〈하남감일 B4BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546932581407000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "하남감일 B-4BL 공공주택건설사업",
+   "blocks": [
+    "B-4",
+    "B4"
+   ],
+   "name_line": 87,
+   "location": {
+    "before": "경기도 하남시 감일동, 감이동 일원 하남감일 공공주택사업지구 내 B-4BL",
+    "after": "좌 동",
+    "lines": [
+     94,
+     95,
+     96,
+     97,
+     98
+    ]
+   },
+   "project_area": {
+    "before": 40433.0,
+    "after": 31187.0,
+    "after_kind": "value",
+    "before_raw": "40,433.00",
+    "after_raw": "31,187.00",
+    "note": null,
+    "lines": [
+     99
+    ]
+   },
+   "site_area": {
+    "before": 40433.0,
+    "after": 31187.0,
+    "after_kind": "value",
+    "before_raw": "40,433.00",
+    "after_raw": "31,187.00",
+    "note": null,
+    "lines": [
+     100
+    ]
+   },
+   "floor_area": {
+    "before": 116249.65,
+    "after": 98386.83,
+    "after_kind": "value",
+    "before_raw": "116,249.65",
+    "after_raw": "98,386.83",
+    "note": "감 17,862.82",
+    "lines": [
+     101
+    ]
+   },
+   "scale": {
+    "lines": [
+     102,
+     103,
+     104
+    ],
+    "note": null,
+    "after": {
+     "units_total": 595,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 595,
+       "unit": "세대",
+       "raw": "공공분양 595세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (공공분양 595세대, 16~29층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 847,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 847,
+       "unit": "세대",
+       "raw": "공공분양 847세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (공공분양 847세대, 10~25층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  78,
+  112
+ ],
+ "mode": "table"
+}

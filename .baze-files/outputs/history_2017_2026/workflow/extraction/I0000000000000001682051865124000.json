@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001682051865124000",
+ "notice_no": "국토교통부고시 제2023-213호",
+ "date": "2023-04-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-213호(공공주택건설 사업계획 변경승인(해남해리 2BL))",
+ "text_source": "data/pdf_text/I0000000000000001682051865124000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "해남해리 2BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "전라남도 해남군 해남읍 해리 696번지 일원 해남해리지구 내 2BL",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 12441.0,
+    "after": 12441.0,
+    "after_kind": "same",
+    "before_raw": "12,441.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 12441.0,
+    "after": 12441.0,
+    "after_kind": "same",
+    "before_raw": "12,441.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 31802.27,
+    "after": 31821.28,
+    "after_kind": "value",
+    "before_raw": "31,802.27",
+    "after_raw": "31,821.28",
+    "note": "증 19.1",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 400,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 400,
+       "unit": "세대",
+       "raw": "국민임대 400세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 400세대, 20층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  90
+ ],
+ "mode": "table"
+}

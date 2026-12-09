@@ -1,0 +1,46 @@
+{
+ "content_id": "00000000000000001558500744133000",
+ "notice_no": "국토교통부고시 제2019-251호",
+ "date": "2019-05-23",
+ "type": "정정고시",
+ "title": "국토교통부고시제2019-251호(공공주택건설사업계획변경승인<부천상동지구주-15BL>고시중 일부정정)",
+ "text_source": "data/pdf_text/00000000000000001558500744133000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area, scale"
+ ],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "15"
+   ],
+   "name_line": null,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 5467.8,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,467.80m2",
+    "note": null,
+    "lines": [
+     124
+    ]
+   },
+   "site_area": null,
+   "floor_area": null,
+   "table_columns": [
+    "label",
+    "before",
+    "after"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  132
+ ],
+ "mode": "single"
+}

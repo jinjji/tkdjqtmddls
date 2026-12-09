@@ -1,0 +1,93 @@
+{
+ "content_id": "I0000000000000001734928960378000",
+ "notice_no": "국토교통부고시 제2024-880호",
+ "date": "2024-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-880호(공공주택건설 사업계획 승인(영등포 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001734928960378000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울영등포 공공주택지구 A-1BL 공동주택 건설사업 (통합공공임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "서울 영등포 공공주택지구 A-1BL",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1974.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,974.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1974.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,974.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 19206.63,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,206.63m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 370,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 370,
+       "unit": "세대",
+       "raw": "통합공공임대 370세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (통합공공임대 370세대, 지상6층~지상26층) 및 부대.복리시설 근린생활시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  26
+ ],
+ "mode": "single"
+}

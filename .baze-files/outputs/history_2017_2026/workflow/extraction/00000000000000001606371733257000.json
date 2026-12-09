@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001606371733257000",
+ "notice_no": "국토교통부고시 제2019-837호",
+ "date": "2019-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-837호(공공주택건설 사업계획 승인<양주회천 A-21BL>)",
+ "text_source": "data/pdf_text/00000000000000001606371733257000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양주회천지구 A-21BL 공공주택 건설사업",
+   "blocks": [
+    "A-21"
+   ],
+   "name_line": 14,
+   "location": {
+    "before": null,
+    "after": "경기도 양주시 회정동 일원",
+    "lines": [
+     19
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 60272.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "60,272.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 60272.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "60,272.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 150805.25,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "150,805.25m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 995,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 995,
+       "unit": "세대",
+       "raw": "공공분양 995세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 15,
+     "raw": "공동주택 15개동(공공분양 995세대, 5~29층) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  8,
+  30
+ ],
+ "mode": "single"
+}

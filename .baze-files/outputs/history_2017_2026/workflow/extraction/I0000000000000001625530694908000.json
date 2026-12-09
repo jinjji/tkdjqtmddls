@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001625530694908000",
+ "notice_no": "국토교통부고시 제2021-946호",
+ "date": "2021-07-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-946호(공공주택건설 사업계획 변경승인(인천 영종하늘도시 내 A10BL))",
+ "text_source": "data/pdf_text/I0000000000000001625530694908000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천 영종하늘도시 내 A10BL",
+   "blocks": [
+    "A10"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시 내 A10BL",
+    "after": "좌동",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 43963.0,
+    "after": 43962.0,
+    "after_kind": "value",
+    "before_raw": "43,963.00",
+    "after_raw": "43,962.00",
+    "note": "감 1",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 43963.0,
+    "after": 43962.0,
+    "after_kind": "value",
+    "before_raw": "43,963.00",
+    "after_raw": "43,962.00",
+    "note": "감 1",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 87838.2,
+    "after": 92262.62,
+    "after_kind": "value",
+    "before_raw": "87,838.20",
+    "after_raw": "92,262.62",
+    "note": "증 4,424.42",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공분양 600세 대) 및 부대ᆞ복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공분양 602세 대) 및 부대ᆞ복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

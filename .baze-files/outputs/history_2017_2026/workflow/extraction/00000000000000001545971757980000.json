@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001545971757980000",
+ "notice_no": "국토교통부고시 제2018-924호",
+ "date": "2018-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-924호(공공주택건설 사업계획 승인〈김천평화〉)",
+ "text_source": "data/pdf_text/00000000000000001545971757980000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김천평화 공공주택 건설공사(행복주택)",
+   "blocks": [],
+   "name_line": 48,
+   "location": {
+    "before": null,
+    "after": "경상북도 김천시 평화동 320-16번지 일원",
+    "lines": [
+     54
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2309.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,309.40m2",
+    "note": null,
+    "lines": [
+     55
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2280.3,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,280.30m2",
+    "note": null,
+    "lines": [
+     56
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 10718.3,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,718.30m2",
+    "note": null,
+    "lines": [
+     57
+    ]
+   },
+   "scale": {
+    "lines": [
+     58
+    ],
+    "note": null,
+    "after": {
+     "units_total": 99,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 99,
+       "unit": "세대",
+       "raw": "99세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(99세대, 15층 이하) 및 부대.복리시설, 복합문화센터(3층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  38,
+  64
+ ],
+ "mode": "single"
+}

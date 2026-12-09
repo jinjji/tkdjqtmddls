@@ -1,0 +1,93 @@
+{
+ "content_id": "I0000000000000001682472459785000",
+ "notice_no": "국토교통부고시 제2023-225호",
+ "date": "2023-05-01",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-225호(공공주택건설 사업계획 변경 승인(철원동송 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001682472459785000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "철원동송 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "강원도 철원군 동송읍 이평리 839-2번지 일원",
+    "lines": [
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 7754.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,754",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 7754.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,754",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5779.09,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,779.09",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "note": "20세대) 및",
+    "after": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "2개동 100세대(영구20, 국민60, 행복 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

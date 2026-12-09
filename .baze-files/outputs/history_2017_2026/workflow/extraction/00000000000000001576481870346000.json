@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001576481870346000",
+ "notice_no": "국토교통부고시 제2019-758호",
+ "date": "2019-12-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-758호(공공주택건설 사업계획 변경승인<대구도남 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001576481870346000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대구도남 A-1BL 공공주택 건설사업(행복주택, 국민임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 39,
+   "location": {
+    "before": "대구광역시 북구 도남동, 국우동 일원 (대구도남지구 내 A-1BL)",
+    "after": "대구광역시 북구 도남동, 국우동 일원 (대구도남지구 내 A-1BL)",
+    "lines": [
+     50,
+     51,
+     52
+    ]
+   },
+   "project_area": {
+    "before": 22221.0,
+    "after": 22221.0,
+    "after_kind": "value",
+    "before_raw": "22,221.00",
+    "after_raw": "22,221.00",
+    "note": "-",
+    "lines": [
+     53
+    ]
+   },
+   "site_area": {
+    "before": 22221.0,
+    "after": 22221.0,
+    "after_kind": "value",
+    "before_raw": "22,221.00",
+    "after_raw": "22,221.00",
+    "note": "-",
+    "lines": [
+     54
+    ]
+   },
+   "floor_area": {
+    "before": 51202.55,
+    "after": 55796.29,
+    "after_kind": "value",
+    "before_raw": "51,202.55",
+    "after_raw": "55,796.29",
+    "note": "증 4,593.74",
+    "lines": [
+     55
+    ]
+   },
+   "scale": {
+    "lines": [
+     56,
+     57,
+     58
+    ],
+    "note": "감 34세대",
+    "after": {
+     "units_total": 820,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 820,
+       "unit": "세대",
+       "raw": "820세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(820세대, 20~25층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 854,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 854,
+       "unit": "세대",
+       "raw": "854세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(854세대, 20~25층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  33,
+  66
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,72 @@
+{
+ "content_id": "00000000000000001553838014760000",
+ "notice_no": "국토교통부고시 제2019-150호",
+ "date": "2019-04-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-150호(공공주택〈국민임대〉 건설사업계획승인〈김포마송지구 A-3BL〉)",
+ "text_source": "data/pdf_text_supplement/00000000000000001553838014760000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area, floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": "김포마송 택지개발사업지구 내 A-3BL 공공주택 건설사업",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": "김포시 김포마송택지개발지구",
+    "after": "통진읍 마송리 좌동 - 내",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": null,
+   "site_area": null,
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "(국민임대1,088세대)",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 8,
+     "raw": "8개동 • 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  30
+ ],
+ "mode": "table"
+}

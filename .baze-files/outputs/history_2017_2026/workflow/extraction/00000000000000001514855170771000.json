@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001514855170771000",
+ "notice_no": "국토교통부고시 제2017-963호",
+ "date": "2018-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-963호(화성봉담2 S-1블럭 공공주택건설〈공공임대리츠〉 사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001514855170771000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성봉담2 S-1블럭 공공주택건설사업(공공임대리츠)",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 39,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 화성봉담2 공공주택지구 내 S-1BL",
+    "lines": [
+     48
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 72841.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "72,841.00m2",
+    "note": null,
+    "lines": [
+     49
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 72841.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "72,841.00m2",
+    "note": null,
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 165334.66,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "165,334.66m2",
+    "note": null,
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1456,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공임리츠",
+       "count": 1456,
+       "unit": "세대",
+       "raw": "공임리츠 1,456세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공임리츠"
+     ],
+     "buildings": 11,
+     "raw": "아파트 11개동(공임리츠 1,456세대, 22~25층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  33,
+  56
+ ],
+ "mode": "single"
+}

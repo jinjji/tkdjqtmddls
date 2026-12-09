@@ -1,0 +1,101 @@
+{
+ "content_id": "00000000000000001496386481034000",
+ "notice_no": "국토교통부고시 제2017-343호",
+ "date": "2017-06-07",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-343호(공공주택건설사업계획 변경승인)",
+ "text_source": "data/pdf_text/00000000000000001496386481034000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천서창2 공공주택지구 내 10BL 공공주택건설사업",
+   "blocks": [
+    "10"
+   ],
+   "name_line": 34,
+   "location": {
+    "before": "인천광역시남동구서창동일원 인천서창2 공공주택지구내10BL",
+    "after": "좌 동",
+    "lines": [
+     42,
+     43
+    ]
+   },
+   "project_area": {
+    "before": 49260.0,
+    "after": 49260.0,
+    "after_kind": "same",
+    "before_raw": "49,260.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     44
+    ]
+   },
+   "site_area": {
+    "before": 49260.0,
+    "after": 49260.0,
+    "after_kind": "same",
+    "before_raw": "49,260.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     45
+    ]
+   },
+   "floor_area": {
+    "before": 122734.6,
+    "after": 122893.52,
+    "after_kind": "value",
+    "before_raw": "122,734.60",
+    "after_raw": "122,893.52",
+    "note": "증 158.92",
+    "lines": [
+     46
+    ]
+   },
+   "scale": {
+    "lines": [
+     47,
+     48,
+     49
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "아파트8개동(공공분양835세 대, 20∼25층) 및 부대.복 리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  28,
+  55
+ ],
+ "mode": "table"
+}

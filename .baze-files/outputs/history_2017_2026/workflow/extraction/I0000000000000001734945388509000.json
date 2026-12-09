@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001734945388509000",
+ "notice_no": "국토교통부고시 제2024-901호",
+ "date": "2024-12-30",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-901호(공공주택건설 사업계획 승인 (시흥거모 A-4BL))",
+ "text_source": "data/pdf_text/I0000000000000001734945388509000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥거모 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 9,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 20954.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,954.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 20954.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,954.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 68880.89,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "68,880.89m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27
+    ],
+    "note": null,
+    "after": {
+     "units_total": 510,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 340,
+       "unit": "세대",
+       "raw": "공공분양 340세대"
+      },
+      {
+       "type": "통합공공임대",
+       "count": 170,
+       "unit": "세대",
+       "raw": "통합공공임대 170세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 510,
+       "unit": "세대",
+       "raw": "510세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "통합공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공분양 340세대, 통합공공임대 170세대, 총 510세대, 지하2층, 15~25층) 및 부대복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  33
+ ],
+ "mode": "single"
+}

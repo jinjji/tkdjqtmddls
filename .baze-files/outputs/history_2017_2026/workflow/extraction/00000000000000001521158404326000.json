@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001521158404326000",
+ "notice_no": "국토교통부고시 제2018-155호",
+ "date": "2018-03-19",
+ "type": "정정고시",
+ "title": "국토교통부고시제2018-155호(공공주택〈행복주택〉 건설 사업계획승인 및 지형도면 고시 중 일부정정〈진주가좌〉)",
+ "text_source": "data/pdf_text/00000000000000001521158404326000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "진주가좌 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경상남도 진주시 가좌동 1072번지 일원 (국립 경상대학교 가좌캠퍼스 내)",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4344.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,344.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4344.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,344.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 6114.94,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,114.94m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "세대",
+       "raw": "200세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 200세대(행복주택 8~9층), 부대.복리시설 및 교육연구지원시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  600
+ ],
+ "mode": "single"
+}

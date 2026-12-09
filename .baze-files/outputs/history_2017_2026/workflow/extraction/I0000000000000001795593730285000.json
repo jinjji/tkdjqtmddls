@@ -1,0 +1,115 @@
+{
+ "content_id": "I0000000000000001795593730285000",
+ "notice_no": "국토교통부고시 제2026-671호",
+ "date": "2026-11-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-671호(공공주택건설 사업계획 변경승인(광명너부대))",
+ "text_source": "data/pdf_text/I0000000000000001795593730285000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광명너부대 공공임대주택(국민임대 70호, 행복주택 170호) 건설사업",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 광명시 광명동 776-16번지 일원",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 5824.0,
+    "after": 5824.0,
+    "after_kind": "same",
+    "before_raw": "5,824.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 5824.0,
+    "after": 5824.0,
+    "after_kind": "same",
+    "before_raw": "5,824.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 23639.15,
+    "after": 23639.15,
+    "after_kind": "same",
+    "before_raw": "23,639.15",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 240,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 70,
+       "unit": "세대",
+       "raw": "국민임대 70세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 170,
+       "unit": "세대",
+       "raw": "행복주택 170세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(국민임대 70세대, 행복주택 170세대 20층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  55
+ ],
+ "mode": "table"
+}

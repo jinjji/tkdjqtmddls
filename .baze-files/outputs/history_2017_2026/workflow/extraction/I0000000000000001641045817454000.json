@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001641045817454000",
+ "notice_no": "국토교통부고시 제2021-1560호",
+ "date": "2022-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2021-1560호(공공주택건설 사업계획 승인(안산신길2 A-2,4BL))",
+ "text_source": "data/pdf_text/I0000000000000001641045817454000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안산신길2 A-2,4BL 공공주택건설사업",
+   "blocks": [
+    "4"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": null,
+    "after": "안산신길2 공공주택지구내 A-2,4BL",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 22912.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,912.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 22912.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,912.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 67968.79,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "67,968.79m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19
+    ],
+    "note": null,
+    "after": {
+     "units_total": 474,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 474,
+       "unit": "세대",
+       "raw": "474세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 12,
+     "raw": "아파트 12개동(474세대, 8~19층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

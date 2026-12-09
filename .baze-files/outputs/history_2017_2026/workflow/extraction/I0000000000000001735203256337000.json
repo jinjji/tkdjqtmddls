@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001735203256337000",
+ "notice_no": "국토교통부고시 제2024-1039호",
+ "date": "2024-12-31",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-1039호(공공주택건설 사업계획 변경승인 (인천검단 AA19BL))",
+ "text_source": "data/pdf_text/I0000000000000001735203256337000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA19BL 민간참여 공공주택 건설사업(영구, 국민임대)",
+   "blocks": [
+    "AA19"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "인천검단 택지개발사업지구 내 AA19BL",
+    "after": "좌 동",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": 43767.0,
+    "after": 43201.0,
+    "after_kind": "value",
+    "before_raw": "43,767.00",
+    "after_raw": "43,201.00",
+    "note": "감 566.00",
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 43767.0,
+    "after": 43201.0,
+    "after_kind": "value",
+    "before_raw": "43,767.00",
+    "after_raw": "43,201.00",
+    "note": "감 566.00",
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 97513.46,
+    "after": 101943.87,
+    "after_kind": "value",
+    "before_raw": "97,513.46",
+    "after_raw": "101,943.87",
+    "note": "증 4,430.41",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 332,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "민임대991호, 영구임대",
+       "count": 332,
+       "unit": "호",
+       "raw": "민임대991호, 영구임대 332호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "민임대991호, 영구임대",
+      "국민임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트6개동 (국민임대991호, 영구임대 332호, 20층이하) 및부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  55
+ ],
+ "mode": "table"
+}

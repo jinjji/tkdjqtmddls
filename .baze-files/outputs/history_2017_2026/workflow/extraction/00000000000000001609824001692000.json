@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001609824001692000",
+ "notice_no": "국토교통부고시 제2020-1226호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1226호(공공주택건설 사업계획 승인(남해창선 고령자복지주택)",
+ "text_source": "data/pdf_text/00000000000000001609824001692000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남해창선 고령자복지주택 건설공사(영구임대)",
+   "blocks": [],
+   "name_line": 23,
+   "location": {
+    "before": null,
+    "after": "경상남도 남해군 창선면 수산리 461-1번지 외 5필지 일원",
+    "lines": [
+     30
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4754.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,754.00m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4716.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,716.00m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5018.71,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,018.71m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": 64,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "고령자복지주택",
+       "count": 64,
+       "unit": "세대",
+       "raw": "고령자복지주택 64세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "고령자복지주택"
+     ],
+     "buildings": 4,
+     "raw": "연립주택 4개동(고령자복지주택 64세대, 4층 이하) 및 사회복지시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  17,
+  102
+ ],
+ "mode": "single"
+}

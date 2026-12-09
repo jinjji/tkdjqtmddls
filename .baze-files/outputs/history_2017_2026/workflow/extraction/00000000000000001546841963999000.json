@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001546841963999000",
+ "notice_no": "국토교통부고시 제2018-1005호",
+ "date": "2019-01-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1005호(공공주택건설 사업계획 승인〈천안두정〉)",
+ "text_source": "data/pdf_text/00000000000000001546841963999000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "천안두정 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 14,
+   "location": {
+    "before": null,
+    "after": "충청남도 천안시 서북구 두정동 1503번지",
+    "lines": [
+     21
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 3922.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,922.00m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 3922.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,922.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 28685.64,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "28,685.64m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 400,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 400,
+       "unit": "세대",
+       "raw": "400세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(400세대, 16층이하) 및 부대.복리시설, 판매시설, 공공청사"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  8,
+  115
+ ],
+ "mode": "single"
+}

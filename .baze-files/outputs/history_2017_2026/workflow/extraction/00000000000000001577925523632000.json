@@ -1,0 +1,147 @@
+{
+ "content_id": "00000000000000001577925523632000",
+ "notice_no": "국토교통부고시 제2019-995호",
+ "date": "2020-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-995호(공공주택건설 사업계획 변경승인<성남고등 S-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001577925523632000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남고등 S-3BL 공공주택건설사업",
+   "blocks": [
+    "S-3"
+   ],
+   "name_line": 21,
+   "location": {
+    "before": "성남시 수정구 고등동, 시흥동 일원 성남고등지구 내 S-3BL",
+    "after": "좌동",
+    "lines": [
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 29320.0,
+    "after": 29320.0,
+    "after_kind": "same",
+    "before_raw": "29,320.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 29320.0,
+    "after": 29320.0,
+    "after_kind": "same",
+    "before_raw": "29,320.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 79756.94,
+    "after": 79756.94,
+    "after_kind": "same",
+    "before_raw": "79,756.94",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": null,
+    "after": {
+     "units_total": 603,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총",
+       "count": 603,
+       "unit": "세대",
+       "raw": "복리시설 총 603세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 498,
+       "unit": "세대",
+       "raw": "공공분양 498세대"
+      },
+      {
+       "type": "공공임대",
+       "count": 105,
+       "unit": "세대",
+       "raw": "공공임대 105세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "복리시설 총",
+      "공공분양",
+      "공공임대"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동(15층이하) 및 부 대.복리시설 총 603세대(공공분양 498세대, 공공임대 105세대)"
+    },
+    "before": {
+     "units_total": 603,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "부 총",
+       "count": 603,
+       "unit": "세대",
+       "raw": "및 부 총 603세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 346,
+       "unit": "세대",
+       "raw": "공공분양 346세대"
+      },
+      {
+       "type": "공공임대",
+       "count": 257,
+       "unit": "세대",
+       "raw": "공공임대 257세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "부 총",
+      "공공분양",
+      "공공임대"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동(15층이하) 및 부 총 603세대(공공분양 346세대, 공공임대 257세대)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  15,
+  48
+ ],
+ "mode": "table"
+}

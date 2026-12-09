@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001761833240135000",
+ "notice_no": "국토교통부고시 제2025-636호",
+ "date": "2025-11-05",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2025-636호(공공주택건설 사업계획 경미한 변경(군포대야미 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001761833240135000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "군포대야미 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 군포시 대야미동, 속달동, 둔대동 일원 (군포대야미 공공주택지구 내 A-2BL)",
+    "after": "좌 동",
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 64358.0,
+    "after": 64358.0,
+    "after_kind": "same",
+    "before_raw": "64,358.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 64358.0,
+    "after": 64358.0,
+    "after_kind": "same",
+    "before_raw": "64,358.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": 199331.8,
+    "after": 199415.23,
+    "after_kind": "value",
+    "before_raw": "199,331.80m2",
+    "after_raw": "199,415.23m2",
+    "note": "증 83.43m2",
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1511,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1511,
+       "unit": "세대",
+       "raw": "1,511세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 19,
+     "raw": "아파트 19개동(1,511세대, 12∼28층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  54
+ ],
+ "mode": "table"
+}

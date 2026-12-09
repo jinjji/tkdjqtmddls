@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001762315433037000",
+ "notice_no": "국토교통부고시 제2025-646호",
+ "date": "2025-11-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-646호(공공주택건설 사업계획 변경 승인(경주내남 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001762315433037000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경상북도 경주시 내남면 이조리 148-1번지 일원",
+    "after": "좌동",
+    "lines": [
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 4955.0,
+    "after": 4955.0,
+    "after_kind": "same",
+    "before_raw": "4,955.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 4955.0,
+    "after": 4955.0,
+    "after_kind": "same",
+    "before_raw": "4,955.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 6090.16,
+    "after": 6090.16,
+    "after_kind": "same",
+    "before_raw": "6,090.16",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 90,
+       "unit": "세대",
+       "raw": "영구임대 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 90세대, 5층이하) 및 사회복지시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  47
+ ],
+ "mode": "table"
+}

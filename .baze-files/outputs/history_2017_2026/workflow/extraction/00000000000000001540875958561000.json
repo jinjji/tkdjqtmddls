@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001540875958561000",
+ "notice_no": "국토교통부고시 제2018-619호",
+ "date": "2018-10-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-619호(공공주택건설 사업계획 승인〈경산하양 A-4BL〉)",
+ "text_source": "data/pdf_text/00000000000000001540875958561000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경산하양 A-4BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": null,
+    "after": "경산하양 택지개발지구 내 A-4BL(경산시 하양읍 양지리 74번지 일원)",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 20795.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,795.00m2",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 20795.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,795.00m2",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 51591.63,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "51,591.63m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": 723,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 603,
+       "unit": "세대",
+       "raw": "국민임대 603세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "영구임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(국민임대 603세대, 영구임대 120세대, 25층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  49
+ ],
+ "mode": "single"
+}

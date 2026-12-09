@@ -1,0 +1,114 @@
+{
+ "content_id": "00000000000000001513822354588000",
+ "notice_no": "국토교통부고시 제2017-739호",
+ "date": "2017-11-16",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-739호(공공주택<영구임대> 건설사업계획 변경승인<안동운흥 공공실버",
+ "text_source": "data/pdf_text/00000000000000001513822354588000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안동운흥 공공주택(영구임대) 건설사업(공공실버주택)",
+   "blocks": [],
+   "name_line": 39,
+   "location": {
+    "before": "경상북도 안동시 운흥동 271-5번지",
+    "after": "좌 동",
+    "lines": [
+     45,
+     46
+    ]
+   },
+   "project_area": {
+    "before": 6842.0,
+    "after": 7222.0,
+    "after_kind": "value",
+    "before_raw": "6,842.00",
+    "after_raw": "7,222.00",
+    "note": "증 380",
+    "lines": [
+     47
+    ]
+   },
+   "site_area": {
+    "before": 6034.0,
+    "after": 6065.0,
+    "after_kind": "value",
+    "before_raw": "6,034.00",
+    "after_raw": "6,065.00",
+    "note": "증 31",
+    "lines": [
+     48
+    ]
+   },
+   "floor_area": {
+    "before": 14012.47,
+    "after": 13991.38,
+    "after_kind": "value",
+    "before_raw": "14,012.47",
+    "after_raw": "13,991.38",
+    "note": "감 21.09",
+    "lines": [
+     49
+    ]
+   },
+   "scale": {
+    "lines": [
+     50,
+     51,
+     52
+    ],
+    "note": "복지관 감 61.33",
+    "after": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 150,
+       "unit": "세대",
+       "raw": "영구임대 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 150세대, 9층) 및 실버복지관(3,777.33m2) 등"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 150,
+       "unit": "세대",
+       "raw": "영구임대 150세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 150세대, 9층) 및 실버복지관(3,838.66m2) 등"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  232
+ ],
+ "mode": "table"
+}

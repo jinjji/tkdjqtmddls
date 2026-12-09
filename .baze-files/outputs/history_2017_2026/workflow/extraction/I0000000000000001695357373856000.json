@@ -1,0 +1,93 @@
+{
+ "content_id": "I0000000000000001695357373856000",
+ "notice_no": "국토교통부고시 제2023-559호",
+ "date": "2023-09-27",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-559호(공공주택건설 사업계획 승인 (대전동구 A1BL))",
+ "text_source": "data/pdf_text/I0000000000000001695357373856000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전 동구 A1BL 공공주택건설사업(통합공공임대)",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 13,
+   "location": {
+    "before": null,
+    "after": "대전 동구 공공주택지구 내 A1BL(대전광역시 동구 정동 3-4 일원)",
+    "lines": [
+     18
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 2900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,900.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 2900.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "2,900.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 36955.31,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "36,955.31m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22,
+     23,
+     24
+    ],
+    "note": null,
+    "after": {
+     "units_total": 420,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 420,
+       "unit": "세대",
+       "raw": "통합공공임대 420세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (통합공공임대 420세대, 지하8층~지상35층) 및 부대.복리시설 근린생활시설, 교육연구시설, 노유자시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  31
+ ],
+ "mode": "single"
+}

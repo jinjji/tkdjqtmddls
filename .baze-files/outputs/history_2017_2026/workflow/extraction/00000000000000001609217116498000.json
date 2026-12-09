@@ -1,0 +1,142 @@
+{
+ "content_id": "00000000000000001609217116498000",
+ "notice_no": "국토교통부고시 제2020-1114호",
+ "date": "2020-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1114호(공공주택건설 사업계획 변경승인(평택고덕 A-58BL)",
+ "text_source": "data/pdf_text/00000000000000001609217116498000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-58BL 공공주택건설사업(국민임대‧영구임대)",
+   "blocks": [
+    "A-58"
+   ],
+   "name_line": 19,
+   "location": {
+    "before": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL",
+    "after": "좌동",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 35531.0,
+    "after": 35531.0,
+    "after_kind": "same",
+    "before_raw": "35,531.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 35531.0,
+    "after": 35531.0,
+    "after_kind": "same",
+    "before_raw": "35,531.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 78058.9,
+    "after": 79291.7,
+    "after_kind": "value",
+    "before_raw": "78,058.90",
+    "after_raw": "79,291.70",
+    "note": "증 1,232.80",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1396,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 383,
+       "unit": "세대",
+       "raw": "국민임대 383세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 909,
+       "unit": "세대",
+       "raw": "영구임대 909세대"
+      },
+      {
+       "type": "구임대 중 고령자복지주택",
+       "count": 104,
+       "unit": "호",
+       "raw": "구임대 중 고령자복지주택 104호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대",
+      "구임대 중 고령자복지주택"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (국민임대 383세대, 영구임대 909세대, 25층 이하) 및 부대‧복리시설 ※ 영구임대 중 고령자복지주택 104호(26Bm2) 포함"
+    },
+    "before": {
+     "units_total": 1292,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 383,
+       "unit": "세대",
+       "raw": "국민임대 383세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 909,
+       "unit": "세대",
+       "raw": "영구임대 909세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 10,
+     "raw": "아파트 10개동 (국민임대 383세대, 영구임대 909세대, 25층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  13,
+  48
+ ],
+ "mode": "table"
+}

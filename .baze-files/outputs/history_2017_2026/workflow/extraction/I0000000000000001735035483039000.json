@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001735035483039000",
+ "notice_no": "국토교통부고시 제2024-942호",
+ "date": "2024-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-942호(공공주택건설 사업계획 승인(평택고덕 A-63BL))",
+ "text_source": "data/pdf_text/I0000000000000001735035483039000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-63BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "A-63"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 고덕동, 고덕면 일원 (평택고덕국제화계획지구 내 A-63BL)",
+    "lines": [
+     28
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 44107.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "44,107.00m2",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 44107.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "44,107.00m2",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 95928.09,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "95,928.09m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32
+    ],
+    "note": null,
+    "after": {
+     "units_total": 630,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 630,
+       "unit": "세대",
+       "raw": "630세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "아파트 6개동(총 630세대, 지상 14~27층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  44
+ ],
+ "mode": "single"
+}

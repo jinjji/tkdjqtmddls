@@ -1,0 +1,125 @@
+{
+ "content_id": "00000000000000001587617202205000",
+ "notice_no": "국토교통부고시 제2020-348호",
+ "date": "2020-04-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-348호(공공주택건설 사업계획 변경승인<화성봉담2지구 A-2BL>)",
+ "text_source": "data/pdf_text/00000000000000001587617202205000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성봉담2지구 A-2BL(신혼희망타운) 공공주택 건설사업",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "경기도 화성시 화성봉담2지구 공공주택지구내 A-2BL",
+    "after": "좌동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 22636.0,
+    "after": 22636.0,
+    "after_kind": "same",
+    "before_raw": "22,636.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 22636.0,
+    "after": 22636.0,
+    "after_kind": "same",
+    "before_raw": "22,636.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 55698.31,
+    "after": 55720.68,
+    "after_kind": "value",
+    "before_raw": "55,698.31",
+    "after_raw": "55,720.68",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 456,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총",
+       "count": 456,
+       "unit": "세대",
+       "raw": "복리시설 총 456세대"
+      },
+      {
+       "type": "공공분양",
+       "count": 304,
+       "unit": "세대",
+       "raw": "공공분양 304세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 152,
+       "unit": "세대",
+       "raw": "행복주택 152세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "복리시설 총",
+      "공공분양",
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(25층이하) 및 부대.복리시설 총 456세대(공공분양 304세대, 행복주택 152세대)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  33
+ ],
+ "mode": "table"
+}

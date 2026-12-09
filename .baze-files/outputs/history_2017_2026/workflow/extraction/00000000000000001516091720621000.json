@@ -1,0 +1,108 @@
+{
+ "content_id": "00000000000000001516091720621000",
+ "notice_no": "국토교통부고시 제2018-40호",
+ "date": "2018-01-18",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-40호(공공주택<행복주택> 건설사업계획 변경승인<광주첨단 H-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001516091720621000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주첨단 H-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "H-1"
+   ],
+   "name_line": 41,
+   "location": {
+    "before": "광주광역시 광산구 쌍암동 657-4",
+    "after": "좌 동",
+    "lines": [
+     47,
+     48
+    ]
+   },
+   "project_area": {
+    "before": 2518.9,
+    "after": 2518.9,
+    "after_kind": "same",
+    "before_raw": "2,518.90",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     49
+    ]
+   },
+   "site_area": {
+    "before": 2518.9,
+    "after": 2518.9,
+    "after_kind": "same",
+    "before_raw": "2,518.90",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     50
+    ]
+   },
+   "floor_area": {
+    "before": 7670.6,
+    "after": 8130.55,
+    "after_kind": "value",
+    "before_raw": "7,670.60",
+    "after_raw": "8,130.55",
+    "note": "증 459.95",
+    "lines": [
+     51
+    ]
+   },
+   "scale": {
+    "lines": [
+     52,
+     53
+    ],
+    "note": "100세대, -",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 지하1층~지상10층) 및근린생활시설"
+    },
+    "before": {
+     "units_total": 100,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 100,
+       "unit": "세대",
+       "raw": "행복주택 100세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "1개동(행복주택 100세대, 지하1층~지상10층) 및 판매시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  59
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001631609942922000",
+ "notice_no": "국토교통부고시 제2021-1095호",
+ "date": "2021-09-17",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2021-1095호(공공주택건설 사업계획 경미한 변경신고 고시 (광주월산 마을정비형 공공주택사업))",
+ "text_source": "data/pdf_text/I0000000000000001631609942922000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주월산 마을정비형 공공주택 건설사업",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": "광주광역시 남구 월산동 350-6번 지 일원",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   "project_area": {
+    "before": 1330.0,
+    "after": 1351.7,
+    "after_kind": "value",
+    "before_raw": "1,330.00",
+    "after_raw": "1,351.70",
+    "note": "(증) 21.70",
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": 1330.0,
+    "after": 1351.7,
+    "after_kind": "value",
+    "before_raw": "1,330.00",
+    "after_raw": "1,351.70",
+    "note": "(증) 21.70",
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 1360.44,
+    "after": 1360.44,
+    "after_kind": "same",
+    "before_raw": "1,360.44",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동 및 부대ᆞ복리시설 2개동"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,27 @@
+{
+ "content_id": "I0000000000000001653624857130000",
+ "notice_no": "국토교통부고시 제2022-290호",
+ "date": "2022-06-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-290호(공공주택건설 사업계획 변경승인(인천검단 AA34BL))",
+ "text_source": "data/pdf_text/I0000000000000001653624857130000.txt",
+ "status": "overview_not_parsed",
+ "reasons": [
+  "3. 사업개요 표/항목을 읽지 못함"
+ ],
+ "targets": [
+  {
+   "project_name": "인천검단지구 택지개발사업 내 AA34BL 공공주택건설사업",
+   "blocks": [
+    "AA34"
+   ],
+   "name_line": 12
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": null
+}

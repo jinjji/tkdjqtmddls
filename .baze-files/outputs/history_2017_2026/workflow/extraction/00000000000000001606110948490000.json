@@ -1,0 +1,108 @@
+{
+ "content_id": "00000000000000001606110948490000",
+ "notice_no": "국토교통부고시 제2020-830호",
+ "date": "2020-11-25",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-830호(공공주택건설 사업계획 변경승인(의왕초평 A3BL)",
+ "text_source": "data/pdf_text/00000000000000001606110948490000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "의왕초평 A3BL(신혼희망타운) 공공주택건설사업",
+   "blocks": [
+    "A3"
+   ],
+   "name_line": 32,
+   "location": {
+    "before": "경기도 의왕시 초평동, 삼동 일원 (의왕초평 A3BL)",
+    "after": "좌 동",
+    "lines": [
+     39,
+     40,
+     41
+    ]
+   },
+   "project_area": {
+    "before": 41389.0,
+    "after": 41389.0,
+    "after_kind": "same",
+    "before_raw": "41,389.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "site_area": {
+    "before": 41389.0,
+    "after": 41389.0,
+    "after_kind": "same",
+    "before_raw": "41,389.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": 125707.32,
+    "after": 126.505,
+    "after_kind": "value",
+    "before_raw": "125,707.32",
+    "after_raw": "126.505.84",
+    "note": "증 798.52",
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45,
+     46,
+     47
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 981,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 981,
+       "unit": "세대",
+       "raw": "981세대"
+      }
+     ],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 14,
+     "raw": "아파트 14개동 (신혼희망타운[공분·행복] 981세대, 12∼25층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  26,
+  57
+ ],
+ "mode": "table"
+}

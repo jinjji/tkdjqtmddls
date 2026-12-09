@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001640158181683000",
+ "notice_no": "국토교통부고시 제2021-1410호",
+ "date": "2021-12-27",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2021-1410호(공공주택(행복주택) 건설사업계획 변경(경미한 사항) 고시(문경흥덕 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001640158181683000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경없음) : 문경흥덕 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "경상북도 문경시 흥덕동 583번지 일원",
+    "after": "경상북도 문경시 흥덕동 828번지 일원",
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 6918.0,
+    "after": 6840.3,
+    "after_kind": "value",
+    "before_raw": "6,918.00",
+    "after_raw": "6,840.30",
+    "note": "감 77.70",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 6205.0,
+    "after": 6127.3,
+    "after_kind": "value",
+    "before_raw": "6,205.00",
+    "after_raw": "6,127.30",
+    "note": "감 77.70",
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 12490.5,
+    "after": 12490.5,
+    "after_kind": "same",
+    "before_raw": "12,490.50",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 200세대, 13~15층) 및 부대 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  256
+ ],
+ "mode": "table"
+}

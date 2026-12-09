@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001576039803727000",
+ "notice_no": "국토교통부고시 제2019-739호",
+ "date": "2019-12-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-739호(공공주택<국민,영구> 건설사업계획 변경승인<정선신동 지역수요맞춤형>및 군관리계획<지구단위계획> 지형도면)",
+ "text_source": "data/pdf_text/00000000000000001576039803727000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "정선신동 지역수요맞춤형 공공주택건설사업(영구,국민임대)",
+   "blocks": [],
+   "name_line": 64,
+   "location": {
+    "before": "강원도 정선군 신동읍 조동리 151-12번지",
+    "after": "좌 동",
+    "lines": [
+     71,
+     72,
+     73
+    ]
+   },
+   "project_area": {
+    "before": 5096.0,
+    "after": 5096.0,
+    "after_kind": "same",
+    "before_raw": "5,096.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     74
+    ]
+   },
+   "site_area": {
+    "before": 5096.0,
+    "after": 5096.0,
+    "after_kind": "same",
+    "before_raw": "5,096.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     75
+    ]
+   },
+   "floor_area": {
+    "before": 6812.42,
+    "after": 7021.15,
+    "after_kind": "value",
+    "before_raw": "6,812.42",
+    "after_raw": "7,021.15",
+    "note": "증 208.73",
+    "lines": [
+     76
+    ]
+   },
+   "scale": {
+    "lines": [
+     77,
+     78,
+     79
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  49,
+  195
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001499066431868000",
+ "notice_no": "국토교통부고시 제2017-449호",
+ "date": "2017-07-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-449호(공공주택<행복주택, 국민임대, 영구임대> 건설사업계획승인<김제대검산지구>)",
+ "text_source": "data/pdf_text/00000000000000001499066431868000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김제대검산 공공주택(행복주택, 국민임대, 영구임대)건설사업",
+   "blocks": [],
+   "name_line": 40,
+   "location": {
+    "before": null,
+    "after": "전라북도 김제시 검산동 526번지 일원",
+    "lines": [
+     45
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 28286.9,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "28,286.90m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24266.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,266.20m2",
+    "note": null,
+    "lines": [
+     47
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 42697.61,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,697.61m2",
+    "note": null,
+    "lines": [
+     48
+    ]
+   },
+   "scale": {
+    "lines": [
+     49,
+     50
+    ],
+    "note": null,
+    "after": {
+     "units_total": 720,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 324,
+       "unit": "세대",
+       "raw": "행복주택 324세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 276,
+       "unit": "세대",
+       "raw": "국민임대 276세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "영구임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 324세대, 국민임대 276세대, 영구임대 120세대 6~21층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  31,
+  383
+ ],
+ "mode": "single"
+}

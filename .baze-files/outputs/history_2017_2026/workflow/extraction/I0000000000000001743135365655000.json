@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001743135365655000",
+ "notice_no": "국토교통부고시 제2025-171호",
+ "date": "2025-04-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-171호(공공주택건설 사업계획 변경승인(아산탕정2-A8BL))",
+ "text_source": "data/pdf_text/I0000000000000001743135365655000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "아산탕정2-A8BL 민간참여 공공주택 건설사업(공공분양) (변경없음)",
+   "blocks": [
+    "A8"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "아산탕정 택지개발지구 내 2-A8BL",
+    "after": "좌동",
+    "lines": [
+     31
+    ]
+   },
+   "project_area": {
+    "before": 41251.0,
+    "after": 41251.0,
+    "after_kind": "same",
+    "before_raw": "41,251.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 41251.0,
+    "after": 41251.0,
+    "after_kind": "same",
+    "before_raw": "41,251.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 106805.33,
+    "after": 106805.33,
+    "after_kind": "same",
+    "before_raw": "106,805.33m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "scale": {
+    "lines": [
+     35,
+     36,
+     37
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 682,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 682,
+       "unit": "세대",
+       "raw": "682세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 9,
+     "raw": "아파트 9개동(682세대,29층) 및 부대 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  48
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001679892703197000",
+ "notice_no": "국토교통부고시 제2023-171호",
+ "date": "2023-03-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-171호(공공주택건설 사업계획 변경승인❲서울금천 행복주택❳)",
+ "text_source": "data/pdf_text/I0000000000000001679892703197000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울금천 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "서울특별시 금천구 가산동 219-21번지 일원",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 3699.0,
+    "after": 3699.0,
+    "after_kind": "same",
+    "before_raw": "3,699.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 3699.0,
+    "after": 3699.0,
+    "after_kind": "same",
+    "before_raw": "3,699.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 17616.2,
+    "after": 17616.2,
+    "after_kind": "same",
+    "before_raw": "17,616.20",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "증 56.75 증 1.52 -",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "865.00 23.20 좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "808.25 21.68 아파트 2개동 및 부대.복리시설, 근린생활시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

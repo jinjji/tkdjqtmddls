@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001766558186303000",
+ "notice_no": "국토교통부고시 제2025-904호",
+ "date": "2025-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-904호(공공주택건설 사업계획 승인(광명시흥 B1-7BL))",
+ "text_source": "data/pdf_text/I0000000000000001766558186303000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광명시흥 B1-7BL 민간참여 공공주택 건설사업(분양전환공공임대)",
+   "blocks": [
+    "B1-7"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 광명시 가학동 일원(광명시흥 공공주택지구 내 B1-7BL)",
+    "lines": [
+     24
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 42968.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,968.00m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 42968.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,968.00m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 134357.67,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "134,357.67m2",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "scale": {
+    "lines": [
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": 786,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 786,
+       "unit": "세대",
+       "raw": "786세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동(총 786세대, 지하 2층~지상 25층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  35
+ ],
+ "mode": "single"
+}

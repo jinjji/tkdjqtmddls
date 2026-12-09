@@ -1,0 +1,116 @@
+{
+ "content_id": "00000000000000001609824000640000",
+ "notice_no": "국토교통부고시 제2020-1179호",
+ "date": "2021-01-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1179호(공공주택 건설사업계획승인(구미송정)",
+ "text_source": "data/pdf_text/00000000000000001609824000640000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "구미송정 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 48,
+   "location": {
+    "before": "경상북도 구미시 송정동 62 일원",
+    "after": "좌동",
+    "lines": [
+     56,
+     57,
+     58,
+     59
+    ]
+   },
+   "project_area": {
+    "before": 6841.0,
+    "after": 6841.0,
+    "after_kind": "same",
+    "before_raw": "6,841.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     60
+    ]
+   },
+   "site_area": {
+    "before": 6841.0,
+    "after": 6841.0,
+    "after_kind": "same",
+    "before_raw": "6,841.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     61
+    ]
+   },
+   "floor_area": {
+    "before": 15772.23,
+    "after": 15997.89,
+    "after_kind": "value",
+    "before_raw": "15,772.23",
+    "after_raw": "15,997.89",
+    "note": "증 225.66",
+    "lines": [
+     62
+    ]
+   },
+   "scale": {
+    "lines": [
+     63,
+     64,
+     65
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 250,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 250,
+       "unit": "세대",
+       "raw": "행복주택 250세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 250세대, 14층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 250,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 250,
+       "unit": "세대",
+       "raw": "행복주택 250세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 250세대, 15층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  38,
+  77
+ ],
+ "mode": "table"
+}

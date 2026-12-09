@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001546932583342000",
+ "notice_no": "국토교통부고시 제2019-19호",
+ "date": "2019-01-10",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-19호(남원주역세권 A-3블록 공공주택건설 사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001546932583342000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남원주역세권 택지개발사업지구 내 A-3블록 공공주택 건설사업",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": null,
+    "after": "강원도 남원주 무실동 837번지 남원주역(신설) 일원 남원주역세권 내 A-3블록",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 22046.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,046.00m2",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 22046.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "22,046.00m2",
+    "note": null,
+    "lines": [
+     43
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 72373.83,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "72,373.83m2",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "scale": {
+    "lines": [
+     45
+    ],
+    "note": null,
+    "after": {
+     "units_total": 596,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 596,
+       "unit": "세대",
+       "raw": "596세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 7,
+     "raw": "아파트 7개동(596세대, 29층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  51
+ ],
+ "mode": "single"
+}

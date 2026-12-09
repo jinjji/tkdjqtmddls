@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001608509782305000",
+ "notice_no": "국토교통부고시 제2020-957호",
+ "date": "2020-12-22",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-957호(공공주택건설 사업계획 승인(창원명곡 A-2BL)",
+ "text_source": "data/pdf_text/00000000000000001608509782305000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "창원명곡 A-2BL 공공주택건설사업",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경상남도 창원시 의창구 명곡동 34번지 일원 창원명곡 공공주택지구 내 A-2BL",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 8024.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,024.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 8024.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "8,024.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 20442.95,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,442.95m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 308,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 308,
+       "unit": "세대",
+       "raw": "행복주택 308세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 308세대) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  24
+ ],
+ "mode": "single"
+}

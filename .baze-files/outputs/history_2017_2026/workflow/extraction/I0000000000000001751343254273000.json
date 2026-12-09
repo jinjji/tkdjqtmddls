@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001751343254273000",
+ "notice_no": "국토교통부고시 제2025-372호",
+ "date": "2025-07-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-372호(공공주택건설 사업계획 승인(평택고덕 A-56BL))",
+ "text_source": "data/pdf_text/I0000000000000001751343254273000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-56BL 공공주택 건설사업(분양전환공공임대)",
+   "blocks": [
+    "A-56"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 고덕동 2690-1번지 (고덕국제화계획지구 내 A-56BL)",
+    "lines": [
+     28
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 68783.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "68,783.00m2",
+    "note": null,
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 68783.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "68,783.00m2",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 198271.65,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "198,271.65m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1499,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1499,
+       "unit": "세대",
+       "raw": "1,499세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 12,
+     "raw": "아파트 12개동(총 1,499세대, 지상 25층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  44
+ ],
+ "mode": "single"
+}

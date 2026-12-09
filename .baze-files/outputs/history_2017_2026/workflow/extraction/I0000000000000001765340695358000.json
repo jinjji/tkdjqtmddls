@@ -1,0 +1,111 @@
+{
+ "content_id": "I0000000000000001765340695358000",
+ "notice_no": "국토교통부고시 제2025-739호",
+ "date": "2025-12-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-739호(공공주택건설 사업계획 변경승인(인천검단 AA13-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001765340695358000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA13-1BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "AA13-1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "인천광역시 서구 원당동, 당하동, 불로동, 마전동 일원 (인천검단 공공주택지구 내 AA13-1BL)",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   "project_area": {
+    "before": 42566.0,
+    "after": 42566.0,
+    "after_kind": "same",
+    "before_raw": "42,566.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     33
+    ]
+   },
+   "site_area": {
+    "before": 42566.0,
+    "after": 42566.0,
+    "after_kind": "same",
+    "before_raw": "42,566.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     34
+    ]
+   },
+   "floor_area": {
+    "before": 5143.43,
+    "after": 5153.05,
+    "after_kind": "value",
+    "before_raw": "5,143.43 108,864.55",
+    "after_raw": "5,153.05 110,400.74",
+    "note": "증 9.62m2 증 1,536.19m2",
+    "lines": [
+     35,
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     38,
+     39,
+     40,
+     41
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 702,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 702,
+       "unit": "세대",
+       "raw": "702세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 7,
+     "raw": "아파트 7개동(702세대, 22~25층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  54
+ ],
+ "mode": "table"
+}

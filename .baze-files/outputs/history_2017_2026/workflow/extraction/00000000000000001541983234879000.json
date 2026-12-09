@@ -1,0 +1,109 @@
+{
+ "content_id": "00000000000000001541983234879000",
+ "notice_no": "국토교통부고시 제2018-665호",
+ "date": "2018-11-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-665호(공공주택건설 사업계획 변경승인〈김포마송 B-5BL〉)",
+ "text_source": "data/pdf_text/00000000000000001541983234879000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김포마송 B-5BL 공공주택건설사업(행복주택)",
+   "blocks": [
+    "B-5"
+   ],
+   "name_line": 28,
+   "location": {
+    "before": "김포마송 택지개발지구 내 B-5BL (경기도 김포시 통진읍 마송리 579 번지 일원)",
+    "after": "좌 동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 11997.0,
+    "after": 11997.0,
+    "after_kind": "same",
+    "before_raw": "11,997.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 11997.0,
+    "after": 11958.0,
+    "after_kind": "value",
+    "before_raw": "11,997.00",
+    "after_raw": "11,958.00",
+    "note": "감 39.00",
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 26771.79,
+    "after": 31404.82,
+    "after_kind": "value",
+    "before_raw": "26,771.79",
+    "after_raw": "31,404.82",
+    "note": "증 4,633.03",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "세대",
+       "raw": "행복주택 500세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 500세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  52
+ ],
+ "mode": "table"
+}

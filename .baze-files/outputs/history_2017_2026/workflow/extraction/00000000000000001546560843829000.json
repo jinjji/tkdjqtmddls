@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001546560843829000",
+ "notice_no": "국토교통부고시 제2018-1029호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1029호(공공주택건설 사업계획 승인〈파주운정3 A6BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546560843829000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A6BL 공공주택건설사업(국민임대·영구임대)",
+   "blocks": [
+    "A6"
+   ],
+   "name_line": 27,
+   "location": {
+    "before": null,
+    "after": "파주운정3 택지개발지구 내 A6BL",
+    "lines": [
+     32
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 40039.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "40,039.00m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 39339.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "39,339.00m2",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 68330.64,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "68,330.64m2",
+    "note": null,
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     36
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1066,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 776,
+       "unit": "세대",
+       "raw": "국민임대 776세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 290,
+       "unit": "세대",
+       "raw": "영구임대 290세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(국민임대 776세대, 영구임대 290세대, 20층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  21,
+  44
+ ],
+ "mode": "single"
+}

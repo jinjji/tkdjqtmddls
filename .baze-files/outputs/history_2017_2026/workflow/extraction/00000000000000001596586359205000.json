@@ -1,0 +1,108 @@
+{
+ "content_id": "00000000000000001596586359205000",
+ "notice_no": "국토교통부고시 제2020-1035호",
+ "date": "2020-08-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1035호(공공주택건설 사업계획 변경승인 <제주첨단과학기술단지 A23블록>)",
+ "text_source": "data/pdf_text/00000000000000001596586359205000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주첨단과학기술단지 A23블록 공공주택건설사업(행복주택)",
+   "blocks": [
+    "A23"
+   ],
+   "name_line": 49,
+   "location": {
+    "before": "제주특별자치도 제주시 월평동 717-3번지 (제주첨단과학기술단지 A23블록)",
+    "after": "좌 동",
+    "lines": [
+     61,
+     62,
+     63,
+     64
+    ]
+   },
+   "project_area": {
+    "before": 15064.0,
+    "after": 15064.0,
+    "after_kind": "same",
+    "before_raw": "15,064.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     65
+    ]
+   },
+   "site_area": {
+    "before": 14776.77,
+    "after": 14774.5,
+    "after_kind": "value",
+    "before_raw": "14,776.77",
+    "after_raw": "14,774.50",
+    "note": "감)2.27",
+    "lines": [
+     67
+    ]
+   },
+   "floor_area": {
+    "before": 32231.44,
+    "after": 32231.44,
+    "after_kind": "same",
+    "before_raw": "32,231.44",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     69
+    ]
+   },
+   "scale": {
+    "lines": [
+     71,
+     73,
+     74,
+     75,
+     76
+    ],
+    "note": "감)103.64",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "4,130.88 좌동"
+    },
+    "before": {
+     "units_total": 402,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 402,
+       "unit": "세대",
+       "raw": "402세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "4,234.52 아파트 6개동(402세대, 6층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  43,
+  85
+ ],
+ "mode": "table"
+}

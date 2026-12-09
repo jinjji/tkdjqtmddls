@@ -1,0 +1,81 @@
+{
+ "content_id": "I0000000000000001672186810498000",
+ "notice_no": "국토교통부고시 제2022-869호",
+ "date": "2023-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-869호(공공주택건설 사업계획 승인 (경북청도) )",
+ "text_source": "data/pdf_text/I0000000000000001672186810498000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: floor_area"
+ ],
+ "targets": [
+  {
+   "project_name": "경북청도 행복주택 및 생활혁신센터 복합개발사업",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경상북도 청도군 청도읍 고수리 498번지 일원",
+    "lines": [
+     12
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5595.83,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,595.83m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 5595.83,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,595.83m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "floor_area": null,
+   "scale": {
+    "lines": [
+     15
+    ],
+    "note": null,
+    "after": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 90,
+       "unit": "호",
+       "raw": "행복주택 90호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동(행복주택 90호, 지하1층~지상11층) 및 생활혁신센터, 기타부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  21
+ ],
+ "mode": "single"
+}

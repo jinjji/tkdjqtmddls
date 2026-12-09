@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001540774318104000",
+ "notice_no": "국토교통부고시 제2018-637호",
+ "date": "2018-10-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-637호(공공주택〈행복주택〉 건설사업계획 변경승인〈서귀포서홍〉)",
+ "text_source": "data/pdf_text/00000000000000001540774318104000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서귀포서홍지구 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "제주특별자치도 서귀포시 서홍동 355-1번지 외 1필지",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 2832.0,
+    "after": 2832.0,
+    "after_kind": "same",
+    "before_raw": "2,832.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 2832.0,
+    "after": 2832.0,
+    "after_kind": "same",
+    "before_raw": "2,832.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 4103.95,
+    "after": 4182.77,
+    "after_kind": "value",
+    "before_raw": "4,103.95",
+    "after_raw": "4,182.77",
+    "note": "증 78.82m2",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 90,
+       "unit": "세대",
+       "raw": "행복주택 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "공동주택1개동(행복주택 90세대,7층) 및 부대시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  48
+ ],
+ "mode": "table"
+}

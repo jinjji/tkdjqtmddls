@@ -1,0 +1,25 @@
+{
+ "content_id": "I0000000000000001673856982136000",
+ "notice_no": "국토교통부고시 제2023-47호",
+ "date": "2023-01-19",
+ "type": "승인취소",
+ "title": "국토교통부고시제2023-47호(공공주택건설 사업계획 승인 취소(인천검단 AA18-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001673856982136000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA18-2BL 공공주택건설사업(국민임대 영구임대)",
+   "blocks": [
+    "AA18-2"
+   ],
+   "name_line": 10,
+   "location": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  26
+ ]
+}

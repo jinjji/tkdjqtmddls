@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001670379661501000",
+ "notice_no": "국토교통부고시 제2022-730호",
+ "date": "2022-12-12",
+ "type": "변경승인",
+ "title": "국토교통부고시제2022-730호(공공주택건설 사업계획 (변경)승인(남양주진접2 A2BL))",
+ "text_source": "data/pdf_text/I0000000000000001670379661501000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주진접2 A2BL 공공주택 건설사업(행복주택+영구임대)",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "남양주 진접2 공공주택지구 내 A-2BL",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 14421.0,
+    "after": 14421.0,
+    "after_kind": "same",
+    "before_raw": "14,421.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 14421.0,
+    "after": 14421.0,
+    "after_kind": "same",
+    "before_raw": "14,421.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 46242.42,
+    "after": 46242.42,
+    "after_kind": "same",
+    "before_raw": "46,242.42m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 616,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 300,
+       "unit": "세대",
+       "raw": "행복주택:300세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 316,
+       "unit": "세대",
+       "raw": "영구임대: 316세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택:300세대/ 영구임대: 316세대, 22층 이하) 및 부대 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

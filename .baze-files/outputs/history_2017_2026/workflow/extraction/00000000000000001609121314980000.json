@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001609121314980000",
+ "notice_no": "국토교통부고시 제2020-1058호",
+ "date": "2020-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1058호(공공주택건설 사업계획 승인(음성읍내)",
+ "text_source": "data/pdf_text/00000000000000001609121314980000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "음성읍내 공공주택 건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "충청북도 음성군 음성읍 읍내리 613-12",
+    "lines": [
+     15
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1601.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,601.20m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1601.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,601.20m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 7512.56,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,512.56m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19,
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 56,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "거복합시설 1동 행복주택",
+       "count": 56,
+       "unit": "호",
+       "raw": "거복합시설 1동 행복주택 56호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 56,
+       "unit": "호",
+       "raw": "56호"
+      }
+     ],
+     "housing_types": [
+      "거복합시설 1동 행복주택"
+     ],
+     "buildings": null,
+     "raw": "56호 / 주거복합시설 1동 행복주택 56호(3∼12층), 도시재생시설(1∼2층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  27
+ ],
+ "mode": "single"
+}

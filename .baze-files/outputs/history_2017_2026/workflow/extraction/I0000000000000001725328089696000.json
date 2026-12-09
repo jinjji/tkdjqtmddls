@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001725328089696000",
+ "notice_no": "국토교통부고시 제2024-457호",
+ "date": "2024-09-06",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-457호(공공주택건설 사업계획 승인(화성동탄2 C-14BL))",
+ "text_source": "data/pdf_text/I0000000000000001725328089696000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성동탄2 C-14BL 민간참여 공공주택건설사업 (분양전환형 공공임대)",
+   "blocks": [
+    "C-14"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 오산동 967-1365 (화성동탄2 택지개발지구 내 C-14BL)",
+    "lines": [
+     30
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 19548.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,548.40m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 19548.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,548.40m2",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 117914.67,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "117,914.67m2",
+    "note": null,
+    "lines": [
+     33
+    ]
+   },
+   "scale": {
+    "lines": [
+     34,
+     35
+    ],
+    "note": null,
+    "after": {
+     "units_total": 610,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 610,
+       "unit": "세대",
+       "raw": "610세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(총 610세대, 지상 37~46층) 및 부대·복리시설 오피스텔 1개동(총 240실, 지상 26층) 및 부대·복리시설, 판매시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  47
+ ],
+ "mode": "single"
+}

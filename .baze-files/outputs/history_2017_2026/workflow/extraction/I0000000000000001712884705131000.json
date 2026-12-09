@@ -1,0 +1,113 @@
+{
+ "content_id": "I0000000000000001712884705131000",
+ "notice_no": "국토교통부고시 제2024-203호",
+ "date": "2024-04-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-203호(공공주택건설 사업계획 변경승인(옹진대청 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001712884705131000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "옹진대청 마을정비형 공공주택사업(국민임대 / 영구임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "옹진군 대청면 대청리 1094-1번지 일원",
+    "after": "좌동",
+    "lines": [
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 4815.0,
+    "after": 4815.0,
+    "after_kind": "same",
+    "before_raw": "4,815.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 4815.0,
+    "after": 4815.0,
+    "after_kind": "same",
+    "before_raw": "4,815.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 2821.31,
+    "after": 2821.31,
+    "after_kind": "same",
+    "before_raw": "2,821.31",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 50,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 20,
+       "unit": "세대",
+       "raw": "영구임대 20세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 30,
+       "unit": "세대",
+       "raw": "국민임대 30세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "연립주택 2개동 (영구임대 20세대, 국민임대 30세대, 4층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  38
+ ],
+ "mode": "table"
+}

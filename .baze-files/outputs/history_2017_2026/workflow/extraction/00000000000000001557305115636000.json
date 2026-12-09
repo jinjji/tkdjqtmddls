@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001557305115636000",
+ "notice_no": "국토교통부고시 제2019-219호",
+ "date": "2019-05-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-219호(공공주택〈영구·국민주택〉 건설사업계획 변경승인〈장성수산지구마을정비형 공공주택사업〉)",
+ "text_source": "data/pdf_text/00000000000000001557305115636000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "장성수산지구 마을정비형 공공주택사업(영구·국민)",
+   "blocks": [],
+   "name_line": 31,
+   "location": {
+    "before": "전라남도 장성군 장성읍 수산리 191번지 일원",
+    "after": "좌 동",
+    "lines": [
+     38,
+     39,
+     40
+    ]
+   },
+   "project_area": {
+    "before": 11623.0,
+    "after": 11623.0,
+    "after_kind": "same",
+    "before_raw": "11,623.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     41
+    ]
+   },
+   "site_area": {
+    "before": 11623.0,
+    "after": 11623.0,
+    "after_kind": "same",
+    "before_raw": "11,623.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     42
+    ]
+   },
+   "floor_area": {
+    "before": 7859.31,
+    "after": 7926.96,
+    "after_kind": "value",
+    "before_raw": "7,859.31",
+    "after_raw": "7,926.96",
+    "note": "감 67.65",
+    "lines": [
+     43
+    ]
+   },
+   "scale": {
+    "lines": [
+     44,
+     45,
+     46,
+     47,
+     48
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "-"
+    },
+    "before": {
+     "units_total": 150,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "국민임대",
+       "count": 110,
+       "unit": "호",
+       "raw": "국민임대 110호"
+      },
+      {
+       "type": "영구임대",
+       "count": 40,
+       "unit": "호",
+       "raw": "영구임대 40호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (국민임대 110호, 영구임대 40호, 지상 8층) 및 부대.복리시설 4개동"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  58
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001735542547397000",
+ "notice_no": "국토교통부고시 제2024-1064호",
+ "date": "2025-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-1064호(공공주택건설 사업계획 승인(행정중심복합도시 5-1생활권 L5BL))",
+ "text_source": "data/pdf_text/I0000000000000001735542547397000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 5-1생활권 L5BL 공공주택 건설사업 (통합공공임대)",
+   "blocks": [
+    "L5"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "세종특별자치시 합강동 산39일원 (행정중심복합도시 5-1생활권 L5BL)",
+    "lines": [
+     23
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 81824.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "81,824.00m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 81824.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "81,824.00m2",
+    "note": null,
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 146487.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "146,487.00m2",
+    "note": null,
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1327,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1327,
+       "unit": "세대",
+       "raw": "1,327세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 19,
+     "raw": "아파트 19개동(총 1,327세대, 지하1층~지상12층) 및 부대복리시설 혁신성장시설 및 기타시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "single"
+}

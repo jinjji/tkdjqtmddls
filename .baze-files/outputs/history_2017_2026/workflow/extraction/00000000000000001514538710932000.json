@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001514538710932000",
+ "notice_no": "국토교통부고시 제2017-928호",
+ "date": "2018-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-928호(공공주택<행복주택,국민임대> 건설사업계획 승인<이천중리 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001514538710932000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "이천중리 택지개발지구 내 A-1BL 공공주택(행복주택/국민임대) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경기도 이천시 중리동, 증일동 일원 이천중리 택지개발지구 내 A-1BL",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 24702.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,702.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24702.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,702.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 43800.01,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "43,800.01m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 658,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 658,
+       "unit": "세대",
+       "raw": "658세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(658세대, 19∼20층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  23
+ ],
+ "mode": "single"
+}

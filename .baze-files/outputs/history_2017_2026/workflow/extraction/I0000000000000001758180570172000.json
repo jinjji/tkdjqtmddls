@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001758180570172000",
+ "notice_no": "국토교통부고시 제2025-532호",
+ "date": "2025-09-23",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-532호(공공주택건설 사업계획 변경승인(평택고덕 A-31BL))",
+ "text_source": "data/pdf_text/I0000000000000001758180570172000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-31BL 민간참여 공공주택 건설사업",
+   "blocks": [
+    "A-31"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 평택시 고덕동, 고덕면 일원 내 A-31BL)",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 44339.0,
+    "after": 44339.0,
+    "after_kind": "same",
+    "before_raw": "44,339.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 44339.0,
+    "after": 44339.0,
+    "after_kind": "same",
+    "before_raw": "44,339.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 108100.12,
+    "after": 10829890.0,
+    "after_kind": "value",
+    "before_raw": "108,100.12",
+    "after_raw": "108,298,90",
+    "note": "증 198.78",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 690,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 690,
+       "unit": "세대",
+       "raw": "690세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 6,
+     "raw": "아파트 6개동(총 690세대, 지상 25~33층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  44
+ ],
+ "mode": "table"
+}

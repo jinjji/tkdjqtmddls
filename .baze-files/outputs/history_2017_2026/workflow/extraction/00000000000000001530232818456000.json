@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001530232818456000",
+ "notice_no": "국토교통부고시 제2018-387호",
+ "date": "2018-07-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-387호(공공주택건설사업계획 변경승인〈파주운정 A-39BL〉)",
+ "text_source": "data/pdf_text/00000000000000001530232818456000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정 A-39BL 공공주택(행복주택)건설사업",
+   "blocks": [
+    "A-39"
+   ],
+   "name_line": 54,
+   "location": {
+    "before": "경기도 파주시 와동동 1475",
+    "after": "좌 동",
+    "lines": [
+     60
+    ]
+   },
+   "project_area": {
+    "before": 14570.8,
+    "after": 14570.8,
+    "after_kind": "same",
+    "before_raw": "14,570.80",
+    "after_raw": "좌 동",
+    "note": "증감없음",
+    "lines": [
+     61
+    ]
+   },
+   "site_area": {
+    "before": 14570.8,
+    "after": 14570.8,
+    "after_kind": "same",
+    "before_raw": "14,570.80",
+    "after_raw": "좌 동",
+    "note": "증감없음",
+    "lines": [
+     62
+    ]
+   },
+   "floor_area": {
+    "before": 34511.13,
+    "after": 34124.18,
+    "after_kind": "value",
+    "before_raw": "34,511.13",
+    "after_raw": "34,124.18",
+    "note": "감 386.95",
+    "lines": [
+     63
+    ]
+   },
+   "scale": {
+    "lines": [
+     64,
+     65,
+     66
+    ],
+    "note": "감 1개동",
+    "after": {
+     "units_total": 580,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 580,
+       "unit": "세대",
+       "raw": "행복주택 580세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 580세대, 25층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 580,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 580,
+       "unit": "세대",
+       "raw": "행복주택 580세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 580세대, 15~20층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  48,
+  75
+ ],
+ "mode": "table"
+}

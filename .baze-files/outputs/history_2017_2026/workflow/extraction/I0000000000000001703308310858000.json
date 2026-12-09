@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001703308310858000",
+ "notice_no": "국토교통부고시 제2023-926호",
+ "date": "2023-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-926호(공공주택건설 사업계획 승인(여수국동) )",
+ "text_source": "data/pdf_text/I0000000000000001703308310858000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "여수국동 통합공공임대주택 및 공공시설 복합개발사업",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "전라남도 여수시 봉산동 274-4번지",
+    "lines": [
+     17
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 3306.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,306.40m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 3306.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "3,306.40m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 20173.93,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "20,173.93m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "note": null,
+    "after": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "통합공공임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(통합공공임대 120세대, 지상5층~지상18층) 및 부대.복리시설 공공시설 3개동(여수시 행정복지센터, 임대상가 및 근린생활시설 등, 지상1∼지상4층)"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "single"
+}

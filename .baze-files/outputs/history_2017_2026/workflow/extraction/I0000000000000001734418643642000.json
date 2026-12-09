@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001734418643642000",
+ "notice_no": "국토교통부고시 제2024-811호",
+ "date": "2024-12-23",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-811호(공공주택건설 사업계획 승인(부천종합운동장역세권 A2BL))",
+ "text_source": "data/pdf_text/I0000000000000001734418643642000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부천종합운동장역세권 A2BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "A2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 부천시 오정구 여월동 98-5번지 일원 (부천종합운동장 일원 역세권 융·복합개발사업 도시개발구역 내 A2BL)",
+    "lines": [
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 19417.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,417.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 19417.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "19,417.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 54298.31,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "54,298.31m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 527,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 527,
+       "unit": "세대",
+       "raw": "527세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 7,
+     "raw": "아파트 7개동(총 527세대, 지상 6∼13층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  35
+ ],
+ "mode": "single"
+}

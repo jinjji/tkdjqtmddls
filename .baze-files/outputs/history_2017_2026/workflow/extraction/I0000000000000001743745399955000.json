@@ -1,0 +1,118 @@
+{
+ "content_id": "I0000000000000001743745399955000",
+ "notice_no": "국토교통부고시 제2025-180호",
+ "date": "2025-04-09",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-180호(공공주택건설 사업계획 변경승인(경북청도))",
+ "text_source": "data/pdf_text/I0000000000000001743745399955000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "경북청도 행복주택 및 생활혁신센터 복합개발사업",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "경상북도 청도군 청도읍 고수리 498번지 일원",
+    "after": "좌 동",
+    "lines": [
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 5595.83,
+    "after": 5604.0,
+    "after_kind": "value",
+    "before_raw": "5,595.83",
+    "after_raw": "5,604.00",
+    "note": "증 8.17",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 5595.83,
+    "after": 5604.0,
+    "after_kind": "value",
+    "before_raw": "5,595.83",
+    "after_raw": "5,604.00",
+    "note": "증 8.17",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 15717.84,
+    "after": 10164.97,
+    "after_kind": "value",
+    "before_raw": "15,717.84",
+    "after_raw": "10,164.97",
+    "note": "감 5,552.87",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "note": "감 48세대, 감 2개층",
+    "after": {
+     "units_total": 42,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 42,
+       "unit": "세대",
+       "raw": "행복주택 42세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (행복주택 42세대, 지상1층~지상11층) 및 생활혁신센터, 기타 부대시설"
+    },
+    "before": {
+     "units_total": 90,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 90,
+       "unit": "세대",
+       "raw": "행복주택 90세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (행복주택 90세대, 지하2층~지상11층) 및 생활혁신센터, 기타 부대시설 철근콘크리트 벽식구조,"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

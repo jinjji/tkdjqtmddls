@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001611212909013000",
+ "notice_no": "국토교통부고시 제2020-722호",
+ "date": "2020-10-19",
+ "type": "승인취소",
+ "title": "국토교통부고시제2020-722호(공공주택건설 사업계획 승인취소(남양주별내 A1-1BL)",
+ "text_source": "data/pdf_text/00000000000000001611212909013000.txt",
+ "status": "no_values_expected",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주별내 A1-1BL 공공주택건설사업(국민임대)",
+   "blocks": [
+    "A1-1"
+   ],
+   "name_line": 46,
+   "location": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  35,
+  63
+ ]
+}

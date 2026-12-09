@@ -1,0 +1,129 @@
+{
+ "content_id": "I0000000000000001640739998176000",
+ "notice_no": "국토교통부고시 제2021-1496호",
+ "date": "2022-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1496호(공공주택건설 사업계획 변경승인(평택고덕 A-53BL))",
+ "text_source": "data/pdf_text/I0000000000000001640739998176000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "평택고덕 A-53BL 공공주택 건설사업(신혼희망타운)",
+   "blocks": [
+    "A-53"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "평택고덕 국제화계획지구 내 A-53BL (경기도 평택시 서정동, 고덕면 일원)",
+    "after": "좌 동",
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 60240.0,
+    "after": 60240.0,
+    "after_kind": "same",
+    "before_raw": "60,240.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 60240.0,
+    "after": 60240.0,
+    "after_kind": "same",
+    "before_raw": "60,240.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 146997.96,
+    "after": 152400.22,
+    "after_kind": "value",
+    "before_raw": "146,997.96",
+    "after_raw": "152,400.22",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1167,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 1167,
+       "unit": "세대",
+       "raw": "신혼희망타운 1,167세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1167,
+       "unit": "세대",
+       "raw": "1,167세대"
+      }
+     ],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 15,
+     "raw": "아파트 15개동 1,167세대 (신혼희망타운 1,167세대, 09~20층 이 하) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 1167,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 1167,
+       "unit": "세대",
+       "raw": "신혼희망타운 1,167세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1167,
+       "unit": "세대",
+       "raw": "1,167세대"
+      }
+     ],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 17,
+     "raw": "아파트 17개동 1,167세대 (신혼희망타운 1,167세대, 10~20층 이 하) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  33
+ ],
+ "mode": "table"
+}

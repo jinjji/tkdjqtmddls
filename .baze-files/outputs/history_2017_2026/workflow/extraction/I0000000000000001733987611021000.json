@@ -1,0 +1,126 @@
+{
+ "content_id": "I0000000000000001733987611021000",
+ "notice_no": "국토교통부고시 제2024-771호",
+ "date": "2024-12-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-771호(공공주택건설 사업계획 변경승인 (부산명지 A-5BL))",
+ "text_source": "data/pdf_text/I0000000000000001733987611021000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산명지 A-5BL 공공주택 건설사업 (공공분양‧분양전환공공임대)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "부산광역시 강서구 명지동 일원 (부산명지지구 내 A-5BL)",
+    "after": "좌 동",
+    "lines": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 57150.0,
+    "after": 57150.0,
+    "after_kind": "same",
+    "before_raw": "57,150.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 57150.0,
+    "after": 57150.0,
+    "after_kind": "same",
+    "before_raw": "57,150.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 175879.15,
+    "after": 177226.99,
+    "after_kind": "value",
+    "before_raw": "175,879.15",
+    "after_raw": "177,226.99",
+    "note": "증 1,347.84",
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 1305,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 876,
+       "unit": "세대",
+       "raw": "공공분양 876세대"
+      },
+      {
+       "type": "분양전환 공공임대",
+       "count": 429,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 429세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1305,
+       "unit": "세대",
+       "raw": "1,305세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "분양전환 공공임대"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동 (공공분양 876세대, 분양전환 공공임대 429세대, 총 1,305세대 15~25층) 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001490312376620000",
+ "notice_no": "국토교통부고시 제2017-176호",
+ "date": "2017-03-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-176호(공공주택건설 사업계획 변경<창원자은3 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001490312376620000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "창원자은3 공공주택지구 내 A-1BL 공공주택건설사업 176",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 60,
+   "location": {
+    "before": "경상남도 창원시 진해구 자은동 일원 창원자은3 공공주택지구 내 A-1BL",
+    "after": "좌동",
+    "lines": [
+     69,
+     70
+    ]
+   },
+   "project_area": {
+    "before": 42552.0,
+    "after": 42552.0,
+    "after_kind": "same",
+    "before_raw": "42,552.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     71
+    ]
+   },
+   "site_area": {
+    "before": 42552.0,
+    "after": 42552.0,
+    "after_kind": "same",
+    "before_raw": "42,552.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     72
+    ]
+   },
+   "floor_area": {
+    "before": 53302.05,
+    "after": 53330.73,
+    "after_kind": "value",
+    "before_raw": "53,302.05",
+    "after_raw": "53,330.73",
+    "note": "증 28.68",
+    "lines": [
+     73
+    ]
+   },
+   "scale": {
+    "lines": [
+     74,
+     75
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 840,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공주택",
+       "count": 840,
+       "unit": "세대",
+       "raw": "공공주택 840세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공주택"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공주택 840세대, 13∼15층) 및 부대 복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  54,
+  79
+ ],
+ "mode": "table"
+}

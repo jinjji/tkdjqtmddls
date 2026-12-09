@@ -1,0 +1,90 @@
+{
+ "content_id": "00000000000000001607329385402000",
+ "notice_no": "국토교통부고시 제2020-896호",
+ "date": "2020-12-09",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-896호(공공주택건설 사업계획 승인(남양주진접2지구 B-1BL)",
+ "text_source": "data/pdf_text/00000000000000001607329385402000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주진접2 B-1BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "B-1"
+   ],
+   "name_line": 33,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 내각리, 연평리 일원",
+    "lines": [
+     41
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 12414.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "12,414.00m2",
+    "note": null,
+    "lines": [
+     44
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 12414.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "12,414.00m2",
+    "note": null,
+    "lines": [
+     46
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 36401.69,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "36,401.69m2",
+    "note": null,
+    "lines": [
+     48
+    ]
+   },
+   "scale": {
+    "lines": [
+     49
+    ],
+    "note": null,
+    "after": {
+     "units_total": 236,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 236,
+       "unit": "호",
+       "raw": "236호"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 3,
+     "raw": "공공분양 3개동(236호, 26∼29층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  23,
+  61
+ ],
+ "mode": "single"
+}

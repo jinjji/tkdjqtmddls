@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001735181603240000",
+ "notice_no": "국토교통부고시 제2024-996호",
+ "date": "2024-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-996호(공공주택건설 사업계획 승인(남양주왕숙 S-13BL)  )",
+ "text_source": "data/pdf_text/I0000000000000001735181603240000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙 S-13BL 민간참여 공공주택 건설사업(공공분양, 통합공공임대)",
+   "blocks": [
+    "S-13"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진건읍 일원(남양주왕숙 공공주택지구 내 S-13BL)",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 53805.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,805.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 53805.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,805.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 172799.38,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "172,799.38m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1239,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 921,
+       "unit": "세대",
+       "raw": "공공분양 921세대"
+      },
+      {
+       "type": "통합공공임대",
+       "count": 318,
+       "unit": "세대",
+       "raw": "통합공공임대 318세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양",
+      "통합공공임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동(공공분양 921세대, 통합공공임대 318세대 지하 2층 ~ 지상 29층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "single"
+}

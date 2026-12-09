@@ -1,0 +1,85 @@
+{
+ "content_id": "00000000000000001510014731478000",
+ "notice_no": "국토교통부고시 제2017-729호",
+ "date": "2017-11-08",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-729호(화성동탄2 A-63블럭 공공주택건설<공공임대> 사업계획 승인)",
+ "text_source": "data/pdf_text/00000000000000001510014731478000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-63"
+   ],
+   "name_line": null,
+   "location": {
+    "before": null,
+    "after": "경기도 화 시 동탄면 일원 화 동탄2 택지개 사업지구 내 63 성                         성                발                 A   블럭",
+    "lines": [
+     78,
+     79
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 38976.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,976.00           m2",
+    "note": null,
+    "lines": [
+     83
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 38976.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "38,976.00           m2",
+    "note": null,
+    "lines": [
+     87
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 82804.2,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "82,804.20         m2",
+    "note": null,
+    "lines": [
+     91
+    ]
+   },
+   "scale": {
+    "lines": [
+     95
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [
+      "공공임대"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공임대 740 대 21 25 ) 및 부대. 리시설 세 ~ 층 복"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  43,
+  123
+ ],
+ "mode": "single"
+}

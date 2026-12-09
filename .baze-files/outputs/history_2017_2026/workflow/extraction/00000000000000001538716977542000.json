@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001538716977542000",
+ "notice_no": "국토교통부고시 제2018-601호",
+ "date": "2018-10-08",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-601호(공공주택건설사업계획 변경승인〈목포백련 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001538716977542000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "목포백련 A-1BL 공공주택건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 71,
+   "location": {
+    "before": "전라남도 목포시 연산동 목포백련지구 도시개발구역 내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     79,
+     80,
+     81
+    ]
+   },
+   "project_area": {
+    "before": 19573.0,
+    "after": 19608.5,
+    "after_kind": "value",
+    "before_raw": "19,573.00",
+    "after_raw": "19,608.50",
+    "note": "증 35.50",
+    "lines": [
+     82
+    ]
+   },
+   "site_area": {
+    "before": 19573.0,
+    "after": 19608.5,
+    "after_kind": "value",
+    "before_raw": "19,573.00",
+    "after_raw": "19,608.50",
+    "note": "증 35.50",
+    "lines": [
+     83
+    ]
+   },
+   "floor_area": {
+    "before": 47380.58,
+    "after": 53795.5,
+    "after_kind": "value",
+    "before_raw": "47,380.58",
+    "after_raw": "53,795.50",
+    "note": "증 6,414.92",
+    "lines": [
+     84
+    ]
+   },
+   "scale": {
+    "lines": [
+     85,
+     86,
+     87
+    ],
+    "note": null,
+    "after": {
+     "units_total": 356,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 356,
+       "unit": "세대",
+       "raw": "공공분양 356세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(공공분양 356세대 15층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 356,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 356,
+       "unit": "세대",
+       "raw": "공공분양 356세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(공공분양 356세대 15층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  62,
+  94
+ ],
+ "mode": "table"
+}

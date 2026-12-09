@@ -1,0 +1,103 @@
+{
+ "content_id": "00000000000000001577753806935000",
+ "notice_no": "국토교통부고시 제2019-914호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-914호(공공주택건설 사업계획 변경승인<철원갈말 마을정비형)",
+ "text_source": "data/pdf_text/00000000000000001577753806935000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "철원갈말 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 50,
+   "location": {
+    "before": "철원군 갈말읍 지포리 일원",
+    "after": "좌동",
+    "lines": [
+     61,
+     62,
+     63
+    ]
+   },
+   "project_area": {
+    "before": 9291.0,
+    "after": 9291.0,
+    "after_kind": "same",
+    "before_raw": "9,291.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     64
+    ]
+   },
+   "site_area": {
+    "before": 9291.0,
+    "after": 9291.0,
+    "after_kind": "same",
+    "before_raw": "9,291.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     65
+    ]
+   },
+   "floor_area": {
+    "before": 5348.18,
+    "after": 5618.84,
+    "after_kind": "value",
+    "before_raw": "5,348.18",
+    "after_raw": "5,618.84",
+    "note": "증 270.66",
+    "lines": [
+     66
+    ]
+   },
+   "scale": {
+    "lines": [
+     67,
+     68,
+     69
+    ],
+    "note": null,
+    "after": {
+     "units_total": 100,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 100,
+       "unit": "세대",
+       "raw": "100세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(100세대, 9층 이하) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동, 지상 1∼9층 판매시설 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  44,
+  78
+ ],
+ "mode": "table"
+}

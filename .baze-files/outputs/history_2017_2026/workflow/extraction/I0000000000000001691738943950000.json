@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001691738943950000",
+ "notice_no": "국토교통부고시 제2023-470호",
+ "date": "2023-08-17",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2023-470호(공공주택건설 사업계획 경미한 변경(영월주천 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001691738943950000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "영월주천 고령자복지주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "강원도 영월군 주천면 주천리 1397-15",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 4900.0,
+    "after": 4901.7,
+    "after_kind": "value",
+    "before_raw": "4,900m2",
+    "after_raw": "4,901.7m2",
+    "note": "증 1.7m2",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 4900.0,
+    "after": 4901.7,
+    "after_kind": "value",
+    "before_raw": "4,900m2",
+    "after_raw": "4,901.7m2",
+    "note": "증 1.7m2",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 9965.97,
+    "after": 9965.97,
+    "after_kind": "same",
+    "before_raw": "9,965.97m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 140,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "고령자주택",
+       "count": 140,
+       "unit": "세대",
+       "raw": "고령자주택 140세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "고령자주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(고령자주택 140세대, 11층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  58
+ ],
+ "mode": "table"
+}

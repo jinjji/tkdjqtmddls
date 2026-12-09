@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001499410401121000",
+ "notice_no": "국토교통부고시 제2017-469호",
+ "date": "2017-07-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-469호(공공주택건설사업계획 변경승인<광주효천2 B-5 블럭>)",
+ "text_source": "data/pdf_text/00000000000000001499410401121000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주효천2 공공주택지구 내 B-5 블럭 공공주택건설사업",
+   "blocks": [
+    "B-5"
+   ],
+   "name_line": 45,
+   "location": {
+    "before": null,
+    "after": "광주광역시 남구 노대동, 행암동, 송암동 일원 효천2지구 내 B-5블럭",
+    "lines": [
+     53
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 30145.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,145.60m2",
+    "note": null,
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 30145.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,145.60m2",
+    "note": null,
+    "lines": [
+     55
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 73400.32,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "73,400.32m2",
+    "note": null,
+    "lines": [
+     56
+    ]
+   },
+   "scale": {
+    "lines": [
+     57
+    ],
+    "note": null,
+    "after": {
+     "units_total": 521,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 521,
+       "unit": "세대",
+       "raw": "공공분양 521세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동(공공분양 521세대, 12~21층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  39,
+  62
+ ],
+ "mode": "single"
+}

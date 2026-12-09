@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001577753805892000",
+ "notice_no": "국토교통부고시 제2019-881호",
+ "date": "2020-01-02",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-881호(공공주택건설 사업계획 변경 승인 및 지형도면<웹툰융합센터 및 부천영상 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753805892000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "웹툰융합센터 및 부천영상 공공주택(행복주택)",
+   "blocks": [],
+   "name_line": 10,
+   "location": {
+    "before": "경기도 부천시 상동 529-28번지 일원",
+    "after": "좌 동",
+    "lines": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 9539.8,
+    "after": 9612.9,
+    "after_kind": "value",
+    "before_raw": "9,539.80",
+    "after_raw": "9,612.90m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 9539.8,
+    "after": 9612.9,
+    "after_kind": "value",
+    "before_raw": "9,539.80",
+    "after_raw": "9,612.90m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": 68524.08,
+    "after": 79452.02,
+    "after_kind": "value",
+    "before_raw": "68,524.08m2",
+    "after_raw": "79,452.02m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "업",
+    "after": {
+     "units_total": 850,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 850,
+       "unit": "세대",
+       "raw": "행복주택 850세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "주택 2개동(행복주택 850세대, 25층), 1개동(12층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 850,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 850,
+       "unit": "세대",
+       "raw": "행복주택 850세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "주택 2개동(행복주택 850세대, 26층), 업 무시설 1개동(8층) 및 부대‧복리시설 무시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  380
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,94 @@
+{
+ "content_id": "00000000000000001538701661692000",
+ "notice_no": "국토교통부고시 제2018-60호",
+ "date": "2018-01-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-60호(공공주택〈행복주택〉 건설사업계획 승인〈광양중동 A-1BL〉)",
+ "text_source": "data/pdf_text/00000000000000001538701661692000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": null,
+   "location": {
+    "before": null,
+    "after": "전라남도 광양시 중동 1512-12번지 일원 (A-1BL)",
+    "lines": [
+     69
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5963.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,963.40m2",
+    "note": null,
+    "lines": [
+     70
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 5867.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,867.60m2",
+    "note": null,
+    "lines": [
+     71
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 14013.27,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,013.27m2",
+    "note": null,
+    "lines": [
+     72
+    ]
+   },
+   "scale": {
+    "lines": [
+     73
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 200세대, 15층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  53,
+  201
+ ],
+ "mode": "single"
+}

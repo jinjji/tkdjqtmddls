@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001546560842487000",
+ "notice_no": "국토교통부고시 제2018-998호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-998호(공공주택건설 사업계획 승인 및 지형도면〈대전도안3 22BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546560842487000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전도안3 22BL 행복주택 건설공사 (행복주택)",
+   "blocks": [
+    "22"
+   ],
+   "name_line": 17,
+   "location": {
+    "before": null,
+    "after": "대전광역시 유성구 용계동 673-4~7",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 11910.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,910.60m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 11910.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "11,910.60m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 30157.94,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "30,157.94m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "scale": {
+    "lines": [
+     26
+    ],
+    "note": null,
+    "after": {
+     "units_total": 360,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 360,
+       "unit": "세대",
+       "raw": "360세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(360세대, 25층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  11,
+  334
+ ],
+ "mode": "single"
+}

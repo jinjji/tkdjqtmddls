@@ -1,0 +1,90 @@
+{
+ "content_id": "I0000000000000001672212689445000",
+ "notice_no": "국토교통부고시 제2022-878호",
+ "date": "2023-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-878호(공공주택건설 사업계획 승인 및 지형도면 등 고시(포항흥해) )",
+ "text_source": "data/pdf_text/I0000000000000001672212689445000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "포항흥해 공공주택 건설사업(국민임대)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경상북도 포항시 북구 흥해읍 학성리 229번지 일원",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 14828.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,828m2(공동주택:12,904m2, 도로:1,924m2)",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 12904.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "12,904m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 13063.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,063m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "세대",
+       "raw": "200세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 3,
+     "raw": "아파트 3개동(200세대, 지상8~9층) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  355
+ ],
+ "mode": "single"
+}

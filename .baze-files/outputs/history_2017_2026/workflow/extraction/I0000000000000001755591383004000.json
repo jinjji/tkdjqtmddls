@@ -1,0 +1,133 @@
+{
+ "content_id": "I0000000000000001755591383004000",
+ "notice_no": "국토교통부고시 제2025-454호",
+ "date": "2025-08-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2025-454호(공공주택건설 사업계획 변경승인(남양주 진접2 공공주택지구 내 A-7BL))",
+ "text_source": "data/pdf_text/I0000000000000001755591383004000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주 진접2 공공주택지구 내 A-7BL 공공주택 건설사업(공공분양, 분양전환 공공임대)",
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 남양주시 내각리,연평리 일원 (경기도 남양주진접2 공공주택지구 내 A-7BL)",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 27438.0,
+    "after": 27438.0,
+    "after_kind": "same",
+    "before_raw": "27,438.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 27438.0,
+    "after": 27438.0,
+    "after_kind": "same",
+    "before_raw": "27,438.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 95447.42,
+    "after": 95619.26,
+    "after_kind": "value",
+    "before_raw": "95,447.42m2",
+    "after_raw": "95,619.26m2",
+    "note": "증 171.84m2",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": 710,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 405,
+       "unit": "세대",
+       "raw": "공공분양 405세대"
+      },
+      {
+       "type": "분양전환 공공임대",
+       "count": 305,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 305세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양",
+      "분양전환 공공임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 405세대, 분양전환 공공임대 305세대, 15∼28층) 및 부대복리시설"
+    },
+    "before": {
+     "units_total": 710,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 405,
+       "unit": "세대",
+       "raw": "공공분양 405세대"
+      },
+      {
+       "type": "분양전환 공공임대",
+       "count": 305,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 305세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양",
+      "분양전환 공공임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 405세대, 분양전환 공공임대 305세대, 15∼29층) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  40
+ ],
+ "mode": "table"
+}

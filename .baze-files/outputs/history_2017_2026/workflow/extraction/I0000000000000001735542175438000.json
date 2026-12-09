@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001735542175438000",
+ "notice_no": "국토교통부고시 제2024-1062호",
+ "date": "2025-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-1062호(공공주택건설 사업계획 승인(행정중심복합도시 6-2생활권 M1BL))",
+ "text_source": "data/pdf_text/I0000000000000001735542175438000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 6-2생활권 M1BL 공공주택 건설사업 [공공분양(이익공유형), 분 양전환 공공임대]",
+   "blocks": [
+    "M1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "세종특별자치시 한별동 일원(행정중심복합도시 6-2생활권 M1BL)",
+    "lines": [
+     19
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 80495.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "80,495.00m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 80495.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "80,495.00m2",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 193447.79,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "193,447.79m2",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1066,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1066,
+       "unit": "세대",
+       "raw": "1,066세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 20,
+     "raw": "아파트 20개동(총 1,066세대, 지하2층~지상29층) 및 부대·복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  36
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001767589265648000",
+ "notice_no": "국토교통부고시 제2026-8호",
+ "date": "2026-01-08",
+ "type": "최초승인",
+ "title": "국토교통부고시제2026-8호(공공주택건설 사업계획 승인(고양창릉 A-6BL))",
+ "text_source": "data/pdf_text/I0000000000000001767589265648000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양창릉 A-6BL 공공주택 건설사업(분양전환공공임대)",
+   "blocks": [
+    "A-6"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 덕양구 일원(고양창릉 공공주택지구 내 A-6BL)",
+    "lines": [
+     12
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 34475.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "34,475.00m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 34475.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "34,475.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 95866.81,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "95,866.81m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "scale": {
+    "lines": [
+     16,
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 643,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환공공임대",
+       "count": 643,
+       "unit": "세대",
+       "raw": "분양전환공공임대 643세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환공공임대"
+     ],
+     "buildings": 13,
+     "raw": "공동주택 13개동(분양전환공공임대 643세대, 지하 2층, 12∼17층) 및 부대‧복리 시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  24
+ ],
+ "mode": "single"
+}

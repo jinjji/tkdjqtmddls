@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001577753804896000",
+ "notice_no": "국토교통부고시 제2019-844호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-844호(공공주택건설 사업계획 승인<울산다운2 A-8BL>)",
+ "text_source": "data/pdf_text/00000000000000001577753804896000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2지구 공공주택지구내 A-8BL(공공분양)",
+   "blocks": [
+    "A-8"
+   ],
+   "name_line": 31,
+   "location": {
+    "before": null,
+    "after": "울산다운2지구 공공주택지구내 A-8BL(울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원).",
+    "lines": [
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 41562.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "41,562.00m2",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 41562.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "41,562.00m2",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 114769.15,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "114,769.15m2",
+    "note": null,
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41
+    ],
+    "note": null,
+    "after": {
+     "units_total": 878,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 878,
+       "unit": "세대",
+       "raw": "공공분양 878세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 13,
+     "raw": "아파트 13개동(공공분양 878세대, 12∼25층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  25,
+  51
+ ],
+ "mode": "single"
+}

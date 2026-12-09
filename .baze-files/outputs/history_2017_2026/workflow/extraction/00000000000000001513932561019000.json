@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001513932561019000",
+ "notice_no": "국토교통부고시 제2017-849호",
+ "date": "2017-12-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-849호(공공주택<행복주택> 건설사업계획 변경승인<광주효천1 A-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001513932561019000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: site_area"
+ ],
+ "targets": [
+  {
+   "project_name": "광주효천1지구 A-3BL 공공주택 건설사업(행복주택)",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 21,
+   "location": {
+    "before": "광주광역시 남구 송하동, 임암동 및 서구 매월동 일원 광주효천1지구 A-3BL",
+    "after": "좌 동",
+    "lines": [
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 7000.0,
+    "after": 7000.0,
+    "after_kind": "same",
+    "before_raw": "7,000.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": null,
+   "floor_area": {
+    "before": 15581.97,
+    "after": 16162.65,
+    "after_kind": "value",
+    "before_raw": "15,581.97",
+    "after_raw": "16,162.65",
+    "note": "증 580.68",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 400,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 400,
+       "unit": "세대",
+       "raw": "400세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동 400세대, 17,18층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  15,
+  38
+ ],
+ "mode": "table"
+}

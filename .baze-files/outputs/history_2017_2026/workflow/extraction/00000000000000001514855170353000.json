@@ -1,0 +1,103 @@
+{
+ "content_id": "00000000000000001514855170353000",
+ "notice_no": "국토교통부고시 제2017-957호",
+ "date": "2018-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-957호(공공주택〈행복주택/국민임대〉 건설사업계획승인〈문산선유5지구 2BL〉)",
+ "text_source": "data/pdf_text/00000000000000001514855170353000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "문산선유5지구 2BL 공공주택(행복주택/국민임대) 건설사업",
+   "blocks": [
+    "2"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경기도 파주시 문산읍 선유리 398-2번지 일원 문산선유5 국민임대주택단지 내 2BL",
+    "lines": [
+     13,
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 24231.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,231.10m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24231.1,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,231.10m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 48115.03,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "48,115.03m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 720,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 300,
+       "unit": "세대",
+       "raw": "행복주택 300세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 420,
+       "unit": "세대",
+       "raw": "국민임대 420세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동(행복주택 300세대, 국민임대 420세대, 15층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  120
+ ],
+ "mode": "single"
+}

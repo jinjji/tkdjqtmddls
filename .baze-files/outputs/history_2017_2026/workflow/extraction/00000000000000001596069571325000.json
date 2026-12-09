@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001596069571325000",
+ "notice_no": "국토교통부고시 제2020-538호",
+ "date": "2020-07-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-538호(공공주택건설 사업계획 승인<부산송정 행복주택>)",
+ "text_source": "data/pdf_text_supplement/00000000000000001596069571325000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산송정 행복주택",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "부산광역시 해운대구 송정동 310-9",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 1172.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,172.50m",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 1172.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,172.50m",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 1199.05,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "1,199.05m",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 23,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 23,
+       "unit": "세대",
+       "raw": "행복주택 23세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "다세대주택 2개동(행복주택 23세대, 4층 이하) 및 부대시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  25
+ ],
+ "mode": "single"
+}

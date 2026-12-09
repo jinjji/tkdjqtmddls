@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001640837966938000",
+ "notice_no": "국토교통부고시 제2021-1530호",
+ "date": "2022-01-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1530호(공공주택(행복주택) 건설사업계획 변경승인(진주옥봉))",
+ "text_source": "data/pdf_text/I0000000000000001640837966938000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": null,
+   "blocks": [],
+   "name_line": null,
+   "location": {
+    "before": "경상남도 진주시 옥봉동 700-1 번지 일원",
+    "after": null,
+    "lines": [
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 15099.3,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "15,099.30",
+    "after_raw": null,
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 12683.1,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "12,683.10",
+    "after_raw": null,
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 9599.12,
+    "after": 9599.12,
+    "after_kind": "same",
+    "before_raw": "9,599.12",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     23,
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": null,
+    "after": null,
+    "before": {
+     "units_total": 500,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 500,
+       "unit": "호",
+       "raw": "행복주택 500호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 500호) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,90 @@
+{
+ "content_id": "I0000000000000001672016824035000",
+ "notice_no": "국토교통부고시 제2022-843호",
+ "date": "2022-12-29",
+ "type": "최초승인",
+ "title": "국토교통부고시제2022-843호(공공주택건설 사업계획 승인(담양삼만 통합공공임대(중소기업근로자전용)))",
+ "text_source": "data/pdf_text/I0000000000000001672016824035000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "담양삼만 통합공공임대(중소기업근로자전용)주택",
+   "blocks": [],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "전라남도 담양군 담양읍 삼만리 일원 담양일반산업단지 내 지원시설 1241, 1242, 1243, 1244, 1245, 1246",
+    "lines": [
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 5597.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,597.50m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 5597.5,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,597.50m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 6130.27,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "6,130.27m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 94,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 94,
+       "unit": "세대",
+       "raw": "통합공공임대 94세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(통합공공임대 94세대) 및 부대 복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  28
+ ],
+ "mode": "single"
+}

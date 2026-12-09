@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001733987792668000",
+ "notice_no": "국토교통부고시 제2024-773호",
+ "date": "2024-12-17",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-773호(공공주택건설 사업계획 변경승인 (울산다운2 A-10BL))",
+ "text_source": "data/pdf_text/I0000000000000001733987792668000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "울산다운2 A-10BL 공공주택 건설사업 (공공분양·분양전환공공임대)",
+   "blocks": [
+    "A-10"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 (울산다운2 공공주택지구 내 A-10BL)",
+    "after": "좌동",
+    "lines": [
+     24,
+     25,
+     26
+    ]
+   },
+   "project_area": {
+    "before": 44963.0,
+    "after": 44963.0,
+    "after_kind": "same",
+    "before_raw": "44,963.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "site_area": {
+    "before": 44963.0,
+    "after": 44963.0,
+    "after_kind": "same",
+    "before_raw": "44,963.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 122580.45,
+    "after": 122048.73,
+    "after_kind": "value",
+    "before_raw": "122,580.45m2",
+    "after_raw": "122,048.73m2",
+    "note": "감 531.72m2",
+    "lines": [
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 873,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공분양·분양전환공공 임대",
+       "count": 873,
+       "unit": "세대",
+       "raw": "공분양·분양전환공공 임대 873세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공분양·분양전환공공 임대",
+      "공공분양"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동 (공공분양·분양전환공공 임대 873세대, 8~25층 이하) 및 부대‧"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  47
+ ],
+ "mode": "table"
+}

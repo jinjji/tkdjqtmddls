@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001773792822714000",
+ "notice_no": "국토교통부고시 제2026-119호",
+ "date": "2026-03-23",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2026-119호(공공주택건설 사업계획 경미한 변경(고양창릉 S-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001773792822714000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양창릉 S-1BL 민간참여 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "S-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 고양시 덕양구 행신동 313일원 (고양창릉 공공주택지구 내 S-1BL)",
+    "after": "좌 동",
+    "lines": [
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   "project_area": {
+    "before": 22541.0,
+    "after": 22541.0,
+    "after_kind": "same",
+    "before_raw": "22,541.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 22541.0,
+    "after": 22541.0,
+    "after_kind": "same",
+    "before_raw": "22,541.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 68439.44,
+    "after": 68439.44,
+    "after_kind": "same",
+    "before_raw": "68,439.44",
+    "after_raw": "좌 동",
+    "note": "면적 배분 일부 조정",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 494,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 494,
+       "unit": "세대",
+       "raw": "494세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동(494세대, 지하2층∼지상29층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  53
+ ],
+ "mode": "table"
+}

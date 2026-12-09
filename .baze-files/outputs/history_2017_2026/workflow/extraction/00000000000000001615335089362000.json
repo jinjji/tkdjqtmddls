@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001615335089362000",
+ "notice_no": "국토교통부고시 제2021-235호",
+ "date": "2021-03-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-235호(공공주택건설 사업계획 변경승인 및 지형도면 고시(성남중원)",
+ "text_source": "data/pdf_text/00000000000000001615335089362000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남중원 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경기도 성남시 중원구 성남동 2811번지 일원",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 19856.5,
+    "after": 21626.2,
+    "after_kind": "value",
+    "before_raw": "19,856.50",
+    "after_raw": "21,626.20",
+    "note": "증 1,769.7",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 13356.9,
+    "after": 14591.2,
+    "after_kind": "value",
+    "before_raw": "13,356.90",
+    "after_raw": "14,591.20",
+    "note": "증 1,234.3",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 31417.51,
+    "after": 31417.51,
+    "after_kind": "same",
+    "before_raw": "31,417.51",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 440,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 440,
+       "unit": "세대",
+       "raw": "행복주택 440세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 440세대, 지하2층~13층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  391
+ ],
+ "mode": "table"
+}

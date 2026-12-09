@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001597801226013000",
+ "notice_no": "국토교통부고시 제2020-576호",
+ "date": "2020-08-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-576호(공공주택건설 사업계획 변경승인<원주태장2 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001597801226013000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "원주태장2 A-1BL 공공주택 건설사업(영구임대, 행복주택)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 42,
+   "location": {
+    "before": "원주태장2 택지개발사업지구 내 A-1BL (원주시 태장동 206 일원)",
+    "after": "좌동",
+    "lines": [
+     53,
+     54,
+     55
+    ]
+   },
+   "project_area": {
+    "before": 16619.0,
+    "after": 16619.0,
+    "after_kind": "same",
+    "before_raw": "16,619.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     56
+    ]
+   },
+   "site_area": {
+    "before": 16619.0,
+    "after": 16619.0,
+    "after_kind": "same",
+    "before_raw": "16,619.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     57
+    ]
+   },
+   "floor_area": {
+    "before": 42294.58,
+    "after": 42228.33,
+    "after_kind": "value",
+    "before_raw": "42,294.58",
+    "after_raw": "42,228.33",
+    "note": "감 66.25",
+    "lines": [
+     58
+    ]
+   },
+   "scale": {
+    "lines": [
+     59,
+     60,
+     61,
+     62,
+     63
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 690,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 160,
+       "unit": "세대",
+       "raw": "영구임대 160세대"
+      },
+      {
+       "type": "행복주택",
+       "count": 530,
+       "unit": "세대",
+       "raw": "행복주택 530세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "행복주택"
+     ],
+     "buildings": 5,
+     "raw": "아파트 5개동 (영구임대 160세대, 행복주택 530세대 25층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  36,
+  70
+ ],
+ "mode": "table"
+}

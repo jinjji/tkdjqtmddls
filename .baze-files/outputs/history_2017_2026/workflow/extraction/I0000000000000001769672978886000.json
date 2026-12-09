@@ -1,0 +1,119 @@
+{
+ "content_id": "I0000000000000001769672978886000",
+ "notice_no": "국토교통부고시 제2026-64호",
+ "date": "2026-02-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-64호(공공주택건설 사업계획 변경승인(남양주왕숙2 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001769672978886000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "남양주왕숙2 A-1BL 민간참여 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 남양주시 일패동, 이패동 일원 (남양주왕숙2 공공주택지구 내 A-1BL)",
+    "after": "좌동",
+    "lines": [
+     25,
+     26,
+     27
+    ]
+   },
+   "project_area": {
+    "before": 38345.0,
+    "after": 38016.0,
+    "after_kind": "value",
+    "before_raw": "38,345.00",
+    "after_raw": "38,016.00",
+    "note": "감 329",
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": 38345.0,
+    "after": 38016.0,
+    "after_kind": "value",
+    "before_raw": "38,345.00",
+    "after_raw": "38,016.00",
+    "note": "감 329",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 121550.12,
+    "after": 113645.01,
+    "after_kind": "value",
+    "before_raw": "121,550.12",
+    "after_raw": "113,645.01",
+    "note": "감 7,905.11",
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "note": "증 9세대",
+    "after": {
+     "units_total": 812,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 812,
+       "unit": "세대",
+       "raw": "공공분양 812세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 7,
+     "raw": "아파트 7개동 (공공분양 812세대 지하2층, 지상22~29층 이하) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 803,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 803,
+       "unit": "세대",
+       "raw": "공공분양 803세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (공공분양 803세대 지하2층, 지상15~29층 이하) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

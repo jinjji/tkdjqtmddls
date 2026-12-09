@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001575271317563000",
+ "notice_no": "국토교통부고시 제2019-694호",
+ "date": "2019-12-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-694호(공공주택건설 사업계획 변경승인<화성병점 A1BL>)",
+ "text_source": "data/pdf_text/00000000000000001575271317563000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성병점 A1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A1"
+   ],
+   "name_line": 38,
+   "location": {
+    "before": "경기도 화성시 병점동, 진안동 일원 병점복합타운 도시개발사업지구 내 A1BL",
+    "after": "좌 동",
+    "lines": [
+     49,
+     50,
+     51
+    ]
+   },
+   "project_area": {
+    "before": 25848.0,
+    "after": 25848.0,
+    "after_kind": "same",
+    "before_raw": "25,848.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     52
+    ]
+   },
+   "site_area": {
+    "before": 25848.0,
+    "after": 25848.0,
+    "after_kind": "same",
+    "before_raw": "25,848.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     53
+    ]
+   },
+   "floor_area": {
+    "before": 48304.39,
+    "after": 54264.34,
+    "after_kind": "value",
+    "before_raw": "48,304.39",
+    "after_raw": "54,264.34",
+    "note": "증 5,959.95",
+    "lines": [
+     54
+    ]
+   },
+   "scale": {
+    "lines": [
+     55,
+     56,
+     57
+    ],
+    "note": null,
+    "after": {
+     "units_total": 862,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 862,
+       "unit": "세대",
+       "raw": "행복주택 862세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 862세대 16~18층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 862,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 862,
+       "unit": "세대",
+       "raw": "행복주택 862세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 862세대 14~19층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  32,
+  64
+ ],
+ "mode": "table"
+}

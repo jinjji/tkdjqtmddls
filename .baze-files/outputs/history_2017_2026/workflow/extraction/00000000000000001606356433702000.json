@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001606356433702000",
+ "notice_no": "국토교통부고시 제2020-844호",
+ "date": "2020-11-27",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-844호(공공주택(행복주택) 건설사업계획변경승인 (정읍수성 A-1BL)",
+ "text_source": "data/pdf_text/00000000000000001606356433702000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "정읍수성 A-1BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 22,
+   "location": {
+    "before": "전라북도 정읍시 수성동 524-25, 524-20번지",
+    "after": "좌 동",
+    "lines": [
+     31,
+     32,
+     33
+    ]
+   },
+   "project_area": {
+    "before": 3427.6,
+    "after": 3390.0,
+    "after_kind": "value",
+    "before_raw": "3,427.60",
+    "after_raw": "3,390.00",
+    "note": "감 37.60",
+    "lines": [
+     34
+    ]
+   },
+   "site_area": {
+    "before": 3427.6,
+    "after": 3390.0,
+    "after_kind": "value",
+    "before_raw": "3,427.60",
+    "after_raw": "3,390.00",
+    "note": "감 37.60",
+    "lines": [
+     35
+    ]
+   },
+   "floor_area": {
+    "before": 12856.0,
+    "after": 9648.77,
+    "after_kind": "value",
+    "before_raw": "12,856.00",
+    "after_raw": "9,648.77",
+    "note": "감 3,207.23",
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "note": "최고층수 20층→18층",
+    "after": {
+     "units_total": 98,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 98,
+       "unit": "호",
+       "raw": "행복주택 98호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "(행복주택 98호, 및 업무시설(1~3층)"
+    },
+    "before": {
+     "units_total": 98,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 98,
+       "unit": "호",
+       "raw": "행복주택 98호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 98호, 아파트 1개동 4~20층) 및 업무시설(1~3층) 4~18층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  15,
+  106
+ ],
+ "mode": "table"
+}

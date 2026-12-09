@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001514538712220000",
+ "notice_no": "국토교통부고시 제2017-976호",
+ "date": "2018-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-976호(공공주택<영구임대> 건설사업계획 승인<옹진백령 공공실버주택>)",
+ "text_source": "data/pdf_text/00000000000000001514538712220000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "옹진백령 공공주택(영구임대) 건설사업(공공실버주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "인천광역시 옹진군 백령면 진촌리 959-1 외 1필지",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4984.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,984.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4984.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,984.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 4019.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,019.40m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 70,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 70,
+       "unit": "세대",
+       "raw": "영구임대 70세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(영구임대 70세대, 4층) 및 실버복지관(362.91m2) 등"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  22
+ ],
+ "mode": "single"
+}

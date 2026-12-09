@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001609892709809000",
+ "notice_no": "국토교통부고시 제2020-1220호",
+ "date": "2021-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1220호(공공주택건설 사업계획 승인(파주운정3 A-23BL)",
+ "text_source": "data/pdf_text/00000000000000001609892709809000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "파주운정3 A-23BL 공공주택건설사업 (공공분양)",
+   "blocks": [
+    "A-23"
+   ],
+   "name_line": 18,
+   "location": {
+    "before": null,
+    "after": "경기도 파주시 동패동 파주운정3지구 내 A-23BL",
+    "lines": [
+     23
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 53554.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,554.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 53554.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "53,554.00m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 155540.44,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "155,540.44m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1012,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1012,
+       "unit": "세대",
+       "raw": "1,012세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 13,
+     "raw": "아파트 13개동(1,012세대, 15~28층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  12,
+  34
+ ],
+ "mode": "single"
+}

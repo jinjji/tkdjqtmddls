@@ -1,0 +1,118 @@
+{
+ "content_id": "00000000000000001608705348504000",
+ "notice_no": "국토교통부고시 제2020-1043호",
+ "date": "2020-12-28",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1043호(공공주택건설 사업계획 승인(수원시 매산동 행정복지센터 복합개발사업)",
+ "text_source": "data/pdf_text/00000000000000001608705348504000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "수원시 매산동 행정복지센터 복합개발사업",
+   "blocks": [],
+   "name_line": 16,
+   "location": {
+    "before": "경기도 수원시 팔달구 매산로2가 40-30번지 일원",
+    "after": "좌동",
+    "lines": [
+     25,
+     26,
+     27
+    ]
+   },
+   "project_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "after_kind": "same",
+    "before_raw": "1,271.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     28
+    ]
+   },
+   "site_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "after_kind": "same",
+    "before_raw": "1,271.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "floor_area": {
+    "before": 9255.21,
+    "after": 9150.75,
+    "after_kind": "value",
+    "before_raw": "9,255.21",
+    "after_raw": "9,150.75",
+    "note": "감 104.46",
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 58,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "거복합시설 1동 행복주택",
+       "count": 58,
+       "unit": "호",
+       "raw": "거복합시설 1동 행복주택 58호"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 58,
+       "unit": "호",
+       "raw": "58호"
+      }
+     ],
+     "housing_types": [
+      "거복합시설 1동 행복주택"
+     ],
+     "buildings": null,
+     "raw": "58호 / 주거복합시설 1동 행복주택 58호(5~12층), 근린생활시설(1층), 공공업무시설(행정복지센터2~3층), 교육연구시설 (청년인규베이션센터4~5층) 철근콘크리트 벽식구조 및"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  10,
+  49
+ ],
+ "mode": "table"
+}

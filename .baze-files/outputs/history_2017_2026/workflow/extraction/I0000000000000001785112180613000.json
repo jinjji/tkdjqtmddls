@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001785112180613000",
+ "notice_no": "국토교통부고시 제2026-405호",
+ "date": "2026-07-30",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2026-405호(공공주택건설 사업계획 경미한 변경(인천검단 AA21BL))",
+ "text_source": "data/pdf_text/I0000000000000001785112180613000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA21BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "AA21"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "인천광역시 서구 원당동, 당하동, 불로동, 마전동 일원 인천검단지구 (인천검단 지구 내 AA21BL)",
+    "after": "좌동",
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": {
+    "before": 76060.0,
+    "after": 76054.9,
+    "after_kind": "value",
+    "before_raw": "76,060.00",
+    "after_raw": "76,054.90",
+    "note": "감 5.1m2",
+    "lines": [
+     30
+    ]
+   },
+   "site_area": {
+    "before": 76060.0,
+    "after": 76054.9,
+    "after_kind": "value",
+    "before_raw": "76,060.00",
+    "after_raw": "76,054.90",
+    "note": "감 5.1m2",
+    "lines": [
+     31
+    ]
+   },
+   "floor_area": {
+    "before": 192614.4,
+    "after": 192614.4,
+    "after_kind": "same",
+    "before_raw": "192,614.40",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     32
+    ]
+   },
+   "scale": {
+    "lines": [
+     33,
+     35,
+     36,
+     37,
+     38
+    ],
+    "note": "증 0.01% -",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "168.79 좌동"
+    },
+    "before": {
+     "units_total": 1224,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총 공공분양",
+       "count": 1224,
+       "unit": "세대",
+       "raw": "복리시설 총 공공분양 1,224세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1224,
+       "unit": "세대",
+       "raw": "1,224세대"
+      }
+     ],
+     "housing_types": [
+      "복리시설 총 공공분양"
+     ],
+     "buildings": 13,
+     "raw": "168.78 아파트 13개동(1,224세대,15~20층) 및 부대.복리시설 총 공공분양 1,224세대"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  45
+ ],
+ "mode": "table"
+}

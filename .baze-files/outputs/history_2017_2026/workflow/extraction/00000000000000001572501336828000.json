@@ -1,0 +1,108 @@
+{
+ "content_id": "00000000000000001572501336828000",
+ "notice_no": "국토교통부고시 제2019-604호",
+ "date": "2019-11-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-604호(공공주택건설사업계획 변경승인<전주효천 A-3BL>)",
+ "text_source": "data/pdf_text/00000000000000001572501336828000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "전주효천 A-3 BL 공공주택 건설사업",
+   "blocks": [
+    "A-3"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": "전라북도 전주시 완산구 효자동2가, 삼천동 2가 일원, 전주효천 도시개발지구 내 A-3BL",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 52508.0,
+    "after": 52508.0,
+    "after_kind": "same",
+    "before_raw": "52,508.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 52508.0,
+    "after": 52508.0,
+    "after_kind": "same",
+    "before_raw": "52,508.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 121612.73,
+    "after": 121612.73,
+    "after_kind": "same",
+    "before_raw": "121,612.73",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "scale": {
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 818,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 818,
+       "unit": "세대",
+       "raw": "818세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 9,
+     "raw": "아파트 9개동(818세대, 15~20층) 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  36
+ ],
+ "mode": "table"
+}

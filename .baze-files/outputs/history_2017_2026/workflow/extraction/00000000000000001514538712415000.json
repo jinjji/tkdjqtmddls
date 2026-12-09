@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001514538712415000",
+ "notice_no": "국토교통부고시 제2017-978호",
+ "date": "2018-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2017-978호(공공주택<영구임대> 건설사업계획 승인<화천신읍 공공실버주택>)",
+ "text_source": "data/pdf_text/00000000000000001514538712415000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화천신읍 공공주택(영구임대) 건설사업(공공실버주택)",
+   "blocks": [],
+   "name_line": 12,
+   "location": {
+    "before": null,
+    "after": "강원도 화천군 화천읍 신읍리 658-4번지 일원",
+    "lines": [
+     17
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4188.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,188.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4188.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,188.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 7205.45,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,205.45m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 120,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "영구임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(영구임대 120세대, 13층) 및 실버복지관(1,305.14m2) 등"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  6,
+  26
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001776931692873000",
+ "notice_no": "국토교통부고시 제2026-215호",
+ "date": "2026-04-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-215호(공공주택건설 사업계획 변경승인(철원갈말2))",
+ "text_source": "data/pdf_text/I0000000000000001776931692873000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "철원갈말2(행복주택) 공동주택 건설사업",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "강원특별자치도 철원군 갈말읍 신철원리 641-6번지 일원",
+    "after": "좌동",
+    "lines": [
+     29,
+     30,
+     31
+    ]
+   },
+   "project_area": {
+    "before": 4444.99,
+    "after": 4444.99,
+    "after_kind": "same",
+    "before_raw": "4,444.99",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     32
+    ]
+   },
+   "site_area": {
+    "before": 4444.99,
+    "after": 4444.99,
+    "after_kind": "same",
+    "before_raw": "4,444.99",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     34
+    ]
+   },
+   "floor_area": {
+    "before": 10003.84,
+    "after": 10003.84,
+    "after_kind": "same",
+    "before_raw": "10,003.84",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     36
+    ]
+   },
+   "scale": {
+    "lines": [
+     38,
+     39,
+     40,
+     41
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 96,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 96,
+       "unit": "세대",
+       "raw": "행복주택 96세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(행복주택 96세대) 및 부대·복리시설, 공공업무시설 철근콘크리트 라멘구조 및"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  55
+ ],
+ "mode": "table"
+}

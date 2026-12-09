@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001686717670997000",
+ "notice_no": "국토교통부고시 제2023-314호",
+ "date": "2023-06-19",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-314호(공공주택건설 사업계획 승인 및 지형도면 등 고시(횡성우천2))",
+ "text_source": "data/pdf_text/I0000000000000001686717670997000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "횡성우천2 공공주택 건설사업(통합공공임대주택)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": null,
+    "after": "강원도 횡성군 우천면 양적리 54-2번지 일원",
+    "lines": [
+     12
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": null,
+    "after": 4668.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,668.0m2",
+    "note": null,
+    "lines": [
+     13
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5574.21,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "5,574.21m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "scale": {
+    "lines": [
+     15
+    ],
+    "note": null,
+    "after": {
+     "units_total": 80,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대주택",
+       "count": 80,
+       "unit": "세대",
+       "raw": "통합공공임대주택 80세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(통합공공임대주택 80세대, 8층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  183
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,118 @@
+{
+ "content_id": "I0000000000000001732768513895000",
+ "notice_no": "국토교통부고시 제2024-686호",
+ "date": "2024-12-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-686호(공공주택건설 사업계획 변경승인 (원주무실 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001732768513895000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "원주무실 A-1BL 공동주택 건설사업 (분양전환공공임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "강원특별자치도 원주시 무실동 일원 (원주무실 공공지원민간임대주택 공급촉진지구 내 A-1BL)",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 24938.0,
+    "after": 24938.0,
+    "after_kind": "same",
+    "before_raw": "24,938.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 24938.0,
+    "after": 24938.0,
+    "after_kind": "same",
+    "before_raw": "24,938.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "floor_area": {
+    "before": 80633.58,
+    "after": 80883.8,
+    "after_kind": "value",
+    "before_raw": "80,633.58",
+    "after_raw": "80,883.80",
+    "note": "증 250.22",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 580,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공임대",
+       "count": 580,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 580세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동 (분양전환 공공임대 580세대, 최고 14~25층) 및 부대복리시설"
+    },
+    "before": {
+     "units_total": 580,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공임대",
+       "count": 580,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 580세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공임대"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동 (분양전환 공공임대 580세대, 최고 8~25층) 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

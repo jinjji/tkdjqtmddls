@@ -1,0 +1,114 @@
+{
+ "content_id": "00000000000000001609824001298000",
+ "notice_no": "국토교통부고시 제2020-1199호",
+ "date": "2021-01-06",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1199호(공공주택건설 사업계획 변경승인 및 지형도면 등 (안양박달 행복주택))",
+ "text_source": "data/pdf_text/00000000000000001609824001298000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "안양박달 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 40,
+   "location": {
+    "before": "경기도 안양시 만안구 박달동 46-4 일원",
+    "after": "좌 동",
+    "lines": [
+     51,
+     52,
+     53
+    ]
+   },
+   "project_area": {
+    "before": 1962.7,
+    "after": 2009.8,
+    "after_kind": "value",
+    "before_raw": "1,962.70",
+    "after_raw": "2,009.80",
+    "note": "증 47.10",
+    "lines": [
+     54
+    ]
+   },
+   "site_area": {
+    "before": 1739.7,
+    "after": 1170.8,
+    "after_kind": "value",
+    "before_raw": "1,739.70",
+    "after_raw": "1,170.80",
+    "note": "감 568.90",
+    "lines": [
+     56
+    ]
+   },
+   "floor_area": {
+    "before": 5517.03,
+    "after": 5975.11,
+    "after_kind": "value",
+    "before_raw": "5,517.03",
+    "after_raw": "5,975.11",
+    "note": "증 458.08",
+    "lines": [
+     58
+    ]
+   },
+   "scale": {
+    "lines": [
+     59,
+     60,
+     61
+    ],
+    "note": null,
+    "after": {
+     "units_total": 22,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 22,
+       "unit": "세대",
+       "raw": "22세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "22세대, 행복주택, 다목적복지회관(4층), 다목적복지회 관 통합"
+    },
+    "before": {
+     "units_total": 22,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 22,
+       "unit": "호",
+       "raw": "행복주택 22호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 22호, 아파트 1개동(행복주택 5층), 다목적복지회관(2층), 5층), 공영주차장(지하3층) 공영주차장(지하3층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  177
+ ],
+ "mode": "table"
+}

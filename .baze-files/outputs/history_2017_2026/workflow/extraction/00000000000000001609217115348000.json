@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001609217115348000",
+ "notice_no": "국토교통부고시 제2020-1082호",
+ "date": "2020-12-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2020-1082호(공공주택 건설사업계획 변경승인(제주삼도이동 H-1)",
+ "text_source": "data/pdf_text/00000000000000001609217115348000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주삼도이동 H-1 행복주택 건설사업",
+   "blocks": [],
+   "name_line": 17,
+   "location": {
+    "before": "제주특별자치도 제주시 삼도2동 1172-3등 3필지",
+    "after": "좌동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 1582.0,
+    "after": 1582.0,
+    "after_kind": "same",
+    "before_raw": "1,582.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 1582.0,
+    "after": 1582.0,
+    "after_kind": "same",
+    "before_raw": "1,582.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 4082.06,
+    "after": 3639.44,
+    "after_kind": "value",
+    "before_raw": "4,082.06",
+    "after_raw": "3,639.44",
+    "note": "감 442.62",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "note": "-",
+    "after": {
+     "units_total": 54,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 54,
+       "unit": "세대",
+       "raw": "행복주택 54세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 54세대, 지상8층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 60,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 60,
+       "unit": "세대",
+       "raw": "행복주택 60세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 60세대, 지상11층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  11,
+  57
+ ],
+ "mode": "table"
+}

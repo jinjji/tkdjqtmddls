@@ -1,0 +1,123 @@
+{
+ "content_id": "00000000000000001546402927407000",
+ "notice_no": "국토교통부고시 제2018-937호",
+ "date": "2019-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-937호(공공주택건설사업계획 변경승인〈하남감일 B3BL〉)",
+ "text_source": "data/pdf_text/00000000000000001546402927407000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "하남감일 B3BL 공공주택건설사업",
+   "blocks": [
+    "B3"
+   ],
+   "name_line": 25,
+   "location": {
+    "before": "경기도 하남시 감일동, 감이동 일원 하남감일 공공주택사업지구 내B3BL",
+    "after": "좌 동",
+    "lines": [
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ]
+   },
+   "project_area": {
+    "before": 40800.0,
+    "after": 30134.0,
+    "after_kind": "value",
+    "before_raw": "40,800.00",
+    "after_raw": "30,134.00",
+    "note": "감 10,666.00",
+    "lines": [
+     39
+    ]
+   },
+   "site_area": {
+    "before": 40800.0,
+    "after": 30134.0,
+    "after_kind": "value",
+    "before_raw": "40,800.00",
+    "after_raw": "30,134.00",
+    "note": "감 10,666.00",
+    "lines": [
+     41
+    ]
+   },
+   "floor_area": {
+    "before": 112273.11,
+    "after": 95083.8,
+    "after_kind": "value",
+    "before_raw": "112,273.11",
+    "after_raw": "95,083.80",
+    "note": "감 17,189.31",
+    "lines": [
+     43
+    ]
+   },
+   "scale": {
+    "lines": [
+     46,
+     48,
+     49,
+     50,
+     51,
+     52
+    ],
+    "note": "2019. 1. 3.(목요일) 비 고",
+    "after": {
+     "units_total": 578,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 578,
+       "unit": "세대",
+       "raw": "공공분양 578세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 8,
+     "raw": "19 보 변 경 아파트 8개동 (공공분양 578세대, 15~29층) 및 부대‧복리시설"
+    },
+    "before": {
+     "units_total": 815,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 815,
+       "unit": "세대",
+       "raw": "공공분양 815세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 10,
+     "raw": "관 기 정 아파트 10개동 (공공분양 815세대, 10~25층) 및 부대‧복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  19,
+  59
+ ],
+ "mode": "table"
+}

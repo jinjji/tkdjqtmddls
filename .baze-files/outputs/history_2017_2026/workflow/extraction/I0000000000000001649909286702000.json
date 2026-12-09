@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001649909286702000",
+ "notice_no": "국토교통부고시 제2022-200호",
+ "date": "2022-04-19",
+ "type": "경미한 변경",
+ "title": "국토교통부고시제2022-200호(공공주택건설  사업계획 경미한 변경 (화성병점 A-1BL, 행복주택))",
+ "text_source": "data/pdf_text/I0000000000000001649909286702000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성병점 A-1BL 공공주택건설(행복주택)사업 (변경없음)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "경기도 화성시 병점동, 진안동 일원 병점복합타운 도시개발사업지구 내 A-1BL",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 25848.0,
+    "after": 25855.6,
+    "after_kind": "value",
+    "before_raw": "25,848.00",
+    "after_raw": "25,855.60",
+    "note": "증7.6",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 25848.0,
+    "after": 25855.6,
+    "after_kind": "value",
+    "before_raw": "25,848.00",
+    "after_raw": "25,855.60",
+    "note": "증7.6",
+    "lines": [
+     28
+    ]
+   },
+   "floor_area": {
+    "before": 54264.34,
+    "after": 54264.34,
+    "after_kind": "same",
+    "before_raw": "54,264.34",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "scale": {
+    "lines": [
+     31,
+     32,
+     33
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 862,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 862,
+       "unit": "세대",
+       "raw": "행복주택 862세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동 (행복주택 862세대 16~18층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

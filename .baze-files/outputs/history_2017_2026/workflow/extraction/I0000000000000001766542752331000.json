@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001766542752331000",
+ "notice_no": "국토교통부고시 제2025-921호",
+ "date": "2025-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-921호(공공주택건설 사업계획 승인(화성봉담3 B-3BL))",
+ "text_source": "data/pdf_text/I0000000000000001766542752331000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "화성봉담3 B-3BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "B-3"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 봉담읍 일원(화성봉담3 공공주택지구 내 B-3BL)",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 54221.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "54,221.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 54221.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "54,221.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 201467.95,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "201,467.95m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1450,
+     "units_total_method": "총",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1450,
+       "unit": "세대",
+       "raw": "1,450세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 15,
+     "raw": "아파트 15개동(총 1,450세대, 지하 2층~지상 35층) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

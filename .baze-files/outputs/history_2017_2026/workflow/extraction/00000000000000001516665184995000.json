@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001516665184995000",
+ "notice_no": "국토교통부고시 제2018-51호",
+ "date": "2018-01-24",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-51호(공공주택〈행복주택〉 건설사업계획 변경승인〈광주첨단 H-3BL〉)",
+ "text_source": "data/pdf_text/00000000000000001516665184995000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광주첨단지구 H-3BL 공공주택(행복주택) 건설사업",
+   "blocks": [
+    "H-3"
+   ],
+   "name_line": 40,
+   "location": {
+    "before": "광주광역시 광산구 월계동 869-2,3",
+    "after": "좌 동",
+    "lines": [
+     50,
+     51,
+     52
+    ]
+   },
+   "project_area": {
+    "before": 2971.9,
+    "after": 2971.9,
+    "after_kind": "same",
+    "before_raw": "2,971.90",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     53
+    ]
+   },
+   "site_area": {
+    "before": 2971.9,
+    "after": 2971.9,
+    "after_kind": "same",
+    "before_raw": "2,971.90",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     54
+    ]
+   },
+   "floor_area": {
+    "before": 14286.45,
+    "after": 13841.05,
+    "after_kind": "value",
+    "before_raw": "14,286.45",
+    "after_raw": "13,841.05",
+    "note": "감 445.40",
+    "lines": [
+     55
+    ]
+   },
+   "scale": {
+    "lines": [
+     56,
+     57,
+     58
+    ],
+    "note": "감 2층",
+    "after": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "1개동(행복주택 200세대, 지하1층~지상11층) 및 근린생활시설"
+    },
+    "before": {
+     "units_total": 200,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 200,
+       "unit": "세대",
+       "raw": "행복주택 200세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동(행복주택 200세대, 아파트 지하1층~지상13층) 및 판매시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  34,
+  67
+ ],
+ "mode": "table"
+}

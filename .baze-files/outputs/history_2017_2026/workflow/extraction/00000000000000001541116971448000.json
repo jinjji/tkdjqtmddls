@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001541116971448000",
+ "notice_no": "국토교통부고시 제2018-647호",
+ "date": "2018-11-05",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-647호(공공주택건설 사업계획 변경승인〈고양행신2 A-4BL〉)",
+ "text_source": "data/pdf_text/00000000000000001541116971448000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "고양행신2 A-4BL 공공주택건설사업(행복주택) 96",
+   "blocks": [
+    "A-4"
+   ],
+   "name_line": 55,
+   "location": {
+    "before": "고양행신2 택지개발지구 내 A-4BL (경기도 고양시 덕양구 행신동 1064번지 일원)",
+    "after": "좌 동",
+    "lines": [
+     64,
+     65,
+     66,
+     67,
+     68
+    ]
+   },
+   "project_area": {
+    "before": 6512.4,
+    "after": 6512.4,
+    "after_kind": "same",
+    "before_raw": "6,512.40",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     69
+    ]
+   },
+   "site_area": {
+    "before": 6512.4,
+    "after": 6512.4,
+    "after_kind": "same",
+    "before_raw": "6,512.40",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     70
+    ]
+   },
+   "floor_area": {
+    "before": 16111.14,
+    "after": 16111.14,
+    "after_kind": "same",
+    "before_raw": "16,111.14",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     71
+    ]
+   },
+   "scale": {
+    "lines": [
+     72,
+     73,
+     74
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 276,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 276,
+       "unit": "세대",
+       "raw": "행복주택 276세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (행복주택 276세대, 15층) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  49,
+  82
+ ],
+ "mode": "table"
+}

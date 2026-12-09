@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001703207193338000",
+ "notice_no": "국토교통부고시 제2023-870호",
+ "date": "2023-12-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-870호(공공주택건설 사업계획 변경승인(인천검단 AA6BL))",
+ "text_source": "data/pdf_text/I0000000000000001703207193338000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA6BL 민간참여 공공주택 건설사업(변경없음)",
+   "blocks": [
+    "AA6"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "인천검단지구 내 AA6BL",
+    "after": "좌 동",
+    "lines": [
+     36
+    ]
+   },
+   "project_area": {
+    "before": 40514.0,
+    "after": 40514.0,
+    "after_kind": "same",
+    "before_raw": "40,514.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     37
+    ]
+   },
+   "site_area": {
+    "before": 40514.0,
+    "after": 40514.0,
+    "after_kind": "same",
+    "before_raw": "40,514.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "floor_area": {
+    "before": 106761.67,
+    "after": 106773.57,
+    "after_kind": "value",
+    "before_raw": "106,761.67m2",
+    "after_raw": "106,773.57m2",
+    "note": "증 11.90m2",
+    "lines": [
+     39
+    ]
+   },
+   "scale": {
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 822,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 822,
+       "unit": "세대",
+       "raw": "822세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 13,
+     "raw": "아파트 13개동(822세대, 15층) 및 부대·복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  55
+ ],
+ "mode": "table"
+}

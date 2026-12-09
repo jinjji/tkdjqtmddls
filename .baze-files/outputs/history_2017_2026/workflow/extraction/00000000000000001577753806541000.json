@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001577753806541000",
+ "notice_no": "국토교통부고시 제2019-903호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-903호(공공주택건설 사업계획 승인 및 지형도면<세종조치원 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753806541000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "세종조치원 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "세종특별자치시 조치원읍 원리 141-53외, 조치원역 일원",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4494.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,494.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4494.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,494.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 13232.71,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "13,232.71m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 152,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 152,
+       "unit": "세대",
+       "raw": "행복주택 152세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동(행복주택 152세대, 12층 이하) 및 부대‧복리시설‧업무시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  204
+ ],
+ "mode": "single"
+}

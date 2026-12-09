@@ -1,0 +1,101 @@
+{
+ "content_id": "I0000000000000001770177784099000",
+ "notice_no": "국토교통부고시 제2026-69호",
+ "date": "2026-02-10",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-69호(공공주택건설 사업계획 변경 승인(양산사송 A-7BL))",
+ "text_source": "data/pdf_text/I0000000000000001770177784099000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "양산사송 A-7BL 공공주택 건설사업 (분양전환공공임대)",
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "양산사송 공공주택지구 내 A-7BL",
+    "after": "좌 동",
+    "lines": [
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "project_area": {
+    "before": 74796.0,
+    "after": 74796.0,
+    "after_kind": "same",
+    "before_raw": "74,796.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "site_area": {
+    "before": 74796.0,
+    "after": 74796.0,
+    "after_kind": "same",
+    "before_raw": "74,796.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 199307.08,
+    "after": 199419.7,
+    "after_kind": "value",
+    "before_raw": "199,307.08m2",
+    "after_raw": "199,419.70m2",
+    "note": "증 112.62m2",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 33,
+     "raw": "아파트 33개동 및 부대복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  41
+ ],
+ "mode": "table"
+}

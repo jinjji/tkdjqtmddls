@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001703724007129000",
+ "notice_no": "국토교통부고시 제2023-978호",
+ "date": "2024-01-03",
+ "type": "최초승인",
+ "title": "국토교통부고시제2023-978호(공공주택건설 사업계획 승인 (부산명지 A-5BL))",
+ "text_source": "data/pdf_text/I0000000000000001703724007129000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "부산명지 A-5BL 공동주택 건설사업 (공공분양‧분양전환 공공임대)",
+   "blocks": [
+    "A-5"
+   ],
+   "name_line": 11,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 57150.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,150.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 57150.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "57,150.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 175879.15,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "175,879.15m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20,
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1305,
+     "units_total_method": "총",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 876,
+       "unit": "세대",
+       "raw": "공공분양 876세대"
+      },
+      {
+       "type": "분양전환 공공임대",
+       "count": 429,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 429세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1305,
+       "unit": "세대",
+       "raw": "1,305세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양",
+      "분양전환 공공임대"
+     ],
+     "buildings": 12,
+     "raw": "아파트 12개동(공공분양 876세대, 분양전환 공공임대 429세대, 총 1,305세대 15~25층) 및 부대복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  28
+ ],
+ "mode": "single"
+}

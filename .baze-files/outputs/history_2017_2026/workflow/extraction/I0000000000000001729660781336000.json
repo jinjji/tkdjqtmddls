@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001729660781336000",
+ "notice_no": "국토교통부고시 제2024-564호",
+ "date": "2024-10-28",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-564호(공공주택건설 사업계획 변경승인(거창 숙박시설))",
+ "text_source": "data/pdf_text/I0000000000000001729660781336000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "거창 숙박시설 정비사업 공공임대주택 신축공사",
+   "blocks": [],
+   "name_line": 9,
+   "location": {
+    "before": "경상남도 거창군 거창읍 대평리 1005-12외 1필지",
+    "after": "좌동",
+    "lines": [
+     16,
+     17,
+     18
+    ]
+   },
+   "project_area": {
+    "before": 655.0,
+    "after": 655.0,
+    "after_kind": "same",
+    "before_raw": "655.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     19
+    ]
+   },
+   "site_area": {
+    "before": 655.0,
+    "after": 655.0,
+    "after_kind": "same",
+    "before_raw": "655.00m2",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     20
+    ]
+   },
+   "floor_area": {
+    "before": 3216.97,
+    "after": 3188.54,
+    "after_kind": "value",
+    "before_raw": "3,216.97m2",
+    "after_raw": "3,188.54m2",
+    "note": "감 28.43",
+    "lines": [
+     21
+    ]
+   },
+   "scale": {
+    "lines": [
+     22,
+     23,
+     24
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 40,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 40,
+       "unit": "세대",
+       "raw": "통합공공임대 40세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 1,
+     "raw": "공동주택 1개동 (통합공공임대 40세대 및 근린생활시설)"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  34
+ ],
+ "mode": "table"
+}

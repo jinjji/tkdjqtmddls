@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001706166773689000",
+ "notice_no": "국토교통부고시 제2024-70호",
+ "date": "2024-01-30",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-70호(공공주택건설 사업계획 변경승인(제주아라 고령자복지주택))",
+ "text_source": "data/pdf_text/I0000000000000001706166773689000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "제주아라 고령자복지주택 건설사업(영구임대)",
+   "blocks": [],
+   "name_line": 13,
+   "location": {
+    "before": "제주특별자치도 제주시 아라1동 6135번지",
+    "after": "좌 동",
+    "lines": [
+     23,
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 26475.8,
+    "after": 26475.8,
+    "after_kind": "same",
+    "before_raw": "26,475.80m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 26475.8,
+    "after": 26475.8,
+    "after_kind": "same",
+    "before_raw": "26,475.80m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 34411.51,
+    "after": 34407.46,
+    "after_kind": "value",
+    "before_raw": "34,411.51m2",
+    "after_raw": "34,407.46m2",
+    "note": "감 4.05m2",
+    "lines": [
+     28,
+     29
+    ]
+   },
+   "scale": {
+    "lines": [
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "note": "(감 4.02m2) 증축동(1개동) 영구임대 24세 대 증축동 하부",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "(증축연면적 : 1,971.74m2) 좌동"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "(증축연면적 : 1,975.76m2) 아파트 11개동 및 부대복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  50
+ ],
+ "mode": "table"
+}

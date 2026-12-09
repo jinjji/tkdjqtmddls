@@ -1,0 +1,112 @@
+{
+ "content_id": "00000000000000001489388197098000",
+ "notice_no": "국토교통부고시 제2017-145호",
+ "date": "2017-03-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-145호(공공주택건설사업계획 변경승인<대전중촌2>)",
+ "text_source": "data/pdf_text/00000000000000001489388197098000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전중촌2단지 공공주택건설사업(영구임대 증축 및 주거복지동)",
+   "blocks": [],
+   "name_line": 18,
+   "location": {
+    "before": "대전광역시 중구 695(중촌동)",
+    "after": "좌 동",
+    "lines": [
+     24,
+     25
+    ]
+   },
+   "project_area": {
+    "before": 26671.0,
+    "after": 26671.0,
+    "after_kind": "same",
+    "before_raw": "26,671.00m2",
+    "after_raw": "좌 동",
+    "note": "- -",
+    "lines": [
+     26
+    ]
+   },
+   "site_area": {
+    "before": 26671.0,
+    "after": 26671.0,
+    "after_kind": "same",
+    "before_raw": "26,671.00m2",
+    "after_raw": "좌 동",
+    "note": "- -",
+    "lines": [
+     27
+    ]
+   },
+   "floor_area": {
+    "before": 44212.09,
+    "after": 51281.16,
+    "after_kind": "value",
+    "before_raw": "44,212.09m2",
+    "after_raw": "51,281.16m2 증",
+    "note": "7,069.07m2",
+    "lines": [
+     28
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32
+    ],
+    "note": "1개동 증112세대 증축 증축동 하부",
+    "after": {
+     "units_total": 1060,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1060,
+       "unit": "세대",
+       "raw": "1,060세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "5개동(15층) 1,060세대 및 부대·복리시설 철근콘크리트"
+    },
+    "before": {
+     "units_total": 948,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "아파트",
+       "count": 948,
+       "unit": "세대",
+       "raw": "아파트 948세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "아파트"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(15층) 아파트 948세대 및 부대·복리시설 철근콘크리트"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  12,
+  41
+ ],
+ "mode": "table"
+}

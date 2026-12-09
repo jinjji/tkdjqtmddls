@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001577753805725000",
+ "notice_no": "국토교통부고시 제2019-877호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-877호(공공주택건설 사업계획 승인<서울번동3 고령자복지주택>)",
+ "text_source": "data/pdf_text/00000000000000001577753805725000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "서울번동3 고령자복지주택 건설사업",
+   "blocks": [],
+   "name_line": 60,
+   "location": {
+    "before": null,
+    "after": "서울특별시 강북구 오현로 208(번동주공3단지)",
+    "lines": [
+     69
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 37954.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "37,954.00m2",
+    "note": null,
+    "lines": [
+     70
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 37954.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "37,954.00m2",
+    "note": null,
+    "lines": [
+     71
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 8200.56,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "82,00.56m2(증축연면적 : 15,003.21m2)",
+    "note": null,
+    "lines": [
+     72
+    ]
+   },
+   "scale": {
+    "lines": [
+     73
+    ],
+    "note": null,
+    "after": {
+     "units_total": 268,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 268,
+       "unit": "세대",
+       "raw": "268세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 1,
+     "raw": "아파트 1개동(268세대, 지하1층∼지상15층) 및 부대.복리시설 증축"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  54,
+  79
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001704867926528000",
+ "notice_no": "국토교통부고시 제2024-34호",
+ "date": "2024-01-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2024-34호(공공주택건설 사업계획 변경승인 (이천장호원지구 B2BL))",
+ "text_source": "data/pdf_text/I0000000000000001704867926528000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "이천장호원지구 B2BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "B2"
+   ],
+   "name_line": 7,
+   "location": {
+    "before": "경기도 이천시 장호원읍 장호원리 산11-6일원 (이천장호원지구 내 B2BL)",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 18479.0,
+    "after": 18479.0,
+    "after_kind": "same",
+    "before_raw": "18,479.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 18479.0,
+    "after": 18479.0,
+    "after_kind": "same",
+    "before_raw": "18,479.00m2",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 46134.91,
+    "after": 46469.12,
+    "after_kind": "value",
+    "before_raw": "46,134.91m2",
+    "after_raw": "46,469.12m2",
+    "note": "증 334.21m2",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 620,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 620,
+       "unit": "세대",
+       "raw": "620세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 5,
+     "raw": "아파트 5개동(620세대, 11~20층) 및 부대.복리시설, 근린생활시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  37
+ ],
+ "mode": "table"
+}

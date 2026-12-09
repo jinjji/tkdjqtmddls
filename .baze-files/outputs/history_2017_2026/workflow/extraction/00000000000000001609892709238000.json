@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001609892709238000",
+ "notice_no": "국토교통부고시 제2020-1202호",
+ "date": "2021-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2020-1202호(공공주택건설 사업계획 승인 (성남복정1 A-1BL)",
+ "text_source": "data/pdf_text/00000000000000001609892709238000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남복정1 택지개발사업지구 내 A-1블럭 공공주택건설사업",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경기도 성남시 수정구 복정동, 창곡동 일원 성남복정1 택지개발사업지구 내 A-1 BL",
+    "lines": [
+     13,
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 27849.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "27,849.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 27849.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "27,849.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 86000.71,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "86,000.71m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 629,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "신혼희망타운",
+       "count": 629,
+       "unit": "세대",
+       "raw": "신혼희망타운 629세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "신혼희망타운"
+     ],
+     "buildings": 11,
+     "raw": "아파트 11개동 (신혼희망타운 629세대, 7~20층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  25
+ ],
+ "mode": "single"
+}

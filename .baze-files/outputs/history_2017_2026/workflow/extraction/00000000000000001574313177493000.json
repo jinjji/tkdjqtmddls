@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001574313177493000",
+ "notice_no": "국토교통부고시 제2019-651호",
+ "date": "2019-11-22",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-651호(공공주택건설 사업계획 변경승인<전주1산단 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001574313177493000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "전주1산단 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 28,
+   "location": {
+    "before": "전라북도 전주시 덕진구 팔복동1가 333-35번지",
+    "after": "좌 동",
+    "lines": [
+     35,
+     36,
+     37
+    ]
+   },
+   "project_area": {
+    "before": 13000.0,
+    "after": 13000.0,
+    "after_kind": "same",
+    "before_raw": "13,000.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     38
+    ]
+   },
+   "site_area": {
+    "before": 13000.0,
+    "after": 13000.0,
+    "after_kind": "same",
+    "before_raw": "13,000.00",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     39
+    ]
+   },
+   "floor_area": {
+    "before": 36290.16,
+    "after": 36911.52,
+    "after_kind": "value",
+    "before_raw": "36,290.16",
+    "after_raw": "36,911.52",
+    "note": "증 621.36",
+    "lines": [
+     40
+    ]
+   },
+   "scale": {
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 601,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 601,
+       "unit": "호",
+       "raw": "행복주택 601호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 3,
+     "raw": "아파트 3개동 (행복주택 601호, 12~20층) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  22,
+  52
+ ],
+ "mode": "table"
+}

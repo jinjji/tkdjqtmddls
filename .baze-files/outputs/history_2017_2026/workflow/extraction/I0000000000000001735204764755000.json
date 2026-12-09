@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001735204764755000",
+ "notice_no": "국토교통부고시 제2024-1046호",
+ "date": "2024-12-31",
+ "type": "최초승인",
+ "title": "국토교통부고시제2024-1046호(공공주택건설 사업계획 승인(성남서현 A-1BL))",
+ "text_source": "data/pdf_text/I0000000000000001735204764755000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "성남서현 A-1BL 공공주택 건설사업(분양전환 공공임대)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "경기도 성남시 분당구 서현동 일원(성남서현 공공주택지구 내 A-1BL)",
+    "lines": [
+     16
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 23596.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,596.00m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 23596.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "23,596.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 72411.03,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "72,411.03m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "scale": {
+    "lines": [
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": 465,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환 공공임대",
+       "count": 465,
+       "unit": "세대",
+       "raw": "분양전환 공공임대 465세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환 공공임대"
+     ],
+     "buildings": 6,
+     "raw": "아파트 6개동(분양전환 공공임대 465세대, 14~25층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  27
+ ],
+ "mode": "single"
+}

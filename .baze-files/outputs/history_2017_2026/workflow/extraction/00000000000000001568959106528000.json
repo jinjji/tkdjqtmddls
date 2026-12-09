@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001568959106528000",
+ "notice_no": "국토교통부고시 제2019-511호",
+ "date": "2019-09-24",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-511호(공공주택<행복주택> 건설사업계획 승인<옥천삼양 A-1BL>)",
+ "text_source": "data/pdf_text/00000000000000001568959106528000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "옥천삼양 A-1BL 아파트 건설공사 (행복주택)",
+   "blocks": [
+    "A-1"
+   ],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "충청북도 옥천군 옥천읍 삼양리 232-2번지 일원",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 7095.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,095.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 7095.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "7,095.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 12892.32,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "12,892.32m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 200,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 200,
+       "unit": "세대",
+       "raw": "200세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 2,
+     "raw": "아파트 2개동(200세대, 15층이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  150
+ ],
+ "mode": "single"
+}

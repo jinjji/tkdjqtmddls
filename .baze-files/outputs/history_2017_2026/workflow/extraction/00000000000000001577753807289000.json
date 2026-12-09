@@ -1,0 +1,99 @@
+{
+ "content_id": "00000000000000001577753807289000",
+ "notice_no": "국토교통부고시 제2019-931호",
+ "date": "2020-01-02",
+ "type": "최초승인",
+ "title": "국토교통부고시제2019-931호(공공주택건설 사업계획 승인 및 지형도면 등<충북옥천 마을정비형>)",
+ "text_source": "data/pdf_text/00000000000000001577753807289000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충북옥천 마을정비형 공공주택사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "충청북도 옥천군 옥천읍 금구리 72-3번지 일원",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 4386.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,386.40m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 4386.4,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,386.40m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 4130.54,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "4,130.54m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17
+    ],
+    "note": null,
+    "after": {
+     "units_total": 70,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 34,
+       "unit": "세대",
+       "raw": "영구임대 34세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 36,
+       "unit": "세대",
+       "raw": "국민임대 36세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동(영구임대 34세대, 국민임대 36세대, 8층 이하) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": [
+    "label",
+    "value"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  208
+ ],
+ "mode": "single"
+}

@@ -1,0 +1,105 @@
+{
+ "content_id": "00000000000000001483402401064000",
+ "notice_no": "국토교통부고시 제2016-1073호",
+ "date": "2017-01-04",
+ "type": "최초승인",
+ "title": "국토교통부고시제2016-1073호(공공주택<행복주택> 건설사업계획 승인<대전목동2>)",
+ "text_source": "data/pdf_text/00000000000000001483402401064000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "대전목동(2) 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "대전광역시 중구 목동 363-3번지 주거환경개선사업지구 내 II-2)",
+    "after": "좌동",
+    "lines": [
+     14,
+     15
+    ]
+   },
+   "project_area": {
+    "before": 3052.1,
+    "after": 3052.1,
+    "after_kind": "same",
+    "before_raw": "3,052.10m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "site_area": {
+    "before": 3052.1,
+    "after": 3052.1,
+    "after_kind": "same",
+    "before_raw": "3,052.10m2",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "floor_area": {
+    "before": 4451.4,
+    "after": 4567.79,
+    "after_kind": "value",
+    "before_raw": "4,451.40m2",
+    "after_raw": "4,567.79m2",
+    "note": "증 116.39",
+    "lines": [
+     18
+    ]
+   },
+   "scale": {
+    "lines": [
+     19,
+     20
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "5층) 좌동"
+    },
+    "before": {
+     "units_total": 98,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "복리시설",
+       "count": 98,
+       "unit": "세대",
+       "raw": "복리시설 98세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "복리시설",
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "및1개동(행복주택 부대.복리시설 98세대,"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  29
+ ],
+ "mode": "table"
+}

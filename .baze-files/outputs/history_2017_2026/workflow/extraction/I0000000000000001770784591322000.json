@@ -1,0 +1,66 @@
+{
+ "content_id": "I0000000000000001770784591322000",
+ "notice_no": "국토교통부고시 제2026-84호",
+ "date": "2026-02-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-84호(공공주택건설 사업계획 변경승인(부산강동 A-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001770784591322000.txt",
+ "status": "partial",
+ "reasons": [
+  "읽지 못한 항목: scale"
+ ],
+ "targets": [
+  {
+   "project_name": "부산강동 A-2BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A-2"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": "부산광역시 강서구 강동동 일원 공공주택지구 내 A-2BL",
+    "after": "좌 동",
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "project_area": null,
+   "site_area": {
+    "before": 14692.0,
+    "after": 14692.0,
+    "after_kind": "same",
+    "before_raw": "14,692.00m2",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 48946.23,
+    "after": 44149.92,
+    "after_kind": "value",
+    "before_raw": "48,946.23m2",
+    "after_raw": "44,149.92m2",
+    "note": "감)4,796.31m2",
+    "lines": [
+     32
+    ]
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  51
+ ],
+ "mode": "table"
+}

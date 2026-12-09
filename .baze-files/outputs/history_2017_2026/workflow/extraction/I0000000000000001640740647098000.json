@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001640740647098000",
+ "notice_no": "국토교통부고시 제2021-1498호",
+ "date": "2022-01-03",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1498호(공공주택건설 사업계획 변경승인(인천영종 A60BL))",
+ "text_source": "data/pdf_text/I0000000000000001640740647098000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천영종 A60BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "A60"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "인천광역시 중구 운서동, 운남동, 운북동 중산동 일원 (영종하늘도시개발사업지구 내 A60BL)",
+    "after": "좌 동",
+    "lines": [
+     18,
+     19,
+     20
+    ]
+   },
+   "project_area": {
+    "before": 41624.9,
+    "after": 41624.9,
+    "after_kind": "same",
+    "before_raw": "41,624.90",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     21
+    ]
+   },
+   "site_area": {
+    "before": 41624.9,
+    "after": 41624.9,
+    "after_kind": "same",
+    "before_raw": "41,624.90",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     22
+    ]
+   },
+   "floor_area": {
+    "before": 105195.17,
+    "after": 104729.66,
+    "after_kind": "value",
+    "before_raw": "105,195.17",
+    "after_raw": "104,729.66",
+    "note": "감 465.51",
+    "lines": [
+     23
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 675,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "공공분양",
+       "count": 675,
+       "unit": "세대",
+       "raw": "공공분양 675세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 675,
+       "unit": "세대",
+       "raw": "675세대"
+      }
+     ],
+     "housing_types": [
+      "공공분양"
+     ],
+     "buildings": 9,
+     "raw": "아파트 9개동 675세대 (공공분양 675세대) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  36
+ ],
+ "mode": "table"
+}

@@ -1,0 +1,116 @@
+{
+ "content_id": "I0000000000000001683679522690000",
+ "notice_no": "국토교통부고시 제2023-247호",
+ "date": "2023-05-15",
+ "type": "변경승인",
+ "title": "국토교통부고시제2023-247호(공공주택건설 사업계획 변경승인(충북옥천 마을정비형))",
+ "text_source": "data/pdf_text/I0000000000000001683679522690000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "충북옥천 마을정비형 공공주택사업(영구·국민임대)",
+   "blocks": [],
+   "name_line": 7,
+   "location": {
+    "before": "충청북도 옥천군 옥천읍 금구리 72-3번지 일원",
+    "after": "좌 동",
+    "lines": [
+     21,
+     22,
+     23
+    ]
+   },
+   "project_area": {
+    "before": 4386.4,
+    "after": 4386.4,
+    "after_kind": "same",
+    "before_raw": "4,386.40",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": 4386.4,
+    "after": 4386.4,
+    "after_kind": "same",
+    "before_raw": "4,386.40",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": 4099.76,
+    "after": 4157.91,
+    "after_kind": "value",
+    "before_raw": "4,099.76",
+    "after_raw": "4,157.91",
+    "note": "증 58.15",
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "note": null,
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동"
+    },
+    "before": {
+     "units_total": 70,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "영구임대",
+       "count": 34,
+       "unit": "세대",
+       "raw": "영구임대 34세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 36,
+       "unit": "세대",
+       "raw": "국민임대 36세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "영구임대",
+      "국민임대"
+     ],
+     "buildings": 2,
+     "raw": "아파트 2개동 (영구임대 34세대, 국민임대 36세대, 8층 이하) 및 부대.복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  46
+ ],
+ "mode": "table"
+}

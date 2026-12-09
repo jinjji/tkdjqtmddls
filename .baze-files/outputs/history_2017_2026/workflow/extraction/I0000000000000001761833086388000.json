@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001761833086388000",
+ "notice_no": "국토교통부고시 제2025-632호",
+ "date": "2025-11-05",
+ "type": "최초승인",
+ "title": "국토교통부고시제2025-632호(공공주택건설 사업계획 승인(광명시흥 A1-9BL))",
+ "text_source": "data/pdf_text/I0000000000000001761833086388000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "광명시흥 A1-9BL 공공주택 건설사업(통합공공임대)",
+   "blocks": [
+    "A1-9"
+   ],
+   "name_line": 9,
+   "location": {
+    "before": null,
+    "after": "경기도 광명시 노온사동 일원(광명시흥 공공주택지구 내 A1-9BL)",
+    "lines": [
+     14
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 50959.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "50,959.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 50959.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "50,959.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 146726.79,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "146,726.79m2",
+    "note": null,
+    "lines": [
+     17
+    ]
+   },
+   "scale": {
+    "lines": [
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1544,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "통합공공임대",
+       "count": 1544,
+       "unit": "세대",
+       "raw": "통합공공임대 1,544세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "통합공공임대"
+     ],
+     "buildings": 7,
+     "raw": "공동주택 7개동(통합공공임대 1,544세대, 18~25층 이하) 및 부대‧복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  25
+ ],
+ "mode": "single"
+}

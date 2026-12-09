@@ -1,0 +1,132 @@
+{
+ "content_id": "I0000000000000001639556498665000",
+ "notice_no": "국토교통부고시 제2021-1368호",
+ "date": "2021-12-20",
+ "type": "변경승인",
+ "title": "국토교통부고시제2021-1368호(공공주택건설 사업계획변경 변경승인(인천검단 AA21BL))",
+ "text_source": "data/pdf_text/I0000000000000001639556498665000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "인천검단 AA21BL 공공주택 건설사업(공공분양)",
+   "blocks": [
+    "AA21"
+   ],
+   "name_line": 10,
+   "location": {
+    "before": "인천광역시 서구 원당동, 당하동, 불로 동, 마전동 일원 인천검단지구 (인천검단 공공주택지구 내 AA21BL)",
+    "after": "좌동",
+    "lines": [
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   "project_area": {
+    "before": 76060.0,
+    "after": 76060.0,
+    "after_kind": "same",
+    "before_raw": "76,060.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 76060.0,
+    "after": 76060.0,
+    "after_kind": "same",
+    "before_raw": "76,060.00",
+    "after_raw": "좌동",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": 182494.57,
+    "after": 192614.4,
+    "after_kind": "value",
+    "before_raw": "182,494.57",
+    "after_raw": "192,614.40",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "scale": {
+    "lines": [
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "note": "및",
+    "after": {
+     "units_total": 1224,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총 공공분양",
+       "count": 1224,
+       "unit": "세대",
+       "raw": "복리시설 총 공공분양 1,224세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1224,
+       "unit": "세대",
+       "raw": "1,224세대"
+      }
+     ],
+     "housing_types": [
+      "복리시설 총 공공분양"
+     ],
+     "buildings": 13,
+     "raw": "아파트 13개동(1,224세대,15~20층) 부대.복리시설 총 공공분양 1,224세대"
+    },
+    "before": {
+     "units_total": 1224,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "복리시설 총 공공분양",
+       "count": 1224,
+       "unit": "세대",
+       "raw": "복리시설 총 공공분양 1,224세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1224,
+       "unit": "세대",
+       "raw": "1,224세대"
+      }
+     ],
+     "housing_types": [
+      "복리시설 총 공공분양"
+     ],
+     "buildings": 14,
+     "raw": "아파트 14개동(1,224세대,14~20층) 및 부대.복리시설 총 공공분양 1,224세대"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  39
+ ],
+ "mode": "table"
+}

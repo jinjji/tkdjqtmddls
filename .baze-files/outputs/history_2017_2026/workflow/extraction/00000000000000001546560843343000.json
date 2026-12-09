@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001546560843343000",
+ "notice_no": "국토교통부고시 제2018-1017호",
+ "date": "2019-01-07",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1017호(공공주택건설 사업계획 승인〈동탄 첨단〉)",
+ "text_source": "data/pdf_text/00000000000000001546560843343000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "동탄첨단 공공주택 건설공사(행복주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
+    "lines": [
+     13
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 10753.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,753.00m2",
+    "note": null,
+    "lines": [
+     14
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 10753.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "10,753.00m2",
+    "note": null,
+    "lines": [
+     15
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 46706.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "46,706.00m2",
+    "note": null,
+    "lines": [
+     16
+    ]
+   },
+   "scale": {
+    "lines": [
+     17,
+     18
+    ],
+    "note": null,
+    "after": {
+     "units_total": 280,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 280,
+       "unit": "세대",
+       "raw": "280세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "오피스텔(행복주택) 1개동(280세대, 18층 이하) 및 부대.복리시설, 문화 및 집회시 설, 산업시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  25
+ ],
+ "mode": "single"
+}

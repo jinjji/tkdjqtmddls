@@ -1,0 +1,115 @@
+{
+ "content_id": "00000000000000001576039803550000",
+ "notice_no": "국토교통부고시 제2019-734호",
+ "date": "2019-12-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2019-734호(공공주택건설사업계획 변경승인<김천평화 행복주택>)",
+ "text_source": "data/pdf_text/00000000000000001576039803550000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김천평화 공공주택건설사업(행복주택)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "경상북도 김천시 평화동 320-16",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 2309.4,
+    "after": 2309.4,
+    "after_kind": "same",
+    "before_raw": "2,309.40",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 2280.3,
+    "after": 2280.3,
+    "after_kind": "same",
+    "before_raw": "2,280.30",
+    "after_raw": "좌 동",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 10718.3,
+    "after": 9909.84,
+    "after_kind": "value",
+    "before_raw": "10,718.30",
+    "after_raw": "9,909.84",
+    "note": "감 808.46",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "note": null,
+    "after": {
+     "units_total": 99,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 99,
+       "unit": "호",
+       "raw": "행복주택 99호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 99호 14~15층) 및 부대.복리시설, 복합문화센터(4층)"
+    },
+    "before": {
+     "units_total": 99,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 99,
+       "unit": "호",
+       "raw": "행복주택 99호"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": 1,
+     "raw": "아파트 1개동 (행복주택 99호 13~15층) 및 부대.복리시설, 복합문화센터(3층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  31
+ ],
+ "mode": "table"
+}

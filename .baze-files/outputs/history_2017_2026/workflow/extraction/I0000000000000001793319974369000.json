@@ -1,0 +1,113 @@
+{
+ "content_id": "I0000000000000001793319974369000",
+ "notice_no": "국토교통부고시 제2026-598호",
+ "date": "2026-11-04",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-598호(공공주택건설 사업계획 변경승인(시흥거모 A-7BL))",
+ "text_source": "data/pdf_text/I0000000000000001793319974369000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "시흥거모 A-7BL 공공주택 건설사업(분양전환공공임대)",
+   "blocks": [
+    "A-7"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "경기도 시흥시 군자동, 거모동 일원 (시흥거모 공공주택지구 내 A-7BL)",
+    "after": "좌동",
+    "lines": [
+     27,
+     28,
+     29,
+     30
+    ]
+   },
+   "project_area": {
+    "before": 23732.0,
+    "after": 23737.0,
+    "after_kind": "value",
+    "before_raw": "23,732.00",
+    "after_raw": "23,737.00",
+    "note": "증 5.00m2",
+    "lines": [
+     31
+    ]
+   },
+   "site_area": {
+    "before": 23732.0,
+    "after": 23737.0,
+    "after_kind": "value",
+    "before_raw": "23,732.00",
+    "after_raw": "23,737.00",
+    "note": "증 5.00m2",
+    "lines": [
+     33
+    ]
+   },
+   "floor_area": {
+    "before": 75644.78,
+    "after": 76207.4,
+    "after_kind": "value",
+    "before_raw": "75,644.78",
+    "after_raw": "76,207.40",
+    "note": "증 562.62",
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     37,
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 565,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "분양전환형 공공임대",
+       "count": 565,
+       "unit": "세대",
+       "raw": "분양전환형 공공임대 565세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "분양전환형 공공임대"
+     ],
+     "buildings": 8,
+     "raw": "아파트 8개동 (분양전환형 공공임대 565세대 지하2층, 11~24층 이하) 및 부대‧복리시설"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  54
+ ],
+ "mode": "table"
+}

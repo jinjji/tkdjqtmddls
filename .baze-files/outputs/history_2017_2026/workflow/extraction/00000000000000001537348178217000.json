@@ -1,0 +1,101 @@
+{
+ "content_id": "00000000000000001537348178217000",
+ "notice_no": "국토교통부고시 제2018-243호",
+ "date": "2018-04-25",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-243호(공공주택건설사업계획 변경승인〈세종서창〉)",
+ "text_source": "data/pdf_text/00000000000000001537348178217000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "세종서창 공공주택(행복주택) 건설사업",
+   "blocks": [],
+   "name_line": 27,
+   "location": {
+    "before": "세종특별자치시 조치원읍 서창리 26-1번지 일원",
+    "after": "좌 동",
+    "lines": [
+     36,
+     37,
+     38
+    ]
+   },
+   "project_area": {
+    "before": 16313.0,
+    "after": 16313.0,
+    "after_kind": "same",
+    "before_raw": "16,313.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     39
+    ]
+   },
+   "site_area": {
+    "before": 14117.0,
+    "after": 14117.0,
+    "after_kind": "same",
+    "before_raw": "14,117.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     40
+    ]
+   },
+   "floor_area": {
+    "before": 25253.71,
+    "after": 25271.42,
+    "after_kind": "value",
+    "before_raw": "25,253.71",
+    "after_raw": "25,271.42",
+    "note": "증 17.71",
+    "lines": [
+     41
+    ]
+   },
+   "scale": {
+    "lines": [
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌 동 2018. 4. 25.(수요일)"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": 4,
+     "raw": "아파트 4개동, 지상 5∼19층 판매시설 및 부대.복리시설 83 관 보"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  21,
+  53
+ ],
+ "mode": "table"
+}

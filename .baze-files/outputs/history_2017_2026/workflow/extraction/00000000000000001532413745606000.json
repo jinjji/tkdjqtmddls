@@ -1,0 +1,145 @@
+{
+ "content_id": "00000000000000001532413745606000",
+ "notice_no": "국토교통부고시 제2018-460호",
+ "date": "2018-07-26",
+ "type": "변경승인",
+ "title": "국토교통부고시제2018-460호(공공주택 건설사업계획 변경승인〈김제대검산지구〉)",
+ "text_source": "data/pdf_text/00000000000000001532413745606000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "김제대검산 공공주택건설사업(행복주택, 국민임대, 영구임대)",
+   "blocks": [],
+   "name_line": 8,
+   "location": {
+    "before": "전라북도 김제시 검산동 526번지 일원",
+    "after": "좌 동",
+    "lines": [
+     15,
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": 28286.9,
+    "after": 28286.9,
+    "after_kind": "same",
+    "before_raw": "28,286.90",
+    "after_raw": "좌 동",
+    "note": "증감없음",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": 24266.2,
+    "after": 24266.2,
+    "after_kind": "same",
+    "before_raw": "24,266.20",
+    "after_raw": "좌 동",
+    "note": "증감없음",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": 42697.61,
+    "after": 42933.27,
+    "after_kind": "value",
+    "before_raw": "42,697.61",
+    "after_raw": "42,933.27",
+    "note": "증 235.66",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 720,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 324,
+       "unit": "세대",
+       "raw": "행복주택 324세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 276,
+       "unit": "세대",
+       "raw": "국민임대 276세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "영구임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 324세대, 국민임대 276세대, 영구임대 120세대, 6~20층) 및 부대.복리시설"
+    },
+    "before": {
+     "units_total": 720,
+     "units_total_method": "sum_typed",
+     "unit_pairs": [
+      {
+       "type": "행복주택",
+       "count": 324,
+       "unit": "세대",
+       "raw": "행복주택 324세대"
+      },
+      {
+       "type": "국민임대",
+       "count": 276,
+       "unit": "세대",
+       "raw": "국민임대 276세대"
+      },
+      {
+       "type": "영구임대",
+       "count": 120,
+       "unit": "세대",
+       "raw": "영구임대 120세대"
+      }
+     ],
+     "unit_bare": [],
+     "housing_types": [
+      "행복주택",
+      "국민임대",
+      "영구임대"
+     ],
+     "buildings": 4,
+     "raw": "아파트 4개동(행복주택 324세대, 국민임대 276세대, 영구임대 120세대, 6~21층) 및 부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  2,
+  35
+ ],
+ "mode": "table"
+}

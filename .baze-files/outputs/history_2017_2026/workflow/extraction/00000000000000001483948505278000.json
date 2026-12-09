@@ -1,0 +1,120 @@
+{
+ "content_id": "00000000000000001483948505278000",
+ "notice_no": "국토교통부고시 제2017-23호",
+ "date": "2017-01-11",
+ "type": "변경승인",
+ "title": "국토교통부고시제2017-23호(공공주택 건설사업계획변경승인<행정중심복합도시 2-1생활권 M3BL>)",
+ "text_source": "data/pdf_text/00000000000000001483948505278000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "행정중심복합도시 2-1생활권 M3BL 공공주택건설사업",
+   "blocks": [
+    "M3"
+   ],
+   "name_line": 20,
+   "location": {
+    "before": "세종특별자치시 다정동 일원 2-1생활권 내",
+    "after": "좌 동",
+    "lines": [
+     26,
+     27,
+     28
+    ]
+   },
+   "project_area": {
+    "before": 64131.0,
+    "after": 64131.0,
+    "after_kind": "same",
+    "before_raw": "64,131.00",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     29
+    ]
+   },
+   "site_area": {
+    "before": 63674.55,
+    "after": 63674.55,
+    "after_kind": "same",
+    "before_raw": "63,674.55(기부체납 456.45)",
+    "after_raw": "좌 동",
+    "note": "-",
+    "lines": [
+     30
+    ]
+   },
+   "floor_area": {
+    "before": 139986.19,
+    "after": 141049.87,
+    "after_kind": "value",
+    "before_raw": "139,986.19",
+    "after_raw": "141,049.87",
+    "note": "증 1,063.68",
+    "lines": [
+     31
+    ]
+   },
+   "scale": {
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1080,
+     "units_total_method": "bare",
+     "unit_pairs": [
+      {
+       "type": "복리시설 감",
+       "count": 33,
+       "unit": "세대",
+       "raw": "복리시설 감 33세대"
+      }
+     ],
+     "unit_bare": [
+      {
+       "count": 1080,
+       "unit": "세대",
+       "raw": "1,080세대"
+      }
+     ],
+     "housing_types": [
+      "복리시설 감"
+     ],
+     "buildings": 14,
+     "raw": "아파트 14개동 (1,080세대, 및 부대.복리시설 감 33세대 철근콘크리트 벽식구조"
+    },
+    "before": {
+     "units_total": 1113,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1113,
+       "unit": "세대",
+       "raw": "1,113세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 11,
+     "raw": "아파트 11개동 (1,113세대, 13~26층) 및 부대.복리시설 15~29층)"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  14,
+  43
+ ],
+ "mode": "table"
+}

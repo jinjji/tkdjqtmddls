@@ -1,0 +1,90 @@
+{
+ "content_id": "00000000000000001546932582021000",
+ "notice_no": "국토교통부고시 제2018-1038호",
+ "date": "2019-01-10",
+ "type": "최초승인",
+ "title": "국토교통부고시제2018-1038호(아산탕정2 A-2블럭 공공주택건설〈신혼희망타운〉 사업계획 승인)",
+ "text_source": "data/pdf_text_supplement/00000000000000001546932582021000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "아산탕정 택지개발사업지구 내 2-A2BL 공공주택건설공사(신혼희망타운)",
+   "blocks": [
+    "A2",
+    "A-2"
+   ],
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "충남 천안시 불당·백석·신방동 및 아산시 배방읍·탕정면 일원 아산탕정 택지개발사업지구 내 2-A2BL",
+    "lines": [
+     16,
+     17
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 49468.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "49,468.00m2",
+    "note": null,
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 49468.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "49,468.00m2",
+    "note": null,
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 125294.9,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "125,294.90m2",
+    "note": null,
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21
+    ],
+    "note": null,
+    "after": {
+     "units_total": 1072,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1072,
+       "unit": "세대",
+       "raw": "1,072세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 10,
+     "raw": "아파트 10개동(1,072세대, 16~29층) 및 부대.복리시설"
+    },
+    "before": null
+   },
+   "table_columns": null
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  5,
+  26
+ ],
+ "mode": "single"
+}

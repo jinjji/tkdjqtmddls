@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001794214017128000",
+ "notice_no": "국토교통부고시 제2026-630호",
+ "date": "2026-11-13",
+ "type": "변경승인",
+ "title": "국토교통부고시제2026-630호(공공주택건설 사업계획 변경승인(고양창릉 S-2BL))",
+ "text_source": "data/pdf_text/I0000000000000001794214017128000.txt",
+ "status": "ok",
+ "reasons": [],
+ "targets": [
+  {
+   "project_name": "(변경)",
+   "blocks": [
+    "S-2"
+   ],
+   "name_line": 12,
+   "location": {
+    "before": "고양시 덕양구 도내동 일원 공공주택지구 내 S-2BL)",
+    "after": "좌동",
+    "lines": [
+     30,
+     31,
+     32
+    ]
+   },
+   "project_area": {
+    "before": 47150.0,
+    "after": 47150.0,
+    "after_kind": "same",
+    "before_raw": "47,150.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     33
+    ]
+   },
+   "site_area": {
+    "before": 47150.0,
+    "after": 47150.0,
+    "after_kind": "same",
+    "before_raw": "47,150.00",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     34
+    ]
+   },
+   "floor_area": {
+    "before": 158706.12,
+    "after": 158706.12,
+    "after_kind": "same",
+    "before_raw": "158,706.12",
+    "after_raw": "좌동",
+    "note": "-",
+    "lines": [
+     35
+    ]
+   },
+   "scale": {
+    "lines": [
+     36,
+     37,
+     38,
+     39
+    ],
+    "note": "-",
+    "after": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "좌동"
+    },
+    "before": {
+     "units_total": 1057,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 1057,
+       "unit": "세대",
+       "raw": "1,057세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 15,
+     "raw": "공동주택 15개동(1,057세대, 지하2층~지상29층) 및 부대.복리시설 철근콘크리트"
+    },
+    "after_same_as_before": true
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
+  }
+ ],
+ "section": "header",
+ "section_lines": [
+  1,
+  49
+ ],
+ "mode": "table"
+}
