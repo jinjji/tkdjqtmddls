@@ -1,0 +1,3770 @@
+{
+ "district": "인천검단",
+ "notice_count": 51,
+ "target_count": 54,
+ "records": [
+  {
+   "content_id": "00000000000000001534491590781000",
+   "notice_no": "국토교통부고시 제2018-509호",
+   "date": "2018-08-21",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA18-1BL",
+   "project_name": "인천검단 AA18-1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001534491587819000&tocId=00000000000000001534491590781000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-509%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA18-1BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA181",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001534491590781000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001534491590781000.txt",
+     "lines": [
+      39,
+      54
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 승인(인천검단 AA18-1BL)",
+      "마. 사 업 규 모 : 아파트 3개동(행복주택 854세대, 10∼20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 20,937.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546560841221000",
+   "notice_no": "국토교통부고시 제2018-976호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA18-2BL",
+   "project_name": "인천검단 AA18-2BL 공공주택건설사업(국민임대‧영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560841221000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-976%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA18-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA182",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560841221000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560841221000.txt",
+     "lines": [
+      20,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천검단 AA18-2BL)",
+      "ㅇ 사 업 면 적 : 29,404.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001553838014541000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결 보류",
+   "reason": "AA-9BL 기정 1,952세대·47,490㎡ 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001553838014541000",
+     "source_path": "data/pdf_text_supplement/00000000000000001553838014541000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      5,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-148호",
+      "공공주택(행복주택)건설사업계획 변경승인(인천검단 AA-9BL)",
+      "「공공주택 특별법』 제35조제1항에 따라 인천검단 택지개발사업지구 내 AA-9BL 공공주택(행복주",
+      "택) 건설사업계획을 변경승인 하였기에 다음과 같이 고시합니다.",
+      "2019년 4월 2일",
+      "국토교통부장관",
+      "1. 사업명 : 인천검단 택지개발사업지구 내 AA-9BL 공공주택(행복주택) 건설사업",
+      "2. 사업시행자",
+      "○ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 박상우",
+      "○ 주소 : 경남 진주시 충의로 19 (충무공동)",
+      "3. 사업개요",
+      "구분  정  변  경  비  고",
+      "인천광역시 서구 당하동,  인천광역시 서구 당하동,",
+      "불로동, 원당동, 마전동 일원  불로동, 원당동, 마전동 일원  -",
+      "가. 대지위치",
+      "검단새빛도시  인천검단 택지개발사업지구",
+      "택지개발사업지구 내 AA-9BL  내 AA-9BL",
+      "나. 사업면적(m)  47,490.00  47,962.00  증 472.00",
+      "다. 대지면적(m)  47,490.00  47,962.00  증 472.00",
+      "라. 연면적(m)  108,575.26  112,865.55  증 4,290.29",
+      "아파트 7개동 (행복주택  아파트 7개동 (행복주택 1,942,",
+      "마. 사업규모  1,952세 대, 18~25층) 및  세대, 15~25층) 및  -",
+      "부대 • 복리시설  부대 • 복리시설",
+      "바.구조  철근콘크리트 벽식구조  좌동",
+      "4. 사업비 : (기정) 201,637,109천원 (주택도시기금 72,106,880천원)",
+      "(변경) 226,943,130천원 (주택도시기금 71,737,480천원)",
+      "5. 사업기간 : 2015. 12. ~ 2021. 12.",
+      "기타: 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부에 비치",
+      "(032-890-5363) 하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "AA-9BL 기정 1,952세대·47,490㎡의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-148호",
+   "date": "2019-04-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001553838012211000&tocId=00000000000000001553838014541000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-148%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA-9BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA-9BL",
+   "project_name": "인천검단 택지개발사업지구 내 AA-9BL 공공주택(행복주택) 건설사업",
+   "project_id": "인천검단|AA-9BL"
+  },
+  {
+   "content_id": "00000000000000001578273328862000",
+   "notice_no": "국토교통부고시 제2019-1012호",
+   "date": "2020-01-07",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A11-1BL",
+   "project_name": "인천검단지구 1-A11-1BL 공공주택(보금자리주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273328862000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1012%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8%EC%A7%80%EA%B5%AC+1-A11-1BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A111",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-910",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-910호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273328862000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328862000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택(보금자리주택) 건설사업계획 승인취소(인천검단지구 1-A11-1BL)",
+      "국토교통부고시 제2013-910호(2013.12.31.)로 승인 고시된 인천검단지구 1-A11-1BL 공공주택(보금"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001578273328909000",
+   "notice_no": "국토교통부고시 제2019-1013호",
+   "date": "2020-01-07",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA5BL",
+   "project_name": "인천검단 AA5BL 공동주택 건설사업(영구임대, 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273328909000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1013%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA5BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273328909000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328909000.txt",
+     "lines": [
+      3,
+      33
+     ],
+     "excerpts": [
+      "공공주택(보금자리주택) 건설사업계획 승인취소(인천검단지구 1-A11-1BL)",
+      "ㅇ 사 업 면 적 : 32,871.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001578273328960000",
+   "notice_no": "국토교통부고시 제2019-1014호",
+   "date": "2020-01-07",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A21-2BL",
+   "project_name": "인천검단지구 1-A21-2BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273328960000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1014%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+1-A21-2BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A212",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-912",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-912호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273328960000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328960000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "보금자리주택 건설사업계획 승인 취소(인천검단 1-A21-2BL)",
+      "국토교통부 고시 제2013-912호(2013.12.31.)로 승인 고시된 보금자리주택건설사업계획에 대하여"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001578273329003000",
+   "notice_no": "국토교통부고시 제2019-1015호",
+   "date": "2020-01-07",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업(국민임대/영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273329003000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1015%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA10-2BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA102",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273329003000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273329003000.txt",
+     "lines": [
+      3,
+      35
+     ],
+     "excerpts": [
+      "보금자리주택 건설사업계획 승인 취소(인천검단 1-A21-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(국민임대/영구임대 총 1,188세대, 25층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 39,377.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001578273329040000",
+   "notice_no": "국토교통부고시 제2019-1016호",
+   "date": "2020-01-07",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA19BL",
+   "project_name": "인천검단 AA19BL 공공주택건설사업(영구임대, 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273329040000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1016%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA19BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA19",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273329040000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273329040000.txt",
+     "lines": [
+      3,
+      14
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천검단 AA19BL)",
+      "ㅇ 사 업 면 적 : 43,767.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001578383329833000",
+   "notice_no": "국토교통부고시 제2020-2호",
+   "date": "2020-01-09",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA34BL",
+   "project_name": "인천검단 AA34BL 공공주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578383328852000&tocId=00000000000000001578383329833000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-2%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA34BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA34",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578383329833000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578383329833000.txt",
+     "lines": [
+      31,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천검단 AA34BL)",
+      "ㅇ 사 업 규 모 : 아파트 16개동(국민임대 1,746세대, 25층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 55,778.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001579761497080000",
+   "notice_no": "국토교통부고시 제2020-40호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A21-1BL",
+   "project_name": "인천검단 1-A21-1BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761497080000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A21-1BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A211",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1395",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1395호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761497080000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761497080000.txt",
+     "lines": [
+      37,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A21-1BL 등 2개블록)",
+      "1-A21-1BL 공공주택건설 사업계획 및 국토해양부고시 제2009-1395호(2010.1.6.)로 승인 고시된 인천"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001579761497080000",
+   "notice_no": "국토교통부고시 제2020-40호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A33-1BL",
+   "project_name": "인천검단 1-A33-1BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761497080000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A21-1BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 1,
+   "district": "인천검단",
+   "project_id": "인천검단|1A331",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1395",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1395호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761497080000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761497080000.txt",
+     "lines": [
+      37,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A21-1BL 등 2개블록)",
+      "1-A21-1BL 공공주택건설 사업계획 및 국토해양부고시 제2009-1395호(2010.1.6.)로 승인 고시된 인천"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001603092170240000",
+   "notice_no": "국토교통부고시 제2020-729호",
+   "date": "2020-10-21",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA34BL",
+   "project_name": "인천검단 AA34BL 공공주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603092169742000&tocId=00000000000000001603092170240000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-729%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%29%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA34BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA34",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1746.0,
+     "current_before": 1746.0,
+     "current_after": 1746.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": 55778.0,
+     "current_after": 55778.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": 55778.0,
+     "current_after": 55778.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 131803.61,
+     "current_before": 131803.61,
+     "current_after": 131692.0
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001578383329833000",
+    "notice_no": "국토교통부고시 제2020-2호",
+    "date": "2020-01-09",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603092170240000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603092170240000.txt",
+     "lines": [
+      29,
+      47
+     ],
+     "excerpts": [
+      "공공주택(국민임대)건설 사업계획 변경승인(인천검단 AA34BL)",
+      "마. 사업규모     (국민임대 1,746세대, 25층 이하)               좌동                  -",
+      "나. 사업면적(㎡)         55,778.00                    좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001578383329833000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578383329833000.txt",
+     "lines": [
+      31,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천검단 AA34BL)",
+      "ㅇ 사 업 규 모 : 아파트 16개동(국민임대 1,746세대, 25층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 55,778.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608509782802000",
+   "notice_no": "국토교통부고시 제2020-992호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A13-2BL",
+   "project_name": "인천검단지구 1-A13-2BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782802000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A45-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A132",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-911",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-911호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782802000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782802000.txt",
+     "lines": [
+      3,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A45-1BL 등 3개블록)",
+      "단 택지개발사업지구 내 舊 1-A46-1BL 공공주택건설 사업계획, 국토교통부고시 제2013-911호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608509782802000",
+   "notice_no": "국토교통부고시 제2020-992호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A45-1BL",
+   "project_name": "인천검단 택지개발사업지구 내 1-A45-1BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782802000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A45-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 1,
+   "district": "인천검단",
+   "project_id": "인천검단|1A451",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-911",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-911호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782802000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782802000.txt",
+     "lines": [
+      3,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A45-1BL 등 3개블록)",
+      "단 택지개발사업지구 내 舊 1-A46-1BL 공공주택건설 사업계획, 국토교통부고시 제2013-911호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608509782802000",
+   "notice_no": "국토교통부고시 제2020-992호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A46-1BL",
+   "project_name": "인천검단 택지개발사업지구 내 1-A46-1BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782802000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A45-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 2,
+   "district": "인천검단",
+   "project_id": "인천검단|1A461",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-911",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-911호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782802000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782802000.txt",
+     "lines": [
+      3,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A45-1BL 등 3개블록)",
+      "단 택지개발사업지구 내 舊 1-A46-1BL 공공주택건설 사업계획, 국토교통부고시 제2013-911호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609217116079000",
+   "notice_no": "국토교통부고시 제2020-1101호",
+   "date": "2020-12-30",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A28-2BL",
+   "project_name": "인천감단 택지개발사업지구 내 1-A28-2BL 보금자리 주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217116079000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1101%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC+%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+1-A28-2BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A282",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-913",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-913호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217116079000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116079000.txt",
+     "lines": [
+      27,
+      28
+     ],
+     "excerpts": [
+      "보금자리 주택건설 사업계획 승인 취소(인천검단 1-A28-2BL)",
+      "국토교통부고시 제2013-913호(2013.12.31)로 승인(변경) 고시된 인천검단 택지개발사업지구 내"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609217116121000",
+   "notice_no": "국토교통부고시 제2020-1102호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA21BL",
+   "project_name": "인천검단 AA21BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217116121000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1102%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA21BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA21",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217116121000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116121000.txt",
+     "lines": [
+      9,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천검단 AA21BL)",
+      "ㅇ 사 업 면 적 : 76,060.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609892709598000",
+   "notice_no": "국토교통부고시 제2020-1212호",
+   "date": "2021-01-07",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A27-1BL",
+   "project_name": "인천감단 택지개발사업지구 내 1-A27-1BL 보금자리 주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709598000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1212%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC+%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+1-A27-1BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A271",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1394",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1394호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709598000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709598000.txt",
+     "lines": [
+      13,
+      14
+     ],
+     "excerpts": [
+      "보금자리 주택건설 사업계획 승인 취소(인천검단 1-A27-1BL)",
+      "국토해양부고시 제2009-1394호(2010.01.06)로 승인(변경) 고시된 인천검단 택지개발사업지구 내"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609892709639000",
+   "notice_no": "국토교통부고시 제2020-1213호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA13-1BL",
+   "project_name": "인천검단 AA13-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709639000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1213%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA13-1BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA131",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709639000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709639000.txt",
+     "lines": [
+      13,
+      51
+     ],
+     "excerpts": [
+      "보금자리 주택건설 사업계획 승인 취소(인천검단 1-A27-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(702세대, 22∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 42,566.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609892709679000",
+   "notice_no": "국토교통부고시 제2020-1214호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA13-2BL",
+   "project_name": "인천검단 AA13-2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709679000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1214%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA13-2BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA132",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709679000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709679000.txt",
+     "lines": [
+      3,
+      35
+     ],
+     "excerpts": [
+      "ㅇ 대 지 위 치 : 인천광역시 서구 원당동, 당하동, 블로동, 마전동 일원 인천검단지구",
+      "ㅇ 사 업 규 모 : 아파트 10개동(964세대, 20～25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 57,531.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001610006681461000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA10-2BL 기정 1,188세대·39,377㎡·88,445.49㎡가 일치한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001610006681461000",
+     "source_path": "data/pdf_text/00000000000000001610006681461000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      53
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2021-9호",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA10-2BL)",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 AA10-2BL 영구임대, 국민임대 건설사업",
+      "계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "   2021년 1월 11일",
+      "              국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 직무대행 장충모",
+      " ㅇ 주    소 : 경상남도 진주시 충의로 19       (진주시 충무공동 227-2)",
+      "3. 사업개요",
+      "       구분               기정                           변 경                   비고",
+      "가. 대지위치       인천검단 택지개발지구 내 AA10-2BL                 좌 동                      -",
+      "나. 사업면적(㎡)            39,377.00                     38,625.00              감 752",
+      "다. 대지면적(㎡)            39,377.00                     38,625.00              감 752",
+      "라. 연 면 적(㎡)           88,445.49                     86,476.74            감 1,968.75",
+      "              아파트6개동(국민임대890세대,             아파트 6개동(국민임대 854세대,",
+      "마. 사업규모       영구임대 298세대, 25층 이하)           영구임대 298세대, 24층 이하)               -",
+      "                    및 부대‧복리시설                     및 부대‧복리시설",
+      "바. 구     조        철근콘크리트 벽식구조                         좌동                      -",
+      "                                      103",
+      "  제19916호                         관           보                 2021. 1. 11.(월요일)",
+      "4. 사      업    비 :   (기정) 189,342,156천원 (주택도시기금 58,496,616천원)",
+      "                     (변경) 192,505,436천원 (주택도시기금 56,198,880천원)",
+      "5. 사 업 기 간 : (기정) 사업승인 고시일 ～ 2022. 12.",
+      "                     (변경) 사업승인 고시일 ～ 2023. 12.",
+      "6. 기                      타 : 관계 도서는 인천시 건축계획과 및 한국토지주택공사 인천지역본부",
+      "       (032-890-5363)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 함"
+     ]
+    },
+    {
+     "content_id": "00000000000000001578273329003000",
+     "source_path": "data/pdf_text/00000000000000001578273329003000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      41
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-1015호",
+      "                    공공주택건설 사업계획 승인(인천검단 AA10-2BL)",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발사업지구 내 AA10-2BL 공공주",
+      "택건설 사업 계획을 승인하였기에 다음과 같이 고시합니다.",
+      "    2020년 1월 7일",
+      "               국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업(국민임대/영구임대)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 변창흠",
+      " ㅇ 주    소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      " ㅇ 대 지 위 치 : 인천검단 택지개발사업지구 내 AA10-2BL",
+      " ㅇ 사 업 면 적 : 39,377.00㎡",
+      " ㅇ 대 지 면 적 : 39,377.00㎡",
+      " ㅇ 연    면 적 : 88,445.49㎡",
+      " ㅇ 사 업 규 모 : 아파트 6개동(국민임대/영구임대 총 1,188세대, 25층 이하) 및 부대‧복리시설",
+      " ㅇ 구        조 : 철근콘크리트구조 외",
+      "4. 사 업 비 : 189,342,156천원 (주택도시기금: 58,496,616천원)",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 12.",
+      "6. 기 타 : 관계 도서는 인천광역시 건축계획과, 서구청 건축과 및 한국토지주택공사 인천지역본부",
+      "  (032-890-5800)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 함",
+      "                                      181",
+      "   제19663호                       관          보       2020. 1. 7.(화요일)"
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001578273329003000",
+    "target_index": 0,
+    "date": "2020-01-07",
+    "notice_no": "국토교통부고시 제2019-1015호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-9호",
+   "date": "2021-01-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001610006679958000&tocId=00000000000000001610006681461000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-9%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA10-2BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_id": "인천검단|AA102"
+  },
+  {
+   "content_id": "I0000000000000001617241764426000",
+   "notice_no": "국토교통부고시 제2021-294호",
+   "date": "2021-04-06",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA13-1BL",
+   "project_name": "인천검단 AA13-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001617343524196000&tocId=I0000000000000001617241764426000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA13-1BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA131",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 702.0,
+     "current_before": 702.0,
+     "current_after": 702.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 42566.0,
+     "current_before": 42566.0,
+     "current_after": 42566.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 42566.0,
+     "current_before": 42566.0,
+     "current_after": 42566.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 107723.71,
+     "current_before": 107723.71,
+     "current_after": 108354.98
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609892709639000",
+    "notice_no": "국토교통부고시 제2020-1213호",
+    "date": "2021-01-07",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001617241764426000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001617241764426000.txt",
+     "lines": [
+      3,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천검단 AA13-1BL)",
+      "아파트 7개동(702세대, 22∼25층) 및 부대ㆍ복",
+      "나. 사업면적(㎡)                  42,566.00              좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609892709639000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709639000.txt",
+     "lines": [
+      13,
+      51
+     ],
+     "excerpts": [
+      "보금자리 주택건설 사업계획 승인 취소(인천검단 1-A27-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(702세대, 22∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 42,566.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001617241964047000",
+   "notice_no": "국토교통부고시 제2021-295호",
+   "date": "2021-04-06",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA13-2BL",
+   "project_name": "인천검단 AA13-2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001617343524196000&tocId=I0000000000000001617241964047000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA13-2BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA132",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 964.0,
+     "current_before": 964.0,
+     "current_after": 964.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 57531.0,
+     "current_before": 57531.0,
+     "current_after": 57531.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 57531.0,
+     "current_before": 57531.0,
+     "current_after": 57531.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 149136.83,
+     "current_before": 149136.83,
+     "current_after": 149702.78
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609892709679000",
+    "notice_no": "국토교통부고시 제2020-1214호",
+    "date": "2021-01-07",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001617241964047000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001617241964047000.txt",
+     "lines": [
+      3,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천검단 AA13-2BL)",
+      "아파트 10개동(964세대,",
+      "나. 사업면적(㎡)                57,531.00                좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609892709679000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709679000.txt",
+     "lines": [
+      3,
+      35
+     ],
+     "excerpts": [
+      "ㅇ 대 지 위 치 : 인천광역시 서구 원당동, 당하동, 블로동, 마전동 일원 인천검단지구",
+      "ㅇ 사 업 규 모 : 아파트 10개동(964세대, 20～25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 57,531.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA-9BL 1,942세대·47,962㎡와 기정 종료월 2021.12가 앞선 변경 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      205
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-931호",
+      "인천검단 택지개발사업",
+      "                 인천광역시 서구 당하동, 원당동 일원",
+      "지구 내 AA-9BL 공공                                                    아파트 7개동(행복주택 1,942    ’15.12∼",
+      "                   (인천검단 택지개발사업지구 내        47,962.00 47,962.00                                       좌동",
+      "주택 건설사업(행복주                                                          호) 및 부대복리시설         ’21.12,",
+      "                          AA-9BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001553838014541000",
+     "source_path": "data/pdf_text_supplement/00000000000000001553838014541000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      5,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-148호",
+      "공공주택(행복주택)건설사업계획 변경승인(인천검단 AA-9BL)",
+      "「공공주택 특별법』 제35조제1항에 따라 인천검단 택지개발사업지구 내 AA-9BL 공공주택(행복주",
+      "택) 건설사업계획을 변경승인 하였기에 다음과 같이 고시합니다.",
+      "2019년 4월 2일",
+      "국토교통부장관",
+      "1. 사업명 : 인천검단 택지개발사업지구 내 AA-9BL 공공주택(행복주택) 건설사업",
+      "2. 사업시행자",
+      "○ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 박상우",
+      "○ 주소 : 경남 진주시 충의로 19 (충무공동)",
+      "3. 사업개요",
+      "구분  정  변  경  비  고",
+      "인천광역시 서구 당하동,  인천광역시 서구 당하동,",
+      "불로동, 원당동, 마전동 일원  불로동, 원당동, 마전동 일원  -",
+      "가. 대지위치",
+      "검단새빛도시  인천검단 택지개발사업지구",
+      "택지개발사업지구 내 AA-9BL  내 AA-9BL",
+      "나. 사업면적(m)  47,490.00  47,962.00  증 472.00",
+      "다. 대지면적(m)  47,490.00  47,962.00  증 472.00",
+      "라. 연면적(m)  108,575.26  112,865.55  증 4,290.29",
+      "아파트 7개동 (행복주택  아파트 7개동 (행복주택 1,942,",
+      "마. 사업규모  1,952세 대, 18~25층) 및  세대, 15~25층) 및  -",
+      "부대 • 복리시설  부대 • 복리시설",
+      "바.구조  철근콘크리트 벽식구조  좌동",
+      "4. 사업비 : (기정) 201,637,109천원 (주택도시기금 72,106,880천원)",
+      "(변경) 226,943,130천원 (주택도시기금 71,737,480천원)",
+      "5. 사업기간 : 2015. 12. ~ 2021. 12.",
+      "기타: 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부에 비치",
+      "(032-890-5363) 하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001553838014541000",
+    "target_index": 0,
+    "date": "2019-04-02",
+    "notice_no": "국토교통부고시 제2019-148호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단 택지개발사업지구",
+   "block": "AA-9BL",
+   "project_name": "인천검단 택지개발사업지구 AA-9BL 공공주택 건설사업(행복주택)",
+   "project_id": "인천검단|AA-9BL"
+  },
+  {
+   "content_id": "I0000000000000001636678789122000",
+   "notice_no": "국토교통부고시 제2021-1237호",
+   "date": "2021-11-17",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A14-1BL",
+   "project_name": "인천검단지구 1-A14-1BL 보금자리주택건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001636955558328000&tocId=I0000000000000001636678789122000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A1-A14-1BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A141",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-914",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-914호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001636678789122000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001636678789122000.txt",
+     "lines": [
+      3,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊1-A14-1BL)",
+      "국토교통부고시 제2013-914호(2013.12.31.)로 승인 고시된 인천검단 택지개발사업지구 내 舊"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001636678933204000",
+   "notice_no": "국토교통부고시 제2021-1238호",
+   "date": "2021-11-17",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA6BL",
+   "project_name": "인천검단 AA6BL 민간참여 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001636955558328000&tocId=I0000000000000001636678933204000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA6BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001636678933204000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001636678933204000.txt",
+     "lines": [
+      3,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(인천검단 AA6BL)",
+      "마. 사업규모               아파트 13개동(822세대, 15층) 및 부대ㆍ복리시설    -",
+      "나. 사업면적(㎡)                        40,514.00             -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001636695258010000",
+   "notice_no": "국토교통부고시 제2021-1240호",
+   "date": "2021-11-17",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA34BL",
+   "project_name": "인천검단 AA34BL 공공주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001636955558328000&tocId=I0000000000000001636695258010000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA34BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA34",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1746.0,
+     "current_before": 1746.0,
+     "current_after": 1746.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": 55778.0,
+     "current_after": 55778.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": 55778.0,
+     "current_after": 55778.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 131692.0,
+     "current_before": 131692.0,
+     "current_after": 131981.99
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001603092170240000",
+    "notice_no": "국토교통부고시 제2020-729호",
+    "date": "2020-10-21",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001636695258010000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001636695258010000.txt",
+     "lines": [
+      3,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 경미한 변경 신고 고시(인천검단 AA34BL)",
+      "마. 사업규모        (국민임대 1,746세대, 25층 이하)      좌 동             -",
+      "나. 사업면적(㎡)            55,778.00            좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001603092170240000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603092170240000.txt",
+     "lines": [
+      29,
+      47
+     ],
+     "excerpts": [
+      "공공주택(국민임대)건설 사업계획 변경승인(인천검단 AA34BL)",
+      "마. 사업규모     (국민임대 1,746세대, 25층 이하)               좌동                  -",
+      "나. 사업면적(㎡)         55,778.00                    좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001639556498665000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결 보류",
+   "reason": "AA21BL 76,060㎡는 맞지만 최초승인 연면적 127,614.11㎡와 현행 기정 182,494.57㎡가 다르다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001639556498665000",
+     "source_path": "data/pdf_text/I0000000000000001639556498665000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      38
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1368호",
+      "              공공주택건설 사업계획변경 변경승인(인천검단 AA21BL)",
+      " 『공공주택특별법』제35조제1항에 따라 인천검단 AA21BL 공공주택 건설사업(공공분양) 계획을 변경승인 하였기",
+      "에 다음과 같이 고시합니다.",
+      "   2021년 12월 20일",
+      "               국토교통부 장관",
+      "1. 사 업 명 : 인천검단 AA21BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김 현 준",
+      "ㅇ 주 소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "    구분                    기정                           변경               비고",
+      "              인천광역시 서구 원당동, 당하동, 불로",
+      "가. 대지위치(㎡)    동, 마전동 일원 인천검단지구                         좌동",
+      "              (인천검단 공공주택지구 내 AA21BL)",
+      "나. 사업면적(㎡)              76,060.00                      좌동",
+      "다. 대지면적(㎡)              76,060.00                      좌동",
+      "라. 연 면 적(㎡)             182,494.57                   192,614.40",
+      "              아파트 14개동(1,224세대,14~20층) 및   아파트 13개동(1,224세대,15~20층) 및",
+      "마. 사업규모       부대․복리시설                      부대․복리시설",
+      "              총 공공분양 1,224세대               총 공공분양 1,224세대",
+      "바. 구 조        철근콘크리트 벽식구조                              좌동",
+      "4. 사 업 비 : 470,014,930천원 (주택도시기금 91,800,000천원)",
+      "5. 사업기간 : 사업승인고시일 ～ 2024. 12.",
+      "6. 기 타: 관계 도서는 인천광역시 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에 비",
+      "  치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217116121000",
+     "source_path": "data/pdf_text/00000000000000001609217116121000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      8,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-1102호",
+      "                    공공주택건설 사업계획 승인(인천검단 AA21BL)",
+      "『공공주택특별법』제35조제1항에 따라 인천검단 AA21BL 공공주택 건설사업(공공분양) 계획을",
+      "승인하였기에 다음과 같이 고시합니다.",
+      "   2020년 12월 30일",
+      "               국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA21BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 직무대행 장 충 모",
+      " ㅇ 주   소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      " ㅇ 대 지 위 치 : 인천광역시 서구 원당동, 당하동, 블로동, 마전동 일원 인천검단지구",
+      "              (인천검단 공공주택지구 내 AA21BL)",
+      " ㅇ 사 업 면 적 : 76,060.00㎡",
+      " ㅇ 대 지 면 적 : 76,060.00㎡",
+      " ㅇ 연   면 적 : 127,614.11㎡",
+      " ㅇ 사 업 규 모 : 아파트 14개동(14∼20층) 및 부대․복리시설",
+      " ㅇ 구       조 : 철근콘크리트 벽식구조",
+      "4. 사 업 비 : 450,751,480천원 (주택도시기금 91,800,000천원)",
+      "5. 사업기간 : 사업승인고시일 ～ 2024. 11.",
+      "6. 기 타: 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에",
+      "       비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "followup": "연면적과 기정 세대수를 대조할 중간 변경 또는 원문 정정을 확인한다.",
+   "basis": "텍스트 대조",
+   "candidates": [
+    {
+     "content_id": "00000000000000001609217116121000",
+     "target_index": 0,
+     "date": "2020-12-30",
+     "notice_no": "국토교통부고시 제2020-1102호"
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-1368호",
+   "date": "2021-12-20",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639645436861000&tocId=I0000000000000001639556498665000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA21BL%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA21BL",
+   "project_name": "인천검단 AA21BL 공공주택 건설사업(공공분양)",
+   "project_id": "인천검단|AA21BL"
+  },
+  {
+   "content_id": "I0000000000000001641038991270000",
+   "notice_no": "국토교통부고시 제2021-1546호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA35-2BL",
+   "project_name": "인천검단 AA35-2BL 공공주택 건설사업(국민,영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641038991270000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA35-2BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA352",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641038991270000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641038991270000.txt",
+     "lines": [
+      3,
+      16
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천검단 AA35-2BL)",
+      "ㅇ 사 업 면 적 : 42,492.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001641109203066000",
+   "notice_no": "국토교통부고시 제2021-1511호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "인천검단",
+   "block": "AA35-1BL",
+   "project_name": "인천검단 AA35-1BL 공공주택 건설공사(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641109203066000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA35-1BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA351",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641109203066000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641109203066000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(인천검단 AA35-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(행복주택 855세대, 29층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 30,257.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001653624857130000",
+   "notice_no": "국토교통부고시 제2022-290호",
+   "date": "2022-06-02",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA34BL",
+   "project_name": "인천검단지구 택지개발사업 내 AA34BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001653892306247000&tocId=I0000000000000001653624857130000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA34BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA34",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1746.0,
+     "current_before": 1746.0,
+     "current_after": 1746.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": 55778.0,
+     "current_after": 55778.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": 55778.0,
+     "current_after": 55778.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 131981.99,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001636695258010000",
+    "notice_no": "국토교통부고시 제2021-1240호",
+    "date": "2021-11-17",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001653624857130000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001653624857130000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천검단 AA34BL)",
+      "(인천광역시 택지개발사업지구 내   55,778.00   55,778.00   1,746세대, 25층이하) 및"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001636695258010000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001636695258010000.txt",
+     "lines": [
+      3,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 경미한 변경 신고 고시(인천검단 AA34BL)",
+      "마. 사업규모        (국민임대 1,746세대, 25층 이하)      좌 동             -",
+      "나. 사업면적(㎡)            55,778.00            좌 동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001656391027057000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA10-2BL 1,152세대·38,625㎡·86,476.74㎡가 일치한다. 경미한 변경으로 차수를 유지한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001656391027057000",
+     "source_path": "data/pdf_text/I0000000000000001656391027057000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-381호",
+      "               공공주택건설 사업계획 경미한 변경 (인천검단 AA10-2BL)",
+      " 『공공주택 특별법』제35조제1항 및『주택법』제15조제4항에 따라 인천검단 AA10-2BL 공공주택건설(영구",
+      "임대, 국민임대) 사업계획에 대하여 경미한 사항 변경을 다음과 같이 고시합니다.",
+      "   2022년 07월 01일",
+      "                   국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+      "2. 사업시행자",
+      "           구   분                     기   정                 변     경     비고",
+      "  시행자의 명칭 및 대표자 성명        한국토지주택공사 사장 직무대행 장충모     한국토지주택공사 사장 김현준",
+      "           주   소          경상남도 진주시 충의로 19 (충무공동)            좌 동",
+      "3. 사업개요",
+      "           구   분                     기   정                 변     경     비고",
+      "                        인천검단 택지개발지구 내",
+      "  가. 대지위치                                             좌 동               -",
+      "               공공주택건설 사업계획 경미한 변경 (인천검단 AA10-2BL)",
+      "  나. 사업면적(㎡)                 38,625.00                좌 동",
+      "  다. 대지면적(㎡)                 38,625.00                좌 동",
+      "  라. 연 면 적(㎡)                86,476.74               86,567.69       증 90.95",
+      "                        아파트 6개동(국민임대         아파트 6개동(국민임대 854세대,",
+      "  마. 사업규모              854세대, 영구임대 298세대,     영구임대 298세대, 24층 이하)",
+      "                      24층 이하) 및 부대 복리시설            및 부대 복리시설",
+      "  바. 구     조            철근콘크리트 벽식구조                    좌동               -",
+      "4. 사   업   비 :     192,505,436천원 (주택도시기금 56,198,880천원) (변경없음)",
+      "5. 사 업 기 간 : 2019. 12. ～ 2023. 12. (변경없음)",
+      "6. 기           타 : 관계 도서는 인천시 건축계획과 및 한국토지주택공사 인천지역본부(032-890-536",
+      "                   3)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 함. 끝."
+     ]
+    },
+    {
+     "content_id": "00000000000000001610006681461000",
+     "source_path": "data/pdf_text/00000000000000001610006681461000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      53
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2021-9호",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA10-2BL)",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 AA10-2BL 영구임대, 국민임대 건설사업",
+      "계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "   2021년 1월 11일",
+      "              국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 직무대행 장충모",
+      " ㅇ 주    소 : 경상남도 진주시 충의로 19       (진주시 충무공동 227-2)",
+      "3. 사업개요",
+      "       구분               기정                           변 경                   비고",
+      "가. 대지위치       인천검단 택지개발지구 내 AA10-2BL                 좌 동                      -",
+      "나. 사업면적(㎡)            39,377.00                     38,625.00              감 752",
+      "다. 대지면적(㎡)            39,377.00                     38,625.00              감 752",
+      "라. 연 면 적(㎡)           88,445.49                     86,476.74            감 1,968.75",
+      "              아파트6개동(국민임대890세대,             아파트 6개동(국민임대 854세대,",
+      "마. 사업규모       영구임대 298세대, 25층 이하)           영구임대 298세대, 24층 이하)               -",
+      "                    및 부대‧복리시설                     및 부대‧복리시설",
+      "바. 구     조        철근콘크리트 벽식구조                         좌동                      -",
+      "                                      103",
+      "  제19916호                         관           보                 2021. 1. 11.(월요일)",
+      "4. 사      업    비 :   (기정) 189,342,156천원 (주택도시기금 58,496,616천원)",
+      "                     (변경) 192,505,436천원 (주택도시기금 56,198,880천원)",
+      "5. 사 업 기 간 : (기정) 사업승인 고시일 ～ 2022. 12.",
+      "                     (변경) 사업승인 고시일 ～ 2023. 12.",
+      "6. 기                      타 : 관계 도서는 인천시 건축계획과 및 한국토지주택공사 인천지역본부",
+      "       (032-890-5363)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 함"
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001610006681461000",
+    "target_index": 0,
+    "date": "2021-01-11",
+    "notice_no": "국토교통부고시 제2021-9호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-381호",
+   "date": "2022-07-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656391027057000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA10-2BL%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_id": "인천검단|AA102"
+  },
+  {
+   "content_id": "I0000000000000001656392143367000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA19BL 표의 1,323호(991+332)와 43,767㎡가 최초승인과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001656392143367000",
+     "source_path": "data/pdf_text/I0000000000000001656392143367000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      46
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-385호",
+      " 인천검단 AA19BL 인천검단                                  (국민임대 991호,                          2019. 12. 2019. 12.",
+      " 공공주택건설사업 택지개발사업지구 내 43,767.00 43,767.00            영구임대 332호,      LH    변창흠    김현준       ∼         ∼",
+      "(국민임대, 영구임대) AA19BL                                 20층 이하) 및                           2022. 12. 2025. 12.",
+      "                 A-5BL                      및 부대․복리시설",
+      "  강화새시장                                             아파트 1개동",
+      "               인천광역시 강화군                                                   사장      2017. 12. 2017. 12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001578273329040000",
+     "source_path": "data/pdf_text/00000000000000001578273329040000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-1016호",
+      "                      공공주택건설 사업계획 승인(인천검단 AA19BL)",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발사업지구 내 AA19BL 공공주택",
+      "건설 사업계획을 승인하였기에 다음과 같이 고시합니다.",
+      "    2020년 1월 7일",
+      "               국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA19BL 공공주택건설사업(영구임대, 국민임대)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 변창흠",
+      " ㅇ 주    소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      " ㅇ 대 지 위 치 : 인천검단 택지개발사업지구 내 AA19BL",
+      " ㅇ 사 업 면 적 : 43,767.00㎡",
+      " ㅇ 대 지 면 적 : 43,767.00㎡",
+      " ㅇ 연    면 적 : 97,513.46㎡",
+      " ㅇ 사 업 규 모 : 아파트 6개동(영구임대 332세대, 국민임대 991세대 20층 이하) 및 부대‧복리시설",
+      " ㅇ 구        조 : 철근콘크리트 벽식구조",
+      "4. 사 업 비 : 217,340,066천원 (주택도시기금 54,817,870천원)",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 12.",
+      "6. 기 타 : 관계 도서는 인천광역시 건축계획과, 서구청 건축과 및 한국토지주택공사 인천지역본부",
+      "  (032-890-5363)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001578273329040000",
+    "target_index": 0,
+    "date": "2020-01-07",
+    "notice_no": "국토교통부고시 제2019-1016호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-385호",
+   "date": "2022-07-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656392143367000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+A-5BL+%EB%93%B1+9%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA19BL",
+   "project_name": "인천검단 AA19BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_id": "인천검단|AA19"
+  },
+  {
+   "content_id": "I0000000000000001668758312486000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA5BL 1,000세대·32,871㎡와 종료월 2022.12가 일치한다. 연면적 71,920.89㎡와 71,920.90㎡는 0.01㎡ 표기 차이다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001668758312486000",
+     "source_path": "data/pdf_text/I0000000000000001668758312486000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-666호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발사업지구 내 AA5BL 공동주택",
+      "건설 사업계획을 변경승인 하였기에 다음과 같이 고시합니다.",
+      "   2022년 11월 24일",
+      "               국토교통부장관",
+      "               공공주택건설 사업계획 변경승인(인천검단 AA5BL)",
+      "1. 사 업 명 : 인천검단 AA5BL 공동주택 건설사업(영구임대, 국민임대)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이한준",
+      " ㅇ 주    소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "       구 분               기 정                   변 경         비 고",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발사업지구 내 AA5BL 공동주택",
+      " 가. 대지위치                                        좌 동",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발사업지구 내 AA5BL 공동주택",
+      " 나. 사업면적(㎡)             32,871.00               좌 동",
+      " 다. 대지면적(㎡)             32,871.00               좌 동",
+      " 라. 연 면 적(㎡)             71,920.90             71,893.39   감 27.51",
+      "                        아파트 6개동",
+      " 마. 사업규모            (영구임대 250세대, 국민임대            좌동",
+      "                   750세대) 및 부대 복리시설",
+      " 바. 구     조         철근콘크리트 벽식구조                  좌동",
+      "4. 사 업 비 : 166,116,025천원 (주택도시기금 40,168,100천원)(변경없음)",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 12.(변경없음)",
+      "6. 기 타 : 관계 도서는 인천광역시 주택정책과, 서구청 건축과 및 한국토지주택공사 인천지역본부(0",
+      "         32-890-5800)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 함"
+     ]
+    },
+    {
+     "content_id": "00000000000000001578273328909000",
+     "source_path": "data/pdf_text/00000000000000001578273328909000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      43
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-1013호",
+      "                      공공주택건설 사업계획 승인(인천검단 AA5BL)",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발사업지구 내 AA5BL 공동주택건",
+      "설 사업계획을 승인하였기에 다음과 같이 고시합니다.",
+      "    2020년 1월 7일",
+      "                국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA5BL 공동주택 건설사업(영구임대, 국민임대)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 변창흠",
+      " ㅇ 주   소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      " ㅇ 대 지 위 치 : 인천검단 택지개발사업지구 내 AA5BL",
+      " ㅇ 사 업 면 적 : 32,871.00㎡",
+      " ㅇ 대 지 면 적 : 32,871.00㎡",
+      " ㅇ 연    면    적 : 71,920.89㎡",
+      " ㅇ 사 업 규 모 : 아파트 6개동(영구임대 250세대/국민임대 750세대, 25층 이하) 및 부대‧복리시설",
+      " ㅇ 구        조 : 철근콘크리트 벽식구조",
+      "4. 사 업 비 : 166,116,025천원 (주택도시기금 40,168,100천원)",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 12.",
+      "6. 기 타 : 관계 도서는 인천광역시 건축계획과, 서구청 건축과 및 한국토지주택공사 인천지역본부",
+      "  (032-890-5800)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 함",
+      "                                     180",
+      "   제19663호                       관          보      2020. 1. 7.(화요일)"
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001578273328909000",
+    "target_index": 0,
+    "date": "2020-01-07",
+    "notice_no": "국토교통부고시 제2019-1013호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-666호",
+   "date": "2022-11-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001669103850630000&tocId=I0000000000000001668758312486000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-666%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA5BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA5BL",
+   "project_name": "인천검단 AA5BL 공동주택 건설사업(영구임대, 국민임대)",
+   "project_id": "인천검단|AA5"
+  },
+  {
+   "content_id": "I0000000000000001673856535798000",
+   "notice_no": "국토교통부고시 제2023-46호",
+   "date": "2023-01-19",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "AA18-1BL",
+   "project_name": "인천검단 AA18-1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673930890233000&tocId=I0000000000000001673856535798000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-46%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA18-1BL%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA181",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2018-509호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001534491590781000",
+    "notice_no": "국토교통부고시 제2018-509호",
+    "date": "2018-08-21",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001673856535798000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001673856535798000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시     제2018-509호(2018.08.21.)로   승인   고시된   인천   검단신도시   택지개발지구   내"
+     ]
+    },
+    {
+     "content_id": "00000000000000001534491590781000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001534491590781000.txt",
+     "lines": [
+      39,
+      39
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 승인(인천검단 AA18-1BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001673856982136000",
+   "notice_no": "국토교통부고시 제2023-47호",
+   "date": "2023-01-19",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "AA18-2BL",
+   "project_name": "인천검단 AA18-2BL 공공주택건설사업(국민임대 영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673930890233000&tocId=I0000000000000001673856982136000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-47%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA18-2BL%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA182",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2018-976호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001546560841221000",
+    "notice_no": "국토교통부고시 제2018-976호",
+    "date": "2019-01-07",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001673856982136000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001673856982136000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시     제2018-976호(2019.1.7.)로   승인   고시된   인천   검단신도시   택지개발지구   내"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546560841221000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560841221000.txt",
+     "lines": [
+      20,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천검단 AA18-2BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001685067735865000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA10-2BL 1,152세대·38,625㎡·86,567.69㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001685067735865000",
+     "source_path": "data/pdf_text/I0000000000000001685067735865000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-273호",
+      " 공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA10-2BL에 대하여 공공주택건",
+      "설 사업계획을 변경승인(사업기간)하였기에 다음과 같이 고시합니다.",
+      "   2023년 06월 01일",
+      "                    국토교통부장관",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA10-2BL)",
+      "1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "          구   분                     기 정                    변 경",
+      "      사업자 명칭                    한국토지주택공사                   좌   동",
+      "      소 재 지                경상남도 진주시 충의로 19 (충무공동)          좌   동",
+      "      대표자 성명                       김 현 준                   이 한 준",
+      " 3. 사업개요 (변경없음)",
+      "      구       분                               내 용",
+      "      대지위치                인천검단 공공주택지구 내 AA10-2BL(인천시 서구 원당동 일원)",
+      "      사업면적                                   38,625.00",
+      "      대지면적                                   38,625.00",
+      "      연 면 적                                  86,567.69",
+      "      사업규모               아파트 6개동(국민임대+영구임대 1,152호, 24층이하) 및 부대․복리시설",
+      "      구       조                        철근콘크리트 벽식구조",
+      " 4. 사 업 비 : 192,505,436천원 (주택도시기금 56,198,880천원) (변경없음)",
+      " 5. 사업기간 : (기정) 사업승인고시일 ～ 2023. 12.",
+      "                  (변경) 사업승인고시일 ～ 2024. 06.",
+      " 6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "  및                이해관계인 등 일반인에게 보이게 함."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001656391027057000",
+     "source_path": "data/pdf_text/I0000000000000001656391027057000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-381호",
+      "               공공주택건설 사업계획 경미한 변경 (인천검단 AA10-2BL)",
+      " 『공공주택 특별법』제35조제1항 및『주택법』제15조제4항에 따라 인천검단 AA10-2BL 공공주택건설(영구",
+      "임대, 국민임대) 사업계획에 대하여 경미한 사항 변경을 다음과 같이 고시합니다.",
+      "   2022년 07월 01일",
+      "                   국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+      "2. 사업시행자",
+      "           구   분                     기   정                 변     경     비고",
+      "  시행자의 명칭 및 대표자 성명        한국토지주택공사 사장 직무대행 장충모     한국토지주택공사 사장 김현준",
+      "           주   소          경상남도 진주시 충의로 19 (충무공동)            좌 동",
+      "3. 사업개요",
+      "           구   분                     기   정                 변     경     비고",
+      "                        인천검단 택지개발지구 내",
+      "  가. 대지위치                                             좌 동               -",
+      "               공공주택건설 사업계획 경미한 변경 (인천검단 AA10-2BL)",
+      "  나. 사업면적(㎡)                 38,625.00                좌 동",
+      "  다. 대지면적(㎡)                 38,625.00                좌 동",
+      "  라. 연 면 적(㎡)                86,476.74               86,567.69       증 90.95",
+      "                        아파트 6개동(국민임대         아파트 6개동(국민임대 854세대,",
+      "  마. 사업규모              854세대, 영구임대 298세대,     영구임대 298세대, 24층 이하)",
+      "                      24층 이하) 및 부대 복리시설            및 부대 복리시설",
+      "  바. 구     조            철근콘크리트 벽식구조                    좌동               -",
+      "4. 사   업   비 :     192,505,436천원 (주택도시기금 56,198,880천원) (변경없음)",
+      "5. 사 업 기 간 : 2019. 12. ～ 2023. 12. (변경없음)",
+      "6. 기           타 : 관계 도서는 인천시 건축계획과 및 한국토지주택공사 인천지역본부(032-890-536",
+      "                   3)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 함. 끝."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "I0000000000000001656391027057000",
+    "target_index": 0,
+    "date": "2022-07-01",
+    "notice_no": "국토교통부고시 제2022-381호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-273호",
+   "date": "2023-06-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001685425158356000&tocId=I0000000000000001685067735865000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-273%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA10-2BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+   "project_id": "인천검단|AA102"
+  },
+  {
+   "content_id": "I0000000000000001685067938150000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA35-1BL 855세대·30,257㎡·61,051.81㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001685067938150000",
+     "source_path": "data/pdf_text/I0000000000000001685067938150000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-274호",
+      " 공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-1BL에 대하여 공공주택건",
+      "설 사업계획을 변경승인(사업기간)하였기에 다음과 같이 고시합니다.",
+      "   2023년 06월 01일",
+      "                  국토교통부장관",
+      "              공공주택건설 사업계획 변경승인(인천검단 AA35-1BL)",
+      "1. 사 업 명 : 인천검단 AA35-1BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "          구   분                  기 정                     변 경",
+      "      사업자 명칭                  한국토지주택공사                   좌   동",
+      "      소 재 지              경상남도 진주시 충의로 19 (충무공동)          좌   동",
+      "      대표자 성명                     김 현 준                이 한 준",
+      " 3. 사업개요 (변경없음)",
+      "      구 분                                 내 용",
+      "      대지위치           인천검단 택지개발지구 내 AA35-1BL(인천시 서구 당하동 일원)",
+      "      사업면적                               30,257.00",
+      "      대지면적                               30,257.00",
+      "      연 면 적                              61,051.81",
+      "      사업규모             아파트 5개동(행복주택 855호, 29층이하) 및 부대․복리시설",
+      "      구   조                     철근콘크리트 라멘+벽식구조",
+      " 4. 사 업 비 : 171,845,619천원 (주택도시기금 55,470,690천원) (변경없음)",
+      " 5. 사업기간 : (기정) 사업승인고시일 ～ 2024. 10.",
+      "              (변경) 사업승인고시일 ～ 2025. 07.",
+      " 6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "  및            이해관계인 등 일반인에게 보이게 함."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641109203066000",
+     "source_path": "data/pdf_text/I0000000000000001641109203066000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      24
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1511호",
+      "           공공주택(행복주택) 건설사업계획 승인(인천검단 AA35-1BL)",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발지구 내 AA35-1BL에 대하여 공공주",
+      "택(행복주택) 건설사업계획을 승인하였기에 다음과 같이 고시합니다.",
+      "   2022년 1월 06일",
+      "              국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA35-1BL 공공주택 건설공사(행복주택)",
+      "2. 사업시행자",
+      "ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김현준",
+      "ㅇ 주 소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "ㅇ 대 지 위 치 : 인천광역시 서구 당하동 일원 인천검단 택지개발지구 내 AA35-1BL",
+      "ㅇ 사 업 면 적 : 30,257.00㎡",
+      "ㅇ 대 지 면 적 : 30,257.00㎡",
+      "ㅇ 연 면 적 : 61,051.81㎡",
+      "ㅇ 사 업 규 모 : 아파트 5개동(행복주택 855세대, 29층 이하) 및 부대‧복리시설",
+      "ㅇ 구 조 : 철근콘크리트 라멘+벽식구조",
+      "4. 사 업 비 : 171,845,619천원 (주택도시기금 55,470,690천원)",
+      "5. 사업기간 : 사업승인 고시일 ∼ 2024. 10.",
+      "6. 기 타 : 관계 도서는 인천광역시 주택정책과, 서구청 건축과 및 한국토지주택공사 인천지역본부",
+      "(032-890-5363)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "I0000000000000001641109203066000",
+    "target_index": 0,
+    "date": "2022-01-06",
+    "notice_no": "국토교통부고시 제2021-1511호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-274호",
+   "date": "2023-06-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001685425158356000&tocId=I0000000000000001685067938150000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-274%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA35-1BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA35-1BL",
+   "project_name": "인천검단 AA35-1BL 공공주택건설사업 (변경없음)",
+   "project_id": "인천검단|AA351"
+  },
+  {
+   "content_id": "I0000000000000001685068103224000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA35-2BL 1,083세대·42,492㎡·73,830.92㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001685068103224000",
+     "source_path": "data/pdf_text/I0000000000000001685068103224000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-275호",
+      " 공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-2BL에 대하여 공공주택건",
+      "설 사업계획을 변경승인(사업기간)하였기에 다음과 같이 고시합니다.",
+      "   2023년 06월 01일",
+      "                    국토교통부장관",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA35-2BL)",
+      "1. 사 업 명 : 인천검단 AA35-2BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "          구   분                  기   정                   변 경",
+      "   사업자 명칭                    한국토지주택공사                   좌   동",
+      "   소 재 지                경상남도 진주시 충의로 19 (충무공동)          좌   동",
+      "   대표자 성명                       김 현 준                   이 한 준",
+      " 3. 사업개요 (변경없음)",
+      "      구 분                                     내 용",
+      "      대지위치               인천검단 택지개발지구 내 AA35-2BL(인천시 서구 당하동 일원)",
+      "      사업면적                                  42,492.00",
+      "      대지면적                                  42,492.00",
+      "      연 면 적                                 73,830.92",
+      "      사업규모              아파트 7개동(국민임대+영구임대 1,083호, 28층이하) 및 부대․복리시설",
+      "      구       조                          철근콘크리트 라멘구조",
+      " 4. 사 업 비 : 221,122,043천원 (주택도시기금 38,992,338천원) (변경없음)",
+      " 5. 사업기간 : (기정) 사업승인고시일 ～ 2024. 10.",
+      "                  (변경) 사업승인고시일 ～ 2025. 07.",
+      " 6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "  및                이해관계인 등 일반인에게 보이게 함."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641038991270000",
+     "source_path": "data/pdf_text/I0000000000000001641038991270000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      24
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1546호",
+      "                공공주택건설 사업계획 승인(인천검단 AA35-2BL)",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 택지개발지구 내 AA35-2BL 공공주택",
+      "건설 사업계획을 승인하였기에 다음과 같이 고시합니다.",
+      "   2022년 1월 06일",
+      "              국토교통부장관",
+      "1. 사 업 명 : 인천검단 AA35-2BL 공공주택 건설사업(국민,영구임대)",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김현준",
+      " ㅇ 주   소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      " ㅇ 대 지 위 치 : 인천광역시 서구 당하동 일원 인천검단 택지개발지구 내 AA35-2BL",
+      " ㅇ 사 업 면 적 : 42,492.00㎡",
+      " ㅇ 대 지 면 적 : 42,492.00㎡",
+      " ㅇ 연   면 적 : 73,830.92㎡",
+      " ㅇ 사 업 규 모 : 아파트 7개동(영구 490세대, 국민 593세대, 28층 이하) 및 부대 복리시설",
+      " ㅇ 구       조 : 철근콘크리트 라멘구조",
+      "4. 사 업 비 : 221,112,043천원 (주택도시기금 38,992,338천원)",
+      "5. 사업기간 : 사업승인 고시일 ～ 2024. 10.",
+      "6. 기 타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(032-890-5363)에",
+      "        비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "I0000000000000001641038991270000",
+    "target_index": 0,
+    "date": "2022-01-06",
+    "notice_no": "국토교통부고시 제2021-1546호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-275호",
+   "date": "2023-06-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001685425158356000&tocId=I0000000000000001685068103224000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-275%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA35-2BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA35-2BL",
+   "project_name": "인천검단 AA35-2BL 공공주택건설사업 (변경없음)",
+   "project_id": "인천검단|AA352"
+  },
+  {
+   "content_id": "I0000000000000001686717002165000",
+   "notice_no": "국토교통부고시 제2023-312호",
+   "date": "2023-06-19",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA34BL",
+   "project_name": "인천검단AA34BL 공공주택건설사업 (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001686806521136000&tocId=I0000000000000001686717002165000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-312%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA34BL%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA34",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1746.0,
+     "current_before": null,
+     "current_after": 1746.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": null,
+     "current_after": 55778.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55778.0,
+     "current_before": null,
+     "current_after": 55778.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 131981.99,
+     "current_before": null,
+     "current_after": 131981.99
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001653624857130000",
+    "notice_no": "국토교통부고시 제2022-290호",
+    "date": "2022-06-02",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001686717002165000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001686717002165000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA34BL 공공주택건설 사업계"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001653624857130000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001653624857130000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천검단 AA34BL)",
+      "(인천광역시 택지개발사업지구 내   55,778.00   55,778.00   1,746세대, 25층이하) 및"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001701836211566000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA10-2BL 1,152세대·38,625㎡·86,567.69㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001701836211566000",
+     "source_path": "data/pdf_text/I0000000000000001701836211566000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-755호",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 AA10-2BL 공공주택건설사업 사업계",
+      "획의 경미한 변경에 대하여 다음과 같이 고시합니다.",
+      "   2023년 12월 11일",
+      "               국토교통부장관",
+      "           공공주택건설 사업계획 경미한 변경(인천검단 AA10-2BL)",
+      " 1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자 (변경없음)",
+      "  가. 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이 한 준",
+      "  나. 주   소 : 경상남도 진주시 충의로19 (충무공동)",
+      " 3. 사업개요     (변경없음)",
+      "     구   분                                 내용",
+      "    대지위치        인천검단 공공주택지구 내 AA10-2BL (인천광역시 서구 원당동 일원)",
+      "   사업면적(㎡)                              38,625.00",
+      "   대지면적(㎡)                              38,625.00",
+      "   연 면 적(㎡)                             86,567.69",
+      "    사업규모        아파트 6개동 (영구+국임 1,152호, 24층이하) 및 부대·복리시설",
+      "    구      조                      철근콘크리트 벽식구조",
+      "   사업비(천원)                192,505,436천원 (주택도시기금 56,198,880천원)",
+      "    사업기간                             ‘19. 12 ～ ‘24. 06",
+      " 4. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "         및 이해관계인 등 일반인에게 보이게 함.",
+      "  ※ 경미한 변경 내역 : 부대복리시설 시설명 변경(사회복지관→주민공동시설)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001685067735865000",
+     "source_path": "data/pdf_text/I0000000000000001685067735865000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-273호",
+      " 공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA10-2BL에 대하여 공공주택건",
+      "설 사업계획을 변경승인(사업기간)하였기에 다음과 같이 고시합니다.",
+      "   2023년 06월 01일",
+      "                    국토교통부장관",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA10-2BL)",
+      "1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "          구   분                     기 정                    변 경",
+      "      사업자 명칭                    한국토지주택공사                   좌   동",
+      "      소 재 지                경상남도 진주시 충의로 19 (충무공동)          좌   동",
+      "      대표자 성명                       김 현 준                   이 한 준",
+      " 3. 사업개요 (변경없음)",
+      "      구       분                               내 용",
+      "      대지위치                인천검단 공공주택지구 내 AA10-2BL(인천시 서구 원당동 일원)",
+      "      사업면적                                   38,625.00",
+      "      대지면적                                   38,625.00",
+      "      연 면 적                                  86,567.69",
+      "      사업규모               아파트 6개동(국민임대+영구임대 1,152호, 24층이하) 및 부대․복리시설",
+      "      구       조                        철근콘크리트 벽식구조",
+      " 4. 사 업 비 : 192,505,436천원 (주택도시기금 56,198,880천원) (변경없음)",
+      " 5. 사업기간 : (기정) 사업승인고시일 ～ 2023. 12.",
+      "                  (변경) 사업승인고시일 ～ 2024. 06.",
+      " 6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "  및                이해관계인 등 일반인에게 보이게 함."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "I0000000000000001685067735865000",
+    "target_index": 0,
+    "date": "2023-06-01",
+    "notice_no": "국토교통부고시 제2023-273호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-755호",
+   "date": "2023-12-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001701937268374000&tocId=I0000000000000001701836211566000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-755%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA10-2BL%29%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+   "project_id": "인천검단|AA102"
+  },
+  {
+   "content_id": "I0000000000000001703207193338000",
+   "notice_no": "국토교통부고시 제2023-870호",
+   "date": "2023-12-28",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA6BL",
+   "project_name": "인천검단 AA6BL 민간참여 공공주택 건설사업(변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703581627316000&tocId=I0000000000000001703207193338000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-870%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA6BL%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 822.0,
+     "current_before": 822.0,
+     "current_after": 822.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 40514.0,
+     "current_before": 40514.0,
+     "current_after": 40514.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 40514.0,
+     "current_before": 40514.0,
+     "current_after": 40514.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 106761.67,
+     "current_before": 106761.67,
+     "current_after": 106773.57
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001636678933204000",
+    "notice_no": "국토교통부고시 제2021-1238호",
+    "date": "2021-11-17",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703207193338000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703207193338000.txt",
+     "lines": [
+      2,
+      40
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 AA6BL 민간참여 공공주택건설 사업계",
+      "아파트 13개동(822세대, 15층) 및",
+      "사업면적              40,514.00㎡                 좌       동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001636678933204000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001636678933204000.txt",
+     "lines": [
+      3,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(인천검단 AA6BL)",
+      "마. 사업규모               아파트 13개동(822세대, 15층) 및 부대ㆍ복리시설    -",
+      "나. 사업면적(㎡)                        40,514.00             -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703666244096000",
+   "notice_no": "국토교통부고시 제2023-964호",
+   "date": "2024-01-03",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA13-1BL",
+   "project_name": "인천검단 AA13-1BL 공공주택 건설사업(공공분양) (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703826218245000&tocId=I0000000000000001703666244096000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-964%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA13-1BL%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA131",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 702.0,
+     "current_before": 702.0,
+     "current_after": 702.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 42566.0,
+     "current_before": 42566.0,
+     "current_after": 42566.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 42566.0,
+     "current_before": 42566.0,
+     "current_after": 42566.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 108354.98,
+     "current_before": 108354.98,
+     "current_after": 108864.55
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001617241764426000",
+    "notice_no": "국토교통부고시 제2021-294호",
+    "date": "2021-04-06",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703666244096000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703666244096000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 인천검단 AA13-1BL 공공주택건설 사업계획을 변경",
+      "아파트 7개동(702세대,",
+      "나. 사업면적(m²)                 42,566.00             좌 동                   -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001617241764426000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001617241764426000.txt",
+     "lines": [
+      3,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천검단 AA13-1BL)",
+      "아파트 7개동(702세대, 22∼25층) 및 부대ㆍ복",
+      "나. 사업면적(㎡)                  42,566.00              좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703666583947000",
+   "notice_no": "국토교통부고시 제2023-965호",
+   "date": "2024-01-03",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA13-2BL",
+   "project_name": "인천검단 AA13-2BL 공공주택 건설사업(공공분양) (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703826218245000&tocId=I0000000000000001703666583947000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-965%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA13-2BL%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|AA132",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 964.0,
+     "current_before": 964.0,
+     "current_after": 964.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 57531.0,
+     "current_before": 57531.0,
+     "current_after": 57531.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 57531.0,
+     "current_before": 57531.0,
+     "current_after": 57531.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 149702.78,
+     "current_before": 149702.78,
+     "current_after": 149745.09
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001617241964047000",
+    "notice_no": "국토교통부고시 제2021-295호",
+    "date": "2021-04-06",
+    "target_index": 0,
+    "district": "인천검단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703666583947000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703666583947000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 인천검단 AA13-2BL 공공주택 건설사업",
+      "아파트 10개동(964세대,",
+      "나. 사업면적(m²)               57,531.00             좌 동                   -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001617241964047000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001617241964047000.txt",
+     "lines": [
+      3,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천검단 AA13-2BL)",
+      "아파트 10개동(964세대,",
+      "나. 사업면적(㎡)                57,531.00                좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001709107322399000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA35-1BL 855세대·30,257㎡·61,051.81㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001709107322399000",
+     "source_path": "data/pdf_text/I0000000000000001709107322399000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-123호",
+      "    『공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-1BL 공공주택건설 사업",
+      "계획의 경미한 변경에 대하여 다음과 같이 고시합니다.",
+      "      2024년 03월 05일",
+      "                국토교통부장관",
+      "               공공주택건설 사업계획 경미한 변경(인천검단 AA35-1BL)",
+      "    1. 사 업 명 : 인천검단 AA35-1BL 공공주택건설사업 (변경없음)",
+      "    2. 사업시행자 (변경없음)",
+      "        구 분                             기 정",
+      "      사업자 명칭                        한국토지주택공사",
+      "      소 재 지                    경상남도 진주시 충의로 19 (충무공동)",
+      "      대표자 성명                           이 한 준",
+      "    3. 사업개요 (변경없음)",
+      "        구 분                             내 용",
+      "       대지위치           인천검단 택지개발지구 내 AA35-1BL(인천시 서구 당하동 일원)",
+      "       사업면적                            30,257.00",
+      "       대지면적                            30,257.00",
+      "       연 면 적                           61,051.81",
+      "       사업규모            아파트 5개동(행복주택 855호, 29층이하) 및 부대․복리시설",
+      "       구   조                     철근콘크리트 라멘+벽식구조",
+      "    4. 사 업 비 : 171,845,619천원 (주택도시기금 55,470,690천원) (변경없음)",
+      "    5. 사업기간 : 사업승인고시일 ～ 2025. 07. (변경없음)",
+      "    6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "           및   이해관계인 등 일반인에게 보이게 함.",
+      "    ※ 경미한 변경내역 : 취사열원 변경(당초 전기쿡탑 → 변경 가스쿡탑)",
+      ",                  지하주차장 환경친화적 자동차 주차구획 변경(증 4대, 당초 24대→변경 28대). 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001685067938150000",
+     "source_path": "data/pdf_text/I0000000000000001685067938150000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-274호",
+      " 공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-1BL에 대하여 공공주택건",
+      "설 사업계획을 변경승인(사업기간)하였기에 다음과 같이 고시합니다.",
+      "   2023년 06월 01일",
+      "                  국토교통부장관",
+      "              공공주택건설 사업계획 변경승인(인천검단 AA35-1BL)",
+      "1. 사 업 명 : 인천검단 AA35-1BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "          구   분                  기 정                     변 경",
+      "      사업자 명칭                  한국토지주택공사                   좌   동",
+      "      소 재 지              경상남도 진주시 충의로 19 (충무공동)          좌   동",
+      "      대표자 성명                     김 현 준                이 한 준",
+      " 3. 사업개요 (변경없음)",
+      "      구 분                                 내 용",
+      "      대지위치           인천검단 택지개발지구 내 AA35-1BL(인천시 서구 당하동 일원)",
+      "      사업면적                               30,257.00",
+      "      대지면적                               30,257.00",
+      "      연 면 적                              61,051.81",
+      "      사업규모             아파트 5개동(행복주택 855호, 29층이하) 및 부대․복리시설",
+      "      구   조                     철근콘크리트 라멘+벽식구조",
+      " 4. 사 업 비 : 171,845,619천원 (주택도시기금 55,470,690천원) (변경없음)",
+      " 5. 사업기간 : (기정) 사업승인고시일 ～ 2024. 10.",
+      "              (변경) 사업승인고시일 ～ 2025. 07.",
+      " 6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "  및            이해관계인 등 일반인에게 보이게 함."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "I0000000000000001685067938150000",
+    "target_index": 0,
+    "date": "2023-06-01",
+    "notice_no": "국토교통부고시 제2023-274호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-123호",
+   "date": "2024-03-05",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001709298111268000&tocId=I0000000000000001709107322399000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-123%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA35-1BL",
+   "project_name": "인천검단 AA35-1BL 공공주택건설사업 (변경없음)",
+   "project_id": "인천검단|AA351"
+  },
+  {
+   "content_id": "I0000000000000001709107513598000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA35-2BL 1,083세대·42,492㎡·73,830.92㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001709107513598000",
+     "source_path": "data/pdf_text/I0000000000000001709107513598000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-124호",
+      "    『공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-2BL 공공주택건설 사업",
+      "계획의 경미한 변경에 대하여 다음과 같이 고시합니다.",
+      "      2024년 03월 05일",
+      "                국토교통부장관",
+      "               공공주택건설 사업계획 경미한 변경(인천검단 AA35-2BL)",
+      "    1. 사 업 명 : 인천검단 AA35-2BL 공공주택건설사업 (변경없음)",
+      "    2. 사업시행자 (변경없음)",
+      "       구 분                              기 정",
+      "      사업자 명칭                         한국토지주택공사",
+      "      소 재 지                     경상남도 진주시 충의로 19 (충무공동)",
+      "      대표자 성명                            이 한 준",
+      "    3. 사업개요 (변경없음)",
+      "        구 분                               내 용",
+      "       대지위치            인천검단 택지개발지구 내 AA35-2BL(인천시 서구 당하동 일원)",
+      "       사업면적                             42,492.00",
+      "       대지면적                             42,492.00",
+      "       연 면 적                            73,830.92",
+      "       사업규모           아파트 7개동(국민임대+영구임대 1,083호, 28층이하) 및 부대․복리시설",
+      "       구   조                        철근콘크리트 라멘구조",
+      "    4. 사 업 비 : 221,122,043천원 (주택도시기금 38,992,338천원) (변경없음)",
+      "    5. 사업기간 : 사업승인고시일 ～ 2025. 07. (변경없음)",
+      "    6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "           및    이해관계인 등 일반인에게 보이게 함.",
+      "    ※ 경미한 변경내역 : 취사열원 변경(당초 전기쿡탑 → 변경 가스쿡탑)",
+      ",                 지하주차장 환경친화적 자동차 주차구획 변경(증 5대, 당초 28대→변경 33대). 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001685068103224000",
+     "source_path": "data/pdf_text/I0000000000000001685068103224000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-275호",
+      " 공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-2BL에 대하여 공공주택건",
+      "설 사업계획을 변경승인(사업기간)하였기에 다음과 같이 고시합니다.",
+      "   2023년 06월 01일",
+      "                    국토교통부장관",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA35-2BL)",
+      "1. 사 업 명 : 인천검단 AA35-2BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자",
+      "          구   분                  기   정                   변 경",
+      "   사업자 명칭                    한국토지주택공사                   좌   동",
+      "   소 재 지                경상남도 진주시 충의로 19 (충무공동)          좌   동",
+      "   대표자 성명                       김 현 준                   이 한 준",
+      " 3. 사업개요 (변경없음)",
+      "      구 분                                     내 용",
+      "      대지위치               인천검단 택지개발지구 내 AA35-2BL(인천시 서구 당하동 일원)",
+      "      사업면적                                  42,492.00",
+      "      대지면적                                  42,492.00",
+      "      연 면 적                                 73,830.92",
+      "      사업규모              아파트 7개동(국민임대+영구임대 1,083호, 28층이하) 및 부대․복리시설",
+      "      구       조                          철근콘크리트 라멘구조",
+      " 4. 사 업 비 : 221,122,043천원 (주택도시기금 38,992,338천원) (변경없음)",
+      " 5. 사업기간 : (기정) 사업승인고시일 ～ 2024. 10.",
+      "                  (변경) 사업승인고시일 ～ 2025. 07.",
+      " 6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "  및                이해관계인 등 일반인에게 보이게 함."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "I0000000000000001685068103224000",
+    "target_index": 0,
+    "date": "2023-06-01",
+    "notice_no": "국토교통부고시 제2023-275호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-124호",
+   "date": "2024-03-05",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001709298111268000&tocId=I0000000000000001709107513598000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-124%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA35-2BL",
+   "project_name": "인천검단 AA35-2BL 공공주택건설사업 (변경없음)",
+   "project_id": "인천검단|AA352"
+  },
+  {
+   "content_id": "I0000000000000001712128444175000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA10-2BL 1,152세대·38,625㎡·86,567.69㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001712128444175000",
+     "source_path": "data/pdf_text/I0000000000000001712128444175000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      28
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-191호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 AA10-2BL 공공주택건설사업 사업계획의",
+      "경미한 변경에 대하여 다음과 같이 고시합니다.",
+      "   2024년 04월 08일",
+      "              국토교통부장관",
+      "          공공주택건설 사업계획 경미한 변경(인천검단 AA10-2BL)",
+      " 1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자 (변경없음)",
+      "  가. 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이 한 준",
+      "  나. 주소 : 경상남도 진주시 충의로19 (충무공동)",
+      " 3. 사업개요 (변경없음)",
+      "    구 분                                 내 용",
+      "    대지위치           인천검단 택지개발지구 내 AA10-2BL(인천광역시 서구 원당동 일원)",
+      "  사업면적(㎡)                             38,625.00",
+      "  대지면적(㎡)                             38,625.00",
+      "   연 면 적(㎡)                           86,567.69",
+      "    사업규모             아파트 6개동(영구+국임 1,152호, 24층이하) 및 부대․복리시설",
+      "    구   조                        철근콘크리트 벽식구조",
+      "  사업비(천원)                192,505,436천원(주택도시기금 56,198,880천원)",
+      "    사업기간                           ‘19. 12 ~ ’24. 06",
+      " 4. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "        및 이해관계인 등 일반인에게 보이게 함.",
+      "  ※ 경미한 변경내역 : 조경면적 변경(11,267.55㎡→9,063.32㎡). 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001701836211566000",
+     "source_path": "data/pdf_text/I0000000000000001701836211566000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-755호",
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천검단 AA10-2BL 공공주택건설사업 사업계",
+      "획의 경미한 변경에 대하여 다음과 같이 고시합니다.",
+      "   2023년 12월 11일",
+      "               국토교통부장관",
+      "           공공주택건설 사업계획 경미한 변경(인천검단 AA10-2BL)",
+      " 1. 사 업 명 : 인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+      " 2. 사업시행자 (변경없음)",
+      "  가. 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이 한 준",
+      "  나. 주   소 : 경상남도 진주시 충의로19 (충무공동)",
+      " 3. 사업개요     (변경없음)",
+      "     구   분                                 내용",
+      "    대지위치        인천검단 공공주택지구 내 AA10-2BL (인천광역시 서구 원당동 일원)",
+      "   사업면적(㎡)                              38,625.00",
+      "   대지면적(㎡)                              38,625.00",
+      "   연 면 적(㎡)                             86,567.69",
+      "    사업규모        아파트 6개동 (영구+국임 1,152호, 24층이하) 및 부대·복리시설",
+      "    구      조                      철근콘크리트 벽식구조",
+      "   사업비(천원)                192,505,436천원 (주택도시기금 56,198,880천원)",
+      "    사업기간                             ‘19. 12 ～ ‘24. 06",
+      " 4. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "         및 이해관계인 등 일반인에게 보이게 함.",
+      "  ※ 경미한 변경 내역 : 부대복리시설 시설명 변경(사회복지관→주민공동시설)"
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "I0000000000000001701836211566000",
+    "target_index": 0,
+    "date": "2023-12-11",
+    "notice_no": "국토교통부고시 제2023-755호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-191호",
+   "date": "2024-04-08",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001712216546870000&tocId=I0000000000000001712128444175000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-191%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업 (변경없음)",
+   "project_id": "인천검단|AA102"
+  },
+  {
+   "content_id": "I0000000000000001733397310318000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA21BL 1,224세대·76,060㎡·192,614.40㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733397310318000",
+     "source_path": "data/pdf_text/I0000000000000001733397310318000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      44
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-753호",
+      " 『공공주택특별법』제35조제1항에 따라 인천검단 AA21BL 공공주택 건설사업(공공분양) 계획을",
+      "변경승인(사업시행자 대표자명, 사업기간) 하였기에 다음과 같이 고시합니다.",
+      "   2024년 12월 13일",
+      "               국토교통부장관",
+      "               공공주택건설 사업계획 변경승인(인천검단 AA21BL)",
+      "1. 사 업 명 : 인천검단 AA21BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "   구 분                    기 정                     변 경           비고",
+      " 시행자의 명칭",
+      "                한국토지주택공사 사장 김 현 준           한국토지주택공사 사장 이 한 준",
+      " 및 대표자 성명",
+      "                  경상남도 진주시 충의로 19",
+      "    주   소                                         좌 동",
+      "                      (충무공동)",
+      "3. 사업개요",
+      "   구 분                    기 정                     변 경           비고",
+      "               인천광역시 서구 원당동, 당하동,",
+      " 가. 대지위치       불로동, 마전동 일원 인천검단지구                  좌동",
+      "               (인천검단 공공주택지구 내 AA21BL)",
+      " 나. 사업면적(㎡)              76,060.00                 좌동",
+      " 다. 대지면적(㎡)              76,060.00                 좌동",
+      " 라. 연 면 적(㎡)            192,614.40                 좌동",
+      "               아파트 13개동(1,224세대,15~20층) 및",
+      " 마. 사업규모       부대․복리시설                             좌동",
+      "               총 공공분양 1,224세대",
+      " 바. 구   조      철근콘크리트 벽식구조                         좌동",
+      "4. 사 업 비 : 470,014,930천원 (주택도시기금 91,800,000천원)",
+      "5. 사업기간 : (기정) 사업승인고시일 ～ 2024. 12.",
+      "            (변경) 사업승인고시일 ～ 2026. 12.",
+      "6. 기 타: 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에",
+      "        비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001639556498665000",
+     "source_path": "data/pdf_text/I0000000000000001639556498665000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      38
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1368호",
+      "              공공주택건설 사업계획변경 변경승인(인천검단 AA21BL)",
+      " 『공공주택특별법』제35조제1항에 따라 인천검단 AA21BL 공공주택 건설사업(공공분양) 계획을 변경승인 하였기",
+      "에 다음과 같이 고시합니다.",
+      "   2021년 12월 20일",
+      "               국토교통부 장관",
+      "1. 사 업 명 : 인천검단 AA21BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 김 현 준",
+      "ㅇ 주 소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "    구분                    기정                           변경               비고",
+      "              인천광역시 서구 원당동, 당하동, 불로",
+      "가. 대지위치(㎡)    동, 마전동 일원 인천검단지구                         좌동",
+      "              (인천검단 공공주택지구 내 AA21BL)",
+      "나. 사업면적(㎡)              76,060.00                      좌동",
+      "다. 대지면적(㎡)              76,060.00                      좌동",
+      "라. 연 면 적(㎡)             182,494.57                   192,614.40",
+      "              아파트 14개동(1,224세대,14~20층) 및   아파트 13개동(1,224세대,15~20층) 및",
+      "마. 사업규모       부대․복리시설                      부대․복리시설",
+      "              총 공공분양 1,224세대               총 공공분양 1,224세대",
+      "바. 구 조        철근콘크리트 벽식구조                              좌동",
+      "4. 사 업 비 : 470,014,930천원 (주택도시기금 91,800,000천원)",
+      "5. 사업기간 : 사업승인고시일 ～ 2024. 12.",
+      "6. 기 타: 관계 도서는 인천광역시 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에 비",
+      "  치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001639556498665000",
+    "target_index": 0,
+    "date": "2021-12-20",
+    "notice_no": "국토교통부고시 제2021-1368호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-753호",
+   "date": "2024-12-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733907987739000&tocId=I0000000000000001733397310318000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-753%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA21BL",
+   "project_name": "인천검단 AA21BL 공공주택 건설사업(공공분양)",
+   "project_id": "인천검단|AA21BL"
+  },
+  {
+   "content_id": "I0000000000000001735203256337000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA19BL 1,323세대·기정 43,767㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735203256337000",
+     "source_path": "data/pdf_text/I0000000000000001735203256337000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      52
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-1039호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천검단 AA19BL 민간참여 공공주택 건설사업(영구, 국",
+      "민임대) 계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      "   2024년 12월 31일",
+      "                 국토교통부장관",
+      "                 공공주택건설 사업계획 변경승인 (인천검단 AA19BL)",
+      " 1. 사 업 명 : 인천검단 AA19BL 민간참여 공공주택 건설사업(영구, 국민임대)",
+      " 2. 사업시행자",
+      "        구   분                  기     정                 변 경                    비고",
+      "                                                 한국토지주택공사 사장 이한준",
+      "                                                  디엘이앤씨(주) 대표 박상신",
+      " 가. 시행자의 명칭 및                                      금호건설(주) 대표 조완석",
+      "                    한국토지주택공사 사장 이한준                                            -",
+      "    대표자 성명                                         대보건설(주) 대표 권오철",
+      "                                                ㈜에이치제이중공업 대표 김완석",
+      "                                                씨앤씨종합건설(주) 대표 손성연",
+      "                                         경상남도 진주시 충의로 19(충무공동)",
+      "                                          서울특별시 종로구 통일로 134(평동)",
+      "                                          전라남도 나주시 시청길4(송월동)",
+      "                                          경기도 화성시 매송면 매송고색로",
+      " 나. 주 소            경상남도 진주시 충의로 19(충무공동)                                       -",
+      "                                           375번길 5-1, 근생동 2층 203호",
+      "                                         부산광역시 영도구 태종로 233(봉래동5가)",
+      "                                            경기도 안양시 동안구 부림로",
+      "                                              169번길22, 203호(관양동)",
+      " 3. 사업개요",
+      "        구   분                  기     정                 변 경                    비고",
+      " 가. 대 지 위 치         인천검단 택지개발사업지구 내 AA19BL               좌    동                -",
+      " 나. 사 업 면 적(㎡)                 43,767.00                43,201.00          감 566.00",
+      " 다. 대지면적(㎡)                    43,767.00                43,201.00          감 566.00",
+      " 라. 연 면 적(㎡)                   97,513.46                101,943.87         증 4,430.41",
+      "                    아파트6개동 (국민임대991호, 영구임대",
+      " 마. 사 업 규 모                                              좌    동                -",
+      "                     332호, 20층이하) 및부대‧복리시설",
+      " 바. 사 업 비(천원)                 217,340,066              340,185,751        증 122,845,685",
+      "   (주택도시기금)                   (54,817,870)             (54,367,990)       (감 449,880)",
+      " 사. 사 업 기 간               2019.12. ∼ 2025.12.       2019.12. ∼ 2027.09.    증 21개월",
+      " 4. 다른 법률의 의제사항 고시 (변경없음)",
+      " ㅇ 지구단위계획 결정(변경) 고시",
+      " 5. 기   타 : 관계 도서는 인천광역시 주택정책과, 서구청 건축과 및 한국토지주택공사 인천지역"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001656392143367000",
+     "source_path": "data/pdf_text/I0000000000000001656392143367000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      46
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-385호",
+      " 인천검단 AA19BL 인천검단                                  (국민임대 991호,                          2019. 12. 2019. 12.",
+      " 공공주택건설사업 택지개발사업지구 내 43,767.00 43,767.00            영구임대 332호,      LH    변창흠    김현준       ∼         ∼",
+      "(국민임대, 영구임대) AA19BL                                 20층 이하) 및                           2022. 12. 2025. 12.",
+      "                 A-5BL                      및 부대․복리시설",
+      "  강화새시장                                             아파트 1개동",
+      "               인천광역시 강화군                                                   사장      2017. 12. 2017. 12."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "I0000000000000001656392143367000",
+    "target_index": 0,
+    "date": "2022-07-01",
+    "notice_no": "국토교통부고시 제2022-385호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-1039호",
+   "date": "2024-12-31",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735203256337000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1039%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA19BL",
+   "project_name": "인천검단 AA19BL 민간참여 공공주택 건설사업(영구, 국민임대)",
+   "project_id": "인천검단|AA19"
+  },
+  {
+   "content_id": "I0000000000000001755763173765000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA35-1BL 855세대·30,257㎡·61,051.81㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001755763173765000",
+     "source_path": "data/pdf_text/I0000000000000001755763173765000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-462호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-1BL에 대하여 공공주택",
+      "건설 사업계획을 변경승인(사업기간 등) 하였기에 다음과 같이 고시합니다.",
+      "   2025년 08월 26일",
+      "                      국토교통부장관",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA35-1BL)",
+      "1. 사 업 명 : 인천검단 AA35-1BL 공공주택 건설사업",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이 한 준",
+      " ㅇ 주   소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "          구       분               기     정                 변     경          비   고",
+      "                          인천검단 택지개발지구 내",
+      "   가. 대지위치                    AA35-1BL                     좌 동",
+      "                          (인천시 서구 당하동 일원)",
+      "   나. 사업면적(㎡)                     30,257.00                좌 동",
+      "   다. 대지면적(㎡)                     30,257.00                좌 동",
+      "   라. 연 면 적(㎡)                    61,051.81                좌 동",
+      "                              아파트 5개동",
+      "   마. 사업규모                (행복주택 855호, 29층 이하)              좌 동",
+      "                             및 부대‧복리시설",
+      "   바. 구       조           철근콘크리트 라멘+벽식구조                   좌 동",
+      "   사. 사업비(천원)                    171,845,619",
+      "   가. 대지위치                    AA35-1BL                     좌 동",
+      "     (주택도시기금)                     (55,470,690)",
+      "   아. 사업기간                 2021. 12. ～ 2025. 07.   2021. 12. ～ 2025. 08.   증 1개월",
+      "4. 기   타 : 관계 도서는 한국토지주택공사 인천지역본부(032-890-5366)에 비치하여 토지 소유자 및",
+      "              이해관계인 등 일반인에게 보이게 함.",
+      " ※ 변경 사항 : 사업기간 등 변경. 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001709107322399000",
+     "source_path": "data/pdf_text/I0000000000000001709107322399000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-123호",
+      "    『공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-1BL 공공주택건설 사업",
+      "계획의 경미한 변경에 대하여 다음과 같이 고시합니다.",
+      "      2024년 03월 05일",
+      "                국토교통부장관",
+      "               공공주택건설 사업계획 경미한 변경(인천검단 AA35-1BL)",
+      "    1. 사 업 명 : 인천검단 AA35-1BL 공공주택건설사업 (변경없음)",
+      "    2. 사업시행자 (변경없음)",
+      "        구 분                             기 정",
+      "      사업자 명칭                        한국토지주택공사",
+      "      소 재 지                    경상남도 진주시 충의로 19 (충무공동)",
+      "      대표자 성명                           이 한 준",
+      "    3. 사업개요 (변경없음)",
+      "        구 분                             내 용",
+      "       대지위치           인천검단 택지개발지구 내 AA35-1BL(인천시 서구 당하동 일원)",
+      "       사업면적                            30,257.00",
+      "       대지면적                            30,257.00",
+      "       연 면 적                           61,051.81",
+      "       사업규모            아파트 5개동(행복주택 855호, 29층이하) 및 부대․복리시설",
+      "       구   조                     철근콘크리트 라멘+벽식구조",
+      "    4. 사 업 비 : 171,845,619천원 (주택도시기금 55,470,690천원) (변경없음)",
+      "    5. 사업기간 : 사업승인고시일 ～ 2025. 07. (변경없음)",
+      "    6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "           및   이해관계인 등 일반인에게 보이게 함.",
+      "    ※ 경미한 변경내역 : 취사열원 변경(당초 전기쿡탑 → 변경 가스쿡탑)",
+      ",                  지하주차장 환경친화적 자동차 주차구획 변경(증 4대, 당초 24대→변경 28대). 끝."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "I0000000000000001709107322399000",
+    "target_index": 0,
+    "date": "2024-03-05",
+    "notice_no": "국토교통부고시 제2024-123호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-462호",
+   "date": "2025-08-26",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001755847536637000&tocId=I0000000000000001755763173765000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-462%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA35-1BL",
+   "project_name": "인천검단 AA35-1BL 공공주택 건설사업",
+   "project_id": "인천검단|AA351"
+  },
+  {
+   "content_id": "I0000000000000001755763657624000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA35-2BL 1,083세대·42,492㎡·73,830.92㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001755763657624000",
+     "source_path": "data/pdf_text/I0000000000000001755763657624000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-463호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-2BL에 대하여 공공주택",
+      "건설 사업계획을 변경승인(사업기간 등) 하였기에 다음과 같이 고시합니다.",
+      "   2025년 08월 26일",
+      "                      국토교통부장관",
+      "                  공공주택건설 사업계획 변경승인(인천검단 AA35-2BL)",
+      "1. 사 업 명 : 인천검단 AA35-2BL 공공주택 건설사업",
+      "2. 사업시행자",
+      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이 한 준",
+      " ㅇ 주   소 : 경상남도 진주시 충의로 19(충무공동)",
+      "3. 사업개요",
+      "          구       분               기      정                변     경          비   고",
+      "                          인천검단 택지개발지구 내",
+      "   가. 대지위치                    AA35-2BL                     좌 동",
+      "                          (인천시 서구 당하동 일원)",
+      "   나. 사업면적(㎡)                     42,492.00                좌 동",
+      "   다. 대지면적(㎡)                     42,492.00                좌 동",
+      "   라. 연 면 적(㎡)                   73,830.92                 좌 동",
+      "                               아파트 7개동",
+      "                          (영구임대 490호, 국민임대",
+      "   마. 사업규모                                                 좌 동",
+      "                             593호, 28층 이하)",
+      "                             및 부대‧복리시설",
+      "   바. 구       조            철근콘크리트 라멘구조                     좌 동",
+      "   사. 사업비(천원)                   221,122,043",
+      "   가. 대지위치                    AA35-2BL                     좌 동",
+      "     (주택도시기금)                    (38,992,338)",
+      "   아. 사업기간                 2021. 12. ～ 2025. 07.   2021. 12. ～ 2025. 08.   증 1개월",
+      "4. 기   타 : 관계 도서는 한국토지주택공사 인천지역본부(032-890-5366)에 비치하여 토지 소유자 및",
+      "              이해관계인 등 일반인에게 보이게 함.",
+      " ※ 변경 사항 : 사업기간 등 변경. 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001709107513598000",
+     "source_path": "data/pdf_text/I0000000000000001709107513598000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-124호",
+      "    『공공주택 특별법』제35조제1항의 규정에 따라 인천검단지구 내 AA35-2BL 공공주택건설 사업",
+      "계획의 경미한 변경에 대하여 다음과 같이 고시합니다.",
+      "      2024년 03월 05일",
+      "                국토교통부장관",
+      "               공공주택건설 사업계획 경미한 변경(인천검단 AA35-2BL)",
+      "    1. 사 업 명 : 인천검단 AA35-2BL 공공주택건설사업 (변경없음)",
+      "    2. 사업시행자 (변경없음)",
+      "       구 분                              기 정",
+      "      사업자 명칭                         한국토지주택공사",
+      "      소 재 지                     경상남도 진주시 충의로 19 (충무공동)",
+      "      대표자 성명                            이 한 준",
+      "    3. 사업개요 (변경없음)",
+      "        구 분                               내 용",
+      "       대지위치            인천검단 택지개발지구 내 AA35-2BL(인천시 서구 당하동 일원)",
+      "       사업면적                             42,492.00",
+      "       대지면적                             42,492.00",
+      "       연 면 적                            73,830.92",
+      "       사업규모           아파트 7개동(국민임대+영구임대 1,083호, 28층이하) 및 부대․복리시설",
+      "       구   조                        철근콘크리트 라멘구조",
+      "    4. 사 업 비 : 221,122,043천원 (주택도시기금 38,992,338천원) (변경없음)",
+      "    5. 사업기간 : 사업승인고시일 ～ 2025. 07. (변경없음)",
+      "    6. 기 타 : 관계 도서는 한국토지주택공사 인천지역본부(1600-1004)에 비치하여 토지 소유자",
+      "           및    이해관계인 등 일반인에게 보이게 함.",
+      "    ※ 경미한 변경내역 : 취사열원 변경(당초 전기쿡탑 → 변경 가스쿡탑)",
+      ",                 지하주차장 환경친화적 자동차 주차구획 변경(증 5대, 당초 28대→변경 33대). 끝."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "I0000000000000001709107513598000",
+    "target_index": 0,
+    "date": "2024-03-05",
+    "notice_no": "국토교통부고시 제2024-124호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-463호",
+   "date": "2025-08-26",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001755847536637000&tocId=I0000000000000001755763657624000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-463%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA35-2BL",
+   "project_name": "인천검단 AA35-2BL 공공주택 건설사업",
+   "project_id": "인천검단|AA352"
+  },
+  {
+   "content_id": "I0000000000000001765340695358000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA13-1BL 702세대·대지 42,566㎡ 및 연면적 108,864.55㎡가 일치한다. 5,143.43㎡는 연면적이 아닌 건축면적이다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001765340695358000",
+     "source_path": "data/pdf_text/I0000000000000001765340695358000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      52
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-739호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천검단 AA13-1BL 공공주택건설 사업계획을 변경승인",
+      "하였기에 다음과 같이 고시합니다.",
+      "   2025년 12월 15일",
+      "                국토교통부장관",
+      "              공공주택건설 사업계획 변경승인(인천검단 AA13-1BL)",
+      "1. 사 업 명 : 인천검단 AA13-1BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "     구    분                  기       정         변       경        비       고",
+      " 가. 시행자의 명칭 및        한국토지주택공사              한국토지주택공사",
+      "    대표자 성명             사장 이한준             사장 직무대행 이상욱",
+      "                   경상남도 진주시 충의로 19",
+      " 나. 주 소                                          좌동",
+      "                       (충무공동)",
+      "3. 사업개요",
+      "     구    분                  기       정         변       경        비       고",
+      "                  인천광역시 서구 원당동,",
+      "                 당하동, 불로동, 마전동 일원",
+      " 가. 대지 위치                                  좌 동                  -",
+      "                 (인천검단 공공주택지구 내",
+      "              공공주택건설 사업계획 변경승인(인천검단 AA13-1BL)",
+      " 나. 사업면적(m²)             42,566.00         좌 동                  -",
+      " 다. 대지면적(m²)             42,566.00         좌 동                  -",
+      " 라. 건축면적(m²)              5,143.43         5,153.05         증 9.62㎡",
+      " 마. 연 면 적(m²)            108,864.55       110,400.74       증 1,536.19㎡",
+      "                 아파트 7개동(702세대, 22~25층)",
+      " 바. 사업규모                                   좌 동                  -",
+      "                   및 부대․복리시설",
+      " 사. 구     조            철근콘크리트              좌 동                  -",
+      " 아. 사업비(천원)             257,933,818",
+      " 가. 대지 위치                                  좌 동                  -",
+      "  (주택도시기금)              (52,650,000)",
+      " 자. 사업기간           2020. 12. ～ 2028. 12    좌 동                  -",
+      "4. 기 타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 인천지역본부(032-890-5363)에"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703666244096000",
+     "source_path": "data/pdf_text/I0000000000000001703666244096000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-964호",
+      "  『공공주택 특별법』제35조 제1항에 따라 인천검단 AA13-1BL 공공주택건설 사업계획을 변경",
+      "승인 하였기에 다음과 같이 고시합니다.",
+      "      2024년 01월 03일",
+      "                     국토교통부장관",
+      "                    공공주택건설 사업계획 변경승인(인천검단 AA13-1BL)",
+      " 1. 사 업 명 : 인천검단 AA13-1BL 공공주택 건설사업(공공분양) (변경없음)",
+      " 2. 사업시행자",
+      "       구   분                   기    정                  변    경           비    고",
+      "      사업자 명칭               한국토지주택공사                    좌       동",
+      "      소 재      지     경상남도 진주시 충의로 19(충무공동)             좌       동",
+      "      대표자 성명               직무대행 장 충 모                  이 한 준",
+      " 3. 사업개요",
+      "       구   분                   기    정                  변    경           비    고",
+      "                       인천광역시 서구 원당동,",
+      "                      당하동, 블로동, 마전동 일원",
+      " 가. 대지 위치                                          좌 동                   -",
+      "                      (인천검단 공공주택지구 내",
+      "                    공공주택건설 사업계획 변경승인(인천검단 AA13-1BL)",
+      " 나. 사업면적(m²)                 42,566.00             좌 동                   -",
+      " 다. 대지면적(m²)                 42,566.00             좌 동                   -",
+      "                                                                        증 509.57",
+      " 라. 연면적(m²)                 108,354.98            108,864.55       (‘21.08.26. 경미한",
+      "                                                                    변경 신고 수리)",
+      "                         아파트 7개동(702세대,",
+      " 마. 사업규모                    22~25층) 및              좌 동                   -",
+      "                           부대․복리시설",
+      " 바. 구       조            철근콘크리트 벽식구조               좌 동                   -",
+      " 4. 사 업 비 : 257,933,818천원 (주택도시기금 52,650,000천원) (변경없음)",
+      " 5. 사업기간 : (기 정) 사업승인고시일 ～ 2023. 12.",
+      "                (변 경) 사업승인고시일 ～ 2028. 12.",
+      " 6.   기    타    :   관계   도서는     인천광역시    주택정책과    및    한국토지주택공사        인천지역본부",
+      "            (032-890-5363)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합",
+      "승인 하였기에 다음과 같이 고시합니다."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 3,
+   "predecessor": {
+    "content_id": "I0000000000000001703666244096000",
+    "target_index": 0,
+    "date": "2024-01-03",
+    "notice_no": "국토교통부고시 제2023-964호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-739호",
+   "date": "2025-12-15",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001765441880760000&tocId=I0000000000000001765340695358000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-739%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA13-1BL",
+   "project_name": "인천검단 AA13-1BL 공공주택 건설사업(공공분양)",
+   "project_id": "인천검단|AA131"
+  },
+  {
+   "content_id": "I0000000000000001766047353203000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA13-2BL 964세대·대지 57,531㎡ 및 연면적 149,745.09㎡가 일치한다. 6,958.79㎡는 건축면적이다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766047353203000",
+     "source_path": "data/pdf_text/I0000000000000001766047353203000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      47
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-801호",
+      " 『공공주택 특별법』제35조제1항에 따라 인천검단 AA13-2BL 공공주택건설 사업계획을 변경승인",
+      "하였기에 다음과 같이 고시합니다.",
+      "   2025년 12월 23일",
+      "                국토교통부장관",
+      "               공공주택건설 사업계획 변경승인(인천검단 AA13-2BL)",
+      " 1. 사 업 명 : 인천검단 AA13-2BL 공공주택 건설사업(공공분양)",
+      " 2. 사업시행자",
+      "     구     분                 기       정           변      경        비       고",
+      " 가. 시행자의 명칭 및        한국토지주택공사               한국토지주택공사",
+      "    대표자 성명             사장 이한준              사장 직무대행 이상욱",
+      "                   경상남도 진주시 충의로 19",
+      " 나. 주 소                                            좌동",
+      "                       (충무공동)",
+      " 3. 사업개요",
+      "     구     분                 기       정           변      경        비       고",
+      "                  인천광역시 서구 원당동,",
+      "                 당하동, 불로동, 마전동 일원",
+      " 가. 대지 위치                                   좌 동                  -",
+      "                 (인천검단 공공주택지구 내",
+      "               공공주택건설 사업계획 변경승인(인천검단 AA13-2BL)",
+      " 나. 사업면적(m²)           57,531.00            좌 동                  -",
+      " 다. 대지면적(m²)           57,531.00            좌 동                  -",
+      " 라. 건축면적(m²)            6,958.79            6,921.84        감 36.95㎡",
+      " 마. 연 면 적(m²)          149,745.09          151,548.33       증 1,803.24㎡",
+      "                   아파트 10개동(964세대,",
+      " 바. 사업규모              14~25층) 및             좌 동                  -",
+      "                     부대․복리시설",
+      " 사. 구      조           철근콘크리트               좌    동               -",
+      " 아. 사업비(천원)            360,229,289",
+      " 가. 대지 위치                                   좌 동                  -",
+      "  (주택도시기금)             (72,300,000)",
+      " 자. 사업기간           2020. 12. ～ 2028. 12.    좌 동                  -",
+      " 4. 기 타 : 관계 도서는 인천광역시 주택정책과 및 한국토지주택공사 천지역본부(032-890-5363)에",
+      "         비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703666583947000",
+     "source_path": "data/pdf_text/I0000000000000001703666583947000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-965호",
+      " 『공공주택 특별법』제35조 제1항에 따라 인천검단 AA13-2BL 공공주택 건설사업",
+      "  계획을 변경승인 하였기에 다음과 같이 고시합니다.",
+      "      2024년 01월 03일",
+      "                    국토교통부장관",
+      "                   공공주택건설 사업계획 변경승인(인천검단 AA13-2BL)",
+      " 1. 사 업 명 : 인천검단 AA13-2BL 공공주택 건설사업(공공분양) (변경없음)",
+      " 2. 사업시행자",
+      "       구   분                  기    정                  변      경         비   고",
+      "      사업자 명칭              한국토지주택공사                   좌       동",
+      "      소 재      지    경상남도 진주시 충의로 19 (충무공동)           좌       동",
+      "      대표자 성명              직무대행 장 충 모                 이 한 준",
+      " 3. 사업개요",
+      "       구   분                  기    정                  변      경         비   고",
+      "                      인천광역시 서구 원당동,",
+      "                     당하동, 블로동, 마전동 일원",
+      " 가. 대지 위치                                        좌 동                   -",
+      "                     (인천검단 공공주택지구 내",
+      "                   공공주택건설 사업계획 변경승인(인천검단 AA13-2BL)",
+      " 나. 사업면적(m²)               57,531.00             좌 동                   -",
+      " 다. 대지면적(m²)               57,531.00             좌 동                      -",
+      "                                                                      증 42.31",
+      " 라. 연면적(m²)                149,702.78           149,745.09       (‘21.08.26. 경미한",
+      "                                                                  변경 신고 수리)",
+      "                       아파트 10개동(964세대,",
+      " 마. 사업 규모                                        좌 동                   -",
+      "                     14~25층) 및 부대․복리시설",
+      " 바. 구조                  철근콘크리트 벽식구조              좌 동                   -",
+      " 4. 사 업 비 : 360,229,289천원 (주택도시기금 72,300,000천원) (변경없음)",
+      " 5. 사업기간 : (기 정) 사업승인고시일 ～ 2023. 12.",
+      "               (변 경) 사업승인고시일 ～ 2028. 12.",
+      " 6.   기    타   :   관계   도서는   인천광역시     주택정책과    및   한국토지주택공사        인천지역본부",
+      "            (032-890-5363)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합",
+      "  계획을 변경승인 하였기에 다음과 같이 고시합니다."
+     ]
+    }
+   ],
+   "cycle": 1,
+   "order": 3,
+   "predecessor": {
+    "content_id": "I0000000000000001703666583947000",
+    "target_index": 0,
+    "date": "2024-01-03",
+    "notice_no": "국토교통부고시 제2023-965호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-801호",
+   "date": "2025-12-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766137004147000&tocId=I0000000000000001766047353203000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-801%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인천검단",
+   "block": "AA13-2BL",
+   "project_name": "인천검단 AA13-2BL 공공주택 건설사업(공공분양)",
+   "project_id": "인천검단|AA132"
+  },
+  {
+   "content_id": "I0000000000000001785112180613000",
+   "target_index": 0,
+   "district": "인천검단",
+   "status": "연결",
+   "reason": "AA21BL 1,224세대·기정 76,060㎡·192,614.40㎡가 직전 적용값과 일치한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001785112180613000",
+     "source_path": "data/pdf_text/I0000000000000001785112180613000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      44
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2026-405호",
+      " 『공공주택특별법』제35조제1항에 따라 인천검단 AA21BL 공공주택 건설사업(공공분양) 계획의",
+      "경미한 사항 변경을 다음과 같이 고시합니다.",
+      "   2026년 07월 30일",
+      "                국토교통부장관",
+      "               공공주택건설 사업계획 경미한 변경(인천검단 AA21BL)",
+      "1. 사 업 명 : 인천검단 AA21BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "   구 분                   기 정                  변 경          비고",
+      "  시행자의 명칭             한국토지주택공사             한국토지주택공사",
+      " 및 대표자 성명             사장 이 한 준             사장 이 성 훈",
+      "                   경상남도 진주시 충의로 19",
+      "    주   소                                        좌 동",
+      "                         (충무공동)",
+      "3. 사업개요",
+      "   구 분                   기 정                  변 경          비고",
+      "                인천광역시 서구 원당동, 당하동,",
+      " 가. 대지위치        불로동, 마전동 일원 인천검단지구               좌동         -",
+      "                (인천검단 지구 내 AA21BL)",
+      " 나. 사업면적(㎡)              76,060.00           76,054.90    감 5.1㎡",
+      " 다. 대지면적(㎡)              76,060.00           76,054.90    감 5.1㎡",
+      " 라. 연 면 적(㎡)             192,614.40              좌동         -",
+      " 마. 용 적 률(%)              168.78                 168.79   증 0.01%",
+      "                아파트 13개동(1,224세대,15~20층)",
+      " 바. 사업규모             및 부대․복리시설                   좌동         -",
+      "                     총 공공분양 1,224세대",
+      " 사. 구   조           철근콘크리트 벽식구조                  좌동         -",
+      "4. 사 업 비 : 470,014,930천원 (주택도시기금 91,800,000천원)",
+      "5. 사업기간 : 사업승인고시일 ～ 2026. 12.",
+      "6. 기 타: 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5366)에",
+      "        비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001733397310318000",
+     "source_path": "data/pdf_text/I0000000000000001733397310318000.txt",
+     "source_type": "compiled_text",
+     "lines": [
+      1,
+      44
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-753호",
+      " 『공공주택특별법』제35조제1항에 따라 인천검단 AA21BL 공공주택 건설사업(공공분양) 계획을",
+      "변경승인(사업시행자 대표자명, 사업기간) 하였기에 다음과 같이 고시합니다.",
+      "   2024년 12월 13일",
+      "               국토교통부장관",
+      "               공공주택건설 사업계획 변경승인(인천검단 AA21BL)",
+      "1. 사 업 명 : 인천검단 AA21BL 공공주택 건설사업(공공분양)",
+      "2. 사업시행자",
+      "   구 분                    기 정                     변 경           비고",
+      " 시행자의 명칭",
+      "                한국토지주택공사 사장 김 현 준           한국토지주택공사 사장 이 한 준",
+      " 및 대표자 성명",
+      "                  경상남도 진주시 충의로 19",
+      "    주   소                                         좌 동",
+      "                      (충무공동)",
+      "3. 사업개요",
+      "   구 분                    기 정                     변 경           비고",
+      "               인천광역시 서구 원당동, 당하동,",
+      " 가. 대지위치       불로동, 마전동 일원 인천검단지구                  좌동",
+      "               (인천검단 공공주택지구 내 AA21BL)",
+      " 나. 사업면적(㎡)              76,060.00                 좌동",
+      " 다. 대지면적(㎡)              76,060.00                 좌동",
+      " 라. 연 면 적(㎡)            192,614.40                 좌동",
+      "               아파트 13개동(1,224세대,15~20층) 및",
+      " 마. 사업규모       부대․복리시설                             좌동",
+      "               총 공공분양 1,224세대",
+      " 바. 구   조      철근콘크리트 벽식구조                         좌동",
+      "4. 사 업 비 : 470,014,930천원 (주택도시기금 91,800,000천원)",
+      "5. 사업기간 : (기정) 사업승인고시일 ～ 2024. 12.",
+      "            (변경) 사업승인고시일 ～ 2026. 12.",
+      "6. 기 타: 관계 도서는 인천시청 건축계획과 및 한국토지주택공사 인천지역본부(032-890-5363)에",
+      "        비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
+     ]
+    }
+   ],
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001733397310318000",
+    "target_index": 0,
+    "date": "2024-12-13",
+    "notice_no": "국토교통부고시 제2024-753호",
+    "district": "인천검단"
+   },
+   "followup": null,
+   "basis": "텍스트 대조",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2026-405호",
+   "date": "2026-07-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001785224913094000&tocId=I0000000000000001785112180613000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-405%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA21BL%29%29",
+   "event_type": "경미한 변경",
+   "district_label": "인천검단",
+   "block": "AA21BL",
+   "project_name": "인천검단 AA21BL 공공주택 건설사업(공공분양)",
+   "project_id": "인천검단|AA21BL"
+  }
+ ]
+}
