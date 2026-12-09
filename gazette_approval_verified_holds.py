@@ -14,6 +14,7 @@ from gazette_approval_startmonth_recheck import find_pred, load_groups
 
 LAYERS = ("approval-link", "approval-link-pilot", "approval-link-agent", "approval-link-auto")
 OUTSIDE = {
+    ("계룡대실", "2017-792호"): (None, "선행 승인 미확인: 당초 7BL(626세대·32,544㎡)에서 4BL로 바뀐 변경승인이며 7BL 승인 고시를 찾지 못함"),
     ("강릉유천", "2017-604호"): ("2015-695", "2015-695호(2015-09-24, A-1BL 변경승인)와 세대수 1,054·사업면적 34,874.8㎡ 일치"),
     ("강릉유천", "2017-744호"): ("2015-694", "2015-694호(2015-09-24, B-2BL 변경승인)와 세대수 922·사업면적 57,111.3㎡ 일치"),
     ("강릉유천", "2018-263호"): ("2015-713", "2015-713호(2015-10-02, A-2BL 변경승인)와 세대수 1,144·사업면적 58,272.2㎡ 일치"),("남양주장현5", "2017-75호"): ("2015-721", "2015-721호 최초승인과 세대수·면적 일치, 층수(11~22층 vs 10~21층)만 상이")}
@@ -79,7 +80,7 @@ def main():
                     r.update(prior_hold_reason=r.get("reason"), status="범위 밖 선행 고시", predecessor=None, followup=None,
                              cited_notice_no=cited, cycle=1, order=1, review_flag=flag, candidates=[],
                              basis="건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
-                             reason=f"후보 고시 {cited}호가 기준 기간(2017-01-01) 이전이며 값이 일치한다. {flag}")
+                             reason=(f"후보 고시 {cited}호가 기준 기간(2017-01-01) 이전이며 값이 일치한다. {flag}" if cited else f"기준 기간 이전 승인으로 보이나 고시번호는 확인하지 못했다. {flag}"))
                     r.setdefault("project_id", f"{d}|{r['block'] or r['content_id'][-8:]}")
                     if any(e.get("source_type") != "compiled_text" for e in r.get("evidence", [])):
                         own = al.evidence_for(r["content_id"], list({d, *group.get("source_district_labels", [])}), [])
