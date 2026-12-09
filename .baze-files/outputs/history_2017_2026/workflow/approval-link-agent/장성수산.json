@@ -1,0 +1,409 @@
+{
+ "district": "장성수산",
+ "notice_count": 6,
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001499066432942000",
+   "notice_no": "국토교통부고시 제2017-457호",
+   "date": "2017-07-05",
+   "event_type": "최초승인",
+   "district_label": "장성수산",
+   "block": "",
+   "project_name": "장성수산 공공주택지구 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001499066387489000&tocId=00000000000000001499066432942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-457%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9E%A5%EC%84%B1%EC%88%98%EC%82%B0%3E%29",
+   "target_index": 0,
+   "district": "장성수산",
+   "project_id": "장성수산|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001499066432942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001499066432942000.txt",
+     "lines": [
+      28,
+      42
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(장성수산)",
+      "마. 사 업 규 모 : 아파트 3개동(150세대, 6～8층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 11,623.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001522301952343000",
+   "target_index": 0,
+   "district": "장성수산",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2018-187호는 장성수산 공공주택지구 변경승인이다. 사업면적 11,623㎡, 대지 11,623㎡, 연면적 7,859.31㎡, 150세대, 사업기간 2017.07~2019.10은 2017-457 승인값과 같고, 변경 내용은 사업비 주택도시기금(5,175,500→5,252,140천원)이다.",
+   "basis": "같은 사업의 선행 2017-457 적용값과 일치. 본문 선행 인용 없음.",
+   "predecessor": {
+    "content_id": "00000000000000001499066432942000",
+    "notice_no": "국토교통부고시 제2017-457호",
+    "date": "2017-07-05",
+    "district": "장성수산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 150,
+     "current_pre": 150,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 11623,
+     "current_pre": 11623,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 11623,
+     "current_pre": 11623,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 7859.31,
+     "current_pre": 7859.31,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "2017.07",
+     "current_pre": "2017.07",
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2019.10",
+     "current_pre": "2019.10",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001522301952343000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522301952343000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-187호",
+      "나. 사 업 면 적 : 11,623.00㎡",
+      "라. 연 면     적 : 7,859.31㎡",
+      "5. 사업기간 : 2017. 07. ～ 2019. 10."
+     ]
+    },
+    {
+     "content_id": "00000000000000001499066432942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001499066432942000.txt",
+     "lines": [
+      27,
+      48
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-457호",
+      "    나. 사 업 면 적 : 11,623.00㎡",
+      "    마. 사 업 규 모 : 아파트 3개동(150세대, 6～8층) 및 부대․복리시설",
+      "5. 사업기간 : 2017. 07. ～ 2019. 10."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-187호",
+   "date": "2018-03-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001522301942795000&tocId=00000000000000001522301952343000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-187%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9E%A5%EC%84%B1%EC%88%98%EC%82%B0%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "장성수산",
+   "block": "",
+   "project_name": "장성수산 공공주택지구 공공주택건설사업",
+   "project_id": "장성수산|c0"
+  },
+  {
+   "content_id": "00000000000000001557305115636000",
+   "target_index": 0,
+   "district": "장성수산",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "2019-219호(장성수산지구 마을정비형 변경승인)는 사업면적·대지 11,623㎡, 세대 150(국민임대 110+영구임대 40), 기정 연면적 7,859.31㎡가 2018-187 적용값과 일치한다. 그러나 사업기간을 '2017. 06. ～ 2021. 11.' 단일 값으로만 적고 기정 기간을 표시하지 않아, 2018-187 적용 시작월 2017.07과 시작월이 달라지는 이유가 본문에서 설명되지 않는다. 그래서 보류한다. 연면적 7,926.96㎡는 표에서 '감 67.65'로 표기되었으나 실제로는 증가다.",
+   "basis": "면적·세대 일치, 사업기간 시작월 설명 불가로 보류.",
+   "followup": "2019-05-10 게재 제2019-219호(제19499호) 원문의 '5. 사업기간' 항목과 그 앞 기정 표기 여부를 전자관보에서 확인한다. 기정 시작월이 2017.07인지, 2017.06 시작의 정정 또는 중간 고시가 있는지 확인하기 전까지 보류를 유지한다.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2018-187호",
+     "date": "2018-03-30",
+     "relation": "직전 적용 승인(연면적 7,859.31, 사업기간 2017.07~2019.10): 시작월 불일치"
+    }
+   ],
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001557305115636000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001557305115636000.txt",
+     "lines": [
+      25,
+      55
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-219호",
+      " 라. 연 면 적(㎡)               7,859.31                7,926.96              감 67.65",
+      "5. 사업기간 : 2017. 06. ～ 2021. 11."
+     ]
+    },
+    {
+     "content_id": "00000000000000001522301952343000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522301952343000.txt",
+     "lines": [
+      16,
+      22
+     ],
+     "excerpts": [
+      "5. 사업기간 : 2017. 07. ～ 2019. 10.",
+      "라. 연 면     적 : 7,859.31㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-219호",
+   "date": "2019-05-10",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557305114674000&tocId=00000000000000001557305115636000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-219%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%EC%98%81%EA%B5%AC%C2%B7%EA%B5%AD%EB%AF%BC%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9E%A5%EC%84%B1%EC%88%98%EC%82%B0%EC%A7%80%EA%B5%AC%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "장성수산",
+   "block": "",
+   "project_name": "장성수산지구 마을정비형 공공주택사업(영구·국민)",
+   "project_id": "장성수산|15636000"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "target_index": 0,
+   "district": "장성수산",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "2021-866호(사업기간 변경)의 장성수산 행은 사업면적·대지 11,623㎡, 세대 150, 기정 사업기간 '17.06~'21.11이 2019-219 적용값과 일치한다. 선행 2019-219가 보류라 차수는 비우고, 선행 관계는 값 일치로 기록한다. 같은 표의 종료 '21.11→'22.12는 이 고시의 변경 내용이다.",
+   "basis": "같은 고시 내 당초·변경 표시. 선행 2019-219 값 일치. 선행이 보류라 차수 null.",
+   "predecessor": {
+    "content_id": "00000000000000001557305115636000",
+    "notice_no": "국토교통부고시 제2019-219호",
+    "date": "2019-05-10",
+    "district": "장성수산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 150,
+     "current_pre": 150,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 11623,
+     "current_pre": 11623,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "2017.06",
+     "current_pre": "'17.06",
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2021.11",
+     "current_pre": "'21.11",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      164,
+      169
+     ],
+     "excerpts": [
+      "장성수산 마을정                                                    아파트 3개동",
+      "                                  11,623.00 11,623.00                         ∼        ∼",
+      "                                                                            ’17.06. ’17.06.",
+      "                                                                            ’21.11. ’22.12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001557305115636000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001557305115636000.txt",
+     "lines": [
+      55,
+      55
+     ],
+     "excerpts": [
+      "5. 사업기간 : 2017. 06. ～ 2021. 11."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "장성수산 마을정비형",
+   "block": "",
+   "project_name": "장성수산 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_id": "장성수산|15636000"
+  },
+  {
+   "content_id": "I0000000000000001634534409054000",
+   "target_index": 0,
+   "district": "장성수산",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "2021-1152호(장성수산 마을정비형 변경승인)는 기정 연면적 7,926.96㎡(2019-219 적용값)를 8,086.09㎡로 증가(159.13㎡)시킨다. 사업기간은 '사업승인 고시일 ～ 2022.12'로만 적어 기정 시작을 2021-866의 '17.06과 직접 비교할 수 없고, 사업승인 고시일을 2017-457 게재일(2017.07.05.)로 보면 시작월이 2017.06에서 2017.07로 바뀌는 이유가 본문에 없다. 설명되지 않는 사업기간 시작월 차이로 보류한다.",
+   "basis": "연면적 증가는 본문에 명시. 사업기간 시작월 설명 불가로 보류.",
+   "followup": "2021-10-21 게재 제2021-1152호 원문의 '5. 사업기간' 항목과 기정 표기를 전자관보에서 확인한다. 시작 기준이 2017.06에서 2017.07.05.(사업승인 고시일)로 바뀐 근거를 확인하고, 확인 전까지 보류를 유지한다.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2021-866호",
+     "date": "2021-06-16",
+     "relation": "직전 적용 승인(사업기간 기정 '17.06~'22.12): 시작월 설명 불가"
+    }
+   ],
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001634534409054000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001634534409054000.txt",
+     "lines": [
+      19,
+      23
+     ],
+     "excerpts": [
+      "ㅇ 연 면 적 : 기정) 7,926.96㎡ → 변경) 8,086.09㎡, 증) 159.13㎡",
+      "5. 사업기간 : 사업승인 고시일 ∼ 2022. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      165,
+      165
+     ],
+     "excerpts": [
+      "                                                                            ’17.06. ’17.06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-1152호",
+   "date": "2021-10-21",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001634629540634000&tocId=I0000000000000001634534409054000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9E%A5%EC%84%B1%EC%88%98%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29+%EA%B3%A0%EC%8B%9C",
+   "event_type": "변경승인",
+   "district_label": "장성수산지구",
+   "block": "",
+   "project_name": "장성수산지구 마을정비형 공공주택사업 (영구·국민)",
+   "project_id": "장성수산|09054000"
+  },
+  {
+   "content_id": "I0000000000000001670398857635000",
+   "target_index": 0,
+   "district": "장성수산",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "2022-736호(경미한 변경)의 기정 값은 연면적 8,086.09㎡, 사업기간 '사업승인 고시일(2017.07.05.) ～ 2022.12.', 세대 150로 2021-1152 변경 후 값과 일치한다. 사업면적·대지 11,623→11,594.10㎡(감 28.9)는 같은 고시의 증감 표시다. 선행 2021-1152가 보류라 차수는 비우며, 선행이 확정되면 경미한 변경이므로 차수를 유지한다.",
+   "basis": "같은 고시 기정/변경 표시와 선행 2021-1152 값 일치. 선행이 보류라 차수 null.",
+   "predecessor": {
+    "content_id": "I0000000000000001634534409054000",
+    "notice_no": "국토교통부고시 제2021-1152호",
+    "date": "2021-10-21",
+    "district": "장성수산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 150,
+     "current_pre": 150,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 8086.09,
+     "current_pre": 8086.09,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "사업승인 고시일",
+     "current_pre": "사업승인 고시일(2017.07.05.)",
+     "match": true,
+     "note": "승인고시일 규칙, 2017-457 게재일"
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.12",
+     "current_pre": "2022.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001670398857635000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001670398857635000.txt",
+     "lines": [
+      28,
+      37
+     ],
+     "excerpts": [
+      "5. 사업기간 : 사업승인 고시일(2017.07.05.) ～ 2022. 12.(변경없음)",
+      "  라. 연면적(m²)            8,086.09㎡               좌동           -",
+      "  나. 사업면적(m²)           11,623.00㎡           11,594.10㎡   감 28.9㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001634534409054000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001634534409054000.txt",
+     "lines": [
+      19,
+      23
+     ],
+     "excerpts": [
+      "ㅇ 연 면 적 : 기정) 7,926.96㎡ → 변경) 8,086.09㎡, 증) 159.13㎡",
+      "5. 사업기간 : 사업승인 고시일 ∼ 2022. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-736호",
+   "date": "2022-12-12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670398857635000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-736%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C+%28%EC%9E%A5%EC%84%B1%EC%88%98%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+   "event_type": "경미한 변경",
+   "district_label": "장성수산",
+   "block": "",
+   "project_name": "장성수산지구 마을정비형 공공주택사업",
+   "project_id": "장성수산|09054000"
+  }
+ ]
+}

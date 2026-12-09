@@ -1,0 +1,531 @@
+{
+ "district": "구리갈매역세권",
+ "labels": [
+  "구리갈매역세권"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001577925522549000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-888호",
+   "date": "2020-01-03",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "구리갈매역세권 A-3BL 공공주택건설사업(행복주택)",
+   "location": "경기도 구리시 갈매동 일원 구리갈매역세권 공공주택지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     475
+    ],
+    "project_area": [
+     "",
+     11762
+    ],
+    "site_area": [
+     "",
+     11762
+    ],
+    "floor_area": [
+     "",
+     28404.88
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001577925522591000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-889호",
+   "date": "2020-01-03",
+   "event": "최초승인",
+   "block": "A-5BL",
+   "project": "구리갈매역세권 A-5BL 공공주택 건설사업(행복주택)",
+   "location": "경기도 구리시 갈매동 일원 구리갈매역세권 공공주택지구 내 A-5BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     566
+    ],
+    "project_area": [
+     "",
+     14024
+    ],
+    "site_area": [
+     "",
+     14024
+    ],
+    "floor_area": [
+     "",
+     33730.55
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001577925523347000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-984호",
+   "date": "2020-01-03",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "구리갈매역세권지구 A-1BL 공공주택 건설사업 (신혼희망타운)",
+   "location": "경기도 구리시 갈매동 일원, 구리갈매역세권 공공주택지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1794
+    ],
+    "project_area": [
+     "",
+     65279
+    ],
+    "site_area": [
+     "",
+     65279
+    ],
+    "floor_area": [
+     "",
+     227716.81
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001577925523389000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-985호",
+   "date": "2020-01-03",
+   "event": "최초승인",
+   "block": "A-4BL",
+   "project": "구리갈매역세권 A-4BL 공공주택 건설사업 (신혼희망타운)",
+   "location": "경기도 구리시 갈매동 일원, 구리갈매역세권 공공주택지구 내 A-4BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     606
+    ],
+    "project_area": [
+     "",
+     22065
+    ],
+    "site_area": [
+     "",
+     22065
+    ],
+    "floor_area": [
+     "",
+     77484.12
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001577951816169000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-959호",
+   "date": "2020-01-06",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "구리갈매역세권 A-2BL 공공주택건설사업(국민임대)",
+   "location": "경기도 구리시 갈매동 일원 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     384
+    ],
+    "project_area": [
+     "",
+     11710
+    ],
+    "site_area": [
+     "",
+     11710
+    ],
+    "floor_area": [
+     "",
+     34068.54
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001693439918180000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-502호",
+   "date": "2023-09-05",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "구리갈매역세권 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "경기도 구리시 갈매동 일원",
+   "values[기정,변경]": {
+    "units": [
+     1794,
+     1794
+    ],
+    "project_area": [
+     65279,
+     65279
+    ],
+    "site_area": [
+     65279,
+     65279
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-984호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703473613124000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-882호",
+   "date": "2023-12-29",
+   "event": "승인취소",
+   "block": "A-4BL",
+   "project": "구리갈매역세권 A-4BL 공공주택건설사업",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-985호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703473846588000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-883호",
+   "date": "2023-12-29",
+   "event": "최초승인",
+   "block": "A-4BL",
+   "project": "구리갈매역세권 A-4BL 공공주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     561
+    ],
+    "project_area": [
+     "",
+     22065
+    ],
+    "site_area": [
+     "",
+     22065
+    ],
+    "floor_area": [
+     "",
+     75457.44
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001730954741788000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-606호",
+   "date": "2024-11-12",
+   "event": "변경승인",
+   "block": "A-5BL",
+   "project": "구리갈매역세권 A-5BL 공공주택건설사업(행복주택)",
+   "location": "경기도 구리시 갈매동 일원 구리갈매역세권 공공주택지구 내 A-5BL",
+   "values[기정,변경]": {
+    "units": [
+     566,
+     566
+    ],
+    "project_area": [
+     14024,
+     14024
+    ],
+    "site_area": [
+     14024,
+     14024
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-889호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001733990849452000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-770호",
+   "date": "2024-12-17",
+   "event": "승인취소",
+   "block": "A-3BL",
+   "project": "구리갈매역세권 A-3BL 공공주택 건설사업(행복주택)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-888호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001733990150608000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-772호",
+   "date": "2024-12-17",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "구리갈매역세권 A-3BL 공공주택 건설사업(분양전환공공임대)",
+   "location": "경기도 구리시 갈매동 일원 (구리갈매역세권 공공주택지구 내 A-3BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     287
+    ],
+    "project_area": [
+     "",
+     11762
+    ],
+    "site_area": [
+     "",
+     11762
+    ],
+    "floor_area": [
+     "",
+     38831.38
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001734068037248000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-790호",
+   "date": "2024-12-18",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "구리갈매역세권 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     1794,
+     1791
+    ],
+    "project_area": [
+     65279,
+     65106
+    ],
+    "site_area": [
+     65279,
+     65106
+    ],
+    "floor_area": [
+     227716.81,
+     223301.5
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001734509871065000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-831호",
+   "date": "2024-12-23",
+   "event": "변경승인",
+   "block": "A-4BL",
+   "project": "구리갈매역세권 A-4BL 공공주택 건설사업(공공분양, 분양전환 공공임대)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     561,
+     561
+    ],
+    "project_area": [
+     22065,
+     22065
+    ],
+    "site_area": [
+     22065,
+     22065
+    ],
+    "floor_area": [
+     75457.44,
+     75984.8
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001746065602860000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-209호",
+   "date": "2025-05-08",
+   "event": "경미한 변경",
+   "block": "A-1BL",
+   "project": "구리갈매역세권 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     1791,
+     1791
+    ],
+    "project_area": [
+     65106,
+     65106
+    ],
+    "site_area": [
+     65106,
+     65106
+    ],
+    "floor_area": [
+     223301.5,
+     223232.8
+    ]
+   },
+   "TODO": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001766717057911000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-882호",
+   "date": "2025-12-31",
+   "event": "승인취소",
+   "block": "A-2BL",
+   "project": "구리갈매역세권 A-2BL 공공주택 건설사업(국민임대)",
+   "location": "",
+   "values[기정,변경]": {},
+   "TODO": "취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "I0000000000000001766717215322000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-884호",
+   "date": "2025-12-31",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "구리갈매역세권 A-2BL 공공주택 건설사업(통합공공임대)",
+   "location": "경기도 구리시 갈매동 일원(구리갈매역세권 공공주택지구 내 A-2BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     362
+    ],
+    "project_area": [
+     "",
+     11710
+    ],
+    "site_area": [
+     "",
+     11710
+    ],
+    "floor_area": [
+     "",
+     36077.34
+    ]
+   },
+   "TODO": "앞선 행 미해결: 취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "I0000000000000001785116238803000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-399호",
+   "date": "2026-07-30",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "구리갈매역세권 A-3BL 공공주택 건설사업(분양전환공공임대)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     287,
+     287
+    ],
+    "project_area": [
+     11762,
+     11762
+    ],
+    "site_area": [
+     11762,
+     11762
+    ],
+    "floor_area": [
+     38831.38,
+     38517.55
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 2,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2024-772호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001785116057738000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-400호",
+   "date": "2026-07-30",
+   "event": "변경승인",
+   "block": "A-5BL",
+   "project": "구리갈매역세권 A-5BL 공공주택 건설사업(행복주택)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     566,
+     566
+    ],
+    "project_area": [
+     14024,
+     14024
+    ],
+    "site_area": [
+     14024,
+     14024
+    ],
+    "floor_area": [
+     33730.55,
+     36191.05
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

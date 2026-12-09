@@ -7,6 +7,7 @@ import json
 import sqlite3
 import sys
 
+import gazette_approval_autolink as autolink
 from gazette_approval_batches import GROUPED, WORKFLOW, verify
 
 
@@ -45,6 +46,12 @@ def accept(district):
         for ev in r.get("evidence", []):
             if ev.get("source_type") == "compiled_text" and not repair_evidence(ev):
                 raise ValueError(f"{district}: 재현되는 발췌가 없음 {key} {ev['content_id']}")
+        pred = r.get("predecessor")
+        if r["status"] == "연결" and pred and pred["content_id"] not in {e["content_id"] for e in r.get("evidence", [])}:
+            labels = list({district, *group.get("source_district_labels", [])})
+            extra = autolink.evidence_for(pred["content_id"], labels, [])
+            if extra:  # 선행 고시 쪽 증빙이 빠졌으면 지구명 줄로 보충
+                r.setdefault("evidence", []).append(extra)
         n = meta[key]
         target = n["targets"][key[1]]
         r.update({"district": district, "notice_no": n["notice_no"], "date": n["date"],

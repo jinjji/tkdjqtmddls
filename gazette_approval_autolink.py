@@ -180,7 +180,17 @@ def apply_state(state, row):
 LOT = re.compile(r"([가-힣]+(?:동|리|읍|면|가))\s*(\d+(?:-\d+)?)")
 
 
+SAME = re.compile(r"^(?:좌\s*동|〃|동\s*일|변경\s*없음|상\s*동)$")
+
+
+def clean_name(name):
+    name = re.sub(r"\((?:변경\s*없음|좌\s*동)\)", "", name or "")
+    return norm(name)
+
+
 def lots(row):
+    if SAME.match((row.get("location") or "").strip()):
+        return set()
     return {f"{d}{n}" for d, n in LOT.findall(normalize("NFC", row.get("location") or ""))}
 
 
@@ -196,7 +206,7 @@ def cluster_blank(rows):
     for i in range(len(rows)):
         for j in range(i):
             same_lot = lots(rows[i]) & lots(rows[j])
-            same_name = norm(rows[i]["project_name"]) and norm(rows[i]["project_name"]) == norm(rows[j]["project_name"])
+            same_name = clean_name(rows[i]["project_name"]) and clean_name(rows[i]["project_name"]) == clean_name(rows[j]["project_name"])
             if same_lot or same_name:
                 parent[find(i)] = find(j)
     clusters = {}
@@ -241,7 +251,7 @@ def make_record(group, row, ckey, status, **extra):
     return base
 
 
-def process_chain(group, ckey, rows, labels, resolved, unresolved, unscoped=()):
+def process_chain(group, ckey, rows, labels, resolved, unresolved, unscoped=(), district_rows=()):
     def seq(r):
         m = NOTICE_REF.search(r["notice_no"])
         return int(m.group(1)) * 100000 + int(m.group(2)) if m else 0
@@ -294,6 +304,22 @@ def process_chain(group, ckey, rows, labels, resolved, unresolved, unscoped=()):
             new_refs = [r for r in refs if int(r.split("-")[0]) >= 2017 and r != short_no(row["notice_no"])]
             if event not in ("변경승인", "승인취소", "경미한 변경") or not old_refs or new_refs:
                 fail("기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)")
+                continue
+            rival = None
+            for other in district_rows:  # 다른 묶음에 같은 값을 가진 기간 내 선행 후보가 있으면 범위 밖으로 단정하지 않는다
+                if other["date"] < row["date"] and other["content_id"] != cid:
+                    st = {}
+                    for _, k, _ in FIELDS:
+                        v = num(other.get(k + "_after"))
+                        v = v if v is not None else num(other.get(k + "_before"))
+                        if v is not None:
+                            st[k] = v
+                    _, m, cf = compare(st, row)
+                    if m >= 2 and not cf:
+                        rival = other
+                        break
+            if rival:
+                fail("기간 내 다른 고시와 기정값이 일치(선행 후보 확인 필요)")
                 continue
             ref_pat = re.compile(r"제\s*" + old_refs[-1].split("-")[0] + r"\s*-\s*" + old_refs[-1].split("-")[1] + r"\s*호")
             hit = find_line(cid, lambda line: ref_pat.search(line))
@@ -414,7 +440,7 @@ def run(workflow, only=None):
             others = list(loose)
             if ckey[0] == "L":
                 others += [r for k, rs in chains.items() if k != ckey for r in rs]
-            process_chain(group, ckey, rows, labels, resolved, unresolved, others)
+            process_chain(group, ckey, rows, labels, resolved, unresolved, others, flat)
         for row in loose:
             unresolved[(row["content_id"], row["target_index"])] = "블록 없음/혼재로 사업 구분 필요"
         for r in unresolved.values():

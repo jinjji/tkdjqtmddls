@@ -1,0 +1,129 @@
+{
+ "district": "익산 제3일반산단",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001640158729216000",
+   "notice_no": "국토교통부고시 제2021-1409호",
+   "date": "2021-12-27",
+   "event_type": "최초승인",
+   "district_label": "익산 제3일반산단",
+   "block": "",
+   "project_name": "익산 제3일반산단 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640312169342000&tocId=I0000000000000001640158729216000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B5%EC%82%B0+%EC%A0%9C3%EC%9D%BC%EB%B0%98%EC%82%B0%EB%8B%A8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "익산 제3일반산단",
+   "project_id": "익산 제3일반산단|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640158729216000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640158729216000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(익산 제3일반산단 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 200세대, 7∼10층) 및 부대·복리시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001675903192638000",
+   "target_index": 0,
+   "district": "익산 제3일반산단",
+   "notice_no": "국토교통부고시 제2023-88호",
+   "date": "2023-02-14",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2021-1409 최초승인의 적용값(200세대, 사업면적 9,248.00㎡, 연면적 11,524.04㎡, 사업기간 종료 2024.12)과 2023-88 기정 값이 모두 일치합니다. 본문은 (1차)변경승인이며, 사업면적·대지면적 감 0.1㎡, 연면적 감 56.45㎡, 사업기간 증 1년(2024.12→2025.12)을 명시하여 설명되지 않는 충돌이 없습니다. 선행 인용은 없습니다.",
+   "basis": "같은 지구·같은 사업(행복주택, 용기리 1953번지 일원). 본문 기정 세대수·면적 전 항목이 선행 최초승인 적용값과 일치하고 변경 사유가 표에 명시되어 있습니다.",
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_applied": 200,
+     "current_기정": 200
+    },
+    {
+     "field": "site_area",
+     "predecessor_applied": 9248,
+     "current_기정": 9248
+    },
+    {
+     "field": "floor_area",
+     "predecessor_applied": 11524.04,
+     "current_기정": 11524.04
+    },
+    {
+     "field": "사업기간 종료",
+     "predecessor_applied": "2024.12",
+     "current_기정": "2024.12"
+    }
+   ],
+   "predecessor": {
+    "content_id": "I0000000000000001640158729216000",
+    "notice_no": "국토교통부고시 제2021-1409호",
+    "date": "2021-12-27",
+    "district": "익산 제3일반산단",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001675903192638000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001675903192638000.txt",
+     "lines": [
+      1,
+      43
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-88호",
+      "             공공주택건설 사업계획 (1차)변경승인 (익산 제3일반산단)",
+      "1. 사 업 명 : 익산 제3일반산단 공공주택 건설사업(행복주택) (변경없음)",
+      "  사업면적               9,248.00㎡               9,247.90㎡              감 0.1㎡",
+      "  사업면적               9,248.00㎡               9,247.90㎡              감 0.1㎡",
+      "  연 면 적             11,524.04㎡              11,467.59㎡             감 56.45㎡",
+      "  연 면 적             11,524.04㎡              11,467.59㎡             감 56.45㎡",
+      "  연 면 적             11,524.04㎡              11,467.59㎡             감 56.45㎡",
+      "               (200세대, 지상 7층～10층)      (200세대, 지상 8층～10층)",
+      "  사업기간                                                              증 1년",
+      "                        2024.12.               2025.12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640158729216000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640158729216000.txt",
+     "lines": [
+      1,
+      28
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1409호",
+      "ㅇ 대 지 면 적 : 9,248.00m²",
+      "ㅇ 연 면 적 : 11,524.04m²",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 200세대, 7∼10층) 및 부대·복리시설",
+      "5. 사업기간 : 사업승인 고시일 ∼ 2024. 12."
+     ]
+    }
+   ],
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001676005198346000&tocId=I0000000000000001675903192638000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-88%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%281%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B5%EC%82%B0+%EC%A0%9C3%EC%9D%BC%EB%B0%98%EC%82%B0%EB%8B%A8%29%29",
+   "event_type": "변경승인",
+   "district_label": "익산 제3일반산단",
+   "block": "",
+   "project_name": "익산 제3일반산단 공공주택 건설사업(행복주택) (변경없음)",
+   "project_id": "익산 제3일반산단|c0"
+  }
+ ]
+}

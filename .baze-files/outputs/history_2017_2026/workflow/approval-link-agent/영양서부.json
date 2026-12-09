@@ -1,0 +1,392 @@
+{
+ "district": "영양서부",
+ "notice_count": 5,
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001522301952623000",
+   "target_index": 0,
+   "district": "영양서부",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
+   "reason": "2018-191호 최초승인이다(영양서부 마을정비형, 대지 180-4번지 일원, 110세대, 사업면적 4,121㎡, 연면적 8,075.26㎡). 본문에 블록 구분이 없는 단일 사업이고 같은 사업의 앞선 승인이 없어 이 행이 이력의 시작이다.",
+   "basis": "본문 사업명·대지위치·세대·면적이 단일 사업을 가리킨다. 선행 없음.",
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001522301952623000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522301952623000.txt",
+     "lines": [
+      12,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-191호",
+      "1. 사 업 명 : 영양서부 마을정비형 공공주택사업",
+      "ㅇ 사 업 면 적 : 4,121.00㎡",
+      "ㅇ 사 업 규 모 : 아파트 1개동(110세대, 7～9층) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2020. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-191호",
+   "date": "2018-03-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001522301942795000&tocId=00000000000000001522301952623000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-191%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%E3%80%88%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80%E3%80%89%29",
+   "event_type": "최초승인",
+   "district_label": "영양서부",
+   "block": "",
+   "project_name": "영양서부 마을정비형 공공주택사업",
+   "project_id": "영양서부|52623000"
+  },
+  {
+   "content_id": "00000000000000001577925523472000",
+   "target_index": 0,
+   "district": "영양서부",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2019-988호는 영양서부지구 마을정비형의 변경승인이다. 사업면적·대지·연면적·세대·사업비가 2018-191 적용값과 일치하고, 기정 사업기간 시작 2018.03은 2018-191의 '사업승인 고시일'(게재 2018.03.30.)과 같은 월이다. 종료 2020.12→2021.12 변경은 같은 표의 증감 표시다.",
+   "basis": "본문이 선행을 인용하지 않으므로 기정 값 일치와 '사업승인 고시일' 시작월로 연결.",
+   "predecessor": {
+    "content_id": "00000000000000001522301952623000",
+    "notice_no": "국토교통부고시 제2018-191호",
+    "date": "2018-03-30",
+    "district": "영양서부",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 110,
+     "current_pre": 110,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 4121,
+     "current_pre": 4121,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 4121,
+     "current_pre": 4121,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 8075.26,
+     "current_pre": 8075.26,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "사업승인 고시일(게재 2018.03.30.)",
+     "current_pre": "2018.03",
+     "match": true,
+     "note": "승인고시일 규칙으로 설명"
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2020.12",
+     "current_pre": "2020.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925523472000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523472000.txt",
+     "lines": [
+      28,
+      58
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-988호",
+      "    아. 사업기간               2018.03. ~ 2020.12.             2018.03. ~ 2021.12.           증 12개월",
+      "    아. 사업기간               2018.03. ~ 2020.12.             2018.03. ~ 2021.12.           증 12개월",
+      "    아. 사업기간               2018.03. ~ 2020.12.             2018.03. ~ 2021.12.           증 12개월",
+      "    사. 사 업 비(천원)              13,723,263                      22,075,418               증 8,352,155"
+     ]
+    },
+    {
+     "content_id": "00000000000000001522301952623000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522301952623000.txt",
+     "lines": [
+      12,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-191호",
+      "ㅇ 사 업 면 적 : 4,121.00㎡",
+      "ㅇ 연     면 적 : 8,075.26㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2020. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-988호",
+   "date": "2020-01-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523472000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-988%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80%EC%A7%80%EA%B5%AC+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%3E%29",
+   "event_type": "변경승인",
+   "district_label": "영양서부",
+   "block": "1BL",
+   "project_name": "영양서부지구 마을정비형 공공주택건설사업(국민임대, 행복주택)",
+   "project_id": "영양서부|52623000"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "target_index": 0,
+   "district": "영양서부",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2020-756호는 영양서부 1BL 등 24개 블록을 한 고시로 변경승인하며, 영양서부 행(180-4번지 일원, 국민임대 68호·행복주택 42호, 사업면적·대지 4,203.80㎡, 사업기간 '18.03~'21.12, 사업비 22,075,418천원)은 2019-988 변경 후 값과 모두 일치한다. 블록은 고시 제목의 '영양서부 1BL'에 해당하는 행으로 본다.",
+   "basis": "본문 선행 인용은 없고, 세대·면적·기간·사업비의 값 일치로 연결.",
+   "predecessor": {
+    "content_id": "00000000000000001577925523472000",
+    "notice_no": "국토교통부고시 제2019-988호",
+    "date": "2020-01-03",
+    "district": "영양서부",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 110,
+     "current_pre": 110,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 4203.8,
+     "current_pre": 4203.8,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "2018.03",
+     "current_pre": "'18.03",
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2021.12",
+     "current_pre": "'21.12",
+     "match": true
+    },
+    {
+     "field": "project_cost_thousand_won",
+     "predecessor_post": 22075418,
+     "current_pre": 22075418,
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      30,
+      45
+     ],
+     "excerpts": [
+      "               공공주택건설 사업계획 변경승인(영양서부 1BL 등 24개 블록)",
+      "      영양서부 마을정비형",
+      " 1     공공주택건설사업                  4,203.80    4,203.80",
+      "                  경상북도 영양군 영양읍                           아파트 1개동(국민임대 68호,           22,075,418    `18. 03.",
+      "                  서부리 180-4번지 일원                         행복주택 42호) 및 부대ㆍ복리시설         (5,918,594)   ∼`21. 12.",
+      "                  경상북도 영양군 영양읍                           아파트 1개동(국민임대 68호,           22,075,418    `18. 03."
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925523472000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523472000.txt",
+     "lines": [
+      49,
+      58
+     ],
+     "excerpts": [
+      "    나. 사업면적(㎡)                   4,121.00                      4,203.80                  증 82.80",
+      "    아. 사업기간               2018.03. ~ 2020.12.             2018.03. ~ 2021.12.           증 12개월",
+      "    사. 사 업 비(천원)              13,723,263                      22,075,418               증 8,352,155"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "영양서부 마을정비형",
+   "block": "",
+   "project_name": "영양서부 마을정비형 공공주택건설사업(국민임대·행복주택)",
+   "project_id": "영양서부|52623000"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "target_index": 0,
+   "district": "영양서부",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2021-866호(오산세교2 등 30개 블록, 사업기간 변경)의 영양서부 행은 사업면적·대지 4,203.80㎡, 110세대(국민임대 68·행복 42), 기정 사업기간 '18.03~'21.12가 2020-756 적용값과 일치한다. 같은 표의 종료 '21.12→'22.07은 이 고시의 변경 내용이다.",
+   "basis": "본문 선행 인용 없음. 같은 사업의 면적·세대·기정 기간 일치로 연결.",
+   "predecessor": {
+    "content_id": "00000000000000001603690752265000",
+    "notice_no": "국토교통부고시 제2020-756호",
+    "date": "2020-10-28",
+    "district": "영양서부",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 110,
+     "current_pre": 110,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 4203.8,
+     "current_pre": 4203.8,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "'18.03",
+     "current_pre": "'18.03",
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "'21.12",
+     "current_pre": "'21.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      25,
+      188
+     ],
+     "excerpts": [
+      "영양서부 마을정",
+      "공공주택 건설사                          4,203.80 4,203.80 68호, 행복주택 42호) 및          ∼        ∼",
+      "   비형                                                   아파트 1개동(국민임대        '18.03. '18.03.",
+      "                                                                                '21.12. '22.07."
+     ]
+    },
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      43,
+      45
+     ],
+     "excerpts": [
+      "                  경상북도 영양군 영양읍                           아파트 1개동(국민임대 68호,           22,075,418    `18. 03.",
+      "                  서부리 180-4번지 일원                         행복주택 42호) 및 부대ㆍ복리시설         (5,918,594)   ∼`21. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "영양서부 마을정비형",
+   "block": "",
+   "project_name": "영양서부 마을정비형 공공주택 건설사업(국민임대,행복주택)",
+   "project_id": "영양서부|52623000"
+  },
+  {
+   "content_id": "I0000000000000001656392143367000",
+   "target_index": 0,
+   "district": "영양서부",
+   "status": "연결",
+   "cycle": 1,
+   "order": 4,
+   "reason": "2022-385호(울산다운2 등 9개 블록, 사업기간 변경)의 영양서부지구 행은 사업면적·대지 4,203.80㎡, 110세대, 당초 기간 2018.03~2022.07이 2021-866 변경 후 값과 일치한다. 종료는 2022.12로 바뀌며 같은 표에 당초·변경으로 표시되어 있다.",
+   "basis": "본문 선행 인용 없음. 기정 기간·면적·세대 일치로 연결.",
+   "predecessor": {
+    "content_id": "I0000000000000001623396604496000",
+    "notice_no": "국토교통부고시 제2021-866호",
+    "date": "2021-06-16",
+    "district": "영양서부",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 110,
+     "current_pre": 110,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 4203.8,
+     "current_pre": 4203.8,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "2018.03",
+     "current_pre": "2018.03",
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.07",
+     "current_pre": "2022.07",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001656392143367000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001656392143367000.txt",
+     "lines": [
+      53,
+      57
+     ],
+     "excerpts": [
+      "  영양서부지구                                             아파트 1개동                            2018. 03. 2018. 03.",
+      "  영양서부지구                                             아파트 1개동                            2018. 03. 2018. 03.",
+      "                영양읍 서부리      4,203.80   4,203.80                    LH    김현준    김현준       ∼         ∼",
+      "                                                                                        2022. 07. 2022. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      "                                                                                '21.12. '22.07."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-385호",
+   "date": "2022-07-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656392143367000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+A-5BL+%EB%93%B1+9%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "영양서부지구 마을정비형",
+   "block": "",
+   "project_name": "영양서부지구 마을정비형 공공주택건설사업(국민임대, 행복주택)",
+   "project_id": "영양서부|52623000"
+  }
+ ]
+}

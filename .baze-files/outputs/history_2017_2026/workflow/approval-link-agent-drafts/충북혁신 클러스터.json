@@ -1,0 +1,366 @@
+{
+  "district": "충북혁신 클러스터",
+  "records": [
+    {
+      "content_id": "I0000000000000001678859785929000",
+      "target_index": 0,
+      "district": "충북혁신 클러스터",
+      "status": "이력 시작",
+      "cycle": 1,
+      "order": 0,
+      "reason": "최초 승인 고시로 대지위치에 '(클러스터용지 14-5)'가 명시되어 블록이 확정된다. 사업면적 10,000㎡, 300세대, 연면적 24,349.39㎡, 기간 2025.12.",
+      "basis": "본문 대지위치 블록 명시로 블록 확정. 최초승인이므로 이력 시작(0차).",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2023-148호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            16,
+            16
+          ],
+          "excerpts": [
+            "(클러스터용지 14-5)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            17,
+            17
+          ],
+          "excerpts": [
+            "10,000.00㎡"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            19,
+            19
+          ],
+          "excerpts": [
+            "24,349.39㎡"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            20,
+            20
+          ],
+          "excerpts": [
+            "300세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            27,
+            27
+          ],
+          "excerpts": [
+            "2025.12."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001730944611970000",
+      "target_index": 0,
+      "district": "충북혁신 클러스터",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "본문 대지위치가 2023-148과 같은 클러스터용지 14-5이다. 기정 사업면적·대지면적 10,000,000은 2023-148의 10,000㎡와 다르나, 2024-617 정정고시가 이 오기를 10,000.00㎡로 정정하므로 설명된다. 세대(300), 연면적(24,349.39), 기간 종료월(2025.12)은 일치한다.",
+      "basis": "본문 블록 명시와 기정 값 대조. 면적 불일치는 후속 정정고시 2024-617로 설명됨. 변경승인이므로 차수 +1.",
+      "predecessor": {
+        "content_id": "I0000000000000001678859785929000",
+        "notice_no": "국토교통부고시 제2023-148호",
+        "date": "2023-03-20",
+        "district": "충북혁신 클러스터",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 300,
+          "current_pre": 300,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 10000,
+          "current_pre": 10000,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 10000,
+          "current_pre": 10000,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 24349.39,
+          "current_pre": 24349.39,
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "2025.12",
+          "current_pre": "2025.12",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001730944611970000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-604호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730944611970000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+          "lines": [
+            24,
+            24
+          ],
+          "excerpts": [
+            "(클러스터용지 14-5)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730944611970000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+          "lines": [
+            26,
+            26
+          ],
+          "excerpts": [
+            "10,000,000"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730944611970000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+          "lines": [
+            28,
+            28
+          ],
+          "excerpts": [
+            "10,000,000"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730944611970000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+          "lines": [
+            30,
+            30
+          ],
+          "excerpts": [
+            "24,349.39"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730944611970000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+          "lines": [
+            50,
+            50
+          ],
+          "excerpts": [
+            "2025.12"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001731396420719000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731396420719000.txt",
+          "lines": [
+            1,
+            4
+          ],
+          "excerpts": [
+            "국토교통부고시제2024-604호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001731396420719000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731396420719000.txt",
+          "lines": [
+            14,
+            14
+          ],
+          "excerpts": [
+            "10,000,000",
+            "10,000.00"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            16,
+            16
+          ],
+          "excerpts": [
+            "(클러스터용지 14-5)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            17,
+            17
+          ],
+          "excerpts": [
+            "10,000.00㎡"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001678859785929000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001678859785929000.txt",
+          "lines": [
+            27,
+            27
+          ],
+          "excerpts": [
+            "2025.12."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001731396420719000",
+      "target_index": 0,
+      "district": "충북혁신 클러스터",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "2024-604를 정정하는 고시다. 관보내용 사업면적·대지면적 10,000,000㎡를 10,000.00㎡로 정정하며 차수는 올리지 않는다.",
+      "basis": "본문이 2024-604를 명시 인용하는 정정고시. 정정은 차수 유지.",
+      "predecessor": {
+        "content_id": "I0000000000000001730944611970000",
+        "notice_no": "국토교통부고시 제2024-604호",
+        "date": "2024-11-12",
+        "district": "충북혁신 클러스터",
+        "target_index": 0
+      },
+      "cited_notice_no": "국토교통부고시 제2024-604호",
+      "evidence": [
+        {
+          "content_id": "I0000000000000001731396420719000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731396420719000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "국토교통부고시제2024-617호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001731396420719000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731396420719000.txt",
+          "lines": [
+            3,
+            3
+          ],
+          "excerpts": [
+            "국토교통부고시제2024-604호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001731396420719000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731396420719000.txt",
+          "lines": [
+            4,
+            4
+          ],
+          "excerpts": [
+            "오류사항이 있어 다음과 같이 정정합니다."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001731396420719000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731396420719000.txt",
+          "lines": [
+            14,
+            14
+          ],
+          "excerpts": [
+            "10,000,000",
+            "10,000.00"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001731396420719000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731396420719000.txt",
+          "lines": [
+            16,
+            16
+          ],
+          "excerpts": [
+            "10,000.00"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001730944611970000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001730944611970000.txt",
+          "lines": [
+            26,
+            26
+          ],
+          "excerpts": [
+            "10,000,000"
+          ]
+        }
+      ]
+    }
+  ]
+}

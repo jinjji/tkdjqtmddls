@@ -1,0 +1,307 @@
+{
+ "district": "사천선인",
+ "labels": [
+  "사천선인"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001545629888386000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-809호",
+   "date": "2018-12-26",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "사천선인 A-2BL 아파트 건설공사 (공공분양)",
+   "location": "청주동남 택지개발사업지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     291
+    ],
+    "project_area": [
+     "",
+     13563
+    ],
+    "site_area": [
+     "",
+     13563
+    ],
+    "floor_area": [
+     "",
+     33508.78
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001546932581679000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-1034호",
+   "date": "2019-01-10",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "사천선인 A-3BL 공공주택건설사업(공공분양‧행복주택)",
+   "location": "경상남도 사천시 선인지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     696
+    ],
+    "project_area": [
+     "",
+     25696
+    ],
+    "site_area": [
+     "",
+     25696
+    ],
+    "floor_area": [
+     "",
+     66638.82
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001577925522719000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-900호",
+   "date": "2020-01-03",
+   "event": "승인취소",
+   "block": "A-2BL",
+   "project": "사천선인 A-2BL 아파트 건설공사 (공공분양)",
+   "location": "경상남도 사천시 사천읍 사천리 일원 사천선인 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {},
+   "TODO": "취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "00000000000000001577925522756000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-901호",
+   "date": "2020-01-03",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "사천선인 A-2BL 공공주택건설사업(행복주택)",
+   "location": "경상남도 사천시 사천읍 선인리 사천선인 공공주택지구내 A-2BL 일원",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     442
+    ],
+    "project_area": [
+     "",
+     13563
+    ],
+    "site_area": [
+     "",
+     13563
+    ],
+    "floor_area": [
+     "",
+     31614.71
+    ]
+   },
+   "TODO": "앞선 행 미해결: 취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "사천선인 A-2BL 공공주택건설사업(행복주택)",
+   "location": "경상남도 사천시 사천읍 선인리 사천선인 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     442,
+     442
+    ],
+    "project_area": [
+     13563,
+     13563
+    ],
+    "site_area": [
+     13563,
+     13563
+    ]
+   },
+   "TODO": "앞선 행 미해결: 취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "I0000000000000001703805569803000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-971호",
+   "date": "2024-01-04",
+   "event": "최초승인",
+   "block": "A4BL",
+   "project": "사천선인 A4BL 공공주택 건설사업 (공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     514
+    ],
+    "project_area": [
+     "",
+     26685
+    ],
+    "site_area": [
+     "",
+     26685
+    ],
+    "floor_area": [
+     "",
+     66842.9
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001722492101333000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-413호",
+   "date": "2024-08-06",
+   "event": "승인취소",
+   "block": "A-3BL",
+   "project": "사천선인 A-3BL 공공주택건설사업(공공분양.행복주택)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2018-1034호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001735174989208000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-969호",
+   "date": "2024-12-31",
+   "event": "승인취소",
+   "block": "A-2BL",
+   "project": "사천선인 A-2BL 공공주택 건설사업(행복주택)",
+   "location": "",
+   "values[기정,변경]": {},
+   "TODO": "앞선 행 미해결: 취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "I0000000000000001735175566611000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-971호",
+   "date": "2024-12-31",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "사천선인 A-1BL 공공주택 건설사업(통합공공임대)",
+   "location": "경상남도 사천시 사천읍 선인리 일원(사천선인 공공주택지구 내 A-1BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     661
+    ],
+    "project_area": [
+     "",
+     24241
+    ],
+    "site_area": [
+     "",
+     24241
+    ],
+    "floor_area": [
+     "",
+     57745.42
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735175761947000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-972호",
+   "date": "2024-12-31",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "사천선인 A-3BL 공공주택 건설사업(공공분양 및 공공임대)",
+   "location": "경상남도 사천시 사천읍 선인리 일원 (사천선인 공공주택지구 내 A-3BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     682
+    ],
+    "project_area": [
+     "",
+     32808
+    ],
+    "site_area": [
+     "",
+     32808
+    ],
+    "floor_area": [
+     "",
+     96233.23
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735175383865000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-970호",
+   "date": "2025-01-02",
+   "event": "최초승인",
+   "block": "S-3BL",
+   "project": "사천선인 S-3BL 공공주택 건설사업 (공공분양)",
+   "location": "경상남도 사천시 사천읍 선인리 410-1 일원 (사천선인지구 내 S-3BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     362
+    ],
+    "project_area": [
+     "",
+     18792
+    ],
+    "site_area": [
+     "",
+     18792
+    ],
+    "floor_area": [
+     "",
+     47508.3
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  }
+ ]
+}

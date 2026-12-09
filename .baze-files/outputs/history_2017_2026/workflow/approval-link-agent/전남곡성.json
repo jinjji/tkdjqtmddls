@@ -1,0 +1,414 @@
+{
+ "district": "전남곡성",
+ "notice_count": 6,
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001586496622091000",
+   "notice_no": "국토교통부고시 제2020-323호",
+   "date": "2020-04-13",
+   "event_type": "최초승인",
+   "district_label": "전남곡성",
+   "block": "1BL",
+   "project_name": "전남곡성 1BL 지역수요맞춤형 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001586496621532000&tocId=00000000000000001586496622091000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-323%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%A0%84%EB%82%A8%EA%B3%A1%EC%84%B1+%EC%A7%80%EC%97%AD%EC%88%98%EC%9A%94%EB%A7%9E%EC%B6%A4%ED%98%95%29+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+   "target_index": 0,
+   "district": "전남곡성",
+   "project_id": "전남곡성|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001586496622091000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001586496622091000.txt",
+     "lines": [
+      45,
+      63
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(전남곡성 지역수요맞춤형) 및 지형도면 고시",
+      "마. 사 업 규 모 : 아파트 2개동(120세대, 지상4∼6층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 9,837.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001637738430015000",
+   "target_index": 0,
+   "district": "전남곡성",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
+   "reason": "2021-1282호는 전남곡성 마을정비형 최초승인이다(곡성읍 묘천리 44번지 일원, 사업면적 9,518㎡, 연면적 6,379.89㎡, 120세대). 2020-323의 옥과리 236-4 지역수요맞춤형 1BL과는 위치·사업명·면적이 달라 별개 사업이고, 이 사업의 앞선 승인은 없다.",
+   "basis": "본문 사업명·대지위치·면적이 단일 사업을 가리킨다. 다른 사업(2020-323)과 구분. 선행 없음.",
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001637738430015000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001637738430015000.txt",
+     "lines": [
+      1,
+      24
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1282호",
+      "1. 사 업 명 : 전남곡성 마을정비형 공공주택건설사업(영구·국민임대, 행복주택)",
+      " ㅇ 대 지 위 치 : 전라남도 곡성군 곡성읍 묘천리 44번지 일원",
+      " ㅇ 사 업 면 적 : 9,518.00㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2024. 02."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-1282호",
+   "date": "2021-11-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001637819993728000&tocId=I0000000000000001637738430015000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EC%A0%84%EB%82%A8%EA%B3%A1%EC%84%B1+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+   "event_type": "최초승인",
+   "district_label": "전남곡성",
+   "block": "",
+   "project_name": "전남곡성 마을정비형 공공주택건설사업(영구·국민임대, 행복주택)",
+   "project_id": "전남곡성|30015000"
+  },
+  {
+   "content_id": "I0000000000000001649833797754000",
+   "target_index": 0,
+   "district": "전남곡성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 0,
+   "reason": "2022-197호는 마을정비형의 경미한 변경신고다. 기정 사업면적·대지 9,518㎡, 연면적 6,379.89㎡, 사업기간 '사업승인 고시일 ～ 2024.02'가 2021-1282 적용값과 같다. 분할측량에 따라 대지위치(44→44-22)와 사업면적·대지면적을 9,518→9,551㎡(증 33)로 바꾼다. 경미한 변경이므로 차수 0을 유지한다.",
+   "basis": "같은 사업의 선행 2021-1282 적용값 일치. 경미한 변경이라 차수 유지.",
+   "predecessor": {
+    "content_id": "I0000000000000001637738430015000",
+    "notice_no": "국토교통부고시 제2021-1282호",
+    "date": "2021-11-29",
+    "district": "전남곡성",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 9518,
+     "current_pre": 9518,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 9518,
+     "current_pre": 9518,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 6379.89,
+     "current_pre": 6379.89,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.02",
+     "current_pre": "2024. 02.",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001649833797754000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649833797754000.txt",
+     "lines": [
+      3,
+      33
+     ],
+     "excerpts": [
+      "             공공주택건설 사업계획 경미한 변경신고(전남곡성 마을정비형)",
+      " 나. 사업면적(㎡)             9,518.00               9,551.00",
+      "5. 사업기간(변경없음) : 사업승인 고시일 ～ 2024. 02."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001637738430015000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001637738430015000.txt",
+     "lines": [
+      17,
+      24
+     ],
+     "excerpts": [
+      " ㅇ 사 업 면 적 : 9,518.00㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2024. 02."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-197호",
+   "date": "2022-04-18",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649917449765000&tocId=I0000000000000001649833797754000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0%28%EC%A0%84%EB%82%A8%EA%B3%A1%EC%84%B1+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+   "event_type": "경미한 변경",
+   "district_label": "전남곡성",
+   "block": "",
+   "project_name": "(변경없음) : 전남곡성 마을정비형 공공주택건설사업(영구·국민임대, 행복주택)",
+   "project_id": "전남곡성|30015000"
+  },
+  {
+   "content_id": "I0000000000000001677488189765000",
+   "target_index": 0,
+   "district": "전남곡성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2023-121호(변경승인)의 기정 사업면적 9,551㎡, 대지 9,551㎡, 연면적 6,379.89㎡, 사업기간 '사업승인 고시일 ～ 2024.02'가 2022-197 적용값과 일치한다. 대지 9,551→9,462(감 89), 연면적 6,379.89→6,403.59(증 23.70), 사업기간 종료 2024.02→2024.12는 같은 고시의 기정/변경 표시다.",
+   "basis": "같은 사업의 선행 2022-197 적용값 일치. 본문 선행 인용 없음.",
+   "predecessor": {
+    "content_id": "I0000000000000001649833797754000",
+    "notice_no": "국토교통부고시 제2022-197호",
+    "date": "2022-04-18",
+    "district": "전남곡성",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 9551,
+     "current_pre": 9551,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 9551,
+     "current_pre": 9551,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 6379.89,
+     "current_pre": 6379.89,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "사업승인 고시일",
+     "current_pre": "사업승인 고시일",
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.02",
+     "current_pre": "2024.02",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001677488189765000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001677488189765000.txt",
+     "lines": [
+      29,
+      43
+     ],
+     "excerpts": [
+      " 다. 대지면적(㎡)           9,551.00           9,462.00   감 89.00",
+      " 다. 대지면적(㎡)           9,551.00           9,462.00   감 89.00",
+      " 라. 연 면 적(㎡)          6,379.89           6,403.59   증 23.70",
+      "  - 기정 : 사업승인 고시일 ～ 2024. 02.",
+      "  - 변경 : 사업승인 고시일 ～ 2024. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001649833797754000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649833797754000.txt",
+     "lines": [
+      21,
+      21
+     ],
+     "excerpts": [
+      " 나. 사업면적(㎡)             9,518.00               9,551.00"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-121호",
+   "date": "2023-03-06",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001677763671634000&tocId=I0000000000000001677488189765000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-121%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A0%84%EB%82%A8%EA%B3%A1%EC%84%B1+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+   "event_type": "변경승인",
+   "district_label": "전남곡성",
+   "block": "",
+   "project_name": "전남곡성 마을정비형 공공주택사업(영구·국민·행복)",
+   "project_id": "전남곡성|30015000"
+  },
+  {
+   "content_id": "I0000000000000001731471749230000",
+   "target_index": 0,
+   "district": "전남곡성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2024-618호(경미한 변경)는 마을정비형의 대지위치(44→800번지)와 사업면적·대지면적(9,551→9,525.40㎡, 9,462→9,436.40㎡, 감 25.60)을 바꾼다. 기정 사업면적·대지·연면적 6,403.59㎡와 사업기간 '사업승인 고시일 ～ 2024.12.'는 2023-121 변경 후 값과 일치한다. 카드의 블록 '1BL'은 붙임1의 가구 번호로, 같은 마을정비형 사업의 가구다. 옥과리 1BL(2020-323)과는 다른 사업이다. 경미한 변경이라 차수 1을 유지한다.",
+   "basis": "같은 사업의 선행 2023-121 변경 후 값 일치. 본문에 선행 인용 없음. 경미 변경이라 차수 유지.",
+   "predecessor": {
+    "content_id": "I0000000000000001677488189765000",
+    "notice_no": "국토교통부고시 제2023-121호",
+    "date": "2023-03-06",
+    "district": "전남곡성",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 9551,
+     "current_pre": 9551,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 9462,
+     "current_pre": 9462,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 6403.59,
+     "current_pre": 6403.59,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.12",
+     "current_pre": "2024. 12.",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001731471749230000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731471749230000.txt",
+     "lines": [
+      25,
+      118
+     ],
+     "excerpts": [
+      " 나. 사업면적(㎡)             9,551.00        9,525.40      감 25.60",
+      " 나. 사업면적(㎡)             9,551.00        9,525.40      감 25.60",
+      " 5. 사업기간(변경없음) : 사업승인 고시일 ～ 2024. 12.",
+      "①        1BL   9,551.00   9,525.40   ①    곡성읍묘천리      9,551.00 9,525.40    등에 관한 규정」제4조, 제5조 규정의"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001677488189765000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001677488189765000.txt",
+     "lines": [
+      29,
+      43
+     ],
+     "excerpts": [
+      " 다. 대지면적(㎡)           9,551.00           9,462.00   감 89.00",
+      " 다. 대지면적(㎡)           9,551.00           9,462.00   감 89.00",
+      "  - 변경 : 사업승인 고시일 ～ 2024. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-618호",
+   "date": "2024-11-18",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731564667471000&tocId=I0000000000000001731471749230000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-618%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "경미한 변경",
+   "district_label": "전남곡성",
+   "block": "1BL",
+   "project_name": "(변경없음) : 전남곡성 마을정비형 공공주택사업(영구·국민·행복)",
+   "project_id": "전남곡성|30015000"
+  },
+  {
+   "content_id": "I0000000000000001746064570088000",
+   "target_index": 0,
+   "district": "전남곡성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2025-225호는 국토교통부고시 제2020-323호(2020.4.13.) 승인을 취소하며, 사업명 '전남곡성 1BL 지역수요맞춤형'(옥과리 236-4)이 2020-323 적용값(세대 120, 사업면적·대지 9,837㎡, 연면적 8,365.17㎡)과 일치한다. 취소로 이 회차를 닫으며 차수는 1로 기록한다.",
+   "basis": "본문이 선행 고시번호 2020-323을 직접 인용하고 값이 일치한다.",
+   "predecessor": {
+    "content_id": "00000000000000001586496622091000",
+    "notice_no": "국토교통부고시 제2020-323호",
+    "date": "2020-04-13",
+    "district": "전남곡성",
+    "target_index": 0
+   },
+   "cited_notice_no": "국토교통부고시 제2020-323호",
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 120,
+     "current_pre": 120,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 9837,
+     "current_pre": 9837,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 9837,
+     "current_pre": 9837,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 8365.17,
+     "current_pre": 8365.17,
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001746064570088000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001746064570088000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      " 국토교통부고시 제2020-323(2020.4.13.)호로 승인 고시된 전남곡성 지역수요맞춤형 공공주택건설",
+      " 1. 사 업 명 : 전남곡성 1BL 지역수요맞춤형 공공주택건설사업(국민임대)",
+      "  나. 사 업 면 적 : 9,837.00㎡",
+      "  라. 연   면 적 : 8,365.17㎡",
+      "  마. 사 업 규 모 : 아파트 2개동(120세대, 지상4∼6층) 및 부대․복리시설"
+     ]
+    },
+    {
+     "content_id": "00000000000000001586496622091000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001586496622091000.txt",
+     "lines": [
+      44,
+      62
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-323호",
+      "1. 사 업 명 : 전남곡성 1BL 지역수요맞춤형 공공주택건설사업(국민임대)",
+      "   나. 사 업 면 적 : 9,837.00㎡",
+      "   라. 연 면 적 : 8,365.17㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-225호",
+   "date": "2025-05-08",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001746166526194000&tocId=I0000000000000001746064570088000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-225%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "승인취소",
+   "district_label": "전남곡성",
+   "block": "1BL",
+   "project_name": "전남곡성 1BL 지역수요맞춤형 공공주택건설사업(국민임대)",
+   "project_id": "전남곡성|1"
+  }
+ ]
+}

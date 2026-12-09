@@ -1,0 +1,285 @@
+{
+ "district": "시흥정왕",
+ "notice_count": 5,
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001576039803506000",
+   "target_index": 0,
+   "district": "시흥정왕",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
+   "reason": "2019-733 최초승인(행복주택 470세대, 사업면적·대지면적 8,360㎡, 연면적 57,723.60㎡, 사업기간 종료 2022.12)이다. 블록 없는 단일 사업으로 지번(정왕동 1799-2번지 일원)이 2022-626·2024-938과 같다. 2026년 A-1BL·A-2BL 최초승인과는 세대·면적이 달라 다른 사업으로 본다.",
+   "basis": "최초승인 + 지번·세대·면적이 후속 변경 고시의 기정 값과 일치.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576039803506000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576039803506000.txt",
+     "lines": [
+      45,
+      70
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-733호",
+      " ㅇ 사 업 면 적 : 8,360.00㎡",
+      " ㅇ 연    면 적 : 57,723.60㎡",
+      " ㅇ 사 업 규 모 : 아파트 2개동(행복주택 470세대, 지하3∼26층) 및 부대복리시설,",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-733호",
+   "date": "2019-12-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803506000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-733%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95%3E%29",
+   "event_type": "최초승인",
+   "district_label": "시흥정왕",
+   "block": "",
+   "project_name": "시흥정왕 공공주택건설사업(행복주택)",
+   "project_id": "시흥정왕|03506000"
+  },
+  {
+   "content_id": "I0000000000000001667199767806000",
+   "target_index": 0,
+   "district": "시흥정왕",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2022-626 변경승인의 기정 값(세대 470, 사업면적 8,360㎡, 대지 8,360㎡, 연면적 57,723.60㎡, 사업기간 종료 2022.12)이 2019-733과 모두 일치한다. 대지면적 감77㎡, 연면적 증402.53㎡, 기간 증24개월은 변경 열에 명시되어 있다. 변경승인이라 차수 1.",
+   "basis": "기정 값 전부 일치 + 변경 항목이 표에 명시됨.",
+   "predecessor": {
+    "content_id": "00000000000000001576039803506000",
+    "notice_no": "국토교통부고시 제2019-733호",
+    "date": "2019-12-13",
+    "district": "시흥정왕",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 470,
+     "current_pre": 470,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 8360,
+     "current_pre": 8360,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 8360,
+     "current_pre": 8360,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 57723.6,
+     "current_pre": 57723.6,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.12",
+     "current_pre": "2022.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001667199767806000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001667199767806000.txt",
+     "lines": [
+      1,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-626호",
+      "다. 대지면적                  8,360.00㎡                8,283.00㎡         감77.00㎡",
+      "라. 연 면 적                 57,723.60㎡               58,126.13㎡        증402.53㎡",
+      "               아파트 2개동(행복주택 470세대, 지하3층 아파트 2개동(행복주택 470세대, 26층 이",
+      "아. 사업기간           사업승인 고시일 ∼ 2022. 12.      사업승인 고시일 ∼ 2024. 12.    증24개월"
+     ]
+    },
+    {
+     "content_id": "00000000000000001576039803506000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576039803506000.txt",
+     "lines": [
+      65,
+      70
+     ],
+     "excerpts": [
+      " ㅇ 연    면 적 : 57,723.60㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-626호",
+   "date": "2022-11-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001667279462890000&tocId=I0000000000000001667199767806000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95%29",
+   "event_type": "변경승인",
+   "district_label": "시흥정왕",
+   "block": "",
+   "project_name": "시흥정왕 공공주택건설 사업계획(행복주택) (변경없음)",
+   "project_id": "시흥정왕|03506000"
+  },
+  {
+   "content_id": "I0000000000000001735026694643000",
+   "target_index": 0,
+   "district": "시흥정왕",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2024-938 '시흥정왕 등 2개소' 표의 시흥정왕 행(세대 470, 사업면적 8,360㎡, 대지면적 8,283㎡, 사업기간 당초 종료 2024.12)이 2022-626 변경 후 값과 일치한다. 사업시행기간 변경(종료 2026.05)은 변경내역에 명시되어 있다. 변경승인이라 차수 2.",
+   "basis": "기정 값 일치 + 변경내역에 사업시행기간 변경 명시.",
+   "predecessor": {
+    "content_id": "I0000000000000001667199767806000",
+    "notice_no": "국토교통부고시 제2022-626호",
+    "date": "2022-11-03",
+    "district": "시흥정왕",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 470,
+     "current_pre": 470,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 8360,
+     "current_pre": 8360,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 8283,
+     "current_pre": 8283,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.12",
+     "current_pre": "2024.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735026694643000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735026694643000.txt",
+     "lines": [
+      1,
+      41
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-938호",
+      "   건설사업                8,360.00       8,283.00",
+      "                                                 (행복주택 470세대,      LH    LH",
+      "                                                  업무시설 2개동        시흥시         2024.12.   2026.05.",
+      "※ 변경내역 : 사업시행자 대표자 및 사업시행기간 변경. 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001667199767806000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001667199767806000.txt",
+     "lines": [
+      22,
+      33
+     ],
+     "excerpts": [
+      "다. 대지면적                  8,360.00㎡                8,283.00㎡         감77.00㎡",
+      "아. 사업기간           사업승인 고시일 ∼ 2022. 12.      사업승인 고시일 ∼ 2024. 12.    증24개월"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-938호",
+   "date": "2024-12-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735026694643000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-938%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "시흥정왕",
+   "block": "",
+   "project_name": "시흥정왕 공공주택 건설사업(행복주택)",
+   "project_id": "시흥정왕|03506000"
+  },
+  {
+   "content_id": "I0000000000000001767313441945000",
+   "notice_no": "국토교통부고시 제2026-1호",
+   "date": "2026-01-07",
+   "event_type": "최초승인",
+   "district_label": "시흥정왕",
+   "block": "A-1BL",
+   "project_name": "시흥정왕 A-1BL 공공주택 건설사업(분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767313441945000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-1%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95+A-1BL%29%29",
+   "target_index": 0,
+   "district": "시흥정왕",
+   "project_id": "시흥정왕|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767313441945000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767313441945000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 시흥정왕 공공주택지구 내 A-1BL 공공주택 건",
+      "ㅇ 사 업 규 모 : 공동주택 6개동(분양전환공공임대 683세대, 17~35층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 25,482.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001767313638204000",
+   "notice_no": "국토교통부고시 제2026-2호",
+   "date": "2026-01-07",
+   "event_type": "최초승인",
+   "district_label": "시흥정왕",
+   "block": "A-2BL",
+   "project_name": "시흥정왕 A-2BL 공공주택 건설사업(분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767313638204000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-2%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95+A-2BL%29%29",
+   "target_index": 0,
+   "district": "시흥정왕",
+   "project_id": "시흥정왕|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767313638204000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767313638204000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 시흥정왕 공공주택지구 내 A-2BL 공공주택 건",
+      "ㅇ 사 업 규 모 : 공동주택 3개동(분양전환공공임대 227세대, 13~29층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 7,811.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ]
+}

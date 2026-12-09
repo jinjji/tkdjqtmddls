@@ -1,0 +1,679 @@
+{
+ "district": "진주평거",
+ "notice_count": 10,
+ "target_count": 10,
+ "records": [
+  {
+   "content_id": "00000000000000001577925523187000",
+   "notice_no": "국토교통부고시 제2019-956호",
+   "date": "2020-01-03",
+   "event_type": "최초승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설공사(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523187000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-956%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%A7%84%EC%A3%BC%ED%8F%89%EA%B1%B0+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "진주평거",
+   "project_id": "진주평거|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925523187000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523187000.txt",
+     "lines": [
+      15,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(진주평거 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 140세대, 11층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 4,979.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001619770133202000",
+   "notice_no": "국토교통부고시 제2021-683호",
+   "date": "2021-05-06",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설공사(영구임대, 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001620005993039000&tocId=I0000000000000001619770133202000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A7%84%EC%A3%BC%ED%8F%89%EA%B1%B0+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "진주평거",
+   "project_id": "진주평거|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 140.0,
+     "current_before": 140.0,
+     "current_after": 36.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4979.0,
+     "current_before": 4979.0,
+     "current_after": 4979.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4979.0,
+     "current_before": 4979.0,
+     "current_after": 4979.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8124.12,
+     "current_before": 8124.12,
+     "current_after": 9151.55
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577925523187000",
+    "notice_no": "국토교통부고시 제2019-956호",
+    "date": "2020-01-03",
+    "target_index": 0,
+    "district": "진주평거"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001619770133202000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001619770133202000.txt",
+     "lines": [
+      3,
+      34
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(진주평거 고령자복지주택)",
+      "아파트 2개동(영구임대 140세대, 8",
+      "나. 사업면적(㎡)            4,979.00㎡                 좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925523187000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523187000.txt",
+     "lines": [
+      15,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(진주평거 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 140세대, 11층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 4,979.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001631608067880000",
+   "notice_no": "국토교통부고시 제2021-1091호",
+   "date": "2021-09-17",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설공사(영구임대, 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001631695175324000&tocId=I0000000000000001631608067880000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A7%84%EC%A3%BC%ED%8F%89%EA%B1%B0+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "진주평거",
+   "project_id": "진주평거|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 36.0,
+     "current_before": 36.0,
+     "current_after": 104.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4979.0,
+     "current_before": 4979.0,
+     "current_after": 4670.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4979.0,
+     "current_before": 4979.0,
+     "current_after": 4670.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9151.55,
+     "current_before": 9151.55,
+     "current_after": 9138.08
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001619770133202000",
+    "notice_no": "국토교통부고시 제2021-683호",
+    "date": "2021-05-06",
+    "target_index": 0,
+    "district": "진주평거"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001631608067880000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001631608067880000.txt",
+     "lines": [
+      3,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(진주평거 고령자복지주택)",
+      "마. 사업규모           국민임대 36세대 12층 이하) 및 부          좌 동",
+      "나. 사업면적(㎡)               4,979.00㎡             4,670.00㎡            감 309.00㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001619770133202000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001619770133202000.txt",
+     "lines": [
+      3,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(진주평거 고령자복지주택)",
+      "마. 사업규모                                국민임대 36세대 12층 이하) 및 부",
+      "나. 사업면적(㎡)            4,979.00㎡                 좌 동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001670379549431000",
+   "target_index": 0,
+   "district": "진주평거",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2021-1091 변경(영구임대 104세대+국민임대 36세대, 대지 4,670.00㎡)에 이어지는 변경승인입니다. 기정 세대 140(104+36), 사업면적·대지 4,670.00㎡, 연면적 9,138.08㎡가 2021-1091 적용값과 일치합니다. 기정 사업기간 시작 '사업승인 고시일(2020. 1. 3.)'은 선행 2019-956의 게재월 2020.01과 같아 설명되는 표기입니다.",
+   "basis": "인용 없음. 세대·면적 3항목 일치, 기정 사업기간 시작월이 2019-956 게재월(2020.01)과 일치하여 설명됨. 단일 후보.",
+   "predecessor": {
+    "content_id": "I0000000000000001631608067880000",
+    "notice_no": "국토교통부고시 제2021-1091호",
+    "date": "2021-09-17",
+    "district": "진주평거",
+    "target_index": 0
+   },
+   "comparisons": [
+    "세대 기정 140 = 2021-1091 적용(영구 104 + 국민 36)",
+    "사업면적·대지 기정 4,670.00㎡ = 2021-1091 변경값",
+    "연면적 기정 9,138.08㎡ = 2021-1091 변경값",
+    "사업기간 기정 시작 '사업승인 고시일(2020. 1. 3.)' = 2019-956 게재월 2020.01 (설명됨)",
+    "사업기간 종료 2022.12→2023.12는 본 고시 변경(기정·변경 표기)"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001670379549431000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001670379549431000.txt",
+     "lines": [
+      1,
+      35
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-729호",
+      "   2022년 12월 12일",
+      "  나. 사업면적(㎡)              4,670.00㎡                   좌 동",
+      "  라. 연 면 적(㎡)             9,138.08㎡                   좌 동",
+      "                  아파트 2개동(영구임대 104세대,",
+      "  마. 사업규모         국민임대 36세대 12층 이하) 및                 좌 동",
+      "5. 사업기간 : (기정) 사업승인 고시일(2020. 1. 3.) ～ 2022. 12.",
+      "             (변경) 사업승인 고시일(2020. 1. 3.) ～ 2023. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001631608067880000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001631608067880000.txt",
+     "lines": [
+      1,
+      38
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1091호",
+      " 나. 사업면적(㎡)               4,979.00㎡             4,670.00㎡            감 309.00㎡",
+      " 라. 연 면 적(㎡)              9,151.55㎡             9,138.08㎡            감 13.47㎡",
+      "                   아파트   2개동(영구임대     104세대,",
+      " 마. 사업규모           국민임대 36세대 12층 이하) 및 부          좌 동",
+      "5. 사업기간 : 사업승인 고시일 ∼ 2022. 12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925523187000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523187000.txt",
+     "lines": [
+      14,
+      35
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-956호",
+      "         2020년 1월 3일",
+      " 5. 사업기간 : 사업승인 고시일 ～ 2022. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-729호",
+   "date": "2022-12-12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670379549431000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-729%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%28%EB%B3%80%EA%B2%BD%29%EC%8A%B9%EC%9D%B8%28%EC%A7%84%EC%A3%BC%ED%8F%89%EA%B1%B0+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설공사(영구임대, 국민임대)",
+   "project_id": "진주평거|c0"
+  },
+  {
+   "content_id": "I0000000000000001708393484954000",
+   "target_index": 0,
+   "district": "진주평거",
+   "status": "연결",
+   "cycle": 1,
+   "order": 4,
+   "reason": "2022-729 변경의 적용값(세대 140, 사업면적·대지 4,670.00㎡, 연면 9,138.08㎡)을 '사업개요(변경없음)'로 이어받은 변경승인입니다. 사업기간 당초 종료 2023.12가 2022-729 변경 종료와 같고, 이번 고시는 2024.02로 변경합니다.",
+   "basis": "인용 없음. 사업개요 변경없음 표기와 2022-729 적용값·기간 종료 일치. 단일 후보.",
+   "predecessor": {
+    "content_id": "I0000000000000001670379549431000",
+    "notice_no": "국토교통부고시 제2022-729호",
+    "date": "2022-12-12",
+    "district": "진주평거",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업개요 기정 4,670.00㎡·9,138.08㎡·140세대 = 2022-729 적용값",
+    "사업기간 당초 종료 2023.12 = 2022-729 변경 종료"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001708393484954000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001708393484954000.txt",
+     "lines": [
+      1,
+      21
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-102호",
+      "   2024년 02월 23일",
+      "3. 사업개요(변경없음)",
+      " 나. 사업면적 : 4,670.00㎡",
+      " 라. 연 면 적 : 9,138.08㎡",
+      " 마. 사업규모 : 아파트 2개동(영구임대 104세대, 국민임대 36세대 12층 이하) 및 부대․복리시설",
+      "5. 사업기간 (변경) : (당초) 사업승인 고시일 ～ 2023. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001670379549431000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001670379549431000.txt",
+     "lines": [
+      1,
+      35
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-729호",
+      "             (변경) 사업승인 고시일(2020. 1. 3.) ～ 2023. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-102호",
+   "date": "2024-02-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001708501225384000&tocId=I0000000000000001708393484954000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-102%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설공사(영구임대, 국민임대)",
+   "project_id": "진주평거|c0"
+  },
+  {
+   "content_id": "I0000000000000001743641253824000",
+   "target_index": 0,
+   "district": "진주평거",
+   "status": "연결",
+   "cycle": 1,
+   "order": 5,
+   "reason": "2024-102 변경에 이어지는 사업기간 변경승인입니다. 기정 사업면적·대지 4,670.00㎡, 연면 9,138.08㎡, 세대 140(영구 104·국민 36), 기정 종료 2024.02가 2024-102 적용값과 일치합니다.",
+   "basis": "인용 없음. 기정 면적·세대·종료월 일치. 단일 후보.",
+   "predecessor": {
+    "content_id": "I0000000000000001708393484954000",
+    "notice_no": "국토교통부고시 제2024-102호",
+    "date": "2024-02-23",
+    "district": "진주평거",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업면적·대지 기정 4,670.00㎡ = 2024-102 적용값",
+    "사업기간 기정 종료 2024.02 = 2024-102 변경 종료",
+    "사업기간 시작은 두 고시 모두 '사업승인 고시일'로 표기되어 월 비교 대상 아님"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001743641253824000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001743641253824000.txt",
+     "lines": [
+      1,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-179호",
+      "   2025년 04월 08일",
+      " 나. 사업면적             4,670.00㎡           좌 동",
+      "               (영구 104세대, 국민 36세대)",
+      " 5. 사업기간 : (기정) 사업승인 고시일 ～ 2024. 02.",
+      "             (변경) 사업승인 고시일 ～ 2025. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001708393484954000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001708393484954000.txt",
+     "lines": [
+      1,
+      22
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-102호",
+      "                (변경) 사업승인 고시일 ～ 2024. 02."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-179호",
+   "date": "2025-04-08",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001743749890376000&tocId=I0000000000000001743641253824000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-179%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설사업(영구임대, 국민임대)",
+   "project_id": "진주평거|c0"
+  },
+  {
+   "content_id": "I0000000000000001758263349663000",
+   "target_index": 0,
+   "district": "진주평거",
+   "status": "연결",
+   "cycle": 1,
+   "order": 6,
+   "reason": "2025-179 변경에 이어지는 변경승인입니다. 기정 사업면적·대지 4,670.00㎡와 연면 9,138.08㎡가 2025-179 적용값과 일치하고, 사업면적·대지는 4,692.00㎡로 증 22.00㎡라고 고시 내에 표시되어 있습니다. 사업기간 종료 2025.12는 2025-179 변경 종료와 같습니다.",
+   "basis": "인용 없음. 기정 면적·연면·종료월 일치. 단일 후보.",
+   "predecessor": {
+    "content_id": "I0000000000000001743641253824000",
+    "notice_no": "국토교통부고시 제2025-179호",
+    "date": "2025-04-08",
+    "district": "진주평거",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업면적·대지 기정 4,670.00㎡ = 2025-179 적용값",
+    "사업면적·대지 4,670→4,692㎡(증 22.00㎡)는 고시 내 증감 표시",
+    "사업기간 종료 2025.12 = 2025-179 변경 종료"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001758263349663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001758263349663000.txt",
+     "lines": [
+      1,
+      41
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-534호",
+      "   2025년 09월 24일",
+      " 나. 사업면적                   4,670.00㎡                4,692.00㎡         증 22.00㎡",
+      " 나. 사업면적                   4,670.00㎡                4,692.00㎡         증 22.00㎡",
+      " 5. 사업기간 : 사업승인 고시일 ～ 2025. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001743641253824000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001743641253824000.txt",
+     "lines": [
+      1,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-179호",
+      " 나. 사업면적             4,670.00㎡           좌 동",
+      "             (변경) 사업승인 고시일 ～ 2025. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-534호",
+   "date": "2025-09-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001758525998203000&tocId=I0000000000000001758263349663000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-534%ED%98%B8%28%EC%A7%84%EC%A3%BC%ED%8F%89%EA%B1%B0+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85+%EB%B3%80%EA%B2%BD%29",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설사업",
+   "project_id": "진주평거|c0"
+  },
+  {
+   "content_id": "I0000000000000001766018160948000",
+   "target_index": 0,
+   "district": "진주평거",
+   "status": "연결",
+   "cycle": 1,
+   "order": 7,
+   "reason": "2025-534 변경에 이어지는 변경승인입니다. 기정 사업면적·대지 4,692.00㎡, 연면 9,138.08㎡, 사업기간 종료 2025.12가 2025-534 적용값과 일치하고, 종료는 2026.06으로 6개월 늘어난 것이 고시 내 '증) 6개월'로 표시되어 있습니다.",
+   "basis": "인용 없음. 기정 면적·종료월 일치. 단일 후보.",
+   "predecessor": {
+    "content_id": "I0000000000000001758263349663000",
+    "notice_no": "국토교통부고시 제2025-534호",
+    "date": "2025-09-24",
+    "district": "진주평거",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업면적·대지 기정 4,692.00㎡ = 2025-534 변경값",
+    "사업기간 기정 종료 2025.12 = 2025-534 적용값",
+    "사업기간 종료 2025.12→2026.06 증 6개월은 고시 내 표시"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766018160948000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766018160948000.txt",
+     "lines": [
+      1,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-788호",
+      "   2025년 12월 23일",
+      " 나. 사업면적               4,692.00㎡                좌 동",
+      " 자. 사업기간        사업승인 고시일 ～ 2025. 12     사업승인 고시일 ～ 2026. 06   증) 6개월",
+      " 자. 사업기간        사업승인 고시일 ～ 2025. 12     사업승인 고시일 ～ 2026. 06   증) 6개월"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001758263349663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001758263349663000.txt",
+     "lines": [
+      1,
+      41
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-534호",
+      " 나. 사업면적                   4,670.00㎡                4,692.00㎡         증 22.00㎡",
+      " 5. 사업기간 : 사업승인 고시일 ～ 2025. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-788호",
+   "date": "2025-12-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766137004147000&tocId=I0000000000000001766018160948000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-788%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설사업",
+   "project_id": "진주평거|c0"
+  },
+  {
+   "content_id": "I0000000000000001773019359009000",
+   "target_index": 0,
+   "district": "진주평거",
+   "status": "연결",
+   "cycle": 1,
+   "order": 8,
+   "reason": "2025-788 변경에 이어지는 변경승인입니다. 기정 사업면적·대지 4,692.00㎡, 연면 9,138.08㎡, 사업기간 종료 2026.06이 2025-788 적용값과 일치하고, 사업면적·대지 4,665.00㎡(감 27.00㎡)는 고시 내 증감 표시입니다.",
+   "basis": "인용 없음. 기정 면적·종료월 일치. 단일 후보.",
+   "predecessor": {
+    "content_id": "I0000000000000001766018160948000",
+    "notice_no": "국토교통부고시 제2025-788호",
+    "date": "2025-12-23",
+    "district": "진주평거",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업면적·대지 기정 4,692.00㎡ = 2025-788 적용값",
+    "사업기간 기정 종료 2026.06 = 2025-788 변경 종료",
+    "4,692→4,665㎡(감 27.00㎡)는 고시 내 증감 표시"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001773019359009000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001773019359009000.txt",
+     "lines": [
+      1,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2026-122호",
+      "   2026년 03월 12일",
+      " 나. 사업면적                  4,692.00㎡             4,665.00㎡           감 27.00㎡",
+      " 나. 사업면적                  4,692.00㎡             4,665.00㎡           감 27.00㎡",
+      " 나. 사업면적                  4,692.00㎡             4,665.00㎡           감 27.00㎡",
+      " 자. 사업기간           사업승인 고시일~2026. 06                좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001766018160948000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766018160948000.txt",
+     "lines": [
+      1,
+      37
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-788호",
+      " 나. 사업면적               4,692.00㎡                좌 동",
+      " 자. 사업기간        사업승인 고시일 ～ 2025. 12     사업승인 고시일 ～ 2026. 06   증) 6개월"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2026-122호",
+   "date": "2026-03-12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001773135747152000&tocId=I0000000000000001773019359009000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-122%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EC%A7%84%EC%A3%BC%ED%8F%89%EA%B1%B0+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "event_type": "변경승인",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설사업",
+   "project_id": "진주평거|c0"
+  },
+  {
+   "content_id": "I0000000000000001776063117498000",
+   "target_index": 0,
+   "district": "진주평거",
+   "status": "연결",
+   "cycle": 1,
+   "order": 8,
+   "reason": "2026-122의 정정고시입니다. 본문이 2026-122호를 직접 인용하여 '오류사항'을 정정하며, 정정 값(사업면적·대지 4,665.00㎡, 기정 4,692.00㎡)은 2026-122 값과 같습니다. 정정은 차수를 올리지 않으므로 2026-122와 같은 차수 8을 유지합니다.",
+   "basis": "본문 인용(2026-122호) 확인. 정정 값과 2026-122 값 일치.",
+   "predecessor": {
+    "content_id": "I0000000000000001773019359009000",
+    "notice_no": "국토교통부고시 제2026-122호",
+    "date": "2026-03-12",
+    "district": "진주평거",
+    "target_index": 0
+   },
+   "comparisons": [
+    "정정 본문이 2026-122호를 명시하고 정정 대상 행의 값이 2026-122 적용값과 일치",
+    "정정은 차수 유지"
+   ],
+   "cited_notice_no": "국토교통부고시 제2026-122호",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001776063117498000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001776063117498000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "     ○ 국토교통부고시제2026-198호(공공주택건설 사업계획 변경승인 고시(진주평거",
+      "관보 제21195호(2026. 03. 12.)에 게재된 국토교통부고시제2026-122호(공공주택건설",
+      "사업계획 변경(진주평거 고령자복지주택)) 중 오류사항이 있어 다음과 같이 정정합니다."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001776063117498000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001776063117498000.txt",
+     "lines": [
+      30,
+      44
+     ],
+     "excerpts": [
+      "       나. 사업면적              4,692.00㎡          4,665.00㎡   감 27.00㎡",
+      "       나. 사업면적              4,692.00㎡          4,665.00㎡   감 27.00㎡",
+      "       자. 사업기간        사업승인 고시일 ～ 2026. 06       좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001773019359009000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001773019359009000.txt",
+     "lines": [
+      1,
+      26
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2026-122호",
+      " 나. 사업면적                  4,692.00㎡             4,665.00㎡           감 27.00㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2026-198호",
+   "date": "2026-04-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001776222144093000&tocId=I0000000000000001776063117498000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-198%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EA%B3%A0%EC%8B%9C%28%EC%A7%84%EC%A3%BC%ED%8F%89%EA%B1%B0+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29+%EC%A4%91+%EC%A0%95%EC%A0%95%29",
+   "event_type": "정정고시",
+   "district_label": "진주평거",
+   "block": "",
+   "project_name": "진주평거 고령자복지주택 건설사업",
+   "project_id": "진주평거|c0"
+  }
+ ]
+}

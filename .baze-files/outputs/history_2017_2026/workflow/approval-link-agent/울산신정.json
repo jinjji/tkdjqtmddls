@@ -1,0 +1,263 @@
+{
+ "district": "울산신정",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001546402928542000",
+   "notice_no": "국토교통부고시 제2018-966호",
+   "date": "2019-01-03",
+   "event_type": "최초승인",
+   "district_label": "울산신정",
+   "block": "",
+   "project_name": "울산신정 아파트 건설공사 (행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546402926303000&tocId=00000000000000001546402928542000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-966%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9A%B8%EC%82%B0%EC%8B%A0%EC%A0%95%E3%80%89%29",
+   "target_index": 0,
+   "district": "울산신정",
+   "project_id": "울산신정|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546402928542000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546402928542000.txt",
+     "lines": [
+      13,
+      29
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(울산신정)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(100세대, 15층) 및 부대․복리시설, 어린이집, 공용주차장",
+      "ㅇ 사 업 면 적 : 1,696.20㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577064613880000",
+   "target_index": 0,
+   "district": "울산신정",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "변경승인이다. 본문 기정란 세대가 101호인데 선행 2018-966호 적용 세대는 100세대라서 설명되지 않는 충돌이다. 사업기간 종료도 2018-966호 '2021. 12.'에서 본문 '2022. 06.'으로 바뀌었는데 기정 표시가 없다. 사업면적 1,696.20과 기정 연면적 11,056.65는 일치한다. 카드의 '값 대조 불충분' 사유는 맞다.",
+   "basis": "기정 세대 충돌(100 대 101), 사업기간 종료 표시 없는 변경. 면적·연면적은 일치.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2018-966호",
+     "date": "2019-01-03",
+     "relation": "최초승인 후보(세대 100, 사업기간 종료 2021.12)"
+    }
+   ],
+   "followup": "2018-966호와 2019-811호 사이에 울산신정 세대를 101호로 바꾼 정정 고시가 있는지 확인. 없으면 2019-811호 기정란 오기 여부를 원문 관보에서 재확인하고, 사업기간 2021.12 → 2022.06 변경이 별도 고시에서 나오는지 확인. 이 결과에 따라 2020-581호와 2022-511호 판정도 정해진다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577064613880000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577064613880000.txt",
+     "lines": [
+      24,
+      59
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-811호",
+      "                     공공주택건설 사업계획 변경승인(울산신정 행복주택)",
+      "  라. 연 면 적(㎡)           11,056.65             11,550.36               증 493.71",
+      "  라. 연 면 적(㎡)           11,056.65             11,550.36               증 493.71",
+      "                                      아파트 1개동 (행복주택 101호,",
+      "5. 사업기간 : 2018. 12 ～ 2022. 06."
+     ]
+    },
+    {
+     "content_id": "00000000000000001546402928542000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546402928542000.txt",
+     "lines": [
+      12,
+      32
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-966호",
+      "                            공공주택건설 사업계획 승인(울산신정)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(100세대, 15층) 및 부대․복리시설, 어린이집, 공용주차장",
+      "5. 사업기간 : 사업승인 고시일 ～ 2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-811호",
+   "date": "2019-12-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613880000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-811%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9A%B8%EC%82%B0%EC%8B%A0%EC%A0%95+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "event_type": "변경승인",
+   "district_label": "울산신정",
+   "block": "",
+   "project_name": "울산신정 공공주택 건설사업(행복주택)",
+   "project_id": "울산신정|13880000"
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "target_index": 0,
+   "district": "울산신정",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "본문 울산신정 행(세대 101호, 사업면적 1,696.20, 사업기간 ~ 22.06)은 2019-811호 변경 후 값과 맞다. 선행 2019-811호가 보류라서 차수는 null로 둔다. 이 고시는 사업비·사업기간 등을 여러 블록 표로 변경하며, 본문이 선행 고시번호를 인용하지 않는다.",
+   "basis": "인용 없음. 세대·사업면적·대지면적·사업기간 종료 값 일치. 선행 행 보류로 차수 null.",
+   "predecessor": {
+    "content_id": "00000000000000001577064613880000",
+    "notice_no": "국토교통부고시 제2019-811호",
+    "date": "2019-12-24",
+    "district": "울산신정",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 101,
+     "current_pre": 101,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 1696.2,
+     "current_pre": 1696.2,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.06",
+     "current_pre": "2022.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001597912437628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+     "lines": [
+      14,
+      35
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-581호",
+      "      울산신정공공주택       울산광역시 남구                                                    15,933,286     ‘18.12.",
+      "                                                        아파트 1개동(행복주택 101호)",
+      "      건설사업(행복주택)      신정동 599-1                                                  (5,093,000)   ~ 22.06."
+     ]
+    },
+    {
+     "content_id": "00000000000000001577064613880000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577064613880000.txt",
+     "lines": [
+      24,
+      59
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-811호",
+      "  라. 연 면 적(㎡)           11,056.65             11,550.36               증 493.71",
+      "5. 사업기간 : 2018. 12 ～ 2022. 06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-581호",
+   "date": "2020-08-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "event_type": "변경승인",
+   "district_label": "울산신정",
+   "block": "",
+   "project_name": "울산신정공공주택 건설사업(행복주택)",
+   "project_id": "울산신정|13880000"
+  },
+  {
+   "content_id": "I0000000000000001662107426686000",
+   "target_index": 0,
+   "district": "울산신정",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "(2차)변경승인이다. 기정 세대 101, 사업·대지면적 1,696.20, 연면적 11,550.36, 사업기간 2018.12~2022.06이 선행 2020-581호 적용값과 맞는다. 변경 값(세대 100, 면적 1,686.10, 연면적 11,546.88, 기간 2022.09)은 본문 증감 표시다. 선행 2019-811호가 보류라서 차수는 null이다.",
+   "basis": "인용 없음. 기정값 전부 일치. 선행 행 보류로 차수 null.",
+   "predecessor": {
+    "content_id": "00000000000000001597912437628000",
+    "notice_no": "국토교통부고시 제2020-581호",
+    "date": "2020-08-24",
+    "district": "울산신정",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 101,
+     "current_pre": 101,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 1696.2,
+     "current_pre": 1696.2,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 11550.36,
+     "current_pre": 11550.36,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.06",
+     "current_pre": "2022.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001662107426686000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001662107426686000.txt",
+     "lines": [
+      1,
+      35
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-511호",
+      "                       공공주택건설 사업계획 (2차)변경승인 (울산신정)",
+      "                   아파트 1개동 (행복주택 101호, 15층)       아파트 1개동 (행복주택 100호, 15층)",
+      "                   아파트 1개동 (행복주택 101호, 15층)       아파트 1개동 (행복주택 100호, 15층)",
+      "나. 사업면적                       1,696.20㎡                       1,686.10㎡           감10.10㎡",
+      "아. 사업기간                  2018. 12 ~ 2022. 06.            2018. 12 ~ 2022. 09.     증3개월",
+      "아. 사업기간                  2018. 12 ~ 2022. 06.            2018. 12 ~ 2022. 09.     증3개월"
+     ]
+    },
+    {
+     "content_id": "00000000000000001597912437628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+     "lines": [
+      14,
+      32
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-581호",
+      "                                                        아파트 1개동(행복주택 101호)"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-511호",
+   "date": "2022-09-07",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001662369394581000&tocId=I0000000000000001662107426686000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9A%B8%EC%82%B0%EC%8B%A0%EC%A0%95%29",
+   "event_type": "변경승인",
+   "district_label": "울산신정",
+   "block": "",
+   "project_name": "울산신정 공공주택 건설사업(행복주택)",
+   "project_id": "울산신정|13880000"
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+  "district": "영양서부",
+  "records": [
+    {
+      "content_id": "00000000000000001522301952623000",
+      "target_index": 0,
+      "district": "영양서부",
+      "status": "이력 시작",
+      "cycle": 1,
+      "order": 0,
+      "reason": "2018-191호 최초승인이다(영양서부 마을정비형, 대지 180-4번지 일원, 110세대, 사업면적 4,121㎡, 연면적 8,075.26㎡). 본문에 블록 구분이 없는 단일 사업이고 같은 사업의 앞선 승인이 없어 이 행이 이력의 시작이다.",
+      "basis": "본문 사업명·대지위치·세대·면적이 단일 사업을 가리킨다. 선행 없음.",
+      "predecessor": null,
+      "evidence": [
+        {
+          "content_id": "00000000000000001522301952623000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001522301952623000.txt",
+          "lines": [
+            12,
+            30
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2018-191호",
+            "1. 사 업 명 : 영양서부 마을정비형 공공주택사업",
+            "ㅇ 사 업 면 적 : 4,121.00㎡",
+            "110세대, 7～9층",
+            "5. 사업기간 : 사업승인 고시일 ～ 2020. 12."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001577925523472000",
+      "target_index": 0,
+      "district": "영양서부",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "2019-988호는 영양서부지구 마을정비형의 변경승인이다. 사업면적·대지·연면적·세대·사업비가 2018-191 적용값과 일치하고, 기정 사업기간 시작 2018.03은 2018-191의 '사업승인 고시일'(게재 2018.03.30.)과 같은 월이다. 종료 2020.12→2021.12 변경은 같은 표의 증감 표시다.",
+      "basis": "본문이 선행을 인용하지 않으므로 기정 값 일치와 '사업승인 고시일' 시작월로 연결.",
+      "predecessor": {
+        "content_id": "00000000000000001522301952623000",
+        "notice_no": "국토교통부고시 제2018-191호",
+        "date": "2018-03-30",
+        "district": "영양서부",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 110,
+          "current_pre": 110,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 4121,
+          "current_pre": 4121,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 4121,
+          "current_pre": 4121,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 8075.26,
+          "current_pre": 8075.26,
+          "match": true
+        },
+        {
+          "field": "period_start",
+          "predecessor_post": "사업승인 고시일(게재 2018.03.30.)",
+          "current_pre": "2018.03",
+          "match": true,
+          "note": "승인고시일 규칙으로 설명"
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "2020.12",
+          "current_pre": "2020.12",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "00000000000000001577925523472000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001577925523472000.txt",
+          "lines": [
+            28,
+            57
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2019-988호",
+            "아. 사업기간",
+            "2018.03. ~ 2020.12.",
+            "2018.03. ~ 2021.12.",
+            "22,075,418"
+          ]
+        },
+        {
+          "content_id": "00000000000000001522301952623000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001522301952623000.txt",
+          "lines": [
+            12,
+            30
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2018-191호",
+            "ㅇ 사 업 면 적 : 4,121.00㎡",
+            "8,075.26㎡",
+            "5. 사업기간 : 사업승인 고시일 ～ 2020. 12."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "00000000000000001603690752265000",
+      "target_index": 0,
+      "district": "영양서부",
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "reason": "2020-756호는 영양서부 1BL 등 24개 블록을 한 고시로 변경승인하며, 영양서부 행(180-4번지 일원, 국민임대 68호·행복주택 42호, 사업면적·대지 4,203.80㎡, 사업기간 '18.03~'21.12, 사업비 22,075,418천원)은 2019-988 변경 후 값과 모두 일치한다. 블록은 고시 제목의 '영양서부 1BL'에 해당하는 행으로 본다.",
+      "basis": "본문 선행 인용은 없고, 세대·면적·기간·사업비의 값 일치로 연결.",
+      "predecessor": {
+        "content_id": "00000000000000001577925523472000",
+        "notice_no": "국토교통부고시 제2019-988호",
+        "date": "2020-01-03",
+        "district": "영양서부",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 110,
+          "current_pre": 110,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 4203.8,
+          "current_pre": 4203.8,
+          "match": true
+        },
+        {
+          "field": "period_start",
+          "predecessor_post": "2018.03",
+          "current_pre": "'18.03",
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "2021.12",
+          "current_pre": "'21.12",
+          "match": true
+        },
+        {
+          "field": "project_cost_thousand_won",
+          "predecessor_post": 22075418,
+          "current_pre": 22075418,
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "00000000000000001603690752265000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+          "lines": [
+            30,
+            45
+          ],
+          "excerpts": [
+            "영양서부 1BL 등 24개 블록",
+            "영양서부 마을정비형",
+            "4,203.80",
+            "`18. 03.",
+            "`21. 12.",
+            "22,075,418"
+          ]
+        },
+        {
+          "content_id": "00000000000000001577925523472000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001577925523472000.txt",
+          "lines": [
+            48,
+            57
+          ],
+          "excerpts": [
+            "4,203.80",
+            "2018.03. ~ 2021.12.",
+            "22,075,418"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001623396604496000",
+      "target_index": 0,
+      "district": "영양서부",
+      "status": "연결",
+      "cycle": 1,
+      "order": 3,
+      "reason": "2021-866호(오산세교2 등 30개 블록, 사업기간 변경)의 영양서부 행은 사업면적·대지 4,203.80㎡, 110세대(국민임대 68·행복 42), 기정 사업기간 '18.03~'21.12가 2020-756 적용값과 일치한다. 같은 표의 종료 '21.12→'22.07은 이 고시의 변경 내용이다.",
+      "basis": "본문 선행 인용 없음. 같은 사업의 면적·세대·기정 기간 일치로 연결.",
+      "predecessor": {
+        "content_id": "00000000000000001603690752265000",
+        "notice_no": "국토교통부고시 제2020-756호",
+        "date": "2020-10-28",
+        "district": "영양서부",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 110,
+          "current_pre": 110,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 4203.8,
+          "current_pre": 4203.8,
+          "match": true
+        },
+        {
+          "field": "period_start",
+          "predecessor_post": "'18.03",
+          "current_pre": "'18.03",
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "'21.12",
+          "current_pre": "'21.12",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001623396604496000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+          "lines": [
+            25,
+            186
+          ],
+          "excerpts": [
+            "영양서부 마을정",
+            "4,203.80 4,203.80",
+            "'18.03. '18.03.",
+            "'21.12. '22.07."
+          ]
+        },
+        {
+          "content_id": "00000000000000001603690752265000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+          "lines": [
+            43,
+            45
+          ],
+          "excerpts": [
+            "`18. 03.",
+            "`21. 12."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001656392143367000",
+      "target_index": 0,
+      "district": "영양서부",
+      "status": "연결",
+      "cycle": 1,
+      "order": 4,
+      "reason": "2022-385호(울산다운2 등 9개 블록, 사업기간 변경)의 영양서부지구 행은 사업면적·대지 4,203.80㎡, 110세대, 당초 기간 2018.03~2022.07이 2021-866 변경 후 값과 일치한다. 종료는 2022.12로 바뀌며 같은 표에 당초·변경으로 표시되어 있다.",
+      "basis": "본문 선행 인용 없음. 기정 기간·면적·세대 일치로 연결.",
+      "predecessor": {
+        "content_id": "I0000000000000001623396604496000",
+        "notice_no": "국토교통부고시 제2021-866호",
+        "date": "2021-06-16",
+        "district": "영양서부",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 110,
+          "current_pre": 110,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 4203.8,
+          "current_pre": 4203.8,
+          "match": true
+        },
+        {
+          "field": "period_start",
+          "predecessor_post": "2018.03",
+          "current_pre": "2018.03",
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "2022.07",
+          "current_pre": "2022.07",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001656392143367000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001656392143367000.txt",
+          "lines": [
+            53,
+            57
+          ],
+          "excerpts": [
+            "영양서부지구",
+            "2018. 03. 2018. 03.",
+            "4,203.80   4,203.80",
+            "2022. 07. 2022. 12."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001623396604496000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+          "lines": [
+            25,
+            25
+          ],
+          "excerpts": [
+            "'21.12. '22.07."
+          ]
+        }
+      ]
+    }
+  ]
+}

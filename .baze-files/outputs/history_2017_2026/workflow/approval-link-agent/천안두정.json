@@ -1,0 +1,350 @@
+{
+ "district": "천안두정",
+ "notice_count": 6,
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001506501338356000",
+   "target_index": 0,
+   "district": "천안두정",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
+   "reason": "581번지 천안두정 공공주택(행복주택) 최초 승인이다. 행복주택 40세대, 사업면적·대지면적 971.20㎡, 연면적 1,510.01㎡를 확인했다. 블록 표기는 없으나 주소와 사업명으로 이 사업을 특정했다.",
+   "basis": "본문 사업개요(대지위치·사업규모·사업면적)를 직접 대조했다. 기준 기간 내 선행 고시 없음.",
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001506501338356000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001506501338356000.txt",
+     "lines": [
+      27,
+      31
+     ],
+     "excerpts": [
+      "  가. 대 지 위 치 : 충청남도 천안시 서북구 두정동 581번지",
+      "   마. 사 업 규 모 : 공동주택-아파트(행복주택 40세대, 6층) 및 부대복리시설 1개동",
+      "  나. 사 업 면 적 : 971.20㎡",
+      "  라. 연 면 적 : 1,510.01㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2017-589호",
+   "date": "2017-09-04",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001506501298894000&tocId=00000000000000001506501338356000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-589%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%B2%9C%EC%95%88%EB%91%90%EC%A0%95%3E%29",
+   "event_type": "최초승인",
+   "district_label": "천안두정",
+   "block": "",
+   "project_name": "천안두정 공공주택(행복주택)건설사업",
+   "project_id": "천안두정|38356000"
+  },
+  {
+   "content_id": "00000000000000001531120424641000",
+   "target_index": 0,
+   "district": "천안두정",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "같은 581번지 행복주택 사업의 변경승인이다. 2017-589의 적용값(40세대, 971.20㎡, 연면적 1,510.01㎡)과 기정값이 일치하고, 연면적을 1,514.55㎡로 증 4.54㎡ 변경한다. 기정 사업기간 표기는 없다.",
+   "basis": "본문 기정 표(연면적)와 선행 본문(사업개요)을 대조했다. 인용 고시번호는 없고 사업명·주소·세대·면적으로 동일 사업을 확인했다.",
+   "predecessor": {
+    "content_id": "00000000000000001506501338356000",
+    "notice_no": "국토교통부고시 제2017-589호",
+    "date": "2017-09-04",
+    "district": "천안두정",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 40,
+     "current_pre": 40,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 971.2,
+     "current_pre": 971.2,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 971.2,
+     "current_pre": 971.2,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 1510.01,
+     "current_pre": 1510.01,
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001531120424641000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001531120424641000.txt",
+     "lines": [
+      3,
+      23
+     ],
+     "excerpts": [
+      "                     공공주택건설 사업계획 변경 승인(천안두정)",
+      " 가. 대지위치          충청남도 천안시 서북구 두정동 581번지      좌 동",
+      " 라. 연 면 적(㎡)                1,510.01        1,514.55      증 4.54",
+      "5. 사업기간 : 2017. 08. ～ 2019. 1."
+     ]
+    },
+    {
+     "content_id": "00000000000000001506501338356000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001506501338356000.txt",
+     "lines": [
+      27,
+      34
+     ],
+     "excerpts": [
+      "  가. 대 지 위 치 : 충청남도 천안시 서북구 두정동 581번지",
+      "  라. 연 면 적 : 1,510.01㎡",
+      "   마. 사 업 규 모 : 공동주택-아파트(행복주택 40세대, 6층) 및 부대복리시설 1개동",
+      "5. 사업기간 : 2017. 08. ～ 2018. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-425호",
+   "date": "2018-07-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531120423595000&tocId=00000000000000001531120424641000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-425%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%B2%9C%EC%95%88%EB%91%90%EC%A0%95%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "천안두정",
+   "block": "",
+   "project_name": "천안두정 공공주택(행복주택)건설사업",
+   "project_id": "천안두정|38356000"
+  },
+  {
+   "content_id": "00000000000000001546841963999000",
+   "target_index": 0,
+   "district": "천안두정",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
+   "reason": "두정동 1503번지 천안두정 행복주택 최초 승인이다. 400세대, 사업면적·대지면적 3,922.00㎡, 연면적 28,685.64㎡를 확인했다. 581번지 사업(40세대)과 다른 사업이다.",
+   "basis": "본문 사업개요를 직접 대조했다. 기준 기간 내 선행 고시 없음.",
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001546841963999000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546841963999000.txt",
+     "lines": [
+      10,
+      25
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 천안두정 행복주택 건설사업 계획을 승인하고, 같은 법 제",
+      "ㅇ 대 지 위 치 : 충청남도 천안시 서북구 두정동 1503번지",
+      "ㅇ 사 업 규 모 : 아파트 2개동(400세대, 16층이하) 및 부대․복리시설, 판매시설, 공공청사",
+      "ㅇ 연       면 적 : 28,685.64㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-1005호",
+   "date": "2019-01-09",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546841963105000&tocId=00000000000000001546841963999000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1005%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%B2%9C%EC%95%88%EB%91%90%EC%A0%95%E3%80%89%29",
+   "event_type": "최초승인",
+   "district_label": "천안두정",
+   "block": "",
+   "project_name": "천안두정 행복주택 건설사업",
+   "project_id": "천안두정|63999000"
+  },
+  {
+   "content_id": "00000000000000001548729370250000",
+   "target_index": 0,
+   "district": "천안두정",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "581번지 행복주택 사업의 두 번째 변경승인이다. 2018-425의 변경 후 값(연면적 1,514.55㎡, 세대 40, 사업면적 971.20㎡)과 기정값이 일치하고, 사업기간 2017.08~2019.01도 맞다. 사업기간 종료를 2019.07로 증가 변경한다.",
+   "basis": "본문 기정 표와 선행 2018-425 본문을 대조했다. 인용 고시번호는 없고 사업명·주소·면적으로 동일 사업을 확인했다.",
+   "predecessor": {
+    "content_id": "00000000000000001531120424641000",
+    "notice_no": "국토교통부고시 제2018-425호",
+    "date": "2018-07-11",
+    "district": "천안두정",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "floor_area",
+     "predecessor_post": 1514.55,
+     "current_pre": 1514.55,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 971.2,
+     "current_pre": 971.2,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2019.01",
+     "current_pre": "2019.01",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001548729370250000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001548729370250000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "                            천안두정 공공주택건설사업계획 변경승인",
+      " 라. 연 면 적(㎡)                 1,514.55                       좌 동",
+      " 사. 사업기간                2017. 8 ~ 2019. 1.           2017. 8 ~ 2019. 7."
+     ]
+    },
+    {
+     "content_id": "00000000000000001531120424641000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001531120424641000.txt",
+     "lines": [
+      17,
+      23
+     ],
+     "excerpts": [
+      " 라. 연 면 적(㎡)                1,510.01        1,514.55      증 4.54",
+      "5. 사업기간 : 2017. 08. ～ 2019. 1."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-48호",
+   "date": "2019-01-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001548720815973000&tocId=00000000000000001548729370250000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-48%ED%98%B8%28%EC%B2%9C%EC%95%88%EB%91%90%EC%A0%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "천안두정",
+   "block": "",
+   "project_name": "천안두정 공공주택(행복주택) 건설사업",
+   "project_id": "천안두정|38356000"
+  },
+  {
+   "content_id": "00000000000000001577753806056000",
+   "target_index": 0,
+   "district": "천안두정",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "1503번지 행복주택 사업의 변경승인이나 기정 연면적 22,969.14㎡가 선행 2018-1005의 적용 연면적 28,685.64㎡와 5,716.50㎡ 차이가 난다. 본문에 이 차이를 설명하는 중간 고시가 없다. 기정 사업기간 시작 2017.12도 2018-1005 사업승인 고시일(2019.01)과 다르다. 사업면적·대지면적 3,922.00㎡와 400세대는 일치한다.",
+   "basis": "기정 표의 연면적과 선행 본문의 적용 연면적을 대조했다. 설명되지 않는 면적 차이이므로 연결하지 않는다.",
+   "predecessor": null,
+   "followup": "2018-1005(2019.01)와 2019-885(2020.01) 사이에 1503번지 사업의 중간 변경·정정 고시가 있는지 전자관보에서 확인한다. 특히 연면적 22,969.14㎡와 사업기간 시작 2017.12의 근거를 찾는다. 확인되지 않으면 보류를 유지한다.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2018-1005호",
+     "date": "2019-01-09",
+     "relation": "직전 승인(연면적 28,685.64㎡, 사업기간 사업승인 고시일~2022.04)",
+     "content_id": "00000000000000001546841963999000",
+     "target_index": 0
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806056000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806056000.txt",
+     "lines": [
+      9,
+      28
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 천안두정 공공주택 건설사업(행복주택)",
+      "  나. 사업면적(㎡)                 3,922.00                         3,355.81           감 566.19",
+      "  라. 연 면 적(㎡)                22,969.14                        18,249.82          감 4,719.32",
+      " 5. 사업기간 : 2017. 12. ～ 2022."
+     ]
+    },
+    {
+     "content_id": "00000000000000001546841963999000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546841963999000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "ㅇ 연       면 적 : 28,685.64㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-885호",
+   "date": "2020-01-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806056000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-885%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%B2%9C%EC%95%88%EB%91%90%EC%A0%95+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "event_type": "변경승인",
+   "district_label": "천안두정",
+   "block": "42",
+   "project_name": "천안두정 공공주택 건설사업(행복주택)",
+   "project_id": "천안두정|42"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "district": "천안두정",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "1503번지 행복주택 288세대 변경승인 행이다. 기정 288세대, 사업면적·대지면적 3,355.81㎡가 2019-885 변경 후 값과 일치하고, 사업기간 당초 종료 '22.04가 맞다. 선행 2019-885가 보류 상태라 차수는 비워 둔다.",
+   "basis": "본문 천안두정 행과 선행 2019-885 적용값을 대조했다. 선행 행의 판정이 확정되면 차수를 정한다.",
+   "predecessor": {
+    "content_id": "00000000000000001577753806056000",
+    "notice_no": "국토교통부고시 제2019-885호",
+    "date": "2020-01-02",
+    "district": "천안두정",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      3,
+      183
+     ],
+     "excerpts": [
+      "         공공주택건설 사업계획 변경승인(양산사송 A-1블록 등 54개 블록)",
+      "천안두정 공공주택 건 충청남도 천안시 서북구 두정동 1503                                아파트 2개동(행복주택 288호)     '17.12.∼ '17.12.∼",
+      "천안두정 공공주택 건 충청남도 천안시 서북구 두정동 1503                                아파트 2개동(행복주택 288호)     '17.12.∼ '17.12.∼",
+      "                                           3,355.81   3,355.81"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806056000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806056000.txt",
+     "lines": [
+      19,
+      22
+     ],
+     "excerpts": [
+      "                        아파트 2개동(400호, 3~16층),           아파트 2개동(288호, 3~15층),",
+      "  나. 사업면적(㎡)                 3,922.00                         3,355.81           감 566.19"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "천안두정",
+   "block": "",
+   "project_name": "천안두정 공공주택 건설사업(행복주택)",
+   "project_id": "천안두정|42"
+  }
+ ]
+}

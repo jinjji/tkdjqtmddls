@@ -1,0 +1,619 @@
+{
+ "district": "의정부고산",
+ "notice_count": 13,
+ "target_count": 13,
+ "records": [
+  {
+   "content_id": "00000000000000001496132390759000",
+   "notice_no": "국토교통부고시 제2017-329호",
+   "date": "2017-06-01",
+   "event_type": "최초승인",
+   "district_label": "의정부고산",
+   "block": "S-4블록",
+   "project_name": "의정부고산 S-4 블럭 공공주택건설사업(공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001496132134202000&tocId=00000000000000001496132390759000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-329%ED%98%B8%28%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S-4%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%3C%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%EB%A6%AC%EC%B8%A0%29%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001496132390759000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001496132390759000.txt",
+     "lines": [
+      27,
+      41
+     ],
+     "excerpts": [
+      "의정부고산 S-4블럭 공공주택건설(공공임대리츠)사업계획승인",
+      "마. 사 업 규 모 : 아파트 6개동(공공임대리츠 638세대, 15～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 29,722.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001496132390917000",
+   "notice_no": "국토교통부고시 제2017-330호",
+   "date": "2017-06-01",
+   "event_type": "최초승인",
+   "district_label": "의정부고산",
+   "block": "S-5블록",
+   "project_name": "의정부고산 공공주택지구 내 S-5 블럭 공공주택건설사업(공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001496132134202000&tocId=00000000000000001496132390917000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-330%ED%98%B8%28%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S-5%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%3C%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%EB%A6%AC%EC%B8%A0%29+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001496132390917000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001496132390917000.txt",
+     "lines": [
+      8,
+      22
+     ],
+     "excerpts": [
+      "의정부고산 S-5블럭 공공주택건설(공공임대리츠) 사업계획 승인",
+      "마. 사 업 규 모 : 아파트 12개동(공공임대리츠 1,215세대, 18～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 59,759.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001496132391166000",
+   "notice_no": "국토교통부고시 제2017-331호",
+   "date": "2017-06-01",
+   "event_type": "승인취소",
+   "district_label": "의정부고산",
+   "block": "S1BL",
+   "project_name": "의정부고산 공공주택지구 내 S1BL 보금자리주택건설사업 12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001496132134202000&tocId=00000000000000001496132391166000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-331%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S1BL%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2011-943",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-943호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001496132391166000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001496132391166000.txt",
+     "lines": [
+      8,
+      31
+     ],
+     "excerpts": [
+      "의정부고산 S-5블럭 공공주택건설(공공임대리츠) 사업계획 승인",
+      "국토해양부 고시 제2011-943호(‘12.01.04)호로 승인 고시한 의정부고산 공공주택지구 내 S1BL 보금"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001496132391352000",
+   "notice_no": "국토교통부고시 제2017-332호",
+   "date": "2017-06-01",
+   "event_type": "승인취소",
+   "district_label": "의정부고산",
+   "block": "A1BL",
+   "project_name": "의정부고산 공공주택지구 내 A1BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001496132134202000&tocId=00000000000000001496132391352000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-332%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+A1BL%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2011-939",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-939호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001496132391352000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001496132391352000.txt",
+     "lines": [
+      6,
+      14
+     ],
+     "excerpts": [
+      "경기도 의정부시 고산동, 민락동, 산곡동 일원 의정부고산 공공주택지구 내 S5BL(종전의 S1BL)",
+      "국토해양부 고시 제2011-939호(‘12.01.04)호로 승인 고시한 의정부고산 공공주택지구 내 A1BL 보금"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001501551665980000",
+   "notice_no": "국토교통부고시 제2017-515호",
+   "date": "2017-08-02",
+   "event_type": "최초승인",
+   "district_label": "의정부고산",
+   "block": "S3블록",
+   "project_name": "의정부고산 공공주택지구 내 S3블럭 공동주택 건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001501551617532000&tocId=00000000000000001501551665980000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-515%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S3%EB%B8%94%EB%9F%AD%3E%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001501551665980000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001501551665980000.txt",
+     "lines": [
+      13,
+      28
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획승인 (의정부고산 S3블럭)",
+      "마. 사 업 규 모 : 아파트 15개동(공공분양 1,330세대, 8～24층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 59,919.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001513825531521000",
+   "notice_no": "국토교통부고시 제2017-779호",
+   "date": "2017-12-04",
+   "event_type": "최초승인",
+   "district_label": "의정부고산",
+   "block": "S-1블록",
+   "project_name": "의정부고산지구 내 S-1블럭 공공주택 건설사업 (공임리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825530667000&tocId=00000000000000001513825531521000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-779%ED%98%B8%28%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S-1%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%3C%EA%B3%B5%EC%9E%84%EB%A6%AC%EC%B8%A0%3E+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2017-331호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513825531521000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513825531521000.txt",
+     "lines": [
+      24,
+      39
+     ],
+     "excerpts": [
+      "의정부고산 S-1블럭 공공주택건설(공임리츠) 사업계획 승인",
+      "마. 사 업 규 모 : 아파트 7개동(10년임대 670세대, 8∼25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 29,780.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001513826937778000",
+   "notice_no": "국토교통부고시 제2017-805호",
+   "date": "2017-12-11",
+   "event_type": "최초승인",
+   "district_label": "의정부고산",
+   "block": "S2-2BL",
+   "project_name": "",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513826936989000&tocId=00000000000000001513826937778000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-805%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S2-2BL%3E%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S22",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513826937778000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513826937778000.txt",
+     "lines": [
+      36,
+      47
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획승인(의정부고산 S2-2BL)",
+      "나. 사 업 면 적 : 18,467.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001518078849032000",
+   "target_index": 0,
+   "district": "의정부고산",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "변경승인이다. 그러나 본문에 선행 승인번호 인용이 없고, 카드 기준 기간 내에 S2-1BL 최초승인 행이 없다. 본문의 '당초' 값(세대 500, 사업면적 13,400, 연면적 28,822.79, 기간 2016.11~2020.05)은 선행 적용값을 확인할 근거가 아니다. 2017-01-01 이전 최초승인 고시 여부를 확인하지 못했다.",
+   "basis": "인용 없음, 기정 적용값 확인 불가, 기준 기간 내 선행 없음.",
+   "candidates": [],
+   "followup": "2016년 이전 S2-1BL(행복주택) 최초승인 고시를 찾아 세대 500, 연면적 28,822.79, 사업기간 2016.11~2020.05와 대조. 2017-01-01 이전 고시이면 인용 줄을 증빙으로 범위 밖 선행으로 분류. 2017-01 이후 최초가 있으면 그것을 선행으로 확인.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001518078849032000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001518078849032000.txt",
+     "lines": [
+      22,
+      59
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-91호",
+      "                공공주택(행복주택) 건설사업계획 변경승인(의정부고산 S2-1BL)",
+      "1. 사 업 명 : 의정부 고산지구 내 S2-1BL 공공주택(행복주택)건설사업",
+      "   마. 사 업 규 모       (행복주택 500세대, 20~25층)           (행복주택 500세대, 21~25층)",
+      "   라. 연     면   적             28,822.79                   29,219.31              증 396.52",
+      "5. 사업기간 : 2016. 11. ～ 2020. 05."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-91호",
+   "date": "2018-02-12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001518078847995000&tocId=00000000000000001518078849032000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-91%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S2-1BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "의정부고산",
+   "block": "S2-1BL",
+   "project_name": "의정부 고산지구 내 S2-1BL 공공주택(행복주택)건설사업",
+   "project_id": "의정부고산|S2-1BL"
+  },
+  {
+   "content_id": "00000000000000001531120424556000",
+   "notice_no": "국토교통부고시 제2018-424호",
+   "date": "2018-07-11",
+   "event_type": "변경승인",
+   "district_label": "의정부고산",
+   "block": "S-3BL",
+   "project_name": " 의정부고산 공공주택지구 내 S-3BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531120423595000&tocId=00000000000000001531120424556000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-424%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S-3BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1330.0,
+     "current_before": 1330.0,
+     "current_after": 1331.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 59919.0,
+     "current_before": 59919.0,
+     "current_after": 59919.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 59919.0,
+     "current_before": 59919.0,
+     "current_after": 59919.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 150637.94,
+     "current_before": 150637.94,
+     "current_after": 155848.94
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001501551665980000",
+    "notice_no": "국토교통부고시 제2017-515호",
+    "date": "2017-08-02",
+    "target_index": 0,
+    "district": "의정부고산"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001531120424556000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001531120424556000.txt",
+     "lines": [
+      11,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(의정부고산 S-3BL)",
+      "아파트 15개동(공공분양 1,330세대, 아파트 15개동(공공분양 1,331세대,",
+      "나. 사 업 면 적                  59,919.00                     좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001501551665980000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001501551665980000.txt",
+     "lines": [
+      13,
+      28
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획승인 (의정부고산 S3블럭)",
+      "마. 사 업 규 모 : 아파트 15개동(공공분양 1,330세대, 8～24층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 59,919.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001546402927330000",
+   "notice_no": "국토교통부고시 제2018-936호",
+   "date": "2019-01-03",
+   "event_type": "최초승인",
+   "district_label": "의정부고산",
+   "block": "S6BL",
+   "project_name": "의정부고산 S6BL 아파트 건설공사 (신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546402926303000&tocId=00000000000000001546402927330000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-936%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S6BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|S6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546402927330000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546402927330000.txt",
+     "lines": [
+      49,
+      66
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(의정부고산 S6BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(908세대, 25층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 38,319.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001569395908301000",
+   "target_index": 0,
+   "district": "의정부고산",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "변경승인이지만 본문에 기정·변경 대조표가 없다. 현행 값(세대 880, 연면적 110,268.50, 사업기간 ~2022.08)이 선행 2018-936호 적용값(세대 908, 연면적 113,485.84, 기간 ~2022.12)과 다르고, 그 차이를 설명하는 문장이 본문에 없다. 사업면적 38,319만 일치한다.",
+   "basis": "선행값과 세대·연면적·기간 불일치, 설명 없음. 사업면적만 일치.",
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 908,
+     "current_pre": 880,
+     "match": false
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 38319,
+     "current_pre": 38319,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 113485.84,
+     "current_pre": 110268.5,
+     "match": false
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.12",
+     "current_pre": "2022.08",
+     "match": false
+    }
+   ],
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2018-936호",
+     "date": "2019-01-03",
+     "relation": "최초승인 선행 후보(세대 908, 연면적 113,485.84, 기간 ~2022.12)"
+    }
+   ],
+   "followup": "2018-936호와 2019-514호 사이에 S6BL 세대 908→880, 연면적 113,485.84→110,268.50, 기간 2022.12→2022.08을 설명하는 고시(정정·변경)가 있는지 확인. 2022-320호 당초값(880호, 2022.08)이 2019-514호 변경 후 값을 뒷받침하므로, 그 변경이 실제 적용됐는지 원문 관보로 확인. 설명되지 않으면 보류 유지.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001569395908301000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001569395908301000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-514호",
+      "                     공공주택건설 사업계획 변경승인(의정부고산 S6BL)",
+      " ㅇ 사 업 면 적 : 38,319.00㎡",
+      " ㅇ 연   면 적 : 110,268.50㎡",
+      " ㅇ 사 업 규 모 : 아파트 12개동(880세대, 25층이하) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인고시일 ～ 2022. 08."
+     ]
+    },
+    {
+     "content_id": "00000000000000001546402927330000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546402927330000.txt",
+     "lines": [
+      48,
+      69
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-936호",
+      "ㅇ 연     면 적 : 113,485.84㎡",
+      "ㅇ 사 업 규 모 : 아파트 12개동(908세대, 25층이하) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 12"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-514호",
+   "date": "2019-09-27",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001569395907175000&tocId=00000000000000001569395908301000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-514%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S6BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "의정부고산",
+   "block": "S6BL",
+   "project_name": "의정부고산 S6BL 공공주택 건설사업 (신혼희망타운)",
+   "project_id": "의정부고산|S6BL"
+  },
+  {
+   "content_id": "00000000000000001579761497035000",
+   "notice_no": "국토교통부고시 제2020-39호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "의정부고산",
+   "block": "B-1BL",
+   "project_name": "의정부고산 공공주택지구 내 B1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761497035000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-39%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+%E8%88%8A+B-1BL%3E%29",
+   "target_index": 0,
+   "district": "의정부고산",
+   "project_id": "의정부고산|B1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2011-941",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-941호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761497035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761497035000.txt",
+     "lines": [
+      19,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(의정부고산 舊 B-1BL)",
+      "국토해양부고시 제2011-941호(2012.1.4.)로 승인 고시된 의정부고산 공공주택지구 내 舊 B-1BL 공"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001654667442663000",
+   "target_index": 0,
+   "district": "의정부고산",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "변경승인(사업기간·대표자)이다. 당초 값(880호, 사업기간 2022.08)이 2019-514호 변경 후 값과 같아 2019-514호에 연결된다. 2019-514호가 보류라 차수는 null로 둔다. 사업면적 38,319도 일치한다.",
+   "basis": "인용 없음. 세대·기간 당초값 및 사업면적 일치. 선행 행 보류로 차수 null.",
+   "predecessor": {
+    "content_id": "00000000000000001569395908301000",
+    "notice_no": "국토교통부고시 제2019-514호",
+    "date": "2019-09-27",
+    "district": "의정부고산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 880,
+     "current_pre": 880,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 38319,
+     "current_pre": 38319,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.08",
+     "current_pre": "2022.08",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001654667442663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001654667442663000.txt",
+     "lines": [
+      1,
+      64
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-320호",
+      "   공공주택건설 사업계획 변경승인(부산기장 A2BL 등 13개 블록, 신혼희망타운,",
+      " 의정부고산S6BL",
+      "                  의정부고산                                  (신혼희망타운 880호,                     고시일 고시일",
+      "                                                          및 부대ㆍ복리시설                        2022.08. 2023.02."
+     ]
+    },
+    {
+     "content_id": "00000000000000001569395908301000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001569395908301000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-514호",
+      " ㅇ 사 업 규 모 : 아파트 12개동(880세대, 25층이하) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인고시일 ～ 2022. 08."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-320호",
+   "date": "2022-06-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001654753565985000&tocId=I0000000000000001654667442663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL+%EB%93%B1+13%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "event_type": "변경승인",
+   "district_label": "의정부고산",
+   "block": "S6BL",
+   "project_name": "의정부고산 S6BL 공공주택건설사업(신혼희망타운)",
+   "project_id": "의정부고산|S6BL"
+  }
+ ]
+}

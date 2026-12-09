@@ -1,0 +1,598 @@
+{
+ "district": "창녕영산",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "I0000000000000001657150232461000",
+   "notice_no": "국토교통부고시 제2022-408호",
+   "date": "2022-07-12",
+   "event_type": "최초승인",
+   "district_label": "창녕영산",
+   "block": "",
+   "project_name": "창녕영산 공공주택건설사업 (행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001657243372843000&tocId=I0000000000000001657150232461000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C+%28%EC%B0%BD%EB%85%95%EC%98%81%EC%82%B0%29",
+   "target_index": 0,
+   "district": "창녕영산",
+   "project_id": "창녕영산|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001657150232461000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657150232461000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면고시 (창녕영산)",
+      "ㅇ 사업규모 : 아파트 3개동(행복주택 150세대, 12층 이하) 및 부대‧복리시설",
+      "ㅇ 사업면적 : 8,027.00㎡(도로면적 : 420.60㎡포함)"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001731288968640000",
+   "target_index": 0,
+   "district": "창녕영산",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2022-408 승인의 적용값(사업면적 8,027, 대지 7,606.4, 연면적 8,581.4, 150세대, 기간 2025.06)이 본 고시 기정값과 모두 일치한다. 본문은 선행 고시번호를 인용하지 않으나, 세대와 면적 여러 항목이 선행 변경 후 값과 일치하고 변경(면적 증감, 사업비)은 본문 표에 표시되어 있다.",
+   "basis": "인용 없음. 기정 세대·사업면적·대지면적·연면적·사업기간 종료월이 선행 2022-408 적용값과 일치하고 설명되지 않는 충돌 없음. 변경승인이므로 차수 +1.",
+   "predecessor": {
+    "content_id": "I0000000000000001657150232461000",
+    "notice_no": "국토교통부고시 제2022-408호",
+    "date": "2022-07-12",
+    "district": "창녕영산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 150,
+     "current_pre": 150,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 8027,
+     "current_pre": 8027,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 7606.4,
+     "current_pre": 7606.4,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 8581.4,
+     "current_pre": 8581.4,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2025.06",
+     "current_pre": "2025.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      10,
+      10
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 창녕영산 공공주택 건설사업 (행복주택) (변경없음)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      26,
+      26
+     ],
+     "excerpts": [
+      "  나. 사업면적(㎡)                8,027.00             8,081.00           증 54.00",
+      "  나. 사업면적(㎡)                8,027.00             8,081.00           증 54.00"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      27,
+      27
+     ],
+     "excerpts": [
+      "  다. 대지면적(㎡)                7,606.40             7,600.00            감 6.40",
+      "  다. 대지면적(㎡)                7,606.40             7,600.00            감 6.40"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      29,
+      29
+     ],
+     "excerpts": [
+      "  마. 연 면 적(㎡)               8,581.40             8,819.96           증 238.56",
+      "  마. 연 면 적(㎡)               8,581.40             8,819.96           증 238.56"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      31,
+      31
+     ],
+     "excerpts": [
+      "  바. 사업규모           150세대, 12층 이하) 및                좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      36,
+      36
+     ],
+     "excerpts": [
+      "  자. 사업기간          사업승인고시일 ～ 2025.06.               좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001657150232461000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657150232461000.txt",
+     "lines": [
+      17,
+      17
+     ],
+     "excerpts": [
+      " ㅇ 사업면적 : 8,027.00㎡(도로면적 : 420.60㎡포함)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001657150232461000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657150232461000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      " ㅇ 대지면적 : 7,606.40㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001657150232461000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657150232461000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      " ㅇ 연 면 적 : 8,581.40㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001657150232461000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657150232461000.txt",
+     "lines": [
+      20,
+      20
+     ],
+     "excerpts": [
+      " ㅇ 사업규모 : 아파트 3개동(행복주택 150세대, 12층 이하) 및 부대‧복리시설"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001657150232461000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657150232461000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "5. 사업기간 : 사업승인 고시일 ∼ 2025. 06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-607호",
+   "date": "2024-11-14",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731393071979000&tocId=I0000000000000001731288968640000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-607%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "창녕영산",
+   "block": "",
+   "project_name": "창녕영산 공공주택 건설사업 (행복주택) (변경없음)",
+   "project_id": "창녕영산|c0"
+  },
+  {
+   "content_id": "I0000000000000001749607173397000",
+   "target_index": 0,
+   "district": "창녕영산",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2024-607 변경 후 값(사업면적 8,081, 대지 7,600, 도로 481, 연면적 8,819.96, 150세대)이 본 고시 기정값과 일치한다. 기간 2025.06→2026.12는 같은 고시 안의 변경 표시이므로 보류 사유가 아니다.",
+   "basis": "인용 없음. 기정 면적 전부와 기정 기간 종료월(2025.06)이 선행 2024-607 변경 후 값과 일치. 변경승인이므로 차수 +1.",
+   "predecessor": {
+    "content_id": "I0000000000000001731288968640000",
+    "notice_no": "국토교통부고시 제2024-607호",
+    "date": "2024-11-14",
+    "district": "창녕영산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 150,
+     "current_pre": 150,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 8081,
+     "current_pre": 8081,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 7600,
+     "current_pre": 7600,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 8819.96,
+     "current_pre": 8819.96,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2025.06",
+     "current_pre": "2025.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      9,
+      9
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 창녕영산 공공주택 건설사업(행복주택)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      " 나. 사업면적                     8,081.00㎡               좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      21,
+      21
+     ],
+     "excerpts": [
+      " 다. 대지면적                     7,600.00㎡               좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      " 라. 도로면적                      481.00㎡                좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      " 마. 연 면 적                    8,819.96㎡               좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      27,
+      27
+     ],
+     "excerpts": [
+      "                 아파트 3개동(행복주택 150세대, 12층 이하)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      37,
+      37
+     ],
+     "excerpts": [
+      " 자. 사업기간                사업승인고시일∼2025.06.       사업승인고시일∼2026.12.",
+      " 자. 사업기간                사업승인고시일∼2025.06.       사업승인고시일∼2026.12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      26,
+      26
+     ],
+     "excerpts": [
+      "  나. 사업면적(㎡)                8,027.00             8,081.00           증 54.00"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      27,
+      27
+     ],
+     "excerpts": [
+      "  다. 대지면적(㎡)                7,606.40             7,600.00            감 6.40"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001731288968640000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731288968640000.txt",
+     "lines": [
+      29,
+      29
+     ],
+     "excerpts": [
+      "  마. 연 면 적(㎡)               8,581.40             8,819.96           증 238.56"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-307호",
+   "date": "2025-06-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001749722862893000&tocId=I0000000000000001749607173397000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-307%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "창녕영산",
+   "block": "",
+   "project_name": "창녕영산 공공주택 건설사업(행복주택)",
+   "project_id": "창녕영산|c0"
+  },
+  {
+   "content_id": "I0000000000000001795584166117000",
+   "target_index": 0,
+   "district": "창녕영산",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2025-307 변경 후 값(사업면적 8,081, 대지 7,600, 도로 481, 연면적 8,819.96, 기간 2026.12)이 본 고시 기정값과 일치한다. 사업면적·도로면적 +4.8㎡는 같은 고시 안에 증으로 표시된 변경이다.",
+   "basis": "인용 없음. 기정 면적과 기정 기간 종료월(2026.12)이 선행 2025-307 변경 후 값과 일치. 변경승인이므로 차수 +1.",
+   "predecessor": {
+    "content_id": "I0000000000000001749607173397000",
+    "notice_no": "국토교통부고시 제2025-307호",
+    "date": "2025-06-16",
+    "district": "창녕영산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 150,
+     "current_pre": 150,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 8081,
+     "current_pre": 8081,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 7600,
+     "current_pre": 7600,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 8819.96,
+     "current_pre": 8819.96,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2026.12",
+     "current_pre": "2026.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001795584166117000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001795584166117000.txt",
+     "lines": [
+      24,
+      24
+     ],
+     "excerpts": [
+      "  나. 사업면적(㎡)               8,081.00             8,085.80   증 4.80",
+      "  나. 사업면적(㎡)               8,081.00             8,085.80   증 4.80"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001795584166117000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001795584166117000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      "  다. 대지면적(㎡)               7,600.00              좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001795584166117000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001795584166117000.txt",
+     "lines": [
+      26,
+      26
+     ],
+     "excerpts": [
+      "  라. 도로면적(㎡)                481.00               485.8     증 4.80",
+      "  라. 도로면적(㎡)                481.00               485.8     증 4.80"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001795584166117000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001795584166117000.txt",
+     "lines": [
+      27,
+      27
+     ],
+     "excerpts": [
+      "  마. 연 면 적(㎡)              8,819.96              좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001795584166117000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001795584166117000.txt",
+     "lines": [
+      29,
+      29
+     ],
+     "excerpts": [
+      "  바. 사업규모           150세대, 12층 이하) 및                좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001795584166117000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001795584166117000.txt",
+     "lines": [
+      34,
+      34
+     ],
+     "excerpts": [
+      "  자. 사업기간          사업승인고시일 ～ 2026.12.               좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      " 나. 사업면적                     8,081.00㎡               좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      " 라. 도로면적                      481.00㎡                좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      " 마. 연 면 적                    8,819.96㎡               좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001749607173397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001749607173397000.txt",
+     "lines": [
+      37,
+      37
+     ],
+     "excerpts": [
+      " 자. 사업기간                사업승인고시일∼2025.06.       사업승인고시일∼2026.12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2026-666호",
+   "date": "2026-11-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001795684281500000&tocId=I0000000000000001795584166117000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-666%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C%28%EC%B0%BD%EB%85%95%EC%98%81%EC%82%B0%29%29",
+   "event_type": "변경승인",
+   "district_label": "창녕영산",
+   "block": "",
+   "project_name": "창녕영산 공공주택 건설사업 (행복주택)",
+   "project_id": "창녕영산|c0"
+  }
+ ]
+}

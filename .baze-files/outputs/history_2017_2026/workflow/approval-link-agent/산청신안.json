@@ -1,0 +1,560 @@
+{
+ "district": "산청신안",
+ "notice_count": 8,
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001609121315023000",
+   "notice_no": "국토교통부고시 제2020-1059호",
+   "date": "2020-12-29",
+   "event_type": "최초승인",
+   "district_label": "산청신안",
+   "block": "",
+   "project_name": "산청신안 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121315023000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1059%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%82%B0%EC%B2%AD%EC%8B%A0%EC%95%88+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "산청신안",
+   "project_id": "산청신안|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609121315023000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315023000.txt",
+     "lines": [
+      29,
+      46
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(산청신안 행복주택)",
+      "ㅇ 사 업 면 적 : 3,493.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001628573568364000",
+   "target_index": 0,
+   "district": "산청신안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 0,
+   "reason": "산청신안 행복주택(신안면 하정리 754-1번지 일원) 경미한 변경이다. 기정 사업면적 3,493㎡, 대지 2,589㎡·904㎡, 연면적 6,005.78㎡·993.87㎡(합 6,999.65㎡), 82세대가 2020-1059 적용값과 일치한다. 대지를 2,580㎡·918㎡로 조정해 사업면적이 3,498㎡가 된다. 경미한 변경이므로 차수를 유지한다.",
+   "basis": "본문 기정·변경 표와 선행 2020-1059 본문(사업개요)을 대조했다. 인용 고시번호는 없고 주소·사업명·면적으로 같은 사업을 확인했다.",
+   "predecessor": {
+    "content_id": "00000000000000001609121315023000",
+    "notice_no": "국토교통부고시 제2020-1059호",
+    "date": "2020-12-29",
+    "district": "산청신안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 82,
+     "current_pre": 82,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 3493,
+     "current_pre": 3493,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 6999.65,
+     "current_pre": 6999.65,
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001628573568364000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001628573568364000.txt",
+     "lines": [
+      3,
+      45
+     ],
+     "excerpts": [
+      "   공공주택(행복주택) 건설사업계획 변경(경미한 사항) 고시(산청신안 행복주택)",
+      "나. 사업면적(m²)                         3,493.00                          3,498.00            -",
+      "나. 사업면적(m²)                         3,493.00                          3,498.00            -",
+      "다. 대지면적(m²)              2,589.00                904.00    2,580.00              918.00   -",
+      "다. 대지면적(m²)              2,589.00                904.00    2,580.00              918.00   -",
+      "라. 연면적(m²)               6,005.78                993.87                좌동                 -",
+      "                공동주택: 1개동(행복주택 52세대, 국",
+      "사업승인 고시일 ∼ 2023. 02."
+     ]
+    },
+    {
+     "content_id": "00000000000000001609121315023000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315023000.txt",
+     "lines": [
+      34,
+      53
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 산청신안 행복주택 건설사업",
+      " ㅇ 사 업 면 적 : 3,493.00㎡",
+      " ㅇ 대 지 면 적 : 공동주택(2,589.00㎡) / 공공청사(904.00㎡)",
+      " ㅇ 연     면     적 : 공동주택(6,005.78㎡) / 공공청사(993.87㎡)",
+      " ㅇ 사 업 규 모 : 공동주택 : 1개동(행복주택 52세대, 국민임대 30세대, 12층) 및 부대시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2023. 02."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-1015호",
+   "date": "2021-08-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001628661970959000&tocId=I0000000000000001628573568364000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29%28%EC%82%B0%EC%B2%AD%EC%8B%A0%EC%95%88+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "event_type": "경미한 변경",
+   "district_label": "산청신안 행복주택",
+   "block": "",
+   "project_name": "산청신안 행복주택 건설사업(공동주택·공공청사)",
+   "project_id": "산청신안|c0"
+  },
+  {
+   "content_id": "I0000000000000001664839436601000",
+   "target_index": 0,
+   "district": "산청신안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "고성서외 등 7개 블록을 묶은 변경승인 고시의 산청신안 행이다. 사업면적·대지면적 3,498㎡가 2021-1015 변경 후 값과 같고, 사업기간 당초 종료 2023.02가 2021-1015 기간과 같다. 사업기간 종료를 2023.12로 변경하며 변경승인이므로 차수를 올린다.",
+   "basis": "복수 블록 표의 산청신안 행을 주소·사업명·면적으로 특정하고 선행 2021-1015 본문과 대조했다.",
+   "predecessor": {
+    "content_id": "I0000000000000001628573568364000",
+    "notice_no": "국토교통부고시 제2021-1015호",
+    "date": "2021-08-13",
+    "district": "산청신안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 3498,
+     "current_pre": 3498,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2023.02",
+     "current_pre": "2023.02",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001664839436601000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001664839436601000.txt",
+     "lines": [
+      6,
+      38
+     ],
+     "excerpts": [
+      "               공공주택건설 사업계획 변경승인 (고성서외 등 7개 블록)",
+      "4 공공주택(행복주택,    신안면 하정리          3,498.00   3,498.00  30호, 12층 이하)",
+      "    국민임대) 건설사업 754-1번지 일원                                                       2023.02. 2023.12.",
+      "                                                                   고성군 백두현 이상근           2023.12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001628573568364000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001628573568364000.txt",
+     "lines": [
+      26,
+      45
+     ],
+     "excerpts": [
+      "나. 사업면적(m²)                         3,493.00                          3,498.00            -",
+      "사업승인 고시일 ∼ 2023. 02."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-569호",
+   "date": "2022-10-07",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001664937418448000&tocId=I0000000000000001664839436601000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B3%A0%EC%84%B1%EC%84%9C%EC%99%B8+%EB%93%B1+7%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "산청신안",
+   "block": "",
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업",
+   "project_id": "산청신안|c0"
+  },
+  {
+   "content_id": "I0000000000000001704764522606000",
+   "target_index": 0,
+   "district": "산청신안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "산청신안 공공주택 사업의 변경승인이다. 기정 사업면적 3,498㎡, 대지 2,580㎡·918㎡, 사업기간 종료 2023.12가 2022-569 적용값과 일치한다. 사업기간 종료를 2024.06으로 변경한다.",
+   "basis": "본문 기정 표와 선행 2022-569 복수 블록 표의 산청신안 행을 대조했다. 인용 고시번호는 없다.",
+   "predecessor": {
+    "content_id": "I0000000000000001664839436601000",
+    "notice_no": "국토교통부고시 제2022-569호",
+    "date": "2022-10-07",
+    "district": "산청신안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 3498,
+     "current_pre": 3498,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2023.12",
+     "current_pre": "2023.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001704764522606000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001704764522606000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "  『공공주택 특별법』제35조제1항에 따라 산청신안 공공주택건설(행복주택, 국민임대주택) 사업",
+      " 산청신안                      2,580.00 민 30호, 12층   LH    직무대행 이한준",
+      "(행복주택,          3,498.00                                                               4,634,476 5,191,186",
+      "                           918.00                산청군 이승화     좌동",
+      " 건설사업 754-1번지                                                      2023. 12. 2024. 06.",
+      " 건설사업 754-1번지                                                      2023. 12. 2024. 06."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001664839436601000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001664839436601000.txt",
+     "lines": [
+      19,
+      36
+     ],
+     "excerpts": [
+      "4 공공주택(행복주택,    신안면 하정리          3,498.00   3,498.00  30호, 12층 이하)",
+      "                                                                   고성군 백두현 이상근           2023.12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-31호",
+   "date": "2024-01-12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001704877409552000&tocId=I0000000000000001704764522606000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-31%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%82%B0%EC%B2%AD%EC%8B%A0%EC%95%88%29%29",
+   "event_type": "변경승인",
+   "district_label": "산청신안",
+   "block": "",
+   "project_name": "산청신안 공공주택건설(행복주택, 국민임대주택) 사업",
+   "project_id": "산청신안|c0"
+  },
+  {
+   "content_id": "I0000000000000001719466822924000",
+   "target_index": 0,
+   "district": "산청신안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "창원명곡 A-1BL 등 3개소 변경승인 고시의 산청신안 행이다. 사업면적 3,498㎡와 대지 2,580㎡·918㎡가 2024-31 적용값과 같고, 사업기간 당초 2024.06이 2024-31 변경 후 기간과 같다. 종료를 2024.12로 변경한다.",
+   "basis": "복수 블록 표의 산청신안 행을 주소·사업명·면적으로 특정하고 선행 2024-31 본문과 대조했다.",
+   "predecessor": {
+    "content_id": "I0000000000000001704764522606000",
+    "notice_no": "국토교통부고시 제2024-31호",
+    "date": "2024-01-12",
+    "district": "산청신안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 3498,
+     "current_pre": 3498,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "2024.06",
+     "current_pre": "2024.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001719466822924000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001719466822924000.txt",
+     "lines": [
+      2,
+      50
+     ],
+     "excerpts": [
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 창원명곡 A-1BL 등 3개소 공공주택건설 사업",
+      " 산청신안  경상남도                          (행복52호+국           LH           LH",
+      "                            2,580.00 민 30호, 12층                             사업승인 사업승인",
+      "                 3,498.00            부대·복리시설                                                      5,191,186",
+      " 건설사업    일원                 918.00",
+      "                                      공공청사          산청군          산청군        2024. 06. 2024. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001704764522606000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001704764522606000.txt",
+     "lines": [
+      17,
+      24
+     ],
+     "excerpts": [
+      " 산청신안                      2,580.00 민 30호, 12층   LH    직무대행 이한준",
+      " 건설사업 754-1번지                                                      2023. 12. 2024. 06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-354호",
+   "date": "2024-07-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001719814890315000&tocId=I0000000000000001719466822924000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-354%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "산청신안",
+   "block": "",
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업",
+   "project_id": "산청신안|c0"
+  },
+  {
+   "content_id": "I0000000000000001734417318669000",
+   "target_index": 0,
+   "district": "산청신안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 4,
+   "reason": "산청신안 사업의 (3차)변경승인 고시다. 기정 사업면적 3,498㎡, 대지 2,580㎡·918㎡, 연면적 6,005.78㎡·993.87㎡, 사업기간 종료 2024.12가 2024-354 적용값과 일치한다. 사업기간을 2025.12로 증 12개월 변경한다. 표제의 '(3차)'는 본 기록의 변경승인 계수 4와 다르다. 표기 근거를 찾지 못해 차수는 변경승인 +1 규칙대로 4로 기록했다.",
+   "basis": "본문 기정 표와 선행 2024-354 본문을 대조했다. 차수 표기 불일치는 후속 검토 대상이다.",
+   "predecessor": {
+    "content_id": "I0000000000000001719466822924000",
+    "notice_no": "국토교통부고시 제2024-354호",
+    "date": "2024-07-03",
+    "district": "산청신안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 3498,
+     "current_pre": 3498,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.12",
+     "current_pre": "2024.12",
+     "match": true
+    }
+   ],
+   "followup": "고시 표제의 (3차) 표기와 기록 차수 4의 차이를 확인한다. 2022-569, 2024-31, 2024-354 중 차수에 산입되지 않는 변경이 있는지 전자관보 본문에서 확인하고, 필요하면 차수를 정정한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001734417318669000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734417318669000.txt",
+     "lines": [
+      2,
+      46
+     ],
+     "excerpts": [
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 산청신안 공공주택(행복주택, 국민임대)건설사업",
+      "기간을 (3차)변경승인 하였기에 다음과 같이 고시합니다.",
+      "     나. 사업면적(㎡)                 3,498.00                 좌 동             -",
+      "                      공공주택                 2,580.00      좌 동             -",
+      "                      공공주택                 6,005.78      좌 동             -",
+      "                              ～ 2024. 12.              ～ 2025. 12.",
+      "                              ～ 2024. 12.              ～ 2025. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001719466822924000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001719466822924000.txt",
+     "lines": [
+      24,
+      46
+     ],
+     "excerpts": [
+      "                            2,580.00 민 30호, 12층                             사업승인 사업승인",
+      "                 3,498.00            부대·복리시설                                                      5,191,186",
+      "                                     부대·복리시설                                2024. 07. 2024. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-807호",
+   "date": "2024-12-20",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734510131512000&tocId=I0000000000000001734417318669000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-807%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "산청신안",
+   "block": "",
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업(변경없음)",
+   "project_id": "산청신안|c0"
+  },
+  {
+   "content_id": "I0000000000000001758263081268000",
+   "target_index": 0,
+   "district": "산청신안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 4,
+   "reason": "산청신안 경미한 변경이다. 기정 사업면적 3,498㎡, 대지 2,580㎡·918㎡, 연면적 6,005.78㎡, 사업기간 종료 2025.12가 2024-807 적용값과 일치한다. 대지를 공동주택 2,589.40㎡(증 9.4)·공공청사 908.60㎡(감 9.4)로 바꾼다. 경미한 변경이므로 차수를 유지한다.",
+   "basis": "본문 기정·변경 표와 선행 2024-807 본문을 대조했다.",
+   "predecessor": {
+    "content_id": "I0000000000000001734417318669000",
+    "notice_no": "국토교통부고시 제2024-807호",
+    "date": "2024-12-20",
+    "district": "산청신안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "site_area_public",
+     "predecessor_post": 2580,
+     "current_pre": 2580,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2025.12",
+     "current_pre": "2025.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001758263081268000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001758263081268000.txt",
+     "lines": [
+      6,
+      53
+     ],
+     "excerpts": [
+      "               산청신안 공공주택(행복주택, 국민임대) 건설사업 변경",
+      "                   공공주택                 2,580.00   2,589.40   (증) 9.4",
+      "                   공공주택                 2,580.00   2,589.40   (증) 9.4",
+      "                   공공청사                 918.00     908.60     (감) 9.4",
+      "                   공공청사                 918.00     908.60     (감) 9.4",
+      "                           ∼ 2025. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001734417318669000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734417318669000.txt",
+     "lines": [
+      28,
+      46
+     ],
+     "excerpts": [
+      "                      공공주택                 2,580.00      좌 동             -",
+      "                      공공청사                 918.00        좌 동",
+      "                              ～ 2024. 12.              ～ 2025. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-533호",
+   "date": "2025-09-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001758525998203000&tocId=I0000000000000001758263081268000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-533%ED%98%B8%28%EC%82%B0%EC%B2%AD%EC%8B%A0%EC%95%88+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%2C+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85+%EB%B3%80%EA%B2%BD%29",
+   "event_type": "경미한 변경",
+   "district_label": "산청신안",
+   "block": "",
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업(변경없음)",
+   "project_id": "산청신안|c0"
+  },
+  {
+   "content_id": "I0000000000000001766017871384000",
+   "target_index": 0,
+   "district": "산청신안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 5,
+   "reason": "산청신안 변경승인이다. 기정 사업면적 3,498㎡, 대지 2,589.40㎡·908.60㎡, 연면적 6,005.78㎡·993.87㎡, 사업기간 종료 2025.12가 2025-533 변경 후 값과 일치한다. 사업기간을 2026.12로 증 12개월 변경하고 사업시행자 대표자도 바뀐다.",
+   "basis": "본문 기정 표와 선행 2025-533 본문을 대조했다.",
+   "predecessor": {
+    "content_id": "I0000000000000001758263081268000",
+    "notice_no": "국토교통부고시 제2025-533호",
+    "date": "2025-09-24",
+    "district": "산청신안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "site_area_public",
+     "predecessor_post": 2589.4,
+     "current_pre": 2589.4,
+     "match": true
+    },
+    {
+     "field": "site_area_common",
+     "predecessor_post": 908.6,
+     "current_pre": 908.6,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2025.12",
+     "current_pre": "2025.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766017871384000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766017871384000.txt",
+     "lines": [
+      2,
+      49
+     ],
+     "excerpts": [
+      " 「공공주택특별법」 제35조 제1항 의거 산청신안 공공주택(행복주택, 국민임대)건설사업계획의",
+      " 나. 대표자 성명         사장 이한준, 군수 이승화                   사장 직무대행 이상욱, 군수 이승화          -",
+      "                   공공주택                  2,589.40              좌 동",
+      "                   공공청사                  908.60                좌 동",
+      "                           ∼ 2025. 12.                     ∼ 2026. 12.",
+      "                           ∼ 2025. 12.                     ∼ 2026. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001758263081268000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001758263081268000.txt",
+     "lines": [
+      32,
+      53
+     ],
+     "excerpts": [
+      "                   공공주택                 2,580.00   2,589.40   (증) 9.4",
+      "                   공공청사                 918.00     908.60     (감) 9.4",
+      "                           ∼ 2025. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-789호",
+   "date": "2025-12-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766137004147000&tocId=I0000000000000001766017871384000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-789%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "산청신안",
+   "block": "",
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업(변경없음)",
+   "project_id": "산청신안|c0"
+  }
+ ]
+}

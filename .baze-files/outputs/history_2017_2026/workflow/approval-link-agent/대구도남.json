@@ -1,0 +1,338 @@
+{
+ "district": "대구도남",
+ "notice_count": 7,
+ "target_count": 7,
+ "records": [
+  {
+   "content_id": "00000000000000001545971757071000",
+   "notice_no": "국토교통부고시 제2018-906호",
+   "date": "2018-12-31",
+   "event_type": "최초승인",
+   "district_label": "대구도남",
+   "block": "A-2BL",
+   "project_name": "대구도남 A-2BL 공공주택건설사업(행복주택‧국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545971752137000&tocId=00000000000000001545971757071000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-906%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+A-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "대구도남",
+   "project_id": "대구도남|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001545971757071000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001545971757071000.txt",
+     "lines": [
+      25,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대구도남 A-2BL)",
+      "ㅇ 사 업 면 적 : 34,750.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001576481870346000",
+   "target_index": 0,
+   "district": "대구도남",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "2019-758 A-1BL 변경승인(854→820세대)은 기간 내 최초승인이 카드에 없고, 본문에 선행 고시번호 인용도 없습니다. 기정 사업기간 2016.06~2022.12로 보아 2017년 이전 최초승인이 있었던 것으로 보이나, 본문만으로는 선행을 특정할 수 없어 추측하지 않습니다.",
+   "basis": "본문 3항 기정·변경 표(사업면적 22,221, 연면적 51,202.55→55,796.29, 854→820세대)와 5항 사업기간 확인. 인용 없음.",
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001576481870346000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576481870346000.txt",
+     "lines": [
+      33,
+      62
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-758호",
+      " 나. 사업면적(㎡)               22,221.00                   22,221.00                -",
+      " 라. 연 면 적(㎡)              51,202.55                   55,796.29            증 4,593.74",
+      "                   아파트 3개동(854세대, 20～25층)     아파트 3개동(820세대, 20～25층)",
+      "5. 사업기간 : 2016. 06. ～ 2022. 12."
+     ]
+    }
+   ],
+   "candidates": [],
+   "followup": "2017-01-01 이전 대구도남 A-1BL 최초승인 고시(854세대, 사업면적 22,221, 연면적 51,202.55, 사업기간 2016.06~2022.12)를 원문 또는 기존 DB에서 찾아 대조합니다. 찾으면 범위 밖 선행 고시(본문 인용 확인 시)나 연결로 재판정합니다.",
+   "notice_no": "국토교통부고시 제2019-758호",
+   "date": "2019-12-18",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576481869442000&tocId=00000000000000001576481870346000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-758%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+A-1BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "대구도남",
+   "block": "A-1BL",
+   "project_name": "대구도남 A-1BL 공공주택 건설사업(행복주택, 국민임대)",
+   "project_id": "대구도남|A-1BL"
+  },
+  {
+   "content_id": "00000000000000001577925523553000",
+   "target_index": 0,
+   "district": "대구도남",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2019-991은 제목이 '승인'이지만 본문이 '사업계획을 변경승인하였기에'라고 밝히고 있고, 기정 값(사업면적·대지 34,750, 연면적 87,599.62, 1,200세대, 사업비 149,658,527천원)과 기정 사업기간(2018.12~2023.02)이 2018-906과 일치합니다. 연면적 87,599.62→88,340.92(증 741.30)와 사업비 변경이 표시되어 있어 변경승인으로 차수를 1 올려 c1 o1로 판정합니다. 카드 event '최초승인'과 TODO는 본문과 맞지 않습니다.",
+   "basis": "본문 1항 제목 아래 '변경승인하였기에' 문구와 3항 기정·변경 표를 2018-906 본문 3·5항과 대조.",
+   "predecessor": {
+    "content_id": "00000000000000001545971757071000",
+    "notice_no": "국토교통부고시 제2018-906호",
+    "date": "2018-12-31",
+    "district": "대구도남",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925523553000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523553000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-991호",
+      "사업계획을 변경승인하였기에 다음과 같이 고시합니다.",
+      " 라. 연 면 적(㎡)          87,599.62                     88,340.92       증 741.30",
+      "5. 사업기간 : 2018.12. ～ 2023. 02."
+     ]
+    },
+    {
+     "content_id": "00000000000000001545971757071000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001545971757071000.txt",
+     "lines": [
+      24,
+      42
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-906호",
+      " ㅇ 연    면 적 : 87,599.62㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2023. 02."
+     ]
+    }
+   ],
+   "comparisons": [
+    "사업면적·대지면적 34,750 = 2018-906 34,750",
+    "연면적 87,599.62 = 2018-906 87,599.62",
+    "1,200세대 = 2018-906 행복 400 + 국민임대 800",
+    "사업기간 기정 2018.12~2023.02 = 2018-906 고시일 기준 ~2023.02"
+   ],
+   "notice_no": "국토교통부고시 제2019-991호",
+   "date": "2020-01-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523553000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-991%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+A-2BL%3E%29",
+   "event_type": "최초승인",
+   "district_label": "대구도남",
+   "block": "A-2BL",
+   "project_name": "대구도남 A-2BL 공공주택건설사업(행복주택‧국민임대)",
+   "project_id": "대구도남|A2"
+  },
+  {
+   "content_id": "00000000000000001609288020941000",
+   "notice_no": "국토교통부고시 제2020-1141호",
+   "date": "2020-12-31",
+   "event_type": "승인취소",
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남(B-1BL) 공공주택(공공분양) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020941000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1141%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+B-1BL%29",
+   "target_index": 0,
+   "district": "대구도남",
+   "project_id": "대구도남|B1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-709",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-709호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288020941000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020941000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(대구도남 B-1BL)",
+      "국토교통부고시 제2016-709호(2016.11.1.)로 승인 고시된 대구도남 공공택지지구 내 B1BL 공공주택"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609288020981000",
+   "notice_no": "국토교통부고시 제2020-1142호",
+   "date": "2020-12-31",
+   "event_type": "최초승인",
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남지구 B-1BL 민간참여 공공주택 건설사업(신혼희망)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020981000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1142%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8%EC%A7%80%EA%B5%AC+B-1BL%29",
+   "target_index": 0,
+   "district": "대구도남",
+   "project_id": "대구도남|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-1141호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288020981000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020981000.txt",
+     "lines": [
+      3,
+      45
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(대구도남 B-1BL)",
+      "ㅇ 사 업 면 적 : 41,659.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001713767965258000",
+   "target_index": 0,
+   "district": "대구도남",
+   "status": "연결",
+   "cycle": 2,
+   "order": 1,
+   "reason": "2024-212 B-1BL 변경승인(사업시행자 대표자명, 사업기간)의 기정 값(사업면적·대지면적 41,659, 825세대)이 2020-1142와 일치하고, 기정 사업기간 종료 2024.04도 2020-1142 종료와 같습니다. 2020-1142 본문에는 세대수가 없어 세대는 비교하지 않았습니다. 사업기간 종료 2024.04→2026.08은 본문에 변경으로 표시되어 있어 변경승인으로 차수 1을 올립니다(c2 o1). 같은 고시의 삼척·파주 사업은 섞지 않았습니다.",
+   "basis": "본문 1항 표의 대구도남 B-1BL 행과 '※ 변경내역' 문구를 2020-1142 본문 3·5항과 대조.",
+   "predecessor": {
+    "content_id": "00000000000000001609288020981000",
+    "notice_no": "국토교통부고시 제2020-1142호",
+    "date": "2020-12-31",
+    "district": "대구도남",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001713767965258000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001713767965258000.txt",
+     "lines": [
+      1,
+      68
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-212호",
+      " 대구도남 B-1BL                                              아파트 5개동",
+      "                 공공주택지구 내      41,659.00   41,659.00                           좌동    고시일 ∼ 고시일 ∼",
+      "    건설사업                                                 825세대) 및    조종수",
+      "※ 변경내역 : 사업시행자 대표자 성명 및 사업기간 변경"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609288020981000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020981000.txt",
+     "lines": [
+      20,
+      51
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-1142호",
+      " ㅇ 사 업 면 적 : 41,659.00㎡",
+      "5. 사업기간 : 사업승인고시일 ～ 2024. 04."
+     ]
+    }
+   ],
+   "comparisons": [
+    "사업면적·대지면적 41,659 = 2020-1142 41,659",
+    "사업기간 기정 종료 2024.04 = 2020-1142 2024.04",
+    "세대수 825: 2020-1142 본문 세대 기재 없음(비교 불가)"
+   ],
+   "notice_no": "국토교통부고시 제2024-212호",
+   "date": "2024-04-26",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001713943616970000&tocId=I0000000000000001713767965258000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-212%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남 B-1BL 민간참여 공공주택 건설사업(신혼희망)",
+   "project_id": "대구도남|B1"
+  },
+  {
+   "content_id": "I0000000000000001780966858007000",
+   "target_index": 0,
+   "district": "대구도남",
+   "status": "연결",
+   "cycle": 2,
+   "order": 2,
+   "reason": "2026-267 B-1BL 변경승인의 기정 값(사업면적·대지면적 41,659, 825호)과 기정 사업기간 종료 2026.08이 2024-212 변경 후 값과 일치합니다. 사업기간 2026.08→2030.12와 대표자 변경은 본문 '※ 변경내역'에 명시되어 있으므로 변경승인으로 차수 1을 올려 c2 o2로 판정합니다.",
+   "basis": "본문 사업개요 표(대구도남 B-1BL 행)와 '※ 변경내역 : 사업시행자 대표자 성명 및 사업시행기간 변경' 문구를 2024-212 본문과 대조.",
+   "predecessor": {
+    "content_id": "I0000000000000001713767965258000",
+    "notice_no": "국토교통부고시 제2024-212호",
+    "date": "2024-04-26",
+    "district": "대구도남",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001780966858007000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001780966858007000.txt",
+     "lines": [
+      1,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2026-267호",
+      "           공공택지지구 내   41,659.00   41,659.00                              정우필",
+      "   건설사업                                         825호) 및                        ∼        ∼",
+      "※ 변경내역 : 사업시행자 대표자 성명 및 사업시행기간 변경. 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001713767965258000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001713767965258000.txt",
+     "lines": [
+      1,
+      31
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-212호",
+      " 대구도남 B-1BL                                              아파트 5개동",
+      "    건설사업                                                 825세대) 및    조종수"
+     ]
+    }
+   ],
+   "comparisons": [
+    "사업면적·대지면적 41,659 = 2024-212 41,659",
+    "세대 825 = 2024-212 825",
+    "사업기간 기정 종료 2026.08 = 2024-212 변경 2026.08"
+   ],
+   "notice_no": "국토교통부고시 제2026-267호",
+   "date": "2026-06-12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001781080616817000&tocId=I0000000000000001780966858007000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-267%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+B-1BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남 B-1BL 민간참여 공공주택 건설사업(신혼희망)",
+   "project_id": "대구도남|B1"
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "district": "인제서화",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "I0000000000000001640751682388000",
+   "notice_no": "국토교통부고시 제2021-1503호",
+   "date": "2022-01-03",
+   "event_type": "최초승인",
+   "district_label": "인제서화",
+   "block": "",
+   "project_name": "인제서화 고령자 복지주택 건설사업 (영구임대, 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640751682388000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%A0%9C%EC%84%9C%ED%99%94+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "인제서화",
+   "project_id": "인제서화|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640751682388000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640751682388000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인제서화 고령자복지주택)",
+      "국민임대-(10세대)_총 80세대, 11층 이하)) 및 사회복지시설",
+      "ㅇ 사 업 면 적 : 2,638.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001687831753576000",
+   "target_index": 0,
+   "district": "인제서화",
+   "notice_no": "국토교통부고시 제2023-362호",
+   "date": "2023-06-30",
+   "status": "연결 보류",
+   "cycle": 1,
+   "order": null,
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2021-1503호",
+     "date": "2022-01-03",
+     "relation": "직전 후보(연면적 기정 6,017.76㎡와 본문 6,0174.76㎡ 불일치)"
+    }
+   ],
+   "reason": "사업·대지면적 2,638㎡, 80세대, 사업기간 종료 2025.05는 2021-1503 적용값과 맞지만, 연면적 기정값 6,017.76㎡가 2021-1503 본문의 '6,0174.76㎡'와 달라 선행 적용값과 현행 기정값이 일치하지 않아 보류합니다. 연면적 증감(6,017.76→6,157.67㎡)과 사업비 변경은 같은 고시 변경 열에 표시돼 있어 보류 사유가 아닙니다.",
+   "basis": "2021-1503 본문의 '6,0174.76㎡'는 2023-362 기정 '6,017.76㎡'에 숫자 4가 하나 더해진 형태로 보이지만, 본문에 정정 표시나 정정 고시 근거가 없어 추측으로 맞추지 않습니다. 세대는 영구임대 40·국민임대 고령자 30·국민임대 10으로 합계 80세대입니다.",
+   "followup": "2021-1503 원문 쪽(관보 2022-01-03 게재, 본문 3항 연면적)을 전자관보에서 열어 '6,0174.76㎡' 표기를 확인하고, 이 연면적을 정정한 고시가 있는지 찾습니다. 기정 6,017.76㎡와 같은 값으로 확인되거나 정정이 확인되면 연결(차수 1)로 재판정합니다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640751682388000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640751682388000.txt",
+     "lines": [
+      14,
+      18
+     ],
+     "excerpts": [
+      " ㅇ 연    면 적 : 6,0174.76㎡",
+      " ㅇ 사 업 면 적 : 2,638.00㎡",
+      "                                  국민임대-(10세대)_총 80세대, 11층 이하)) 및 사회복지시설"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001687831753576000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001687831753576000.txt",
+     "lines": [
+      17,
+      26
+     ],
+     "excerpts": [
+      " ㅇ 연면적 : (기정) 6,017.76㎡, (변경) 6,157.67㎡",
+      " ㅇ 사업면적 : 2,638.00㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2025. 5.(변경없음)"
+     ]
+    }
+   ],
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001687941812532000&tocId=I0000000000000001687831753576000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-362%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%A0%9C%EC%84%9C%ED%99%94+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "event_type": "변경승인",
+   "district_label": "인제서화",
+   "block": "",
+   "project_name": "인제서화 고령자 복지주택 건설사업 (영구임대, 국민임대)",
+   "project_id": "인제서화|53576000"
+  },
+  {
+   "content_id": "I0000000000000001742259872017000",
+   "target_index": 0,
+   "district": "인제서화",
+   "notice_no": "국토교통부고시 제2025-139호",
+   "date": "2025-03-21",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001687831753576000",
+    "notice_no": "국토교통부고시 제2023-362호",
+    "date": "2023-06-30",
+    "district": "인제서화",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "사업·대지면적",
+     "predecessor_applied": "2,638.00㎡",
+     "notice_kijeong": "2,638"
+    },
+    {
+     "field": "세대",
+     "predecessor_applied": "80세대",
+     "notice_kijeong": "영구임대 40세대 + 국민임대 40세대"
+    },
+    {
+     "field": "사업기간 종료",
+     "predecessor_applied": "2025. 5.",
+     "notice_kijeong": "당초 2025.05."
+    }
+   ],
+   "reason": "2023-362 적용값(사업·대지면적 2,638㎡, 80세대, 사업기간 종료 2025.05)과 2025-139 당초값이 일치해 직전 관계로 연결합니다. 사업기간 종료 2025.05→2027.06은 같은 고시 변경 열에 '사업기간 변경'으로 표시돼 있습니다. 선행 2023-362가 보류라 차수는 확정되지 않아 null입니다.",
+   "basis": "2025-139는 동해천곡과 인제서화 2개소를 묶은 고시이므로 인제서화 행만 판정했습니다. 본문은 2023-362를 인용하지 않습니다. 기정 세대는 영구임대 40세대와 국민임대 40세대의 합 80세대입니다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001742259872017000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001742259872017000.txt",
+     "lines": [
+      27,
+      41
+     ],
+     "excerpts": [
+      "              586,   2,638   2,638     국민임대40세대,                좌동",
+      "                                                                       2025.05.   2027.06.",
+      "                                                                좌동     2025.03.   2027.06.",
+      "              586,   2,638   2,638     국민임대40세대,                좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001687831753576000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001687831753576000.txt",
+     "lines": [
+      17,
+      26
+     ],
+     "excerpts": [
+      " ㅇ 사업면적 : 2,638.00㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2025. 5.(변경없음)"
+     ]
+    }
+   ],
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001742372832398000&tocId=I0000000000000001742259872017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-139%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "인제서화",
+   "block": "",
+   "project_name": "인제서화 고령자복지주택 건설사업",
+   "project_id": "인제서화|53576000"
+  },
+  {
+   "content_id": "I0000000000000001788159602982000",
+   "target_index": 0,
+   "district": "인제서화",
+   "notice_no": "국토교통부고시 제2026-468호",
+   "date": "2026-09-03",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001742259872017000",
+    "notice_no": "국토교통부고시 제2025-139호",
+    "date": "2025-03-21",
+    "district": "인제서화",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "사업·대지면적",
+     "predecessor_applied": "2,638",
+     "notice_kijeong": "2,638.00m2"
+    },
+    {
+     "field": "사업기간 종료",
+     "predecessor_applied": "2027.06.",
+     "notice_kijeong": "사업승인고시일 ~ 2027.06."
+    },
+    {
+     "field": "연면적·사업비",
+     "predecessor_applied": "2023-362 변경 6,157.67㎡ / 22,434,653천원",
+     "notice_kijeong": "6,157.67m2 / 22,434,653천원"
+    }
+   ],
+   "reason": "2025-139 변경 후 사업기간 종료(2027.06)와 면적 2,638㎡가 2026-468 기정값과 일치합니다. 사업·대지면적 감 15㎡와 토지명세 586 필지 983→968㎡는 같은 고시 변경 열에 표시돼 있어 경미한 변경으로 차수를 유지합니다. 선행 2025-139의 차수가 확정되지 않아 cycle·order는 null입니다.",
+   "basis": "2026-468은 2025-139를 인용하지 않으며, 연면적과 사업비는 2023-362 변경 적용값과 맞습니다. 586-7 필지는 변경이 없고 586 필지 감 15㎡가 사업면적 감과 맞습니다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001788159602982000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001788159602982000.txt",
+     "lines": [
+      23,
+      32
+     ],
+     "excerpts": [
+      " 나. 사업면적               2,638.00m2         2,623.00m2   감 15m2",
+      " 나. 사업면적               2,638.00m2         2,623.00m2   감 15m2",
+      " 나. 사업면적               2,638.00m2         2,623.00m2   감 15m2",
+      " 아. 사업기간          사업승인고시일 ~ 2027.06.        좌동           -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001788159602982000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001788159602982000.txt",
+     "lines": [
+      58,
+      58
+     ],
+     "excerpts": [
+      "       천도리   586           968     968"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001742259872017000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001742259872017000.txt",
+     "lines": [
+      27,
+      36
+     ],
+     "excerpts": [
+      "              586,   2,638   2,638     국민임대40세대,                좌동",
+      "                                                                좌동     2025.03.   2027.06."
+     ]
+    }
+   ],
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001788248816934000&tocId=I0000000000000001788159602982000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-468%ED%98%B8%28%EC%9D%B8%EC%A0%9C%EC%84%9C%ED%99%94+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%29",
+   "event_type": "경미한 변경",
+   "district_label": "인제서화",
+   "block": "",
+   "project_name": "인제서화 고령자복지주택 건설사업(영구임대, 국민임대)",
+   "project_id": "인제서화|53576000"
+  }
+ ]
+}

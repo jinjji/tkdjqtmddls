@@ -37,44 +37,13 @@
     }
    ],
    "predecessor": null
-  },
-  {
-   "content_id": "00000000000000001546910711093000",
-   "notice_no": "국토교통부고시 제2018-873호",
-   "date": "2018-12-27",
-   "event_type": "변경승인",
-   "district_label": "창원반계",
-   "block": "",
-   "project_name": "창원반계 공공주택건설사업(행복주택)",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545788737076000&tocId=00000000000000001546910711093000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-873%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%E3%80%88%EC%B0%BD%EC%9B%90%EB%B0%98%EA%B3%84%E3%80%89%29",
-   "target_index": 0,
-   "district": "창원반계",
-   "project_id": "창원반계|c1",
-   "status": "범위 밖 선행 고시",
-   "basis": "규칙 기반 자동 연결",
-   "followup": null,
-   "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2004-55",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2004-55호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
-   "evidence": [
-    {
-     "content_id": "00000000000000001546910711093000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001546910711093000.txt",
-     "lines": [
-      23,
-      72
-     ],
-     "excerpts": [
-      "공공주택건설 사업계획 변경승인 및 지형도면 고시(창원반계)",
-      "기정       4                                                   58,222.1             -   58,222.1   제2004-55호"
-     ]
-    }
-   ]
   }
  ],
- "unresolved": []
+ "unresolved": [
+  {
+   "content_id": "00000000000000001546910711093000",
+   "target_index": 0,
+   "reason": "기간 내 다른 고시와 기정값이 일치(선행 후보 확인 필요)"
+  }
+ ]
 }

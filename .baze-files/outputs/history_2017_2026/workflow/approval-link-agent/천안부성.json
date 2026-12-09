@@ -1,0 +1,445 @@
+{
+ "district": "천안부성",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001530779502776000",
+   "notice_no": "국토교통부고시 제2018-405호",
+   "date": "2018-07-09",
+   "event_type": "최초승인",
+   "district_label": "천안부성",
+   "block": "A-1BL",
+   "project_name": "천안부성 A-1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001530779501469000&tocId=00000000000000001530779502776000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-405%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%E3%80%88%EC%B2%9C%EC%95%88%EB%B6%80%EC%84%B1+A-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "천안부성",
+   "project_id": "천안부성|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인 (천안부성 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(행복주택 650호, 지하1 ～ 지상20층) 및 부대․복리시설 /",
+      "ㅇ 사 업 면 적 : 16,500.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001536815127201000",
+   "target_index": 0,
+   "district": "천안부성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "본문에 기정 표가 없으나 본 고시의 세대(650), 사업면적·대지면적(16,500㎡), 연면적(40,998.79㎡)과 기간(2017.12~2021.12)이 선행 2018-405 승인값과 모두 일치한다. 사업비 기금 변경만 명시되어 있고 설명되지 않는 충돌은 없다.",
+   "basis": "인용 없음. 현행 값이 선행 적용값과 일치하고 같은 블록(A-1BL) 사업계획의 변경승인. 변경승인이므로 차수 +1.",
+   "predecessor": {
+    "content_id": "00000000000000001530779502776000",
+    "notice_no": "국토교통부고시 제2018-405호",
+    "date": "2018-07-09",
+    "district": "천안부성",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 650,
+     "current_pre": 650,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 16500,
+     "current_pre": 16500,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 16500,
+     "current_pre": 16500,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 40998.79,
+     "current_pre": 40998.79,
+     "match": true
+    },
+    {
+     "field": "period",
+     "predecessor_post": "2017.12~2021.12",
+     "current_pre": "2017.12~2021.12",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-555호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      8,
+      8
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 천안부성 A-1BL 공공주택(행복주택) 건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      16,
+      16
+     ],
+     "excerpts": [
+      " ㅇ 사 업 면 적 : 16,500.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      " ㅇ 연      면 적 : 40,998.79㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      " ㅇ 사 업 규 모 : 아파트 4개동(행복주택 650호, 지하1 ～ 지상20층) 및 부대․복리시설 /"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "5. 사업기간 : 2017. 12. ～ 2021. 12.",
+      "5. 사업기간 : 2017. 12. ～ 2021. 12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-405호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      15,
+      15
+     ],
+     "excerpts": [
+      " ㅇ 대 지 위 치 : 천안시 서북구 부대동 240-4번지 일원 도시개발사업지 내 A-1BL"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      16,
+      16
+     ],
+     "excerpts": [
+      " ㅇ 사 업 면 적 : 16,500.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      " ㅇ 연      면 적 : 40,998.79㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      " ㅇ 사 업 규 모 : 아파트 4개동(행복주택 650호, 지하1 ～ 지상20층) 및 부대․복리시설 /"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "5. 사업기간 : 2017. 12. ～ 2021. 12.",
+      "5. 사업기간 : 2017. 12. ～ 2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-555호",
+   "date": "2018-09-14",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001536815125357000&tocId=00000000000000001536815127201000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-555%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%B2%9C%EC%95%88%EB%B6%80%EC%84%B1+A-1BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "천안부성",
+   "block": "A-1BL",
+   "project_name": "천안부성 A-1BL 공공주택(행복주택) 건설사업",
+   "project_id": "천안부성|A1"
+  },
+  {
+   "content_id": "00000000000000001606365739835000",
+   "target_index": 0,
+   "district": "천안부성",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "선행 2018-555의 사업기간(2017.12~2021.12)과 본 고시 사업기간(2015.12~2022.10)이 다르고, 본문에 기간 변경 표시가 없어 설명되지 않는다. 기정 대지위치도 246번지로 2018 본문(240-4번지)과 달라 선행 연결을 확정할 수 없다.",
+   "basis": "사업기간 시작·종료월 불일치가 설명되지 않아 연결 보류. 세대·면적(650→730, 연면적 40,998.79→48,528.63)은 선행 값과 일치하나 기간이 불일치.",
+   "followup": "사업기간 2017.12~2021.12(2018-405, 2018-555)과 2015.12~2022.10(본 고시)의 차이 원인을 확인. 2019~2020년 사이 기간 정정·변경 고시 여부와 기정 대지위치(246번지 일원) 근거를 전자관보 원문에서 확인. 확인되면 2018-555를 선행으로 연결하고 변경 승인 차수 2로 확정.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2018-555호",
+     "date": "2018-09-14",
+     "relation": "선행 후보(세대·면적 일치, 사업기간 불일치)"
+    },
+    {
+     "notice_no": "국토교통부고시 제2018-405호",
+     "date": "2018-07-09",
+     "relation": "최초 승인(간접 후보)"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-802호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      "       가. 대지위치             246번지 일원               좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      20,
+      20
+     ],
+     "excerpts": [
+      "       나. 사업면적(㎡)          16,500.00            16,500.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      22,
+      22
+     ],
+     "excerpts": [
+      "       라. 연 면 적(㎡)         40,998.79            48,528.63        증 7,529.84㎡",
+      "       라. 연 면 적(㎡)         40,998.79            48,528.63        증 7,529.84㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "                       아파트 4개(행복주택650호,     아파트 4개(행복주택730호,"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      33,
+      33
+     ],
+     "excerpts": [
+      "5. 사업기간 : 2015. 12. ～ 2022. 10.",
+      "5. 사업기간 : 2015. 12. ～ 2022. 10."
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "5. 사업기간 : 2017. 12. ～ 2021. 12.",
+      "5. 사업기간 : 2017. 12. ～ 2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-802호",
+   "date": "2020-11-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001605069437411000&tocId=00000000000000001606365739835000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-802%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%B2%9C%EC%95%88%EB%B6%80%EC%84%B1+A-1BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "천안부성",
+   "block": "A-1BL",
+   "project_name": "천안부성 A-1BL 공공주택(행복주택) 건설사업",
+   "project_id": "천안부성|A-1BL"
+  },
+  {
+   "content_id": "I0000000000000001649635319224000",
+   "target_index": 0,
+   "district": "천안부성",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "선행 2020-802가 사업기간 불일치로 보류라 차수를 확정할 수 없다. 본 고시의 당초 사업시행기간('15.12~'22.10)은 2020-802의 본문 기간과 일치한다.",
+   "basis": "선행 행 보류에 따라 차수·순서는 null. 본문 당초 기간과 2020-802 본문 기간 일치는 확인.",
+   "followup": "2020-802 보류 해소 후 선행을 2020-802로 연결하고 본 고시의 변경(사업시행기간 '22.10→'23.01, 대표자 변경)을 차수 3으로 확정. 2020-802 기간 차이 원인 확인이 선행.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2020-802호",
+     "date": "2020-11-13",
+     "relation": "선행 후보(세대 730·면적 일치, 기간 당초 일치)"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-188호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      14,
+      14
+     ],
+     "excerpts": [
+      "천안부성   A-1블록 천안시 서북구 부대동                           아파트 4개동         LH    변창흠   김현준"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      16,
+      16
+     ],
+     "excerpts": [
+      "공공주택 건설사업   240-4번지 일원     16,500.00   16,500.00   (행복주택 730호) 및"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      17,
+      17
+     ],
+     "excerpts": [
+      "                                                                                      '22.10.   '23.01.",
+      "                                                                                      '22.10.   '23.01."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-188호",
+   "date": "2022-04-14",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649745637965000&tocId=I0000000000000001649635319224000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B2%9C%EC%95%88%EB%B6%80%EC%84%B1+A-1BL+%EB%93%B1+6%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "event_type": "변경승인",
+   "district_label": "천안부성",
+   "block": "A-1BL",
+   "project_name": "천안부성 A-1블록 공공주택 건설사업(행복주택)",
+   "project_id": "천안부성|A-1BL"
+  }
+ ]
+}

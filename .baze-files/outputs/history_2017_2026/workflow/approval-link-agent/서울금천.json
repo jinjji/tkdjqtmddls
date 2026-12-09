@@ -1,0 +1,427 @@
+{
+ "district": "서울금천",
+ "notice_count": 7,
+ "target_count": 7,
+ "records": [
+  {
+   "content_id": "00000000000000001547018806330000",
+   "notice_no": "국토교통부고시 제2018-767호",
+   "date": "2019-01-11",
+   "event_type": "최초승인",
+   "district_label": "서울금천",
+   "block": "",
+   "project_name": "서울금천지구 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001547018805290000&tocId=00000000000000001547018806330000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-767%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C%E3%80%89%29",
+   "target_index": 0,
+   "district": "서울금천",
+   "project_id": "서울금천|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001547018806330000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001547018806330000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(서울금천)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(266세대, 지하1층∼지상25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 3,727.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577753805935000",
+   "notice_no": "국토교통부고시 제2019-882호",
+   "date": "2020-01-02",
+   "event_type": "변경승인",
+   "district_label": "서울금천",
+   "block": "",
+   "project_name": "서울금천 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805935000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-882%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "서울금천",
+   "project_id": "서울금천|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 266.0,
+     "current_before": 266.0,
+     "current_after": 282.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3727.0,
+     "current_before": 3727.0,
+     "current_after": 3727.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3727.0,
+     "current_before": 3727.0,
+     "current_after": 3727.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17813.12,
+     "current_before": 17813.12,
+     "current_after": 17616.2
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001547018806330000",
+    "notice_no": "국토교통부고시 제2018-767호",
+    "date": "2019-01-11",
+    "target_index": 0,
+    "district": "서울금천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805935000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805935000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(서울금천 행복주택)",
+      "아파트 2개동 (266세대,              아파트 2개동 (282세대,",
+      "나. 사업면적(㎡)                3,727.00                   좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001547018806330000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001547018806330000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(서울금천)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(266세대, 지하1층∼지상25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 3,727.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001584317212305000",
+   "target_index": 0,
+   "district": "서울금천",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2019-882호 적용값(사업·대지면적 3,727㎡, 연면적 17,616.20㎡, 282세대, 사업기간 2018.12~2021.12)이 본 고시 기정값과 일치합니다. 사업면적·대지면적 감 28㎡(3,727→3,699)는 본문에 '공부상 면적 불일치에 따른 사업면적 정정'으로 표시되어 있습니다. 제목이 변경승인이므로 차수를 올렸습니다.",
+   "basis": "본문에 선행 고시번호 인용은 없습니다. 같은 블록의 직전 적용 행 2019-882호와 면적·연면적·세대·기간이 일치합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001577753805935000",
+    "notice_no": "국토교통부고시 제2019-882호",
+    "date": "2020-01-02",
+    "district": "서울금천",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001584317212305000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001584317212305000.txt",
+     "lines": [
+      82,
+      112
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-269호",
+      "      나. 사업면적(㎡)                     3,727.00                    3,699.00           감 28.00",
+      "      다. 대지면적(㎡)                     3,727.00                    3,699.00           감 28.00",
+      "      라. 연 면 적(㎡)                17,616.20                        좌 동",
+      "                           아파트 2개동 (282세대,",
+      "  * 공부상 면적 불일치에 따른 사업면적 정정",
+      "5. 사업기간 : 2018. 12. ～ 2021. 12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805935000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805935000.txt",
+     "lines": [
+      2,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-882호",
+      "  나. 사업면적(㎡)                3,727.00                   좌 동",
+      "  다. 대지면적(㎡)                3,727.00                   좌 동",
+      "  라. 연 면 적(㎡)              17,813.12                  17,616.20         감 196.92",
+      "                     아파트 2개동 (266세대,              아파트 2개동 (282세대,",
+      "5. 사업기간 : 2018. 12. ～ 2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-269호",
+   "date": "2020-03-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001584317211253000&tocId=00000000000000001584317212305000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-269%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C%3E%29",
+   "event_type": "변경승인",
+   "district_label": "서울금천",
+   "block": "",
+   "project_name": "서울금천지구 공공주택건설사업(행복주택)",
+   "project_id": "서울금천|c0"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "district": "서울금천",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2020-269호 적용값(사업면적 3,699㎡, 282세대, 사업기간 2018.12~2021.12)이 본 고시 당초값과 일치합니다. 사업기간 끝 2021.12→2022.12 변경은 같은 표에 당초·변경으로 표시되어 있습니다. 표에서 서울금천 행(가산동 219-21 일원, 282호)을 특정했습니다.",
+   "basis": "본문에 선행 고시번호 인용은 없습니다. 복수 블록 표의 금천 행과 직전 적용 행 2020-269호의 면적·세대·기간이 일치하여 연결했습니다. 사이에 끼인 고시는 다른 사업이므로 제외했습니다.",
+   "predecessor": {
+    "content_id": "00000000000000001584317212305000",
+    "notice_no": "국토교통부고시 제2020-269호",
+    "date": "2020-03-17",
+    "district": "서울금천",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-931호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      273,
+      275
+     ],
+     "excerpts": [
+      "서울금천 공공주택 건     서울특별시 금천구 가산동 219-21번                          아파트 2개동 (행복주택 282호) ’18.12.∼ ’18.12.∼",
+      "                                         3,699.00   3,699.00",
+      " 설사업(행복주택)              지 일원                                        및 부대복리시설          ’21.12.    ’22.12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001584317212305000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001584317212305000.txt",
+     "lines": [
+      102,
+      112
+     ],
+     "excerpts": [
+      "      나. 사업면적(㎡)                     3,727.00                    3,699.00           감 28.00",
+      "                           아파트 2개동 (282세대,",
+      "5. 사업기간 : 2018. 12. ～ 2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "서울금천",
+   "block": "",
+   "project_name": "서울금천 공공주택 건설사업(행복주택)",
+   "project_id": "서울금천|c0"
+  },
+  {
+   "content_id": "I0000000000000001660105825548000",
+   "target_index": 0,
+   "district": "서울금천",
+   "status": "연결",
+   "cycle": 1,
+   "order": 4,
+   "reason": "2021-931호 변경 적용값(사업면적 3,699㎡, 282세대, 사업기간 끝 2022.12)이 본 고시 당초값과 일치합니다. 사업기간 끝 2022.12→2023.06 변경은 같은 표에 당초·변경으로 표시되어 있습니다.",
+   "basis": "본문에 선행 고시번호 인용은 없습니다. 복수 블록 표의 서울금천 행과 직전 적용 행 2021-931호의 면적·세대·기간이 일치합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001624954479477000",
+    "notice_no": "국토교통부고시 제2021-931호",
+    "date": "2021-07-02",
+    "district": "서울금천",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001660105825548000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001660105825548000.txt",
+     "lines": [
+      41,
+      43
+     ],
+     "excerpts": [
+      "                                                         아파트 2개동(행복주택 282호) ‘18.12.   ‘18.12.",
+      " 공공주택 건설사업          금천구 가산동      3,699.00    3,699.00",
+      "                                                             및 부대복리시설       ∼‘22.12. ∼‘23.06."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      273,
+      275
+     ],
+     "excerpts": [
+      "서울금천 공공주택 건     서울특별시 금천구 가산동 219-21번                          아파트 2개동 (행복주택 282호) ’18.12.∼ ’18.12.∼",
+      "                                         3,699.00   3,699.00",
+      " 설사업(행복주택)              지 일원                                        및 부대복리시설          ’21.12.    ’22.12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-461호",
+   "date": "2022-08-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660193346842000&tocId=I0000000000000001660105825548000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C+%EB%93%B1+6%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "서울금천",
+   "block": "",
+   "project_name": "서울금천 공공주택 건설사업(행복주택)",
+   "project_id": "서울금천|c0"
+  },
+  {
+   "content_id": "I0000000000000001679892703197000",
+   "target_index": 0,
+   "district": "서울금천",
+   "status": "연결",
+   "cycle": 1,
+   "order": 5,
+   "reason": "2022-461호 적용값(사업면적 3,699㎡, 연면적 17,616.20㎡, 282세대, 사업기간 '18.12~'23.06)이 본 고시 기정값과 일치합니다. 조경면적 808.25→865.00㎡(증 56.75)는 같은 고시 표에 표시된 변경이며 제목이 변경승인이므로 차수를 올렸습니다.",
+   "basis": "본문에 선행 고시번호 인용은 없습니다. 같은 사업의 직전 적용 행 2022-461호와 면적·연면적·세대·기간이 일치합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001660105825548000",
+    "notice_no": "국토교통부고시 제2022-461호",
+    "date": "2022-08-16",
+    "district": "서울금천",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001679892703197000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001679892703197000.txt",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-171호",
+      "             공공주택건설 사업계획 변경승인❲서울금천 행복주택❳",
+      "  사업면적(㎡)               3,699.00            좌   동            -",
+      "  연 면 적(㎡)             17,616.20            좌   동            -",
+      "  조경면적(㎡)                808.25             865.00         증 56.75",
+      "   사업규모        (행복주택 282세대, 12층~18층)        좌   동            -",
+      "   사업기간            ‘18. 12. ～ ‘23. 06.      좌   동            -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001660105825548000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001660105825548000.txt",
+     "lines": [
+      42,
+      43
+     ],
+     "excerpts": [
+      " 공공주택 건설사업          금천구 가산동      3,699.00    3,699.00",
+      "                                                             및 부대복리시설       ∼‘22.12. ∼‘23.06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-171호",
+   "date": "2023-03-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001679986852341000&tocId=I0000000000000001679892703197000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-171%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E2%9D%B2%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E2%9D%B3%29",
+   "event_type": "변경승인",
+   "district_label": "서울금천 행복주택",
+   "block": "",
+   "project_name": "서울금천 행복주택 건설사업",
+   "project_id": "서울금천|c0"
+  },
+  {
+   "content_id": "I0000000000000001688013516629000",
+   "target_index": 0,
+   "district": "서울금천",
+   "status": "연결",
+   "cycle": 1,
+   "order": 5,
+   "reason": "2023-171호 적용값(사업면적 3,699㎡, 연면적 17,616.20㎡, 282세대, 사업기간 '18.12~'23.06)이 본 고시 기정값과 일치합니다. 사업·대지면적 3,699→3,724.70㎡(증 25.7)는 같은 고시 표에 표시된 경미한 변경이라 차수를 유지합니다.",
+   "basis": "본문에 선행 고시번호 인용은 없습니다. 같은 사업의 직전 적용 행 2023-171호와 기정값이 일치합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001679892703197000",
+    "notice_no": "국토교통부고시 제2023-171호",
+    "date": "2023-03-30",
+    "district": "서울금천",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001688013516629000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001688013516629000.txt",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-373호",
+      "       공공주택건설 사업계획 변경(경미한 사항) 고시❲서울금천 행복주택❳",
+      "  사업면적(㎡)               3,699.00         3,724.70       증 25.7",
+      "  연 면 적(㎡)             17,616.20         좌    동           -",
+      "   사업기간            ‘18. 12. ～ ‘23. 06.   좌    동           -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001679892703197000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001679892703197000.txt",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-171호",
+      "  사업면적(㎡)               3,699.00            좌   동            -",
+      "  연 면 적(㎡)             17,616.20            좌   동            -",
+      "   사업기간            ‘18. 12. ～ ‘23. 06.      좌   동            -"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-373호",
+   "date": "2023-07-04",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001688105398010000&tocId=I0000000000000001688013516629000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-373%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C%E2%9D%B2%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E2%9D%B3%29",
+   "event_type": "경미한 변경",
+   "district_label": "서울금천 행복주택",
+   "block": "",
+   "project_name": "서울금천 행복주택 건설사업",
+   "project_id": "서울금천|c0"
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "district": "화성태안3",
+ "notice_count": 7,
+ "target_count": 9,
+ "records": [
+  {
+   "content_id": "00000000000000001544077824165000",
+   "notice_no": "국토교통부고시 제2018-733호",
+   "date": "2018-12-06",
+   "event_type": "최초승인",
+   "district_label": "화성태안3",
+   "block": "A1BL",
+   "project_name": "화성태안3 A1BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543907382613000&tocId=00000000000000001544077824165000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-733%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+A1BL%3E%29",
+   "target_index": 0,
+   "district": "화성태안3",
+   "project_id": "화성태안3|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001544077824165000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544077824165000.txt",
+     "lines": [
+      26,
+      40
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(화성태안3 A1BL)",
+      "ㅇ 사 업 규 모 : 아파트 13개동(810세대, 15층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 37,897.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001544077824223000",
+   "notice_no": "국토교통부고시 제2018-734호",
+   "date": "2018-12-06",
+   "event_type": "최초승인",
+   "district_label": "화성태안3",
+   "block": "A2BL",
+   "project_name": "화성태안3 A2BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543907382613000&tocId=00000000000000001544077824223000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-734%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+A2BL%3E%29",
+   "target_index": 0,
+   "district": "화성태안3",
+   "project_id": "화성태안3|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001544077824223000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544077824223000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(화성태안3 A2BL)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(국민임대 640세대, 13층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 29,684.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001576039803778000",
+   "target_index": 0,
+   "district": "화성태안3",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "기정 세대 810, 사업면적·대지면적 37,897㎡, 연면적 64,967.50㎡는 2018-733 적용값과 일치합니다(본문 '37.897.00'은 37,897.00㎡의 표기 오류로 읽었습니다). 그러나 기정 사업기간 시작 2018.11이 2018-733 '사업승인 고시일'(고시 2018.12.06)과 달라 설명되지 않아 보류합니다. 종기 2021.08은 일치합니다.",
+   "basis": "2020-756 표와 2021-866 표는 A1BL 시작을 '18.11로 적고 있어, 승인 결정일이 고시일보다 앞섰을 가능성은 있습니다. 다만 원문 근거가 없어 추측하지 않습니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576039803778000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576039803778000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-740호",
+      "                         아파트 13개동                     아파트 13개동",
+      " 마. 사업규모                (국민임대 810호)                  (국민임대 790호)          감 20호",
+      " 라. 연 면 적(㎡)              64,967.50                    66,105.45        증 1,137.95",
+      "5. 사업기간 : (기정) 2018.11. ～ 2021. 08.",
+      "               (변경) 2018.11. ～ 2021. 12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001544077824165000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544077824165000.txt",
+     "lines": [
+      25,
+      43
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-733호",
+      " ㅇ 사 업 면 적 : 37,897.00㎡",
+      " ㅇ 연       면 적 : 64,967.50㎡",
+      " ㅇ 사 업 규 모 : 아파트 13개동(810세대, 15층이하) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2021. 08."
+     ]
+    }
+   ],
+   "followup": "2018-733 승인 결정일과 사업기간 시작 기준을 원문에서 확인합니다. 설명되면 변경승인으로 연결하고 cycle 1, order 1을 부여합니다. 설명되지 않으면 보류를 유지합니다.",
+   "candidates": [
+    {
+     "content_id": "00000000000000001544077824165000",
+     "target_index": 0,
+     "notice_no": "국토교통부고시 제2018-733호",
+     "date": "2018-12-06",
+     "relation": "최초승인(이력 시작) 선행 후보, 시작월 불일치로 보류"
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-740호",
+   "date": "2019-12-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803778000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-740%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+A1BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "화성태안3",
+   "block": "A1BL",
+   "project_name": "화성태안3 A1BL 공동주택(국민임대) 건설사업",
+   "project_id": "화성태안3|A1BL"
+  },
+  {
+   "content_id": "00000000000000001576039803826000",
+   "notice_no": "국토교통부고시 제2019-741호",
+   "date": "2019-12-13",
+   "event_type": "변경승인",
+   "district_label": "화성태안3",
+   "block": "A2BL",
+   "project_name": "화성태안3 A2BL 공공주택(국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803826000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-741%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+A2BL%3E%29",
+   "target_index": 0,
+   "district": "화성태안3",
+   "project_id": "화성태안3|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 640.0,
+     "current_before": 640.0,
+     "current_after": 640.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29684.0,
+     "current_before": 29684.0,
+     "current_after": 29684.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29684.0,
+     "current_before": 29684.0,
+     "current_after": 29684.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 49907.53,
+     "current_before": 49907.53,
+     "current_after": 52089.21
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001544077824223000",
+    "notice_no": "국토교통부고시 제2018-734호",
+    "date": "2018-12-06",
+    "target_index": 0,
+    "district": "화성태안3"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576039803826000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576039803826000.txt",
+     "lines": [
+      3,
+      58
+     ],
+     "excerpts": [
+      "공공주택(국민임대)건설 사업계획 변경승인(화성태안3 A1BL)",
+      "마. 사업규모                (국민임대 640세대)                      좌동",
+      "나. 사업면적(㎡)                29,684.00                      좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001544077824223000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544077824223000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(화성태안3 A2BL)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(국민임대 640세대, 13층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 29,684.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "target_index": 0,
+   "district": "화성태안3",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "24개 블록 표의 A1BL 행(790세대, 사업면적·대지면적 37,897㎡, 사업기간 '18.11~'21.12, 사업비 167,194,217천원)은 2019-740 변경 후 값과 일치합니다. 그러나 선행 2019-740이 보류라 차수가 미확정이므로 cycle·order는 null로 둡니다. 같은 고시의 A2BL 행(target 1)은 별도 행이며 섞지 않았습니다.",
+   "basis": "표 고시이므로 표의 블록명과 행 번호(13)로 대상을 특정했습니다. 2020-757은 다른 고시입니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      29,
+      120
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-756호",
+      "      화성태안3 A1BL",
+      "13    공공주택 건설사업                   37,897.00      37,897.00",
+      "                     택지개발사업지구  내                             790세대) 및 부대·복리시설     (47,183,510) ∼‘21.12.",
+      "                     송산동 일원 화성태안3                            아파트 7개동(국민임대 640세대) 131,762,200 `18.11.",
+      "                     택지개발사업지구  내                             790세대) 및 부대·복리시설     (47,183,510) ∼‘21.12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001576039803778000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576039803778000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-740호",
+      "                         아파트 13개동                     아파트 13개동",
+      " 마. 사업규모                (국민임대 810호)                  (국민임대 790호)          감 20호",
+      " 라. 연 면 적(㎡)              64,967.50                    66,105.45        증 1,137.95",
+      "5. 사업기간 : (기정) 2018.11. ～ 2021. 08.",
+      "               (변경) 2018.11. ～ 2021. 12."
+     ]
+    }
+   ],
+   "followup": "2019-740(00000000000000001576039803778000)이 확정되면 그 차수를 기준으로 변경승인으로 연결하고 cycle 1, order 2를 부여합니다.",
+   "candidates": [
+    {
+     "content_id": "00000000000000001576039803778000",
+     "target_index": 0,
+     "notice_no": "국토교통부고시 제2019-740호",
+     "date": "2019-12-13",
+     "relation": "변경승인 선행 후보, 시작월 보류"
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "화성태안3",
+   "block": "A1BL",
+   "project_name": "화성태안3 A1BL 공공주택 건설사업(국민임대)",
+   "project_id": "화성태안3|A1BL"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "event_type": "변경승인",
+   "district_label": "화성태안3",
+   "block": "A2BL",
+   "project_name": "화성태안3 A2BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 1,
+   "district": "화성태안3",
+   "project_id": "화성태안3|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 640.0,
+     "current_before": 640.0,
+     "current_after": 640.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29684.0,
+     "current_before": 29684.0,
+     "current_after": 29684.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29684.0,
+     "current_before": 29684.0,
+     "current_after": 29684.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52089.21,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001576039803826000",
+    "notice_no": "국토교통부고시 제2019-741호",
+    "date": "2019-12-13",
+    "target_index": 0,
+    "district": "화성태안3"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      62,
+      64
+     ],
+     "excerpts": [
+      "화성태안3 A2BL",
+      "송산동 일원 화성태안3                            아파트 7개동(국민임대 640세대) 131,762,200 `18.11.",
+      "4      공공주택건설사업                   29,684.00      29,684.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001576039803826000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576039803826000.txt",
+     "lines": [
+      3,
+      58
+     ],
+     "excerpts": [
+      "공공주택(국민임대)건설 사업계획 변경승인(화성태안3 A1BL)",
+      "마. 사업규모                (국민임대 640세대)                      좌동",
+      "나. 사업면적(㎡)                29,684.00                      좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "target_index": 0,
+   "district": "화성태안3",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "표의 A-1BL(A1BL) 행에서 사업기간 당초 '18.11~'21.12는 2020-756 적용값과 일치합니다. 그러나 사업규모 '아파트 13개동(국민임대 810호)'이 선행 적용 세대(2019-740·2020-756 변경 후 790세대)와 달라 설명되지 않는 충돌이 있어 보류합니다. 사업기간 변경(종기 '21.12→'22.03)은 같은 고시에 표시되어 있습니다.",
+   "basis": "2021-866은 사업기간 변경 고시이고 사업규모 열이 810호로 적혀 있습니다. 선행 적용 값인지 원 승인 값인지 본문만으로는 확정할 수 없습니다. 같은 고시의 A-2BL(target 1)은 다른 행입니다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      1,
+      41
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-866호",
+      "화성태안3 A-1BL",
+      "공동주택 건설사                                                    아파트 13개동(국민임대",
+      "    업                                                       810호) 및 부대복리시설",
+      "              경기도 화성시 안녕동, 송산동 일원                                               '18.11. '18.11.",
+      "                       A1BL                                                     '21.12. '22.03."
+     ]
+    },
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      29,
+      120
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-756호",
+      "      화성태안3 A1BL",
+      "13    공공주택 건설사업                   37,897.00      37,897.00",
+      "                     택지개발사업지구  내                             790세대) 및 부대·복리시설     (47,183,510) ∼‘21.12.",
+      "                     송산동 일원 화성태안3                            아파트 7개동(국민임대 640세대) 131,762,200 `18.11.",
+      "                     택지개발사업지구  내                             790세대) 및 부대·복리시설     (47,183,510) ∼‘21.12."
+     ]
+    }
+   ],
+   "followup": "2021-866 표의 사업규모 810호가 원 승인값(2018-733)을 그대로 옮긴 것인지, 2019-740·2020-756의 790세대 변경을 반영하지 않은 것인지 원문에서 확인합니다. 확인 전까지 보류합니다. 확정되면 사업기간 변경승인으로 cycle 1, order 3을 부여합니다.",
+   "candidates": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "target_index": 0,
+     "notice_no": "국토교통부고시 제2020-756호",
+     "date": "2020-10-28",
+     "relation": "A1BL 변경승인 선행 후보, 보류 상태"
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "화성태안3",
+   "block": "A-1BL",
+   "project_name": "화성태안3 A-1BL 공동주택 건설사업(국민임대)",
+   "project_id": "화성태안3|A-1BL"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인",
+   "district_label": "화성태안3",
+   "block": "A-2BL",
+   "project_name": "화성태안3 A-2BL 공동주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 1,
+   "district": "화성태안3",
+   "project_id": "화성태안3|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 640.0,
+     "current_before": 640.0,
+     "current_after": 640.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29684.0,
+     "current_before": 29684.0,
+     "current_after": 29684.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29684.0,
+     "current_before": 29684.0,
+     "current_after": 29684.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52089.21,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001603690752265000",
+    "notice_no": "국토교통부고시 제2020-756호",
+    "date": "2020-10-28",
+    "target_index": 1,
+    "district": "화성태안3"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      36,
+      47
+     ],
+     "excerpts": [
+      "화성태안3 A-1BL",
+      "업                                                       640호) 및 부대복리시설",
+      "화성태안3 택지개발사업 지구 내 29,684.00 29,684.00                               ∼       ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      62,
+      64
+     ],
+     "excerpts": [
+      "화성태안3 A2BL",
+      "송산동 일원 화성태안3                            아파트 7개동(국민임대 640세대) 131,762,200 `18.11.",
+      "4      공공주택건설사업                   29,684.00      29,684.00"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001672279357194000",
+   "notice_no": "국토교통부고시 제2022-884호",
+   "date": "2023-01-03",
+   "event_type": "최초승인",
+   "district_label": "화성태안3",
+   "block": "B3BL",
+   "project_name": "화성태안3 B3BL 공공주택 건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672375465150000&tocId=I0000000000000001672279357194000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-884%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+B3BL%29%29",
+   "target_index": 0,
+   "district": "화성태안3",
+   "project_id": "화성태안3|B3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672279357194000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672279357194000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 화성태안3 택지개발지구 내 B3BL 공공주택 건설사업",
+      "ㅇ 사 업 규 모 : 아파트 15개동(공공분양 688세대 5~15층) 및 부대복리시설",
+      "ㅇ 사 업 면 적 : 59,038.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ]
+}

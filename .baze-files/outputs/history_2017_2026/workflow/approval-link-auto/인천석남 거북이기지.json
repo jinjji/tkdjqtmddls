@@ -90,13 +90,91 @@
      ]
     }
    ]
-  }
- ],
- "unresolved": [
+  },
   {
    "content_id": "I0000000000000001649231827630000",
+   "notice_no": "국토교통부고시 제2022-183호",
+   "date": "2022-04-11",
+   "event_type": "변경승인",
+   "district_label": "인천석남 거북이기지",
+   "block": "",
+   "project_name": "인천석남 거북이기지 공공주택 건설사업(행복주택) (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649308421895000&tocId=I0000000000000001649231827630000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EA%B1%B0%EB%B6%81%EC%9D%B4%EA%B8%B0%EC%A7%80%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "district": "인천석남 거북이기지",
+   "project_id": "인천석남 거북이기지|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 58.0,
+     "current_before": 58.0,
+     "current_after": 58.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2224.3,
+     "current_before": 2224.3,
+     "current_after": 2224.3
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2224.3,
+     "current_before": 2224.3,
+     "current_after": 2224.3
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7708.57,
+     "current_before": 7708.57,
+     "current_after": 7759.59
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001612749023246000",
+    "notice_no": "국토교통부고시 제2021-81호",
+    "date": "2021-02-09",
+    "target_index": 0,
+    "district": "인천석남 거북이기지"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001649231827630000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649231827630000.txt",
+     "lines": [
+      3,
+      30
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (인천석남 거북이기지, 행복주택)",
+      "아파트 1개동(행복주택 58세대,      아파트 1개동(행복주택 58세대,",
+      "나. 사업면적(㎡)              2,224.30                좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001612749023246000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001612749023246000.txt",
+     "lines": [
+      19,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천석남 거북이기지) 정정",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 58세대, 11층 이하) 및 부대‧복리시설,",
+      "ㅇ 사 업 면 적 : 2,224.30㎡"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "unresolved": []
 }

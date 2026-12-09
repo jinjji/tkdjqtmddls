@@ -1,0 +1,289 @@
+{
+ "district": "옥천삼양",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001568959106528000",
+   "notice_no": "국토교통부고시 제2019-511호",
+   "date": "2019-09-24",
+   "event_type": "최초승인",
+   "district_label": "옥천삼양",
+   "block": "A-1BL",
+   "project_name": "옥천삼양 A-1BL 아파트 건설공사 (행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001568959104074000&tocId=00000000000000001568959106528000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-511%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%98%A5%EC%B2%9C%EC%82%BC%EC%96%91+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "옥천삼양",
+   "project_id": "옥천삼양|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001568959106528000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001568959106528000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인 (옥천삼양 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(200세대, 15층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 7,095.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001640310479035000",
+   "target_index": 0,
+   "district": "옥천삼양",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "변경승인이다. 기정 값(세대 200, 사업·대지면적 7,095, 연면적 12,892.32)이 2019-511호 적용값과 같다. 토지명세의 기정 편입면적 26필지는 2019-511호 붙임1 편입면적과 필지별로 같고 합계 7,095도 같다. 변경 연면적 증 557.59는 본문 증감 표시다. 사업기간은 2019-511호 종료 2023.10에서 2024.03으로 바뀌었지만, 본문 기정란에 기간 항목이 없어 기정값 충돌로 보지 않았다. 이 기간 변화는 주 세션이 확인할 것.",
+   "basis": "인용 없음. 세대·면적·연면적 기정값 일치 및 토지명세 기정 편입면적 필지별 일치.",
+   "predecessor": {
+    "content_id": "00000000000000001568959106528000",
+    "notice_no": "국토교통부고시 제2019-511호",
+    "date": "2019-09-24",
+    "district": "옥천삼양",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 200,
+     "current_pre": 200,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 7095,
+     "current_pre": 7095,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 7095,
+     "current_pre": 7095,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 12892.32,
+     "current_pre": 12892.32,
+     "match": true
+    },
+    {
+     "field": "parcel_pyeonip_total",
+     "predecessor_post": 7095,
+     "current_pre": 7095,
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640310479035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640310479035000.txt",
+     "lines": [
+      1,
+      156
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1415호",
+      " 『공공주택 특별법』제35조 제1항에 따라 옥천삼양 A-1BL 공공주택(행복주택) 건설사업 계획을 변경",
+      "라. 연 면 적(㎡)                    12,892.32㎡         13,449.91㎡   증 557.59㎡",
+      "라. 연 면 적(㎡)                    12,892.32㎡         13,449.91㎡   증 557.59㎡",
+      "5. 사업기간 : 사업승인 고시일 ∼ 2024. 03.",
+      "     기정                    206-11 답     658      감)658           -   610      감)610          -",
+      "                   (기정 )26필지"
+     ]
+    },
+    {
+     "content_id": "00000000000000001568959106528000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001568959106528000.txt",
+     "lines": [
+      2,
+      82
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-511호",
+      "                     공공주택(행복주택) 건설사업계획 승인 (옥천삼양 A-1BL)",
+      " ㅇ 연       면 적 : 12,892.32㎡",
+      " ㅇ 사 업 규 모 : 아파트 2개동(200세대, 15층이하) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2023. 10.",
+      "         총계          26필지           9,495     7,095"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-1415호",
+   "date": "2021-12-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640588279236000&tocId=I0000000000000001640310479035000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C%28%EC%98%A5%EC%B2%9C%EC%82%BC%EC%96%91%29",
+   "event_type": "변경승인",
+   "district_label": "옥천삼양",
+   "block": "A-1BL",
+   "project_name": "옥천삼양 A-1BL 아파트 건설공사 (행복주택)",
+   "project_id": "옥천삼양|A1"
+  },
+  {
+   "content_id": "I0000000000000001642126933715000",
+   "target_index": 0,
+   "district": "옥천삼양",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "변경승인이다. 기정 연면적 13,449.91, 세대 200, 사업면적 7,095가 2021-1415호 변경 후 값과 맞는다. 본문 기정란에 선행 번호 인용이 없다.",
+   "basis": "인용 없음. 연면적·세대·면적 기정값 일치.",
+   "predecessor": {
+    "content_id": "I0000000000000001640310479035000",
+    "notice_no": "국토교통부고시 제2021-1415호",
+    "date": "2021-12-29",
+    "district": "옥천삼양",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 200,
+     "current_pre": 200,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 7095,
+     "current_pre": 7095,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 13449.91,
+     "current_pre": 13449.91,
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001642126933715000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001642126933715000.txt",
+     "lines": [
+      1,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-27호",
+      "                        공공주택건설 사업계획 변경승인(옥천삼양)",
+      "라. 연 면 적(㎡)                   13,449.91㎡         좌 동",
+      "                     아파트 2개동(200세대,15층 이하) 및 부",
+      " 5. 사업기간 : 사업승인 고시일 ∼ 2024. 03."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640310479035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640310479035000.txt",
+     "lines": [
+      1,
+      31
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1415호",
+      "라. 연 면 적(㎡)                    12,892.32㎡         13,449.91㎡   증 557.59㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-27호",
+   "date": "2022-01-19",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001642399496289000&tocId=I0000000000000001642126933715000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A5%EC%B2%9C%EC%82%BC%EC%96%91%29",
+   "event_type": "변경승인",
+   "district_label": "옥천삼양",
+   "block": "A-1BL",
+   "project_name": "옥천삼양 A-1BL 아파트 건설공사 (행복주택)",
+   "project_id": "옥천삼양|A1"
+  },
+  {
+   "content_id": "I0000000000000001709784808996000",
+   "target_index": 0,
+   "district": "옥천삼양",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "변경승인(사업시행자 대표자, 사업기간)이다. 당초 사업기간 '24.03이 2022-27호 적용 종료월(2024.03)과 같다. 변경 사항은 본문 '※ 변경내역'에 명시돼 있다. 차수 +1.",
+   "basis": "인용 없음. 당초 사업기간 2024.03 및 사업면적 7,095, 세대 200 일치.",
+   "predecessor": {
+    "content_id": "I0000000000000001642126933715000",
+    "notice_no": "국토교통부고시 제2022-27호",
+    "date": "2022-01-19",
+    "district": "옥천삼양",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 200,
+     "current_pre": 200,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 7095,
+     "current_pre": 7095,
+     "match": true
+    },
+    {
+     "field": "period_start_end",
+     "predecessor_post": "2024.03",
+     "current_pre": "2024.03",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001709784808996000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001709784808996000.txt",
+     "lines": [
+      1,
+      31
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-140호",
+      "변경승인(사업시행자 대표자명, 사업기간)하였기에 다음과 같이 고시합니다.",
+      "               옥천읍 삼양리     7,095.00   7,095.00   (행복 200호) 및               고시일~ 고시일~",
+      "   (행복주택)     232-2번지 일원                          부대복리시설                    `24.03. `24.07.",
+      "※ 변경내역 : 사업시행자 대표자 성명 및 사업기간 변경. 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001642126933715000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001642126933715000.txt",
+     "lines": [
+      1,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-27호",
+      " 5. 사업기간 : 사업승인 고시일 ∼ 2024. 03."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-140호",
+   "date": "2024-03-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001710139460985000&tocId=I0000000000000001709784808996000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-140%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "옥천삼양",
+   "block": "A-1BL",
+   "project_name": "옥천삼양 A-1BL 아파트 건설공사(행복주택)",
+   "project_id": "옥천삼양|A1"
+  }
+ ]
+}

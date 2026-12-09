@@ -1,0 +1,332 @@
+{
+  "district": "제주일도이동",
+  "records": [
+    {
+      "content_id": "I0000000000000001624954479477000",
+      "target_index": 0,
+      "district": "제주일도이동",
+      "status": "연결",
+      "cycle": 1,
+      "order": 3,
+      "reason": "2021-931호(양산사송 등 54개 블록 변경승인)의 제주일도2 행은 사업면적·대지 2,917.40㎡, 세대 120, 기정 사업기간 '18.12~'22.01이 2020-581 적용값과 같다. 사업기간을 '19.12~'23.10으로 바꾸는 변경은 같은 표의 당초·변경 표시다. 카드의 '기준 기간 내 선행 최초승인 없음'은 맞지 않는다. 2020-581 연결 체인에 있다.",
+      "basis": "본문 선행 인용 없음. 같은 사업(161번지 외 3필지, 120세대, 2,917.40㎡)과 기정 기간 일치로 연결.",
+      "predecessor": {
+        "content_id": "00000000000000001597912437628000",
+        "notice_no": "국토교통부고시 제2020-581호",
+        "date": "2020-08-24",
+        "district": "제주일도이동",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 120,
+          "current_pre": 120,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 2917.4,
+          "current_pre": 2917.4,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 2917.4,
+          "current_pre": 2917.4,
+          "match": true
+        },
+        {
+          "field": "period_start",
+          "predecessor_post": "'18.12",
+          "current_pre": "'18.12",
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "'22.01",
+          "current_pre": "'22.01",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001624954479477000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+          "lines": [
+            162,
+            259
+          ],
+          "excerpts": [
+            "제주일도2 공공주택 건",
+            "아파트 1개동(행복주택 120호)",
+            "2,917.40   2,917.40",
+            "'18.12.∼ '19.12.∼"
+          ]
+        },
+        {
+          "content_id": "00000000000000001597912437628000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+          "lines": [
+            101,
+            102
+          ],
+          "excerpts": [
+            "제주일도2 행복주택",
+            "120세대, 5～10층",
+            "2,917.40"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001709027591278000",
+      "target_index": 0,
+      "district": "제주일도이동",
+      "status": "연결 보류",
+      "cycle": null,
+      "order": null,
+      "reason": "2024-120호(제주일도이동 변경승인)는 같은 필지(161번지 일원)·120세대·사업면적 2,917.40㎡가 제주일도2 체인과 같지만, 기정 연면적 17,236.72㎡는 2019-871 적용 연면적 17,493.86㎡와 257.14㎡ 차이가 나고 본문에 설명이 없다. 기정 사업기간 종료도 '2023.12.'로, 2021-931 변경 후 종료 2023.10과 다르다. 시작도 '사업승인 고시일'이라 2021-931의 2019.12와 맞지 않는다. 설명되지 않는 면적·기간 차이이므로 보류한다.",
+      "basis": "사업·위치·세대 일치. 연면적과 사업기간 종료월 불일치 설명 불가로 보류.",
+      "followup": "2020~2023년 사이 전자관보 원문에서 연면적 17,236.72㎡를 정한 고시(정정·변경)가 있는지 확인한다. 2021-07-02 게재 제2021-931호 원문의 제주일도2 행 사업기간 종료(2023.10) 표기도 확인한다. 확인 전까지 보류를 유지한다.",
+      "candidates": [
+        {
+          "notice_no": "국토교통부고시 제2021-931호",
+          "date": "2021-07-02",
+          "relation": "직전 후보: 사업기간 변경 후 '19.12~'23.10, 종료월 2023.12와 불일치"
+        },
+        {
+          "notice_no": "국토교통부고시 제2019-871호",
+          "date": "2020-01-02",
+          "relation": "면적 후보: 연면적 변경 후 17,493.86㎡, 기정 17,236.72㎡와 불일치"
+        }
+      ],
+      "predecessor": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001709027591278000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001709027591278000.txt",
+          "lines": [
+            1,
+            34
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-120호",
+            "17,236.72",
+            "(기정) 사업승인 고시일 ～ 2023.12."
+          ]
+        },
+        {
+          "content_id": "00000000000000001577753805561000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001577753805561000.txt",
+          "lines": [
+            60,
+            60
+          ],
+          "excerpts": [
+            "17,493.86"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001711613077277000",
+      "target_index": 0,
+      "district": "제주일도이동",
+      "status": "연결",
+      "cycle": null,
+      "order": null,
+      "reason": "2024-177호(사업기간 변경, 서귀포중앙 등 2개소)의 제주일도이동 행은 사업면적·대지 2,917.40㎡가 2024-120 값과 같고, 당초 기간 '사업승인 고시일 ～ 2024.03'이 2024-120 적용 기간과 같다. 종료 2024.03→2024.06은 같은 표의 당초·변경 표시다. 선행 2024-120이 보류라 차수는 비운다.",
+      "basis": "같은 고시 당초·변경 표시. 선행 2024-120 값 일치. 선행이 보류라 차수 null.",
+      "predecessor": {
+        "content_id": "I0000000000000001709027591278000",
+        "notice_no": "국토교통부고시 제2024-120호",
+        "date": "2024-03-05",
+        "district": "제주일도이동",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "project_area",
+          "predecessor_post": 2917.4,
+          "current_pre": 2917.4,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 2917.4,
+          "current_pre": 2917.4,
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "2024.03",
+          "current_pre": "2024. 03.",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001711613077277000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001711613077277000.txt",
+          "lines": [
+            19,
+            23
+          ],
+          "excerpts": [
+            "2,917.40   2,917.40",
+            "2024. 06."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001709027591278000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001709027591278000.txt",
+          "lines": [
+            35,
+            35
+          ],
+          "excerpts": [
+            "(변경) 사업승인 고시일 ～ 2024.03."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001716252128366000",
+      "target_index": 0,
+      "district": "제주일도이동",
+      "status": "연결",
+      "cycle": null,
+      "order": null,
+      "reason": "2024-270호(경미한 변경)는 제주일도이동의 사업면적·대지면적을 2,917.40→2,917.20㎡(감 0.20)으로 바꾼다. 기정 연면적 17,237.76㎡는 2024-120 변경 후 값과, 기정 사업기간 '사업승인 고시일 ～ 2024.06.'은 2024-177 변경 후 값과 일치한다. 선행 2024-177이 보류 체인이라 차수는 비운다. 경미한 변경이므로 차수는 유지한다.",
+      "basis": "같은 고시 증감 표시. 선행 값 일치. 선행 체인 보류라 차수 null.",
+      "predecessor": {
+        "content_id": "I0000000000000001711613077277000",
+        "notice_no": "국토교통부고시 제2024-177호",
+        "date": "2024-04-03",
+        "district": "제주일도이동",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "floor_area",
+          "predecessor_post": 17237.76,
+          "current_pre": 17237.76,
+          "match": true,
+          "note": "선행 2024-120 변경 후 값"
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 2917.4,
+          "current_pre": 2917.4,
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "2024.06",
+          "current_pre": "2024.06",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001716252128366000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001716252128366000.txt",
+          "lines": [
+            21,
+            35
+          ],
+          "excerpts": [
+            "2,917.20",
+            "17,237.76",
+            "5. 사업기간 : 사업승인 고시일 ～ 2024.06."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001711613077277000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001711613077277000.txt",
+          "lines": [
+            19,
+            19
+          ],
+          "excerpts": [
+            "2024. 06."
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001718849251725000",
+      "target_index": 0,
+      "district": "제주일도이동",
+      "status": "연결",
+      "cycle": null,
+      "order": null,
+      "reason": "2024-329호(제주일도이동 등 2개소 사업기간 변경승인)의 제주일도이동 행은 사업면적·대지 2,917.20㎡와 당초 기간 '사업승인 고시일 ～ 2024.06'이 2024-270 적용값과 같다. 종료 2024.06→2024.12는 같은 표의 당초·변경 표시다. 선행 체인이 보류라 차수는 비운다.",
+      "basis": "같은 고시 당초·변경 표시. 선행 2024-270 값 일치. 선행 체인 보류라 차수 null.",
+      "predecessor": {
+        "content_id": "I0000000000000001716252128366000",
+        "notice_no": "국토교통부고시 제2024-270호",
+        "date": "2024-05-24",
+        "district": "제주일도이동",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "project_area",
+          "predecessor_post": 2917.2,
+          "current_pre": 2917.2,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 2917.2,
+          "current_pre": 2917.2,
+          "match": true
+        },
+        {
+          "field": "period_end",
+          "predecessor_post": "2024.06",
+          "current_pre": "2024.06",
+          "match": true
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001718849251725000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001718849251725000.txt",
+          "lines": [
+            18,
+            21
+          ],
+          "excerpts": [
+            "2,917.20   2,917.20",
+            "2024. 12."
+          ]
+        },
+        {
+          "content_id": "I0000000000000001716252128366000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001716252128366000.txt",
+          "lines": [
+            21,
+            35
+          ],
+          "excerpts": [
+            "2,917.20",
+            "5. 사업기간 : 사업승인 고시일 ～ 2024.06."
+          ]
+        }
+      ]
+    }
+  ]
+}

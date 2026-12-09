@@ -1,0 +1,578 @@
+{
+ "district": "제주일도이동",
+ "notice_count": 8,
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001546560842964000",
+   "notice_no": "국토교통부고시 제2018-1004호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "제주일도2",
+   "block": "",
+   "project_name": "제주일도2 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842964000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1004%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EC%A0%9C%EC%A3%BC%EC%9D%BC%EB%8F%842%E3%80%89%29",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "project_id": "제주일도이동|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560842964000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842964000.txt",
+     "lines": [
+      32,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(제주일도2)",
+      "ㅇ 사 업 규 모 : 복합건물 1개동, 아파트 (120호 6~10층), 공공청사 (1~3층) 등",
+      "ㅇ 사 업 면 적 : 2,917.40㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577753805561000",
+   "notice_no": "국토교통부고시 제2019-871호",
+   "date": "2020-01-02",
+   "event_type": "변경승인",
+   "district_label": "제주일도2",
+   "block": "",
+   "project_name": "제주일도2 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805561000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-871%ED%98%B8%28%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%A0%9C%EC%A3%BC%EC%9D%BC%EB%8F%842+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "project_id": "제주일도이동|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 120.0,
+     "current_before": 120.0,
+     "current_after": 120.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2917.4,
+     "current_before": 2917.4,
+     "current_after": 2917.4
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2917.4,
+     "current_before": 2917.4,
+     "current_after": 2917.4
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17170.07,
+     "current_before": 17170.07,
+     "current_after": 17493.86
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546560842964000",
+    "notice_no": "국토교통부고시 제2018-1004호",
+    "date": "2019-01-07",
+    "target_index": 0,
+    "district": "제주일도이동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805561000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805561000.txt",
+     "lines": [
+      39,
+      63
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(제주일도2 행복주택)",
+      "마. 사업규모             120세대, 5~10층),공공청사          좌 동",
+      "나. 사업면적(㎡)                 2,917.40              좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546560842964000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842964000.txt",
+     "lines": [
+      32,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(제주일도2)",
+      "ㅇ 사 업 규 모 : 복합건물 1개동, 아파트 (120호 6~10층), 공공청사 (1~3층) 등",
+      "ㅇ 사 업 면 적 : 2,917.40㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "notice_no": "국토교통부고시 제2020-581호",
+   "date": "2020-08-24",
+   "event_type": "변경승인",
+   "district_label": "제주일도2",
+   "block": "",
+   "project_name": "제주일도2 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "project_id": "제주일도이동|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 120.0,
+     "current_before": 120.0,
+     "current_after": 120.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2917.4,
+     "current_before": 2917.4,
+     "current_after": 2917.4
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2917.4,
+     "current_before": 2917.4,
+     "current_after": 2917.4
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17493.86,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753805561000",
+    "notice_no": "국토교통부고시 제2019-871호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "제주일도이동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001597912437628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+     "lines": [
+      81,
+      103
+     ],
+     "excerpts": [
+      "제주일도2 행복주택                                                                      28,166,026     '18.12.",
+      "포항중앙                                                 아파트 1개동(행복주택 120호)",
+      "14                  일도이동 161번지 외 2,917.40            2,917.40      120세대, 5～10층) 및"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805561000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805561000.txt",
+     "lines": [
+      39,
+      63
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(제주일도2 행복주택)",
+      "마. 사업규모             120세대, 5~10층),공공청사          좌 동",
+      "나. 사업면적(㎡)                 2,917.40              좌 동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2021-931호(양산사송 등 54개 블록 변경승인)의 제주일도2 행은 사업면적·대지 2,917.40㎡, 세대 120, 기정 사업기간 '18.12~'22.01이 2020-581 적용값과 같다. 사업기간을 '19.12~'23.10으로 바꾸는 변경은 같은 표의 당초·변경 표시다. 카드의 '기준 기간 내 선행 최초승인 없음'은 맞지 않는다. 2020-581 연결 체인에 있다.",
+   "basis": "본문 선행 인용 없음. 같은 사업(161번지 외 3필지, 120세대, 2,917.40㎡)과 기정 기간 일치로 연결.",
+   "predecessor": {
+    "content_id": "00000000000000001597912437628000",
+    "notice_no": "국토교통부고시 제2020-581호",
+    "date": "2020-08-24",
+    "district": "제주일도이동",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 120,
+     "current_pre": 120,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 2917.4,
+     "current_pre": 2917.4,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 2917.4,
+     "current_pre": 2917.4,
+     "match": true
+    },
+    {
+     "field": "period_start",
+     "predecessor_post": "'18.12",
+     "current_pre": "'18.12",
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "'22.01",
+     "current_pre": "'22.01",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      163,
+      261
+     ],
+     "excerpts": [
+      "제주일도2 공공주택 건          제주특별자치도 제주시                                아파트 1개동(행복주택 120호)     '18.12.∼ '19.12.∼",
+      " 포항중앙 공공주택                                                      아파트 1개동(행복주택 120호)     '18.12.∼ '18.12.∼",
+      "                                           2,917.40   2,917.40",
+      "서귀포 공공주택 건설          제주특별자치도 서귀포시                                아파트 1개동(행복주택 80호) 및 '18.12.∼ '19.12.∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001597912437628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+     "lines": [
+      102,
+      103
+     ],
+     "excerpts": [
+      "      제주일도2 행복주택                                                                      28,166,026     '18.12.",
+      "14                  일도이동 161번지 외 2,917.40            2,917.40      120세대, 5～10층) 및",
+      "14                  일도이동 161번지 외 2,917.40            2,917.40      120세대, 5～10층) 및"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "제주일도2",
+   "block": "",
+   "project_name": "제주일도2 공공주택 건설사업(행복주택)",
+   "project_id": "제주일도이동|c0"
+  },
+  {
+   "content_id": "I0000000000000001709027591278000",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "2024-120호(제주일도이동 변경승인)는 같은 필지(161번지 일원)·120세대·사업면적 2,917.40㎡가 제주일도2 체인과 같지만, 기정 연면적 17,236.72㎡는 2019-871 적용 연면적 17,493.86㎡와 257.14㎡ 차이가 나고 본문에 설명이 없다. 기정 사업기간 종료도 '2023.12.'로, 2021-931 변경 후 종료 2023.10과 다르다. 시작도 '사업승인 고시일'이라 2021-931의 2019.12와 맞지 않는다. 설명되지 않는 면적·기간 차이이므로 보류한다.",
+   "basis": "사업·위치·세대 일치. 연면적과 사업기간 종료월 불일치 설명 불가로 보류.",
+   "followup": "2020~2023년 사이 전자관보 원문에서 연면적 17,236.72㎡를 정한 고시(정정·변경)가 있는지 확인한다. 2021-07-02 게재 제2021-931호 원문의 제주일도2 행 사업기간 종료(2023.10) 표기도 확인한다. 확인 전까지 보류를 유지한다.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2021-931호",
+     "date": "2021-07-02",
+     "relation": "직전 후보: 사업기간 변경 후 '19.12~'23.10, 종료월 2023.12와 불일치"
+    },
+    {
+     "notice_no": "국토교통부고시 제2019-871호",
+     "date": "2020-01-02",
+     "relation": "면적 후보: 연면적 변경 후 17,493.86㎡, 기정 17,236.72㎡와 불일치"
+    }
+   ],
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001709027591278000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001709027591278000.txt",
+     "lines": [
+      1,
+      34
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-120호",
+      " 라. 연 면 적(㎡)           17,236.72           17,237.76       증 1.04",
+      " 5. 사업기간 : (기정) 사업승인 고시일 ～ 2023.12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805561000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805561000.txt",
+     "lines": [
+      61,
+      61
+     ],
+     "excerpts": [
+      "  라. 연 면 적(㎡)               17,170.07            17,493.86         증 323.79"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-120호",
+   "date": "2024-03-05",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001709298111268000&tocId=I0000000000000001709027591278000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-120%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "제주일도이동",
+   "block": "",
+   "project_name": "제주일도이동 공공주택 건설사업",
+   "project_id": "제주일도이동|91278000"
+  },
+  {
+   "content_id": "I0000000000000001711613077277000",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "2024-177호(사업기간 변경, 서귀포중앙 등 2개소)의 제주일도이동 행은 사업면적·대지 2,917.40㎡가 2024-120 값과 같고, 당초 기간 '사업승인 고시일 ～ 2024.03'이 2024-120 적용 기간과 같다. 종료 2024.03→2024.06은 같은 표의 당초·변경 표시다. 선행 2024-120이 보류라 차수는 비운다.",
+   "basis": "같은 고시 당초·변경 표시. 선행 2024-120 값 일치. 선행이 보류라 차수 null.",
+   "predecessor": {
+    "content_id": "I0000000000000001709027591278000",
+    "notice_no": "국토교통부고시 제2024-120호",
+    "date": "2024-03-05",
+    "district": "제주일도이동",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 2917.4,
+     "current_pre": 2917.4,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 2917.4,
+     "current_pre": 2917.4,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.03",
+     "current_pre": "2024. 03.",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001711613077277000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001711613077277000.txt",
+     "lines": [
+      19,
+      23
+     ],
+     "excerpts": [
+      "                                2,917.40   2,917.40    120세대, 9~10층) 및",
+      "                                                                         2024. 03.   2024. 06."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001709027591278000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001709027591278000.txt",
+     "lines": [
+      35,
+      35
+     ],
+     "excerpts": [
+      "            (변경) 사업승인 고시일 ～ 2024.03."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-177호",
+   "date": "2024-04-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001711954835724000&tocId=I0000000000000001711613077277000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-177%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "제주일도이동",
+   "block": "",
+   "project_name": "제주일도이동 공공주택 건설사업",
+   "project_id": "제주일도이동|91278000"
+  },
+  {
+   "content_id": "I0000000000000001716252128366000",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "2024-270호(경미한 변경)는 제주일도이동의 사업면적·대지면적을 2,917.40→2,917.20㎡(감 0.20)으로 바꾼다. 기정 연면적 17,237.76㎡는 2024-120 변경 후 값과, 기정 사업기간 '사업승인 고시일 ～ 2024.06.'은 2024-177 변경 후 값과 일치한다. 선행 2024-177이 보류 체인이라 차수는 비운다. 경미한 변경이므로 차수는 유지한다.",
+   "basis": "같은 고시 증감 표시. 선행 값 일치. 선행 체인 보류라 차수 null.",
+   "predecessor": {
+    "content_id": "I0000000000000001711613077277000",
+    "notice_no": "국토교통부고시 제2024-177호",
+    "date": "2024-04-03",
+    "district": "제주일도이동",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "floor_area",
+     "predecessor_post": 17237.76,
+     "current_pre": 17237.76,
+     "match": true,
+     "note": "선행 2024-120 변경 후 값"
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 2917.4,
+     "current_pre": 2917.4,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.06",
+     "current_pre": "2024.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001716252128366000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001716252128366000.txt",
+     "lines": [
+      21,
+      35
+     ],
+     "excerpts": [
+      " 나. 사업면적(㎡)               2,917.40             2,917.20    감 0.20",
+      " 라. 연 면 적(㎡)              17,237.76             좌동",
+      "5. 사업기간 : 사업승인 고시일 ～ 2024.06."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001711613077277000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001711613077277000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      "                                                                         2024. 03.   2024. 06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-270호",
+   "date": "2024-05-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001716368843205000&tocId=I0000000000000001716252128366000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-270%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "경미한 변경",
+   "district_label": "제주일도이동",
+   "block": "",
+   "project_name": "제주일도이동 공공주택 건설사업",
+   "project_id": "제주일도이동|91278000"
+  },
+  {
+   "content_id": "I0000000000000001718849251725000",
+   "target_index": 0,
+   "district": "제주일도이동",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "2024-329호(제주일도이동 등 2개소 사업기간 변경승인)의 제주일도이동 행은 사업면적·대지 2,917.20㎡와 당초 기간 '사업승인 고시일 ～ 2024.06'이 2024-270 적용값과 같다. 종료 2024.06→2024.12는 같은 표의 당초·변경 표시다. 선행 체인이 보류라 차수는 비운다.",
+   "basis": "같은 고시 당초·변경 표시. 선행 2024-270 값 일치. 선행 체인 보류라 차수 null.",
+   "predecessor": {
+    "content_id": "I0000000000000001716252128366000",
+    "notice_no": "국토교통부고시 제2024-270호",
+    "date": "2024-05-24",
+    "district": "제주일도이동",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 2917.2,
+     "current_pre": 2917.2,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 2917.2,
+     "current_pre": 2917.2,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2024.06",
+     "current_pre": "2024.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001718849251725000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001718849251725000.txt",
+     "lines": [
+      18,
+      21
+     ],
+     "excerpts": [
+      "                               2,917.20   2,917.20    120세대, 9~10층) 및",
+      "                                                                        2024. 06.   2024. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001716252128366000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001716252128366000.txt",
+     "lines": [
+      21,
+      35
+     ],
+     "excerpts": [
+      " 나. 사업면적(㎡)               2,917.40             2,917.20    감 0.20",
+      "5. 사업기간 : 사업승인 고시일 ～ 2024.06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-329호",
+   "date": "2024-06-25",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001718950424660000&tocId=I0000000000000001718849251725000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-329%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "제주일도이동",
+   "block": "",
+   "project_name": "제주일도이동 공공주택 건설사업",
+   "project_id": "제주일도이동|91278000"
+  }
+ ]
+}

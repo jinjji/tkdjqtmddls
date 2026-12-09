@@ -1,0 +1,935 @@
+{
+ "district": "오산세교2",
+ "notice_count": 16,
+ "target_count": 18,
+ "records": [
+  {
+   "content_id": "00000000000000001484637469163000",
+   "target_index": 0,
+   "district": "오산세교2",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "변경승인 고시(A-7BL)라 최초승인은 아니지만, 본문에 선행 승인번호 인용이 없고 2017-01-01 이전 최초승인 고시도 본문에 나오지 않는다. 본문에 기정 세대수·면적 값도 없어 선행 적용값과 대조할 수 없다. 카드의 '범위 밖 선행 여부 확인 필요' 사유가 맞다.",
+   "basis": "본문 인용 없음, 기정값 없음, 기준 기간 내 선행 후보 없음.",
+   "candidates": [],
+   "followup": "2016년 이전 A-7BL(행복주택) 최초승인 고시를 찾아 본 변경의 선행인지, 세대·면적·사업기간이 맞는지 확인. 2017-01-01 이전 고시라면 본문 인용 줄을 증빙으로 '범위 밖 선행 고시'로 분류. 확인되지 않으면 보류 유지.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001484637469163000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001484637469163000.txt",
+     "lines": [
+      39,
+      60
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-45호",
+      "              공공주택(행복주택) 건설사업계획 변경승인(오산세교2 A-7BL)",
+      "  나. 사 업 면 적 : 30,085.00㎡",
+      "  마. 사 업 규 모 : 아파트 7개동(행복주택 1,136세대, 11～15층) 및 부대․복리시설",
+      "5. 사업기간 : 2015. 12. ～ 2018. 09."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2017-45호",
+   "date": "2017-01-19",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484637436848000&tocId=00000000000000001484637469163000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-45%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-7BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "오산세교2",
+   "block": "A-7BL",
+   "project_name": "오산세교2지구 택지개발지구 내 A-7BL 공공주택(행복주택)건설사업",
+   "project_id": "오산세교2|A-7BL"
+  },
+  {
+   "content_id": "00000000000000001562302758835000",
+   "notice_no": "국토교통부고시 제2019-362호",
+   "date": "2019-07-09",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "A-15BL",
+   "project_name": "오산세교2 A-15BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001562302755340000&tocId=00000000000000001562302758835000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-362%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15BL%3E%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A15",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001562302758835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001562302758835000.txt",
+     "lines": [
+      25,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(오산세교2 A-15BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(국민임대 694세대, 25층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 20,149.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001579761496942000",
+   "notice_no": "국토교통부고시 제2020-37호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-1BL",
+   "project_name": "오산세교2 A-1BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761496942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-981",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-981호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761496942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761496942000.txt",
+     "lines": [
+      10,
+      12
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(오산세교2 A-1BL 등 3개블록)",
+      "보금자리주택건설사업계획, 국토해양부고시 제2009-981호(2009.10.09.)로 승인 고시된 오산세교2 택지"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001579761496942000",
+   "notice_no": "국토교통부고시 제2020-37호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-4BL",
+   "project_name": "오산세교2 A-4BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761496942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 1,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A4",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-981",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-981호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761496942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761496942000.txt",
+     "lines": [
+      10,
+      12
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(오산세교2 A-1BL 등 3개블록)",
+      "보금자리주택건설사업계획, 국토해양부고시 제2009-981호(2009.10.09.)로 승인 고시된 오산세교2 택지"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001579761496942000",
+   "notice_no": "국토교통부고시 제2020-37호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "B-2BL",
+   "project_name": "오산세교2 B-2BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761496942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 2,
+   "district": "오산세교2",
+   "project_id": "오산세교2|B2",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-981",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-981호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761496942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761496942000.txt",
+     "lines": [
+      10,
+      12
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(오산세교2 A-1BL 등 3개블록)",
+      "보금자리주택건설사업계획, 국토해양부고시 제2009-981호(2009.10.09.)로 승인 고시된 오산세교2 택지"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "event_type": "변경승인",
+   "district_label": "오산세교2",
+   "block": "A-15BL",
+   "project_name": "오산세교2 A-15BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A15",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 694.0,
+     "current_before": 694.0,
+     "current_after": 694.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 20149.0,
+     "current_before": 20149.0,
+     "current_after": 20149.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 20149.0,
+     "current_before": 20149.0,
+     "current_after": 20149.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 50721.23,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001562302758835000",
+    "notice_no": "국토교통부고시 제2019-362호",
+    "date": "2019-07-09",
+    "target_index": 0,
+    "district": "오산세교2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      142,
+      144
+     ],
+     "excerpts": [
+      "오산세교2 A-15BL     경기도 오산시",
+      "아파트 3개동(국민임대 694호)        118,520,275 `19.06",
+      "17    공공주택건설사업       궐동·금암동·가장동·서 20,149         20,149"
+     ]
+    },
+    {
+     "content_id": "00000000000000001562302758835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001562302758835000.txt",
+     "lines": [
+      25,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(오산세교2 A-15BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(국민임대 694세대, 25층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 20,149.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001607498895608000",
+   "notice_no": "국토교통부고시 제2020-918호",
+   "date": "2020-12-11",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-11BL",
+   "project_name": "오산세교2 택지개발사업지구 내 A-11BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001607498894654000&tocId=00000000000000001607498895608000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-918%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-11BL%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A11",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-878",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-878호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001607498895608000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001607498895608000.txt",
+     "lines": [
+      13,
+      14
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인취소(오산세교2 A-11BL)",
+      "국토교통부고시제2013-878호(2013.12.30)로 승인 고시된 오산세교2 택지개발사업지구 내 A-11BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001607498895643000",
+   "notice_no": "국토교통부고시 제2020-919호",
+   "date": "2020-12-11",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "A-11BL",
+   "project_name": "오산세교2 A-11BL 공공주택 건설사업(국민+영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001607498894654000&tocId=00000000000000001607498895643000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-919%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-11BL%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A11",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-918호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001607498895643000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001607498895643000.txt",
+     "lines": [
+      13,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인취소(오산세교2 A-11BL)",
+      "마. 사업규모          아파트 5개동 612호(국민 516, 영구 96세대) 및 부대․복리시설       -",
+      "나. 사업면적(㎡)                        21,999.00                    -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609466312489000",
+   "notice_no": "국토교통부고시 제2020-1158호",
+   "date": "2021-01-04",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "A-6BL",
+   "project_name": "오산세교2 A-6BL 공공주택 건설사업(행복+영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312489000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1158%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-6BL%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609466312489000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312489000.txt",
+     "lines": [
+      35,
+      57
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(오산세교2 A-6BL)",
+      "마. 사업규모           아파트 6개동 863호(행복 603, 영구 260세대) 및 부대․복리시설       -",
+      "나. 사업면적(㎡)                         24,233.00                     -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609824000771000",
+   "target_index": 0,
+   "district": "오산세교2",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "reason": "취소 고시 본문 최상단이 2013-875호로 승인된 오산세교2 A-6BL 보금자리주택 사업계획(2017-01-01 이전)을 승인 취소한다고 밝힌다. 기준 기간 내 선행이 없어 범위 밖 선행으로 처리한다. 카드의 '선행 승인번호 인용 없음' 사유는 맞지 않는다. 회차 1/1은 A-11BL 자동 판정과 같은 규칙이다. 주의: 같은 블록의 자동 최초 2020-1158(1/0)이 이 취소보다 앞 행으로 있다. 취소는 유형 변경(10년공임 → 행복주택+영구임대) 사유이므로 취소 뒤 새 승인은 2/0이 맞을 가능성이 있다. 자동 행은 건드리지 않았고 주 세션에서 확인 필요.",
+   "basis": "본문 최상단 인용 2013-875호(범위 밖), 기준 기간 내 선행 없음.",
+   "predecessor": null,
+   "cited_notice_no": "국토교통부고시 제2013-875호",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2013-875호",
+     "date": "2013",
+     "relation": "본문 최상단 인용 승인(2017-01-01 이전, 범위 밖)"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824000771000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824000771000.txt",
+     "lines": [
+      31,
+      55
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-1183호",
+      "                     공공주택건설 사업계획 승인 취소(오산세교2 A-6BL)",
+      " 국토교통부고시제2013-875호로 승인 고시된 오산세교2 택지개발사업기주 내 A-6BL 보금자리주택",
+      "건설사업계획에 대하여 『공공주택 특별법』제55조에 따라 승인 취소하였기에 다음과 같이 고시합니",
+      "      계속적인 시행 불가능(유형변경 : 10년공임 → 행복주택+영구임대)"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-1183호",
+   "date": "2021-01-06",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824000771000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1183%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-6BL%29",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-6BL",
+   "project_name": "오산세교2 택지개발지구 내 A-6BL 보금자리주택건설사업"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인",
+   "district_label": "오산세교2",
+   "block": "A-15BL",
+   "project_name": "오산세교2 A-15BL 공공주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A15",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 694.0,
+     "current_before": 694.0,
+     "current_after": 694.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 20149.0,
+     "current_before": 20149.0,
+     "current_after": 20149.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 20149.0,
+     "current_before": 20149.0,
+     "current_after": 20149.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 50721.23,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001603690752265000",
+    "notice_no": "국토교통부고시 제2020-756호",
+    "date": "2020-10-28",
+    "target_index": 0,
+    "district": "오산세교2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(오산세교2 A-15 등 30개 블록)",
+      "택 건설사업                 일원                                  694호) 및 부대복리시설",
+      "20,149.00 20,149.00                         ∼       ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      142,
+      144
+     ],
+     "excerpts": [
+      "오산세교2 A-15BL     경기도 오산시",
+      "아파트 3개동(국민임대 694호)        118,520,275 `19.06",
+      "17    공공주택건설사업       궐동·금암동·가장동·서 20,149         20,149"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001629176469181000",
+   "target_index": 0,
+   "district": "오산세교2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "경미한 변경신고(차수 유지)다. 본문 기정 값(세대 694, 사업·대지면적 20,149, 연면적 50,721.23, 사업기간 2019.06~2022.07)이 선행 2021-866호 변경 후 값과 맞는다. 2021-866호는 A-15BL 사업기간을 '21.12 → '22.07로 바꿨다. 본문은 선행 고시번호를 인용하지 않으므로 값 일치로 연결했다. 연면적 증 34.16은 같은 고시 안의 증감 표시다.",
+   "basis": "인용 없음. 세대·사업면적·대지면적·사업기간 일치 및 연면적 기정값 일치 (선행 연면적은 2019-362호 값 유지).",
+   "predecessor": {
+    "content_id": "I0000000000000001623396604496000",
+    "notice_no": "국토교통부고시 제2021-866호",
+    "date": "2021-06-16",
+    "district": "오산세교2",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 694,
+     "current_pre": 694,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 20149,
+     "current_pre": 20149,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 20149,
+     "current_pre": 20149,
+     "match": true
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2022.07",
+     "current_pre": "2022.07",
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 50721.23,
+     "current_pre": 50721.23,
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001629176469181000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001629176469181000.txt",
+     "lines": [
+      1,
+      30
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1028호",
+      "1. 사 업 명 : 오산세교2 A-15BL 공공주택건설사업(국민임대)",
+      "        공공주택건설 사업계획 경미한 변경 신고 고시(오산세교2 A-15BL)",
+      "라. 연면적(m²)                50,721.23               50,755.39        (증)34.16",
+      "라. 연면적(m²)                50,721.23               50,755.39        (증)34.16",
+      "5. 사업기간 : 2019.06 ∼ 2022. 07."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      1,
+      25
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-866호",
+      "         공공주택건설 사업계획 변경승인(오산세교2 A-15 등 30개 블록)",
+      "A-15BL 공공주    경기도 오산시 탑동 산 15-9번지                           아파트 3개동(국민임대",
+      "                                      20,149.00 20,149.00                         ∼       ∼",
+      " 택 건설사업                 일원                                  694호) 및 부대복리시설",
+      "                                                                                '21.12. '22.07."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-1028호",
+   "date": "2021-08-20",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001629269782686000&tocId=I0000000000000001629176469181000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15BL%29",
+   "event_type": "경미한 변경",
+   "district_label": "오산세교2",
+   "block": "A-15BL",
+   "project_name": "오산세교2 A-15BL 공공주택건설사업(국민임대)",
+   "project_id": "오산세교2|A15"
+  },
+  {
+   "content_id": "I0000000000000001672278887227000",
+   "notice_no": "국토교통부고시 제2022-882호",
+   "date": "2023-01-03",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-12BL",
+   "project_name": "오산세교2 택지개발사업지구 내 A-12BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672375465150000&tocId=I0000000000000001672278887227000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-882%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-12BL%29%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A12",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-880",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-880호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672278887227000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672278887227000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2013-880호(2013.12.30)로 승인 고시된 오산세교2 택지개발사업지구 내 A-12BL",
+      "국토교통부고시 제2013-880호(2013.12.30)로 승인 고시된 오산세교2 택지개발사업지구 내 A-12BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001672279169576000",
+   "notice_no": "국토교통부고시 제2022-883호",
+   "date": "2023-01-03",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "A-12BL",
+   "project_name": "오산세교2 A-12BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672375465150000&tocId=I0000000000000001672279169576000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-883%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-12BL%29%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A12",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2022-882호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672279169576000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672279169576000.txt",
+     "lines": [
+      2,
+      19
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 오산세교2 택지개발지구 내 A-12BL 공공주택건설 사업계",
+      "ㅇ 사 업 규 모 : 아파트 7개동(공공분양 435호, 15∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 21,787.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733105618639000",
+   "notice_no": "국토교통부고시 제2024-700호",
+   "date": "2024-12-06",
+   "event_type": "변경승인",
+   "district_label": "오산세교2",
+   "block": "A-12BL",
+   "project_name": "",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733105618639000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-700%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A12",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 435.0,
+     "current_before": null,
+     "current_after": 433.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21787.0,
+     "current_before": 21787.0,
+     "current_after": 21787.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21787.0,
+     "current_before": 21787.0,
+     "current_after": 21787.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 57746.92,
+     "current_before": 57746.92,
+     "current_after": 57769.66
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001672279169576000",
+    "notice_no": "국토교통부고시 제2022-883호",
+    "date": "2023-01-03",
+    "target_index": 0,
+    "district": "오산세교2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733105618639000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733105618639000.txt",
+     "lines": [
+      2,
+      54
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 오산세교2 택지개발지구 내 A-12BL 민간참여 공공주택",
+      "나. 사업면적(㎡)                21,787.00                좌동                -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001672279169576000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672279169576000.txt",
+     "lines": [
+      2,
+      19
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 오산세교2 택지개발지구 내 A-12BL 공공주택건설 사업계",
+      "ㅇ 사 업 규 모 : 아파트 7개동(공공분양 435호, 15∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 21,787.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733988650182000",
+   "notice_no": "국토교통부고시 제2024-778호",
+   "date": "2024-12-17",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-11BL",
+   "project_name": "오산세교2 A-11BL 공공주택 건설사업(국민+영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734073943751000&tocId=I0000000000000001733988650182000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-778%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A11",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-919호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001607498895643000",
+    "notice_no": "국토교통부고시 제2020-919호",
+    "date": "2020-12-11",
+    "target_index": 0,
+    "district": "오산세교2"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733988650182000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733988650182000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-919호(2020.12.11.)로 승인 고시된 오산세교2 A-11BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001607498895643000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001607498895643000.txt",
+     "lines": [
+      13,
+      13
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인취소(오산세교2 A-11BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733988846143000",
+   "notice_no": "국토교통부고시 제2024-779호",
+   "date": "2024-12-18",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "A-11BL",
+   "project_name": "오산세교2 A-11BL 공공주택 건설사업(분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734333185355000&tocId=I0000000000000001733988846143000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-779%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A11",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 3,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-778호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733988846143000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733988846143000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 오산세교2 택지개발사업 내 A-11BL 공공주택건설(분양전환",
+      "ㅇ 사 업 규 모 : 아파트 5개동(총 399세대, 지하2층, 지상 17～23층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 21,999.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001744872654530000",
+   "notice_no": "국토교통부고시 제2025-201호",
+   "date": "2025-04-22",
+   "event_type": "경미한 변경",
+   "district_label": "오산세교2지구",
+   "block": "A-12BL",
+   "project_name": "오산세교2 A-12BL 민간참여 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001744961459797000&tocId=I0000000000000001744872654530000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-201%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A12",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 433.0,
+     "current_before": 433.0,
+     "current_after": 433.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21787.0,
+     "current_before": 21787.0,
+     "current_after": 21843.1
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21787.0,
+     "current_before": 21787.0,
+     "current_after": 21843.1
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 57769.66,
+     "current_before": 57769.66,
+     "current_after": 57802.38
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001733105618639000",
+    "notice_no": "국토교통부고시 제2024-700호",
+    "date": "2024-12-06",
+    "target_index": 0,
+    "district": "오산세교2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001744872654530000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001744872654530000.txt",
+     "lines": [
+      2,
+      63
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항 및『주택법』제15조제4항의 규정에 따라 오산세교2 택지개발지구",
+      "마. 사업규모             (공공분양 433호, 14～25층)     좌동            -",
+      "나. 사업면적(㎡)                21,787.00       21,843.10   증 56.10"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001733105618639000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733105618639000.txt",
+     "lines": [
+      2,
+      62
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 오산세교2 택지개발지구 내 A-12BL 민간참여 공공주택",
+      "마. 사업규모             (공공분양 435호, 15～25층)    (공공분양 433호, 14～25층)",
+      "나. 사업면적(㎡)                21,787.00                좌동                -"
+     ]
+    }
+   ]
+  }
+ ]
+}

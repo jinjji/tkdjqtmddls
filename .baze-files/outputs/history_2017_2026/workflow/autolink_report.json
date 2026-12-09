@@ -2,22 +2,23 @@
  "districts": 524,
  "rows_resolved": 1494,
  "rows_unresolved": 1268,
- "districts_fully_resolved": 134,
+ "districts_fully_resolved": 138,
  "by_status": {
   "이력 시작": 917,
-  "연결": 490,
-  "범위 밖 선행 고시": 87
+  "연결": 494,
+  "범위 밖 선행 고시": 83
  },
  "unresolved_reasons": {
-  "앞선 행 미해결": 472,
-  "기준 기간 내 선행 최초승인 없음": 373,
-  "값 대조 불충분": 199,
+  "앞선 행 미해결": 489,
+  "기준 기간 내 선행 최초승인 없음": 349,
+  "값 대조 불충분": 206,
   "블록 없음/혼재로 사업 구분 필요": 139,
-  "사이 날짜에 사업 구분이 불명한 다른 고시 존재": 24,
-  "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요": 22,
+  "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요": 23,
   "최초승인 앞에 열린 회차 존재": 19,
+  "사이 날짜에 사업 구분이 불명한 다른 고시 존재": 19,
   "취소 고시가 선행 승인번호를 인용하지 않음": 10,
   "본문에서 지구명 또는 값 줄을 찾지 못함": 5,
+  "기간 내 다른 고시와 기정값이 일치": 4,
   "같은 날 고시 순서 불명": 2,
   "취소 이후 새 승인 없이 변경 고시": 2,
   "정정 고시가 대상 고시번호를 인용하지 않음": 1
@@ -950,8 +951,8 @@
   },
   "서귀포성산": {
    "target_count": 5,
-   "resolved": 2,
-   "unresolved": 3
+   "resolved": 0,
+   "unresolved": 5
   },
   "서귀포중앙": {
    "target_count": 8,
@@ -1270,8 +1271,8 @@
   },
   "영덕영해": {
    "target_count": 4,
-   "resolved": 3,
-   "unresolved": 1
+   "resolved": 1,
+   "unresolved": 3
   },
   "영동부용": {
    "target_count": 2,
@@ -1575,13 +1576,13 @@
   },
   "인천석남 거북이기지": {
    "target_count": 3,
-   "resolved": 2,
-   "unresolved": 1
+   "resolved": 3,
+   "unresolved": 0
   },
   "인천석남 어울림센터": {
    "target_count": 2,
-   "resolved": 1,
-   "unresolved": 1
+   "resolved": 2,
+   "unresolved": 0
   },
   "인천신흥": {
    "target_count": 3,
@@ -1805,8 +1806,8 @@
   },
   "창원반계": {
    "target_count": 2,
-   "resolved": 2,
-   "unresolved": 0
+   "resolved": 1,
+   "unresolved": 1
   },
   "창원용원": {
    "target_count": 6,
@@ -1860,8 +1861,8 @@
   },
   "철원갈말2": {
    "target_count": 3,
-   "resolved": 2,
-   "unresolved": 1
+   "resolved": 3,
+   "unresolved": 0
   },
   "철원동송": {
    "target_count": 7,
@@ -1900,8 +1901,8 @@
   },
   "청주내덕": {
    "target_count": 2,
-   "resolved": 1,
-   "unresolved": 1
+   "resolved": 2,
+   "unresolved": 0
   },
   "청주동남": {
    "target_count": 12,
@@ -1980,8 +1981,8 @@
   },
   "태안평천3": {
    "target_count": 4,
-   "resolved": 3,
-   "unresolved": 1
+   "resolved": 4,
+   "unresolved": 0
   },
   "통영안정": {
    "target_count": 4,
