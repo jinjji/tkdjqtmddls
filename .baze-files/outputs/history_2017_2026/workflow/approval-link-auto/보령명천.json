@@ -1,18 +1,81 @@
 {
  "district": "보령명천",
  "target_count": 3,
- "records": [],
- "unresolved": [
+ "records": [
   {
    "content_id": "00000000000000001514538712020000",
+   "notice_no": "국토교통부고시 제2017-974호",
+   "date": "2018-01-02",
+   "event_type": "승인취소",
+   "district_label": "보령명천",
+   "block": "A-1BL",
+   "project_name": "보령명천 택지개발 사업지구 내 A-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538712020000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-974%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EB%B3%B4%EB%A0%B9%EB%AA%85%EC%B2%9C+%ED%83%9D%EC%A7%80%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%EC%A7%80%EA%B5%AC+%EB%82%B4+A-1BL%3E%29",
    "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "district": "보령명천",
+   "project_id": "보령명천|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-877",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-877호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538712020000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538712020000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(보령명천 택지개발 사업지구 내 A-1BL)",
+      "국토해양부 고시 제2013-877호(2013.12.30.)로 승인 고시된 보령명천 택지개발 사업지구 내 A-1BL"
+     ]
+    }
+   ]
   },
   {
    "content_id": "00000000000000001514538712119000",
+   "notice_no": "국토교통부고시 제2017-975호",
+   "date": "2018-01-02",
+   "event_type": "최초승인",
+   "district_label": "보령명천",
+   "block": "A-1블록",
+   "project_name": "보령명천지구 A1블럭 공공주택건설사업 (국민임대, 영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538712119000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-975%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EB%B3%B4%EB%A0%B9%EB%AA%85%EC%B2%9C+A-1%EB%B8%94%EB%9F%AD%3E%29",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
+   "district": "보령명천",
+   "project_id": "보령명천|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2017-974호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538712119000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538712119000.txt",
+     "lines": [
+      3,
+      30
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(보령명천 택지개발 사업지구 내 A-1BL)",
+      "나. 사 업 면 적 : 45,190.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
   {
    "content_id": "00000000000000001570522479031000",
    "target_index": 0,

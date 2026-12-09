@@ -3,6 +3,79 @@
  "target_count": 54,
  "records": [
   {
+   "content_id": "00000000000000001483689290122000",
+   "notice_no": "국토교통부고시 제2017-13호",
+   "date": "2017-01-10",
+   "event_type": "승인취소",
+   "district_label": "파주운정3",
+   "block": "A25BL",
+   "project_name": "파주운정3지구 A25BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483689253695000&tocId=00000000000000001483689290122000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-13%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A25BL%3E%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A25",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2014-911",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2014-911호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483689290122000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483689290122000.txt",
+     "lines": [
+      40,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인취소(파주운정3 A25BL)",
+      "국토해양부고시제2014-911호(2014.12.29.)로 승인 고시한 파주운정3 택지개발사업지구 내 A25BL 공"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001484184821382000",
+   "notice_no": "국토교통부고시 제2016-931호",
+   "date": "2017-01-12",
+   "event_type": "최초승인",
+   "district_label": "파주운정3",
+   "block": "A-25BL",
+   "project_name": "파주운정3 A-25B) 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484184791996000&tocId=00000000000000001484184821382000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-931%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A25",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2017-13호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001484184821382000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001484184821382000.txt",
+     "lines": [
+      29,
+      45
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 의거 파주운정3 택지개발지구 내 A-25BL 공공주택(행복",
+      "마. 사 업 규 모 : 아파트 4개동(1,000세대, 15～20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 32,092.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
    "content_id": "00000000000000001530576910431000",
    "notice_no": "국토교통부고시 제2018-397호",
    "date": "2018-07-04",
@@ -39,6 +112,78 @@
    "predecessor": null
   },
   {
+   "content_id": "00000000000000001546560843786000",
+   "notice_no": "국토교통부고시 제2018-1028호",
+   "date": "2019-01-07",
+   "event_type": "승인취소",
+   "district_label": "파주운정3",
+   "block": "A6BL",
+   "project_name": "파주운정3 택지개발사업지구 내 A6BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843786000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1028%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%E3%80%88%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A6BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A6",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-915",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-915호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843786000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843786000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(파주운정3 A6BL)",
+      "국토교통부고시 제2013-915호(2013.12.31.)로 승인 고시된 파주운정3 택지개발지구 내 A6BL 공공주"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001546560843829000",
+   "notice_no": "국토교통부고시 제2018-1029호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "파주운정3",
+   "block": "A6BL",
+   "project_name": "파주운정3 A6BL 공공주택건설사업(국민임대·영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843829000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1029%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A6BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2018-1028호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843829000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843829000.txt",
+     "lines": [
+      3,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(파주운정3 A6BL)",
+      "ㅇ 사 업 면 적 : 40,039.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
    "content_id": "00000000000000001546560843931000",
    "notice_no": "국토교통부고시 제2018-1030호",
    "date": "2019-01-07",
@@ -68,6 +213,78 @@
      "excerpts": [
       "공공주택건설 사업계획 승인(파주운정3 A37BL)",
       "ㅇ 사 업 면 적 : 61,162.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001556691557537000",
+   "notice_no": "국토교통부고시 제2019-203호",
+   "date": "2019-05-03",
+   "event_type": "승인취소",
+   "district_label": "파주운정3",
+   "block": "A24BL",
+   "project_name": "파주운정3 택지개발지구 내 A24BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001556691556606000&tocId=00000000000000001556691557537000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-203%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%E3%80%88%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A24BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A24",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-335",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-335호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001556691557537000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001556691557537000.txt",
+     "lines": [
+      98,
+      99
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(파주운정3 A24BL)",
+      "국토교통부고시 제2012-1091호(2013.01.08.) 및 국토교통부고시 제2016-335호(2016.06.03.)로 승인 고"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001556691557587000",
+   "notice_no": "국토교통부고시 제2019-204호",
+   "date": "2019-05-03",
+   "event_type": "최초승인",
+   "district_label": "파주운정3",
+   "block": "A24BL",
+   "project_name": "파주운정3 A24BL 공공주택건설사업(국민임대‧영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001556691556606000&tocId=00000000000000001556691557587000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-204%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A24BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A24",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2019-203호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001556691557587000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001556691557587000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 파주운정3 택지개발지구 내 A24BL 공공주택 건설사업",
+      "ㅇ 사 업 면 적 : 37,457.00㎡"
      ]
     }
    ],
@@ -140,6 +357,116 @@
       "공공주택건설 사업계획 승인(파주운정3 A34BL)",
       "ㅇ 사 업 규 모 : 아파트 12개동(1,448세대, 지하1층∼지상15층) 및 부대․복리시설",
       "ㅇ 사 업 면 적 : 57,055.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001608509782961000",
+   "notice_no": "국토교통부고시 제2020-996호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "파주운정3",
+   "block": "A17BL",
+   "project_name": "파주운정3 택지개발사업지구 내 A17BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782961000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-996%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95+%E8%88%8A+A17BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A17",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-335",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-335호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782961000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782961000.txt",
+     "lines": [
+      24,
+      24
+     ],
+     "excerpts": [
+      "국토교통부고시 제2016-335호(2016.6.10.)로 승인 고시된 파주운정3 택지개발사업지구 내 舊 A17BL",
+      "국토교통부고시 제2016-335호(2016.6.10.)로 승인 고시된 파주운정3 택지개발사업지구 내 舊 A17BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608509782961000",
+   "notice_no": "국토교통부고시 제2020-996호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "파주운정3",
+   "block": "A22BL",
+   "project_name": "파주운정3 택지개발사업지구 내 A22BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782961000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-996%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95+%E8%88%8A+A17BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 1,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A22",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-335",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-335호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782961000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782961000.txt",
+     "lines": [
+      24,
+      24
+     ],
+     "excerpts": [
+      "국토교통부고시 제2016-335호(2016.6.10.)로 승인 고시된 파주운정3 택지개발사업지구 내 舊 A17BL",
+      "국토교통부고시 제2016-335호(2016.6.10.)로 승인 고시된 파주운정3 택지개발사업지구 내 舊 A17BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609892709769000",
+   "notice_no": "국토교통부고시 제2020-1219호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "파주운정3",
+   "block": "A-17BL",
+   "project_name": "파주운정3 A-17BL 공동주택 건설공사 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709769000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1219%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A-17BL%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A17",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-996호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709769000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709769000.txt",
+     "lines": [
+      27,
+      44
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(파주운정3 A-17BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(660세대, 15∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 32,930.00㎡"
      ]
     }
    ],
@@ -421,6 +748,210 @@
    "predecessor": null
   },
   {
+   "content_id": "I0000000000000001641027686976000",
+   "notice_no": "국토교통부고시 제2021-1542호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "파주운정3",
+   "block": "A22BL",
+   "project_name": "파주운정3 A22BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641027686976000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A22BL%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A22",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-996호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641027686976000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641027686976000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(파주운정3 A22BL)",
+      "ㅇ 사 업 규 모 : 아파트 10개동(642세대, 13～20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 35,392.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001677815495249000",
+   "notice_no": "국토교통부고시 제2023-127호",
+   "date": "2023-03-08",
+   "event_type": "변경승인",
+   "district_label": "파주운정3",
+   "block": "A22BL",
+   "project_name": "(변경없음) : 파주운정3 A22BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001678080304148000&tocId=I0000000000000001677815495249000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-127%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A22BL%29%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A22",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 642.0,
+     "current_before": 642.0,
+     "current_after": 642.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35392.0,
+     "current_before": 35392.0,
+     "current_after": 35392.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35392.0,
+     "current_before": 35392.0,
+     "current_after": 35392.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 108554.22,
+     "current_before": 108554.22,
+     "current_after": 108604.9
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001641027686976000",
+    "notice_no": "국토교통부고시 제2021-1542호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "파주운정3"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001677815495249000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001677815495249000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 파주운정3 택지개발지구 내 A22BL 공공주택건설 사업",
+      "아파트 10개동(642세대 13~20층)",
+      "사업면적             35,392.00㎡             좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641027686976000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641027686976000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(파주운정3 A22BL)",
+      "ㅇ 사 업 규 모 : 아파트 10개동(642세대, 13～20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 35,392.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001684995675226000",
+   "notice_no": "국토교통부고시 제2023-268호",
+   "date": "2023-05-31",
+   "event_type": "변경승인",
+   "district_label": "파주운정3",
+   "block": "A-17BL",
+   "project_name": "파주운정3 A-17BL 공동주택 건설공사(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001685074666520000&tocId=I0000000000000001684995675226000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-268%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84+A-3BL+%EB%93%B1+4%EA%B0%9C+%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A17",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 660.0,
+     "current_before": 660.0,
+     "current_after": 660.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 32930.0,
+     "current_before": 32930.0,
+     "current_after": 32930.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 32930.0,
+     "current_before": 32930.0,
+     "current_after": 32930.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 91179.3,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609892709769000",
+    "notice_no": "국토교통부고시 제2020-1219호",
+    "date": "2021-01-07",
+    "target_index": 0,
+    "district": "파주운정3"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001684995675226000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001684995675226000.txt",
+     "lines": [
+      26,
+      28
+     ],
+     "excerpts": [
+      "파주운정3 A-17BL 파주운정3                                                          사장     사업승인 사업승인",
+      "(660세대,",
+      "공동주택 건설공사 택지개발사업지구 내 32,930.00 32,930.00                             LH   직무대행 이한준 고시일∼ 고시일∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609892709769000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709769000.txt",
+     "lines": [
+      27,
+      44
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(파주운정3 A-17BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(660세대, 15∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 32,930.00㎡"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "I0000000000000001704951970391000",
    "notice_no": "국토교통부고시 제2024-38호",
    "date": "2024-01-16",
@@ -586,19 +1117,93 @@
      ]
     }
    ]
+  },
+  {
+   "content_id": "I0000000000000001770880609925000",
+   "notice_no": "국토교통부고시 제2026-88호",
+   "date": "2026-02-20",
+   "event_type": "변경승인",
+   "district_label": "파주운정3",
+   "block": "A22BL",
+   "project_name": "파주운정3지구 A22BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001770966258140000&tocId=I0000000000000001770880609925000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-88%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%953+A22BL%29%29",
+   "target_index": 0,
+   "district": "파주운정3",
+   "project_id": "파주운정3|A22",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 642.0,
+     "current_before": 642.0,
+     "current_after": 642.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35392.0,
+     "current_before": 35392.0,
+     "current_after": 35392.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35392.0,
+     "current_before": 35392.0,
+     "current_after": 35392.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 108604.9,
+     "current_before": 108604.9,
+     "current_after": 108604.9
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001677815495249000",
+    "notice_no": "국토교통부고시 제2023-127호",
+    "date": "2023-03-08",
+    "target_index": 0,
+    "district": "파주운정3"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001770880609925000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001770880609925000.txt",
+     "lines": [
+      2,
+      31
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 파주운정3 택지개발지구 내 A22BL 공공주택 건설사업",
+      "아파트 10개동(642세대 13~20층)",
+      "나. 사업면적(㎡)              35,392.00㎡               좌동            -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001677815495249000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001677815495249000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 파주운정3 택지개발지구 내 A22BL 공공주택건설 사업",
+      "아파트 10개동(642세대 13~20층)",
+      "사업면적             35,392.00㎡             좌 동"
+     ]
+    }
+   ]
   }
  ],
  "unresolved": [
-  {
-   "content_id": "00000000000000001483689290122000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001484184821382000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
   {
    "content_id": "00000000000000001484554098532000",
    "target_index": 0,
@@ -625,16 +1230,6 @@
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
-   "content_id": "00000000000000001546560843786000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001546560843829000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "00000000000000001546932583204000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
@@ -647,7 +1242,7 @@
   {
    "content_id": "00000000000000001554276954472000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "00000000000000001554276954568000",
@@ -655,19 +1250,9 @@
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
-   "content_id": "00000000000000001556691557537000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001556691557587000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "00000000000000001576039803594000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "00000000000000001577951816212000",
@@ -682,17 +1267,7 @@
   {
    "content_id": "00000000000000001603690752265000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001608509782961000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001608509782961000",
-   "target_index": 1,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "00000000000000001609824001169000",
@@ -706,11 +1281,6 @@
   },
   {
    "content_id": "00000000000000001609892709516000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001609892709769000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
@@ -737,12 +1307,7 @@
   {
    "content_id": "I0000000000000001640738375641000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "I0000000000000001641027686976000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001642663508343000",
@@ -760,24 +1325,14 @@
    "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   },
   {
-   "content_id": "I0000000000000001677815495249000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "I0000000000000001684995675226000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "I0000000000000001700700720010000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001713767965258000",
    "target_index": 1,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001713767965258000",
@@ -787,22 +1342,17 @@
   {
    "content_id": "I0000000000000001735535699395000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001735535926354000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001737074264859000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 1) 또는 선행 인용 없음"
-  },
-  {
-   "content_id": "I0000000000000001770880609925000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   }
  ]
 }

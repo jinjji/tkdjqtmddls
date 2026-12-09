@@ -72,6 +72,43 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001579761496788000",
+   "notice_no": "국토교통부고시 제2020-33호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "군산신역세권",
+   "block": "D-1BL",
+   "project_name": "군산신역세권 택지개발사업지구 내 D-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761496788000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-33%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EA%B5%B0%EC%82%B0%EC%8B%A0%EC%97%AD%EC%84%B8%EA%B6%8C+%E8%88%8A+D-1BL%3E%29",
+   "target_index": 0,
+   "district": "군산신역세권",
+   "project_id": "군산신역세권|D1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2010-1074",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-1074호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761496788000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761496788000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(군산신역세권 舊 D-1BL)",
+      "국토해양부고시 제2010-1074호(2011.1.4.)로 승인 고시된 군산신역세권 택지개발사업지구 내 舊"
+     ]
+    }
+   ]
   }
  ],
  "unresolved": [
@@ -84,11 +121,6 @@
    "content_id": "00000000000000001540540344099000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001579761496788000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
    "content_id": "00000000000000001584520833335000",

@@ -116,13 +116,29 @@ def has_number(cid, value):
 LAND = re.compile(r"공부\s*(?:면적|편입)|편입\s*면적|토지\s*(?:조서|명세)|지\s*목.*(?:공부|편입)")
 
 
-def has_land_schedule(cid):
-    return bool(find_line(cid, lambda line: LAND.search(line)))
+HEADER = re.compile(r"◉\s*국토교통부\s*고시\s*제\s*(\d{4})\s*-\s*(\d+)\s*호")
 
 
-def cited_numbers(cid):
+def own_lines(cid, notice_no):
+    """같은 관보 면에 붙은 다른 고시를 빼고, 이 고시 머리글부터 다음 고시 머리글 전까지만 돌려준다."""
     _, lines = lines_of(cid)
-    return {f"{y}-{n}" for y, n in NOTICE_REF.findall("\n".join(lines[:60]))}
+    want = short_no(notice_no)
+    starts = [(n, f"{m.group(1)}-{m.group(2)}") for n, line in enumerate(lines)
+              for m in [HEADER.search(line)] if m]
+    mine = [n for n, no in starts if no == want]
+    if not mine:
+        return lines
+    begin = mine[0]
+    end = next((n for n, _ in starts if n > begin), len(lines))
+    return lines[begin:end]
+
+
+def has_land_schedule(cid, notice_no):
+    return any(LAND.search(line) for line in own_lines(cid, notice_no))
+
+
+def cited_numbers(cid, notice_no):
+    return {f"{y}-{n}" for y, n in NOTICE_REF.findall("\n".join(own_lines(cid, notice_no)[:80]))}
 
 
 def short_no(notice_no):
@@ -246,7 +262,7 @@ def process_chain(group, ckey, rows, labels, resolved, unresolved, unscoped=()):
             continue
         event = row["event_type"]
         cid = row["content_id"]
-        refs = cited_numbers(cid)
+        refs = cited_numbers(cid, row["notice_no"])
 
         def fail(reason):
             nonlocal broken
@@ -349,7 +365,7 @@ def process_chain(group, ckey, rows, labels, resolved, unresolved, unscoped=()):
             last = row
             continue
         # 변경승인 / 경미한 변경
-        if has_land_schedule(cid) and has_land_schedule(last["content_id"]):
+        if has_land_schedule(cid, row["notice_no"]) and has_land_schedule(last["content_id"], last["notice_no"]):
             fail("양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요")
             continue
         comparisons, match, conflict = compare(state, row)

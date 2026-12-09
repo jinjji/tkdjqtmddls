@@ -75,6 +75,163 @@
    "predecessor": null
   },
   {
+   "content_id": "00000000000000001539563648705000",
+   "notice_no": "국토교통부고시 제2018-608호",
+   "date": "2018-10-16",
+   "event_type": "승인취소",
+   "district_label": "양주옥정",
+   "block": "A-4(1)BL",
+   "project_name": "양주옥정 택지개발사업지구내 A-4(1)BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001539563638232000&tocId=00000000000000001539563648705000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-608%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%E3%80%88%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95+A-4%281%29BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "양주옥정",
+   "project_id": "양주옥정|A41",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2011-874",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-874호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001539563648705000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001539563648705000.txt",
+     "lines": [
+      70,
+      71
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인취소(양주옥정 A-4(1)BL)",
+      "국토해양부 고시 제2011-874호(‘12.01.03)호로 승인 고시한 양주옥정 택지개발사업지구내 A-4(1)BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001539563648818000",
+   "notice_no": "국토교통부고시 제2018-609호",
+   "date": "2018-10-16",
+   "event_type": "최초승인",
+   "district_label": "양주옥정",
+   "block": "A-4(1)BL",
+   "project_name": "양주옥정 A-4(1)BL 아파트 건설공사 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001539563638232000&tocId=00000000000000001539563648818000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-609%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95+A-4%281%29BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "양주옥정",
+   "project_id": "양주옥정|A41",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2018-608호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001539563648818000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001539563648818000.txt",
+     "lines": [
+      9,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(양주옥정 A-4(1)BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(1,409세대, 29층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 62,164.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001583987503965000",
+   "notice_no": "국토교통부고시 제2020-268호",
+   "date": "2020-03-16",
+   "event_type": "변경승인",
+   "district_label": "양주옥정",
+   "block": "A-4(1)BL",
+   "project_name": "양주옥정지구 A-4(1)BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001583987503417000&tocId=00000000000000001583987503965000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-268%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95%EC%A7%80%EA%B5%AC+A-4%281%29BL%3E%29",
+   "target_index": 0,
+   "district": "양주옥정",
+   "project_id": "양주옥정|A41",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1409.0,
+     "current_before": 1409.0,
+     "current_after": 1409.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 62164.0,
+     "current_before": 62164.0,
+     "current_after": 62164.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 62164.0,
+     "current_before": 62164.0,
+     "current_after": 62164.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 163346.84,
+     "current_before": 163346.84,
+     "current_after": 167662.21
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001539563648818000",
+    "notice_no": "국토교통부고시 제2018-609호",
+    "date": "2018-10-16",
+    "target_index": 0,
+    "district": "양주옥정"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001583987503965000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001583987503965000.txt",
+     "lines": [
+      72,
+      94
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(양주옥정지구 A-4(1)BL)",
+      "아파트 12개동(1,409세대,",
+      "나. 사업면적(㎡)                     62,164.00          좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001539563648818000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001539563648818000.txt",
+     "lines": [
+      9,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(양주옥정 A-4(1)BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(1,409세대, 29층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 62,164.00㎡"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001608187535289000",
    "notice_no": "국토교통부고시 제2020-982호",
    "date": "2020-12-21",
@@ -225,6 +382,90 @@
       "공공주택(행복주택)건설사업계획 승인 및 지형도면 고시(양주옥정 A-25BL)",
       "ㅇ 사 업 규 모 : 아파트 8개동(행복주택 1,215세대, 7∼25층 이하) 및 부대‧복리시설",
       "ㅇ 사 업 면 적 : 51,723.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001655265839165000",
+   "notice_no": "국토교통부고시 제2022-335호",
+   "date": "2022-06-20",
+   "event_type": "변경승인",
+   "district_label": "양주옥정",
+   "block": "A-4(1)BL",
+   "project_name": "양주옥정 A-4(1)BL 공공주택 건설사업 (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001655359440194000&tocId=I0000000000000001655265839165000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95+A-4%281%29BL%29",
+   "target_index": 0,
+   "district": "양주옥정",
+   "project_id": "양주옥정|A41",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1409.0,
+     "current_before": 1409.0,
+     "current_after": 1409.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 62164.0,
+     "current_before": 62164.0,
+     "current_after": 62164.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 62164.0,
+     "current_before": 62164.0,
+     "current_after": 62164.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 167662.21,
+     "current_before": 167662.21,
+     "current_after": 167610.01
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001583987503965000",
+    "notice_no": "국토교통부고시 제2020-268호",
+    "date": "2020-03-16",
+    "target_index": 0,
+    "district": "양주옥정"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001655265839165000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001655265839165000.txt",
+     "lines": [
+      3,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(양주옥정 A-4(1)BL)",
+      "아파트 12개동(1,409세대,",
+      "나. 사업면적(m²)            62,164.00             좌 동             -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001583987503965000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001583987503965000.txt",
+     "lines": [
+      72,
+      94
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(양주옥정지구 A-4(1)BL)",
+      "아파트 12개동(1,409세대,",
+      "나. 사업면적(㎡)                     62,164.00          좌 동"
      ]
     }
    ]
@@ -401,26 +642,6 @@
    "content_id": "00000000000000001484554098532000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001539563648705000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001539563648818000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001583987503965000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "I0000000000000001655265839165000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
    "content_id": "I0000000000000001701940987063000",

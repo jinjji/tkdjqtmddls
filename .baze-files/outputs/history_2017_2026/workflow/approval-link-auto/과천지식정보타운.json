@@ -39,6 +39,132 @@
    "predecessor": null
   },
   {
+   "content_id": "00000000000000001501228295465000",
+   "notice_no": "국토교통부고시 제2017-507호",
+   "date": "2017-08-01",
+   "event_type": "승인취소",
+   "district_label": "과천지식정보타운",
+   "block": "S10BL",
+   "project_name": "과천지식정보타운 공공주택지구 내 S10BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001501228239508000&tocId=00000000000000001501228295465000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-507%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EA%B3%BC%EC%B2%9C%EC%A7%80%EC%8B%9D%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4+S10BL%3E%29",
+   "target_index": 0,
+   "district": "과천지식정보타운",
+   "project_id": "과천지식정보타운|S10",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2014-923",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2014-923호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001501228295465000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001501228295465000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(과천지식정보타운 S10BL)",
+      "국토교통부고시 제2014-923호(2015.01.12.)로 승인 고시된 과천지식정보타운 공공주택지구 내"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001501228295621000",
+   "notice_no": "국토교통부고시 제2017-508호",
+   "date": "2017-08-01",
+   "event_type": "최초승인",
+   "district_label": "과천지식정보타운",
+   "block": "S10BL",
+   "project_name": "과천지식정보타운 S10BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001501228239508000&tocId=00000000000000001501228295621000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-508%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EA%B3%BC%EC%B2%9C%EC%A7%80%EC%8B%9D%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4+S10BL%3E%29",
+   "target_index": 0,
+   "district": "과천지식정보타운",
+   "project_id": "과천지식정보타운|S10",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2017-507호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001501228295621000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001501228295621000.txt",
+     "lines": [
+      3,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(과천지식정보타운 S10BL)",
+      "마. 사 업 규 모 : 아파트 4개동(영구,국민임대 610세대, 17∼25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 18,308.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001611212908969000",
+   "notice_no": "국토교통부고시 제2020-721호",
+   "date": "2020-10-19",
+   "event_type": "승인취소",
+   "district_label": "과천지식정보타운",
+   "block": "S10BL",
+   "project_name": "과천지식정보타운 S10BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001602725733507000&tocId=00000000000000001611212908969000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-721%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%28%EA%B3%BC%EC%B2%9C%EC%A7%80%EC%8B%9D%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4+S10BL%29",
+   "target_index": 0,
+   "district": "과천지식정보타운",
+   "project_id": "과천지식정보타운|S10",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2017-508호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001501228295621000",
+    "notice_no": "국토교통부고시 제2017-508호",
+    "date": "2017-08-01",
+    "target_index": 0,
+    "district": "과천지식정보타운"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001611212908969000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001611212908969000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인취소(과천지식정보타운 S10BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001501228295621000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001501228295621000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(과천지식정보타운 S10BL)"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001606356433824000",
    "notice_no": "국토교통부고시 제2020-850호",
    "date": "2020-11-27",
@@ -72,19 +198,45 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609288021068000",
+   "notice_no": "국토교통부고시 제2020-1144호",
+   "date": "2020-12-31",
+   "event_type": "최초승인",
+   "district_label": "과천지식정보타운",
+   "block": "S10BL",
+   "project_name": "과천지식정보타운 S10BL 공공주택건설사업(통합공공임대주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288021068000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1144%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B3%BC%EC%B2%9C%EC%A7%80%EC%8B%9D%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4+S10BL%29",
+   "target_index": 0,
+   "district": "과천지식정보타운",
+   "project_id": "과천지식정보타운|S10",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 3,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-721호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288021068000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288021068000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(과천지식정보타운 S10BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(통합공공임대주택 605세대 21층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 18,308.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
   }
  ],
  "unresolved": [
-  {
-   "content_id": "00000000000000001501228295465000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001501228295621000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
   {
    "content_id": "00000000000000001504774044048000",
    "target_index": 0,
@@ -191,16 +343,6 @@
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
-   "content_id": "00000000000000001609288021068000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001611212908969000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "I0000000000000001624413435557000",
    "target_index": 0,
    "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
@@ -223,7 +365,7 @@
   {
    "content_id": "I0000000000000001675729589398000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001681199017356000",

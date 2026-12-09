@@ -1,12 +1,44 @@
 {
  "district": "인천용마루",
  "target_count": 1,
- "records": [],
- "unresolved": [
+ "records": [
   {
    "content_id": "00000000000000001483948505404000",
+   "notice_no": "국토교통부고시 제2017-24호",
+   "date": "2017-01-11",
+   "event_type": "변경승인",
+   "district_label": "인천용마루",
+   "block": "3BL",
+   "project_name": "인천용마루 주거환경개선 사업지구 내 3BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483948463008000&tocId=00000000000000001483948505404000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-24%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EC%9A%A9%EB%A7%88%EB%A3%A8+3BL%3E%29",
    "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "district": "인천용마루",
+   "project_id": "인천용마루|3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-354",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-354호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483948505404000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483948505404000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경 승인(인천용마루 3BL)",
+      "『공공주택건설 등에 관한 특별법』제35조 제1항의 규정에 의거 국토교통부고시 제2016-354호로 고"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "unresolved": []
 }

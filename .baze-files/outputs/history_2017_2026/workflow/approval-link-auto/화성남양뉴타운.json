@@ -3,6 +3,79 @@
  "target_count": 17,
  "records": [
   {
+   "content_id": "00000000000000001529646496864000",
+   "notice_no": "국토교통부고시 제2018-361호",
+   "date": "2018-06-26",
+   "event_type": "승인취소",
+   "district_label": "화성남양뉴타운",
+   "block": "B-6블록",
+   "project_name": "화성남양뉴타운 도시개발사업지구 내 B-6블록 보금자리주택건설사업(공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001529646493872000&tocId=00000000000000001529646496864000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-361%ED%98%B8%28%ED%99%94%EC%84%B1%EB%82%A8%EC%96%91%EB%89%B4%ED%83%80%EC%9A%B4+B-6%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%E3%80%88%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%E3%80%89%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%29",
+   "target_index": 0,
+   "district": "화성남양뉴타운",
+   "project_id": "화성남양뉴타운|B6",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2010-979",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-979호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001529646496864000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001529646496864000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "화성남양뉴타운 B-6블록 공공주택건설(공공임대) 사업계획 승인취소",
+      "국토해양부고시제2010-979호(2010.12.24)로 승인 고시한 화성남양뉴타운 도시개발사업지구 내 B-6"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001529646496959000",
+   "notice_no": "국토교통부고시 제2018-362호",
+   "date": "2018-06-26",
+   "event_type": "최초승인",
+   "district_label": "화성남양뉴타운",
+   "block": "B-6블록",
+   "project_name": "화성남양뉴타운 도시개발사업지구 내 B-6블록 공공주택건설사업(공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001529646493872000&tocId=00000000000000001529646496959000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-362%ED%98%B8%28%ED%99%94%EC%84%B1%EB%82%A8%EC%96%91%EB%89%B4%ED%83%80%EC%9A%B4+B-6%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%E3%80%88%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%E3%80%89%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "화성남양뉴타운",
+   "project_id": "화성남양뉴타운|B6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2018-361호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001529646496959000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001529646496959000.txt",
+     "lines": [
+      3,
+      37
+     ],
+     "excerpts": [
+      "화성남양뉴타운 B-6블록 공공주택건설(공공임대) 사업계획 승인취소",
+      "마. 사 업 규 모 : 아파트 9개동(공공임대 486세대 15층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 32,707.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
    "content_id": "00000000000000001576481870183000",
    "notice_no": "국토교통부고시 제2019-752호",
    "date": "2019-12-18",
@@ -264,16 +337,6 @@
    "content_id": "00000000000000001515399580908000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001529646496864000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001529646496959000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
    "content_id": "00000000000000001575857292093000",

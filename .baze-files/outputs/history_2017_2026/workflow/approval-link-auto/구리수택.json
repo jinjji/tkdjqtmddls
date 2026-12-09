@@ -1,22 +1,211 @@
 {
  "district": "구리수택",
  "target_count": 3,
- "records": [],
- "unresolved": [
+ "records": [
   {
    "content_id": "00000000000000001520233673752000",
+   "notice_no": "국토교통부고시 제2018-139호",
+   "date": "2018-03-07",
+   "event_type": "변경승인",
+   "district_label": "구리수택",
+   "block": "",
+   "project_name": "구리수택 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001520233673205000&tocId=00000000000000001520233673752000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-139%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EA%B5%AC%EB%A6%AC%EC%88%98%ED%83%9D+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89%29",
    "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "district": "구리수택",
+   "project_id": "구리수택|c0",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2006-5053",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2006-5053호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001520233673752000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001520233673752000.txt",
+     "lines": [
+      51,
+      118
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인 및 지형도면(구리수택 행복주택)",
+      "기정       -         교문2지구                                516,350                -       제2006-5053호"
+     ]
+    }
+   ]
   },
   {
    "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "구리수택",
+   "block": "",
+   "project_name": "구리수택 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "district": "구리수택",
+   "project_id": "구리수택|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 394.0,
+     "current_before": 394.0,
+     "current_after": 394.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5146.8,
+     "current_before": 5146.8,
+     "current_after": 5146.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5146.8,
+     "current_before": 5146.8,
+     "current_after": 5146.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37246.8,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001520233673752000",
+    "notice_no": "국토교통부고시 제2018-139호",
+    "date": "2018-03-07",
+    "target_index": 0,
+    "district": "구리수택"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      107,
+      110
+     ],
+     "excerpts": [
+      "구리수택",
+      "394세대) 및 부대복리시설 '20.08. '21.09.",
+      "공공주택(행복주택)       경기도 구리시 수택동 852번지       5,146.80    5,146.80"
+     ]
+    },
+    {
+     "content_id": "00000000000000001520233673752000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001520233673752000.txt",
+     "lines": [
+      51,
+      74
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인 및 지형도면(구리수택 행복주택)",
+      "아파트 3개동(행복주택 400세 아파트 3개동(행복주택 394세",
+      "나. 사 업 면 적(㎡)                    5,146.80                                좌 동                          -"
+     ]
+    }
+   ]
   },
   {
    "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "구리수택",
+   "block": "",
+   "project_name": "구리수택 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "district": "구리수택",
+   "project_id": "구리수택|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 394.0,
+     "current_before": 394.0,
+     "current_after": 394.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5146.8,
+     "current_before": 5146.8,
+     "current_after": 5146.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5146.8,
+     "current_before": 5146.8,
+     "current_after": 5146.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37246.8,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001590553197199000",
+    "notice_no": "국토교통부고시 제2020-410호",
+    "date": "2020-05-29",
+    "target_index": 0,
+    "district": "구리수택"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      264,
+      265
+     ],
+     "excerpts": [
+      "구리수택 공공주택 건                                                      아파트 3개동(행복주택 394호)      '16.12.   '16.12.∼",
+      "경기도 구리시 수택동 852번지       5,146.80   5,146.80"
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      107,
+      110
+     ],
+     "excerpts": [
+      "구리수택",
+      "394세대) 및 부대복리시설 '20.08. '21.09.",
+      "공공주택(행복주택)       경기도 구리시 수택동 852번지       5,146.80    5,146.80"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "unresolved": []
 }

@@ -3,6 +3,43 @@
  "target_count": 10,
  "records": [
   {
+   "content_id": "00000000000000001514855170696000",
+   "notice_no": "국토교통부고시 제2017-962호",
+   "date": "2018-01-03",
+   "event_type": "승인취소",
+   "district_label": "화성봉담2",
+   "block": "C-3BL",
+   "project_name": "화성봉담2 보금자리주택지구 내 C-3BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170696000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-962%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%E3%80%88%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+C-3BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|C3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1378",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1378호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855170696000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170696000.txt",
+     "lines": [
+      17,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인취소(화성봉담2 C-3BL)",
+      "국토해양부 고시 제2009-1378호(‘10.01.05)호로 승인 고시한 화성봉담2 보금자리주택지구 내 C-3BL"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001514855170771000",
    "notice_no": "국토교통부고시 제2017-963호",
    "date": "2018-01-03",
@@ -37,6 +74,43 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001573433109952000",
+   "notice_no": "국토교통부고시 제2019-608호",
+   "date": "2019-11-12",
+   "event_type": "승인취소",
+   "district_label": "화성봉담2",
+   "block": "A-1BL",
+   "project_name": "화성봉담2 택지개발사업지구 내 A-1BL 공공주택(보금자리)주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001573433108320000&tocId=00000000000000001573433109952000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-608%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2010-660",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-660호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001573433109952000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573433109952000.txt",
+     "lines": [
+      30,
+      31
+     ],
+     "excerpts": [
+      "공공주택(보금자리)건설 사업계획 승인 취소(화성봉담2 A-1BL)",
+      "국토해양부고시 제2010-660호(2010.09.27)로 승인(변경) 고시된 화성봉담2 택지개발사업지구 내"
+     ]
+    }
+   ]
   },
   {
    "content_id": "00000000000000001573433110086000",
@@ -261,16 +335,6 @@
   },
   {
    "content_id": "00000000000000001495091642954000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001514855170696000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001573433109952000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   }

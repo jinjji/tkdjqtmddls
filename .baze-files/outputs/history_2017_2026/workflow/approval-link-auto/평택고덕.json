@@ -159,6 +159,43 @@
    "predecessor": null
   },
   {
+   "content_id": "00000000000000001546560843592000",
+   "notice_no": "국토교통부고시 제2018-1025호",
+   "date": "2019-01-07",
+   "event_type": "승인취소",
+   "district_label": "평택고덕",
+   "block": "Aa-9BL",
+   "project_name": "평택고덕 국제화계획지구 내 Aa-9BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843592000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1025%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%E3%80%88%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Aa-9BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AA9",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-920",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-920호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843592000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843592000.txt",
+     "lines": [
+      19,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(평택고덕 Aa-9BL)",
+      "국토교통부고시 제2013-920호(2013.12.31.)로 승인 고시된 평택고덕 국제화계획지구 내 Aa-9BL 공"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001546560843663000",
    "notice_no": "국토교통부고시 제2018-1026호",
    "date": "2019-01-07",
@@ -227,6 +264,43 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001557809016044000",
+   "notice_no": "국토교통부고시 제2019-230호",
+   "date": "2019-05-15",
+   "event_type": "승인취소",
+   "district_label": "평택고덕",
+   "block": "Aa-6BL",
+   "project_name": "평택고덕 국제화계획지구 내 Aa-6BL 공공주택(보금자리)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557809014678000&tocId=00000000000000001557809016044000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-230%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Aa-6BL%3E%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AA6",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-862",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-862호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001557809016044000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001557809016044000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택(보금자리)건설사업계획 승인취소(평택고덕 Aa-6BL)",
+      "국토교통부고시 제2013-862호(2013.12.30.)호로 승인 고시한 평택고덕 국제화계획지구 내 Aa-6BL"
+     ]
+    }
+   ]
   },
   {
    "content_id": "00000000000000001557809016185000",
@@ -539,6 +613,43 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115914000",
+   "notice_no": "국토교통부고시 제2020-1097호",
+   "date": "2020-12-30",
+   "event_type": "승인취소",
+   "district_label": "평택고덕",
+   "block": "AB-19",
+   "project_name": "평택고덕 국제화계획지구 내 Ab-19BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115914000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1097%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%29%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Ab-19BL%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AB19",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2012-1097",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2012-1097호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115914000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115914000.txt",
+     "lines": [
+      13,
+      14
+     ],
+     "excerpts": [
+      "공공주택(보금자리)건설사업계획 승인취소(평택고덕 Ab-19BL)",
+      "국토해양부 고시 제2012-1097호(2013.01.14.)호로 승인 고시한 평택고덕 국제화계획지구 내 Aa-6BL"
+     ]
+    }
+   ]
   },
   {
    "content_id": "I0000000000000001640739998176000",
@@ -1835,11 +1946,6 @@
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
-   "content_id": "00000000000000001546560843592000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "00000000000000001546932582784000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
@@ -1850,11 +1956,6 @@
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
-   "content_id": "00000000000000001557809016044000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "00000000000000001602130270259000",
    "target_index": 0,
    "reason": "최초승인 앞에 열린 회차 존재"
@@ -1863,11 +1964,6 @@
    "content_id": "00000000000000001608187535324000",
    "target_index": 0,
    "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
-  },
-  {
-   "content_id": "00000000000000001609217115914000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
    "content_id": "00000000000000001609217115952000",
@@ -1887,7 +1983,7 @@
   {
    "content_id": "I0000000000000001624954479477000",
    "target_index": 1,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "취소 이후 새 승인 없이 변경 고시"
   },
   {
    "content_id": "I0000000000000001624954479477000",

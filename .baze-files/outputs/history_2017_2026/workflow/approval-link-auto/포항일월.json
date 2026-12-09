@@ -159,6 +159,59 @@
    ]
   },
   {
+   "content_id": "00000000000000001577064613972000",
+   "notice_no": "국토교통부고시 제2019-813호",
+   "date": "2019-12-24",
+   "event_type": "승인취소",
+   "district_label": "포항일월",
+   "block": "2BL",
+   "project_name": "포항일월 2BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613972000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-813%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%ED%8F%AC%ED%95%AD%EC%9D%BC%EC%9B%94+2BL%3E%29",
+   "target_index": 0,
+   "district": "포항일월",
+   "project_id": "포항일월|2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2018-68호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001538701662040000",
+    "notice_no": "국토교통부고시 제2018-68호",
+    "date": "2018-01-29",
+    "target_index": 0,
+    "district": "포항일월"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001577064613972000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577064613972000.txt",
+     "lines": [
+      61,
+      61
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(포항일월 2BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001538701662040000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538701662040000.txt",
+     "lines": [
+      52,
+      52
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(포항일월 2BL)"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "I0000000000000001624954479477000",
    "notice_no": "국토교통부고시 제2021-931호",
    "date": "2021-07-02",
@@ -243,11 +296,5 @@
    ]
   }
  ],
- "unresolved": [
-  {
-   "content_id": "00000000000000001577064613972000",
-   "target_index": 0,
-   "reason": "취소 고시가 선행 승인번호를 인용하지 않음"
-  }
- ]
+ "unresolved": []
 }

@@ -74,6 +74,43 @@
    "predecessor": null
   },
   {
+   "content_id": "00000000000000001578273328862000",
+   "notice_no": "국토교통부고시 제2019-1012호",
+   "date": "2020-01-07",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A11-1BL",
+   "project_name": "인천검단지구 1-A11-1BL 공공주택(보금자리주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273328862000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1012%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8%EC%A7%80%EA%B5%AC+1-A11-1BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A111",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-910",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-910호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273328862000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328862000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택(보금자리주택) 건설사업계획 승인취소(인천검단지구 1-A11-1BL)",
+      "국토교통부고시 제2013-910호(2013.12.31.)로 승인 고시된 인천검단지구 1-A11-1BL 공공주택(보금"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001578273328909000",
    "notice_no": "국토교통부고시 제2019-1013호",
    "date": "2020-01-07",
@@ -107,6 +144,43 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001578273328960000",
+   "notice_no": "국토교통부고시 제2019-1014호",
+   "date": "2020-01-07",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A21-2BL",
+   "project_name": "인천검단지구 1-A21-2BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273328960000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1014%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+1-A21-2BL%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A212",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-912",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-912호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273328960000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328960000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "보금자리주택 건설사업계획 승인 취소(인천검단 1-A21-2BL)",
+      "국토교통부 고시 제2013-912호(2013.12.31.)로 승인 고시된 보금자리주택건설사업계획에 대하여"
+     ]
+    }
+   ]
   },
   {
    "content_id": "00000000000000001578273329003000",
@@ -216,6 +290,80 @@
    "predecessor": null
   },
   {
+   "content_id": "00000000000000001579761497080000",
+   "notice_no": "국토교통부고시 제2020-40호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A21-1BL",
+   "project_name": "인천검단 1-A21-1BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761497080000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A21-1BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A211",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1395",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1395호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761497080000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761497080000.txt",
+     "lines": [
+      37,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A21-1BL 등 2개블록)",
+      "1-A21-1BL 공공주택건설 사업계획 및 국토해양부고시 제2009-1395호(2010.1.6.)로 승인 고시된 인천"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001579761497080000",
+   "notice_no": "국토교통부고시 제2020-40호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A33-1BL",
+   "project_name": "인천검단 1-A33-1BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761497080000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A21-1BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 1,
+   "district": "인천검단",
+   "project_id": "인천검단|1A331",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1395",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1395호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761497080000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761497080000.txt",
+     "lines": [
+      37,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A21-1BL 등 2개블록)",
+      "1-A21-1BL 공공주택건설 사업계획 및 국토해양부고시 제2009-1395호(2010.1.6.)로 승인 고시된 인천"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001603092170240000",
    "notice_no": "국토교통부고시 제2020-729호",
    "date": "2020-10-21",
@@ -300,6 +448,154 @@
    ]
   },
   {
+   "content_id": "00000000000000001608509782802000",
+   "notice_no": "국토교통부고시 제2020-992호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A13-2BL",
+   "project_name": "인천검단지구 1-A13-2BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782802000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A45-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A132",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-911",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-911호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782802000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782802000.txt",
+     "lines": [
+      3,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A45-1BL 등 3개블록)",
+      "단 택지개발사업지구 내 舊 1-A46-1BL 공공주택건설 사업계획, 국토교통부고시 제2013-911호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608509782802000",
+   "notice_no": "국토교통부고시 제2020-992호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A45-1BL",
+   "project_name": "인천검단 택지개발사업지구 내 1-A45-1BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782802000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A45-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 1,
+   "district": "인천검단",
+   "project_id": "인천검단|1A451",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-911",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-911호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782802000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782802000.txt",
+     "lines": [
+      3,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A45-1BL 등 3개블록)",
+      "단 택지개발사업지구 내 舊 1-A46-1BL 공공주택건설 사업계획, 국토교통부고시 제2013-911호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608509782802000",
+   "notice_no": "국토교통부고시 제2020-992호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A46-1BL",
+   "project_name": "인천검단 택지개발사업지구 내 1-A46-1BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782802000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+%E8%88%8A+1-A45-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 2,
+   "district": "인천검단",
+   "project_id": "인천검단|1A461",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-911",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-911호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782802000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782802000.txt",
+     "lines": [
+      3,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(인천검단 舊 1-A45-1BL 등 3개블록)",
+      "단 택지개발사업지구 내 舊 1-A46-1BL 공공주택건설 사업계획, 국토교통부고시 제2013-911호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609217116079000",
+   "notice_no": "국토교통부고시 제2020-1101호",
+   "date": "2020-12-30",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A28-2BL",
+   "project_name": "인천감단 택지개발사업지구 내 1-A28-2BL 보금자리 주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217116079000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1101%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC+%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+1-A28-2BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A282",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-913",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-913호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217116079000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116079000.txt",
+     "lines": [
+      27,
+      28
+     ],
+     "excerpts": [
+      "보금자리 주택건설 사업계획 승인 취소(인천검단 1-A28-2BL)",
+      "국토교통부고시 제2013-913호(2013.12.31)로 승인(변경) 고시된 인천검단 택지개발사업지구 내"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001609217116121000",
    "notice_no": "국토교통부고시 제2020-1102호",
    "date": "2020-12-30",
@@ -333,6 +629,43 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609892709598000",
+   "notice_no": "국토교통부고시 제2020-1212호",
+   "date": "2021-01-07",
+   "event_type": "승인취소",
+   "district_label": "인천검단",
+   "block": "1-A27-1BL",
+   "project_name": "인천감단 택지개발사업지구 내 1-A27-1BL 보금자리 주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709598000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1212%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC+%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+1-A27-1BL%29",
+   "target_index": 0,
+   "district": "인천검단",
+   "project_id": "인천검단|1A271",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2009-1394",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1394호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709598000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709598000.txt",
+     "lines": [
+      13,
+      14
+     ],
+     "excerpts": [
+      "보금자리 주택건설 사업계획 승인 취소(인천검단 1-A27-1BL)",
+      "국토해양부고시 제2009-1394호(2010.01.06)로 승인(변경) 고시된 인천검단 택지개발사업지구 내"
+     ]
+    }
+   ]
   },
   {
    "content_id": "00000000000000001609892709639000",
@@ -1328,51 +1661,6 @@
  "unresolved": [
   {
    "content_id": "00000000000000001553838014541000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001578273328862000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001578273328960000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001579761497080000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001579761497080000",
-   "target_index": 1,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001608509782802000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001608509782802000",
-   "target_index": 1,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001608509782802000",
-   "target_index": 2,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001609217116079000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001609892709598000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },

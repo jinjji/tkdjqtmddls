@@ -36,6 +36,78 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609288020941000",
+   "notice_no": "국토교통부고시 제2020-1141호",
+   "date": "2020-12-31",
+   "event_type": "승인취소",
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남(B-1BL) 공공주택(공공분양) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020941000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1141%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+B-1BL%29",
+   "target_index": 0,
+   "district": "대구도남",
+   "project_id": "대구도남|B1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-709",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-709호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288020941000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020941000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(대구도남 B-1BL)",
+      "국토교통부고시 제2016-709호(2016.11.1.)로 승인 고시된 대구도남 공공택지지구 내 B1BL 공공주택"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609288020981000",
+   "notice_no": "국토교통부고시 제2020-1142호",
+   "date": "2020-12-31",
+   "event_type": "최초승인",
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남지구 B-1BL 민간참여 공공주택 건설사업(신혼희망)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020981000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1142%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8%EC%A7%80%EA%B5%AC+B-1BL%29",
+   "target_index": 0,
+   "district": "대구도남",
+   "project_id": "대구도남|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-1141호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288020981000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020981000.txt",
+     "lines": [
+      3,
+      45
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(대구도남 B-1BL)",
+      "ㅇ 사 업 면 적 : 41,659.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
   }
  ],
  "unresolved": [
@@ -50,24 +122,14 @@
    "reason": "최초승인 앞에 열린 회차 존재"
   },
   {
-   "content_id": "00000000000000001609288020941000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001609288020981000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
    "content_id": "I0000000000000001713767965258000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001780966858007000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   }
  ]
 }

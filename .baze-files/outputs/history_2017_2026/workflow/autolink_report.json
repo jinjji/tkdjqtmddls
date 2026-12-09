@@ -1,26 +1,26 @@
 {
  "districts": 524,
- "rows_resolved": 1384,
- "rows_unresolved": 1378,
- "districts_fully_resolved": 129,
+ "rows_resolved": 1494,
+ "rows_unresolved": 1268,
+ "districts_fully_resolved": 134,
  "by_status": {
-  "이력 시작": 892,
-  "연결": 467,
-  "범위 밖 선행 고시": 25
+  "이력 시작": 917,
+  "연결": 490,
+  "범위 밖 선행 고시": 87
  },
  "unresolved_reasons": {
-  "앞선 행 미해결": 532,
-  "기준 기간 내 선행 최초승인 없음": 435,
-  "값 대조 불충분": 183,
+  "앞선 행 미해결": 472,
+  "기준 기간 내 선행 최초승인 없음": 373,
+  "값 대조 불충분": 199,
   "블록 없음/혼재로 사업 구분 필요": 139,
-  "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요": 27,
-  "사이 날짜에 사업 구분이 불명한 다른 고시 존재": 23,
+  "사이 날짜에 사업 구분이 불명한 다른 고시 존재": 24,
+  "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요": 22,
   "최초승인 앞에 열린 회차 존재": 19,
-  "취소 고시가 선행 승인번호를 인용하지 않음": 11,
+  "취소 고시가 선행 승인번호를 인용하지 않음": 10,
   "본문에서 지구명 또는 값 줄을 찾지 못함": 5,
   "같은 날 고시 순서 불명": 2,
-  "정정 고시가 대상 고시번호를 인용하지 않음": 1,
-  "취소 이후 새 승인 없이 변경 고시": 1
+  "취소 이후 새 승인 없이 변경 고시": 2,
+  "정정 고시가 대상 고시번호를 인용하지 않음": 1
  },
  "per_district": {
   "강동천호": {
@@ -155,8 +155,8 @@
   },
   "계룡대실": {
    "target_count": 6,
-   "resolved": 3,
-   "unresolved": 3
+   "resolved": 4,
+   "unresolved": 2
   },
   "고성남외": {
    "target_count": 3,
@@ -190,8 +190,8 @@
   },
   "고양지축": {
    "target_count": 18,
-   "resolved": 8,
-   "unresolved": 10
+   "resolved": 9,
+   "unresolved": 9
   },
   "고양창릉": {
    "target_count": 26,
@@ -265,8 +265,8 @@
   },
   "과천지식정보타운": {
    "target_count": 36,
-   "resolved": 2,
-   "unresolved": 34
+   "resolved": 6,
+   "unresolved": 30
   },
   "관악봉천": {
    "target_count": 8,
@@ -375,8 +375,8 @@
   },
   "구리수택": {
    "target_count": 3,
-   "resolved": 0,
-   "unresolved": 3
+   "resolved": 3,
+   "unresolved": 0
   },
   "구미송정": {
    "target_count": 3,
@@ -405,8 +405,8 @@
   },
   "군산신역세권": {
    "target_count": 15,
-   "resolved": 2,
-   "unresolved": 13
+   "resolved": 3,
+   "unresolved": 12
   },
   "군산오룡": {
    "target_count": 5,
@@ -420,8 +420,8 @@
   },
   "김제대검산": {
    "target_count": 5,
-   "resolved": 1,
-   "unresolved": 4
+   "resolved": 2,
+   "unresolved": 3
   },
   "김제지평선 공동": {
    "target_count": 2,
@@ -575,8 +575,8 @@
   },
   "대구도남": {
    "target_count": 7,
-   "resolved": 1,
-   "unresolved": 6
+   "resolved": 3,
+   "unresolved": 4
   },
   "대구 비산동": {
    "target_count": 2,
@@ -685,8 +685,8 @@
   },
   "동두천송내": {
    "target_count": 3,
-   "resolved": 0,
-   "unresolved": 3
+   "resolved": 2,
+   "unresolved": 1
   },
   "동작구 수방사": {
    "target_count": 3,
@@ -750,8 +750,8 @@
   },
   "보령명천": {
    "target_count": 3,
-   "resolved": 0,
-   "unresolved": 3
+   "resolved": 2,
+   "unresolved": 1
   },
   "보령웅천": {
    "target_count": 2,
@@ -930,8 +930,8 @@
   },
   "삼척당저": {
    "target_count": 6,
-   "resolved": 1,
-   "unresolved": 5
+   "resolved": 3,
+   "unresolved": 3
   },
   "상주서문": {
    "target_count": 2,
@@ -950,8 +950,8 @@
   },
   "서귀포성산": {
    "target_count": 5,
-   "resolved": 0,
-   "unresolved": 5
+   "resolved": 2,
+   "unresolved": 3
   },
   "서귀포중앙": {
    "target_count": 8,
@@ -960,8 +960,8 @@
   },
   "서울가좌": {
    "target_count": 2,
-   "resolved": 0,
-   "unresolved": 2
+   "resolved": 1,
+   "unresolved": 1
   },
   "서울강서": {
    "target_count": 6,
@@ -1155,8 +1155,8 @@
   },
   "아산탕정": {
    "target_count": 29,
-   "resolved": 8,
-   "unresolved": 21
+   "resolved": 12,
+   "unresolved": 17
   },
   "아산탕정2": {
    "target_count": 4,
@@ -1210,8 +1210,8 @@
   },
   "양산사송": {
    "target_count": 36,
-   "resolved": 17,
-   "unresolved": 19
+   "resolved": 27,
+   "unresolved": 9
   },
   "양양물치강선": {
    "target_count": 3,
@@ -1230,13 +1230,13 @@
   },
   "양주옥정": {
    "target_count": 15,
-   "resolved": 7,
-   "unresolved": 8
+   "resolved": 11,
+   "unresolved": 4
   },
   "양주회천": {
    "target_count": 38,
-   "resolved": 20,
-   "unresolved": 18
+   "resolved": 21,
+   "unresolved": 17
   },
   "양평공흥": {
    "target_count": 2,
@@ -1270,8 +1270,8 @@
   },
   "영덕영해": {
    "target_count": 4,
-   "resolved": 1,
-   "unresolved": 3
+   "resolved": 3,
+   "unresolved": 1
   },
   "영동부용": {
    "target_count": 2,
@@ -1315,8 +1315,8 @@
   },
   "오산세교2": {
    "target_count": 18,
-   "resolved": 8,
-   "unresolved": 10
+   "resolved": 15,
+   "unresolved": 3
   },
   "오산청학": {
    "target_count": 2,
@@ -1380,8 +1380,8 @@
   },
   "울산다운2": {
    "target_count": 35,
-   "resolved": 21,
-   "unresolved": 14
+   "resolved": 27,
+   "unresolved": 8
   },
   "울산매곡": {
    "target_count": 3,
@@ -1395,8 +1395,8 @@
   },
   "울산송정": {
    "target_count": 8,
-   "resolved": 2,
-   "unresolved": 6
+   "resolved": 3,
+   "unresolved": 5
   },
   "울산신정": {
    "target_count": 4,
@@ -1480,8 +1480,8 @@
   },
   "의정부고산": {
    "target_count": 13,
-   "resolved": 6,
-   "unresolved": 7
+   "resolved": 10,
+   "unresolved": 3
   },
   "의정부법조타운": {
    "target_count": 12,
@@ -1535,8 +1535,8 @@
   },
   "인천검단": {
    "target_count": 54,
-   "resolved": 24,
-   "unresolved": 30
+   "resolved": 33,
+   "unresolved": 21
   },
   "인천계양": {
    "target_count": 21,
@@ -1590,8 +1590,8 @@
   },
   "인천영종하늘도시": {
    "target_count": 31,
-   "resolved": 10,
-   "unresolved": 21
+   "resolved": 13,
+   "unresolved": 18
   },
   "인천용현": {
    "target_count": 2,
@@ -1805,8 +1805,8 @@
   },
   "창원반계": {
    "target_count": 2,
-   "resolved": 1,
-   "unresolved": 1
+   "resolved": 2,
+   "unresolved": 0
   },
   "창원용원": {
    "target_count": 6,
@@ -1910,8 +1910,8 @@
   },
   "청주산남2-1단지": {
    "target_count": 2,
-   "resolved": 1,
-   "unresolved": 1
+   "resolved": 0,
+   "unresolved": 2
   },
   "청주산단1": {
    "target_count": 5,
@@ -1950,8 +1950,8 @@
   },
   "충남도청(내포)신도시": {
    "target_count": 22,
-   "resolved": 5,
-   "unresolved": 17
+   "resolved": 8,
+   "unresolved": 14
   },
   "충북옥천": {
    "target_count": 3,
@@ -1980,8 +1980,8 @@
   },
   "태안평천3": {
    "target_count": 4,
-   "resolved": 0,
-   "unresolved": 4
+   "resolved": 3,
+   "unresolved": 1
   },
   "통영안정": {
    "target_count": 4,
@@ -2005,8 +2005,8 @@
   },
   "파주운정3": {
    "target_count": 54,
-   "resolved": 11,
-   "unresolved": 43
+   "resolved": 24,
+   "unresolved": 30
   },
   "판교 제2테크노밸리": {
    "target_count": 3,
@@ -2030,13 +2030,13 @@
   },
   "평택고덕": {
    "target_count": 67,
-   "resolved": 39,
-   "unresolved": 28
+   "resolved": 42,
+   "unresolved": 25
   },
   "평택소사벌": {
    "target_count": 8,
-   "resolved": 2,
-   "unresolved": 6
+   "resolved": 6,
+   "unresolved": 2
   },
   "평택청북": {
    "target_count": 2,
@@ -2050,8 +2050,8 @@
   },
   "포항일월": {
    "target_count": 5,
-   "resolved": 4,
-   "unresolved": 1
+   "resolved": 5,
+   "unresolved": 0
   },
   "포항중앙": {
    "target_count": 5,
@@ -2160,8 +2160,8 @@
   },
   "화성남양뉴타운": {
    "target_count": 17,
-   "resolved": 4,
-   "unresolved": 13
+   "resolved": 6,
+   "unresolved": 11
   },
   "화성능동": {
    "target_count": 2,
@@ -2170,8 +2170,8 @@
   },
   "화성동탄2": {
    "target_count": 40,
-   "resolved": 20,
-   "unresolved": 20
+   "resolved": 22,
+   "unresolved": 18
   },
   "화성병점 복합타운": {
    "target_count": 7,
@@ -2185,8 +2185,8 @@
   },
   "화성봉담2": {
    "target_count": 10,
-   "resolved": 4,
-   "unresolved": 6
+   "resolved": 6,
+   "unresolved": 4
   },
   "화성봉담3": {
    "target_count": 5,
@@ -2195,8 +2195,8 @@
   },
   "화성비봉": {
    "target_count": 17,
-   "resolved": 2,
-   "unresolved": 15
+   "resolved": 4,
+   "unresolved": 13
   },
   "화성상리": {
    "target_count": 2,
@@ -2265,8 +2265,8 @@
   },
   "김포양곡2": {
    "target_count": 1,
-   "resolved": 0,
-   "unresolved": 1
+   "resolved": 1,
+   "unresolved": 0
   },
   "남양주 금곡.양정": {
    "target_count": 1,
@@ -2305,8 +2305,8 @@
   },
   "대구신서": {
    "target_count": 1,
-   "resolved": 1,
-   "unresolved": 0
+   "resolved": 0,
+   "unresolved": 1
   },
   "대방동군부지": {
    "target_count": 1,
@@ -2450,8 +2450,8 @@
   },
   "완도군내": {
    "target_count": 1,
-   "resolved": 0,
-   "unresolved": 1
+   "resolved": 1,
+   "unresolved": 0
   },
   "용인김량장": {
    "target_count": 1,
@@ -2515,8 +2515,8 @@
   },
   "인천용마루": {
    "target_count": 1,
-   "resolved": 0,
-   "unresolved": 1
+   "resolved": 1,
+   "unresolved": 0
   },
   "전주동서학": {
    "target_count": 1,

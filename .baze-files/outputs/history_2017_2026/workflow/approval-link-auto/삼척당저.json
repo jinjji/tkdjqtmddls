@@ -37,33 +37,190 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001608705348387000",
+   "notice_no": "국토교통부고시 제2020-1040호",
+   "date": "2020-12-28",
+   "event_type": "변경승인",
+   "district_label": "삼척당저",
+   "block": "A-1BL",
+   "project_name": "삼척당저 A-1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608705346960000&tocId=00000000000000001608705348387000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1040%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%82%BC%EC%B2%99%EB%8B%B9%EC%A0%80+A-1BL%29",
+   "target_index": 0,
+   "district": "삼척당저",
+   "project_id": "삼척당저|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 130.0,
+     "current_before": 130.0,
+     "current_after": 127.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3082.0,
+     "current_before": 3082.0,
+     "current_after": 3082.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3082.0,
+     "current_before": 3082.0,
+     "current_after": 3082.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8649.68,
+     "current_before": 8649.68,
+     "current_after": 8124.9
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753805685000",
+    "notice_no": "국토교통부고시 제2019-876호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "삼척당저"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608705348387000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608705348387000.txt",
+     "lines": [
+      68,
+      150
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(삼척당저 A-1BL)",
+      "7    1054-1   대    130.0              130.0     26   1054-1   대    130.0      130.0               마성면 마성길 126 ",
+      "나. 사업면적(m²)                3,082.00                  좌동                   -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805685000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805685000.txt",
+     "lines": [
+      26,
+      47
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(삼척당저 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택:130세대, 7층 이하) 및 부대‧복리시설 및 지역편의시설",
+      "ㅇ 사 업 면 적 : 3,082.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001664839436601000",
+   "notice_no": "국토교통부고시 제2022-569호",
+   "date": "2022-10-07",
+   "event_type": "변경승인",
+   "district_label": "삼척당저",
+   "block": "A-1BL",
+   "project_name": "삼척당저 A-1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001664937418448000&tocId=I0000000000000001664839436601000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B3%A0%EC%84%B1%EC%84%9C%EC%99%B8+%EB%93%B1+7%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "삼척당저",
+   "project_id": "삼척당저|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 127.0,
+     "current_before": 127.0,
+     "current_after": 127.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3082.0,
+     "current_before": 3082.0,
+     "current_after": 3082.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3082.0,
+     "current_before": 3082.0,
+     "current_after": 3082.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8124.9,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001608705348387000",
+    "notice_no": "국토교통부고시 제2020-1040호",
+    "date": "2020-12-28",
+    "target_index": 0,
+    "district": "삼척당저"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001664839436601000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001664839436601000.txt",
+     "lines": [
+      41,
+      45
+     ],
+     "excerpts": [
+      "삼척당저 A-1BL",
+      "5   공공주택 건설사업               3,082.00        3,082.00   (127호, 7층 이하)       장충모 이정관   ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001608705348387000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608705348387000.txt",
+     "lines": [
+      129,
+      154
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(삼척당저 A-1BL)",
+      "마. 사업 규모            130세대 7층 이하) 및             127세대 7층 이하) 및           감 3세대",
+      "나. 사업면적(m²)                3,082.00                  좌동                   -"
+     ]
+    }
+   ]
   }
  ],
  "unresolved": [
   {
-   "content_id": "00000000000000001608705348387000",
-   "target_index": 0,
-   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
-  },
-  {
-   "content_id": "I0000000000000001664839436601000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
-  },
-  {
    "content_id": "I0000000000000001697682551329000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001713767965258000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001716872153698000",
    "target_index": 0,
-   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
   }
  ]
 }

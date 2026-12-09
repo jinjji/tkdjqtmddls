@@ -3,6 +3,43 @@
  "target_count": 18,
  "records": [
   {
+   "content_id": "00000000000000001515399579879000",
+   "notice_no": "국토교통부고시 제2017-966호",
+   "date": "2018-01-04",
+   "event_type": "승인취소",
+   "district_label": "고양지축",
+   "block": "AB-1BL",
+   "project_name": "고양지축 공공주택지구 내 AB-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399579879000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-966%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%E3%80%88%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+AB-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "고양지축",
+   "project_id": "고양지축|AB1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-667",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-667호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515399579879000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399579879000.txt",
+     "lines": [
+      8,
+      9
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인취소(고양지축 AB-1BL)",
+      "국토해양부고시제2011-590호(2011.10.25.) 및 국토교통부고시제2015-667호(2015.9.17.)로 승인 고시한"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001515628948271000",
    "notice_no": "국토교통부고시 제2017-959호",
    "date": "2018-01-12",
@@ -532,11 +569,6 @@
  "unresolved": [
   {
    "content_id": "00000000000000001485411586219000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001515399579879000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
