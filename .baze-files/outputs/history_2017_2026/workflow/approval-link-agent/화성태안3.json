@@ -79,11 +79,11 @@
    "content_id": "00000000000000001576039803778000",
    "target_index": 0,
    "district": "화성태안3",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "기정 세대 810, 사업면적·대지면적 37,897㎡, 연면적 64,967.50㎡는 2018-733 적용값과 일치합니다(본문 '37.897.00'은 37,897.00㎡의 표기 오류로 읽었습니다). 그러나 기정 사업기간 시작 2018.11이 2018-733 '사업승인 고시일'(고시 2018.12.06)과 달라 설명되지 않아 보류합니다. 종기 2021.08은 일치합니다.",
-   "basis": "2020-756 표와 2021-866 표는 A1BL 시작을 '18.11로 적고 있어, 승인 결정일이 고시일보다 앞섰을 가능성은 있습니다. 다만 원문 근거가 없어 추측하지 않습니다.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2018-733호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
    "evidence": [
     {
      "content_id": "00000000000000001576039803778000",
@@ -119,24 +119,25 @@
      ]
     }
    ],
-   "followup": "2018-733 승인 결정일과 사업기간 시작 기준을 원문에서 확인합니다. 설명되면 변경승인으로 연결하고 cycle 1, order 1을 부여합니다. 설명되지 않으면 보류를 유지합니다.",
-   "candidates": [
-    {
-     "content_id": "00000000000000001544077824165000",
-     "target_index": 0,
-     "notice_no": "국토교통부고시 제2018-733호",
-     "date": "2018-12-06",
-     "relation": "최초승인(이력 시작) 선행 후보, 시작월 불일치로 보류"
-    }
-   ],
+   "followup": null,
+   "candidates": [],
    "notice_no": "국토교통부고시 제2019-740호",
    "date": "2019-12-13",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803778000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-740%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+A1BL%3E%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "기정 세대 810, 사업면적·대지면적 37,897㎡, 연면적 64,967.50㎡는 2018-733 적용값과 일치합니다(본문 '37.897.00'은 37,897.00㎡의 표기 오류로 읽었습니다). 그러나 기정 사업기간 시작 2018.11이 2018-733 '사업승인 고시일'(고시 2018.12.06)과 달라 설명되지 않아 보류합니다. 종기 2021.08은 일치합니다.",
+   "prior_hold_followup": "2018-733 승인 결정일과 사업기간 시작 기준을 원문에서 확인합니다. 설명되면 변경승인으로 연결하고 cycle 1, order 1을 부여합니다. 설명되지 않으면 보류를 유지합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001544077824165000",
+    "notice_no": "국토교통부고시 제2018-733호",
+    "date": "2018-12-06",
+    "district": "화성태안3",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803778000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-740%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+A1BL%3E%29",
    "district_label": "화성태안3",
    "block": "A1BL",
    "project_name": "화성태안3 A1BL 공동주택(국민임대) 건설사업",
-   "project_id": "화성태안3|A1BL"
+   "project_id": "화성태안3|A1"
   },
   {
    "content_id": "00000000000000001576039803826000",
@@ -226,11 +227,11 @@
    "content_id": "00000000000000001603690752265000",
    "target_index": 0,
    "district": "화성태안3",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "24개 블록 표의 A1BL 행(790세대, 사업면적·대지면적 37,897㎡, 사업기간 '18.11~'21.12, 사업비 167,194,217천원)은 2019-740 변경 후 값과 일치합니다. 그러나 선행 2019-740이 보류라 차수가 미확정이므로 cycle·order는 null로 둡니다. 같은 고시의 A2BL 행(target 1)은 별도 행이며 섞지 않았습니다.",
-   "basis": "표 고시이므로 표의 블록명과 행 번호(13)로 대상을 특정했습니다. 2020-757은 다른 고시입니다.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "선행 고시가 확정되어 연쇄 보류를 해소한다. 직전 후보 국토교통부고시 제2019-740호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
    "evidence": [
     {
      "content_id": "00000000000000001603690752265000",
@@ -267,24 +268,25 @@
      ]
     }
    ],
-   "followup": "2019-740(00000000000000001576039803778000)이 확정되면 그 차수를 기준으로 변경승인으로 연결하고 cycle 1, order 2를 부여합니다.",
-   "candidates": [
-    {
-     "content_id": "00000000000000001576039803778000",
-     "target_index": 0,
-     "notice_no": "국토교통부고시 제2019-740호",
-     "date": "2019-12-13",
-     "relation": "변경승인 선행 후보, 시작월 보류"
-    }
-   ],
+   "followup": null,
+   "candidates": [],
    "notice_no": "국토교통부고시 제2020-756호",
    "date": "2020-10-28",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "24개 블록 표의 A1BL 행(790세대, 사업면적·대지면적 37,897㎡, 사업기간 '18.11~'21.12, 사업비 167,194,217천원)은 2019-740 변경 후 값과 일치합니다. 그러나 선행 2019-740이 보류라 차수가 미확정이므로 cycle·order는 null로 둡니다. 같은 고시의 A2BL 행(target 1)은 별도 행이며 섞지 않았습니다.",
+   "prior_hold_followup": "2019-740(00000000000000001576039803778000)이 확정되면 그 차수를 기준으로 변경승인으로 연결하고 cycle 1, order 2를 부여합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001576039803778000",
+    "notice_no": "국토교통부고시 제2019-740호",
+    "date": "2019-12-13",
+    "district": "화성태안3",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "화성태안3",
    "block": "A1BL",
    "project_name": "화성태안3 A1BL 공공주택 건설사업(국민임대)",
-   "project_id": "화성태안3|A1BL"
+   "project_id": "화성태안3|A1"
   },
   {
    "content_id": "00000000000000001603690752265000",
@@ -427,8 +429,8 @@
    ],
    "notice_no": "국토교통부고시 제2021-866호",
    "date": "2021-06-16",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "화성태안3",
    "block": "A-1BL",
    "project_name": "화성태안3 A-1BL 공동주택 건설사업(국민임대)",

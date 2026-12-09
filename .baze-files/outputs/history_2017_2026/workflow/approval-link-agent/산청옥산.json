@@ -43,20 +43,13 @@
    "content_id": "00000000000000001531267173948000",
    "target_index": 0,
    "district": "산청옥산",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2017-950의 사업기간 시작은 '사업승인 고시일'(고시일 2018.01.02)인데, 본 고시의 기정 사업기간 시작은 2017.12로 한 달 차이가 설명되지 않습니다. 사업면적·대지 10,227→10,228.8㎡(증 1.8㎡, 측량 결과)와 연면 8,055.32㎡는 2017-950과 일치하므로 선행 후보는 특정되지만 차수를 확정하지 않습니다.",
-   "basis": "본문에 선행 고시번호 인용은 없습니다. 2017-950 사업면적·대지·연면·사업비가 일치하나, 사업기간 시작월이 고시일 기준과 다릅니다.",
-   "followup": "2017-950의 승인일이 2017.12인지 원문 또는 승인 기록으로 확인합니다. 확인되면 2017-950을 선행으로 연결해 재판정하고(order 1, 이후 행 차수 재계산), 확인되지 않으면 보류를 유지합니다. 전자관보 원문 확인 시 제19165호(2018.1.2) 쪽을 기록합니다.",
-   "candidates": [
-    {
-     "content_id": "00000000000000001514538711859000",
-     "notice_no": "국토교통부고시 제2017-950호",
-     "date": "2018-01-02",
-     "relation": "최초승인 후보: 면적·연면·사업비 일치, 사업기간 시작 1개월 차이"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2017-950호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001531267173948000",
@@ -94,20 +87,29 @@
    ],
    "notice_no": "국토교통부고시 제2018-431호",
    "date": "2018-07-12",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531267172549000&tocId=00000000000000001531267173948000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-431%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%82%B0%EC%B2%AD%EC%98%A5%EC%82%B0%E3%80%89%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2017-950의 사업기간 시작은 '사업승인 고시일'(고시일 2018.01.02)인데, 본 고시의 기정 사업기간 시작은 2017.12로 한 달 차이가 설명되지 않습니다. 사업면적·대지 10,227→10,228.8㎡(증 1.8㎡, 측량 결과)와 연면 8,055.32㎡는 2017-950과 일치하므로 선행 후보는 특정되지만 차수를 확정하지 않습니다.",
+   "prior_hold_followup": "2017-950의 승인일이 2017.12인지 원문 또는 승인 기록으로 확인합니다. 확인되면 2017-950을 선행으로 연결해 재판정하고(order 1, 이후 행 차수 재계산), 확인되지 않으면 보류를 유지합니다. 전자관보 원문 확인 시 제19165호(2018.1.2) 쪽을 기록합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001514538711859000",
+    "notice_no": "국토교통부고시 제2017-950호",
+    "date": "2018-01-02",
+    "district": "산청옥산",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531267172549000&tocId=00000000000000001531267173948000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-431%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%82%B0%EC%B2%AD%EC%98%A5%EC%82%B0%E3%80%89%29",
    "district_label": "산청옥산",
    "block": "1BL",
    "project_name": "산청옥산 마을정비형 공공주택사업",
-   "project_id": "산청옥산|1BL"
+   "project_id": "산청옥산|1"
   },
   {
    "content_id": "00000000000000001603869373335000",
    "target_index": 0,
    "district": "산청옥산",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "2018-431 변경 후 값(사업면적·대지 10,228.8㎡, 연면 8,055.32㎡, 사업기간 2017.12~2020.12)과 기정 값이 정확히 일치합니다. 연면 8,055.32→8,246.69(증 191.37)과 사업기간 종료 2020.12→2022.06은 본문 변경 열과 사업기간(변경)에 명시되어 있습니다. 선행 2018-431이 보류라 차수는 null입니다.",
    "basis": "본문에 선행 고시번호 인용은 없습니다. 본 고시는 산청옥산 단일 사업이고 대지위치(산청읍 옥산리 525번지 일원)가 일치하므로 다른 블록과 섞이지 않습니다. 블록 표기가 없는 것은 단일 사업이라 문제가 되지 않습니다.",
    "predecessor": {
@@ -160,20 +162,20 @@
    ],
    "notice_no": "국토교통부고시 제2020-761호",
    "date": "2020-10-30",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603869371919000&tocId=00000000000000001603869373335000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-761%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%82%B0%EC%B2%AD%EC%98%A5%EC%82%B0%EC%A7%80%EA%B5%AC+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603869371919000&tocId=00000000000000001603869373335000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-761%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%82%B0%EC%B2%AD%EC%98%A5%EC%82%B0%EC%A7%80%EA%B5%AC+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "district_label": "산청옥산지구",
    "block": "",
    "project_name": "산청옥산지구 마을정비형 공공주택 건설사업(국민+행복+영구임대)",
-   "project_id": "산청옥산|1BL"
+   "project_id": "산청옥산|1"
   },
   {
    "content_id": "I0000000000000001623396604496000",
    "target_index": 0,
    "district": "산청옥산",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "reason": "고시 제목이 '변경승인(사업기간)'이고, 당초 사업기간 2017.12~2022.06이 2020-761 변경 후 사업기간과 일치합니다. 종료 2022.06→2022.12 변경은 사업기간 변경 취지로 설명되며, 사업면적 10,228.80㎡와 150세대(국민 100·행복 30·영구 20)는 변동이 없습니다. 선행 2020-761의 차수가 null이라 차수도 null입니다.",
    "basis": "본문에 선행 고시번호 인용은 없습니다. 당초 사업기간과 면적, 세대 구성이 2020-761 변경 후 값과 일치하고 충돌이 없습니다.",
    "predecessor": {
@@ -222,12 +224,12 @@
    ],
    "notice_no": "국토교통부고시 제2021-866호",
    "date": "2021-06-16",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "산청옥산 마을정비형",
    "block": "",
    "project_name": "산청옥산 마을정비형 공공주택 건설사업(국민임대,영구임대,행복주택)",
-   "project_id": "산청옥산|1BL"
+   "project_id": "산청옥산|1"
   }
  ]
 }

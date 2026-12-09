@@ -95,8 +95,8 @@
    ],
    "notice_no": "국토교통부고시 제2018-263호",
    "date": "2018-05-11",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
    "district_label": "광주우산",
    "block": "",
    "project_name": "광주하남(1)지구 광주우산 공공주택(행복주택) 건설사업",
@@ -106,24 +106,13 @@
    "content_id": "00000000000000001567067268233000",
    "target_index": 0,
    "district": "광주우산",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": 1,
-   "order": null,
-   "reason": "사업면적·대지면적 4,789㎡와 361세대는 2018-263호 값과 맞지만, 기정 사업기간 시작 '16.12.은 2018-263호 표의 시작 '16.06.과 2016-1075호 2016.06과 맞지 않습니다. 설명되지 않는 값 충돌이라 직전 연결을 보류합니다.",
-   "basis": "종료 '19.08.은 2018-263호와 일치하고 '19.12.로 증 4개월 변경합니다. 면적·세대는 일치하나 기간 시작 충돌을 설명할 자료가 텍스트에 없습니다.",
-   "followup": "2018-263호 광주우산 행의 사업기간 열(기정·변경 구분)을 원문 쪽에서 확인하고, '16.06.과 '16.12.의 차이를 가려냅니다. 2016-1075호 이후 2019-09 이전에 광주우산 사업기간을 바꾼 고시가 있는지 검색합니다. 확인되지 않으면 전자관보 2차에서 2018-263호와 2019-458호 해당 행을 관보 쪽 단위로 대조합니다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2018-263호",
-     "date": "2018-05-11",
-     "relation": "직전 후보(면적·세대 일치, 기간 시작 월 충돌)"
-    },
-    {
-     "notice_no": "국토교통부고시 제2016-1075호",
-     "date": "2017-01-04",
-     "relation": "이전 후보(사업기간 2016.06~2018.10, 기정 종료월 충돌)"
-    }
-   ],
+   "order": 3,
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2018-263호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001567067268233000",
@@ -156,11 +145,21 @@
    ],
    "notice_no": "국토교통부고시 제2019-458호",
    "date": "2019-09-02",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001567067266355000&tocId=00000000000000001567067268233000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-458%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%9A%B0%EC%82%B0%3E%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "사업면적·대지면적 4,789㎡와 361세대는 2018-263호 값과 맞지만, 기정 사업기간 시작 '16.12.은 2018-263호 표의 시작 '16.06.과 2016-1075호 2016.06과 맞지 않습니다. 설명되지 않는 값 충돌이라 직전 연결을 보류합니다.",
+   "prior_hold_followup": "2018-263호 광주우산 행의 사업기간 열(기정·변경 구분)을 원문 쪽에서 확인하고, '16.06.과 '16.12.의 차이를 가려냅니다. 2016-1075호 이후 2019-09 이전에 광주우산 사업기간을 바꾼 고시가 있는지 검색합니다. 확인되지 않으면 전자관보 2차에서 2018-263호와 2019-458호 해당 행을 관보 쪽 단위로 대조합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001537347811038000",
+    "notice_no": "국토교통부고시 제2018-263호",
+    "date": "2018-05-11",
+    "district": "광주우산",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001567067266355000&tocId=00000000000000001567067268233000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-458%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%9A%B0%EC%82%B0%3E%29",
    "district_label": "광주우산",
    "block": "",
-   "project_name": "광주우산 공공주택(행복주택) 건설사업"
+   "project_name": "광주우산 공공주택(행복주택) 건설사업",
+   "project_id": "광주우산|c0"
   }
  ]
 }

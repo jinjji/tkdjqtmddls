@@ -92,8 +92,8 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608705346960000&tocId=00000000000000001608705348504000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1043%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%88%98%EC%9B%90%EC%8B%9C+%EB%A7%A4%EC%82%B0%EB%8F%99+%ED%96%89%EC%A0%95%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0+%EB%B3%B5%ED%95%A9%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%29",
    "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608705346960000&tocId=00000000000000001608705348504000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1043%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%88%98%EC%9B%90%EC%8B%9C+%EB%A7%A4%EC%82%B0%EB%8F%99+%ED%96%89%EC%A0%95%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0+%EB%B3%B5%ED%95%A9%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%29",
    "district_label": "수원시 매산동 행정복지센터 복합개발사업",
    "block": "",
    "project_name": "수원시 매산동 행정복지센터 복합개발사업",
@@ -105,19 +105,19 @@
    "district": "수원매산",
    "notice_no": "국토교통부고시 제2023-471호",
    "date": "2023-08-17",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "reason": "수원 행의 당초 사업기간 시작이 '2020.12'로 적혀 있는데, 선행 2020-1043의 변경 시작은 2020.09다. 기정 시작월이 선행 적용값과 3개월 어긋나며 설명되지 않아 보류한다. 면적 1,271㎡와 종료 2023.07 당초는 맞는다. 제목은 변경승인이고 인용 고시는 없다.",
-   "followup": "2020-1043 사업기간 시작 2020.09의 원문 표기와 2023-471 당초 2020.12 중 적용값을 확인한다. 2020.09→2020.12 정정이나 중간 고시가 있는지 전자관보에서 확인한 뒤 연결 여부를 정한다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2020-1043호",
-     "date": "2020-12-28",
-     "relation": "직전 적용값 후보(사업기간 시작 2020.09)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "00000000000000001608705348504000",
+    "notice_no": "국토교통부고시 제2020-1043호",
+    "date": "2020-12-28",
+    "district": "수원매산",
+    "target_index": 0
+   },
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2020-1043호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001691714288325000",
@@ -158,12 +158,15 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001691987756788000&tocId=I0000000000000001691714288325000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-471%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%8C%EC%84%B1%EC%9D%8D%EB%82%B4%2C+%EC%88%98%EC%9B%90%EB%A7%A4%EC%82%B0%29%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "수원 행의 당초 사업기간 시작이 '2020.12'로 적혀 있는데, 선행 2020-1043의 변경 시작은 2020.09다. 기정 시작월이 선행 적용값과 3개월 어긋나며 설명되지 않아 보류한다. 면적 1,271㎡와 종료 2023.07 당초는 맞는다. 제목은 변경승인이고 인용 고시는 없다.",
+   "prior_hold_followup": "2020-1043 사업기간 시작 2020.09의 원문 표기와 2023-471 당초 2020.12 중 적용값을 확인한다. 2020.09→2020.12 정정이나 중간 고시가 있는지 전자관보에서 확인한 뒤 연결 여부를 정한다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001691987756788000&tocId=I0000000000000001691714288325000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-471%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%8C%EC%84%B1%EC%9D%8D%EB%82%B4%2C+%EC%88%98%EC%9B%90%EB%A7%A4%EC%82%B0%29%29",
    "district_label": "수원매산",
    "block": "",
    "project_name": "수원시 매산동 행정복지센터 복합개발사업 (행복주택)",
-   "project_id": "수원매산|88325000"
+   "project_id": "수원매산|c0"
   },
   {
    "target_index": 0,
@@ -172,8 +175,8 @@
    "notice_no": "국토교통부고시 제2024-568호",
    "date": "2024-10-31",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "I0000000000000001691714288325000",
     "notice_no": "국토교통부고시 제2023-471호",
@@ -223,12 +226,12 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730189700787000&tocId=I0000000000000001730079598528000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-568%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730189700787000&tocId=I0000000000000001730079598528000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-568%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "수원시 매산동",
    "block": "",
    "project_name": "수원시 매산동 행정복지센터 복합개발사업(행복주택)",
-   "project_id": "수원매산|88325000"
+   "project_id": "수원매산|c0"
   },
   {
    "target_index": 0,
@@ -237,8 +240,8 @@
    "notice_no": "국토교통부고시 제2025-26호",
    "date": "2025-01-22",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 4,
    "predecessor": {
     "content_id": "I0000000000000001730079598528000",
     "notice_no": "국토교통부고시 제2024-568호",
@@ -289,12 +292,12 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001737363758690000&tocId=I0000000000000001737074602620000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-26%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001737363758690000&tocId=I0000000000000001737074602620000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-26%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "수원시 매산동",
    "block": "",
    "project_name": "수원시 매산동 행정복지센터 복합개발사업(행복주택)",
-   "project_id": "수원매산|88325000"
+   "project_id": "수원매산|c0"
   }
  ]
 }

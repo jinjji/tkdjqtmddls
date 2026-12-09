@@ -108,8 +108,8 @@
    ],
    "notice_no": "국토교통부고시 제2020-756호",
    "date": "2020-10-28",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "부여동남 마을정비형",
    "block": "",
    "project_name": "부여동남 마을정비형 공공주택건설사업(국민임대·행복주택)",
@@ -119,11 +119,11 @@
    "content_id": "I0000000000000001657873527155000",
    "target_index": 0,
    "district": "부여동남",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "세대·면적은 직전 후보와 일치하지만 당초 시행기간 시작월이 달라 직전 관계를 보류(가이드: 설명되지 않는 사업기간 차이).",
-   "basis": "표 값 대조 + 변경 내역 확인",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2020-756호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
    "comparisons": [
     {
      "item": "세대",
@@ -165,21 +165,25 @@
      ]
     }
    ],
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2020-756호",
-     "date": "2020-10-28",
-     "relation": "세대·면적 일치하는 직전 후보"
-    }
-   ],
-   "followup": "2022-426호 표의 당초 시행기간 시작(2019.12)이 직전 후보 2020-756호의 2018.12와 달라 설명되지 않음. 전자관보 원문에서 두 고시의 부여동남 행 사업기간과 사이의 정정·변경 고시 여부를 확인.",
+   "candidates": [],
+   "followup": null,
    "notice_no": "국토교통부고시 제2022-426호",
    "date": "2022-07-20",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001658120103029000&tocId=I0000000000000001657873527155000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-5%EB%B8%94%EB%A1%9D+%EB%93%B1+4%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "세대·면적은 직전 후보와 일치하지만 당초 시행기간 시작월이 달라 직전 관계를 보류(가이드: 설명되지 않는 사업기간 차이).",
+   "prior_hold_followup": "2022-426호 표의 당초 시행기간 시작(2019.12)이 직전 후보 2020-756호의 2018.12와 달라 설명되지 않음. 전자관보 원문에서 두 고시의 부여동남 행 사업기간과 사이의 정정·변경 고시 여부를 확인.",
+   "predecessor": {
+    "content_id": "00000000000000001603690752265000",
+    "notice_no": "국토교통부고시 제2020-756호",
+    "date": "2020-10-28",
+    "district": "부여동남",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001658120103029000&tocId=I0000000000000001657873527155000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-5%EB%B8%94%EB%A1%9D+%EB%93%B1+4%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "부여동남",
    "block": "",
-   "project_name": "부여동남 마을정비형 공공주택 건설사업"
+   "project_name": "부여동남 마을정비형 공공주택 건설사업",
+   "project_id": "부여동남|1"
   }
  ]
 }

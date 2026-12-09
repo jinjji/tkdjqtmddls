@@ -45,8 +45,8 @@
    ],
    "notice_no": "국토교통부고시 제2017-584호",
    "date": "2017-09-04",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001506501298894000&tocId=00000000000000001506501337633000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-584%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EA%B3%BC%ED%95%991+%EB%93%B1+5%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001506501298894000&tocId=00000000000000001506501337633000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-584%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EA%B3%BC%ED%95%991+%EB%93%B1+5%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "부산과학1",
    "block": "",
    "project_name": "부산과학1 공공주택 (행복주택)건설사업",
@@ -113,8 +113,8 @@
    ],
    "notice_no": "국토교통부고시 제2021-931호",
    "date": "2021-07-02",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "부산과학1",
    "block": "",
    "project_name": "부산과학1 공공주택 건설사업(행복주택)",
@@ -124,19 +124,13 @@
    "content_id": "I0000000000000001735202260104000",
    "target_index": 0,
    "district": "부산과학1",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "reason": "2024-12-31 변경승인(고시 2024-1030호, 부산과학1블럭)입니다. 세대 540, 사업면적·대지 6,561.60㎡와 기정 종료 2024.12는 선행 2021-931호와 맞지만, 기정 사업기간 시작이 '사업승인 고시일'로 적혀 있고 선행 2021-931호 적용 시작은 '15.05입니다. 이 시작월 차이를 설명하는 본문 표시가 없어 보류합니다.",
-   "basis": "지구·블록은 부산과학1블럭(부산과학 일반산업단지 내)으로 적혀 있고 2021-931호의 부산과학1 행과 같은 사업입니다. 2025-769호의 기정값은 이 고시의 변경값과 맞습니다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2021-931호",
-     "date": "2021-07-02",
-     "relation": "선행 후보(변경, 시작월 불일치로 보류)"
-    }
-   ],
-   "followup": "'사업승인 고시일'이 2015년 몇 월 고시인지 확인합니다(2015 최초승인 고시 원문 또는 기존 DB). 2015.05와 같으면 2021-931호와 연결하고, 아니면 불일치 근거를 기록합니다. 확인 후 차수를 다시 부여합니다.",
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2021-931호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
+   "candidates": [],
+   "followup": null,
    "evidence": [
     {
      "content_id": "I0000000000000001735202260104000",
@@ -191,12 +185,21 @@
    ],
    "notice_no": "국토교통부고시 제2024-1030호",
    "date": "2024-12-31",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735202260104000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1030%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2024-12-31 변경승인(고시 2024-1030호, 부산과학1블럭)입니다. 세대 540, 사업면적·대지 6,561.60㎡와 기정 종료 2024.12는 선행 2021-931호와 맞지만, 기정 사업기간 시작이 '사업승인 고시일'로 적혀 있고 선행 2021-931호 적용 시작은 '15.05입니다. 이 시작월 차이를 설명하는 본문 표시가 없어 보류합니다.",
+   "prior_hold_followup": "'사업승인 고시일'이 2015년 몇 월 고시인지 확인합니다(2015 최초승인 고시 원문 또는 기존 DB). 2015.05와 같으면 2021-931호와 연결하고, 아니면 불일치 근거를 기록합니다. 확인 후 차수를 다시 부여합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001624954479477000",
+    "notice_no": "국토교통부고시 제2021-931호",
+    "date": "2021-07-02",
+    "district": "부산과학1",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735202260104000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1030%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "부산과학1",
    "block": "부산과학1블럭",
    "project_name": "부산과학1 공공주택(행복주택) 건설사업",
-   "project_id": "부산과학1|부산과학1블럭"
+   "project_id": "부산과학1|79477000"
   },
   {
    "content_id": "I0000000000000001765933415609000",
@@ -265,12 +268,12 @@
    ],
    "notice_no": "국토교통부고시 제2025-769호",
    "date": "2025-12-29",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766559524766000&tocId=I0000000000000001765933415609000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-769%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B3%BC%ED%95%991%29%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766559524766000&tocId=I0000000000000001765933415609000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-769%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B3%BC%ED%95%991%29%29",
    "district_label": "부산과학1",
    "block": "부산과학1블럭",
    "project_name": "부산과학1 공공주택(행복주택) 건설사업",
-   "project_id": "부산과학1|부산과학1블럭"
+   "project_id": "부산과학1|79477000"
   }
  ]
 }

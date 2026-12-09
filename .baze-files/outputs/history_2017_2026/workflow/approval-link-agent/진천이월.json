@@ -125,8 +125,8 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531267172549000&tocId=00000000000000001531267174112000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-433%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%A7%84%EC%B2%9C%EC%9D%B4%EC%9B%94%E3%80%89%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001531267172549000&tocId=00000000000000001531267174112000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-433%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%A7%84%EC%B2%9C%EC%9D%B4%EC%9B%94%E3%80%89%29",
    "district_label": "진천이월",
    "block": "1BL",
    "project_name": "진천이월 마을정비형 공공주택사업",
@@ -203,8 +203,8 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824001125000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1194%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%28%EC%A7%84%EC%B2%9C%EC%9D%B4%EC%9B%94+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824001125000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1194%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%28%EC%A7%84%EC%B2%9C%EC%9D%B4%EC%9B%94+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "district_label": "진천이월",
    "block": "",
    "project_name": "진천이월 마을정비형 공공주택사업",
@@ -216,19 +216,13 @@
    "district": "진천이월",
    "notice_no": "국토교통부고시 제2021-1504호",
    "date": "2022-01-03",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2020-1194호",
-     "date": "2021-01-06",
-     "relation": "직전 후보(보류 행, 적용값 일치)"
-    }
-   ],
-   "reason": "기정 사업면적 12,119㎡, 연면적 9,174.56㎡, 사업기간 종료 2022.08은 2020-1194 변경 적용값과 맞고 증 278㎡·증 1.21㎡는 같은 고시 변경 열에 표시돼 있습니다. 그러나 기정 사업기간 시작이 '2017. 12.'로 2020-1194의 '사업승인 고시일'과 기준이 달라 설명되지 않으며, 선행 2020-1194도 보류라 차수가 확정되지 않습니다.",
-   "basis": "기정 대지위치 '송림리 767-2번지 일원'과 필지 지번은 2020-1194 보류 사유와 같은 문제를 가집니다. 사업면적 증 278㎡는 2020-1194 감 278㎡를 되돌리는 변경으로 같은 고시에 표시돼 있습니다.",
-   "followup": "사업기간 시작 '2017. 12.'의 근거(2017-938 또는 기간 변경 고시)를 찾고, 2020-1194 보류 사유(대지위치 767-2, 지번 표기)와 함께 전자관보 원문 쪽을 확인해 재판정합니다.",
+   "candidates": [],
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2020-1194호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
+   "followup": null,
    "evidence": [
     {
      "content_id": "I0000000000000001640751912311000",
@@ -274,12 +268,21 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640751912311000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EC%A7%84%EC%B2%9C%EC%9D%B4%EC%9B%94+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "기정 사업면적 12,119㎡, 연면적 9,174.56㎡, 사업기간 종료 2022.08은 2020-1194 변경 적용값과 맞고 증 278㎡·증 1.21㎡는 같은 고시 변경 열에 표시돼 있습니다. 그러나 기정 사업기간 시작이 '2017. 12.'로 2020-1194의 '사업승인 고시일'과 기준이 달라 설명되지 않으며, 선행 2020-1194도 보류라 차수가 확정되지 않습니다.",
+   "prior_hold_followup": "사업기간 시작 '2017. 12.'의 근거(2017-938 또는 기간 변경 고시)를 찾고, 2020-1194 보류 사유(대지위치 767-2, 지번 표기)와 함께 전자관보 원문 쪽을 확인해 재판정합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001609824001125000",
+    "notice_no": "국토교통부고시 제2020-1194호",
+    "date": "2021-01-06",
+    "district": "진천이월",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640751912311000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EC%A7%84%EC%B2%9C%EC%9D%B4%EC%9B%94+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "district_label": "진천이월",
    "block": "",
    "project_name": "진천이월 마을정비형 공공주택사업",
-   "project_id": "진천이월|12311000"
+   "project_id": "진천이월|01125000"
   }
  ]
 }

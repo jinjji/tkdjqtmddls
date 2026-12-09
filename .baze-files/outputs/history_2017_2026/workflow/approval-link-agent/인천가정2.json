@@ -591,8 +591,8 @@
    ],
    "notice_no": "국토교통부고시 제2023-546호",
    "date": "2023-09-22",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001695199590291000&tocId=I0000000000000001695109961728000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-546%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C%E2%9D%B2%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-1BL%E2%9D%B3%29",
    "event_type": "경미한 변경",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001695199590291000&tocId=I0000000000000001695109961728000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-546%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C%E2%9D%B2%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-1BL%E2%9D%B3%29",
    "district_label": "인천가정2",
    "block": "A-1BL",
    "project_name": "인천가정2 A-1BL 공공주택(행복주택)건설사업",
@@ -602,24 +602,13 @@
    "content_id": "I0000000000000001700723780234000",
    "target_index": 0,
    "district": "인천가정2",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2023-11-28 경미한 변경(제2023-689호, A-3BL)입니다. 세대(246)·사업면적·대지면적(6,500㎡)·기정 사업기간 종료(2023.12)는 제2022-625호 A-3BL 적용값과 맞지만, 본문 기정 사업기간 시작은 '20.12인데 제2022-625호 A-3BL 행은 '19.12로 표기되어 설명되지 않는 시작월 차이가 있습니다. 선행 인용도 없어 직전 적용 고시를 확정할 수 없으므로 보류합니다.",
-   "basis": "A-3BL 행 기준입니다. A-1BL 행과 섞지 않았습니다. 제2022-625호 본문에서 A-3BL 행은 아파트 2개동(246호, 20층 이하) 블록이며, 사업기간 시작 '19.12는 해당 행의 당초 칸에 있습니다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2022-625호",
-     "date": "2022-11-03",
-     "relation": "직전 변경 적용 후보. 246세대·6,500㎡ 일치, 사업기간 시작 '19.12 표기가 본문 기정 '20.12와 불일치"
-    },
-    {
-     "notice_no": "국토교통부고시 제2021-829호",
-     "date": "2021-06-01",
-     "relation": "A-3BL 이전 변경 고시. 사업기간 시작월 변동 여부 미확인"
-    }
-   ],
-   "followup": "제2021-829호와 제2022-625호 원문의 A-3BL 사업기간 행을 전자관보에서 대조해 '19.12와 '20.12 중 적용값을 확정합니다. 시작월 차이를 정정 또는 변경 고시가 설명하면 제2022-625호를 선행으로 2차 유지 연결하고, 설명되지 않으면 보류를 유지합니다. 원문 확인 시 해당 고시 쪽과 발췌를 기록합니다.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "사업기간 시작월 외 충돌이 없다. 직전 후보 국토교통부고시 제2022-625호와 세대·면적·종료월이 일치하고 설명되지 않는 충돌이 없다. 사업기간 시작월 차이는 '사업승인 고시일' 표기로 설명되는 것으로 본다.",
+   "basis": "사업기간 시작월 불일치 재판정(사용자 기준)",
+   "candidates": [],
+   "followup": null,
    "evidence": [
     {
      "content_id": "I0000000000000001700723780234000",
@@ -654,12 +643,21 @@
    ],
    "notice_no": "국토교통부고시 제2023-689호",
    "date": "2023-11-28",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001700799884164000&tocId=I0000000000000001700723780234000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-689%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-3BL%29%29",
    "event_type": "경미한 변경",
+   "prior_hold_reason": "2023-11-28 경미한 변경(제2023-689호, A-3BL)입니다. 세대(246)·사업면적·대지면적(6,500㎡)·기정 사업기간 종료(2023.12)는 제2022-625호 A-3BL 적용값과 맞지만, 본문 기정 사업기간 시작은 '20.12인데 제2022-625호 A-3BL 행은 '19.12로 표기되어 설명되지 않는 시작월 차이가 있습니다. 선행 인용도 없어 직전 적용 고시를 확정할 수 없으므로 보류합니다.",
+   "prior_hold_followup": "제2021-829호와 제2022-625호 원문의 A-3BL 사업기간 행을 전자관보에서 대조해 '19.12와 '20.12 중 적용값을 확정합니다. 시작월 차이를 정정 또는 변경 고시가 설명하면 제2022-625호를 선행으로 2차 유지 연결하고, 설명되지 않으면 보류를 유지합니다. 원문 확인 시 해당 고시 쪽과 발췌를 기록합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001667199355526000",
+    "notice_no": "국토교통부고시 제2022-625호",
+    "date": "2022-11-03",
+    "district": "인천가정2",
+    "target_index": 1
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001700799884164000&tocId=I0000000000000001700723780234000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-689%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-3BL%29%29",
    "district_label": "인천가정2",
    "block": "A-3BL",
    "project_name": "인천가정2 A-3BL 공공주택(행복주택)건설사업",
-   "project_id": "인천가정2|A-3BL"
+   "project_id": "인천가정2|A3"
   },
   {
    "content_id": "I0000000000000001750901480214000",
