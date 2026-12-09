@@ -26,6 +26,32 @@
    "site_area_after": 19327,
    "floor_area_before": "",
    "floor_area_after": ""
+  },
+  {
+   "content_id": "I0000000000000001676342038390000",
+   "notice_no": "국토교통부고시 제2023-94호",
+   "date": "2023-02-17",
+   "event_type": "변경승인",
+   "district_label": "수서역세권 공공주택지구",
+   "block": "A1BL",
+   "project_name": "수서역세권 공공주택지구 내 A1BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "서울특별시 강남구 수서동, 자곡동 일원",
+   "units_before": 830,
+   "units_after": 830,
+   "units_by_type": "행복주택 830",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": "",
+   "site_area_before": 19327,
+   "site_area_after": 19297,
+   "floor_area_before": 46138.05,
+   "floor_area_after": 46138.05
   }
  ]
 }

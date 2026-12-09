@@ -1,0 +1,108 @@
+{
+  "content_id": "00000000000000001546910711151000",
+  "notice_no": "국토교통부고시 제2018-874호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "청주개신지구",
+      "block": null,
+      "project_name": "청주개신지구 공공주택건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 4432.0,
+        "after": 4432.2,
+        "unit": "㎡",
+        "lines": [
+          65
+        ],
+        "quote": "나. 사업면적(m2)                 4,432.00                   4,432.20                 증 0.20"
+      },
+      "site_area": {
+        "before": 4382.0,
+        "after": 4382.2,
+        "unit": "㎡",
+        "lines": [
+          66
+        ],
+        "quote": "다. 대지면적(m2)                 4,382.00                   4,382.20                 증 0.20"
+      },
+      "floor_area": {
+        "before": 4733.62,
+        "after": 5878.76,
+        "unit": "㎡",
+        "lines": [
+          67
+        ],
+        "quote": "라. 연 면 적(m2)                4,733.62                   5,878.76                증 1,145.14"
+      },
+      "location": {
+        "before": "충청북도 청주시 서원구 사창동 380-1일원 (국립 충북대학교 개신캠퍼스 내)",
+        "after": "충청북도 청주시 서원구 사창동 380-1일원 (국립 충북대학교 개신캠퍼스 내)",
+        "lines": [
+          62,
+          63,
+          64
+        ],
+        "quote": "충청북도 청주시 서원구 가. 대지위치                 사창동 380-1일원                    좌 동 (국립 충북대학교 개신캠퍼스 내)"
+      },
+      "units": {
+        "before": 150,
+        "after": 150,
+        "unit": "세대",
+        "lines": [
+          68,
+          69,
+          70
+        ],
+        "quote": "아파트 2개동 (행복주택        아파트 1개동 (행복주택 마. 사업규모             150세대, 9층), 부대‧복리시설 150세대, 11층), 부대‧복리시설 및 교육연구지원시설           및 교육연구지원시설",
+        "buildings_before": 2,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 150,
+            "after": 150
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          51
+        ],
+        "quote": "1. 사 업 명 : 청주개신지구 공공주택건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545788737076000&tocId=00000000000000001546910711151000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-874%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%E3%80%88%EC%B2%AD%EC%A3%BC%EA%B0%9C%EC%8B%A0%E3%80%89%29",
+    "pages": [
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001545788737076000",
+    "sha256": "8ca7bb7ec0c23ab1954c141b7c0f97e42f31b31fd87200090828eccd936ceb91",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

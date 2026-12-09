@@ -1,0 +1,106 @@
+{
+  "content_id": "I0000000000000001731655198268000",
+  "notice_no": "국토교통부고시 제2024-628호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "울산다운2",
+      "block": "A-4BL",
+      "project_name": "울산다운2 A-4BL 공공주택(행복주택+국민임대) 건설사업(변경없음)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택",
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 14009.0,
+        "after": 14009.0,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "나. 사업면적(m2)                  14,009.00                 좌 동                  -"
+      },
+      "site_area": {
+        "before": 14009.0,
+        "after": 14009.0,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "다. 대지면적(m2)                  14,009.00                 좌 동                  -"
+      },
+      "floor_area": {
+        "before": 28015.14,
+        "after": 28015.14,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "라. 연 면 적(m2)                 28,015.14                 좌 동                  -"
+      },
+      "location": {
+        "before": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-4BL",
+        "after": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-4BL",
+        "lines": [
+          20,
+          21,
+          22
+        ],
+        "quote": "울산광역시 중구 다운동, 울주군 범서읍 가. 대지위치         서사리, 척과리 일원                           좌 동                  - 울산다운2 공공주택지구 내 A-4BL"
+      },
+      "units": {
+        "before": 388,
+        "after": 388,
+        "unit": "세대",
+        "lines": [
+          26,
+          27,
+          28
+        ],
+        "quote": "아파트 2개동 마. 사업규모         (행복 194세대, 국민 194세대, 15∼20층)          좌 동                  - 및 부대‧복리시설",
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 194,
+            "after": 194
+          },
+          {
+            "type": "국민임대",
+            "before": 194,
+            "after": 194
+          }
+        ],
+        "computed": true,
+        "computed_from": "194+194",
+        "buildings_before": 2,
+        "buildings_after": 2
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 울산다운2 A-4BL 공공주택(행복주택+국민임대) 건설사업(변경없음)"
+      }
+    }
+  ],
+  "notes": "세대수 합계는 유형별 합 194+194로 계산. 좌동은 기정과 변경 동일.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731918217796000&tocId=I0000000000000001731655198268000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-628%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      285,
+      286
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001731918217796000",
+    "sha256": "c7873baa4408afc3738a0da953f142b1332dd1ad15c49d5e3141c5557f5b033d",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001760920295436000",
+  "notice_no": "국토교통부고시 제2025-586호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "대전장대",
+      "block": "1BL",
+      "project_name": "대전장대 1BL 공공주택건설사업(행복주택) (변경없음)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 20314.0,
+        "after": 20329.4,
+        "unit": "㎡",
+        "lines": [
+          17
+        ],
+        "quote": "사업면적                 20,314.00m2        20,329.40m2    증 15.40m2"
+      },
+      "site_area": {
+        "before": 20314.0,
+        "after": 20329.4,
+        "unit": "㎡",
+        "lines": [
+          18
+        ],
+        "quote": "대지면적                 20,314.00m2        20,329.40m2    증 15.40m2"
+      },
+      "floor_area": {
+        "before": 49312.72,
+        "after": 49318.03,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "연 면 적                49,312.72m2        49,318.03m2    증 5.31m2"
+      },
+      "location": {
+        "before": "대전광역시 유성구 장대동 232번지 일원",
+        "after": "대전광역시 유성구 장대동 232번지 일원",
+        "lines": [
+          14,
+          15,
+          16
+        ],
+        "quote": "대전광역시 유성구 장대동 대지위치                                    좌    동 232번지 일원"
+      },
+      "units": {
+        "before": 800,
+        "after": 800,
+        "unit": "세대",
+        "lines": [
+          20,
+          21,
+          22
+        ],
+        "quote": "아파트 4개동 사업규모           (행복주택 800세대, 13층∼20층)    좌    동 및 부대.복리시설",
+        "buildings_before": 4,
+        "buildings_after": 4,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 800,
+            "after": 800
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 대전장대 1BL 공공주택건설사업(행복주택) (변경없음)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761029696634000&tocId=I0000000000000001760920295436000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-586%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      81,
+      82
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001761029696634000",
+    "sha256": "780df96bd53381987fe45d6f44dcdd38a5adfbf3191bf538f4ca3634ff96cb3b",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

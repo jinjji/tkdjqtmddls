@@ -1,0 +1,31 @@
+{
+ "district_label": "화성남양뉴타운 도시개발구역",
+ "rows": [
+  {
+   "content_id": "00000000000000001589187453013000",
+   "notice_no": "국토교통부고시 제2020-378호",
+   "date": "2020-05-13",
+   "event_type": "변경승인",
+   "district_label": "화성남양뉴타운 도시개발구역",
+   "block": "A5BL",
+   "project_name": "화성남양뉴타운 도시개발구역 A5BL 공공주택건설사업(행복주택)",
+   "project_discriminator": "",
+   "location": "화성남양뉴타운 도시개발구역 내 A5BL",
+   "units_before": 410,
+   "units_after": 410,
+   "units_by_type": "행복주택 410",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 10405,
+   "project_area_after": 10409.9,
+   "site_area_before": 10405,
+   "site_area_after": 10409.9,
+   "floor_area_before": 24090.84,
+   "floor_area_after": 24090.84
+  }
+ ]
+}

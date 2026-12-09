@@ -1,0 +1,103 @@
+{
+  "content_id": "I0000000000000001764636286817000",
+  "notice_no": "국토교통부고시 제2025-706호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "강원인제",
+      "block": null,
+      "project_name": "강원인제 마을정비형 공공주택 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "통합공공임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 4962.0,
+        "after": 4970.0,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "나. 사업면적              4,962.00m2           4,970.00m2          증 8m2"
+      },
+      "site_area": {
+        "before": 4962.0,
+        "after": 4970.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "다. 대지면적              4,962.00m2            4,970.00m2         증 8m2"
+      },
+      "floor_area": {
+        "before": 4676.1,
+        "after": 4657.54,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "라. 연 면 적             4,676.10m2            4,657.54m2        감 18.56m2"
+      },
+      "location": {
+        "before": "강원특별자치도 인제군 북면 원통리 717번지 일원",
+        "after": "강원특별자치도 인제군 북면 원통리 716-3, 717, 718번지",
+        "lines": [
+          16,
+          17,
+          18
+        ],
+        "quote": "강원특별자치도 인제군 북면       강원특별자치도 인제군 북면 가. 대지위치                                                         - 원통리 717번지 일원       원통리 716-3, 717, 718번지"
+      },
+      "units": {
+        "before": 65,
+        "after": 65,
+        "unit": "세대",
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "quote": "아파트 2개동 마. 사업규모        (통합공공임대 65세대, 지상7층)           좌동                 - 및 부대‧복리시설",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "통합공공임대",
+            "before": 65,
+            "after": 65
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명(변경없음) : 강원인제 마을정비형 공공주택 건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001764743789944000&tocId=I0000000000000001764636286817000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-706%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001764743789944000",
+    "sha256": "955b56b7fa6357f85788c0da23793b0c48fb7e8e214d1f1fdb2eb69f525b2854",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

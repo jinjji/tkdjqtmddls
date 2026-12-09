@@ -1,0 +1,91 @@
+{
+  "content_id": "I0000000000000001626841422386000",
+  "notice_no": "국토교통부고시 제2021-977호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "시흥장현",
+      "block": "A-5BL",
+      "project_name": "시흥장현 A-5BL 공공주택건설사업(국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 22044.0,
+        "after": 21995.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "나. 사업면적(m2)             22,044.00               21,995.00      감 49"
+      },
+      "site_area": {
+        "before": 22044.0,
+        "after": 21995.0,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "다. 대지면적(m2)             22,044.00               21,995.00      감 49"
+      },
+      "floor_area": {
+        "before": 43514.0,
+        "after": 43535.42,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "라. 연 면 적(m2)           43,514.00                43,535.42     증 21.42"
+      },
+      "location": {
+        "before": "경기도 시흥시 장현동 일원 시흥장현 공공주택지구 내 A-5BL",
+        "after": "경기도 시흥시 장현동 일원 시흥장현 공공주택지구 내 A-5BL",
+        "lines": [
+          17,
+          18,
+          19
+        ],
+        "quote": "경기도 시흥시 장현동 일원 시 가. 대지위치                                          좌동            - 흥장현 공공주택지구 내 A-5BL"
+      },
+      "units": {
+        "before": 528,
+        "after": 528,
+        "unit": "세대",
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "quote": "아파트 4개동 바. 사업규모           (국민 528세대, 9∼20층)              좌동            - 및 부대‧복리시설",
+        "buildings_before": 4,
+        "buildings_after": 4
+      },
+      "identity_evidence": {
+        "lines": [
+          10
+        ],
+        "quote": "1. 사 업 명 : 시흥장현 A-5BL 공공주택건설사업(국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001626938716277000&tocId=I0000000000000001626841422386000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84+A-5BL%29",
+    "pages": [
+      19,
+      20
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001626938716277000",
+    "sha256": "36fcd602af939b30bbaf122972163e5d3ffd9f67eaff47580da56e639ca49fca",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

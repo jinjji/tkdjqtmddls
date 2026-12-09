@@ -1,0 +1,98 @@
+{
+  "content_id": "00000000000000001576039803826000",
+  "notice_no": "국토교통부고시 제2019-741호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "화성태안3",
+      "block": "A2BL",
+      "project_name": "화성태안3 A2BL 공공주택(국민임대) 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 29684.0,
+        "after": 29684.0,
+        "unit": "㎡",
+        "lines": [
+          54
+        ],
+        "quote": "나. 사업면적(m2)                29,684.00                      좌동"
+      },
+      "site_area": {
+        "before": 29684.0,
+        "after": 29684.0,
+        "unit": "㎡",
+        "lines": [
+          55
+        ],
+        "quote": "다. 대지면적(m2)                29,684.00                      좌동"
+      },
+      "floor_area": {
+        "before": 49907.53,
+        "after": 52089.21,
+        "unit": "㎡",
+        "lines": [
+          56
+        ],
+        "quote": "라. 연 면 적(m2)               49,907.53                    52,089.21             증 2,181.68"
+      },
+      "location": {
+        "before": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업 지구 내 A2BL",
+        "after": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업 지구 내 A2BL",
+        "lines": [
+          51,
+          52,
+          53
+        ],
+        "quote": "경기도 화성시 안녕동, 송산동 가. 대지위치             일원 화성태안3 택지개발사업                      좌동 지구 내 A2BL"
+      },
+      "units": {
+        "before": 640,
+        "after": 640,
+        "unit": "세대",
+        "lines": [
+          57,
+          58,
+          59
+        ],
+        "quote": "아파트 7개동 마. 사업규모                (국민임대 640세대)                      좌동 및 부대‧복리시설",
+        "buildings_before": 7,
+        "buildings_after": 7,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 640,
+            "after": 640
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          40
+        ],
+        "quote": "1. 사 업 명 : 화성태안3 A2BL 공공주택(국민임대) 건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803826000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-741%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%ED%83%9C%EC%95%883+A2BL%3E%29",
+    "pages": [
+      34,
+      35
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001576039802652000",
+    "sha256": "7b407497c8c860b0efa74149187bf6b2a0199843d37d198a7cc0e143090ab4f9",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

@@ -26,6 +26,32 @@
    "site_area_after": 28074,
    "floor_area_before": "",
    "floor_area_after": ""
+  },
+  {
+   "content_id": "00000000000000001516091720211000",
+   "notice_no": "국토교통부고시 제2018-37호",
+   "date": "2018-01-18",
+   "event_type": "변경승인",
+   "district_label": "원주태장5지구",
+   "block": "",
+   "project_name": "원주태장5지구 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "강원도 원주시 태장동 131번지 일원",
+   "units_before": 514,
+   "units_after": 514,
+   "units_by_type": "국민·영구임대 514",
+   "housing_types": "국민임대 / 영구임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 34187,
+   "project_area_after": 34186.7,
+   "site_area_before": 28074,
+   "site_area_after": 28064.1,
+   "floor_area_before": 25475.34,
+   "floor_area_after": 25475.34
   }
  ]
 }

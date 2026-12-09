@@ -1,0 +1,100 @@
+{
+  "content_id": "I0000000000000001743401187407000",
+  "notice_no": "국토교통부고시 제2025-143호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "성남복정1",
+      "block": "C5BL",
+      "project_name": "성남복정1 C5BL 공공주택 건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 7985.0,
+        "after": 7985.0,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "사업면적             7,985.00m2            좌동"
+      },
+      "site_area": {
+        "before": 7985.0,
+        "after": 7985.0,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "대지면적             7,985.00m2            좌동"
+      },
+      "floor_area": {
+        "before": 33592.82,
+        "after": 33592.82,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "연 면 적            33,592.82m2           좌동"
+      },
+      "location": {
+        "before": "경기도 성남시 수정구 복정동, 창곡동 일원 (성남복정1 공공주택지구 내 C5BL)",
+        "after": "경기도 성남시 수정구 복정동, 창곡동 일원 (성남복정1 공공주택지구 내 C5BL)",
+        "lines": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "quote": "경기도 성남시 수정구 복정동, 창곡동 일원 사업위치                                  좌동 (성남복정1 공공주택지구 내 C5BL)"
+      },
+      "units": {
+        "before": 310,
+        "after": 310,
+        "unit": "세대",
+        "lines": [
+          27,
+          28,
+          29
+        ],
+        "quote": "아파트 6개동(행복주택 사업규모         310세대, 16층 이하) 및         좌동 부대·복리시설",
+        "buildings_before": 6,
+        "buildings_after": 6,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 310,
+            "after": 310
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 성남복정1 C5BL 공공주택 건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001743489587985000&tocId=I0000000000000001743401187407000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-143%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      30,
+      31
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001743489587985000",
+    "sha256": "34e195d6ff0d71588e6a03b4f74dab6af3ae4f70e53556a228aca247291e4abe",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

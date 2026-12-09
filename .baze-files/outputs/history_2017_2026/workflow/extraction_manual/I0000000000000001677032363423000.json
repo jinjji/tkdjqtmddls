@@ -1,0 +1,91 @@
+{
+  "content_id": "I0000000000000001677032363423000",
+  "notice_no": "국토교통부고시 제2023-106호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "인천가정2",
+      "block": "A-2BL",
+      "project_name": "인천가정2 A-2BL 공공주택건설사업(신혼희망타운)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "신혼희망타운"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 35686.0,
+        "after": 35686.0,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "사업면적                     35,686.00m2                    좌 동                      -"
+      },
+      "site_area": {
+        "before": 35686.0,
+        "after": 35686.0,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "대지면적                     35,686.00m2                    좌 동                      -"
+      },
+      "floor_area": {
+        "before": 102562.83,
+        "after": 107580.36,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "연 면 적                    102,562.83m2                 107,580.36m2           증 5,017.53m2"
+      },
+      "location": {
+        "before": "인천가정2 공공주택지구내 A-2BL (인천광역시 서구 가정동, 심곡동, 연희동, 청라동 일원)",
+        "after": "인천가정2 공공주택지구내 A-2BL (인천광역시 서구 가정동, 심곡동, 연희동, 청라동 일원)",
+        "lines": [
+          20,
+          21,
+          22
+        ],
+        "quote": "인천가정2 공공주택지구내 A-2BL 대지위치               (인천광역시 서구 가정동,                       좌 동                     - 심곡동, 연희동, 청라동 일원)"
+      },
+      "units": {
+        "before": 803,
+        "after": 801,
+        "unit": "세대",
+        "lines": [
+          26,
+          27,
+          28
+        ],
+        "quote": "아파트 12개동                    아파트 11개동              감 1개동(아파트) 사업규모                (신혼희망타운 803세대,               (신혼희망타운 801세대,           감 2세대(아파트) 13∼20층) 및 부대.복리시설            10∼24층) 및 부대.복리시설          증 4개층(아파트)",
+        "buildings_before": 1,
+        "buildings_after": 1
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 인천가정2 A-2BL 공공주택건설사업(신혼희망타운)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001677138191651000&tocId=I0000000000000001677032363423000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-106%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-2BL%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%29%29",
+    "pages": [
+      30,
+      31
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001677138191651000",
+    "sha256": "1b702e46d80b1407dd64b3e9926a9c3295e729ecc175181220b4371ea399ea7c",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

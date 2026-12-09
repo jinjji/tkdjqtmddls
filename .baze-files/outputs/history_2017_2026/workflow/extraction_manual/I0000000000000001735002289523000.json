@@ -1,0 +1,91 @@
+{
+  "content_id": "I0000000000000001735002289523000",
+  "notice_no": "국토교통부고시 제2024-904호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "의정부우정",
+      "block": "A-1BL",
+      "project_name": "의정부우정 A-1BL 공공주택 건설사업(공공분양)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "공공분양"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 25410.0,
+        "after": 25410.0,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "나. 사업면적(m2)         25,410.00m2                좌동"
+      },
+      "site_area": {
+        "before": 25410.0,
+        "after": 25410.0,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "다. 대지면적(m2)         25,410.00m2                좌동"
+      },
+      "floor_area": {
+        "before": 74484.4,
+        "after": 72378.12,
+        "unit": "㎡",
+        "lines": [
+          27
+        ],
+        "quote": "라. 연 면 적(m2)        74,484.40m2             72,378.12m2"
+      },
+      "location": {
+        "before": "의정부우정 공공주택지구 내 A-1BL (경기도 의정부시 녹양동 일원)",
+        "after": "의정부우정 공공주택지구 내 A-1BL (경기도 의정부시 녹양동 일원)",
+        "lines": [
+          22,
+          23,
+          24
+        ],
+        "quote": "의정부우정 공공주택지구 내 가. 대지위치              A-1BL                   좌동 (경기도 의정부시 녹양동 일원)"
+      },
+      "units": {
+        "before": 538,
+        "after": 538,
+        "unit": "세대",
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "quote": "아파트 8개동 마. 사업규모          (538세대,15~25층)              좌동 및 부대‧복리시설",
+        "buildings_before": 8,
+        "buildings_after": 8
+      },
+      "identity_evidence": {
+        "lines": [
+          11
+        ],
+        "quote": "1. 사 업 명 : 의정부우정 A-1BL 공공주택 건설사업(공공분양)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735002289523000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-904%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      266,
+      267
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001735204516402000",
+    "sha256": "d47971eefd626a849b2048ad299d47ed5d53aa5656c2f47a2ecc8bf11493a8eb",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

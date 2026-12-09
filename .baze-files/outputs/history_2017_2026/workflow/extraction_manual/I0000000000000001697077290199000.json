@@ -1,0 +1,103 @@
+{
+  "content_id": "I0000000000000001697077290199000",
+  "notice_no": "국토교통부고시 제2023-576호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "경북의성",
+      "block": null,
+      "project_name": "경북의성 공공주택건설사업 (행복주택) (변경없음)",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 6411.4,
+        "after": 6052.8,
+        "unit": "㎡",
+        "lines": [
+          27,
+          28,
+          29
+        ],
+        "quote": "6,411.40                  6,052.80 나. 사업면적(m2)                                                        감 358.60 (도로면적 218.40m2 포함)           (도로면적 제외)"
+      },
+      "site_area": {
+        "before": 6193.0,
+        "after": 6052.8,
+        "unit": "㎡",
+        "lines": [
+          30
+        ],
+        "quote": "다. 대지면적(m2)              6,193.00                  6,052.80        감 140.20"
+      },
+      "floor_area": {
+        "before": 5045.13,
+        "after": 5042.63,
+        "unit": "㎡",
+        "lines": [
+          31
+        ],
+        "quote": "라. 연 면 적(m2)                5,045.13               5,042.63         감 2.50"
+      },
+      "location": {
+        "before": "경상북도 의성군 안계면 용기리 484-34번지 일원",
+        "after": "경상북도 의성군 안계면 용기리 484-34번지 일원",
+        "lines": [
+          24,
+          25,
+          26
+        ],
+        "quote": "경상북도 의성군 가. 대지위치                                          (좌 동)              - 안계면 용기리 484-34번지 일원"
+      },
+      "units": {
+        "before": 98,
+        "after": 98,
+        "unit": "호",
+        "lines": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "quote": "공동주택 3개동 (행복주택 98호, 4~7층) 마. 사업규모                                          (좌 동)              - 및 부대·복리시설 철근콘크리트 벽식구조",
+        "buildings_before": 3,
+        "buildings_after": 3,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 98,
+            "after": 98
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 경북의성 공공주택건설사업 (행복주택) (변경없음)"
+      }
+    }
+  ],
+  "notes": "사업면적은 도로면적 218.40㎡ 포함에서 제외로 변경됨.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697173625609000&tocId=I0000000000000001697077290199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-576%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%EA%B2%BD%EB%B6%81%EC%9D%98%EC%84%B1+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
+    "pages": [
+      90,
+      91,
+      92,
+      93
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001697173625609000",
+    "sha256": "58461a41ece116a930d6ca570a0215b269f43915258c2b2d1c5d8452e4861684",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "content_id": "00000000000000001603092170240000",
+  "notice_no": "국토교통부고시 제2020-729호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "인천검단",
+      "block": "AA34BL",
+      "project_name": "인천검단 AA34BL 공공주택 건설사업(국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 55778.0,
+        "after": 55778.0,
+        "unit": "㎡",
+        "lines": [
+          43
+        ],
+        "quote": "나. 사업면적(m2)         55,778.00                    좌동"
+      },
+      "site_area": {
+        "before": 55778.0,
+        "after": 55778.0,
+        "unit": "㎡",
+        "lines": [
+          44
+        ],
+        "quote": "다. 대지면적(m2)         55,778.00                    좌동"
+      },
+      "floor_area": {
+        "before": 131803.61,
+        "after": 131692.0,
+        "unit": "㎡",
+        "lines": [
+          45
+        ],
+        "quote": "라. 연 면 적(m2)       131,803.61                  131,692.00        감 111.61"
+      },
+      "location": {
+        "before": "인천광역시 서구 인천검단지구 내 AA34BL",
+        "after": "인천광역시 서구 인천검단지구 내 AA34BL",
+        "lines": [
+          40,
+          41,
+          42
+        ],
+        "quote": "인천광역시 서구 인천검단지구 내 가. 대지위치                                          좌동 AA34BL"
+      },
+      "units": {
+        "before": 1746,
+        "after": 1746,
+        "unit": "세대",
+        "lines": [
+          46,
+          47,
+          48
+        ],
+        "quote": "아파트 16개동 마. 사업규모     (국민임대 1,746세대, 25층 이하)               좌동                  - 및 부대‧복리시설",
+        "buildings_before": 16,
+        "buildings_after": 16,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 1746,
+            "after": 1746
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          34
+        ],
+        "quote": "1. 사 업 명 : 인천검단 AA34BL 공공주택 건설사업(국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603092169742000&tocId=00000000000000001603092170240000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-729%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%29%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B2%80%EB%8B%A8+AA34BL%29",
+    "pages": [
+      12,
+      13
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001603092169742000",
+    "sha256": "3017c94756220ea9fae7832dc3467b58081c0597b3add9b43e483c626d902ae5",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

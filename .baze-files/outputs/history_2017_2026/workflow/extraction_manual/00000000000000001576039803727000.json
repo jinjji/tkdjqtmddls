@@ -1,0 +1,114 @@
+{
+  "content_id": "00000000000000001576039803727000",
+  "notice_no": "국토교통부고시 제2019-739호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "정선신동",
+      "block": null,
+      "project_name": "정선신동 지역수요맞춤형 공공주택건설사업(영구,국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대",
+        "영구임대"
+      ],
+      "prior_notice_no": "국토교통부고시 제2018-571호",
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 5096.0,
+        "after": 5096.0,
+        "unit": "㎡",
+        "lines": [
+          74
+        ],
+        "quote": "나. 사업면적(m2)               5,096.00                       좌 동                     -"
+      },
+      "site_area": {
+        "before": 5096.0,
+        "after": 5096.0,
+        "unit": "㎡",
+        "lines": [
+          75
+        ],
+        "quote": "다. 대지면적(m2)               5,096.00                       좌 동                     -"
+      },
+      "floor_area": {
+        "before": 6812.42,
+        "after": 7021.15,
+        "unit": "㎡",
+        "lines": [
+          76
+        ],
+        "quote": "라. 연 면 적(m2)              6,812.42                     7,021.15               증 208.73"
+      },
+      "location": {
+        "before": "강원도 정선군 신동읍 조동리 151-12번지",
+        "after": "강원도 정선군 신동읍 조동리 151-12번지",
+        "lines": [
+          71,
+          72,
+          73
+        ],
+        "quote": "강원도 정선군 신동읍 가. 대지위치                                                 좌 동                      - 조동리 151-12번지"
+      },
+      "prior_notice_evidence": {
+        "lines": [
+          53
+        ],
+        "quote": "변경승인하고, 국토교통부고시 제2018-571호(관보 제 19349호, 2018.10.2.)로 승인 고시된 “정선신동"
+      },
+      "units": {
+        "before": 120,
+        "after": 120,
+        "unit": "호",
+        "lines": [
+          77,
+          78,
+          79
+        ],
+        "quote": "아파트 2개동 마. 사업규모           (영구임대 28호, 국민임대 92호)                  좌동                       - 및 부대.복리시설",
+        "by_type": [
+          {
+            "type": "영구임대",
+            "before": 28,
+            "after": 28
+          },
+          {
+            "type": "국민임대",
+            "before": 92,
+            "after": 92
+          }
+        ],
+        "computed": true,
+        "computed_from": "28+92",
+        "buildings_before": 2,
+        "buildings_after": 2
+      },
+      "identity_evidence": {
+        "lines": [
+          64
+        ],
+        "quote": "1. 사 업 명 : 정선신동 지역수요맞춤형 공공주택건설사업(영구,국민임대)"
+      }
+    }
+  ],
+  "notes": "세대수 합계는 유형별 합 28+92로 계산. 좌동은 기정과 변경 동일.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803727000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-739%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%2C%EC%98%81%EA%B5%AC%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%A0%95%EC%84%A0%EC%8B%A0%EB%8F%99+%EC%A7%80%EC%97%AD%EC%88%98%EC%9A%94%EB%A7%9E%EC%B6%A4%ED%98%95%3E%EB%B0%8F+%EA%B5%B0%EA%B4%80%EB%A6%AC%EA%B3%84%ED%9A%8D%3C%EC%A7%80%EA%B5%AC%EB%8B%A8%EC%9C%84%EA%B3%84%ED%9A%8D%3E+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+    "pages": [
+      31,
+      32,
+      33,
+      34
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001576039802652000",
+    "sha256": "b03540399a37b769f5bb3f4c4e20f8bfeec90c40cb62d589a4ed4abb4859c290",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

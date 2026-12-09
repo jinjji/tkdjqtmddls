@@ -1,0 +1,99 @@
+{
+  "content_id": "I0000000000000001671067528811000",
+  "notice_no": "국토교통부고시 제2022-760호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "남양주금곡",
+      "block": null,
+      "project_name": "남양주금곡 공공주택 건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 13520.7,
+        "after": 13520.7,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "나. 사업면적                         13,520.70m2                         (좌 동)         -"
+      },
+      "site_area": {
+        "before": 7859.0,
+        "after": 7876.7,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "다. 대지면적                            7,859.00m2                   7,876.70m2     증17.70m2"
+      },
+      "floor_area": {
+        "before": 37510.11,
+        "after": 37551.47,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "라. 연 면 적                        37,510.11m2                     37,551.47m2    증41.36m2"
+      },
+      "location": {
+        "before": "경기도 남양주시 금곡동 687-16 일원",
+        "after": "경기도 남양주시 금곡동 687-16 일원",
+        "lines": [
+          22
+        ],
+        "quote": "가. 대지위치                 경기도 남양주시 금곡동 687-16 일원                     (좌 동)         -"
+      },
+      "units": {
+        "before": 352,
+        "after": 352,
+        "unit": "세대",
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "quote": "아파트 1개동(행복주택 352세대, 9층) 및 마. 사업규모                                                            (좌 동)         - 부대 복리시설, 공공청사",
+        "buildings_before": 1,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 352,
+            "after": 352
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          8
+        ],
+        "quote": "1. 사 업 명 : 남양주금곡 공공주택 건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001671174041536000&tocId=I0000000000000001671067528811000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-760%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%283%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C+%28%EB%82%A8%EC%96%91%EC%A3%BC%EA%B8%88%EA%B3%A1%29%29",
+    "pages": [
+      383,
+      384,
+      385,
+      386,
+      387
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001671174041536000",
+    "sha256": "783aaa02d5778aacab6cb4eeb27006dcc2ee43b0463623113b4c3d91563f0617",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

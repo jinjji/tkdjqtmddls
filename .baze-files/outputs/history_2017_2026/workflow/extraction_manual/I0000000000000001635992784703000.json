@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001635992784703000",
+  "notice_no": "국토교통부고시 제2021-1218호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "김포마송",
+      "block": "B-7BL",
+      "project_name": "김포마송 B-7BL 공공주택건설사업(국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 22241.7,
+        "after": 22241.7,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "나. 사업면적(m2)              22,241.70                 좌동            -"
+      },
+      "site_area": {
+        "before": 22241.7,
+        "after": 22241.7,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "다. 대지면적(m2)              22,241.70                 좌동            -"
+      },
+      "floor_area": {
+        "before": 57065.65,
+        "after": 57441.27,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "라. 연 면 적(m2)             57,065.65               57,441.27   증 375.62"
+      },
+      "location": {
+        "before": "경기도 김포시 통진읍 일원 김포마송 택지개발지구 내 B-7BL",
+        "after": "경기도 김포시 통진읍 일원 김포마송 택지개발지구 내 B-7BL",
+        "lines": [
+          17,
+          18,
+          19
+        ],
+        "quote": "경기도 김포시 통진읍 일원 가. 대지위치                                           좌동            - 김포마송 택지개발지구 내 B-7BL"
+      },
+      "units": {
+        "before": 712,
+        "after": 712,
+        "unit": "세대",
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "quote": "아파트 5개동 마. 사업규모           (국민임대 712세대, 9~16층)             좌동            - 및 부대 복리시설",
+        "buildings_before": 5,
+        "buildings_after": 5,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 712,
+            "after": 712
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          10
+        ],
+        "quote": "1. 사 업 명 : 김포마송 B-7BL 공공주택건설사업(국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001636077583009000&tocId=I0000000000000001635992784703000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B9%80%ED%8F%AC%EB%A7%88%EC%86%A1+B-7BL%29",
+    "pages": [
+      123,
+      124
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001636077583009000",
+    "sha256": "bb76ddbe040db3ab27a106d98b7eb2ce5e12853e467995b8da40246e93c4abe3",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

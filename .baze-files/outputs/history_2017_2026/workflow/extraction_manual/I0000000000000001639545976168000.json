@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001639545976168000",
+  "notice_no": "국토교통부고시 제2021-1363호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "과천지식정보타운",
+      "block": "S9BL",
+      "project_name": "과천지식정보타운 S9BL 공공주택 건설사업(공공분양)",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "공공분양"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 27500.0,
+        "after": 27500.0,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "나. 사업면적(m2)               27,500.00                 좌동          -"
+      },
+      "site_area": {
+        "before": 27500.0,
+        "after": 27500.0,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "다. 대지면적(m2)               27,500.00                 좌동          -"
+      },
+      "floor_area": {
+        "before": 75046.2,
+        "after": 75067.76,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "라. 연 면 적(m2)              75,046.20               75,067.76   증 21.56"
+      },
+      "location": {
+        "before": "경기도 과천시 갈현동,문원동일원 과천지식정보타운 공공주택지구 내 S9BL",
+        "after": "경기도 과천시 갈현동,문원동일원 과천지식정보타운 공공주택지구 내 S9BL",
+        "lines": [
+          21,
+          22,
+          23
+        ],
+        "quote": "경기도 과천시 갈현동,문원동일원 과 가. 대지위치         천지식정보타운 공공주택지구 내                   좌동          - S9BL"
+      },
+      "units": {
+        "before": 647,
+        "after": 647,
+        "unit": "세대",
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "quote": "아파트 7개동 마. 사업규모          (공공분양 647세대, 25층 이하)              좌동          - 및 부대‧복리시설",
+        "buildings_before": 7,
+        "buildings_after": 7,
+        "by_type": [
+          {
+            "type": "공공분양",
+            "before": 647,
+            "after": 647
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          10
+        ],
+        "quote": "1. 사 업 명 : 과천지식정보타운 S9BL 공공주택 건설사업(공공분양)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639645436861000&tocId=I0000000000000001639545976168000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C%28%EA%B3%BC%EC%B2%9C%EC%A7%80%EC%8B%9D%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4+S-9BL%29",
+    "pages": [
+      44,
+      45
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001639645436861000",
+    "sha256": "99981c5f46bf24caaea87fbd62e6a221154980907765e048c8ddd6987eac937b",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

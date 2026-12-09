@@ -1,22 +1,22 @@
 {
- "district_label": "울산웅촌",
+ "district_label": "울산웅촌지구",
  "rows": [
   {
    "content_id": "00000000000000001488885965558000",
    "notice_no": "국토교통부고시 제2017-139호",
    "date": "2017-03-09",
    "event_type": "변경승인",
-   "district_label": "울산웅촌",
+   "district_label": "울산웅촌지구",
    "block": "",
    "project_name": "울산웅촌지구 공공주택건설사업",
    "project_discriminator": "",
-   "location": "좌 동",
+   "location": "울산광역시 울주군 웅촌면 곡천리, 검단리 일원",
    "units_before": 300,
-   "units_after": "",
-   "units_by_type": "",
+   "units_after": 300,
+   "units_by_type": "국민임대 300",
    "housing_types": "국민임대",
-   "value_source": "auto",
-   "label_source": "old_csv(제목)",
+   "value_source": "manual",
+   "label_source": "manual",
    "needs_followup": "",
    "followup_reason": "",
    "note": "",
@@ -24,7 +24,7 @@
    "project_area_after": 15701.3,
    "site_area_before": 13172.3,
    "site_area_after": 13172.3,
-   "floor_area_before": 750.5,
+   "floor_area_before": 23216.21,
    "floor_area_after": 22500.96
   }
  ]

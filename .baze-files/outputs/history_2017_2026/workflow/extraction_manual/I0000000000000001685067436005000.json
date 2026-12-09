@@ -1,0 +1,100 @@
+{
+  "content_id": "I0000000000000001685067436005000",
+  "notice_no": "국토교통부고시 제2023-277호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "아산탕정",
+      "block": "2-A9BL",
+      "project_name": "아산탕정 2-A9BL 공공주택건설사업(행복주택) (변경없음)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 29471.0,
+        "after": 29471.0,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "사업면적               29,471.00m2             좌   동"
+      },
+      "site_area": {
+        "before": 29471.0,
+        "after": 29471.0,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "대지면적               29,471.00m2             좌   동"
+      },
+      "floor_area": {
+        "before": 63782.79,
+        "after": 63782.79,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "연 면 적              63.782.79m2             좌   동",
+        "computed": true,
+        "computed_from": "원문 숫자 구분 기호 해석"
+      },
+      "location": {
+        "before": "아산탕전 택지개발 사업지구 내 2-A9BL",
+        "after": "아산탕정 택지개발 사업지구 내 2-A9BL",
+        "lines": [
+          18,
+          19,
+          20
+        ],
+        "quote": "아산탕전 택지개발             아산탕정 택지개발 대지위치 사업지구 내 2-A9BL         사업지구 내 2-A9BL"
+      },
+      "units": {
+        "before": 884,
+        "after": 884,
+        "unit": "세대",
+        "lines": [
+          25,
+          26,
+          27
+        ],
+        "quote": "아파트 6개동 사업규모          (행복주택 884세대, 29층 이하)        좌   동 및 부대.복리시설",
+        "buildings_before": 6,
+        "buildings_after": 6,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 884,
+            "after": 884
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 아산탕정 2-A9BL 공공주택건설사업(행복주택) (변경없음)"
+      }
+    }
+  ],
+  "notes": "연면적 숫자 구분 기호가 원문에 63.782.79로 기재되어 63,782.79㎡로 해석함.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001685425158356000&tocId=I0000000000000001685067436005000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-277%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%95%84%EC%82%B0%ED%83%95%EC%A0%95+2-A9BL%29%29",
+    "pages": [
+      104,
+      105
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001685425158356000",
+    "sha256": "fc79a33b8ec453d2818406df68ef23722ae277a72e6b8690ceb3d926209b5707",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

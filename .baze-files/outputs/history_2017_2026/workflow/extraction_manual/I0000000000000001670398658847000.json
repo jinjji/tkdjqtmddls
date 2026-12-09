@@ -1,0 +1,99 @@
+{
+  "content_id": "I0000000000000001670398658847000",
+  "notice_no": "국토교통부고시 제2022-735호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "경주내남",
+      "block": null,
+      "project_name": "경주내남 고령자복지주택 건설사업(영구임대)",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 4955.0,
+        "after": 5017.0,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "나. 사업면적(m2)         4,955.00m2               5,017.00m2   증 62m2"
+      },
+      "site_area": {
+        "before": 4955.0,
+        "after": 4955.0,
+        "unit": "㎡",
+        "lines": [
+          29
+        ],
+        "quote": "다. 대지면적(m2)           4,955.00m2               좌동          -"
+      },
+      "floor_area": {
+        "before": 5926.17,
+        "after": 5926.17,
+        "unit": "㎡",
+        "lines": [
+          30
+        ],
+        "quote": "라. 연면적(m2)           5,926.17m2                좌동          -"
+      },
+      "location": {
+        "before": "경상북도 경주시 내남면 이조리 148-1",
+        "after": "경상북도 경주시 내남면 이조리 148-1",
+        "lines": [
+          25,
+          26,
+          27
+        ],
+        "quote": "경상북도 경주시 내남면 가. 대지 위치                                      좌동          - 이조리 148-1"
+      },
+      "units": {
+        "before": 90,
+        "after": 90,
+        "unit": "세대",
+        "lines": [
+          31,
+          32,
+          33
+        ],
+        "quote": "아파트 2개동 마. 사업 규모        (영구임대 90세대, 5층 이하)            좌동          - 및 사회복지시설",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "영구임대",
+            "before": 90,
+            "after": 90
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          11
+        ],
+        "quote": "1. 사 업 명 : 경주내남 고령자복지주택 건설사업(영구임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670398658847000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-735%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C+%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+    "pages": [
+      74,
+      75,
+      76
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001670491722680000",
+    "sha256": "6dad85a60ea9c9d978e8536a703046b983060cea0e47fa0c64b5f515d7fe7054",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

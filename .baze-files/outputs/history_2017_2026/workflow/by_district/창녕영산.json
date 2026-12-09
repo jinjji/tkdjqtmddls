@@ -62,13 +62,13 @@
    "block": "",
    "project_name": "창녕영산 공공주택 건설사업(행복주택)",
    "project_discriminator": "",
-   "location": "좌 동",
+   "location": "경상남도 창녕군 영산면 서리 175번지 일원",
    "units_before": 150,
    "units_after": 150,
    "units_by_type": "행복주택 150",
    "housing_types": "행복주택",
-   "value_source": "auto",
-   "label_source": "old_csv(제목)",
+   "value_source": "manual",
+   "label_source": "manual",
    "needs_followup": "",
    "followup_reason": "",
    "note": "",
@@ -76,8 +76,8 @@
    "project_area_after": 8081,
    "site_area_before": 7600,
    "site_area_after": 7600,
-   "floor_area_before": 481,
-   "floor_area_after": ""
+   "floor_area_before": 8819.96,
+   "floor_area_after": 8819.96
   },
   {
    "content_id": "I0000000000000001795584166117000",

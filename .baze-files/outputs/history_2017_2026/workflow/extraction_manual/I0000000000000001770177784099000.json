@@ -1,0 +1,91 @@
+{
+  "content_id": "I0000000000000001770177784099000",
+  "notice_no": "국토교통부고시 제2026-69호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "양산사송",
+      "block": "A-7BL",
+      "project_name": "양산사송 A-7BL 공공주택 건설사업 (분양전환공공임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "분양전환공공임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 74796.0,
+        "after": 74796.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "나. 사업면적              74,796.00m2        좌    동"
+      },
+      "site_area": {
+        "before": 74796.0,
+        "after": 74796.0,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "다. 대지면적              74,796.00m2        좌    동"
+      },
+      "floor_area": {
+        "before": 199307.08,
+        "after": 199419.7,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "라. 연 면 적             199,307.08m2      199,419.70m2   증 112.62m2"
+      },
+      "location": {
+        "before": "양산사송 공공주택지구 내 A-7BL",
+        "after": "양산사송 공공주택지구 내 A-7BL",
+        "lines": [
+          16,
+          17,
+          18
+        ],
+        "quote": "양산사송 공공주택지구 내 가. 대지위치                                좌    동 A-7BL"
+      },
+      "units": {
+        "before": 1304,
+        "after": 1304,
+        "unit": "세대",
+        "lines": [
+          26,
+          27,
+          28
+        ],
+        "quote": "아파트 33개동 마. 사업규모      (총 1,304세대 지하5층~지상15층)    좌    동 및 부대복리시설",
+        "buildings_before": 33,
+        "buildings_after": 33
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 양산사송 A-7BL 공공주택 건설사업 (분양전환공공임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001770360122688000&tocId=I0000000000000001770177784099000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-69%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-7BL%29%29",
+    "pages": [
+      88,
+      89
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001770360122688000",
+    "sha256": "b9f4787ad82c10cdf4a4c473a23d21f8f7f18ac2c888abb231f4014e26c07450",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

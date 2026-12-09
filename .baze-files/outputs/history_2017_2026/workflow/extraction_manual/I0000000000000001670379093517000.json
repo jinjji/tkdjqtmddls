@@ -1,0 +1,99 @@
+{
+  "content_id": "I0000000000000001670379093517000",
+  "notice_no": "국토교통부고시 제2022-726호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "고창율계",
+      "block": null,
+      "project_name": "고창율계 공공주택(고령자복지주택) 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 4977.14,
+        "after": 4977.14,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "나. 사업면적(m2)              4,977.14m2                   좌 동"
+      },
+      "site_area": {
+        "before": 4977.14,
+        "after": 4977.14,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "다. 대지면적(m2)              4,977.14m2                   좌 동"
+      },
+      "floor_area": {
+        "before": 8657.1,
+        "after": 8657.1,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "라. 연 면 적(m2)             8,657.10m2                   좌 동"
+      },
+      "location": {
+        "before": "전라북도 고창군 고창읍 율계리 118번지 일원",
+        "after": "전라북도 고창군 고창읍 율계리 118번지 일원",
+        "lines": [
+          18,
+          19,
+          20
+        ],
+        "quote": "전라북도 고창군 고창읍 가. 대지위치                                             좌 동 율계리 118번지 일원"
+      },
+      "units": {
+        "before": 128,
+        "after": 128,
+        "unit": "세대",
+        "lines": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "quote": "아파트 1개동 마. 사업규모         (영구임대 128세대, 11층 이하)                좌 동 및 부대 복리시설 철근콘크리트 벽식구조,",
+        "buildings_before": 1,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "영구임대",
+            "before": 128,
+            "after": 128
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 고창율계 공공주택(고령자복지주택) 건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670379093517000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-726%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%28%EB%B3%80%EA%B2%BD%29%EC%8A%B9%EC%9D%B8%28%EA%B3%A0%EC%B0%BD%EC%9C%A8%EA%B3%84+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+    "pages": [
+      66,
+      67
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001670491722680000",
+    "sha256": "0604a273e36f02b74cb9e0ea3400b323223477d73c40bba297cfa3fc548c98ca",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

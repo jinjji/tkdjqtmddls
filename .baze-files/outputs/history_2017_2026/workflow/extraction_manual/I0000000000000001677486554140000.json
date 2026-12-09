@@ -1,0 +1,101 @@
+{
+  "content_id": "I0000000000000001677486554140000",
+  "notice_no": "국토교통부고시 제2023-120호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "전북장수",
+      "block": "1BL",
+      "project_name": "전북장수 1BL 지역수요맞춤형 공공주택건설사업(국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 7097.0,
+        "after": 7072.0,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "나. 사업면적(m2)             7,097.00                7,072.00   감 25.00"
+      },
+      "site_area": {
+        "before": 7097.0,
+        "after": 7072.0,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "다. 대지면적(m2)             7,097.00                7,072.00   감 25.00"
+      },
+      "floor_area": {
+        "before": 8403.59,
+        "after": 8609.27,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "라. 연 면 적(m2)            8,403.59                8,609.27   증 205.68"
+      },
+      "location": {
+        "before": "전라북도 장수군 장수읍 장수리 430-3번지",
+        "after": "전라북도 장수군 장수읍 장수리 430-3번지",
+        "lines": [
+          21,
+          22,
+          23
+        ],
+        "quote": "전라북도 장수군 장수읍 가. 대지위치                                         좌 동 장수리 430-3번지"
+      },
+      "units": {
+        "before": 120,
+        "after": 120,
+        "unit": "호",
+        "lines": [
+          27,
+          28,
+          29
+        ],
+        "quote": "아파트 2개동 마. 사업규모          (국민임대 120호, 9층 이하)             좌 동 및 부대ᆞ복리시설",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 120,
+            "after": 120
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          8
+        ],
+        "quote": "1. 사 업 명 : 전북장수 1BL 지역수요맞춤형 공공주택건설사업(국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001677763671634000&tocId=I0000000000000001677486554140000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-120%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A0%84%EB%B6%81%EC%9E%A5%EC%88%98+%EC%A7%80%EC%97%AD%EC%88%98%EC%9A%94%EB%A7%9E%EC%B6%A4%ED%98%95%29%29",
+    "pages": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001677763671634000",
+    "sha256": "03352ee3564cf0864efd55a190849110e75262e19547c8bdef962e0b219762dc",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

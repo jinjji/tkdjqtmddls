@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001631609942922000",
+  "notice_no": "국토교통부고시 제2021-1095호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "광주월산",
+      "block": null,
+      "project_name": "광주월산 마을정비형 공공주택 건설사업",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 1330.0,
+        "after": 1351.7,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "나. 사업면적(m2)                1,330.00            1,351.70   (증) 21.70"
+      },
+      "site_area": {
+        "before": 1330.0,
+        "after": 1351.7,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "다. 대지면적(m2)                1,330.00            1,351.70   (증) 21.70"
+      },
+      "floor_area": {
+        "before": 1360.44,
+        "after": 1360.44,
+        "unit": "㎡",
+        "lines": [
+          27
+        ],
+        "quote": "라. 연 면 적(m2)               1,360.44             좌 동          -"
+      },
+      "location": {
+        "before": "광주광역시 남구 월산동 350-6번지 일원",
+        "after": "광주광역시 남구 월산동 350-6번지 일원",
+        "lines": [
+          19,
+          20,
+          21
+        ],
+        "quote": "광주광역시 남구 월산동 350-6번 가. 대지위치                                        좌 동          - 지 일원"
+      },
+      "units": {
+        "before": 30,
+        "after": 30,
+        "unit": "호",
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "quote": "아파트 1개동 마. 사업규모            (행복주택 30호, 지상 6층)           좌 동          - 및 부대ᆞ복리시설 2개동",
+        "buildings_before": 1,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 30,
+            "after": 30
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          12
+        ],
+        "quote": "1. 사 업 명 : 광주월산 마을정비형 공공주택 건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001631695175324000&tocId=I0000000000000001631609942922000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C+%28%EA%B4%91%EC%A3%BC%EC%9B%94%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%29",
+    "pages": [
+      115,
+      116
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001631695175324000",
+    "sha256": "d1c722e639ddf6a494db1f435699878a540a16ac0f6d31201633422f8888b689",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

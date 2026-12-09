@@ -1,0 +1,99 @@
+{
+  "content_id": "00000000000000001598515743111000",
+  "notice_no": "국토교통부고시 제2020-600호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "행정중심복합도시 4-2생활권",
+      "block": "M2BL",
+      "project_name": "행정중심복합도시 4-2생활권 M2BL 공공주택 건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 44709.0,
+        "after": 44709.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "나. 사업면적(m2)             44,709.00                 좌동"
+      },
+      "site_area": {
+        "before": 44709.0,
+        "after": 44709.0,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "다. 대지면적(m2)             44,709.00                 좌동"
+      },
+      "floor_area": {
+        "before": 95559.91,
+        "after": 95559.91,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "라. 연 면 적(m2)            95,559.91                 좌동"
+      },
+      "location": {
+        "before": "행정중심복합도시 4-2생활권 공공주택사업지구 내 M2BL (세종특별자치시 금남면 집현리 일원)",
+        "after": "행정중심복합도시 4-2생활권 공공주택사업지구 내 M2BL (세종특별자치시 금남면 집현리 일원)",
+        "lines": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "quote": "행정중심복합도시 4-2생활권 공공주택사업지구 내 M2BL 가. 대지위치                                          좌동 (세종특별자치시 금남면 집현리 일원)"
+      },
+      "units": {
+        "before": 1500,
+        "after": 1500,
+        "unit": "세대",
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "quote": "아파트 7개동 마. 사업규모         (행복주택 1,500세대 18층 이하)            좌동 및 부대‧복리시설",
+        "buildings_before": 7,
+        "buildings_after": 7,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 1500,
+            "after": 1500
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          8
+        ],
+        "quote": "1. 사 업 명 : 행정중심복합도시 4-2생활권 M2BL 공공주택 건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001598515742285000&tocId=00000000000000001598515743111000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-600%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M2BL%3E%29",
+    "pages": [
+      311
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001598515742285000",
+    "sha256": "0a18096923bfb08f839ce56ffa511beadecd9041d0ae36d5f395c7dd6b5c3c05",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "content_id": "00000000000000001516091720211000",
+  "notice_no": "국토교통부고시 제2018-37호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "원주태장5지구",
+      "block": null,
+      "project_name": "원주태장5지구 공공주택건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대",
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 34187.0,
+        "after": 34186.7,
+        "unit": "㎡",
+        "lines": [
+          37
+        ],
+        "quote": "나. 사 업 면 적(m2)        34,187.00     34,186.70 감) 0.3"
+      },
+      "site_area": {
+        "before": 28074.0,
+        "after": 28064.1,
+        "unit": "㎡",
+        "lines": [
+          38
+        ],
+        "quote": "다. 대 지 면 적(m2)        28,074.00     28,064.10 감) 9.9"
+      },
+      "floor_area": {
+        "before": 25475.34,
+        "after": 25475.34,
+        "unit": "㎡",
+        "lines": [
+          39
+        ],
+        "quote": "라. 연 면 적(m2)          25,475.34      좌동         -"
+      },
+      "location": {
+        "before": "강원도 원주시 태장동 131번지 일원",
+        "after": "강원도 원주시 태장동 131번지 일원",
+        "lines": [
+          36
+        ],
+        "quote": "가. 대 지 위 치 강원도 원주시 태장동 131번지 일원     좌동         -"
+      },
+      "units": {
+        "before": 514,
+        "after": 514,
+        "unit": "세대",
+        "lines": [
+          40,
+          41,
+          42,
+          43
+        ],
+        "quote": "아파트 3개동(국민임대 및 영구 마. 규 모 임대 514세대, 13~15층) 및 부대       좌동         - 복리시설 159",
+        "buildings_before": 3,
+        "buildings_after": 3,
+        "by_type": [
+          {
+            "type": "국민·영구임대",
+            "before": 514,
+            "after": 514,
+            "grouped": true
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          30
+        ],
+        "quote": "1. 사 업 명 : 원주태장5지구 공공주택건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001516091717807000&tocId=00000000000000001516091720211000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%3C%EC%9B%90%EC%A3%BC%ED%83%9C%EC%9E%A55%EC%A7%80%EA%B5%AC%3E%29",
+    "pages": [
+      159,
+      160
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001516091717807000",
+    "sha256": "05ba533cf24711bb97f8871beaeb8bf642d47d1a5e4f071134ae5f99d31eb831",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

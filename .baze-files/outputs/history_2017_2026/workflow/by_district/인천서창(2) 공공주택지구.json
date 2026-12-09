@@ -1,0 +1,31 @@
+{
+ "district_label": "인천서창(2) 공공주택지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001488957947243000",
+   "notice_no": "국토교통부고시 제2017-137호",
+   "date": "2017-03-10",
+   "event_type": "변경승인",
+   "district_label": "인천서창(2) 공공주택지구",
+   "block": "15BL",
+   "project_name": "인천서창(2) 공공주택지구 내 15BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "인천광역시 남동구 서창동 일원 인천서창(2) 공공주택지구 내 15BL",
+   "units_before": 678,
+   "units_after": 678,
+   "units_by_type": "행복주택 678",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 16872,
+   "project_area_after": 16872,
+   "site_area_before": 16717,
+   "site_area_after": 16717,
+   "floor_area_before": 37743.56,
+   "floor_area_after": 38727.88
+  }
+ ]
+}

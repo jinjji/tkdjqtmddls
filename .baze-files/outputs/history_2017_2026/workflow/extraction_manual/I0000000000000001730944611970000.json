@@ -1,0 +1,92 @@
+{
+  "content_id": "I0000000000000001730944611970000",
+  "notice_no": "국토교통부고시 제2024-604호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "충북혁신 클러스터",
+      "block": null,
+      "project_name": "충북혁신 클러스터 공공주택 건설사업(통합공공임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "통합공공임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 10000000.0,
+        "after": 10000000.0,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "나. 사업면적(m2)              10,000,000        좌동              -"
+      },
+      "site_area": {
+        "before": 10000000.0,
+        "after": 10000000.0,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "다. 대지면적(m2)              10,000,000        좌동              -"
+      },
+      "floor_area": {
+        "before": 24349.39,
+        "after": 24677.28,
+        "unit": "㎡",
+        "lines": [
+          30
+        ],
+        "quote": "라. 연 면 적(m2)             24,349.39       24,677.28     증 327.89"
+      },
+      "location": {
+        "before": "충북 음성군 맹동면 동성리 535번지 일원 (클러스터용지 14-5)",
+        "after": "충북 음성군 맹동면 동성리 535번지 일원 (클러스터용지 14-5)",
+        "lines": [
+          22,
+          23,
+          24
+        ],
+        "quote": "충북 음성군 맹동면 동성리 가. 대지위치              535번지 일원             좌동              - (클러스터용지 14-5)"
+      },
+      "units": {
+        "before": 300,
+        "after": 300,
+        "unit": "세대",
+        "lines": [
+          31,
+          32,
+          33
+        ],
+        "quote": "아파트 2개동 마. 사업규모          (300세대, 지하2~지상10층)       좌동              - 및 부대‧복리시설",
+        "buildings_before": 2,
+        "buildings_after": 2
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 충북혁신 클러스터 공공주택 건설사업(통합공공임대)"
+      }
+    }
+  ],
+  "notes": "사업면적·대지면적은 원문 10,000,000㎡로 기재됨. 별도 자료에서 의심값을 대체하지 않음.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731052625506000&tocId=I0000000000000001730944611970000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-604%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      79,
+      80,
+      81
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001731052625506000",
+    "sha256": "ae9b5d55d73c63b3e6223b5b6522070be6a4c8d928cf87fce31aa7a1b206ff0d",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

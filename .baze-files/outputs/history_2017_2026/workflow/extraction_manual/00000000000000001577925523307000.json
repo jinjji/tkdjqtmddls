@@ -1,0 +1,91 @@
+{
+  "content_id": "00000000000000001577925523307000",
+  "notice_no": "국토교통부고시 제2019-978호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "석문국가산업단지",
+      "block": "A-4BL",
+      "project_name": "석문국가산업단지 A-4BL 공공주택건설사업(국민.영구임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대",
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 53696.8,
+        "after": 53696.8,
+        "unit": "㎡",
+        "lines": [
+          18
+        ],
+        "quote": "나. 사업면적(m2)               53,696.80                 좌 동"
+      },
+      "site_area": {
+        "before": 53696.8,
+        "after": 53696.8,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "다. 대지면적(m2)               53,696.80                 좌 동"
+      },
+      "floor_area": {
+        "before": 109345.16,
+        "after": 108043.68,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "라. 연 면 적(m2)             109,345.16              108,043.68        감 1,301.48"
+      },
+      "location": {
+        "before": "충청남도 당진시 석문면 삼봉리, 고대면 성산리 일원",
+        "after": "충청남도 당진시 석문면 삼봉리, 고대면 성산리 일원",
+        "lines": [
+          15,
+          16,
+          17
+        ],
+        "quote": "충청남도 당진시 석문면 가. 대지위치                                             좌 동 삼봉리, 고대면 성산리 일원"
+      },
+      "units": {
+        "before": 1428,
+        "after": 1428,
+        "unit": "세대",
+        "lines": [
+          21,
+          22,
+          23
+        ],
+        "quote": "아파트 8개동 마. 사업규모            (1,428세대, 15∼18층)                좌 동 및 부대.복리시설",
+        "buildings_before": 8,
+        "buildings_after": 8
+      },
+      "identity_evidence": {
+        "lines": [
+          8
+        ],
+        "quote": "1. 사 업 명 : 석문국가산업단지 A-4BL 공공주택건설사업(국민.영구임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523307000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-978%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%EA%B5%AD%EB%AF%BC%C2%B7%EC%98%81%EA%B5%AC%EC%9E%84%EB%8C%80%29%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%9D%EB%AC%B8%EA%B5%AD%EA%B0%80%EC%82%B0%EB%8B%A8+A-4BL%3E%29",
+    "pages": [
+      37
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001577925521772000",
+    "sha256": "06fab7e7720a88e48eeb19167aca4de41ab8f7b857485b138f82ffd1af171339",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

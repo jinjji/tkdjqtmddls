@@ -1,0 +1,100 @@
+{
+  "content_id": "I0000000000000001730096455177000",
+  "notice_no": "국토교통부고시 제2024-570호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "철원갈말2",
+      "block": null,
+      "project_name": "철원갈말2(행복주택) 공동주택 건설사업 (변경없음)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 4722.94,
+        "after": 4444.99,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "나. 사업면적(m2)             4,722.94                4,444.99           감 277.95"
+      },
+      "site_area": {
+        "before": 4722.94,
+        "after": 4444.99,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "다. 대지면적(m2)             4,722.94                4,444.99           감 277.95"
+      },
+      "floor_area": {
+        "before": 8775.12,
+        "after": 10003.84,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "라. 연 면 적(m2)            8,775.12                10,003.84         증 1,228.72"
+      },
+      "location": {
+        "before": "강원도 철원군 갈말읍 신철원리 641-6일원",
+        "after": "강원도 철원군 갈말읍 신철원리 641-6일원",
+        "lines": [
+          21,
+          22,
+          23
+        ],
+        "quote": "강원도 철원군 갈말읍 신철원리 가. 대지위치                                         좌 동 641-6일원"
+      },
+      "units": {
+        "before": 96,
+        "after": 96,
+        "unit": "세대",
+        "lines": [
+          27,
+          28,
+          29,
+          30
+        ],
+        "quote": "아파트 2개동 마. 사업규모          (행복주택 96세대)                     좌동 및 부대복리시설, 공공업무시설 철근콘크리트 라멘구조",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 96,
+            "after": 96
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 철원갈말2(행복주택) 공동주택 건설사업 (변경없음)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730189700787000&tocId=I0000000000000001730096455177000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-570%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      272,
+      273,
+      274
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001730189700787000",
+    "sha256": "ea661a5c797d7a2f7a82784a2a1aab99da4be1eb33b9f7e2a73937d91bbd643a",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

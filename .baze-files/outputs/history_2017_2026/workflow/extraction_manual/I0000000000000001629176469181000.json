@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001629176469181000",
+  "notice_no": "국토교통부고시 제2021-1028호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "오산세교2",
+      "block": "A-15BL",
+      "project_name": "오산세교2 A-15BL 공공주택건설사업(국민임대)",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 20149.0,
+        "after": 20149.0,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "나. 사업면적(m2)               20,149.00                 좌동                -"
+      },
+      "site_area": {
+        "before": 20149.0,
+        "after": 20149.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "다. 대지면적(m2)               20,149.00                 좌동                -"
+      },
+      "floor_area": {
+        "before": 50721.23,
+        "after": 50755.39,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "라. 연면적(m2)                50,721.23               50,755.39        (증)34.16"
+      },
+      "location": {
+        "before": "오산세교2 택지개발지구 내 A-15BL",
+        "after": "오산세교2 택지개발지구 내 A-15BL",
+        "lines": [
+          15,
+          16,
+          17
+        ],
+        "quote": "오산세교2 택지개발지구 내 가. 대지 위치                                            좌동                - A-15BL"
+      },
+      "units": {
+        "before": 694,
+        "after": 694,
+        "unit": "세대",
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "quote": "아파트 3개동(국민임대 694세 마. 사업 규모                                            좌동                - 대) 및 부대ᆞ복리시설",
+        "buildings_before": 3,
+        "buildings_after": 3,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 694,
+            "after": 694
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          8
+        ],
+        "quote": "1. 사 업 명 : 오산세교2 A-15BL 공공주택건설사업(국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001629269782686000&tocId=I0000000000000001629176469181000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15BL%29",
+    "pages": [
+      72,
+      73
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001629269782686000",
+    "sha256": "7ac387c7ff7022e0b7169ec9c5099870499f69377a0517a7e5dac6799450f06d",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

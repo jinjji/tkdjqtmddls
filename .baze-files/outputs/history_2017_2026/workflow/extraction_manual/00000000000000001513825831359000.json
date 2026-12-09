@@ -1,0 +1,109 @@
+{
+  "content_id": "00000000000000001513825831359000",
+  "notice_no": "국토교통부고시 제2017-792호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "계룡대실도시개발지구",
+      "block": "4BL",
+      "project_name": "계룡대실도시개발지구 4BL 공공주택건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대",
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 32544.0,
+        "after": 25785.0,
+        "unit": "㎡",
+        "lines": [
+          33
+        ],
+        "quote": "다. 사업면적           32,544.00m2          25,785.00m2      감) 6,579m2"
+      },
+      "site_area": {
+        "before": 32544.0,
+        "after": 25785.0,
+        "unit": "㎡",
+        "lines": [
+          34
+        ],
+        "quote": "라. 대지면적           32,544.00m2          25,785.00m2      감) 6,579m2"
+      },
+      "floor_area": {
+        "before": 41766.72,
+        "after": 61811.39,
+        "unit": "㎡",
+        "lines": [
+          35
+        ],
+        "quote": "마. 연 면 적          41,766.72m2          61,811.39m2     증) 20,044.67m2"
+      },
+      "location": {
+        "before": "충청남도 계룡시 금암동, 두마면 농소리 일원",
+        "after": "충청남도 계룡시 금암동, 두마면 농소리 일원",
+        "lines": [
+          30,
+          31
+        ],
+        "quote": "가. 대지위치 충청남도 계룡시  농소리 일원 금암동, 두마면       좌 동"
+      },
+      "other_facts": {
+        "블록명": {
+          "before": "7BL",
+          "after": "4BL",
+          "lines": [
+            32
+          ],
+          "quote": "나. 블 록 명              7BL                 4BL"
+        }
+      },
+      "units": {
+        "before": 626,
+        "after": 842,
+        "unit": "호",
+        "lines": [
+          36,
+          37,
+          38
+        ],
+        "quote": "바. 규 모 아파트       6개동(국민,영구 626호, 아파트 8개동(국민,영구 842호, 15~20층) 및 부대・복리시설 16~20층) 및 부대・복리시설 43",
+        "buildings_before": 6,
+        "buildings_after": 8,
+        "by_type": [
+          {
+            "type": "국민·영구임대",
+            "before": 626,
+            "after": 842,
+            "grouped": true
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          24
+        ],
+        "quote": "1. 사 업 명 : 계룡대실도시개발지구 4BL 공공주택건설사업"
+      }
+    }
+  ],
+  "notes": "사업면적 및 대지면적의 면적 차이 기재값과 두 열의 직접 기재값이 다름. 두 열의 값을 보존함. 블록은 7BL에서 4BL로 변경됨.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825828789000&tocId=00000000000000001513825831359000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-792%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EA%B3%84%EB%A3%A1%EB%8C%80%EC%8B%A4+4BL%3E%29",
+    "pages": [
+      43,
+      44
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001513825828789000",
+    "sha256": "e0f97d7e78057c4f9be2fa7c48fe712584d15818574cd9526fecefa772d72102",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

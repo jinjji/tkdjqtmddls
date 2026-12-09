@@ -1,0 +1,98 @@
+{
+  "content_id": "00000000000000001608187535253000",
+  "notice_no": "국토교통부고시 제2020-975호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "양주회천지구",
+      "block": "A-24BL",
+      "project_name": "양주회천지구 A-24BL 공공주택 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "공공분양"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 48796.0,
+        "after": 48796.0,
+        "unit": "㎡",
+        "lines": [
+          50
+        ],
+        "quote": "나. 사업면적(m2)                  48,796.00             좌 동                    -"
+      },
+      "site_area": {
+        "before": 48796.0,
+        "after": 48796.0,
+        "unit": "㎡",
+        "lines": [
+          51
+        ],
+        "quote": "다. 대지면적(m2)                  48,796.00             좌 동                    -"
+      },
+      "floor_area": {
+        "before": 106680.02,
+        "after": 108295.53,
+        "unit": "㎡",
+        "lines": [
+          52
+        ],
+        "quote": "라. 연 면 적(m2)                106,680.02            108,295.53          증 1,615.51"
+      },
+      "location": {
+        "before": "경기도 양주시 회정동 일원 (양주회천 A-24BL)",
+        "after": "경기도 양주시 회정동 일원 (양주회천 A-24BL)",
+        "lines": [
+          47,
+          48,
+          49
+        ],
+        "quote": "경기도 양주시 회정동 일원 가. 대지위치                                           좌 동                     - (양주회천 A-24BL)"
+      },
+      "units": {
+        "before": 869,
+        "after": 869,
+        "unit": "세대",
+        "lines": [
+          53,
+          54,
+          55
+        ],
+        "quote": "공동주택 8개동 마. 사업규모             (공공분양 869세대, 17~29층)          좌 동                     - 및 부대.복리시설",
+        "buildings_before": 8,
+        "buildings_after": 8,
+        "by_type": [
+          {
+            "type": "공공분양",
+            "before": 869,
+            "after": 869
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          37
+        ],
+        "quote": "1. 사 업 명 : 양주회천지구 A-24BL 공공주택 건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608187534622000&tocId=00000000000000001608187535253000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-975%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%96%91%EC%A3%BC%ED%9A%8C%EC%B2%9C%EC%A7%80%EA%B5%AC+A-24BL%29",
+    "pages": [
+      30,
+      31
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001608187534622000",
+    "sha256": "e19123544bffceebc3ec37658ad3faeffc23c0cfade788f1769651891b4ae22a",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

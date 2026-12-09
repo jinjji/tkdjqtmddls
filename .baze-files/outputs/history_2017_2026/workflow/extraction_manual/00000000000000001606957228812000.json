@@ -1,0 +1,98 @@
+{
+  "content_id": "00000000000000001606957228812000",
+  "notice_no": "국토교통부고시 제2020-882호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "광주도산 공공주택지구",
+      "block": null,
+      "project_name": "광주도산 공공주택지구 공공주택건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 3608.0,
+        "after": 3608.0,
+        "unit": "㎡",
+        "lines": [
+          27
+        ],
+        "quote": "나. 사업면적(m2)                     3,608.00                  좌동                -"
+      },
+      "site_area": {
+        "before": 3608.0,
+        "after": 3608.0,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "다. 대지면적(m2)                     3,608.00                  좌동                -"
+      },
+      "floor_area": {
+        "before": 2327.92,
+        "after": 2423.29,
+        "unit": "㎡",
+        "lines": [
+          29
+        ],
+        "quote": "라. 연면적(m2)                     2,327.92                 2,423.29          증 95.37"
+      },
+      "location": {
+        "before": "광주광역시 광산구 도산동 897번지 일원",
+        "after": "광주광역시 광산구 도산동 897번지 일원",
+        "lines": [
+          24,
+          25,
+          26
+        ],
+        "quote": "광주광역시 광산구 도산동 가. 대지 위치                                                 좌동                  - 897번지 일원"
+      },
+      "units": {
+        "before": 50,
+        "after": 50,
+        "unit": "호",
+        "lines": [
+          30,
+          31,
+          32
+        ],
+        "quote": "아파트 1개동 마. 사업 규모                (행복주택 50호, 지상 7층)                좌동                  - 및 부대.복리시설",
+        "buildings_before": 1,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 50,
+            "after": 50
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          11
+        ],
+        "quote": "1. 사 업 명 : 광주도산 공공주택지구 공공주택건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001606957227334000&tocId=00000000000000001606957228812000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-882%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B4%91%EC%A3%BC%EB%8F%84%EC%82%B0%EC%A7%80%EA%B5%AC+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+    "pages": [
+      1,
+      2
+    ],
+    "kind": "전자관보 개별 뷰어",
+    "issue_id": "00000000000000001606957227334000",
+    "sha256": "6d284aa1aa5b4003be7d15d924d9a01e718eec0bb1edd87e930de0612d0abbad",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

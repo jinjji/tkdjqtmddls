@@ -1,0 +1,96 @@
+{
+  "content_id": "I0000000000000001700723780234000",
+  "notice_no": "국토교통부고시 제2023-689호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "인천가정2",
+      "block": "A-3BL",
+      "project_name": "인천가정2 A-3BL 공공주택(행복주택)건설사업",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 6500.0,
+        "after": 6500.0,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "사업면적(m2)               6,500.00            좌   동          -"
+      },
+      "site_area": {
+        "before": 6500.0,
+        "after": 6500.0,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "대지면적(m2)               6,500.00            좌   동          -"
+      },
+      "floor_area": {
+        "before": 16385.82,
+        "after": 16385.82,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "연 면 적(m2)             16,385.82            좌   동          -"
+      },
+      "location": {
+        "before": "인천가정2 공공택지 지구 내 A-3BL",
+        "after": "인천가정2 공공택지 지구 내 A-3BL",
+        "lines": [
+          20
+        ],
+        "quote": "대지위치      인천가정2 공공택지 지구 내 A-3BL          좌   동          -"
+      },
+      "units": {
+        "before": 246,
+        "after": 246,
+        "unit": "세대",
+        "lines": [
+          25,
+          26,
+          27
+        ],
+        "quote": "아파트 2개동 사업규모        (행복주택 246세대, 20층 이하)         좌   동          - 및 부대.복리시설, 근린생활시설",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 246,
+            "after": 246
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 인천가정2 A-3BL 공공주택(행복주택)건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001700799884164000&tocId=I0000000000000001700723780234000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-689%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-3BL%29%29",
+    "pages": [
+      211,
+      212
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001700799884164000",
+    "sha256": "a8f62b9f1ced9d23bc32d310900baa6a26cfa593d944d3d92a436ba9f67c25ac",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

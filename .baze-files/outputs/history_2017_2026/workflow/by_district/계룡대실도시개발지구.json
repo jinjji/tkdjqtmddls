@@ -1,0 +1,31 @@
+{
+ "district_label": "계룡대실도시개발지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001513825831359000",
+   "notice_no": "국토교통부고시 제2017-792호",
+   "date": "2017-12-05",
+   "event_type": "변경승인",
+   "district_label": "계룡대실도시개발지구",
+   "block": "4BL",
+   "project_name": "계룡대실도시개발지구 4BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "충청남도 계룡시 금암동, 두마면 농소리 일원",
+   "units_before": 626,
+   "units_after": 842,
+   "units_by_type": "국민·영구임대 842",
+   "housing_types": "국민임대 / 영구임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 32544,
+   "project_area_after": 25785,
+   "site_area_before": 32544,
+   "site_area_after": 25785,
+   "floor_area_before": 41766.72,
+   "floor_area_after": 61811.39
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001732170118811000",
+  "notice_no": "국토교통부고시 제2024-650호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "울산다운2 공공주택지구",
+      "block": "A-1BL",
+      "project_name": "울산다운2 고령자복지주택 건설공사(영구임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 6000.0,
+        "after": 6000.0,
+        "unit": "㎡",
+        "lines": [
+          29
+        ],
+        "quote": "사업면적(m2)            6,000.00                좌    동               -"
+      },
+      "site_area": {
+        "before": 6000.0,
+        "after": 6000.0,
+        "unit": "㎡",
+        "lines": [
+          31
+        ],
+        "quote": "대지면적(m2)            6,000.00                좌    동               -"
+      },
+      "floor_area": {
+        "before": 9495.08,
+        "after": 9513.94,
+        "unit": "㎡",
+        "lines": [
+          33
+        ],
+        "quote": "연 면 적(m2)           9,495.08                9,513.94          증 18.86"
+      },
+      "location": {
+        "before": "울산광역시 울주군 범서읍 척과리 일원 울산다운2 공공주택지구내 A-1BL",
+        "after": "울산광역시 울주군 범서읍 척과리 일원 울산다운2 공공주택지구내 A-1BL",
+        "lines": [
+          25,
+          26,
+          27
+        ],
+        "quote": "울산광역시 울주군 범서읍 척과리 일원 대지위치                                      좌    동               - 울산다운2 공공주택지구내 A-1BL"
+      },
+      "units": {
+        "before": 148,
+        "after": 148,
+        "unit": "세대",
+        "lines": [
+          35,
+          36,
+          37
+        ],
+        "quote": "아파트 2개동 사업규모        (영구임대 148세대, 14층 이하)           좌 동                 - 및 사회복지시설",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "영구임대",
+            "before": 148,
+            "after": 148
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 울산다운2 고령자복지주택 건설공사(영구임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732259856217000&tocId=I0000000000000001732170118811000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-650%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      105,
+      106
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001732259856217000",
+    "sha256": "fc2b76587ea192181aaa5ed569721159a24853b4a9abfba2be16edb6d0a26b83",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

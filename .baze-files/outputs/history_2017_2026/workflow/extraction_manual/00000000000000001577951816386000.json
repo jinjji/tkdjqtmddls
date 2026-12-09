@@ -1,0 +1,95 @@
+{
+  "content_id": "00000000000000001577951816386000",
+  "notice_no": "국토교통부고시 제2019-1006호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "화천신읍",
+      "block": null,
+      "project_name": "화천신읍 마을정비형 공공주택건설사업(국민임대·영구임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대",
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 8574.0,
+        "after": 8580.0,
+        "unit": "㎡",
+        "lines": [
+          54
+        ],
+        "quote": "나. 사업면적              8,574.00m2              8,580.00m2      증 6.00m2"
+      },
+      "site_area": {
+        "before": 8574.0,
+        "after": 8580.0,
+        "unit": "㎡",
+        "lines": [
+          55
+        ],
+        "quote": "다. 대지면적                8,574.00m2            8,580.00m2      증 6.00m2"
+      },
+      "floor_area": {
+        "before": 6511.48,
+        "after": 6667.75,
+        "unit": "㎡",
+        "lines": [
+          56
+        ],
+        "quote": "라. 연 면 적               6,511.48m2            6,667.75m2     증 156.27m2"
+      },
+      "location": {
+        "before": "강원도 화천군 화천읍 신읍리 648-1 일원",
+        "after": "강원도 화천군 화천읍 신읍리 648-1 일원",
+        "lines": [
+          51,
+          52,
+          53
+        ],
+        "quote": "강원도 화천군 화천읍 가. 대지위치                                       좌동 신읍리 648-1 일원"
+      },
+      "units": {
+        "before": 120,
+        "after": 120,
+        "unit": "세대",
+        "lines": [
+          63,
+          64,
+          65
+        ],
+        "quote": "아파트 2개동(120세대, 사. 사업규모                                                      좌동 7∼9층) 및 부대.복리시설",
+        "buildings_before": 2,
+        "buildings_after": 2
+      },
+      "identity_evidence": {
+        "lines": [
+          45
+        ],
+        "quote": "1. 사 업 명 : 화천신읍 마을정비형 공공주택건설사업(국민임대·영구임대)"
+      }
+    }
+  ],
+  "notes": "본문 사업명과 대지위치에 블록 식별번호 없음.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577951815478000&tocId=00000000000000001577951816386000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-1006%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%ED%99%94%EC%B2%9C%EC%8B%A0%EC%9D%8D+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%3E%29",
+    "pages": [
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001577951815478000",
+    "sha256": "0fb6aa18ad13e4bdabaedb045831010cb4210ba42d82ecf166d0fda8c5d24013",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

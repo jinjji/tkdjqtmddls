@@ -1,0 +1,98 @@
+{
+  "content_id": "00000000000000001488885965558000",
+  "notice_no": "국토교통부고시 제2017-139호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "울산웅촌지구",
+      "block": null,
+      "project_name": "울산웅촌지구 공공주택건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 15701.3,
+        "after": 15701.3,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "나. 사 업 면 적               15,701.30           좌 동"
+      },
+      "site_area": {
+        "before": 13172.3,
+        "after": 13172.3,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "다. 대 지 면 적               13,172.30           좌 동"
+      },
+      "floor_area": {
+        "before": 23216.21,
+        "after": 22500.96,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "라. 연 면 적                 23,216.21          22,500.96     감) 715.25"
+      },
+      "location": {
+        "before": "울산광역시 울주군 웅촌면 곡천리, 검단리 일원",
+        "after": "울산광역시 울주군 웅촌면 곡천리, 검단리 일원",
+        "lines": [
+          17,
+          18
+        ],
+        "quote": "가. 대 지 위 치         울산광역시 울주군 웅촌면             좌 동 곡천리, 검단리 일원"
+      },
+      "units": {
+        "before": 300,
+        "after": 300,
+        "unit": "세대",
+        "lines": [
+          24,
+          25
+        ],
+        "quote": "마. 규      모 아파트       4개동(국민임대 300세대, 아파트 3개동(국민임대 300세대, 11~15층) 및 부대・복리시설) 16~18층) 및 부대・복리시설)",
+        "buildings_before": 4,
+        "buildings_after": 3,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 300,
+            "after": 300
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          11
+        ],
+        "quote": "1. 사 업 명 : 울산웅촌지구 공공주택건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001488885927946000&tocId=00000000000000001488885965558000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-139%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9A%B8%EC%82%B0%EC%9B%85%EC%B4%8C%3E%29",
+    "pages": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001488885927946000",
+    "sha256": "57c7e255d535a1ae8735a38b8dba73b9676c899205b25d3e58eca84e23eaacf4",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

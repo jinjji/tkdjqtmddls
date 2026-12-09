@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001732260978130000",
+  "notice_no": "국토교통부고시 제2024-663호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "인천영종",
+      "block": "A33BL",
+      "project_name": "인천영종 A33BL 공공주택 건설사업(공공분양)",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "공공분양"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 33467.0,
+        "after": 33467.0,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "나. 사업면적(m2)           33,467.00                좌동      -"
+      },
+      "site_area": {
+        "before": 33467.0,
+        "after": 33467.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "다. 대지면적(m2)           33,467.00                좌동      -"
+      },
+      "floor_area": {
+        "before": 71618.17,
+        "after": 71618.17,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "라. 연 면 적(m2)          71,618.17                좌동      -"
+      },
+      "location": {
+        "before": "인천광역시 중구 중산동 영종하늘도시 내 A33BL",
+        "after": "인천광역시 중구 중산동 영종하늘도시 내 A33BL",
+        "lines": [
+          16,
+          17,
+          18
+        ],
+        "quote": "인천광역시 중구 중산동 가. 대지위치                                       좌동      - 영종하늘도시 내 A33BL"
+      },
+      "units": {
+        "before": 447,
+        "after": 447,
+        "unit": "호",
+        "lines": [
+          22,
+          23,
+          24
+        ],
+        "quote": "아파트 8개동 마. 사업규모         (공공분양 447호, 11∼19층)           좌동      - 및 부대·복리시설",
+        "buildings_before": 8,
+        "buildings_after": 8,
+        "by_type": [
+          {
+            "type": "공공분양",
+            "before": 447,
+            "after": 447
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 인천영종 A33BL 공공주택 건설사업(공공분양)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732517891286000&tocId=I0000000000000001732260978130000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-663%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      41,
+      42
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001732517891286000",
+    "sha256": "8aef9d81896acdf34b66d320315409e3d887f35ebcba09e6870dc322ec7c6df9",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

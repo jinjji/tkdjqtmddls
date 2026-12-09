@@ -1,0 +1,96 @@
+{
+  "content_id": "I0000000000000001749607173397000",
+  "notice_no": "국토교통부고시 제2025-307호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "창녕영산",
+      "block": null,
+      "project_name": "창녕영산 공공주택 건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 8081.0,
+        "after": 8081.0,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "나. 사업면적                     8,081.00m2               좌 동"
+      },
+      "site_area": {
+        "before": 7600.0,
+        "after": 7600.0,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "다. 대지면적                     7,600.00m2               좌 동"
+      },
+      "floor_area": {
+        "before": 8819.96,
+        "after": 8819.96,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "마. 연 면 적                    8,819.96m2               좌 동"
+      },
+      "location": {
+        "before": "경상남도 창녕군 영산면 서리 175번지 일원",
+        "after": "경상남도 창녕군 영산면 서리 175번지 일원",
+        "lines": [
+          17
+        ],
+        "quote": "가. 대지위치         경상남도 창녕군 영산면 서리 175번지 일원            좌 동"
+      },
+      "units": {
+        "before": 150,
+        "after": 150,
+        "unit": "세대",
+        "lines": [
+          27,
+          28,
+          29
+        ],
+        "quote": "아파트 3개동(행복주택 150세대, 12층 이하) 바. 사업규모                                             좌 동 및 부대·복리시설",
+        "buildings_before": 3,
+        "buildings_after": 3,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 150,
+            "after": 150
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 창녕영산 공공주택 건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001749722862893000&tocId=I0000000000000001749607173397000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-307%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      39,
+      40
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001749722862893000",
+    "sha256": "beba0f8d236819799ef2de330284ec295e2d7fbbbe3fa41d549cd52e4b485246",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "content_id": "00000000000000001596586359248000",
+  "notice_no": "국토교통부고시 제2020-1036호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "고양삼송",
+      "block": "A-24BL",
+      "project_name": "고양삼송 A-24BL 민간참여 공공주택건설사업(중소기업전용주택, 행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 37510.0,
+        "after": 37486.8,
+        "unit": "㎡",
+        "lines": [
+          66
+        ],
+        "quote": "나. 사업면적(m2)                 37,510.00                37.486.80           감 23.2",
+        "computed": true,
+        "computed_from": "원문 숫자 구분 기호 해석"
+      },
+      "site_area": {
+        "before": 37510.0,
+        "after": 37486.8,
+        "unit": "㎡",
+        "lines": [
+          68
+        ],
+        "quote": "다. 대지면적(m2)                 37,510.00                37,486.80           감 23.2"
+      },
+      "floor_area": {
+        "before": 65800.48,
+        "after": 65914.56,
+        "unit": "㎡",
+        "lines": [
+          70
+        ],
+        "quote": "라. 연 면 적(m2)                65,800.48                65,914.56          증 114.08"
+      },
+      "location": {
+        "before": "고양삼송 공공주택지구 내 A-24BL",
+        "after": "고양삼송 공공주택지구 내 A-24BL",
+        "lines": [
+          62,
+          63,
+          64
+        ],
+        "quote": "고양삼송       공공주택지구        내 가. 대지위치                                              좌 동                   - A-24BL"
+      },
+      "units": {
+        "before": 947,
+        "after": 947,
+        "unit": "세대",
+        "lines": [
+          72,
+          73,
+          75
+        ],
+        "quote": "아파트 16개동 마. 사업규모           (행복주택 947세대, 5층 이하)                   좌동                 - 및 부대.복리시설",
+        "buildings_before": 16,
+        "buildings_after": 16,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 947,
+            "after": 947
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          41
+        ],
+        "quote": "1. 사 업 명 : 고양삼송 A-24BL 민간참여 공공주택건설사업(중소기업전용주택, 행복주택)"
+      }
+    }
+  ],
+  "notes": "고시 제목은 승인으로 표시되며 본문 사업개요에 당초 및 변경 열이 모두 있음. 사업면적 변경 열의 37.486.80은 대지면적 변경 37,486.80 및 차이 23.2와 대조해 해석함.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001596586358508000&tocId=00000000000000001596586359248000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1036%ED%98%B8%28%EB%AF%BC%EA%B0%84%EC%B0%B8%EC%97%AC+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%82%BC%EC%86%A1+A-24BL%3E%29",
+    "pages": [
+      1,
+      2
+    ],
+    "kind": "전자관보 개별 뷰어",
+    "issue_id": "00000000000000001596586358508000",
+    "sha256": "30afc101b8fc04b024de8aec46b6c892d3718fd186060cc9e264b55ec2033b43",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

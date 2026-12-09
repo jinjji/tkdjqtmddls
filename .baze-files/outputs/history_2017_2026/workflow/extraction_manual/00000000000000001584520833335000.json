@@ -1,0 +1,92 @@
+{
+  "content_id": "00000000000000001584520833335000",
+  "notice_no": "국토교통부고시 제2020-284호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "군산신역세권",
+      "block": "A-3BL",
+      "project_name": "군산신역세권 A-3BL 공공주택건설사업(국민+영구임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "영구임대",
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 38961.0,
+        "after": 38961.0,
+        "unit": "㎡",
+        "lines": [
+          63
+        ],
+        "quote": "나. 사업면적(m2)               38,961.00                좌 동"
+      },
+      "site_area": {
+        "before": 38961.0,
+        "after": 38961.0,
+        "unit": "㎡",
+        "lines": [
+          64
+        ],
+        "quote": "다. 대지면적(m2)               38,961.00                좌 동"
+      },
+      "floor_area": {
+        "before": 77716.0,
+        "after": 78458.02,
+        "unit": "㎡",
+        "lines": [
+          65
+        ],
+        "quote": "라. 연 면 적(m2)              77,716.00               78,458.02      증 742.02"
+      },
+      "location": {
+        "before": "전라북도 군산시 군산신역세권 택지개발지구 내 A-3BL",
+        "after": "전라북도 군산시 군산신역세권 택지개발지구 내 A-3BL",
+        "lines": [
+          57,
+          62
+        ],
+        "quote": "가. 대지위치               전라북도 군산시 군산신역세권                                  좌     동 택지개발지구 내 A-3BL"
+      },
+      "units": {
+        "before": 1108,
+        "after": 1108,
+        "unit": "호",
+        "lines": [
+          66,
+          67,
+          68,
+          69
+        ],
+        "quote": "아파트 6개동 1,108호          아파트 6개동 1,108호 마. 사업규모 (5~20층) 및 부대‧복리시설      (11~19층) 및 부대‧복리시설 복합 무량벽체 구조시스템(아파트)",
+        "buildings_before": 6,
+        "buildings_after": 6
+      },
+      "identity_evidence": {
+        "lines": [
+          50
+        ],
+        "quote": "1. 사 업 명 : 군산신역세권 A-3BL 공공주택건설사업(국민+영구임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001584520832673000&tocId=00000000000000001584520833335000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-284%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B5%B0%EC%82%B0%EC%8B%A0%EC%97%AD%EC%84%B8%EA%B6%8C+A-3B%3E%29",
+    "pages": [
+      10,
+      11
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001584520832673000",
+    "sha256": "f1b7e067e8a94c8082cae187486609af7cb2da747fe5b0c07ab4b82a82645dee",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

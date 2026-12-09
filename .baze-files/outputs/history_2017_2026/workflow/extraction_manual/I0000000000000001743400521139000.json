@@ -1,0 +1,94 @@
+{
+  "content_id": "I0000000000000001743400521139000",
+  "notice_no": "국토교통부고시 제2025-142호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "성남복정1",
+      "block": "C4BL",
+      "project_name": "성남복정1 C4BL 공공주택 건설사업(영구, 국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대",
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 8363.0,
+        "after": 8363.0,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "사업면적             8,363.00m2            좌동"
+      },
+      "site_area": {
+        "before": 8363.0,
+        "after": 8363.0,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "대지면적             8,363.00m2            좌동"
+      },
+      "floor_area": {
+        "before": 37298.07,
+        "after": 37298.07,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "연 면 적            37,298.07m2           좌동"
+      },
+      "location": {
+        "before": "경기도 성남시 수정구 복정동, 창곡동 일원 (성남복정1 공공주택지구 내 C4BL)",
+        "after": "경기도 성남시 수정구 복정동, 창곡동 일원 (성남복정1 공공주택지구 내 C4BL)",
+        "lines": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "quote": "경기도 성남시 수정구 복정동, 창곡동 일원 사업위치                                  좌동 (성남복정1 공공주택지구 내 C4BL)"
+      },
+      "units": {
+        "before": 398,
+        "after": 398,
+        "unit": "세대",
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "quote": "아파트 4개동(영구, 국민임대 사업규모        398세대, 19층 이하) 및          좌동 부대·복리시설",
+        "buildings_before": 4,
+        "buildings_after": 4
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 성남복정1 C4BL 공공주택 건설사업(영구, 국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001743489587985000&tocId=I0000000000000001743400521139000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-142%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      29,
+      30
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001743489587985000",
+    "sha256": "a167a58744dc9d36c265c7690f6d40c7d03464927562e6d25d6672e9aa22217d",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "content_id": "I0000000000000001697614714826000",
+  "notice_no": "국토교통부고시 제2023-583호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "성남금토",
+      "block": "A-2BL",
+      "project_name": "성남금토 A-2BL 공공주택건설사업(국민·영구)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대",
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 19508.0,
+        "after": 19508.0,
+        "unit": "㎡",
+        "lines": [
+          27
+        ],
+        "quote": "나. 사업면적(m2)                19,508.00               좌 동"
+      },
+      "site_area": {
+        "before": 19508.0,
+        "after": 19508.0,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "다. 대지면적(m2)                19,508.00               좌 동"
+      },
+      "floor_area": {
+        "before": 47383.47,
+        "after": 48794.06,
+        "unit": "㎡",
+        "lines": [
+          29
+        ],
+        "quote": "라. 연 면 적(m2)               47,383.47           48,794.06   증 1,410.59"
+      },
+      "location": {
+        "before": "경기도 성남시 금토동 일원",
+        "after": "경기도 성남시 금토동 일원",
+        "lines": [
+          24,
+          25,
+          26
+        ],
+        "quote": "경기도 성남시 가. 대지위치                                           좌 동 금토동 일원"
+      },
+      "units": {
+        "before": 633,
+        "after": 633,
+        "unit": "세대",
+        "lines": [
+          30,
+          31,
+          32
+        ],
+        "quote": "아파트 6개동 마. 사업규모             (국민 438세대, 영구 195세대)          좌동 및 부대.복리시설",
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 438,
+            "after": 438
+          },
+          {
+            "type": "영구임대",
+            "before": 195,
+            "after": 195
+          }
+        ],
+        "computed": true,
+        "computed_from": "438+195",
+        "buildings_before": 6,
+        "buildings_after": 6
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 성남금토 A-2BL 공공주택건설사업(국민·영구)"
+      }
+    }
+  ],
+  "notes": "세대수 합계는 유형별 합 438+195로 계산. 좌동은 기정과 변경 동일.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697695361221000&tocId=I0000000000000001697614714826000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-583%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EA%B8%88%ED%86%A0+A-2BL%29%29",
+    "pages": [
+      14,
+      15
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001697695361221000",
+    "sha256": "8d0e3c49849c7c6be7c6915fe615e00b0be4500d038c8023e8627b788cfbc8f5",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

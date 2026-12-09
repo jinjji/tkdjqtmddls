@@ -1,0 +1,94 @@
+{
+  "content_id": "I0000000000000001676342038390000",
+  "notice_no": "국토교통부고시 제2023-94호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "수서역세권 공공주택지구",
+      "block": "A1BL",
+      "project_name": "수서역세권 공공주택지구 내 A1BL 공공주택건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": null,
+        "after": null,
+        "missing": "해당 고시의 사업개요에 항목 미기재"
+      },
+      "site_area": {
+        "before": 19327.0,
+        "after": 19297.0,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "나. 대지면적(m2)             19,327.00m2               19,297.00m2         -30.00m2"
+      },
+      "floor_area": {
+        "before": 46138.05,
+        "after": 46138.05,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "라. 연 면 적(m2)            46,138.05m2                 좌 동"
+      },
+      "location": {
+        "before": "서울특별시 강남구 수서동, 자곡동 일원",
+        "after": "서울특별시 강남구 수서동, 자곡동 일원",
+        "lines": [
+          18,
+          19,
+          20
+        ],
+        "quote": "서울특별시 강남구            수서동, 가. 대지위치                                           좌 동 자곡동 일원"
+      },
+      "units": {
+        "before": 830,
+        "after": 830,
+        "unit": "호",
+        "lines": [
+          35,
+          36,
+          37
+        ],
+        "quote": "아파트 6개동(행복주택 830호) 자. 사업규모                                           좌 동 및 부대.복리시설",
+        "buildings_before": 6,
+        "buildings_after": 6,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 830,
+            "after": 830
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명(변경없음) : 수서역세권 공공주택지구 내 A1BL 공공주택건설사업"
+      }
+    }
+  ],
+  "notes": "대지면적은 별도 항목이며 사업면적은 기재되지 않음.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001676444696480000&tocId=I0000000000000001676342038390000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-94%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%88%98%EC%84%9C%EC%97%AD%EC%84%B8%EA%B6%8C+A1BL%29%29",
+    "pages": [
+      18,
+      19
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001676444696480000",
+    "sha256": "0c747a4345fa971ef9c40f99ccc70c58b3dbfc9b117744bf15416c5fd7a0b967",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

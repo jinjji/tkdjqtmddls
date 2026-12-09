@@ -1,0 +1,98 @@
+{
+  "content_id": "00000000000000001606367033885000",
+  "notice_no": "국토교통부고시 제2020-670호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "평택소사벌",
+      "block": "A-7BL",
+      "project_name": "평택소사벌 A-7BL 공동주택 건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 12710.0,
+        "after": 12710.0,
+        "unit": "㎡",
+        "lines": [
+          53
+        ],
+        "quote": "나. 사업면적(m2)                        12,710.00                         좌동"
+      },
+      "site_area": {
+        "before": 12710.0,
+        "after": 12710.0,
+        "unit": "㎡",
+        "lines": [
+          54
+        ],
+        "quote": "다. 대지면적(m2)                        12,710.00                         좌동"
+      },
+      "floor_area": {
+        "before": 23518.65,
+        "after": 24373.9,
+        "unit": "㎡",
+        "lines": [
+          55
+        ],
+        "quote": "라. 연 면 적(m2)                       23,518.65                       24,373.90                  증 855.25"
+      },
+      "location": {
+        "before": "평택소사벌지구 A-7BL (평택시 비전동 1030번지)",
+        "after": "평택소사벌지구 A-7BL (평택시 비전동 1030번지)",
+        "lines": [
+          50,
+          51,
+          52
+        ],
+        "quote": "평택소사벌지구 A-7BL 가. 대지위치                                                              좌동 (평택시 비전동 1030번지)"
+      },
+      "units": {
+        "before": 350,
+        "after": 350,
+        "unit": "세대",
+        "lines": [
+          56,
+          57,
+          58
+        ],
+        "quote": "아파트 3개동 마. 사업규모                    (행복주택 350세대 20층 이하)                       좌동 및 부대‧복리시설",
+        "buildings_before": 3,
+        "buildings_after": 3,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 350,
+            "after": 350
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          43
+        ],
+        "quote": "1. 사 업 명 : 평택소사벌 A-7BL 공동주택 건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001601342864349000&tocId=00000000000000001606367033885000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-670%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%ED%8F%89%ED%83%9D%EC%86%8C%EC%82%AC%EB%B2%8C+A-7BL%29%29",
+    "pages": [
+      50,
+      51
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001601342864349000",
+    "sha256": "9790d0271fc60f38770d8b4f6a5be9f3302754cc4864d420d1d9dd0bb696de6d",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

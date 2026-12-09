@@ -1,0 +1,104 @@
+{
+  "content_id": "I0000000000000001731588783476000",
+  "notice_no": "국토교통부고시 제2024-625호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "청주지북",
+      "block": "B-1BL",
+      "project_name": "청주지북 B-1BL 공공주택 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "공공분양",
+        "공공임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 49066.0,
+        "after": 49066.0,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "사업면적               49,066.00m2                  좌동"
+      },
+      "site_area": {
+        "before": 49066.0,
+        "after": 49066.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "대지면적               49,066.00m2                  좌동"
+      },
+      "floor_area": {
+        "before": 158504.87,
+        "after": 158548.72,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "연 면 적            158,504.87m2               158,548.72m2       증 43.85m2"
+      },
+      "location": {
+        "before": "충청북도 청주시 지북동 일원 (청주지북지구 내 B-1BL)",
+        "after": "충청북도 청주시 지북동 일원 (청주지북지구 내 B-1BL)",
+        "lines": [
+          16,
+          17,
+          18
+        ],
+        "quote": "충청북도 청주시 지북동 일원 사업위치                                           좌동 (청주지북지구 내 B-1BL)"
+      },
+      "units": {
+        "before": 1140,
+        "after": 1140,
+        "unit": "세대",
+        "lines": [
+          22,
+          23,
+          24
+        ],
+        "quote": "아파트 11개동 (공공분양 757세대,공 사업규모       공임대 383세대, 총 1,140세대 10 ~           좌동 29층) 및 부대복리시설",
+        "by_type": [
+          {
+            "type": "공공분양",
+            "before": 757,
+            "after": 757
+          },
+          {
+            "type": "공공임대",
+            "before": 383,
+            "after": 383
+          }
+        ],
+        "buildings_before": 11,
+        "buildings_after": 11
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 청주지북 B-1BL 공공주택 건설사업"
+      }
+    }
+  ],
+  "notes": "총 1,140세대는 공공분양 757세대와 공공임대 383세대로 구성됨.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731918217796000&tocId=I0000000000000001731588783476000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-625%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      282,
+      283
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001731918217796000",
+    "sha256": "d0a84a7cc7e1463df4c82aa0ca6524b412ea78cf7390812c85091a46909df8b6",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

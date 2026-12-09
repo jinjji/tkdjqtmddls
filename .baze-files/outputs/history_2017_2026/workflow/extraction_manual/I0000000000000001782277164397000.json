@@ -1,0 +1,90 @@
+{
+  "content_id": "I0000000000000001782277164397000",
+  "notice_no": "국토교통부고시 제2026-333호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "부천역곡",
+      "block": "A-2BL",
+      "project_name": "부천역곡 A-2BL 민간참여 공공주택 건설사업(신혼희망타운)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "신혼희망타운"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 57086.0,
+        "after": 57086.0,
+        "unit": "㎡",
+        "lines": [
+          40
+        ],
+        "quote": "나. 사업면적(m2)                   57,086.00                    좌 동"
+      },
+      "site_area": {
+        "before": 57086.0,
+        "after": 57086.0,
+        "unit": "㎡",
+        "lines": [
+          41
+        ],
+        "quote": "다. 대지면적(m2)                   57,086.00                    좌 동"
+      },
+      "floor_area": {
+        "before": 189380.8,
+        "after": 189380.8,
+        "unit": "㎡",
+        "lines": [
+          42
+        ],
+        "quote": "라. 연 면 적(m2)                   189,380.80                  좌 동"
+      },
+      "location": {
+        "before": "경기도 부천시 원미구 춘의동, 역곡동 일원 (부천역곡 공공주택지구 내 A-2BL)",
+        "after": "경기도 부천시 원미구 춘의동, 역곡동 일원 (부천역곡 공공주택지구 내 A-2BL)",
+        "lines": [
+          36,
+          37,
+          38
+        ],
+        "quote": "경기도 부천시 원미구 춘의동, 역곡동 일원 가. 대지위치                                                  좌 동 (부천역곡 공공주택지구 내 A-2BL)"
+      },
+      "units": {
+        "before": 1464,
+        "after": 1464,
+        "unit": "세대",
+        "lines": [
+          43,
+          44,
+          45
+        ],
+        "quote": "공동주택 15개동 마. 사업규모          (1,464세대, 지하1층,데크3개층~지상25층)             좌 동 및 부대‧복리시설",
+        "buildings_before": 15,
+        "buildings_after": 15
+      },
+      "identity_evidence": {
+        "lines": [
+          11
+        ],
+        "quote": "1. 사 업 명 : 부천역곡 A-2BL 민간참여 공공주택 건설사업(신혼희망타운)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001782461708892000&tocId=I0000000000000001782277164397000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-333%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%B2%9C%EC%97%AD%EA%B3%A1+A-2BL%29%29",
+    "pages": [
+      1
+    ],
+    "kind": "전자관보 개별 뷰어",
+    "issue_id": "I0000000000000001782461708892000",
+    "sha256": "067a42e2b7d6a9c9b12fe45d305f3556a122ff48c9e53be02f5d9b2fefa50bd5",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

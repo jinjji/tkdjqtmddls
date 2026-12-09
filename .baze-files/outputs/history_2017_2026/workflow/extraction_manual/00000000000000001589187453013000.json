@@ -1,0 +1,97 @@
+{
+  "content_id": "00000000000000001589187453013000",
+  "notice_no": "국토교통부고시 제2020-378호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "화성남양뉴타운 도시개발구역",
+      "block": "A5BL",
+      "project_name": "화성남양뉴타운 도시개발구역 A5BL 공공주택건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 10405.0,
+        "after": 10409.9,
+        "unit": "㎡",
+        "lines": [
+          29
+        ],
+        "quote": "나. 사업면적(m2)              10,405.00                   10,409.90          증 4.90"
+      },
+      "site_area": {
+        "before": 10405.0,
+        "after": 10409.9,
+        "unit": "㎡",
+        "lines": [
+          30
+        ],
+        "quote": "다. 대지면적(m2)              10,405.00                   10,409.90          증 4.90"
+      },
+      "floor_area": {
+        "before": 24090.84,
+        "after": 24090.84,
+        "unit": "㎡",
+        "lines": [
+          31
+        ],
+        "quote": "라. 연 면 적(m2)             24,090.84                     좌동"
+      },
+      "location": {
+        "before": "화성남양뉴타운 도시개발구역 내 A5BL",
+        "after": "화성남양뉴타운 도시개발구역 내 A5BL",
+        "lines": [
+          26,
+          27,
+          28
+        ],
+        "quote": "화성남양뉴타운 도시개발구역 내 가. 대지위치                                               좌동 A5BL"
+      },
+      "units": {
+        "before": 410,
+        "after": 410,
+        "unit": "세대",
+        "lines": [
+          32,
+          33,
+          34
+        ],
+        "quote": "아파트 2개동 마. 사업규모           (행복주택 410세대, 20층 이하)                좌동 및 부대‧복리시설",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 410,
+            "after": 410
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          19
+        ],
+        "quote": "1. 사 업 명 : 화성남양뉴타운 도시개발구역 A5BL 공공주택건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001589187452749000&tocId=00000000000000001589187453013000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-378%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%82%A8%EC%96%91%EB%89%B4%ED%83%80%EC%9A%B4+A5BL%3E%29",
+    "pages": [
+      7
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001589187452749000",
+    "sha256": "4a8fd825317187030ce9eb42a912c0c664b9e810772c76ea127ae8ec079fa55c",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

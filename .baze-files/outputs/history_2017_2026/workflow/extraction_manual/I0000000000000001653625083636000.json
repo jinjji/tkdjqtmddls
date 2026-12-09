@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001653625083636000",
+  "notice_no": "국토교통부고시 제2022-292호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "예산주교",
+      "block": null,
+      "project_name": "예산주교 고령자복지주택 건설공사(영구임대) (변경없음)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "영구임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 4992.0,
+        "after": 4992.0,
+        "unit": "㎡",
+        "lines": [
+          31
+        ],
+        "quote": "사업면적                  4,992.00m2             좌   동"
+      },
+      "site_area": {
+        "before": 4992.0,
+        "after": 4992.0,
+        "unit": "㎡",
+        "lines": [
+          32
+        ],
+        "quote": "대지면적                  4,992.00m2             좌   동"
+      },
+      "floor_area": {
+        "before": 9357.08,
+        "after": 9357.08,
+        "unit": "㎡",
+        "lines": [
+          33
+        ],
+        "quote": "연 면 적                 9,357.08m2             좌   동"
+      },
+      "location": {
+        "before": "충청남도 예산군 예산읍 주교리 200-1번지 일원",
+        "after": "충청남도 예산군 예산읍 주교리 200-1번지 일원",
+        "lines": [
+          28,
+          29,
+          30
+        ],
+        "quote": "충청남도 예산군 예산읍 주교리 대지위치                                        좌   동 200-1번지 일원"
+      },
+      "units": {
+        "before": 144,
+        "after": 144,
+        "unit": "세대",
+        "lines": [
+          34,
+          35,
+          36
+        ],
+        "quote": "아파트 1개동 사업규모           (영구임대 144세대, 10층 이하)         좌   동 및 부대.복리시설",
+        "buildings_before": 1,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "영구임대",
+            "before": 144,
+            "after": 144
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          12
+        ],
+        "quote": "1. 사 업 명 : 예산주교 고령자복지주택 건설공사(영구임대) (변경없음)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001653892306247000&tocId=I0000000000000001653625083636000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%88%EC%82%B0%EC%A3%BC%EA%B5%90+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+    "pages": [
+      43,
+      44
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001653892306247000",
+    "sha256": "9c03691964a340aee8d32100edd7868bee4968b1ba7214bddcf26e385acfc992",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

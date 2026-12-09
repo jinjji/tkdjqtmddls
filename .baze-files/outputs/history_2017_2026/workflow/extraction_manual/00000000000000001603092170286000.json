@@ -1,0 +1,97 @@
+{
+  "content_id": "00000000000000001603092170286000",
+  "notice_no": "국토교통부고시 제2020-730호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "음성금석지구",
+      "block": "A2BL",
+      "project_name": "음성금석지구 내 A2BL 공공주택건설사업(국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 21236.5,
+        "after": 21236.5,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "나. 사업면적(m2)            21,236.50               좌동"
+      },
+      "site_area": {
+        "before": 21236.5,
+        "after": 21236.5,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "다. 대지면적(m2)            21,236.50               좌동"
+      },
+      "floor_area": {
+        "before": 39363.98,
+        "after": 39807.83,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "라. 연 면 적(m2)         39,363.98                39,807.83            증 443.85"
+      },
+      "location": {
+        "before": "음성금석지구 내 A2BL (충청북도 음성군 금왕읍 금석리 76-3번지 일원)",
+        "after": "음성금석지구 내 A2BL (충청북도 음성군 금왕읍 금석리 76-3번지 일원)",
+        "lines": [
+          21,
+          22,
+          23
+        ],
+        "quote": "음성금석지구 내 A2BL 가. 대지위치           (충청북도 음성군 금왕읍               좌동 금석리 76-3번지 일원)"
+      },
+      "units": {
+        "before": 500,
+        "after": 500,
+        "unit": "세대",
+        "lines": [
+          27,
+          28,
+          29
+        ],
+        "quote": "아파트 5개동 마. 사업규모       (국민임대 500세대, 4~17층)             좌동 및 부대.복리시설",
+        "buildings_before": 5,
+        "buildings_after": 5,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 500,
+            "after": 500
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          14
+        ],
+        "quote": "1. 사 업 명 : 음성금석지구 내 A2BL 공공주택건설사업(국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603092169742000&tocId=00000000000000001603092170286000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-730%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%29%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%8C%EC%84%B1%EA%B8%88%EC%84%9D+A2BL%29",
+    "pages": [
+      13
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001603092169742000",
+    "sha256": "cd56daeba7b995f30efc4ecfc3e2303e5045b4eb4ae16881369eeeb548272a9f",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

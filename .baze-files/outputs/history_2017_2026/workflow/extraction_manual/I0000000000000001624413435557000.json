@@ -1,0 +1,89 @@
+{
+  "content_id": "I0000000000000001624413435557000",
+  "notice_no": "국토교통부고시 제2021-903호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "과천지식정보타운",
+      "block": "S8BL",
+      "project_name": "과천지식정보타운 S8BL 민간참여 공공주택 건설사업(공공분양, 신혼희망)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "공공분양",
+        "신혼희망"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 31961.0,
+        "after": 31961.0,
+        "unit": "㎡",
+        "lines": [
+          29
+        ],
+        "quote": "나. 사업면적(m2)              31,961.00                 좌 동        -"
+      },
+      "site_area": {
+        "before": 31961.0,
+        "after": 31961.0,
+        "unit": "㎡",
+        "lines": [
+          30
+        ],
+        "quote": "다. 대지면적(m2)              31,961.00                 좌 동        -"
+      },
+      "floor_area": {
+        "before": 95180.12,
+        "after": 98516.86,
+        "unit": "㎡",
+        "lines": [
+          31
+        ],
+        "quote": "라. 연 면 적(m2)             95,180.12            98,516.86   증 3,336.74"
+      },
+      "location": {
+        "before": "과천지식정보타운 공공주택지구 내 S8BL",
+        "after": "과천지식정보타운 공공주택지구 내 S8BL",
+        "lines": [
+          28
+        ],
+        "quote": "가. 대지위치       과천지식정보타운 공공주택지구 내 S8BL              좌 동        -"
+      },
+      "units": {
+        "before": 659,
+        "after": 659,
+        "unit": "세대",
+        "lines": [
+          32,
+          33,
+          34
+        ],
+        "quote": "아파트 5개동 마. 사업규모              (659세대, 29층)                 좌 동        - 및 부대ᆞ복리시설",
+        "buildings_before": 5,
+        "buildings_after": 5
+      },
+      "identity_evidence": {
+        "lines": [
+          12
+        ],
+        "quote": "1. 사 업 명 : 과천지식정보타운 S8BL 민간참여 공공주택 건설사업(공공분양, 신혼희망)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001624521754148000&tocId=I0000000000000001624413435557000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B3%BC%EC%B2%9C%EC%A7%80%EC%8B%9D%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4+S8BL%29",
+    "pages": [
+      1
+    ],
+    "kind": "전자관보 개별 뷰어",
+    "issue_id": "I0000000000000001624521754148000",
+    "sha256": "0e51db9c9b480615cd704415bb5b859841e3a0084dddb7e757741fed8db448e5",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

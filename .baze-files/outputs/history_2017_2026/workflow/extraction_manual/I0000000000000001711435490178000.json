@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001711435490178000",
+  "notice_no": "국토교통부고시 제2024-170호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "성남복정1",
+      "block": "C2BL",
+      "project_name": "성남복정1 C2BL 공공주건설사업(국민임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "국민임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 6642.0,
+        "after": 6642.0,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "사업면적              6,642.00m2                  좌   동"
+      },
+      "site_area": {
+        "before": 6642.0,
+        "after": 6642.0,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "대지면적                 6,642.00m2               좌   동"
+      },
+      "floor_area": {
+        "before": 26035.97,
+        "after": 26035.97,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "연 면 적           26,035.97m2                좌   동"
+      },
+      "location": {
+        "before": "경기도 성남시 수정구 복정동, 창곡동 일원 성남복정1 공공주택지구 내 C2BL",
+        "after": "경기도 성남시 수정구 복정동, 창곡동 일원 성남복정1 공공주택지구 내 C2BL",
+        "lines": [
+          19,
+          20,
+          21
+        ],
+        "quote": "경기도 성남시 수정구 복정동, 대지위치       창곡동 일원 성남복정1 공공주택지구               좌   동 내 C2BL"
+      },
+      "units": {
+        "before": 250,
+        "after": 250,
+        "unit": "세대",
+        "lines": [
+          25,
+          26,
+          27
+        ],
+        "quote": "아파트 2개동 사업규모       (국민임대 250세대, 지하1층∼지상11층)          좌   동 및 부대.복리시설",
+        "buildings_before": 2,
+        "buildings_after": 2,
+        "by_type": [
+          {
+            "type": "국민임대",
+            "before": 250,
+            "after": 250
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          12
+        ],
+        "quote": "1. 사 업 명 : 성남복정1 C2BL 공공주건설사업(국민임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001711524102325000&tocId=I0000000000000001711435490178000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-170%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      110,
+      111
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001711524102325000",
+    "sha256": "1733f9b22aa25323384cf5fa242da00e1c5c7f3c1db3606e3ba9d0a6d8fe86dc",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

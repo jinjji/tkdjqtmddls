@@ -1,0 +1,96 @@
+{
+  "content_id": "I0000000000000001631238863930000",
+  "notice_no": "국토교통부고시 제2021-1085호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "인천가정2 공공택지지구",
+      "block": "A-1BL",
+      "project_name": "인천가정 A-1BL 공공주택건설사업(행복주택)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 13915.0,
+        "after": 13915.0,
+        "unit": "㎡",
+        "lines": [
+          22
+        ],
+        "quote": "나. 사업면적(m2)                13,915.00               좌동"
+      },
+      "site_area": {
+        "before": 13915.0,
+        "after": 13915.0,
+        "unit": "㎡",
+        "lines": [
+          24
+        ],
+        "quote": "다. 대지면적(m2)                13,915.00               좌동"
+      },
+      "floor_area": {
+        "before": 36668.63,
+        "after": 36678.71,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "라. 연 면 적(m2)               36,668.63             36,678.71   증 10.08"
+      },
+      "location": {
+        "before": "인천가정2 공공택지지구 내 A-1BL",
+        "after": "인천가정2 공공택지지구 내 A-1BL",
+        "lines": [
+          20
+        ],
+        "quote": "가. 대지위치            인천가정2 공공택지지구 내 A-1BL           좌동"
+      },
+      "units": {
+        "before": 510,
+        "after": 510,
+        "unit": "세대",
+        "lines": [
+          27,
+          28,
+          29
+        ],
+        "quote": "아파트 5개동 마. 사업규모             (행복주택 510세대 19층 이하)           좌동 및 부대‧복리시설",
+        "buildings_before": 5,
+        "buildings_after": 5,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 510,
+            "after": 510
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          10
+        ],
+        "quote": "1. 사 업 명 : 인천가정 A-1BL 공공주택건설사업(행복주택)"
+      }
+    }
+  ],
+  "notes": "사업명은 인천가정으로 표기하고, 사업 대상 지구는 대지위치에 인천가정2 공공택지지구로 명시됨.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001631514062536000&tocId=I0000000000000001631238863930000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952%EC%A7%80%EA%B5%AC+A-1BL%29",
+    "pages": [
+      131,
+      132
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001631514062536000",
+    "sha256": "fa62ec0e84ba449824282c01771f015d754a857d794ad1c8325bebeff14c37fd",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

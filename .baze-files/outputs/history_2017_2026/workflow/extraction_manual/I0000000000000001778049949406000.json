@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001778049949406000",
+  "notice_no": "국토교통부고시 제2026-224호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "상주서문",
+      "block": null,
+      "project_name": "상주서문 일자리 연계형 지원주택 건설사업 (통합공공임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "통합공공임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 2424.0,
+        "after": 2540.8,
+        "unit": "㎡",
+        "lines": [
+          26
+        ],
+        "quote": "나. 사업면적(m2)            2,424.00               2,540.80         증 116.80"
+      },
+      "site_area": {
+        "before": 2424.0,
+        "after": 2540.8,
+        "unit": "㎡",
+        "lines": [
+          27
+        ],
+        "quote": "다. 대지면적(m2)            2,424.00               2,540.80         증 116.80"
+      },
+      "floor_area": {
+        "before": 6712.3,
+        "after": 5985.76,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "라. 연면적(m2)             6,712.30               5,985.76         감 726.54"
+      },
+      "location": {
+        "before": "경상북도 상주시 서문동 149-3번지 일원",
+        "after": "경상북도 상주시 서문동 149-3번지, 149-15번지",
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "quote": "경상북도 상주시 서문동 149-3번지   149-3번지, 가. 대지위치        경상북도 상주시 서문동 149-3번지 일원              149-15번지"
+      },
+      "units": {
+        "before": 70,
+        "after": 70,
+        "unit": "세대",
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "quote": "아파트 1개동 마. 사업규모          (통합공공임대 70세대)                  좌동                - 및 부대복리시설",
+        "buildings_before": 1,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "통합공공임대",
+            "before": 70,
+            "after": 70
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 상주서문 일자리 연계형 지원주택 건설사업 (통합공공임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001778147781616000&tocId=I0000000000000001778049949406000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-224%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%28%EB%B3%80%EA%B2%BD%29+%EC%8A%B9%EC%9D%B8%28%EC%83%81%EC%A3%BC%EC%84%9C%EB%AC%B8+%EC%9D%BC%EC%9E%90%EB%A6%AC+%EC%97%B0%EA%B3%84%ED%98%95+%EC%A7%80%EC%9B%90%EC%A3%BC%ED%83%9D%29%29",
+    "pages": [
+      27,
+      28
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001778147781616000",
+    "sha256": "896505526f939abaac3ad3f8afeb7e7d315f16557d7892c80d238acaea86551b",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

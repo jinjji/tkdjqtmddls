@@ -1,0 +1,101 @@
+{
+  "content_id": "I0000000000000001744872654530000",
+  "notice_no": "국토교통부고시 제2025-201호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "오산세교2지구",
+      "block": "A-12BL",
+      "project_name": "오산세교2 A-12BL 민간참여 공공주택 건설사업(공공분양)",
+      "project_discriminator": null,
+      "event_type": "경미한 변경",
+      "housing_types": [
+        "공공분양"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 21787.0,
+        "after": 21843.1,
+        "unit": "㎡",
+        "lines": [
+          56
+        ],
+        "quote": "나. 사업면적(m2)                21,787.00       21,843.10   증 56.10"
+      },
+      "site_area": {
+        "before": 21787.0,
+        "after": 21843.1,
+        "unit": "㎡",
+        "lines": [
+          58
+        ],
+        "quote": "다. 대지면적(m2)                21,787.00       21,843.10   증 56.10"
+      },
+      "floor_area": {
+        "before": 57769.66,
+        "after": 57802.38,
+        "unit": "㎡",
+        "lines": [
+          60
+        ],
+        "quote": "라. 연 면 적(m2)               57,769.66       57,802.38   증 32.72"
+      },
+      "location": {
+        "before": "경기도 오산시 궐동, 금암동, 가장동, 서동, 가수동 일원 오산세교2지구 내 A-12BL",
+        "after": "경기도 오산시 궐동, 금암동, 가장동, 서동, 가수동 일원 오산세교2지구 내 A-12BL",
+        "lines": [
+          52,
+          53,
+          54
+        ],
+        "quote": "경기도 오산시 궐동, 금암동, 가. 대지위치              가장동, 서동, 가수동 일원        좌동            - 오산세교2지구 내 A-12BL"
+      },
+      "units": {
+        "before": 433,
+        "after": 433,
+        "unit": "호",
+        "lines": [
+          62,
+          63,
+          64
+        ],
+        "quote": "아파트 6개동 마. 사업규모             (공공분양 433호, 14~25층)     좌동            - 및 부대‧복리시설",
+        "buildings_before": 6,
+        "buildings_after": 6,
+        "by_type": [
+          {
+            "type": "공공분양",
+            "before": 433,
+            "after": 433
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          15,
+          16,
+          17
+        ],
+        "quote": "오산세교2 A-12BL 민간참여 사업명                                        좌동 공공주택 건설사업(공공분양)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001744961459797000&tocId=I0000000000000001744872654530000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-201%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      188,
+      189,
+      190
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001744961459797000",
+    "sha256": "279a25116eaaca154c86232124b9f0965a12abb547381522921fdf396dadadd8",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

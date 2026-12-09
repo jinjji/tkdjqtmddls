@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001775088463789000",
+  "notice_no": "국토교통부고시 제2026-165호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "대전연축",
+      "block": "A-1BL",
+      "project_name": "대전연축 A-1BL 공공주택 건설사업 (통합공공임대)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "통합공공임대"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 16716.0,
+        "after": 16716.0,
+        "unit": "㎡",
+        "lines": [
+          28
+        ],
+        "quote": "나. 사업면적(m2)           16,716.00m2               좌동                 -"
+      },
+      "site_area": {
+        "before": 16716.0,
+        "after": 16716.0,
+        "unit": "㎡",
+        "lines": [
+          29
+        ],
+        "quote": "다. 대지면적(m2)           16,716.00m2               좌동                 -"
+      },
+      "floor_area": {
+        "before": 47985.11,
+        "after": 48174.55,
+        "unit": "㎡",
+        "lines": [
+          30
+        ],
+        "quote": "라. 연면적(m2)            47,985.11m2            48,174.55m2        증 189.44"
+      },
+      "location": {
+        "before": "대전광역시 대덕구 연축동 249번지 일원 (대전연축 도시개발사업구역 내 A-1BL)",
+        "after": "대전광역시 대덕구 연축동 249번지 일원 (대전연축 도시개발사업구역 내 A-1BL)",
+        "lines": [
+          25,
+          26,
+          27
+        ],
+        "quote": "대전광역시 대덕구 연축동 249번지 일원 가. 대지위치                                        좌동                 - (대전연축 도시개발사업구역 내 A-1BL)"
+      },
+      "units": {
+        "before": 492,
+        "after": 492,
+        "unit": "세대",
+        "lines": [
+          31,
+          32,
+          33
+        ],
+        "quote": "아파트 5개동 마. 사업규모          (통합공공임대 492세대)                좌동                 - 및 부대복리시설",
+        "buildings_before": 5,
+        "buildings_after": 5,
+        "by_type": [
+          {
+            "type": "통합공공임대",
+            "before": 492,
+            "after": 492
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          11
+        ],
+        "quote": "1. 사 업 명 : 대전연축 A-1BL 공공주택 건설사업 (통합공공임대)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001775436831612000&tocId=I0000000000000001775088463789000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-165%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%28%EB%B3%80%EA%B2%BD%29+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EC%A0%84%EC%97%B0%EC%B6%95+A-1BL%29%29",
+    "pages": [
+      160,
+      161
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001775436831612000",
+    "sha256": "91a7833a9877bd3e6cea47090061eaa5f1949896d0b74d94a3c9f41e297cf9ba",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

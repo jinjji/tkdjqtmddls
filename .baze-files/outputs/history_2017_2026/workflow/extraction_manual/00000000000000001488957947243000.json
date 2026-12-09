@@ -1,0 +1,98 @@
+{
+  "content_id": "00000000000000001488957947243000",
+  "notice_no": "국토교통부고시 제2017-137호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "인천서창(2) 공공주택지구",
+      "block": "15BL",
+      "project_name": "인천서창(2) 공공주택지구 내 15BL 공공주택(행복주택) 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 16872.0,
+        "after": 16872.0,
+        "unit": "㎡",
+        "lines": [
+          40
+        ],
+        "quote": "나. 사 업 면 적(m2)             16,872             좌 동   -"
+      },
+      "site_area": {
+        "before": 16717.0,
+        "after": 16717.0,
+        "unit": "㎡",
+        "lines": [
+          44
+        ],
+        "quote": "다. 대 지 면 적(m2)                   16,717             좌 동        -"
+      },
+      "floor_area": {
+        "before": 37743.56,
+        "after": 38727.88,
+        "unit": "㎡",
+        "lines": [
+          45
+        ],
+        "quote": "라. 연 면 적(m2)                    37,743.56          38,727.88 감 15.68"
+      },
+      "location": {
+        "before": "인천광역시 남동구 서창동 일원 인천서창(2) 공공주택지구 내 15BL",
+        "after": "인천광역시 남동구 서창동 일원 인천서창(2) 공공주택지구 내 15BL",
+        "lines": [
+          37,
+          38,
+          39
+        ],
+        "quote": "인천광역시 남동구 서창동 일원 가. 대 지 위 치           인천서창(2) 공공주택지구          좌 동   - 내 15BL"
+      },
+      "units": {
+        "before": 678,
+        "after": 678,
+        "unit": "세대",
+        "lines": [
+          46,
+          47,
+          48
+        ],
+        "quote": "마. 세 대 수(호)                       680                678     감2 바. 규 모               아파트 5개동(행복주택 678세대, 5~20층) 및  좌 동        - 부대.복리시설",
+        "buildings_before": 5,
+        "buildings_after": 5,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 678,
+            "after": 678
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          31
+        ],
+        "quote": "1. 사 업 명 : 인천서창(2) 공공주택지구 내 15BL 공공주택(행복주택) 건설사업"
+      }
+    }
+  ],
+  "notes": "연면적 비고의 증감 및 차이가 기정·변경 두 열과 일치하지 않음. 두 열의 직접 기재값을 보존함.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001488957881615000&tocId=00000000000000001488957947243000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-137%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EC%84%9C%EC%B0%BD2+15BL%3E%29",
+    "pages": [
+      279,
+      280
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "00000000000000001488957881615000",
+    "sha256": "37a988d0f1d1d294d1065161f12eebf2c510c9a4e7a831c186d3fe4f45ec872f",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

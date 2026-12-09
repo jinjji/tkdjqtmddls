@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001755763173765000",
+  "notice_no": "국토교통부고시 제2025-462호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "인천검단",
+      "block": "AA35-1BL",
+      "project_name": "인천검단 AA35-1BL 공공주택 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 30257.0,
+        "after": 30257.0,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "나. 사업면적(m2)                     30,257.00                좌 동"
+      },
+      "site_area": {
+        "before": 30257.0,
+        "after": 30257.0,
+        "unit": "㎡",
+        "lines": [
+          20
+        ],
+        "quote": "다. 대지면적(m2)                     30,257.00                좌 동"
+      },
+      "floor_area": {
+        "before": 61051.81,
+        "after": 61051.81,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "라. 연 면 적(m2)                    61,051.81                좌 동"
+      },
+      "location": {
+        "before": "인천검단 택지개발지구 내 AA35-1BL (인천시 서구 당하동 일원)",
+        "after": "인천검단 택지개발지구 내 AA35-1BL (인천시 서구 당하동 일원)",
+        "lines": [
+          16,
+          17,
+          18
+        ],
+        "quote": "인천검단 택지개발지구 내 가. 대지위치                    AA35-1BL                     좌 동 (인천시 서구 당하동 일원)"
+      },
+      "units": {
+        "before": 855,
+        "after": 855,
+        "unit": "호",
+        "lines": [
+          22,
+          23,
+          24
+        ],
+        "quote": "아파트 5개동 마. 사업규모                (행복주택 855호, 29층 이하)              좌 동 및 부대‧복리시설",
+        "buildings_before": 5,
+        "buildings_after": 5,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 855,
+            "after": 855
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          9
+        ],
+        "quote": "1. 사 업 명 : 인천검단 AA35-1BL 공공주택 건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001755847536637000&tocId=I0000000000000001755763173765000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-462%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      115,
+      116
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001755847536637000",
+    "sha256": "a714ae7a9fa5d4a27cdbd3507bbcfcb8dcb4caad36d0ddf7ae2a62756b0bacd8",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

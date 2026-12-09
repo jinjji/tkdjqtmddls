@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001709027591278000",
+  "notice_no": "국토교통부고시 제2024-120호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "제주일도이동",
+      "block": null,
+      "project_name": "제주일도이동 공공주택 건설사업",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "행복주택"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 2917.4,
+        "after": 2917.4,
+        "unit": "㎡",
+        "lines": [
+          19
+        ],
+        "quote": "나. 사업면적(m2)            2,917.40             좌 동"
+      },
+      "site_area": {
+        "before": 2917.4,
+        "after": 2917.4,
+        "unit": "㎡",
+        "lines": [
+          21
+        ],
+        "quote": "다. 대지면적(m2)            2,917.40             좌 동"
+      },
+      "floor_area": {
+        "before": 17236.72,
+        "after": 17237.76,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "라. 연 면 적(m2)           17,236.72           17,237.76       증 1.04"
+      },
+      "location": {
+        "before": "제주특별자치도 제주시 일도이동 161번지 일원",
+        "after": "제주특별자치도 제주시 일도이동 161번지 일원",
+        "lines": [
+          16,
+          17,
+          18
+        ],
+        "quote": "제주특별자치도 제주시 가. 대지위치                                    좌 동 일도이동 161번지 일원"
+      },
+      "units": {
+        "before": 120,
+        "after": 120,
+        "unit": "세대",
+        "lines": [
+          25,
+          26,
+          27
+        ],
+        "quote": "아파트 1개동 마. 사업규모         (행복주택 120세대, 9~10층)         좌동 및 부대복리시설, 공공청사",
+        "buildings_before": 1,
+        "buildings_after": 1,
+        "by_type": [
+          {
+            "type": "행복주택",
+            "before": 120,
+            "after": 120
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 제주일도이동 공공주택 건설사업"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001709298111268000&tocId=I0000000000000001709027591278000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-120%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      183,
+      184
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001709298111268000",
+    "sha256": "f996bd2bba87b4eb6c4cc992650dfb06c57cb29a46a0f939ebb4ebdd9fdf2eb9",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}

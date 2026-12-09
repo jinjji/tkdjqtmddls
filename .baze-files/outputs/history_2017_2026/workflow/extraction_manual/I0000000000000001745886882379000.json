@@ -1,0 +1,98 @@
+{
+  "content_id": "I0000000000000001745886882379000",
+  "notice_no": "국토교통부고시 제2025-216호",
+  "status": "done",
+  "scope_checked": true,
+  "target_count": 1,
+  "targets": [
+    {
+      "district_label": "경산대임",
+      "block": "B-1BL",
+      "project_name": "경산대임 B-1BL 공공주택 건설공사(공공분양)",
+      "project_discriminator": null,
+      "event_type": "변경승인",
+      "housing_types": [
+        "공공분양"
+      ],
+      "prior_notice_no": null,
+      "needs_followup": false,
+      "followup_reason": null,
+      "resolution": null,
+      "project_area": {
+        "before": 15816.0,
+        "after": 15816.0,
+        "unit": "㎡",
+        "lines": [
+          23
+        ],
+        "quote": "나. 사업면적(m2)               15,816.00               좌   동                 -"
+      },
+      "site_area": {
+        "before": 15816.0,
+        "after": 15816.0,
+        "unit": "㎡",
+        "lines": [
+          25
+        ],
+        "quote": "다. 대지면적(m2)               15,816.00               좌   동                 -"
+      },
+      "floor_area": {
+        "before": 38548.54,
+        "after": 38548.54,
+        "unit": "㎡",
+        "lines": [
+          27
+        ],
+        "quote": "라. 연 면 적(m2)             38,548.54                좌   동                 -"
+      },
+      "location": {
+        "before": "경상북도 경산시 경산대임 공공주택지구 내 B-1BL",
+        "after": "경상북도 경산시 경산대임 공공주택지구 내 B-1BL",
+        "lines": [
+          20,
+          21,
+          22
+        ],
+        "quote": "경상북도 경산시 경산대임 가. 대 지 위 치                                       좌   동                 - 공공주택지구 내 B-1BL"
+      },
+      "units": {
+        "before": 256,
+        "after": 256,
+        "unit": "세대",
+        "lines": [
+          29,
+          30,
+          31
+        ],
+        "quote": "아파트 6개동 마. 사 업 규 모        (공공분양 256세대, 6~25층)            좌 동                   - 및 부대복리시설",
+        "buildings_before": 6,
+        "buildings_after": 6,
+        "by_type": [
+          {
+            "type": "공공분양",
+            "before": 256,
+            "after": 256
+          }
+        ]
+      },
+      "identity_evidence": {
+        "lines": [
+          7
+        ],
+        "quote": "1. 사 업 명 : 경산대임 B-1BL 공공주택 건설공사(공공분양)"
+      }
+    }
+  ],
+  "notes": "좌동 또는 단일 내용으로 기재된 항목은 기정과 변경에 동일하게 기록.",
+  "official_source": {
+    "url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001746002083728000&tocId=I0000000000000001745886882379000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-216%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+    "pages": [
+      58,
+      59
+    ],
+    "kind": "전자관보 일자별 PDF",
+    "issue_id": "I0000000000000001746002083728000",
+    "sha256": "e9e3c0f36ef104b067633b84d066b8d22eb2cd332a0a64316bc0a671822afb80",
+    "evidence_db": "extraction_manual/official_review_84.sqlite"
+  }
+}
