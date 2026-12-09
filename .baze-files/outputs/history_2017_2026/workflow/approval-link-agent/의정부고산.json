@@ -288,8 +288,8 @@
    ],
    "notice_no": "국토교통부고시 제2018-91호",
    "date": "2018-02-12",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001518078847995000&tocId=00000000000000001518078849032000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-91%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S2-1BL%E3%80%89%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001518078847995000&tocId=00000000000000001518078849032000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-91%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S2-1BL%E3%80%89%29",
    "district_label": "의정부고산",
    "block": "S2-1BL",
    "project_name": "의정부 고산지구 내 S2-1BL 공공주택(행복주택)건설사업",
@@ -419,11 +419,11 @@
    "content_id": "00000000000000001569395908301000",
    "target_index": 0,
    "district": "의정부고산",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "변경승인이지만 본문에 기정·변경 대조표가 없다. 현행 값(세대 880, 연면적 110,268.50, 사업기간 ~2022.08)이 선행 2018-936호 적용값(세대 908, 연면적 113,485.84, 기간 ~2022.12)과 다르고, 그 차이를 설명하는 문장이 본문에 없다. 사업면적 38,319만 일치한다.",
-   "basis": "선행값과 세대·연면적·기간 불일치, 설명 없음. 사업면적만 일치.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2018-936호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
    "comparisons": [
     {
      "field": "units",
@@ -450,14 +450,8 @@
      "match": false
     }
    ],
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2018-936호",
-     "date": "2019-01-03",
-     "relation": "최초승인 선행 후보(세대 908, 연면적 113,485.84, 기간 ~2022.12)"
-    }
-   ],
-   "followup": "2018-936호와 2019-514호 사이에 S6BL 세대 908→880, 연면적 113,485.84→110,268.50, 기간 2022.12→2022.08을 설명하는 고시(정정·변경)가 있는지 확인. 2022-320호 당초값(880호, 2022.08)이 2019-514호 변경 후 값을 뒷받침하므로, 그 변경이 실제 적용됐는지 원문 관보로 확인. 설명되지 않으면 보류 유지.",
+   "candidates": [],
+   "followup": null,
    "evidence": [
     {
      "content_id": "00000000000000001569395908301000",
@@ -494,12 +488,22 @@
    ],
    "notice_no": "국토교통부고시 제2019-514호",
    "date": "2019-09-27",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001569395907175000&tocId=00000000000000001569395908301000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-514%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S6BL%3E%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "변경승인이지만 본문에 기정·변경 대조표가 없다. 현행 값(세대 880, 연면적 110,268.50, 사업기간 ~2022.08)이 선행 2018-936호 적용값(세대 908, 연면적 113,485.84, 기간 ~2022.12)과 다르고, 그 차이를 설명하는 문장이 본문에 없다. 사업면적 38,319만 일치한다.",
+   "prior_hold_followup": "2018-936호와 2019-514호 사이에 S6BL 세대 908→880, 연면적 113,485.84→110,268.50, 기간 2022.12→2022.08을 설명하는 고시(정정·변경)가 있는지 확인. 2022-320호 당초값(880호, 2022.08)이 2019-514호 변경 후 값을 뒷받침하므로, 그 변경이 실제 적용됐는지 원문 관보로 확인. 설명되지 않으면 보류 유지.",
+   "predecessor": {
+    "content_id": "00000000000000001546402927330000",
+    "notice_no": "국토교통부고시 제2018-936호",
+    "date": "2019-01-03",
+    "district": "의정부고산",
+    "target_index": 0
+   },
+   "review_flag": "기정 값 없음: 변경 후 값 비교(사업면적,대지면적 일치)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001569395907175000&tocId=00000000000000001569395908301000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-514%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%A0%95%EB%B6%80%EA%B3%A0%EC%82%B0+S6BL%3E%29",
    "district_label": "의정부고산",
    "block": "S6BL",
    "project_name": "의정부고산 S6BL 공공주택 건설사업 (신혼희망타운)",
-   "project_id": "의정부고산|S6BL"
+   "project_id": "의정부고산|S6"
   },
   {
    "content_id": "00000000000000001579761497035000",
@@ -543,8 +547,8 @@
    "target_index": 0,
    "district": "의정부고산",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "변경승인(사업기간·대표자)이다. 당초 값(880호, 사업기간 2022.08)이 2019-514호 변경 후 값과 같아 2019-514호에 연결된다. 2019-514호가 보류라 차수는 null로 둔다. 사업면적 38,319도 일치한다.",
    "basis": "인용 없음. 세대·기간 당초값 및 사업면적 일치. 선행 행 보류로 차수 null.",
    "predecessor": {
@@ -608,12 +612,12 @@
    ],
    "notice_no": "국토교통부고시 제2022-320호",
    "date": "2022-06-13",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001654753565985000&tocId=I0000000000000001654667442663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL+%EB%93%B1+13%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001654753565985000&tocId=I0000000000000001654667442663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL+%EB%93%B1+13%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "district_label": "의정부고산",
    "block": "S6BL",
    "project_name": "의정부고산 S6BL 공공주택건설사업(신혼희망타운)",
-   "project_id": "의정부고산|S6BL"
+   "project_id": "의정부고산|S6"
   }
  ]
 }

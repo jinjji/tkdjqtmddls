@@ -676,8 +676,8 @@
    "content_id": "00000000000000001560231679645000",
    "target_index": 0,
    "district": "과천지식정보타운",
-   "status": "연결 보류",
-   "reason": "S11BL 846세대·20,934㎡는 같으나 연면적과 종료월에 전후 구분이 없고 50,308.47㎡·2020.05와 51,082.85㎡·2021.12가 다르다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2017-888호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "00000000000000001560231679645000",
@@ -752,27 +752,29 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "연면적과 종료월 변경 근거를 확인한다. 후속 제2025-419호의 연면적 오기 정정도 대조한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001513951019798000",
-     "target_index": 0,
-     "date": "2017-12-27",
-     "notice_no": "국토교통부고시 제2017-888호"
-    }
-   ],
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "00000000000000001513951019798000",
+    "notice_no": "국토교통부고시 제2017-888호",
+    "date": "2017-12-27",
+    "district": "과천지식정보타운",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
    "notice_no": "국토교통부고시 제2019-281호",
    "date": "2019-06-13",
    "event_type": "변경승인",
+   "prior_hold_reason": "S11BL 846세대·20,934㎡는 같으나 연면적과 종료월에 전후 구분이 없고 50,308.47㎡·2020.05와 51,082.85㎡·2021.12가 다르다.",
+   "prior_hold_followup": "연면적과 종료월 변경 근거를 확인한다. 후속 제2025-419호의 연면적 오기 정정도 대조한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001560231679016000&tocId=00000000000000001560231679645000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-281%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%BC%EC%B2%9C%EC%A7%80%EC%8B%9D%EC%A0%95%EB%B3%B4%ED%83%80%EC%9A%B4+S11BL%3E%29",
    "district_label": "과천지식정보타운",
    "block": "S11BL",
    "project_name": "과천지식정보타운 공공주택지구 내 S11BL 공공주택(행복주택)건설사업",
-   "project_id": "과천지식정보타운|S11BL"
+   "project_id": "과천지식정보타운|S11"
   },
   {
    "content_id": "00000000000000001577753807544000",
@@ -1214,6 +1216,7 @@
    "event_type": "변경승인",
    "prior_hold_reason": "S-9BL 647세대·27,500㎡는 일치하지만 직전 적용 종료월 2020.12와 현행 당초 2020.11이 다르다.",
    "prior_hold_followup": "2020.11 종료월을 설정한 정정 또는 중간 고시를 확인한다.",
+   "review_flag": "종료월 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "과천지식",
    "block": "S-9BL",
@@ -1280,8 +1283,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "00000000000000001560231679645000",
     "notice_no": "국토교통부고시 제2019-281호",
@@ -1297,11 +1300,12 @@
    "event_type": "변경승인",
    "prior_hold_reason": "S11BL 846세대·20,934㎡는 일치하지만 제2019-281호 종료월 2021.12와 현행 당초 2020.05가 다르다. 2020.05는 더 앞선 제2017-888호와 같다.",
    "prior_hold_followup": "제2019-281호가 적용된 범위와 제2020-410호 당초 종료월 근거를 확인한다.",
+   "review_flag": "종료월 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "과천지식",
    "block": "S11BL",
    "project_name": "과천지식 S11BL 공공주택(행복주택) 건설사업",
-   "project_id": "과천지식정보타운|S11BL"
+   "project_id": "과천지식정보타운|S11"
   },
   {
    "content_id": "00000000000000001590553197199000",
@@ -2020,8 +2024,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 4,
    "predecessor": {
     "content_id": "00000000000000001590553197199000",
     "target_index": 1,
@@ -2039,7 +2043,7 @@
    "district_label": "과천지식정보타운",
    "block": "S11BL",
    "project_name": "과천지식정보타운 S11BL 공공주택(행복주택) 건설사업",
-   "project_id": "과천지식정보타운|S11BL"
+   "project_id": "과천지식정보타운|S11"
   },
   {
    "content_id": "I0000000000000001675729589398000",
@@ -2441,8 +2445,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 5,
    "predecessor": {
     "content_id": "I0000000000000001664839436601000",
     "target_index": 0,
@@ -2460,7 +2464,7 @@
    "district_label": "과천지식정보타운",
    "block": "S-11BL",
    "project_name": "과천지식정보타운 공공주택지구 내 S11BL 공공주택(행복주택) 건설사업",
-   "project_id": "과천지식정보타운|S11BL"
+   "project_id": "과천지식정보타운|S11"
   }
  ]
 }

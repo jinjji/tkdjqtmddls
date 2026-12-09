@@ -70,7 +70,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-943호",
+   "date": "2020-12-16",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001608518160106000",
@@ -140,7 +143,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-944호",
+   "date": "2020-12-16",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001641046152388000",
@@ -223,7 +229,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-1561호",
+   "date": "2022-01-06",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001693439918180000",
@@ -292,7 +301,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-502호",
+   "date": "2023-09-05",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001693439918180000",
@@ -360,7 +372,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-502호",
+   "date": "2023-09-05",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001716338286203000",
@@ -421,7 +436,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-276호",
+   "date": "2024-05-27",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001716338613815000",
@@ -484,14 +502,17 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-277호",
+   "date": "2024-05-27",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001732583586927000",
    "target_index": 0,
    "district": "고양장항",
-   "status": "연결 보류",
-   "reason": "S-1BL 869호·대지면적 52,379㎡·연면적·종료월은 맞지만 사업면적은 최초승인 1,562,123㎡와 현행 기정 52,379㎡로 범위가 다르게 기재됐다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2022-102호와 연결한다. 일치 3개, 일부(1개) 값만 다르다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "I0000000000000001732583586927000",
@@ -540,19 +561,24 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "최초승인 사업면적의 전체 사업지구 범위와 블록 사업면적을 구별할 근거를 원문에서 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "I0000000000000001645589115347000",
-     "target_index": 0,
-     "date": "2022-02-28",
-     "notice_no": "국토교통부고시 제2022-102호"
-    }
-   ]
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "I0000000000000001645589115347000",
+    "notice_no": "국토교통부고시 제2022-102호",
+    "date": "2022-02-28",
+    "district": "고양장항",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-673호",
+   "date": "2024-11-29",
+   "event_type": "변경승인",
+   "prior_hold_reason": "S-1BL 869호·대지면적 52,379㎡·연면적·종료월은 맞지만 사업면적은 최초승인 1,562,123㎡와 현행 기정 52,379㎡로 범위가 다르게 기재됐다.",
+   "prior_hold_followup": "최초승인 사업면적의 전체 사업지구 범위와 블록 사업면적을 구별할 근거를 원문에서 확인한다.",
+   "review_flag": "일부 값 상이: 사업면적 1.56212e+06→52379"
   },
   {
    "content_id": "I0000000000000001733185371378000",
@@ -613,7 +639,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-721호",
+   "date": "2024-12-06",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001743401691175000",
@@ -684,7 +713,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-64호",
+   "date": "2025-04-03",
+   "event_type": "변경승인"
   }
  ]
 }

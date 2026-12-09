@@ -455,19 +455,13 @@
    "content_id": "I0000000000000001780902936571000",
    "target_index": 0,
    "district": "시흥거모",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "선행은 2021-1584 한 건으로 명확하고 사업면적·대지면적·연면적 3항목(19,250 / 19,250 / 65,197.06)과 동수(아파트 5개동)가 일치하며 충돌은 없음. 그러나 선행 본문에 세대수가 없어 기정 세대 460을 선행과 대조할 수 없어 기준(세대수 + 면적 1개 이상)을 충족하지 못함.",
-   "basis": "2026-268 기정 열 면적 3항목 = 2021-1584 본문 값. 2021-1584 사업규모는 '아파트 5개동 및 부대·복리시설'로 세대 미기재.",
-   "followup": "2021-1584 원문(관보 2022-01-06, 공공주택 승인 A-5BL 사업개요)에 세대수가 있는지 전자관보 원문에서 확인. 460세대가 확인되면 2021-1584 → 2026-268 연결(차수 1) 판정. 확인 불가 시 보류 유지. 원문 확인 대기: 관보 2022-01-06 해당 고시.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2021-1584호",
-     "date": "2022-01-06",
-     "relation": "선행 최초승인 후보(면적 3항목 일치, 세대 미기재)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2021-1584호와 연결한다. 비교 가능한 값이 모두 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001780902936571000",
@@ -525,12 +519,22 @@
    ],
    "notice_no": "국토교통부고시 제2026-268호",
    "date": "2026-06-11",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001780992639601000&tocId=I0000000000000001780902936571000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-268%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EA%B1%B0%EB%AA%A8+A-5BL%29%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "선행은 2021-1584 한 건으로 명확하고 사업면적·대지면적·연면적 3항목(19,250 / 19,250 / 65,197.06)과 동수(아파트 5개동)가 일치하며 충돌은 없음. 그러나 선행 본문에 세대수가 없어 기정 세대 460을 선행과 대조할 수 없어 기준(세대수 + 면적 1개 이상)을 충족하지 못함.",
+   "prior_hold_followup": "2021-1584 원문(관보 2022-01-06, 공공주택 승인 A-5BL 사업개요)에 세대수가 있는지 전자관보 원문에서 확인. 460세대가 확인되면 2021-1584 → 2026-268 연결(차수 1) 판정. 확인 불가 시 보류 유지. 원문 확인 대기: 관보 2022-01-06 해당 고시.",
+   "predecessor": {
+    "content_id": "I0000000000000001641192872344000",
+    "notice_no": "국토교통부고시 제2021-1584호",
+    "date": "2022-01-06",
+    "district": "시흥거모",
+    "target_index": 0
+   },
+   "review_flag": "값 일치, 귀속·종료월 등 확인 필요",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001780992639601000&tocId=I0000000000000001780902936571000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-268%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EA%B1%B0%EB%AA%A8+A-5BL%29%29",
    "district_label": "시흥거모",
    "block": "A-5BL",
    "project_name": "시흥거모 A-5BL 공공주택 건설사업(신혼희망타운)",
-   "project_id": "시흥거모|A-5BL"
+   "project_id": "시흥거모|A5"
   },
   {
    "content_id": "I0000000000000001780908254354000",
@@ -979,8 +983,8 @@
    ],
    "notice_no": "국토교통부고시 제2026-598호",
    "date": "2026-11-04",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001793602529841000&tocId=I0000000000000001793319974369000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-598%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EA%B1%B0%EB%AA%A8+A-7BL%29%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001793602529841000&tocId=I0000000000000001793319974369000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-598%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EA%B1%B0%EB%AA%A8+A-7BL%29%29",
    "district_label": "시흥거모",
    "block": "A-7BL",
    "project_name": "시흥거모 A-7BL 공공주택 건설사업(분양전환공공임대)",

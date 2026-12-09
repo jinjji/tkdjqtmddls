@@ -47,7 +47,10 @@
    "predecessor": null,
    "followup": "B-5블록 753세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-443호",
+   "date": "2017-07-04",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001521523763866000",
@@ -98,7 +101,10 @@
    "predecessor": null,
    "followup": "A-1블록 669세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-615호",
+   "date": "2017-09-19",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001508734470285000",
@@ -146,7 +152,10 @@
    "predecessor": null,
    "followup": "A-4블록 589세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-685호",
+   "date": "2017-10-24",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001515399580631000",
@@ -203,7 +212,10 @@
    "predecessor": null,
    "followup": "A-6BL 672세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-1018호",
+   "date": "2018-01-04",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001546402927407000",
@@ -261,7 +273,10 @@
    "predecessor": null,
    "followup": "B3BL 기정 815세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-937호",
+   "date": "2019-01-03",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001546932581407000",
@@ -318,7 +333,10 @@
    "predecessor": null,
    "followup": "B4BL 기정 847세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-1014호",
+   "date": "2019-01-10",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001553838014696000",
@@ -372,7 +390,10 @@
    "predecessor": null,
    "followup": "A2BL 425세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-149호",
+   "date": "2019-04-02",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001590553197332000",
@@ -433,7 +454,10 @@
    "predecessor": null,
    "followup": "B1BL 기정 715세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-416호",
+   "date": "2020-05-29",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001513932561260000",
@@ -476,7 +500,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2010-1127호"
+   "cited_notice_no": "국토교통부고시 제2010-1127호",
+   "notice_no": "국토교통부고시 제2017-851호",
+   "date": "2017-12-22",
+   "event_type": "승인취소"
   },
   {
    "content_id": "00000000000000001513932561342000",
@@ -552,7 +579,10 @@
    "predecessor": null,
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2017-852호",
+   "date": "2017-12-22",
+   "event_type": "최초승인"
   },
   {
    "content_id": "00000000000000001555373333609000",
@@ -646,7 +676,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-169호",
+   "date": "2019-04-16",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001557448720133000",
@@ -754,7 +787,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-222호",
+   "date": "2019-05-13",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001571298973290000",
@@ -847,14 +883,17 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-575호",
+   "date": "2019-10-21",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001571878252858000",
    "target_index": 0,
    "district": "하남감일",
-   "status": "연결 보류",
-   "reason": "A7BL 510세대·19,129㎡는 같지만 연면적 61,899.75㎡와 60,356.12㎡ 및 종료월 2022.04와 2022.09를 잇는 기정·변경 표가 없다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2018-1036호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "00000000000000001571878252858000",
@@ -923,19 +962,24 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "연면적과 종료월의 변경 전후를 명시한 원문 또는 중간 고시를 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001546932581879000",
-     "target_index": 0,
-     "date": "2019-01-10",
-     "notice_no": "국토교통부고시 제2018-1036호"
-    }
-   ]
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001546932581879000",
+    "notice_no": "국토교통부고시 제2018-1036호",
+    "date": "2019-01-10",
+    "district": "하남감일",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-590호",
+   "date": "2019-10-25",
+   "event_type": "변경승인",
+   "prior_hold_reason": "A7BL 510세대·19,129㎡는 같지만 연면적 61,899.75㎡와 60,356.12㎡ 및 종료월 2022.04와 2022.09를 잇는 기정·변경 표가 없다.",
+   "prior_hold_followup": "연면적과 종료월의 변경 전후를 명시한 원문 또는 중간 고시를 확인한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)"
   },
   {
    "content_id": "00000000000000001579150482321000",
@@ -1019,7 +1063,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2019-575호"
+   "cited_notice_no": "국토교통부고시 제2019-575호",
+   "notice_no": "국토교통부고시 제2020-16호",
+   "date": "2020-01-17",
+   "event_type": "정정고시"
   },
   {
    "content_id": "00000000000000001579761497122000",
@@ -1062,7 +1109,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2010-1135호"
+   "cited_notice_no": "국토교통부고시 제2010-1135호",
+   "notice_no": "국토교통부고시 제2020-41호",
+   "date": "2020-01-29",
+   "event_type": "승인취소"
   },
   {
    "content_id": "00000000000000001590553197199000",
@@ -1139,7 +1189,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인"
   }
  ]
 }

@@ -112,8 +112,8 @@
    ],
    "notice_no": "국토교통부고시 제2019-868호",
    "date": "2020-01-02",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805431000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-868%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%9C%EA%B7%80%ED%8F%AC%EC%A4%91%EC%95%99+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805431000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-868%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%9C%EA%B7%80%ED%8F%AC%EC%A4%91%EC%95%99+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "district_label": "서귀포중앙",
    "block": "",
    "project_name": "서귀포중앙 행복주택 건설사업 37",
@@ -123,27 +123,20 @@
    "content_id": "I0000000000000001671068277334000",
    "target_index": 0,
    "district": "서귀포중앙",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "서귀포중앙 3차 변경승인이다. 기정 사업면적·대지 1,704.80㎡, 연면적 13,716.97㎡, 80세대는 2019-868 적용값과 일치한다. 그러나 기정 사업기간 2019.12~2023.04는 2019-868 적용 기간(2018.12~2022.01)과 시작·종료월이 모두 달라 설명되지 않는다. 표제의 3차 표기는 중간 2차 변경 고시가 있음을 뜻하는데, 그 고시는 기준 목록과 corpus에 없다.",
-   "basis": "기정 표와 선행 2019-868 본문을 대조했다. 설명되지 않는 기간 차이이므로 연결하지 않고 차수도 비워 둔다.",
-   "predecessor": null,
-   "followup": "2019-868(2020.01)과 2022-761(2022.12) 사이의 서귀포중앙 2차 변경승인 고시(2020~2022)를 전자관보에서 찾아 기정 사업기간 2019.12~2023.04의 근거를 확인한다. 확인되면 차수 2를 부여하고 2022-761의 연결을 다시 판정한다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2019-868호",
-     "date": "2020-01-02",
-     "relation": "직전 변경(연면적 13,716.97㎡, 기간 2018.12~2022.01)",
-     "content_id": "00000000000000001577753805431000",
-     "target_index": 0
-    },
-    {
-     "notice_no": "미확인(2차 변경, 2020~2022)",
-     "date": null,
-     "relation": "표제 3차로 보아 중간 고시가 있을 것으로 추정되나 목록과 corpus에서 확인되지 않음"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "직전 후보 국토교통부고시 제2019-868호와 연결한다. 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 세대수가 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "predecessor": {
+    "content_id": "00000000000000001577753805431000",
+    "notice_no": "국토교통부고시 제2019-868호",
+    "date": "2020-01-02",
+    "district": "서귀포중앙",
+    "target_index": 0
+   },
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001671068277334000",
@@ -178,20 +171,23 @@
    ],
    "notice_no": "국토교통부고시 제2022-761호",
    "date": "2022-12-20",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001671174041536000&tocId=I0000000000000001671068277334000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-761%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%283%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%84%9C%EA%B7%80%ED%8F%AC%EC%A4%91%EC%95%99%29%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "서귀포중앙 3차 변경승인이다. 기정 사업면적·대지 1,704.80㎡, 연면적 13,716.97㎡, 80세대는 2019-868 적용값과 일치한다. 그러나 기정 사업기간 2019.12~2023.04는 2019-868 적용 기간(2018.12~2022.01)과 시작·종료월이 모두 달라 설명되지 않는다. 표제의 3차 표기는 중간 2차 변경 고시가 있음을 뜻하는데, 그 고시는 기준 목록과 corpus에 없다.",
+   "prior_hold_followup": "2019-868(2020.01)과 2022-761(2022.12) 사이의 서귀포중앙 2차 변경승인 고시(2020~2022)를 전자관보에서 찾아 기정 사업기간 2019.12~2023.04의 근거를 확인한다. 확인되면 차수 2를 부여하고 2022-761의 연결을 다시 판정한다.",
+   "review_flag": "종료월 차이 오기 판단",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001671174041536000&tocId=I0000000000000001671068277334000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-761%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%283%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%84%9C%EA%B7%80%ED%8F%AC%EC%A4%91%EC%95%99%29%29",
    "district_label": "서귀포중앙",
    "block": "",
    "project_name": "서귀포중앙 공공주택건설사업 (행복주택) (변경없음)",
-   "project_id": "서귀포중앙|77334000"
+   "project_id": "서귀포중앙|c0"
   },
   {
    "content_id": "I0000000000000001704764016968000",
    "target_index": 0,
    "district": "서귀포중앙",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "서귀포중앙 경미한 변경이다. 기정 사업면적·대지 1,704.80㎡, 연면적 13,533.51㎡, 사업기간(사업승인 고시일~2023.12)이 2022-761 변경 후 값과 일치한다. 사업기간 종료를 2024.03으로 변경한다. 선행 2022-761이 보류 상태라 차수는 비워 둔다.",
    "basis": "본문 기정 표와 선행 2022-761 본문을 대조했다.",
    "predecessor": {
@@ -247,20 +243,20 @@
    ],
    "notice_no": "국토교통부고시 제2024-29호",
    "date": "2024-01-12",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001704877409552000&tocId=I0000000000000001704764016968000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-29%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%28%EC%84%9C%EA%B7%80%ED%8F%AC%EC%A4%91%EC%95%99+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
    "event_type": "경미한 변경",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001704877409552000&tocId=I0000000000000001704764016968000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-29%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%28%EC%84%9C%EA%B7%80%ED%8F%AC%EC%A4%91%EC%95%99+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
    "district_label": "서귀포중앙",
    "block": "",
    "project_name": "서귀포중앙 공공주택건설사업 (행복주택) (변경없음)",
-   "project_id": "서귀포중앙|77334000"
+   "project_id": "서귀포중앙|c0"
   },
   {
    "content_id": "I0000000000000001705909057688000",
    "target_index": 0,
    "district": "서귀포중앙",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "서귀포중앙 경미한 변경이다. 기정 사업기간(사업승인 고시일~2024.03), 연면적 13,533.51㎡, 사업면적 1,704.80㎡가 2024-29 변경 후 값과 일치한다. 사업면적·대지면적을 1,706.30㎡(증 1.5㎡)로 바꾼다. 선행 행이 확정되지 않아 차수는 비워 둔다.",
    "basis": "본문 기정·변경 표와 선행 2024-29 본문을 대조했다.",
    "predecessor": {
@@ -317,20 +313,20 @@
    ],
    "notice_no": "국토교통부고시 제2024-63호",
    "date": "2024-01-26",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001706084686874000&tocId=I0000000000000001705909057688000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-63%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "경미한 변경",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001706084686874000&tocId=I0000000000000001705909057688000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-63%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "서귀포중앙",
    "block": "",
    "project_name": "서귀포중앙 공공주택건설사업 (행복주택)",
-   "project_id": "서귀포중앙|77334000"
+   "project_id": "서귀포중앙|c0"
   },
   {
    "content_id": "I0000000000000001711613077277000",
    "target_index": 0,
    "district": "서귀포중앙",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "reason": "서귀포중앙 등 2개소 사업기간 변경승인 고시의 서귀포중앙 행이다. 사업면적·대지면적 1,706.30㎡가 2024-63 변경 후 값과 같고, 당초 사업기간 종료 2024.03이 2024-63 기간과 맞다. 종료를 2024.06으로 변경한다. 선행 체인이 확정되지 않아 차수는 비워 둔다.",
    "basis": "복수 사업 표의 서귀포중앙 행을 주소·사업명·면적으로 특정하고 선행 2024-63 본문과 대조했다.",
    "predecessor": {
@@ -387,20 +383,20 @@
    ],
    "notice_no": "국토교통부고시 제2024-177호",
    "date": "2024-04-03",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001711954835724000&tocId=I0000000000000001711613077277000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-177%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001711954835724000&tocId=I0000000000000001711613077277000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-177%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "서귀포중앙",
    "block": "",
    "project_name": "서귀포중앙 공공주택건설사업(행복주택)",
-   "project_id": "서귀포중앙|77334000"
+   "project_id": "서귀포중앙|c0"
   },
   {
    "content_id": "I0000000000000001718849251725000",
    "target_index": 0,
    "district": "서귀포중앙",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 4,
    "reason": "제주일도이동 등 2개소 사업기간 변경승인 고시의 서귀포중앙 행이다. 사업면적 1,706.30㎡와 당초 사업기간 종료 2024.06이 2024-177 변경 후 값과 같다. 종료를 2024.12로 변경한다. 선행 체인이 확정되지 않아 차수는 비워 둔다.",
    "basis": "복수 사업 표의 서귀포중앙 행을 특정하고 선행 2024-177 본문과 대조했다.",
    "predecessor": {
@@ -457,20 +453,20 @@
    ],
    "notice_no": "국토교통부고시 제2024-329호",
    "date": "2024-06-25",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001718950424660000&tocId=I0000000000000001718849251725000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-329%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001718950424660000&tocId=I0000000000000001718849251725000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-329%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "서귀포중앙",
    "block": "",
    "project_name": "서귀포중앙 공공주택 건설사업",
-   "project_id": "서귀포중앙|77334000"
+   "project_id": "서귀포중앙|c0"
   },
   {
    "content_id": "I0000000000000001733130665568000",
    "target_index": 0,
    "district": "서귀포중앙",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 5,
    "reason": "서울노원 등 4개소 변경승인(사업시행자 대표자, 사업시행기간) 고시의 서귀포중앙 행이다. 사업면적·대지면적 1,706.30㎡와 당초 사업시행기간 종료 2024.12가 2024-329 변경 후 값과 같다. 종료를 2025.06으로 변경하고 대표자도 바뀐다. 선행 체인이 확정되지 않아 차수는 비워 둔다.",
    "basis": "복수 사업 표의 서귀포중앙 행을 주소·사업명·면적으로 특정하고 선행 2024-329 본문과 대조했다.",
    "predecessor": {
@@ -526,12 +522,12 @@
    ],
    "notice_no": "국토교통부고시 제2024-701호",
    "date": "2024-12-06",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733130665568000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-701%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733130665568000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-701%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "서귀포중앙",
    "block": "",
    "project_name": "서귀포중앙 공공주택 건설사업",
-   "project_id": "서귀포중앙|77334000"
+   "project_id": "서귀포중앙|c0"
   }
  ]
 }

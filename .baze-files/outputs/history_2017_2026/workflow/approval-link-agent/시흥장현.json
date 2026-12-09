@@ -867,6 +867,7 @@
    "event_type": "최초승인",
    "prior_hold_reason": "같은 A-9BL 1,232세대·64,268㎡지만 두 고시 모두 승인으로 쓰였고 연면적과 종료월이 다르다.",
    "prior_hold_followup": "재승인·중간 취소 또는 별도 기정·변경표가 있는지 대조한다.",
+   "review_flag": "면적 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001599462880606000&tocId=00000000000000001599462881102000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-619%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84+A-9BL%3E%29",
    "district_label": "시흥장현",
    "block": "A-9BL",
@@ -1051,8 +1052,8 @@
    "content_id": "I0000000000000001616740137086000",
    "target_index": 0,
    "district": "시흥장현",
-   "status": "연결 보류",
-   "reason": "동일 A-3BL 534세대·25,152㎡이지만 연면적 75,434.72→77,982.89㎡와 종료월의 기정·변경 구분이 본문에 없다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2019-796호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "I0000000000000001616740137086000",
@@ -1121,27 +1122,29 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "제2021-270호의 변경 전 연면적·종료월을 보여 주는 자료 또는 명시적 선행 인용을 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001576716404187000",
-     "target_index": 0,
-     "date": "2019-12-20",
-     "notice_no": "국토교통부고시 제2019-796호"
-    }
-   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001576716404187000",
+    "notice_no": "국토교통부고시 제2019-796호",
+    "date": "2019-12-20",
+    "district": "시흥장현",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
    "notice_no": "국토교통부고시 제2021-270호",
    "date": "2021-03-31",
    "event_type": "변경승인",
+   "prior_hold_reason": "동일 A-3BL 534세대·25,152㎡이지만 연면적 75,434.72→77,982.89㎡와 종료월의 기정·변경 구분이 본문에 없다.",
+   "prior_hold_followup": "제2021-270호의 변경 전 연면적·종료월을 보여 주는 자료 또는 명시적 선행 인용을 확인한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001617007725026000&tocId=I0000000000000001616740137086000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84%EC%A7%80%EA%B5%AC+A-3BL%29",
    "district_label": "시흥장현",
    "block": "A-3BL",
    "project_name": "시흥장현 A-3BL 공공주택 건설사업(공공분양)",
-   "project_id": "시흥장현|A-3BL"
+   "project_id": "시흥장현|A3"
   },
   {
    "content_id": "I0000000000000001626841422386000",
@@ -1225,6 +1228,7 @@
    "event_type": "변경승인",
    "prior_hold_reason": "A-5BL 528세대·기정 22,044㎡는 맞지만 기정 연면적 43,514㎡는 최초승인 43,367.53㎡와 다르고 제2020-756호의 기금 변경 표는 연면적을 싣지 않는다.",
    "prior_hold_followup": "연면적 43,514㎡를 설정한 정정이나 중간 변경을 확인한다.",
+   "review_flag": "종료월 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001626938716277000&tocId=I0000000000000001626841422386000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84+A-5BL%29",
    "district_label": "시흥장현",
    "block": "A-5BL",
@@ -1521,8 +1525,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "I0000000000000001616740137086000",
     "target_index": 0,
@@ -1540,7 +1544,7 @@
    "district_label": "시흥장현",
    "block": "A-3BL",
    "project_name": "시흥장현 A-3BL 공공주택 건설사업(공공분양)",
-   "project_id": "시흥장현|A-3BL"
+   "project_id": "시흥장현|A3"
   }
  ]
 }

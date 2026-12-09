@@ -43,19 +43,13 @@
    "content_id": "00000000000000001609824001298000",
    "target_index": 0,
    "district": "안양박달",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2020-1199 변경승인의 기정 사업면적(1,962.70㎡)과 세대 22는 2019-904와 맞지만, 기정 대지면적 1,739.70㎡(2019-904 1,962.70㎡)와 기정 연면적 5,517.03㎡(2019-904 5,438.83㎡)가 충돌한다. 본문은 2019-904를 인용하지 않는다. 카드 notice_no는 2021-1199이나 본문 머리글은 제2020-1199호다.",
-   "basis": "값 충돌(대지·연면적) + 본문 인용 없음.",
-   "followup": "2019-904 이후 기정 값을 바꾼 고시가 있는지, 본문 기정 값의 출처를 원문에서 확인. 카드의 notice_no(2021-1199)와 본문 머리글(2020-1199)의 표기 차이도 원문으로 정리.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2019-904호",
-     "date": "2020-01-02",
-     "relation": "후보: 최초승인(안양박달 행복주택, 22세대). 사업면적·세대 일치, 대지·연면적 충돌"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2019-904호와 연결한다. 일치 2개, 일부(2개) 값만 다르다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001609824001298000",
@@ -93,30 +87,34 @@
    ],
    "notice_no": "국토교통부고시 제2020-1199호",
    "date": "2021-01-06",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824001298000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1199%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%28%EC%95%88%EC%96%91%EB%B0%95%EB%8B%AC+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2020-1199 변경승인의 기정 사업면적(1,962.70㎡)과 세대 22는 2019-904와 맞지만, 기정 대지면적 1,739.70㎡(2019-904 1,962.70㎡)와 기정 연면적 5,517.03㎡(2019-904 5,438.83㎡)가 충돌한다. 본문은 2019-904를 인용하지 않는다. 카드 notice_no는 2021-1199이나 본문 머리글은 제2020-1199호다.",
+   "prior_hold_followup": "2019-904 이후 기정 값을 바꾼 고시가 있는지, 본문 기정 값의 출처를 원문에서 확인. 카드의 notice_no(2021-1199)와 본문 머리글(2020-1199)의 표기 차이도 원문으로 정리.",
+   "predecessor": {
+    "content_id": "00000000000000001577753806587000",
+    "notice_no": "국토교통부고시 제2019-904호",
+    "date": "2020-01-02",
+    "district": "안양박달",
+    "target_index": 0
+   },
+   "review_flag": "일부 값 상이: 대지면적 1962.7→1739.7, 연면적 5438.83→5517.03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824001298000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1199%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%28%EC%95%88%EC%96%91%EB%B0%95%EB%8B%AC+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
    "district_label": "안양박달",
    "block": "",
    "project_name": "안양박달 행복주택 건설사업",
-   "project_id": "안양박달|01298000"
+   "project_id": "안양박달|c0"
   },
   {
    "content_id": "I0000000000000001621983360819000",
    "target_index": 0,
    "district": "안양박달",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2021-824 일부정정의 이미 정 값(사업면적 2,009.80㎡, 대지 1,170.80㎡, 연면적 5,975.11㎡, 세대 22)은 2020-1199 변경 후 값과 일치한다. 그러나 같은 정정고시가 사업기간을 2023.01에서 2023.06으로 '변경'으로 적고 사유를 설명하지 않으며, 사업면적도 0.10㎡ 증가한다. 정정(차수 유지)인지 변경(차수 증가)인지 본문만으로 정할 수 없다. 선행 2020-1199가 보류라 차수는 null.",
-   "basis": "이미 정 값 일치 + 정정고시 표기와 사업기간 변경 표기가 충돌.",
-   "followup": "2021-824 원문의 정정 사유서에서 사업기간 2023.01→2023.06 변경 사유와 사업면적 0.10㎡ 증가 근거를 확인해 정정인지 변경인지 결정. 2020-1199 확정 후 연결.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2021-1199호",
-     "date": "2021-01-06",
-     "relation": "선행 후보: 변경승인(본문 머리글 제2020-1199호). 이미 정 값 일치"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2020-1199호와 연결한다. 선행 고시가 확정되어 연쇄 보류를 해소한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "연쇄 보류 해소(선행 확정)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001621983360819000",
@@ -150,20 +148,30 @@
    ],
    "notice_no": "국토교통부고시 제2021-824호",
    "date": "2021-05-31",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001622127196939000&tocId=I0000000000000001621983360819000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EA%B3%A0%EC%8B%9C+%EC%A4%91+%EC%9D%BC%EB%B6%80%EC%A0%95%EC%A0%95+%28%EC%95%88%EC%96%91%EB%B0%95%EB%8B%AC+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "event_type": "정정고시",
+   "prior_hold_reason": "2021-824 일부정정의 이미 정 값(사업면적 2,009.80㎡, 대지 1,170.80㎡, 연면적 5,975.11㎡, 세대 22)은 2020-1199 변경 후 값과 일치한다. 그러나 같은 정정고시가 사업기간을 2023.01에서 2023.06으로 '변경'으로 적고 사유를 설명하지 않으며, 사업면적도 0.10㎡ 증가한다. 정정(차수 유지)인지 변경(차수 증가)인지 본문만으로 정할 수 없다. 선행 2020-1199가 보류라 차수는 null.",
+   "prior_hold_followup": "2021-824 원문의 정정 사유서에서 사업기간 2023.01→2023.06 변경 사유와 사업면적 0.10㎡ 증가 근거를 확인해 정정인지 변경인지 결정. 2020-1199 확정 후 연결.",
+   "predecessor": {
+    "content_id": "00000000000000001609824001298000",
+    "notice_no": "국토교통부고시 제2020-1199호",
+    "date": "2021-01-06",
+    "district": "안양박달",
+    "target_index": 0
+   },
+   "review_flag": null,
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001622127196939000&tocId=I0000000000000001621983360819000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EA%B3%A0%EC%8B%9C+%EC%A4%91+%EC%9D%BC%EB%B6%80%EC%A0%95%EC%A0%95+%28%EC%95%88%EC%96%91%EB%B0%95%EB%8B%AC+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "district_label": "안양박달",
    "block": "",
    "project_name": "안양박달 행복주택 건설사업",
-   "project_id": "안양박달|60819000"
+   "project_id": "안양박달|c0"
   },
   {
    "content_id": "I0000000000000001673849598587000",
    "target_index": 0,
    "district": "안양박달",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "2023-44 승인취소 고시가 안양박달 행을 '관보 제19913호, 국토교통부고시 제2020-1199호(2021.1.6.)' 변경승인의 취소로 명시 인용한다. 인용 번호는 카드 notice_no(2021-1199)와 표기만 다른 같은 고시다. 취소는 회차를 닫는 사건이지만 선행 2020-1199가 보류라 회차 번호는 null.",
    "basis": "본문이 선행 고시 번호와 날짜(2021.1.6.)를 직접 인용.",
    "predecessor": {
@@ -206,12 +214,12 @@
    ],
    "notice_no": "국토교통부고시 제2023-44호",
    "date": "2023-01-19",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673930890233000&tocId=I0000000000000001673849598587000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-44%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C+%28%EC%95%88%EC%96%91%EB%B0%95%EB%8B%AC+%EB%B0%8F+%ED%9A%A1%EC%84%B1%EC%9A%B0%EC%B2%9C2%29%29",
    "event_type": "승인취소",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673930890233000&tocId=I0000000000000001673849598587000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-44%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C+%28%EC%95%88%EC%96%91%EB%B0%95%EB%8B%AC+%EB%B0%8F+%ED%9A%A1%EC%84%B1%EC%9A%B0%EC%B2%9C2%29%29",
    "district_label": "안양박달",
    "block": "",
    "project_name": "안양박달 공공주택(행복주택)건설사업",
-   "project_id": "안양박달|01298000"
+   "project_id": "안양박달|c0"
   }
  ]
 }

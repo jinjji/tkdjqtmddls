@@ -77,7 +77,10 @@
    "predecessor": null,
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-693호",
+   "date": "2018-11-22",
+   "event_type": "최초승인"
   },
   {
    "content_id": "00000000000000001542845068519000",
@@ -121,7 +124,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2014-720호"
+   "cited_notice_no": "국토교통부고시 제2014-720호",
+   "notice_no": "국토교통부고시 제2018-694호",
+   "date": "2018-11-22",
+   "event_type": "승인취소"
   },
   {
    "content_id": "00000000000000001546910710344000",
@@ -224,7 +230,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2018-863호",
+   "date": "2018-12-27",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001588579358147000",
@@ -268,7 +277,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2011-883호"
+   "cited_notice_no": "국토교통부고시 제2011-883호",
+   "notice_no": "국토교통부고시 제2020-362호",
+   "date": "2020-05-07",
+   "event_type": "승인취소"
   },
   {
    "content_id": "00000000000000001588579358191000",
@@ -346,7 +358,10 @@
    "predecessor": null,
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-363호",
+   "date": "2020-05-07",
+   "event_type": "최초승인"
   },
   {
    "content_id": "00000000000000001608517033060000",
@@ -443,7 +458,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-710호",
+   "date": "2020-10-12",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001609288020902000",
@@ -520,7 +538,10 @@
    "predecessor": null,
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-1140호",
+   "date": "2020-12-31",
+   "event_type": "최초승인"
   },
   {
    "content_id": "I0000000000000001623912332625000",
@@ -627,7 +648,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-883호",
+   "date": "2021-06-22",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001640908523049000",
@@ -698,7 +722,10 @@
    "predecessor": null,
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-1528호",
+   "date": "2022-01-05",
+   "event_type": "최초승인"
   },
   {
    "content_id": "I0000000000000001670489499079000",
@@ -826,7 +853,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-744호",
+   "date": "2022-12-13",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001670547619303000",
@@ -934,7 +964,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-745호",
+   "date": "2022-12-14",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001677810703869000",
@@ -1064,14 +1097,17 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-128호",
+   "date": "2023-03-08",
+   "event_type": "경미한 변경"
   },
   {
    "content_id": "I0000000000000001738646308309000",
    "target_index": 0,
    "district": "위례",
-   "status": "연결 보류",
-   "reason": "A1-14BL 555세대·21,501.60㎡는 일치하나 연면적과 종료월은 각각 71,999.40㎡→71,688.70㎡ 및 2027.11→2028.06이고 해당 항목의 기정·변경 구분이 없다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2023-856호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "I0000000000000001738646308309000",
@@ -1160,19 +1196,24 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "연면적과 종료월을 변경한 고시나 해당 변경의 전후 표를 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "I0000000000000001703208919537000",
-     "target_index": 0,
-     "date": "2023-12-28",
-     "notice_no": "국토교통부고시 제2023-856호"
-    }
-   ]
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "I0000000000000001703208919537000",
+    "notice_no": "국토교통부고시 제2023-856호",
+    "date": "2023-12-28",
+    "district": "위례",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-66호",
+   "date": "2025-02-10",
+   "event_type": "변경승인",
+   "prior_hold_reason": "A1-14BL 555세대·21,501.60㎡는 일치하나 연면적과 종료월은 각각 71,999.40㎡→71,688.70㎡ 및 2027.11→2028.06이고 해당 항목의 기정·변경 구분이 없다.",
+   "prior_hold_followup": "연면적과 종료월을 변경한 고시나 해당 변경의 전후 표를 확인한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)"
   },
   {
    "content_id": "I0000000000000001766454544858000",
@@ -1291,7 +1332,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-866호",
+   "date": "2025-12-31",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001782365455393000",
@@ -1378,8 +1422,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "I0000000000000001738646308309000",
     "target_index": 0,
@@ -1389,7 +1433,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2026-342호",
+   "date": "2026-06-30",
+   "event_type": "변경승인"
   }
  ]
 }

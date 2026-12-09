@@ -43,22 +43,13 @@
    "content_id": "00000000000000001577064613792000",
    "target_index": 0,
    "district": "대전도안3",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2019-12-24 변경승인(고시 제2019-809호, 22BL). 본문은 선행 고시번호를 인용하지 않습니다. 사업면적·대지면적 11,910.60㎡와 360세대는 2018-998 승인 값과 일치하지만, 기정 연 면적 30,476.52㎡가 2018-998의 승인 연 면적 30,157.94㎡와 318.58㎡ 차이 나고, 사업기간 시작(2018.11)도 2018-998의 '사업승인 고시일'과 월 단위로 대조되지 않아 설명되지 않는 차이로 보류합니다.",
-   "basis": "2019-809 본문 3. 사업개요 라행(연 면적 기정·변경)과 5. 사업기간을 2018-998 본문 3. 사업개요(연 면적)·5. 사업기간과 대조했습니다.",
-   "followup": "2018-998 승인(2019-01-07)과 2019-809 사이에 22BL 연 면적이나 사업기간을 바꾼 고시가 카드 목록에 없는지 확인하고, 전자관보 원문(제19655호, 2019.12.24.)에서 기정 연 면적 30,476.52㎡와 사업기간 2018.11. 출처를 확인합니다. 확인 전까지 차수는 null로 둡니다.",
-   "candidates": [
-    {
-     "content_id": "00000000000000001546560842487000",
-     "notice_no": "국토교통부고시 제2018-998호",
-     "date": "2019-01-07",
-     "district": "대전도안3",
-     "target_index": 0,
-     "relation": "기정 사업면적·대지면적 일치, 연 면적·사업기간 시작 불일치"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2018-998호와 연결한다. 일치 3개, 일부(1개) 값만 다르다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001577064613792000",
@@ -93,20 +84,30 @@
    ],
    "notice_no": "국토교통부고시 제2019-809호",
    "date": "2019-12-24",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613792000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-809%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EC%A0%84%EB%8F%84%EC%95%883+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2019-12-24 변경승인(고시 제2019-809호, 22BL). 본문은 선행 고시번호를 인용하지 않습니다. 사업면적·대지면적 11,910.60㎡와 360세대는 2018-998 승인 값과 일치하지만, 기정 연 면적 30,476.52㎡가 2018-998의 승인 연 면적 30,157.94㎡와 318.58㎡ 차이 나고, 사업기간 시작(2018.11)도 2018-998의 '사업승인 고시일'과 월 단위로 대조되지 않아 설명되지 않는 차이로 보류합니다.",
+   "prior_hold_followup": "2018-998 승인(2019-01-07)과 2019-809 사이에 22BL 연 면적이나 사업기간을 바꾼 고시가 카드 목록에 없는지 확인하고, 전자관보 원문(제19655호, 2019.12.24.)에서 기정 연 면적 30,476.52㎡와 사업기간 2018.11. 출처를 확인합니다. 확인 전까지 차수는 null로 둡니다.",
+   "predecessor": {
+    "content_id": "00000000000000001546560842487000",
+    "notice_no": "국토교통부고시 제2018-998호",
+    "date": "2019-01-07",
+    "district": "대전도안3",
+    "target_index": 0
+   },
+   "review_flag": "일부 값 상이: 연면적 30157.9→30476.5",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613792000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-809%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EC%A0%84%EB%8F%84%EC%95%883+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "district_label": "대전도안3",
    "block": "22BL",
    "project_name": "대전도안3 22BL 공공주택건설사업(행복주택)",
-   "project_id": "대전도안3|22BL"
+   "project_id": "대전도안3|22"
   },
   {
    "content_id": "00000000000000001597912437628000",
    "target_index": 0,
    "district": "대전도안3",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001577064613792000",
     "notice_no": "국토교통부고시 제2019-809호",
@@ -178,20 +179,20 @@
    ],
    "notice_no": "국토교통부고시 제2020-581호",
    "date": "2020-08-24",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "대전도안3",
    "block": "",
    "project_name": "대전도안3 공공주택건설사업(행복주택)",
-   "project_id": "대전도안3|22BL"
+   "project_id": "대전도안3|22"
   },
   {
    "content_id": "I0000000000000001624954479477000",
    "target_index": 0,
    "district": "대전도안3",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "00000000000000001597912437628000",
     "notice_no": "국토교통부고시 제2020-581호",
@@ -249,12 +250,12 @@
    ],
    "notice_no": "국토교통부고시 제2021-931호",
    "date": "2021-07-02",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "대전도안3",
    "block": "22BL",
    "project_name": "대전도안3 22BL 공공주택 건설사업(행복주택)",
-   "project_id": "대전도안3|22BL"
+   "project_id": "대전도안3|22"
   }
  ]
 }

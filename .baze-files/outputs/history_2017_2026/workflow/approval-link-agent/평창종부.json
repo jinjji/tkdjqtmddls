@@ -43,19 +43,13 @@
    "content_id": "I0000000000000001617949669542000",
    "target_index": 0,
    "district": "평창종부",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "선행 2019-928의 사업기간 종료월(2022.11)과 본 고시의 종료월(2022.12)이 다르고, 본문에 기간 변경 표시가 없다. 연면적 변경(7,522.28→7,496.53)은 같은 고시 안 변경 표시라 보류 사유는 아니다.",
-   "basis": "사업기간 종료월 불일치가 설명되지 않아 보류. 세대·사업면적·대지면적은 선행과 일치.",
-   "followup": "2019-928 본문 사업기간 '사업승인 고시일 ～ 2022. 11.'과 본 고시 '～ 2022. 12.'의 차이 원인 확인. 2020~2021년 사이 기간 정정·변경 고시 여부를 전자관보 원문에서 확인. 확인되면 2019-928을 선행으로 연결하고 차수 1 변경 승인 순서 1로 확정.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2019-928호",
-     "date": "2020-01-03",
-     "relation": "선행 후보(세대·면적 일치, 사업기간 종료월 불일치)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2019-928호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001617949669542000",
@@ -133,30 +127,34 @@
    ],
    "notice_no": "국토교통부고시 제2021-310호",
    "date": "2021-04-14",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001618189644348000&tocId=I0000000000000001617949669542000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8F%89%EC%B0%BD%EC%A2%85%EB%B6%80+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "선행 2019-928의 사업기간 종료월(2022.11)과 본 고시의 종료월(2022.12)이 다르고, 본문에 기간 변경 표시가 없다. 연면적 변경(7,522.28→7,496.53)은 같은 고시 안 변경 표시라 보류 사유는 아니다.",
+   "prior_hold_followup": "2019-928 본문 사업기간 '사업승인 고시일 ～ 2022. 11.'과 본 고시 '～ 2022. 12.'의 차이 원인 확인. 2020~2021년 사이 기간 정정·변경 고시 여부를 전자관보 원문에서 확인. 확인되면 2019-928을 선행으로 연결하고 차수 1 변경 승인 순서 1로 확정.",
+   "predecessor": {
+    "content_id": "00000000000000001577925522872000",
+    "notice_no": "국토교통부고시 제2019-928호",
+    "date": "2020-01-03",
+    "district": "평창종부",
+    "target_index": 0
+   },
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적,연면적 일치)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001618189644348000&tocId=I0000000000000001617949669542000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8F%89%EC%B0%BD%EC%A2%85%EB%B6%80+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
    "district_label": "평창종부",
    "block": "",
    "project_name": "평창종부 공공주택(고령자복지주택) 건설사업",
-   "project_id": "평창종부|69542000"
+   "project_id": "평창종부|c0"
   },
   {
    "content_id": "I0000000000000001670378688781000",
    "target_index": 0,
    "district": "평창종부",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "선행 2021-310이 보류라 차수·순서를 확정할 수 없다. 본 고시의 기정 연면적 7,496.53㎡와 기정 기간 종료월(2022.12)은 2021-310 변경 후 값과 일치한다.",
-   "basis": "선행 행 보류에 따라 차수·순서는 null. 기정값과 2021-310 변경 후 값 일치는 확인.",
-   "followup": "2021-310 기간 종료월 차이(2019-928: 2022.11 / 2021-310: 2022.12) 해소 후 선행을 2021-310으로 연결하고 본 고시(변경승인, 기간 2024.02)를 차수 확정.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2021-310호",
-     "date": "2021-04-14",
-     "relation": "선행 후보(연면적·기간 기정 일치)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "직전 후보 국토교통부고시 제2021-310호와 연결한다. 선행 고시가 확정되어 연쇄 보류를 해소한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "연쇄 보류 해소(선행 확정)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001670378688781000",
@@ -206,34 +204,50 @@
      "excerpts": [
       "              (변경) 사업승인 고시일(2020.1.3.) ～ 2024. 02."
      ]
+    },
+    {
+     "content_id": "I0000000000000001617949669542000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001617949669542000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(평창종부 고령자복지주택)"
+     ]
     }
    ],
    "notice_no": "국토교통부고시 제2022-724호",
    "date": "2022-12-12",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670378688781000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-724%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%28%EB%B3%80%EA%B2%BD%29%EC%8A%B9%EC%9D%B8%28%ED%8F%89%EC%B0%BD%EC%A2%85%EB%B6%80+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "선행 2021-310이 보류라 차수·순서를 확정할 수 없다. 본 고시의 기정 연면적 7,496.53㎡와 기정 기간 종료월(2022.12)은 2021-310 변경 후 값과 일치한다.",
+   "prior_hold_followup": "2021-310 기간 종료월 차이(2019-928: 2022.11 / 2021-310: 2022.12) 해소 후 선행을 2021-310으로 연결하고 본 고시(변경승인, 기간 2024.02)를 차수 확정.",
+   "predecessor": {
+    "content_id": "I0000000000000001617949669542000",
+    "notice_no": "국토교통부고시 제2021-310호",
+    "date": "2021-04-14",
+    "district": "평창종부",
+    "target_index": 0
+   },
+   "review_flag": null,
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670378688781000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-724%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%28%EB%B3%80%EA%B2%BD%29%EC%8A%B9%EC%9D%B8%28%ED%8F%89%EC%B0%BD%EC%A2%85%EB%B6%80+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
    "district_label": "평창종부",
    "block": "",
    "project_name": "평창종부 공공주택(고령자복지주택) 건설사업",
-   "project_id": "평창종부|88781000"
+   "project_id": "평창종부|c0"
   },
   {
    "content_id": "I0000000000000001706166585321000",
    "target_index": 0,
    "district": "평창종부",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "선행 2022-724가 보류 체인에 있어 차수·순서를 확정할 수 없다. 기정 사업면적·대지면적·연면적·기간(2024.02 변경 후)은 2022-724 변경 후 값과 일치하며, 사업면적 감 29.12㎡는 같은 고시 안 변경 표시다.",
-   "basis": "선행 행 보류에 따라 차수·순서는 null. 기정값 일치는 확인.",
-   "followup": "2021-310 보류 해소 후 2022-724를 연결하고 본 고시를 경미한 변경(경미 변경은 차수 유지 여부를 가이드대로 확인)으로 확정.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2022-724호",
-     "date": "2022-12-12",
-     "relation": "선행 후보(기정값 일치)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "직전 후보 국토교통부고시 제2022-724호와 연결한다. 선행 고시가 확정되어 연쇄 보류를 해소한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "연쇄 보류 해소(선행 확정)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001706166585321000",
@@ -283,16 +297,38 @@
      "excerpts": [
       "5. 사업기간 : 사업승인 고시일(2020.1.3.) ～ 2024. 02."
      ]
+    },
+    {
+     "content_id": "I0000000000000001670378688781000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001670378688781000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 평창종부 공공주택 건설사업(고령자복지주택) 사업"
+     ]
     }
    ],
    "notice_no": "국토교통부고시 제2024-69호",
    "date": "2024-01-30",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001706251455146000&tocId=I0000000000000001706166585321000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-69%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "경미한 변경",
+   "prior_hold_reason": "선행 2022-724가 보류 체인에 있어 차수·순서를 확정할 수 없다. 기정 사업면적·대지면적·연면적·기간(2024.02 변경 후)은 2022-724 변경 후 값과 일치하며, 사업면적 감 29.12㎡는 같은 고시 안 변경 표시다.",
+   "prior_hold_followup": "2021-310 보류 해소 후 2022-724를 연결하고 본 고시를 경미한 변경(경미 변경은 차수 유지 여부를 가이드대로 확인)으로 확정.",
+   "predecessor": {
+    "content_id": "I0000000000000001670378688781000",
+    "notice_no": "국토교통부고시 제2022-724호",
+    "date": "2022-12-12",
+    "district": "평창종부",
+    "target_index": 0
+   },
+   "review_flag": null,
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001706251455146000&tocId=I0000000000000001706166585321000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-69%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "평창종부 공공주택(고령자복지주택)",
    "block": "",
    "project_name": "평창종부 공공주택(고령자복지주택) 건설사업",
-   "project_id": "평창종부|85321000"
+   "project_id": "평창종부|c0"
   }
  ]
 }

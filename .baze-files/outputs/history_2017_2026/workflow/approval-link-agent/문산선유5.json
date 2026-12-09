@@ -44,10 +44,16 @@
    "content_id": "00000000000000001514855170353000",
    "target_index": 0,
    "district": "문산선유5",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "predecessor": null,
+   "predecessor": {
+    "content_id": "00000000000000001508828042760000",
+    "notice_no": "국토교통부고시 제2017-689호",
+    "date": "2017-10-26",
+    "district": "문산선유5",
+    "target_index": 0
+   },
    "evidence": [
     {
      "content_id": "00000000000000001514855170353000",
@@ -88,19 +94,16 @@
      ]
     }
    ],
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2017-689호",
-     "date": "2017-10-26",
-     "content_id": "00000000000000001508828042760000",
-     "target_index": 0
-    }
-   ],
-   "reason": "2BL의 직전 후보 국토교통부고시 제2017-689호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
-   "followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2017-689호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "candidates": [],
+   "reason": "직전 후보 국토교통부고시 제2017-689호와 연결한다. 값을 비교할 수 없으나 지구·블록이 같고 직전 후보가 하나다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2017-957호",
    "date": "2018-01-03",
    "event_type": "최초승인",
+   "prior_hold_reason": "2BL의 직전 후보 국토교통부고시 제2017-689호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
+   "prior_hold_followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2017-689호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 N)",
+   "review_flag": "값 비교 불가: 지구·블록 동일, 후보 단일",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170353000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-957%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%2F%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%E3%80%88%EB%AC%B8%EC%82%B0%EC%84%A0%EC%9C%A05%EC%A7%80%EA%B5%AC+2BL%E3%80%89%29",
    "district_label": "문산선유5",
    "block": "2BL",
@@ -177,6 +180,7 @@
    "prior_hold_reason": "2BL의 직전 후보 국토교통부고시 제2017-957호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
    "prior_hold_followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2017-957호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "review_flag": "종료월 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001555657635902000&tocId=00000000000000001555657650889000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-185%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%AC%B8%EC%82%B0%EC%84%A0%EC%9C%A05%EC%A7%80%EA%B5%AC%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%EB%8B%A8%EC%A7%80+2BL%E3%80%89%29",
    "district_label": "문산선유5지구",
    "block": "2BL",
@@ -187,10 +191,16 @@
    "content_id": "I0000000000000001623396604496000",
    "target_index": 0,
    "district": "문산선유5",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "predecessor": null,
+   "predecessor": {
+    "content_id": "00000000000000001555657650889000",
+    "notice_no": "국토교통부고시 제2019-185호",
+    "date": "2019-04-23",
+    "district": "문산선유5",
+    "target_index": 0
+   },
    "evidence": [
     {
      "content_id": "I0000000000000001623396604496000",
@@ -227,19 +237,16 @@
      ]
     }
    ],
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2019-185호",
-     "date": "2019-04-23",
-     "content_id": "00000000000000001555657650889000",
-     "target_index": 0
-    }
-   ],
-   "reason": "저장 텍스트에서 2BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
-   "followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2019-185호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "candidates": [],
+   "reason": "직전 후보 국토교통부고시 제2019-185호와 연결한다. 비교 가능한 값이 모두 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2021-866호",
    "date": "2021-06-16",
    "event_type": "변경승인",
+   "prior_hold_reason": "저장 텍스트에서 2BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "prior_hold_followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2019-185호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "review_flag": "값 일치, 귀속·종료월 등 확인 필요",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "문산선유5지구",
    "block": "2BL",
@@ -250,10 +257,16 @@
    "content_id": "I0000000000000001693439918180000",
    "target_index": 0,
    "district": "문산선유5",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "predecessor": null,
+   "predecessor": {
+    "content_id": "I0000000000000001623396604496000",
+    "notice_no": "국토교통부고시 제2021-866호",
+    "date": "2021-06-16",
+    "district": "문산선유5",
+    "target_index": 0
+   },
    "evidence": [
     {
      "content_id": "I0000000000000001693439918180000",
@@ -281,19 +294,16 @@
      ]
     }
    ],
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2021-866호",
-     "date": "2021-06-16",
-     "content_id": "I0000000000000001623396604496000",
-     "target_index": 0
-    }
-   ],
-   "reason": "저장 텍스트에서 2BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
-   "followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2021-866호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "candidates": [],
+   "reason": "직전 후보 국토교통부고시 제2021-866호와 연결한다. 세대수가 일치하고 면적 일부만 다르다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2023-502호",
    "date": "2023-09-05",
    "event_type": "변경승인",
+   "prior_hold_reason": "저장 텍스트에서 2BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "prior_hold_followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2021-866호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 U)",
+   "review_flag": "면적 상이(세대수 일치): 사업면적, 대지면적",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001693547287158000&tocId=I0000000000000001693439918180000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-502%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%ED%8C%90%EA%B5%90%EB%8C%80%EC%9E%A5+A-10BL+%EB%93%B1+11%EA%B0%9C+%EB%B8%94%EB%A1%9D%29%29",
    "district_label": "문산선유5",
    "block": "2BL",
@@ -361,6 +371,7 @@
    "prior_hold_reason": "2BL의 직전 후보 국토교통부고시 제2023-502호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
    "prior_hold_followup": "2BL의 현행 고시와 직전 후보 국토교통부고시 제2023-502호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 A)",
+   "review_flag": "면적 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001737363758690000&tocId=I0000000000000001737074434882000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-28%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "문산선유5",
    "block": "2BL",

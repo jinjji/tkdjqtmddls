@@ -330,24 +330,13 @@
    "content_id": "I0000000000000001656546451844000",
    "target_index": 0,
    "district": "부산기장",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "A-3BL 변경 고시는 '(2차)변경승인'으로 표기되어 있고 선행 고시번호를 인용하지 않는다. 기정 값(130세대, 3,320㎡, 연면적 8,444.06㎡)은 2020-581과 2019-759 변경 후 값에 모두 맞아, 차수 계산이 본문 표기와 충돌한다.",
-   "basis": "본문 기정 값 대조 + 차수 표기 확인",
-   "followup": "본문의 '(2차)' 표기와 차수 계산이 맞지 않는다. 2019-759(1차 후보)와 2020-581(18개 블록 변경, A3BL 행은 사업면적·대지면적만 표기) 중 어느 것을 선행으로, 어떤 것을 차수에 포함할지 원문으로 확정한다. 확정 후 cycle과 order를 다시 계산한다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2020-581호",
-     "date": "2020-08-24",
-     "relation": "A3BL 최신 변경(130세대, 3,320㎡) — 값 일치, 차수 계산 시 3차 후보"
-    },
-    {
-     "notice_no": "국토교통부고시 제2019-759호",
-     "date": "2019-12-18",
-     "relation": "연면적 8,444.06㎡의 원천 변경 — '(2차)' 표기 기준이면 선행 후보"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "직전 후보 국토교통부고시 제2020-581호와 연결한다. 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 세대수가 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001656546451844000",
@@ -405,11 +394,22 @@
    ],
    "notice_no": "국토교통부고시 제2022-398호",
    "date": "2022-07-05",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656653974729000&tocId=I0000000000000001656546451844000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A-3BL%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "A-3BL 변경 고시는 '(2차)변경승인'으로 표기되어 있고 선행 고시번호를 인용하지 않는다. 기정 값(130세대, 3,320㎡, 연면적 8,444.06㎡)은 2020-581과 2019-759 변경 후 값에 모두 맞아, 차수 계산이 본문 표기와 충돌한다.",
+   "prior_hold_followup": "본문의 '(2차)' 표기와 차수 계산이 맞지 않는다. 2019-759(1차 후보)와 2020-581(18개 블록 변경, A3BL 행은 사업면적·대지면적만 표기) 중 어느 것을 선행으로, 어떤 것을 차수에 포함할지 원문으로 확정한다. 확정 후 cycle과 order를 다시 계산한다.",
+   "predecessor": {
+    "content_id": "00000000000000001597912437628000",
+    "notice_no": "국토교통부고시 제2020-581호",
+    "date": "2020-08-24",
+    "district": "부산기장",
+    "target_index": 0
+   },
+   "review_flag": "종료월 차이 오기 판단",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656653974729000&tocId=I0000000000000001656546451844000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A-3BL%29",
    "district_label": "부산기장",
    "block": "A-3BL",
-   "project_name": "부산기장 A-3BL 공공주택건설(행복주택)사업 (변경없음)"
+   "project_name": "부산기장 A-3BL 공공주택건설(행복주택)사업 (변경없음)",
+   "project_id": "부산기장|A3"
   },
   {
    "content_id": "I0000000000000001660624654192000",
@@ -472,8 +472,8 @@
    ],
    "notice_no": "국토교통부고시 제2022-473호",
    "date": "2022-08-19",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660715039196000&tocId=I0000000000000001660624654192000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL%29",
    "event_type": "경미한 변경",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660715039196000&tocId=I0000000000000001660624654192000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL%29",
    "district_label": "부산기장",
    "block": "A2BL",
    "project_name": "부산기장 A2BL 공공주택건설사업(신혼희망타운) (변경없음)",

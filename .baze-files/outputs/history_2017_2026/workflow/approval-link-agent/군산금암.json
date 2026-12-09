@@ -45,11 +45,11 @@
    "district": "군산금암",
    "notice_no": "국토교통부고시 제2020-1066호",
    "date": "2020-12-29",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2019-891 적용값과 비교해 대지면적(5,229.40→5,363.40㎡), 연면적(9,277.46→9,715.90㎡), 사업기간 종료(2022.12→2023.06)가 기정 구분 없이 바뀌었고 사유가 없어 설명되지 않는 차이로 보고 보류합니다.",
-   "basis": "세대 150과 사업지 '전라북도 군산시 금암동 73-2외 10필지'는 2019-891과 같습니다. 2020-1066에는 사업면적 행과 기정 칸이 없습니다. 2022-369의 '사업면적 누락분 정정'은 사업면적만 설명하고, 대지면적 증 134㎡와 연면적 증 438.44㎡는 설명하지 않습니다.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2019-891호와 연결한다. 기정 값이 없어 변경 후 값 1개가 직전 적용값과 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
    "evidence": [
     {
      "content_id": "00000000000000001609121315302000",
@@ -82,21 +82,24 @@
      ]
     }
    ],
-   "followup": "2020-01-03~2020-12-29 사이 군산금암의 중간 정정·변경 고시가 있는지와 2020-1066 원문의 기정 표 누락 여부를 확인합니다. 대지면적 5,229.40→5,363.40㎡, 연면적, 사업기간 종료 변경의 근거를 전자관보 2차에서 찾고, 찾지 못하면 보류를 유지합니다.",
-   "candidates": [
-    {
-     "content_id": "00000000000000001577925522632000",
-     "notice_no": "국토교통부고시 제2019-891호",
-     "date": "2020-01-03",
-     "relation": "최초승인(0차) 직전 후보. 세대·지구 일치, 대지면적·연면적·기간 차이 설명 없음"
-    }
-   ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121315302000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1066%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B5%B0%EC%82%B0%EA%B8%88%EC%95%94+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "followup": null,
+   "candidates": [],
    "event_type": "변경승인",
+   "prior_hold_reason": "2019-891 적용값과 비교해 대지면적(5,229.40→5,363.40㎡), 연면적(9,277.46→9,715.90㎡), 사업기간 종료(2022.12→2023.06)가 기정 구분 없이 바뀌었고 사유가 없어 설명되지 않는 차이로 보고 보류합니다.",
+   "prior_hold_followup": "2020-01-03~2020-12-29 사이 군산금암의 중간 정정·변경 고시가 있는지와 2020-1066 원문의 기정 표 누락 여부를 확인합니다. 대지면적 5,229.40→5,363.40㎡, 연면적, 사업기간 종료 변경의 근거를 전자관보 2차에서 찾고, 찾지 못하면 보류를 유지합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001577925522632000",
+    "notice_no": "국토교통부고시 제2019-891호",
+    "date": "2020-01-03",
+    "district": "군산금암",
+    "target_index": 0
+   },
+   "review_flag": "기정 값 없음: 변경 후 값 1개 일치(세대수)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121315302000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1066%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B5%B0%EC%82%B0%EA%B8%88%EC%95%94+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "district_label": "군산금암",
    "block": "",
    "project_name": "군산금암 공공주택건설 사업계획(행복주택)",
-   "project_id": "군산금암|15302000"
+   "project_id": "군산금암|c0"
   },
   {
    "content_id": "I0000000000000001655969033775000",
@@ -105,8 +108,8 @@
    "notice_no": "국토교통부고시 제2022-369호",
    "date": "2022-06-28",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "기정 대지면적 5,363.40㎡, 연면적 9,715.90㎡, 사업기간 종료 2023.06, 사업비 29,216,686천원이 2020-1066 적용값과 일치해 직전 관계로 연결합니다. 선행 2020-1066이 보류라 차수는 null입니다.",
    "basis": "블록 미기재. 사업명·소재지·세대 150이 같습니다. 이 고시의 변경(사업면적 누락분 기재, 연면적 증 4.21㎡, 사업기간 증 12개월, 층수 정정)은 고시가 사유를 적고 있습니다. 제목의 '(2차)변경승인'은 2020-1066을 1차로 보는 기재이지만 선행이 확정되지 않아 차수에는 반영하지 않습니다.",
    "evidence": [
@@ -151,12 +154,12 @@
     "district": "군산금암",
     "target_index": 0
    },
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656029787868000&tocId=I0000000000000001655969033775000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B5%B0%EC%82%B0%EA%B8%88%EC%95%94%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656029787868000&tocId=I0000000000000001655969033775000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B5%B0%EC%82%B0%EA%B8%88%EC%95%94%29",
    "district_label": "군산금암",
    "block": "",
    "project_name": "군산금암 공공주택건설 사업계획 (행복주택) (변경없음)",
-   "project_id": "군산금암|15302000"
+   "project_id": "군산금암|c0"
   },
   {
    "content_id": "I0000000000000001716873665385000",
@@ -165,8 +168,8 @@
    "notice_no": "국토교통부고시 제2024-290호",
    "date": "2024-05-31",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "reason": "기정 사업·대지면적 5,363.40㎡, 연면적 9,720.11㎡, 사업기간 종료 2024.06, 시행자 김현준이 2022-369 변경 적용값과 일치해 직전 관계로 연결합니다. 선행 2022-369의 차수가 확정되지 않아 cycle·order는 null입니다.",
    "basis": "사업명·소재지·세대 150이 같습니다. 이 고시의 변경(면적 감 13.40㎡, 사업기간 증 2개월, 시행자 변경)은 기정·변경 칸에 표시돼 있으나 사유 문구는 없습니다. 선행과의 값 충돌은 없습니다.",
    "evidence": [
@@ -210,12 +213,12 @@
     "district": "군산금암",
     "target_index": 0
    },
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001716972785343000&tocId=I0000000000000001716873665385000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-290%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001716972785343000&tocId=I0000000000000001716873665385000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-290%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "군산금암",
    "block": "",
    "project_name": "(변경없음) : 군산금암 공공주택건설 사업계획 (행복주택)",
-   "project_id": "군산금암|15302000"
+   "project_id": "군산금암|c0"
   }
  ]
 }

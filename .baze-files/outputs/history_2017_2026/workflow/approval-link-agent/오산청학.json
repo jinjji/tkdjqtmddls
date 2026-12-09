@@ -78,8 +78,8 @@
    ],
    "notice_no": "국토교통부고시 제2017-258호",
    "date": "2017-05-02",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001493359164591000&tocId=00000000000000001493359203971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-258%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%98%A4%EC%82%B0%EC%B2%AD%ED%95%99%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001493359164591000&tocId=00000000000000001493359203971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-258%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%98%A4%EC%82%B0%EC%B2%AD%ED%95%99%3E%29",
    "district_label": "오산청학",
    "block": "",
    "project_name": "오산청학 공공주택(행복주택)건설사업",
@@ -89,19 +89,13 @@
    "content_id": "00000000000000001550734671542000",
    "target_index": 0,
    "district": "오산청학",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "reason": "당초 면적 3항목(사업·대지·연면적)은 2017-258 본문 값과 일치하지만, 본문에 선행 고시번호 인용이 없고 세대수 대조가 불가하며, 선행 2017-258 자체가 블록 미기재·선행 미확정이라 차수와 선행 확정 불가.",
-   "basis": "2019-82 당초 열: 사업면적 6,303.00, 대지면적 6,265.00, 연면적 8,291.62. 2017-258 본문 값과 동일. 본 고시는 H-1BL 블록 표기, 소재지는 '좌 동'(70번지 H-1BL).",
-   "followup": "2017-258의 블록 귀속(H-1BL 여부)과 선행 최초승인(2016-41 또는 2015-119) 확정 후 연결 판단. 2019 본문 세대수 부재로 세대 대조는 불가하므로 2017-258 확정 전까지 보류. 원문 확인 대기: 관보 2019-02-25 제19446호 해당 고시.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2017-258호",
-     "date": "2017-05-02",
-     "relation": "당초 면적 3항목 일치, 블록 미기재, 세대수 대조 불가"
-    }
-   ],
+   "reason": "직전 후보 국토교통부고시 제2017-258호와 연결한다. 비교 가능한 값이 모두 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001550734671542000",
@@ -145,12 +139,22 @@
    ],
    "notice_no": "국토교통부고시 제2019-82호",
    "date": "2019-02-25",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001550734670687000&tocId=00000000000000001550734671542000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-82%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%98%A4%EC%82%B0%EC%B2%AD%ED%95%99%E3%80%89%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "당초 면적 3항목(사업·대지·연면적)은 2017-258 본문 값과 일치하지만, 본문에 선행 고시번호 인용이 없고 세대수 대조가 불가하며, 선행 2017-258 자체가 블록 미기재·선행 미확정이라 차수와 선행 확정 불가.",
+   "prior_hold_followup": "2017-258의 블록 귀속(H-1BL 여부)과 선행 최초승인(2016-41 또는 2015-119) 확정 후 연결 판단. 2019 본문 세대수 부재로 세대 대조는 불가하므로 2017-258 확정 전까지 보류. 원문 확인 대기: 관보 2019-02-25 제19446호 해당 고시.",
+   "predecessor": {
+    "content_id": "00000000000000001493359203971000",
+    "notice_no": "국토교통부고시 제2017-258호",
+    "date": "2017-05-02",
+    "district": "오산청학",
+    "target_index": 0
+   },
+   "review_flag": "값 일치, 귀속·종료월 등 확인 필요",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001550734670687000&tocId=00000000000000001550734671542000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-82%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%98%A4%EC%82%B0%EC%B2%AD%ED%95%99%E3%80%89%29",
    "district_label": "오산청학",
    "block": "H-1BL",
    "project_name": "오산청학 공공주택(행복주택) 건설사업",
-   "project_id": "오산청학|H-1BL"
+   "project_id": "오산청학|03971000"
   }
  ]
 }

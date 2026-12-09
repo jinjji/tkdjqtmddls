@@ -100,8 +100,8 @@
    ],
    "notice_no": "국토교통부고시 제2017-489호",
    "date": "2017-07-21",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001500442968570000&tocId=00000000000000001500443010920000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-489%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%3E%EC%97%90+%EB%94%B0%EB%A5%B8%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
    "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001500442968570000&tocId=00000000000000001500443010920000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-489%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%3E%EC%97%90+%EB%94%B0%EB%A5%B8%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
    "district_label": "양주덕정2지구",
    "block": "5BL",
    "project_name": "양주덕정2지구 공공주택(행복주택 등)건설사업",
@@ -111,19 +111,13 @@
    "content_id": "00000000000000001515399581029000",
    "target_index": 0,
    "district": "양주덕정2",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "reason": "2017-1025 변경승인의 대지면적 13,887.15㎡는 2017-489 대지 14,026.70㎡에서 도로기부채납 139.55㎡를 뺀 값으로 설명된다. 그러나 세대 371→280, 연면적 31,937.95㎡→18,630.75㎡, 사업기간 종료 2018.9→2019.12는 기정 열 없이 제시되어 설명되지 않는다.",
-   "basis": "대지면적만 설명됨. 세대·연면적·기간 차이 미설명.",
-   "followup": "2017-1025 원문의 변경 사유서 또는 기정 표에서 세대·연면적 감소와 기간 연장 사유를 확인. 확인되면 2017-489 → 2017-1025 연결(차수 1, 2017-489 확정 후).",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2017-489호",
-     "date": "2017-07-21",
-     "relation": "선행 후보: 같은 지구 승인 기준 값(371세대, 연면적 31,937.95㎡, 기간 종료 2018.9). 대지 차이는 도로기부채납으로 설명, 나머지 미설명"
-    }
-   ],
+   "reason": "직전 후보 국토교통부고시 제2017-489호와 연결한다. 기정 값이 없어 변경 후 값 1개가 직전 적용값과 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001515399581029000",
@@ -159,12 +153,22 @@
    ],
    "notice_no": "국토교통부고시 제2017-1025호",
    "date": "2018-01-04",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399581029000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-1025%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%E3%80%89%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2017-1025 변경승인의 대지면적 13,887.15㎡는 2017-489 대지 14,026.70㎡에서 도로기부채납 139.55㎡를 뺀 값으로 설명된다. 그러나 세대 371→280, 연면적 31,937.95㎡→18,630.75㎡, 사업기간 종료 2018.9→2019.12는 기정 열 없이 제시되어 설명되지 않는다.",
+   "prior_hold_followup": "2017-1025 원문의 변경 사유서 또는 기정 표에서 세대·연면적 감소와 기간 연장 사유를 확인. 확인되면 2017-489 → 2017-1025 연결(차수 1, 2017-489 확정 후).",
+   "predecessor": {
+    "content_id": "00000000000000001500443010920000",
+    "notice_no": "국토교통부고시 제2017-489호",
+    "date": "2017-07-21",
+    "district": "양주덕정2",
+    "target_index": 0
+   },
+   "review_flag": "기정 값 없음: 변경 후 값 1개 일치(사업면적)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399581029000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-1025%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%E3%80%89%29",
    "district_label": "양주덕정2",
    "block": "",
    "project_name": "양주덕정2지구 행복주택 건설사업",
-   "project_id": "양주덕정2|81029000"
+   "project_id": "양주덕정2|5BL"
   },
   {
    "content_id": "00000000000000001590553197199000",
@@ -252,12 +256,12 @@
    ],
    "notice_no": "국토교통부고시 제2020-410호",
    "date": "2020-05-29",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "양주덕정2",
    "block": "5BL",
    "project_name": "양주덕정2 5BL 공공주택(행복주택) 건설사업",
-   "project_id": "양주덕정2|81029000"
+   "project_id": "양주덕정2|5BL"
   }
  ]
 }

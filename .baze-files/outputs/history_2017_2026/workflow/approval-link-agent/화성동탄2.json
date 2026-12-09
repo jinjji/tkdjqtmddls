@@ -525,8 +525,8 @@
    "content_id": "00000000000000001513825531643000",
    "target_index": 0,
    "district": "화성동탄2",
-   "status": "연결 보류",
-   "reason": "A82BL 820세대·21,756㎡는 일치하지만 연면적은 48,384.98㎡에서 48,496.92㎡로 다르고 이번 고시가 전후값을 구분하지 않는다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2017-46호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "00000000000000001513825531643000",
@@ -609,20 +609,22 @@
    ],
    "cycle": null,
    "order": null,
-   "predecessor": null,
-   "followup": "연면적 변경의 기정값과 종료월 연장 내역을 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001484554098928000",
-     "target_index": 0,
-     "date": "2017-01-18",
-     "notice_no": "국토교통부고시 제2017-46호"
-    }
-   ],
+   "predecessor": {
+    "content_id": "00000000000000001484554098928000",
+    "notice_no": "국토교통부고시 제2017-46호",
+    "date": "2017-01-18",
+    "district": "화성동탄2",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
    "notice_no": "국토교통부고시 제2017-786호",
    "date": "2017-12-04",
    "event_type": "변경승인",
+   "prior_hold_reason": "A82BL 820세대·21,756㎡는 일치하지만 연면적은 48,384.98㎡에서 48,496.92㎡로 다르고 이번 고시가 전후값을 구분하지 않는다.",
+   "prior_hold_followup": "연면적 변경의 기정값과 종료월 연장 내역을 확인한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825530667000&tocId=00000000000000001513825531643000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-786%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%5B%ED%99%94%EC%84%B1%EB%8F%99%ED%83%84%3C2%3E+A82BL%5D%29",
    "district_label": "화성동탄(2)",
    "block": "A82BL",
@@ -770,8 +772,8 @@
    "content_id": "00000000000000001513825831042000",
    "target_index": 0,
    "district": "화성동탄2",
-   "status": "연결 보류",
-   "reason": "같은 A77-1BL 900세대·24,171㎡이나 연면적 53,992.03㎡와 54,512.68㎡를 잇는 기정표가 없다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2016-1038호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "00000000000000001513825831042000",
@@ -842,27 +844,29 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "연면적 변경 경위 및 기정값을 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001483063921918000",
-     "target_index": 0,
-     "date": "2017-01-02",
-     "notice_no": "국토교통부고시 제2016-1038호"
-    }
-   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001483063921918000",
+    "notice_no": "국토교통부고시 제2016-1038호",
+    "date": "2017-01-02",
+    "district": "화성동탄2",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
    "notice_no": "국토교통부고시 제2017-785호",
    "date": "2017-12-05",
    "event_type": "변경승인",
+   "prior_hold_reason": "같은 A77-1BL 900세대·24,171㎡이나 연면적 53,992.03㎡와 54,512.68㎡를 잇는 기정표가 없다.",
+   "prior_hold_followup": "연면적 변경 경위 및 기정값을 확인한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825828789000&tocId=00000000000000001513825831042000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-785%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%5B%ED%99%94%EC%84%B1%EB%8F%99%ED%83%84%3C2%3E+A77-1BL%5D%29",
    "district_label": "화성동탄(2)",
    "block": "A77-1BL",
    "project_name": "",
-   "project_id": "화성동탄2|A77-1BL"
+   "project_id": "화성동탄2|A771"
   },
   {
    "content_id": "00000000000000001513825935727000",
@@ -990,8 +994,8 @@
    "content_id": "00000000000000001522312283044000",
    "target_index": 0,
    "district": "화성동탄2",
-   "status": "연결 보류",
-   "reason": "같은 A4-1BL 1,640세대·45,196㎡이나 연면적 103,262.82㎡와 112,117.50㎡를 잇는 기정표가 없다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2016-1037호와 연결한다. 기정 값이 없어 변경 후 값을 직전 적용값과 비교해 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "00000000000000001522312283044000",
@@ -1062,27 +1066,29 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "연면적과 변경 전 종료월을 명시한 원문이나 중간 변경을 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001483063921701000",
-     "target_index": 0,
-     "date": "2017-01-02",
-     "notice_no": "국토교통부고시 제2016-1037호"
-    }
-   ],
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001483063921701000",
+    "notice_no": "국토교통부고시 제2016-1037호",
+    "date": "2017-01-02",
+    "district": "화성동탄2",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
    "notice_no": "국토교통부고시 제2018-196호",
    "date": "2018-04-02",
    "event_type": "변경승인",
+   "prior_hold_reason": "같은 A4-1BL 1,640세대·45,196㎡이나 연면적 103,262.82㎡와 112,117.50㎡를 잇는 기정표가 없다.",
+   "prior_hold_followup": "연면적과 변경 전 종료월을 명시한 원문이나 중간 변경을 확인한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001522312281195000&tocId=00000000000000001522312283044000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-196%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%99%94%EC%84%B1%EB%8F%99%ED%83%84%282%29+A4-1BL%E3%80%89%29",
    "district_label": "화성동탄(2)",
    "block": "A4-1BL",
    "project_name": "화성동탄(2) 택지개발사업지구 내 A4-1BL 공공주택(행복주택) 건설사업",
-   "project_id": "화성동탄2|A4-1BL"
+   "project_id": "화성동탄2|A41"
   },
   {
    "content_id": "00000000000000001543365030570000",
@@ -1600,8 +1606,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001522312283044000",
     "notice_no": "국토교통부고시 제2018-196호",
@@ -1617,11 +1623,12 @@
    "event_type": "변경승인",
    "prior_hold_reason": "A4-1BL 1,640세대·45,196㎡는 맞지만 직전 적용 종료월 2020.06과 현행 기정 2020.05가 다르다.",
    "prior_hold_followup": "같은 블록 종료월을 다시 변경한 고시가 있는지 확인한다.",
+   "review_flag": "종료월 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "화성동탄2",
    "block": "A4-1BL",
    "project_name": "화성동탄2 A4-1BL 공공주택(행복주택) 건설사업",
-   "project_id": "화성동탄2|A4-1BL"
+   "project_id": "화성동탄2|A41"
   },
   {
    "content_id": "00000000000000001605588752647000",

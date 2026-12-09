@@ -44,19 +44,13 @@
    "content_id": "00000000000000001606371404508000",
    "target_index": 0,
    "district": "포항블루밸리",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2016-1034가 A-3BL 승인을 취소해 앞선 회차를 닫았습니다. 그 뒤 카드에 새 최초승인이 없는데, 2020-7은 변경승인으로 기정 연면적 21,916.12㎡, 사업기간 2016.12.~2021.10.을 적용값으로 둡니다. 취소된 2013-945 승인과 대조할 값이 카드에 없고, 취소 이후 새 승인 없이 변경되는 구조라 회차를 정할 수 없어 보류합니다. 세대 420, 사업면적 12,000㎡는 2021-931 본문과 같아 같은 사업임은 확인됩니다.",
-   "basis": "본문 인용 없음. 같은 A-3BL 사업으로 세대·사업면적 확인. 선행 취소 이후 새 승인 없는 변경이라 회차 판정 불가.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2016-1034호",
-     "date": "2017-01-02",
-     "relation": "승인 취소(2013-945 승인 취소, 카드 행 범위 밖 선행, 회차 종료)"
-    }
-   ],
-   "followup": "2017~2019년 사이 A-3BL 최초승인 또는 2013-945 적용값을 확인합니다. 관보 원문(2020.01.23. 제19675호)에서 2020-7을 새 승인으로 볼 근거가 있는지 확인하고, 없으면 보류를 유지합니다.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "직전 후보 국토교통부고시 제2016-1034호와 연결한다. 값을 비교할 수 없으나 지구·블록이 같고 직전 후보가 하나다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 N)",
+   "candidates": [],
+   "followup": null,
    "evidence": [
     {
      "content_id": "00000000000000001606371404508000",
@@ -89,20 +83,30 @@
    ],
    "notice_no": "국토교통부고시 제2020-7호",
    "date": "2020-01-23",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579594844034000&tocId=00000000000000001606371404508000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-7%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%8F%AC%ED%95%AD%EB%B8%94%EB%A3%A8%EB%B0%B8%EB%A6%AC+A-3BL%3E%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2016-1034가 A-3BL 승인을 취소해 앞선 회차를 닫았습니다. 그 뒤 카드에 새 최초승인이 없는데, 2020-7은 변경승인으로 기정 연면적 21,916.12㎡, 사업기간 2016.12.~2021.10.을 적용값으로 둡니다. 취소된 2013-945 승인과 대조할 값이 카드에 없고, 취소 이후 새 승인 없이 변경되는 구조라 회차를 정할 수 없어 보류합니다. 세대 420, 사업면적 12,000㎡는 2021-931 본문과 같아 같은 사업임은 확인됩니다.",
+   "prior_hold_followup": "2017~2019년 사이 A-3BL 최초승인 또는 2013-945 적용값을 확인합니다. 관보 원문(2020.01.23. 제19675호)에서 2020-7을 새 승인으로 볼 근거가 있는지 확인하고, 없으면 보류를 유지합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001483063921343000",
+    "notice_no": "국토교통부고시 제2016-1034호",
+    "date": "2017-01-02",
+    "district": "포항블루밸리",
+    "target_index": 0
+   },
+   "review_flag": "값 비교 불가: 지구·블록 동일, 후보 단일",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579594844034000&tocId=00000000000000001606371404508000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-7%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%8F%AC%ED%95%AD%EB%B8%94%EB%A3%A8%EB%B0%B8%EB%A6%AC+A-3BL%3E%29",
    "district_label": "포항블루밸리",
    "block": "A-3BL",
    "project_name": "포항블루밸리 A-3BL 공공주택 건설사업(행복주택)",
-   "project_id": "포항블루밸리|A-3BL"
+   "project_id": "포항블루밸리|A3"
   },
   {
    "content_id": "I0000000000000001624954479477000",
    "target_index": 0,
    "district": "포항블루밸리",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "reason": "2021-931(양산사송 A-1블록 등 54개 블록 변경승인) 표의 포항블루밸리A-3BL 행(블루밸리지구 내 A-3BL, 행복주택 420호, 사업면적·대지면적 12,000㎡)은 2020-7의 적용값과 일치합니다. 기정 사업기간 시작·종료 '16.12.~'21.10.도 2020-7과 같고, 변경 종료 '22.02.은 표에 명시되어 있습니다. 선행 2020-7이 회차 미확정이라 회차와 차수는 비워 둡니다.",
    "basis": "블록 표기 A-3BL, 주소(블루밸리지구 내 A-3BL)와 세대 420, 사업면적 12,000㎡로 2020-7과 같은 사업 확인. 기정 사업기간이 2020-7 적용 기간과 일치.",
    "predecessor": {
@@ -180,12 +184,12 @@
    ],
    "notice_no": "국토교통부고시 제2021-931호",
    "date": "2021-07-02",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "포항블루밸리",
    "block": "A-3BL",
    "project_name": "포항블루밸리 A-3BL 공공주택 건설사업(행복주택)",
-   "project_id": "포항블루밸리|A-3BL"
+   "project_id": "포항블루밸리|A3"
   }
  ]
 }

@@ -43,19 +43,13 @@
    "content_id": "00000000000000001577753806017000",
    "target_index": 0,
    "district": "인천논현4",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2020-01-02 변경승인(인천논현4 16BL)입니다. 세대 340, 사업·대지면적 11,118.8㎡, 사업기간 2018.12~2021.12는 선행 2018-917 적용값과 일치합니다. 그러나 기정 연면적 22,394.67㎡는 선행 2018-917 본문의 22,394.6㎡와 0.07㎡ 차이가 있고, 본문에 이 차이를 설명하는 표기가 없습니다.",
-   "basis": "설명되지 않는 연면적 차이가 있어 연결하지 않습니다. 나머지 값은 모두 일치합니다.",
-   "followup": "2018-917 원문(제19410호 그2, 2018.12.31, 141쪽 전후)에서 연면적 22,394.6㎡ 표기를 확인하고, 2019-884 기정 연면적 22,394.67㎡의 출처를 대조합니다. 차이가 표기 정리로 설명되면 2019-884를 2018-917 직후 행으로 연결하고, 설명되지 않으면 보류를 유지합니다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2018-917호",
-     "date": "2018-12-31",
-     "relation": "선행 후보(세대·사업면적·사업기간 일치, 연면적 0.07㎡ 차이)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2018-917호와 연결한다. 일치 3개, 일부(1개) 값만 다르다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001577753806017000",
@@ -93,20 +87,30 @@
    ],
    "notice_no": "국토교통부고시 제2019-884호",
    "date": "2020-01-02",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-884%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%9D%B8%EC%B2%9C%EB%85%BC%ED%98%844+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2020-01-02 변경승인(인천논현4 16BL)입니다. 세대 340, 사업·대지면적 11,118.8㎡, 사업기간 2018.12~2021.12는 선행 2018-917 적용값과 일치합니다. 그러나 기정 연면적 22,394.67㎡는 선행 2018-917 본문의 22,394.6㎡와 0.07㎡ 차이가 있고, 본문에 이 차이를 설명하는 표기가 없습니다.",
+   "prior_hold_followup": "2018-917 원문(제19410호 그2, 2018.12.31, 141쪽 전후)에서 연면적 22,394.6㎡ 표기를 확인하고, 2019-884 기정 연면적 22,394.67㎡의 출처를 대조합니다. 차이가 표기 정리로 설명되면 2019-884를 2018-917 직후 행으로 연결하고, 설명되지 않으면 보류를 유지합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001545971757539000",
+    "notice_no": "국토교통부고시 제2018-917호",
+    "date": "2018-12-31",
+    "district": "인천논현4",
+    "target_index": 0
+   },
+   "review_flag": "일부 값 상이: 연면적 22394.6→22394.7",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-884%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%9D%B8%EC%B2%9C%EB%85%BC%ED%98%844+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "district_label": "인천논현4",
    "block": "16BL",
    "project_name": "인천논현4 행복주택 건설사업",
-   "project_id": "인천논현4|16BL"
+   "project_id": "인천논현4|16"
   },
   {
    "content_id": "00000000000000001597912437628000",
    "target_index": 0,
    "district": "인천논현4",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "2020-08-24 변경승인 표(18개 블록)의 인천논현4 16BL 행입니다. 사업면적 11,118.80㎡, 대지 11,118.80㎡, 세대 238, 사업기간 '18.12~'21.12가 선행 2019-884 변경 후 값과 일치합니다. 선행 2019-884가 연결 보류이므로 회차·차수는 확정하지 않습니다.",
    "basis": "인용 없음. 값과 사업기간이 선행 변경 후 값과 일치하나, 선행이 보류라 cycle/order는 null입니다.",
    "predecessor": {
@@ -166,12 +170,12 @@
    ],
    "notice_no": "국토교통부고시 제2020-581호",
    "date": "2020-08-24",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "인천논현4",
    "block": "16BL",
    "project_name": "인천논현4 행복주택 건설사업",
-   "project_id": "인천논현4|16BL"
+   "project_id": "인천논현4|16"
   },
   {
    "content_id": "I0000000000000001620611280757000",
@@ -229,8 +233,8 @@
    "followup": "제2021-697호 정정 고시(2021-05-13)가 인용한 제2020-829호의 목록상 게재일(2021-05-26)이 정정 고시보다 늦고 본문은 2020.11.17로 적어 순서가 어긋남. 전자관보에서 두 고시의 게재일과 제2020-829호가 재게재 고시인지 확인.",
    "notice_no": "국토교통부고시 제2021-697호",
    "date": "2021-05-13",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001620710928602000&tocId=I0000000000000001620611280757000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EB%85%BC%ED%98%844%29+%EC%A4%91+%EC%9D%BC%EB%B6%80+%EC%A0%95%EC%A0%95",
    "event_type": "정정고시",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001620710928602000&tocId=I0000000000000001620611280757000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EB%85%BC%ED%98%844%29+%EC%A4%91+%EC%9D%BC%EB%B6%80+%EC%A0%95%EC%A0%95",
    "district_label": "인천논현4",
    "block": "",
    "project_name": "인천논현4 행복주택 건설사업",
@@ -241,8 +245,8 @@
    "target_index": 0,
    "district": "인천논현4",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "reason": "2021-05-26 변경승인(인천논현4 16BL, 고시 제2020-829호)입니다. 기정 238세대, 사업면적 11,118.8㎡, 연면적 15,450.03㎡, 사업기간 2018.12~2021.12가 선행 적용값과 일치합니다. 대지면적 11,118.8→10,942.3㎡ 변경은 기정·변경 표로 표시된 변경이라 보류 사유가 아닙니다. 선행 2020-581의 회차가 미정이라 cycle/order는 null입니다.",
    "basis": "기정 값과 사업기간이 선행 변경 후 값과 일치합니다. 같은 고시 안에 표시된 대지면적 변경은 설명된 변경입니다.",
    "predecessor": {
@@ -303,12 +307,12 @@
    ],
    "notice_no": "국토교통부고시 제2020-829호",
    "date": "2021-05-26",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001621821834297000&tocId=I0000000000000001621571353722000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EB%85%BC%ED%98%844+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001621821834297000&tocId=I0000000000000001621571353722000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EB%85%BC%ED%98%844+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "district_label": "인천논현4",
    "block": "16BL",
    "project_name": "인천논현4 행복주택 건설사업",
-   "project_id": "인천논현4|16BL"
+   "project_id": "인천논현4|16"
   }
  ]
 }

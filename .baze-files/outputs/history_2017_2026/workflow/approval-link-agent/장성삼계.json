@@ -1,0 +1,109 @@
+{
+ "district": "장성삼계",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514538711643000",
+   "notice_no": "국토교통부고시 제2017-941호",
+   "date": "2018-01-02",
+   "event_type": "최초승인",
+   "district_label": "장성삼계",
+   "block": "",
+   "project_name": "장성삼계 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538711643000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-941%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9E%A5%EC%84%B1%EC%82%BC%EA%B3%84%3E%29",
+   "target_index": 0,
+   "district": "장성삼계",
+   "project_id": "장성삼계|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538711643000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711643000.txt",
+     "lines": [
+      29,
+      46
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(장성삼계)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(150세대, 7～8층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 14,888.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001560903373171000",
+   "target_index": 0,
+   "district": "장성삼계",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001514538711643000",
+    "notice_no": "국토교통부고시 제2017-941호",
+    "date": "2018-01-02",
+    "district": "장성삼계",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001560903373171000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001560903373171000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-300호",
+      "    공공주택(국민․영구․행복) 건설사업계획 변경승인(장성삼계지구 마을정비형 공공주택사업)",
+      "『공공주택 특별법』제35조제1항에 따라 장성삼계지구 마을정비형 공공(국민․영구․행복)주택 건설",
+      "1. 사 업 명 : 장성삼계지구 마을정비형 공공주택(국민,영구,행복) 건설사업",
+      "3. 사업개요",
+      " 가. 대지위치                                               좌 동                 -",
+      " 나. 사업면적(㎡)                14,888.00                   좌 동                 -",
+      " 다. 대지면적(㎡)                14,888.00                   좌 동                 -",
+      " 라. 연 면 적(㎡)               7,697.30                  7,831.05          증 133.75",
+      " 마. 사업규모                                                 좌동                -",
+      "5. 사업기간 : 2017. 12. ～ 2020. 09."
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538711643000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711643000.txt",
+     "lines": [
+      29,
+      29
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(장성삼계)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "직전 후보 국토교통부고시 제2017-941호와 연결한다. 본문이 선행을 인용하지 않으나 같은 지구·블록의 가장 최근 앞선 고시와 값이 대부분 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
+   "notice_no": "국토교통부고시 제2019-300호",
+   "date": "2019-06-20",
+   "event_type": "변경승인",
+   "prior_hold_reason": "장성삼계지구 마을정비형 공공주택(국민,영구,행복) 건설사업의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "장성삼계지구 마을정비형 공공주택(국민,영구,행복) 건설사업의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 P)",
+   "review_flag": "선행 후보를 값 비교로 특정(본문 인용 없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001560903369434000&tocId=00000000000000001560903373171000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-300%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%C2%B7%EC%98%81%EA%B5%AC%C2%B7%ED%96%89%EB%B3%B5%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9E%A5%EC%84%B1%EC%82%BC%EA%B3%84%EC%A7%80%EA%B5%AC+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%3E%29",
+   "district_label": "장성삼계",
+   "block": "",
+   "project_name": "장성삼계지구 마을정비형 공공주택(국민,영구,행복) 건설사업",
+   "project_id": "장성삼계|c0"
+  }
+ ]
+}

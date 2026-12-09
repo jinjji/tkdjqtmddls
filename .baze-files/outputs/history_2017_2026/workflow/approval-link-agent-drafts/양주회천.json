@@ -58,7 +58,10 @@
    "basis": "텍스트 대조",
    "candidates": [],
    "cited_notice_no": "국토교통부고시 제2008-732호",
-   "project_id": "양주회천|A-10BL|종전"
+   "project_id": "양주회천|A-10BL|종전",
+   "notice_no": "국토교통부고시 제2017-43호",
+   "date": "2017-01-18",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001577925523074000",
@@ -122,7 +125,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토해양부고시 제2008-732호"
+   "cited_notice_no": "국토해양부고시 제2008-732호",
+   "notice_no": "국토교통부고시 제2019-948호",
+   "date": "2020-01-03",
+   "event_type": "승인취소"
   },
   {
    "content_id": "00000000000000001484554098532000",
@@ -199,7 +205,10 @@
    "basis": "텍스트 대조",
    "candidates": [],
    "cited_notice_no": "국토교통부고시 제2008-730호",
-   "project_id": "양주회천|A-3BL|종전"
+   "project_id": "양주회천|A-3BL|종전",
+   "notice_no": "국토교통부고시 제2017-43호",
+   "date": "2017-01-18",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001579761496909000",
@@ -281,7 +290,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토해양부고시 제2008-730호"
+   "cited_notice_no": "국토해양부고시 제2008-730호",
+   "notice_no": "국토교통부고시 제2020-36호",
+   "date": "2020-01-29",
+   "event_type": "승인취소"
   },
   {
    "content_id": "00000000000000001484554098532000",
@@ -359,7 +371,10 @@
    "basis": "텍스트 대조",
    "candidates": [],
    "cited_notice_no": "국토교통부고시 제2008-731호",
-   "project_id": "양주회천|A-8BL|종전"
+   "project_id": "양주회천|A-8BL|종전",
+   "notice_no": "국토교통부고시 제2017-43호",
+   "date": "2017-01-18",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001579761496909000",
@@ -442,14 +457,17 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토해양부고시 제2008-731호"
+   "cited_notice_no": "국토해양부고시 제2008-731호",
+   "notice_no": "국토교통부고시 제2020-36호",
+   "date": "2020-01-29",
+   "event_type": "승인취소"
   },
   {
    "content_id": "00000000000000001608187535253000",
    "target_index": 0,
    "district": "양주회천",
-   "status": "연결 보류",
-   "reason": "A-24BL 기정 869세대는 최초승인 870세대와 다르며 사업·대지 면적과 연면적은 일치한다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2019-795호와 연결한다. 일치 3개, 일부(1개) 값만 다르다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "00000000000000001608187535253000",
@@ -525,26 +543,31 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "870호에서 869호로 변경한 중간 고시 또는 수치 정정을 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001576716404141000",
-     "target_index": 0,
-     "date": "2019-12-20",
-     "notice_no": "국토교통부고시 제2019-795호"
-    }
-   ]
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001576716404141000",
+    "notice_no": "국토교통부고시 제2019-795호",
+    "date": "2019-12-20",
+    "district": "양주회천",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-975호",
+   "date": "2020-12-21",
+   "event_type": "변경승인",
+   "prior_hold_reason": "A-24BL 기정 869세대는 최초승인 870세대와 다르며 사업·대지 면적과 연면적은 일치한다.",
+   "prior_hold_followup": "870호에서 869호로 변경한 중간 고시 또는 수치 정정을 확인한다.",
+   "review_flag": "일부 값 상이: 세대수 870→869"
   },
   {
    "content_id": "00000000000000001608531665099000",
    "target_index": 0,
    "district": "양주회천",
-   "status": "연결 보류",
-   "reason": "A17BL 760세대 및 종료월 2022.12는 같지만 현행에 면적 변경 전 값이 없고 대지면적과 연면적이 다르다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2019-722호와 연결한다. 기정 값이 없어 변경 후 값 1개가 직전 적용값과 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "00000000000000001608531665099000",
@@ -615,19 +638,24 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "선행 35,685㎡·97,989.82㎡에서 현행 면적으로 바뀐 근거를 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "00000000000000001575880212921000",
-     "target_index": 0,
-     "date": "2019-12-11",
-     "notice_no": "국토교통부고시 제2019-722호"
-    }
-   ]
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001575880212921000",
+    "notice_no": "국토교통부고시 제2019-722호",
+    "date": "2019-12-11",
+    "district": "양주회천",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-1021호",
+   "date": "2020-12-23",
+   "event_type": "변경승인",
+   "prior_hold_reason": "A17BL 760세대 및 종료월 2022.12는 같지만 현행에 면적 변경 전 값이 없고 대지면적과 연면적이 다르다.",
+   "prior_hold_followup": "선행 35,685㎡·97,989.82㎡에서 현행 면적으로 바뀐 근거를 확인한다.",
+   "review_flag": "기정 값 없음: 변경 후 값 1개 일치(세대수)"
   },
   {
    "content_id": "00000000000000001611187356104000",
@@ -681,7 +709,10 @@
    "predecessor": null,
    "followup": "A-10(2)BL 행복주택 680세대의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-43호",
+   "date": "2021-01-22",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001654667442663000",
@@ -743,8 +774,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001608531665099000",
     "target_index": 0,
@@ -754,7 +785,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-320호",
+   "date": "2022-06-13",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001677471187261000",
@@ -854,7 +888,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-115호",
+   "date": "2023-03-03",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001684995675226000",
@@ -922,8 +959,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001608187535253000",
     "target_index": 0,
@@ -933,7 +970,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-268호",
+   "date": "2023-05-31",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001693439918180000",
@@ -967,7 +1007,10 @@
    "predecessor": null,
    "followup": "A-15BL 행복주택 880호의 최초승인 번호와 직전 적용 세대수·면적·종료월을 확인한다.",
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-502호",
+   "date": "2023-09-05",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001693439918180000",
@@ -1045,7 +1088,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-502호",
+   "date": "2023-09-05",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001703817054353000",
@@ -1147,7 +1193,10 @@
    "predecessor": null,
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-1003호",
+   "date": "2024-01-04",
+   "event_type": "최초승인"
   },
   {
    "content_id": "I0000000000000001705909739012000",
@@ -1223,7 +1272,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-64호",
+   "date": "2024-01-26",
+   "event_type": "경미한 변경"
   },
   {
    "content_id": "I0000000000000001770881906716000",
@@ -1336,7 +1388,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2026-87호",
+   "date": "2026-02-20",
+   "event_type": "변경승인"
   }
  ]
 }

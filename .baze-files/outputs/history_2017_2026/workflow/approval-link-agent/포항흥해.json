@@ -43,19 +43,13 @@
    "content_id": "I0000000000000001720140566399000",
    "target_index": 0,
    "district": "포항흥해",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "선행 2022-878과 본 고시 당초값이 두 항목에서 다르다. 연면적은 13,063㎡(2022-878) 대 13,094.19㎡(본 고시 당초)이고, 사업기간 종료는 2025년 12월 대 2026년 5월이며 본 고시는 '변경없음'으로 표기한다. 설명하는 고시가 없다. 사업면적·대지면적은 일치.",
-   "basis": "설명되지 않는 연면적 차이와 사업기간 종료월 차이로 연결 보류.",
-   "followup": "2022-878 적용값(연면적 13,063, 기간 2025.12)과 본 고시 당초값(연면적 13,094.19, 기간 2026.05) 차이 원인 확인. 2022-878 이후 정정·변경 고시 존재 여부를 전자관보 원문에서 확인. 확인되면 2022-878을 선행으로 연결하고 경미 변경(차수 유지 여부) 확정.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2022-878호",
-     "date": "2023-01-02",
-     "relation": "선행 후보(사업면적·대지 일치, 연면적·기간 불일치)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 0,
+   "reason": "직전 후보 국토교통부고시 제2022-878호와 연결한다. 일치 2개, 일부(1개) 값만 다르다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001720140566399000",
@@ -170,30 +164,34 @@
    ],
    "notice_no": "국토교통부고시 제2024-370호",
    "date": "2024-07-10",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001720423366754000&tocId=I0000000000000001720140566399000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-370%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "경미한 변경",
+   "prior_hold_reason": "선행 2022-878과 본 고시 당초값이 두 항목에서 다르다. 연면적은 13,063㎡(2022-878) 대 13,094.19㎡(본 고시 당초)이고, 사업기간 종료는 2025년 12월 대 2026년 5월이며 본 고시는 '변경없음'으로 표기한다. 설명하는 고시가 없다. 사업면적·대지면적은 일치.",
+   "prior_hold_followup": "2022-878 적용값(연면적 13,063, 기간 2025.12)과 본 고시 당초값(연면적 13,094.19, 기간 2026.05) 차이 원인 확인. 2022-878 이후 정정·변경 고시 존재 여부를 전자관보 원문에서 확인. 확인되면 2022-878을 선행으로 연결하고 경미 변경(차수 유지 여부) 확정.",
+   "predecessor": {
+    "content_id": "I0000000000000001672212689445000",
+    "notice_no": "국토교통부고시 제2022-878호",
+    "date": "2023-01-02",
+    "district": "포항흥해",
+    "target_index": 0
+   },
+   "review_flag": "일부 값 상이: 연면적 13063→13094.2",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001720423366754000&tocId=I0000000000000001720140566399000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-370%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "포항흥해",
    "block": "",
    "project_name": "포항흥해 공공주택 건설사업(국민임대) (변경없음)",
-   "project_id": "포항흥해|66399000"
+   "project_id": "포항흥해|c0"
   },
   {
    "content_id": "I0000000000000001761697627621000",
    "target_index": 0,
    "district": "포항흥해",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "선행 2024-370이 보류라 차수·순서를 확정할 수 없다. 본 고시의 당초값(사업면적 14,826, 대지 12,910, 연면적 13,094.19, 기간 2026.05)은 2024-370 변경 후 값과 일치한다.",
-   "basis": "선행 행 보류에 따라 차수·순서는 null. 당초값과 2024-370 변경 후 값의 일치는 확인.",
-   "followup": "2024-370 보류(2022-878과의 연면적·기간 불일치) 해소 후 선행을 2024-370으로 연결하고 본 고시(변경승인)의 차수 확정.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2024-370호",
-     "date": "2024-07-10",
-     "relation": "선행 후보(당초값 일치)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2024-370호와 연결한다. 선행 고시가 확정되어 연쇄 보류를 해소한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "연쇄 보류 해소(선행 확정)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001761697627621000",
@@ -267,34 +265,50 @@
      "excerpts": [
       "5. 사업기간 : 사업승인고시일 ～ 2026년 5월 (변경없음)"
      ]
+    },
+    {
+     "content_id": "I0000000000000001720140566399000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001720140566399000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "『주택법』제15조제4항 및 동법 시행규칙 제13조제5항의 규정에 따라 포항흥해 공공주택 건설사업"
+     ]
     }
    ],
    "notice_no": "국토교통부고시 제2025-623호",
    "date": "2025-11-03",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761809274000000&tocId=I0000000000000001761697627621000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-623%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "선행 2024-370이 보류라 차수·순서를 확정할 수 없다. 본 고시의 당초값(사업면적 14,826, 대지 12,910, 연면적 13,094.19, 기간 2026.05)은 2024-370 변경 후 값과 일치한다.",
+   "prior_hold_followup": "2024-370 보류(2022-878과의 연면적·기간 불일치) 해소 후 선행을 2024-370으로 연결하고 본 고시(변경승인)의 차수 확정.",
+   "predecessor": {
+    "content_id": "I0000000000000001720140566399000",
+    "notice_no": "국토교통부고시 제2024-370호",
+    "date": "2024-07-10",
+    "district": "포항흥해",
+    "target_index": 0
+   },
+   "review_flag": null,
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761809274000000&tocId=I0000000000000001761697627621000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-623%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "포항흥해",
    "block": "",
    "project_name": "포항흥해 공공주택 건설사업(국민임대)",
-   "project_id": "포항흥해|27621000"
+   "project_id": "포항흥해|c0"
   },
   {
    "content_id": "I0000000000000001770789391766000",
    "target_index": 0,
    "district": "포항흥해",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "선행 2025-623이 보류 체인에 있어 차수·순서를 확정할 수 없다. 기정 사업면적 14,826, 대지 12,879, 연면적 13,094.19는 2025-623 변경 후 값과 일치한다.",
-   "basis": "선행 행 보류에 따라 차수·순서는 null. 기정값 일치는 확인.",
-   "followup": "2024-370 보류 해소 후 2025-623을 연결하고, 그 다음 본 고시(경미한 변경신고)의 차수·순서를 확정.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2025-623호",
-     "date": "2025-11-03",
-     "relation": "선행 후보(기정값 일치)"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2025-623호와 연결한다. 선행 고시가 확정되어 연쇄 보류를 해소한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "연쇄 보류 해소(선행 확정)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001770789391766000",
@@ -357,16 +371,38 @@
      "excerpts": [
       "5. 사업기간 : 사업승인고시일 ～ 2026년 5월 (변경없음)"
      ]
+    },
+    {
+     "content_id": "I0000000000000001761697627621000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001761697627621000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 포항흥해 공공주택건설(국민임대) 사업계획을 변"
+     ]
     }
    ],
    "notice_no": "국토교통부고시 제2026-86호",
    "date": "2026-02-19",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001770941933815000&tocId=I0000000000000001770789391766000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-86%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0%28%ED%8F%AC%ED%95%AD%ED%9D%A5%ED%95%B4+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%29%29",
    "event_type": "경미한 변경",
+   "prior_hold_reason": "선행 2025-623이 보류 체인에 있어 차수·순서를 확정할 수 없다. 기정 사업면적 14,826, 대지 12,879, 연면적 13,094.19는 2025-623 변경 후 값과 일치한다.",
+   "prior_hold_followup": "2024-370 보류 해소 후 2025-623을 연결하고, 그 다음 본 고시(경미한 변경신고)의 차수·순서를 확정.",
+   "predecessor": {
+    "content_id": "I0000000000000001761697627621000",
+    "notice_no": "국토교통부고시 제2025-623호",
+    "date": "2025-11-03",
+    "district": "포항흥해",
+    "target_index": 0
+   },
+   "review_flag": null,
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001770941933815000&tocId=I0000000000000001770789391766000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-86%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0%28%ED%8F%AC%ED%95%AD%ED%9D%A5%ED%95%B4+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%29%29",
    "district_label": "포항흥해",
    "block": "",
    "project_name": "포항흥해 공공주택 건설사업(국민임대)",
-   "project_id": "포항흥해|91766000"
+   "project_id": "포항흥해|c0"
   }
  ]
 }

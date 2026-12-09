@@ -43,10 +43,16 @@
    "content_id": "00000000000000001575271317609000",
    "target_index": 0,
    "district": "포항중앙",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "predecessor": {
+    "content_id": "00000000000000001546560843123000",
+    "notice_no": "국토교통부고시 제2018-1007호",
+    "date": "2019-01-07",
+    "district": "포항중앙",
+    "target_index": 0
+   },
    "evidence": [
     {
      "content_id": "00000000000000001575271317609000",
@@ -69,28 +75,50 @@
       " 마. 사업규모               120세대, 11~13층) 및             좌 동",
       "5. 사업기간 : 2018. 12. ~ 2021. 12."
      ]
+    },
+    {
+     "content_id": "00000000000000001546560843123000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843123000.txt",
+     "lines": [
+      26,
+      26
+     ],
+     "excerpts": [
+      "공공주택사업 계획 승인 및 지형도면(포항중앙)"
+     ]
     }
    ],
    "candidates": [],
-   "reason": "포항중앙 행복주택 건설사업의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "포항중앙 행복주택 건설사업의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "reason": "직전 후보 국토교통부고시 제2018-1007호와 연결한다. 본문이 선행을 인용하지 않으나 같은 지구·블록의 가장 최근 앞선 고시와 값이 대부분 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2019-695호",
    "date": "2019-12-04",
    "event_type": "변경승인",
+   "prior_hold_reason": "포항중앙 행복주택 건설사업의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "포항중앙 행복주택 건설사업의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 P)",
+   "review_flag": "일부 값 상이: 연면적 7909.23→7909.26",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575271316651000&tocId=00000000000000001575271317609000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-695%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%8F%AC%ED%95%AD%EC%A4%91%EC%95%99+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "district_label": "포항중앙",
    "block": "",
    "project_name": "포항중앙 행복주택 건설사업",
-   "project_id": "포항중앙|17609000"
+   "project_id": "포항중앙|c0"
   },
   {
    "content_id": "00000000000000001597912437628000",
    "target_index": 0,
    "district": "포항중앙",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "00000000000000001575271317609000",
+    "notice_no": "국토교통부고시 제2019-695호",
+    "date": "2019-12-04",
+    "district": "포항중앙",
+    "target_index": 0
+   },
    "evidence": [
     {
      "content_id": "00000000000000001597912437628000",
@@ -112,27 +140,43 @@
       "       완주삼봉 A-3BL     전라북도 완주군                                     아파트 3개동(행복주택",
       "                                                                                       56,252,538    '19.11."
      ]
+    },
+    {
+     "content_id": "00000000000000001575271317609000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575271317609000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(포항중앙 행복주택)"
+     ]
     }
    ],
    "candidates": [],
-   "reason": "포항중앙 공공주택건설사업(행복주택)의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "포항중앙 공공주택건설사업(행복주택)의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "reason": "직전 후보 국토교통부고시 제2019-695호와 연결한다. 본문이 선행을 인용하지 않으나 같은 지구·블록의 가장 최근 앞선 고시와 값이 대부분 일치한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2020-581호",
    "date": "2020-08-24",
    "event_type": "변경승인",
+   "prior_hold_reason": "포항중앙 공공주택건설사업(행복주택)의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "포항중앙 공공주택건설사업(행복주택)의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 P)",
+   "review_flag": "선행 후보를 값 비교로 특정(본문 인용 없음)",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "포항중앙",
    "block": "",
    "project_name": "포항중앙 공공주택건설사업(행복주택)",
-   "project_id": "포항중앙|37628000"
+   "project_id": "포항중앙|c0"
   },
   {
    "content_id": "I0000000000000001624954479477000",
    "target_index": 0,
    "district": "포항중앙",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "00000000000000001597912437628000",
     "notice_no": "국토교통부고시 제2020-581호",
@@ -191,19 +235,20 @@
    "prior_hold_reason": "포항중앙 공공주택 건설사업(행복주택)의 직전 후보 국토교통부고시 제2020-581호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
    "prior_hold_followup": "포항중앙 공공주택 건설사업(행복주택)의 현행 고시와 직전 후보 국토교통부고시 제2020-581호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "review_flag": "종료월 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "포항중앙",
    "block": "",
    "project_name": "포항중앙 공공주택 건설사업(행복주택)",
-   "project_id": "포항중앙|37628000"
+   "project_id": "포항중앙|c0"
   },
   {
    "content_id": "I0000000000000001660105825548000",
    "target_index": 0,
    "district": "포항중앙",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 4,
    "predecessor": {
     "content_id": "I0000000000000001624954479477000",
     "notice_no": "국토교통부고시 제2021-931호",
@@ -261,11 +306,12 @@
    "prior_hold_reason": "포항중앙 공공주택 건설사업(행복주택)의 직전 후보 국토교통부고시 제2021-931호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
    "prior_hold_followup": "포항중앙 공공주택 건설사업(행복주택)의 현행 고시와 직전 후보 국토교통부고시 제2021-931호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "review_flag": "종료월 차이 오기 판단",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660193346842000&tocId=I0000000000000001660105825548000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C+%EB%93%B1+6%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "포항중앙",
    "block": "",
    "project_name": "포항중앙 공공주택 건설사업(행복주택)",
-   "project_id": "포항중앙|37628000"
+   "project_id": "포항중앙|c0"
   }
  ]
 }
