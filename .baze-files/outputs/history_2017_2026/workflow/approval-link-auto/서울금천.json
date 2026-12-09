@@ -1,0 +1,153 @@
+{
+ "district": "서울금천",
+ "target_count": 7,
+ "records": [
+  {
+   "content_id": "00000000000000001547018806330000",
+   "notice_no": "국토교통부고시 제2018-767호",
+   "date": "2019-01-11",
+   "event_type": "최초승인",
+   "district_label": "서울금천",
+   "block": "",
+   "project_name": "서울금천지구 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001547018805290000&tocId=00000000000000001547018806330000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-767%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C%E3%80%89%29",
+   "target_index": 0,
+   "district": "서울금천",
+   "project_id": "서울금천|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001547018806330000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001547018806330000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(서울금천)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(266세대, 지하1층∼지상25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 3,727.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577753805935000",
+   "notice_no": "국토교통부고시 제2019-882호",
+   "date": "2020-01-02",
+   "event_type": "변경승인",
+   "district_label": "서울금천",
+   "block": "",
+   "project_name": "서울금천 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805935000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-882%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%9C%EC%9A%B8%EA%B8%88%EC%B2%9C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "서울금천",
+   "project_id": "서울금천|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 266.0,
+     "current_before": 266.0,
+     "current_after": 282.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3727.0,
+     "current_before": 3727.0,
+     "current_after": 3727.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3727.0,
+     "current_before": 3727.0,
+     "current_after": 3727.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17813.12,
+     "current_before": 17813.12,
+     "current_after": 17616.2
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001547018806330000",
+    "notice_no": "국토교통부고시 제2018-767호",
+    "date": "2019-01-11",
+    "target_index": 0,
+    "district": "서울금천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805935000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805935000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(서울금천 행복주택)",
+      "아파트 2개동 (266세대,              아파트 2개동 (282세대,",
+      "나. 사업면적(㎡)                3,727.00                   좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001547018806330000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001547018806330000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(서울금천)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(266세대, 지하1층∼지상25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 3,727.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001584317212305000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  },
+  {
+   "content_id": "I0000000000000001660105825548000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  },
+  {
+   "content_id": "I0000000000000001679892703197000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  },
+  {
+   "content_id": "I0000000000000001688013516629000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  }
+ ]
+}

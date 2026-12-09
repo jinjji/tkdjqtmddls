@@ -1,0 +1,64 @@
+{
+ "district": "군산오룡",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001577753807019000",
+   "notice_no": "국토교통부고시 제2019-918호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "군산오룡",
+   "block": "",
+   "project_name": "군산오룡 고령자복지주택 건설공사(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753807019000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-918%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B5%B0%EC%82%B0%EC%98%A4%EB%A3%A1+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "군산오룡",
+   "project_id": "군산오룡|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753807019000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753807019000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(군산오룡 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 150세대, 15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 4,761.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001579150482464000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "I0000000000000001621819357946000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "I0000000000000001700700904142000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "I0000000000000001718857835010000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  }
+ ]
+}

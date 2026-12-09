@@ -1,0 +1,54 @@
+{
+ "district": "부산송정",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001596069571325000",
+   "notice_no": "국토교통부고시 제2020-538호",
+   "date": "2020-07-31",
+   "event_type": "최초승인",
+   "district_label": "부산송정",
+   "block": "",
+   "project_name": "부산송정 행복주택",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001596069569940000&tocId=00000000000000001596069571325000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-538%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EC%86%A1%EC%A0%95+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "부산송정",
+   "project_id": "부산송정|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001596069571325000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001596069571325000.txt",
+     "lines": [
+      1,
+      20
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시 제2020-538호 | 2020-07-31 | 국토교통부고시제2020-538호(공공주택건설 사업계획 승인<부산송정 행복주택>)",
+      "○ 사업규모: 다세대주택 2개동(행복주택 23세대, 4층 이하) 및 부대시설",
+      "○ 사업면적 : 1,172.50m"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001649635319224000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001732767622723000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

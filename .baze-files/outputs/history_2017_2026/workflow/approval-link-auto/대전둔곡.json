@@ -1,0 +1,130 @@
+{
+ "district": "대전둔곡",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "I0000000000000001672130425476000",
+   "notice_no": "국토교통부고시 제2022-863호",
+   "date": "2022-12-30",
+   "event_type": "최초승인",
+   "district_label": "대전둔곡",
+   "block": "A4BL",
+   "project_name": "국제과학비즈니스벨트 거점지구(둔곡) 개발사업 내 A4BL 공공주택 건설사업 (공공분양, 통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672216972024000&tocId=I0000000000000001672130425476000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-863%ED%98%B8%28+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EC%A0%84%EB%91%94%EA%B3%A1+A4BL%29%29",
+   "target_index": 0,
+   "district": "대전둔곡",
+   "project_id": "대전둔곡|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672130425476000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672130425476000.txt",
+     "lines": [
+      6,
+      16
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전둔곡 A4BL)",
+      "ㅇ 사 업 면 적 : 29,510.00㎡(제척면적 582.00㎡포함)"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001731982225216000",
+   "notice_no": "국토교통부고시 제2024-641호",
+   "date": "2024-11-22",
+   "event_type": "승인취소",
+   "district_label": "대전둔곡",
+   "block": "A4BL",
+   "project_name": "국제과학비즈니스벨트 거점지구(둔곡) 개발사업 내 A4BL 공공주택 건설사업(공공분양, 통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732087552339000&tocId=I0000000000000001731982225216000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-641%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "대전둔곡",
+   "project_id": "대전둔곡|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2022-863호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "I0000000000000001672130425476000",
+    "notice_no": "국토교통부고시 제2022-863호",
+    "date": "2022-12-30",
+    "target_index": 0,
+    "district": "대전둔곡"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001731982225216000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731982225216000.txt",
+     "lines": [
+      7,
+      7
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(대전둔곡 A4BL)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001672130425476000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672130425476000.txt",
+     "lines": [
+      6,
+      6
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전둔곡 A4BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001732168622420000",
+   "notice_no": "국토교통부고시 제2024-642호",
+   "date": "2024-11-26",
+   "event_type": "최초승인",
+   "district_label": "대전둔곡",
+   "block": "A4BL",
+   "project_name": "대전둔곡 A4BL 공공주택 건설사업(공공분양, 공공임대(6년))",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732259856217000&tocId=I0000000000000001732168622420000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-642%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "대전둔곡",
+   "project_id": "대전둔곡|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-641호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001732168622420000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001732168622420000.txt",
+     "lines": [
+      7,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전둔곡 A4BL)",
+      "ㅇ 사 업 면 적 : 29,510.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

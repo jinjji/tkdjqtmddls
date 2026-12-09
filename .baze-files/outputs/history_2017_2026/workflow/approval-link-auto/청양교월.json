@@ -1,0 +1,84 @@
+{
+ "district": "청양교월",
+ "target_count": 9,
+ "records": [
+  {
+   "content_id": "00000000000000001514538711273000",
+   "notice_no": "국토교통부고시 제2017-937호",
+   "date": "2018-01-02",
+   "event_type": "최초승인",
+   "district_label": "청양교월",
+   "block": "1BL",
+   "project_name": "청양교월 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538711273000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-937%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%3C%EC%B2%AD%EC%96%91%EA%B5%90%EC%9B%94%3E%29",
+   "target_index": 0,
+   "district": "청양교월",
+   "project_id": "청양교월|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538711273000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711273000.txt",
+     "lines": [
+      28,
+      45
+     ],
+     "excerpts": [
+      "공공주택사업 승인 및 지형도면등 고시(청양교월)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(120세대, 6∼8층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 9,990.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001603776721763000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "00000000000000001609217116656000",
+   "target_index": 0,
+   "reason": "사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  },
+  {
+   "content_id": "I0000000000000001669186551292000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001670379318162000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001670379434146000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001682472210851000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001695021571389000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001697100101902000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  }
+ ]
+}

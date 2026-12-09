@@ -1,0 +1,49 @@
+{
+ "district": "강원삼척",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001697764616638000",
+   "notice_no": "공공주택본부고시 제2023-594호",
+   "date": "2023-10-25",
+   "event_type": "최초승인",
+   "district_label": "강원삼척",
+   "block": "",
+   "project_name": "강원삼척 마을정비형 공공주택건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001698040405390000&tocId=I0000000000000001697764616638000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EB%B3%B8%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-594%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EC%9B%90%EC%82%BC%EC%B2%99+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+   "target_index": 0,
+   "district": "강원삼척",
+   "project_id": "강원삼척|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001697764616638000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001697764616638000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 규정에 따라 강원삼척 마을정비형 공공주택 사업계획을 승인하",
+      "ㅇ 사 업 규 모 : 아파트 4개동(통합공공임대 120세대, 7∼8층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 7,946.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001733202334386000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "district": "하남감일",
+ "target_count": 20,
+ "records": [
+  {
+   "content_id": "00000000000000001522301952942000",
+   "notice_no": "국토교통부고시 제2018-197호",
+   "date": "2018-03-30",
+   "event_type": "최초승인",
+   "district_label": "하남감일",
+   "block": "A-5블록",
+   "project_name": "하남감일지구 내 A-5블럭 공공주택(공임리츠) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001522301942795000&tocId=00000000000000001522301952942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-197%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%EA%B3%B5%EC%9E%84%EB%A6%AC%EC%B8%A0%E3%80%89%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%E3%80%88%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC+A-5%EB%B8%94%EB%9F%AD%E3%80%89%29",
+   "target_index": 0,
+   "district": "하남감일",
+   "project_id": "하남감일|A5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001522301952942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522301952942000.txt",
+     "lines": [
+      20,
+      34
+     ],
+     "excerpts": [
+      "공공주택(공임리츠)건설사업계획승인(하남감일 A-5블럭)",
+      "마. 사 업 규 모 : 아파트 8개동(10년임대 645세대, 14∼25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 30,382.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001538026341003000",
+   "notice_no": "국토교통부고시 제2018-577호",
+   "date": "2018-09-28",
+   "event_type": "변경승인",
+   "district_label": "하남감일",
+   "block": "A-5BL",
+   "project_name": "하남감일 A-5BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001538026334929000&tocId=00000000000000001538026341003000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-577%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC+A-5BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "하남감일",
+   "project_id": "하남감일|A5",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 645.0,
+     "current_before": 645.0,
+     "current_after": 617.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 30382.0,
+     "current_before": 30382.0,
+     "current_after": 30382.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 30382.0,
+     "current_before": 30382.0,
+     "current_after": 30382.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 71196.41,
+     "current_before": 71196.41,
+     "current_after": 69023.33
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001522301952942000",
+    "notice_no": "국토교통부고시 제2018-197호",
+    "date": "2018-03-30",
+    "target_index": 0,
+    "district": "하남감일"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001538026341003000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538026341003000.txt",
+     "lines": [
+      20,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(하남감일 A-5BL)",
+      "마. 사업규모             645세대, 14~25층) 및  617세대, 8~25층) 및",
+      "나. 사업면적(㎡)               30,382.00         좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001522301952942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522301952942000.txt",
+     "lines": [
+      20,
+      34
+     ],
+     "excerpts": [
+      "공공주택(공임리츠)건설사업계획승인(하남감일 A-5블럭)",
+      "마. 사 업 규 모 : 아파트 8개동(10년임대 645세대, 14∼25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 30,382.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001546932581879000",
+   "notice_no": "국토교통부고시 제2018-1036호",
+   "date": "2019-01-10",
+   "event_type": "최초승인",
+   "district_label": "하남감일",
+   "block": "A7BL",
+   "project_name": "하남감일 A7BL 공공주택건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932581879000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1036%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC+A7BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "하남감일",
+   "project_id": "하남감일|A7",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546932581879000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932581879000.txt",
+     "lines": [
+      35,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(하남감일 A7BL)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(510세대, 14～29층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 19,129.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001498809158222000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001508734470285000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001513932561260000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001513932561342000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001515399580631000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001521523763866000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546402927407000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546932581407000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001553838014696000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001555373333609000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001557448720133000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001571298973290000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001571878252858000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001579150482321000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001579761497122000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001590553197332000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

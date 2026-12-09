@@ -1,0 +1,584 @@
+{
+ "district": "고양지축",
+ "target_count": 18,
+ "records": [
+  {
+   "content_id": "00000000000000001515628948271000",
+   "notice_no": "국토교통부고시 제2017-959호",
+   "date": "2018-01-12",
+   "event_type": "최초승인",
+   "district_label": "고양지축",
+   "block": "A-4BL",
+   "project_name": "고양지축 A-4BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001515628947282000&tocId=00000000000000001515628948271000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-959%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-4BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "고양지축",
+   "project_id": "고양지축|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515628948271000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515628948271000.txt",
+     "lines": [
+      41,
+      58
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(고양지축 A-4BL)",
+      "마. 사 업 규 모 : 아파트 3개동(행복주택 473세대 13～24층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 11,711.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546910710690000",
+   "notice_no": "국토교통부고시 제2018-870호",
+   "date": "2018-12-27",
+   "event_type": "변경승인",
+   "district_label": "고양지축",
+   "block": "A-4BL",
+   "project_name": "고양지축지구 내 A-4BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545788737076000&tocId=00000000000000001546910710690000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-870%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95%EC%A7%80%EA%B5%ACA-4BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "고양지축",
+   "project_id": "고양지축|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 473.0,
+     "current_before": 473.0,
+     "current_after": 473.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11711.0,
+     "current_before": 11711.0,
+     "current_after": 11711.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11711.0,
+     "current_before": 11711.0,
+     "current_after": 11711.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29523.22,
+     "current_before": 29523.22,
+     "current_after": 30432.17
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001515628948271000",
+    "notice_no": "국토교통부고시 제2017-959호",
+    "date": "2018-01-12",
+    "target_index": 0,
+    "district": "고양지축"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546910710690000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546910710690000.txt",
+     "lines": [
+      19,
+      38
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양지축지구A-4BL)",
+      "마. 사업규모            473세대, 13~24층) 및           좌 동",
+      "나. 사업면적(㎡)             11,711.00               좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515628948271000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515628948271000.txt",
+     "lines": [
+      41,
+      58
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(고양지축 A-4BL)",
+      "마. 사 업 규 모 : 아파트 3개동(행복주택 473세대 13～24층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 11,711.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001546932582532000",
+   "notice_no": "국토교통부고시 제2018-1045호",
+   "date": "2019-01-10",
+   "event_type": "최초승인",
+   "district_label": "고양지축",
+   "block": "A-2BL",
+   "project_name": "고양지축A-2BL 공공주택 건설건설 사업계획(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932582532000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1045%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "고양지축",
+   "project_id": "고양지축|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546932582532000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932582532000.txt",
+     "lines": [
+      19,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(고양지축 AA-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 9개동(579세대) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 25,585.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "고양지축",
+   "block": "A-4BL",
+   "project_name": "고양지축 A-4BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "고양지축",
+   "project_id": "고양지축|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 473.0,
+     "current_before": 473.0,
+     "current_after": 473.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11711.0,
+     "current_before": 11711.0,
+     "current_after": 11711.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11711.0,
+     "current_before": 11711.0,
+     "current_after": 11711.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 30432.17,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546910710690000",
+    "notice_no": "국토교통부고시 제2018-870호",
+    "date": "2018-12-27",
+    "target_index": 0,
+    "district": "고양지축"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      74,
+      77
+     ],
+     "excerpts": [
+      "고양지축 A-4BL",
+      "고양지축지구 내 A-4BL                                 473세대) 및 부대복리시설 '20.12. '21.09.",
+      "공공주택(행복주택)                               11,711.00   11,711.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546910710690000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546910710690000.txt",
+     "lines": [
+      19,
+      38
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양지축지구A-4BL)",
+      "마. 사업규모            473세대, 13~24층) 및           좌 동",
+      "나. 사업면적(㎡)             11,711.00               좌 동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001600057524085000",
+   "notice_no": "국토교통부고시 제2020-629호",
+   "date": "2020-09-15",
+   "event_type": "변경승인",
+   "district_label": "고양지축",
+   "block": "A-2BL",
+   "project_name": "고양지축 A-2BL(신혼희망타운) 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001600057523341000&tocId=00000000000000001600057524085000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-629%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "고양지축",
+   "project_id": "고양지축|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 579.0,
+     "current_before": 579.0,
+     "current_after": 583.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25585.0,
+     "current_before": 25585.0,
+     "current_after": 25585.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25585.0,
+     "current_before": 25585.0,
+     "current_after": 25585.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 75033.56,
+     "current_before": 75033.56,
+     "current_after": 76912.34
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546932582532000",
+    "notice_no": "국토교통부고시 제2018-1045호",
+    "date": "2019-01-10",
+    "target_index": 0,
+    "district": "고양지축"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001600057524085000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001600057524085000.txt",
+     "lines": [
+      9,
+      28
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양지축 A-2BL)",
+      "아파트 9개동 (579세대) 및",
+      "나. 사업면적(㎡)        25,585.00                        좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546932582532000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932582532000.txt",
+     "lines": [
+      19,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(고양지축 AA-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 9개동(579세대) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 25,585.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608531665007000",
+   "notice_no": "국토교통부고시 제2020-1019호",
+   "date": "2020-12-23",
+   "event_type": "최초승인",
+   "district_label": "고양지축",
+   "block": "B-1BL",
+   "project_name": "고양지축 B-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531665007000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1019%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+B-1BL%29",
+   "target_index": 0,
+   "district": "고양지축",
+   "project_id": "고양지축|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608531665007000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531665007000.txt",
+     "lines": [
+      36,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양지축 B-1BL)",
+      "ㅇ 사 업 규 모 : 공공분양 6개동(612호, 22∼29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 37,891.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001651621223663000",
+   "notice_no": "국토교통부고시 제2022-245호",
+   "date": "2022-05-10",
+   "event_type": "변경승인",
+   "district_label": "고양지축",
+   "block": "A-2BL",
+   "project_name": "고양지축 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001651815009318000&tocId=I0000000000000001651621223663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-1BL+%EB%93%B1+8%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 1,
+   "district": "고양지축",
+   "project_id": "고양지축|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 583.0,
+     "current_before": 583.0,
+     "current_after": 583.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25585.0,
+     "current_before": 25585.0,
+     "current_after": 25585.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25585.0,
+     "current_before": 25585.0,
+     "current_after": 25585.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 76912.34,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001600057524085000",
+    "notice_no": "국토교통부고시 제2020-629호",
+    "date": "2020-09-15",
+    "target_index": 0,
+    "district": "고양지축"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001651621223663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001651621223663000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (고양지축 A-1BL 등 8개 블록, 공공분양,",
+      "공공주택 건설사업 지축동 일원 고양지축 공공          25,585.00   25,585.00   (신혼희망타운 583호)   LH    변창흠   김현준     ∼          ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001600057524085000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001600057524085000.txt",
+     "lines": [
+      9,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양지축 A-2BL)",
+      "총 583세대(공공분양 389세대,",
+      "나. 사업면적(㎡)        25,585.00                        좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001651621223663000",
+   "notice_no": "국토교통부고시 제2022-245호",
+   "date": "2022-05-10",
+   "event_type": "변경승인",
+   "district_label": "고양지축",
+   "block": "B-1BL",
+   "project_name": "고양지축 B-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001651815009318000&tocId=I0000000000000001651621223663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-1BL+%EB%93%B1+8%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 2,
+   "district": "고양지축",
+   "project_id": "고양지축|B1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 612.0,
+     "current_before": 612.0,
+     "current_after": 612.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37891.0,
+     "current_before": 37891.0,
+     "current_after": 37891.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37891.0,
+     "current_before": 37891.0,
+     "current_after": 37891.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 92594.26,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001608531665007000",
+    "notice_no": "국토교통부고시 제2020-1019호",
+    "date": "2020-12-23",
+    "target_index": 0,
+    "district": "고양지축"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001651621223663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001651621223663000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (고양지축 A-1BL 등 8개 블록, 공공분양,",
+      "공공주택 건설사업 지축동 일원 고양지축 공공          37,891.00   37,891.00    (공공분양 612호)    LH    장충모   김현준"
+     ]
+    },
+    {
+     "content_id": "00000000000000001608531665007000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531665007000.txt",
+     "lines": [
+      36,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양지축 B-1BL)",
+      "ㅇ 사 업 규 모 : 공공분양 6개동(612호, 22∼29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 37,891.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001485411586219000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001515399579879000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546932582442000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546932582635000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546932582721000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001555373333745000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001571298973400000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001576461369019000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001651621223663000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

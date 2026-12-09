@@ -1,0 +1,49 @@
+{
+ "district": "장수계남",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001735776713386000",
+   "notice_no": "국토교통부고시 제2024-1077호",
+   "date": "2025-01-07",
+   "event_type": "최초승인",
+   "district_label": "장수계남",
+   "block": "",
+   "project_name": "장수계남 고령자복지주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735887731344000&tocId=I0000000000000001735776713386000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1077%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "장수계남",
+   "project_id": "장수계남|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735776713386000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735776713386000.txt",
+     "lines": [
+      2,
+      23
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 장수계남 고령자복지주택 건설사업(통합공공임대) 계획",
+      "ㅇ 사 업 규 모 : 아파트 2개동(총 80세대, 지상 11층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 4,204.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001756363456714000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  }
+ ]
+}

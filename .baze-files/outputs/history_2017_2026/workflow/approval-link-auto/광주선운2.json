@@ -1,0 +1,461 @@
+{
+ "district": "광주선운2",
+ "target_count": 9,
+ "records": [
+  {
+   "content_id": "00000000000000001583914418302000",
+   "notice_no": "국토교통부고시 제2020-262호",
+   "date": "2020-03-13",
+   "event_type": "최초승인",
+   "district_label": "광주선운2",
+   "block": "A-2BL",
+   "project_name": "광주선운2 A-2BL 공공주택건설사업(영구임대·국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001583914417367000&tocId=00000000000000001583914418302000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-262%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%84%A0%EC%9A%B42+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "광주선운2",
+   "project_id": "광주선운2|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001583914418302000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001583914418302000.txt",
+     "lines": [
+      25,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(광주선운2 A-2BL)",
+      "ㅇ 사 업 면 적 : 18,887.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001594102342418000",
+   "notice_no": "국토교통부고시 제2020-500호",
+   "date": "2020-07-09",
+   "event_type": "최초승인",
+   "district_label": "광주선운2",
+   "block": "A-1BL",
+   "project_name": "광주선운2 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001594102342123000&tocId=00000000000000001594102342418000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-500%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B4%91%EC%A3%BC%EC%84%A0%EC%9A%B42+A-1BL%29%29",
+   "target_index": 0,
+   "district": "광주선운2",
+   "project_id": "광주선운2|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001594102342418000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001594102342418000.txt",
+     "lines": [
+      41,
+      62
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(광주선운2 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(신혼희망타운 828세대, 23∼29층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 37,542.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001594102342458000",
+   "notice_no": "국토교통부고시 제2020-501호",
+   "date": "2020-07-09",
+   "event_type": "최초승인",
+   "district_label": "광주선운2",
+   "block": "A-3BL",
+   "project_name": "광주선운2 A-3BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001594102342123000&tocId=00000000000000001594102342458000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-501%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B4%91%EC%A3%BC%EC%84%A0%EC%9A%B42+A-3BL%29%29",
+   "target_index": 0,
+   "district": "광주선운2",
+   "project_id": "광주선운2|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001594102342458000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001594102342458000.txt",
+     "lines": [
+      6,
+      33
+     ],
+     "excerpts": [
+      "(광주선운2 공공주택지구 내 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동 (신혼희망타운 406세대, 23∼29층)및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 18,270.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001640738830185000",
+   "notice_no": "국토교통부고시 제2021-1491호",
+   "date": "2022-01-03",
+   "event_type": "변경승인",
+   "district_label": "광주선운2",
+   "block": "A-1BL",
+   "project_name": "광주선운2 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640738830185000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B4%91%EC%A3%BC%EC%84%A0%EC%9A%B42+A-1BL%29",
+   "target_index": 0,
+   "district": "광주선운2",
+   "project_id": "광주선운2|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 828.0,
+     "current_before": 828.0,
+     "current_after": 828.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37542.0,
+     "current_before": 37542.0,
+     "current_after": 37542.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37542.0,
+     "current_before": 37542.0,
+     "current_after": 37542.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 107685.12,
+     "current_before": 107685.12,
+     "current_after": 109152.21
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001594102342418000",
+    "notice_no": "국토교통부고시 제2020-500호",
+    "date": "2020-07-09",
+    "target_index": 0,
+    "district": "광주선운2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640738830185000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640738830185000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(광주선운2 A-1BL)",
+      "마. 사업 규모          (신혼희망타운 828세대, 23∼29     (신혼희망타운 828세대, 24∼25       -",
+      "나. 사업면적(m²)              37,542.00                 좌 동                -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001594102342418000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001594102342418000.txt",
+     "lines": [
+      41,
+      62
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(광주선운2 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(신혼희망타운 828세대, 23∼29층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 37,542.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001640739292636000",
+   "notice_no": "국토교통부고시 제2021-1492호",
+   "date": "2022-01-03",
+   "event_type": "변경승인",
+   "district_label": "광주선운2",
+   "block": "A-3BL",
+   "project_name": "광주선운2 A-3BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640739292636000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B4%91%EC%A3%BC%EC%84%A0%EC%9A%B42+A-3BL%29",
+   "target_index": 0,
+   "district": "광주선운2",
+   "project_id": "광주선운2|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 406.0,
+     "current_before": 406.0,
+     "current_after": 396.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 18270.0,
+     "current_before": 18270.0,
+     "current_after": 18020.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 18270.0,
+     "current_before": 18270.0,
+     "current_after": 18020.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52372.48,
+     "current_before": 52372.48,
+     "current_after": 52120.34
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001594102342458000",
+    "notice_no": "국토교통부고시 제2020-501호",
+    "date": "2020-07-09",
+    "target_index": 0,
+    "district": "광주선운2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640739292636000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640739292636000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(광주선운2 A-3BL)",
+      "마. 사업 규모          (신혼희망타운 406세대, 23∼29     (신혼희망타운 396세대, 22∼28      -",
+      "나. 사업면적(m²)              18,270.00                18,020.00       감 250.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001594102342458000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001594102342458000.txt",
+     "lines": [
+      6,
+      33
+     ],
+     "excerpts": [
+      "(광주선운2 공공주택지구 내 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동 (신혼희망타운 406세대, 23∼29층)및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 18,270.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001743034273244000",
+   "notice_no": "국토교통부고시 제2025-164호",
+   "date": "2025-04-01",
+   "event_type": "경미한 변경",
+   "district_label": "광주선운2",
+   "block": "A-1BL",
+   "project_name": "광주선운2 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001743147553532000&tocId=I0000000000000001743034273244000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-164%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "광주선운2",
+   "project_id": "광주선운2|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 828.0,
+     "current_before": 828.0,
+     "current_after": 828.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37542.0,
+     "current_before": 37542.0,
+     "current_after": 37542.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37542.0,
+     "current_before": 37542.0,
+     "current_after": 37542.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 109152.21,
+     "current_before": 109152.21,
+     "current_after": 109152.21
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640738830185000",
+    "notice_no": "국토교통부고시 제2021-1491호",
+    "date": "2022-01-03",
+    "target_index": 0,
+    "district": "광주선운2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001743034273244000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001743034273244000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항 및 『주택법』제15조제4항의 규정에 따라 광주선운2 A-1BL",
+      "마. 사업 규모        (신혼희망타운 828세대,            좌   동           -",
+      "나. 사업면적(m²)           37,542.00           좌 동             -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640738830185000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640738830185000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(광주선운2 A-1BL)",
+      "마. 사업 규모          (신혼희망타운 828세대, 23∼29     (신혼희망타운 828세대, 24∼25       -",
+      "나. 사업면적(m²)              37,542.00                 좌 동                -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001743034654935000",
+   "notice_no": "국토교통부고시 제2025-165호",
+   "date": "2025-04-01",
+   "event_type": "경미한 변경",
+   "district_label": "광주선운2",
+   "block": "A-3BL",
+   "project_name": "광주선운2 A-3BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001743147553532000&tocId=I0000000000000001743034654935000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-165%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "광주선운2",
+   "project_id": "광주선운2|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 396.0,
+     "current_before": 396.0,
+     "current_after": 396.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 18020.0,
+     "current_before": 18020.0,
+     "current_after": 18020.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 18020.0,
+     "current_before": 18020.0,
+     "current_after": 18020.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52120.34,
+     "current_before": 52120.34,
+     "current_after": 52120.34
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640739292636000",
+    "notice_no": "국토교통부고시 제2021-1492호",
+    "date": "2022-01-03",
+    "target_index": 0,
+    "district": "광주선운2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001743034654935000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001743034654935000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항 및 『주택법』제15조제4항의 규정에 따라 광주선운2 A-3BL",
+      "마. 사업 규모         (신혼희망타운 396세대,           좌   동         -",
+      "나. 사업면적(m²)            18,020.00          좌 동           -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640739292636000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640739292636000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(광주선운2 A-3BL)",
+      "마. 사업 규모          (신혼희망타운 406세대, 23∼29     (신혼희망타운 396세대, 22∼28      -",
+      "나. 사업면적(m²)              18,270.00                18,020.00       감 250.00"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001640740943741000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001711942647808000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "district": "성남위례",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514855170102000",
+   "notice_no": "국토교통부고시 제2017-932호",
+   "date": "2018-01-03",
+   "event_type": "최초승인",
+   "district_label": "성남위례",
+   "block": "A2-15BL",
+   "project_name": "성남위례 A2-15BL 공공주택(행복주택) 건설사업 49",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170102000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-932%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%B1%EB%82%A8%EC%9C%84%EB%A1%80+A2-15BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "성남위례",
+   "project_id": "성남위례|A215",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855170102000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170102000.txt",
+     "lines": [
+      33,
+      50
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인 (성남위례 A2-15BL)",
+      "마. 사 업 규 모 : 공동주택 3개동(행복주택 470세대, 15층) 및 부대시설",
+      "나. 사 업 면 적 : 13,040.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001543797316947000",
+   "notice_no": "국토교통부고시 제2018-715호",
+   "date": "2018-12-03",
+   "event_type": "변경승인",
+   "district_label": "성남위례",
+   "block": "A2-15BL",
+   "project_name": "성남위례 A2-15BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543477909012000&tocId=00000000000000001543797316947000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-715%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%B1%EB%82%A8%EC%9C%84%EB%A1%80+A2-15BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "성남위례",
+   "project_id": "성남위례|A215",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 470.0,
+     "current_before": 470.0,
+     "current_after": 470.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13040.0,
+     "current_before": 13040.0,
+     "current_after": 13040.1
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13040.0,
+     "current_before": 13040.0,
+     "current_after": 13040.1
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 27970.28,
+     "current_before": 27970.28,
+     "current_after": 28662.58
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514855170102000",
+    "notice_no": "국토교통부고시 제2017-932호",
+    "date": "2018-01-03",
+    "target_index": 0,
+    "district": "성남위례"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001543797316947000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797316947000.txt",
+     "lines": [
+      15,
+      34
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(성남위례 A2-15BL)",
+      "마. 사업규모              470세대, 12~15층) 및           좌 동",
+      "나. 사업면적(㎡)               13,040.00             13,040.10           증 0.1"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514855170102000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170102000.txt",
+     "lines": [
+      33,
+      50
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인 (성남위례 A2-15BL)",
+      "마. 사 업 규 모 : 공동주택 3개동(행복주택 470세대, 15층) 및 부대시설",
+      "나. 사 업 면 적 : 13,040.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

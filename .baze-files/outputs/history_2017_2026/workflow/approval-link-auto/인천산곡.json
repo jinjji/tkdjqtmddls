@@ -1,0 +1,380 @@
+{
+ "district": "인천산곡",
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001485849443757000",
+   "notice_no": "국토교통부고시 제2017-83호",
+   "date": "2017-02-02",
+   "event_type": "최초승인",
+   "district_label": "인천산곡",
+   "block": "",
+   "project_name": "인천산곡 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001485849397089000&tocId=00000000000000001485849443757000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-83%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EC%82%B0%EA%B3%A1%3E%29",
+   "target_index": 0,
+   "district": "인천산곡",
+   "project_id": "인천산곡|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001485849443757000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001485849443757000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(인천산곡)",
+      "마. 사 업 규 모 : 아파트 3개동(350세대, 7～20층) 및 부대시설",
+      "나. 사 업 면 적 : 9,854.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001544142082093000",
+   "notice_no": "국토교통부고시 제2018-757호",
+   "date": "2018-12-10",
+   "event_type": "변경승인",
+   "district_label": "인천산곡",
+   "block": "",
+   "project_name": "인천산곡 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001544142080972000&tocId=00000000000000001544142082093000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-757%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EC%82%B0%EA%B3%A1%3E%29",
+   "target_index": 0,
+   "district": "인천산곡",
+   "project_id": "인천산곡|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 350.0,
+     "current_before": 350.0,
+     "current_after": 400.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9854.0,
+     "current_before": 9854.0,
+     "current_after": 9887.3
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9807.0,
+     "current_before": 9807.0,
+     "current_after": 9839.3
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19582.22,
+     "current_before": 19582.22,
+     "current_after": 19029.67
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001485849443757000",
+    "notice_no": "국토교통부고시 제2017-83호",
+    "date": "2017-02-02",
+    "target_index": 0,
+    "district": "인천산곡"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001544142082093000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544142082093000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (인천산곡)",
+      "아파트 3개동(350세대, 7～20층)        아파트 3개동(400세대, 9～15층)",
+      "나. 사 업 면 적(㎡)                 9,854.00                     9,887.30          증) 33.30"
+     ]
+    },
+    {
+     "content_id": "00000000000000001485849443757000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001485849443757000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(인천산곡)",
+      "마. 사 업 규 모 : 아파트 3개동(350세대, 7～20층) 및 부대시설",
+      "나. 사 업 면 적 : 9,854.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "인천산곡",
+   "block": "",
+   "project_name": "인천산곡 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "인천산곡",
+   "project_id": "인천산곡|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 400.0,
+     "current_before": 400.0,
+     "current_after": 400.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9887.3,
+     "current_before": 9887.3,
+     "current_after": 9887.3
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9839.3,
+     "current_before": 9839.3,
+     "current_after": 9839.3
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19029.67,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001544142082093000",
+    "notice_no": "국토교통부고시 제2018-757호",
+    "date": "2018-12-10",
+    "target_index": 0,
+    "district": "인천산곡"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      214,
+      215
+     ],
+     "excerpts": [
+      "인천산곡 공공주택 건      인천광역시 부평구 산곡동 70-8번지                            아파트 3개동(400호) 및 부대복 ‘16.12.∼ ‘16.12.∼",
+      "9,887.30   9,839.30"
+     ]
+    },
+    {
+     "content_id": "00000000000000001544142082093000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544142082093000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (인천산곡)",
+      "아파트 3개동(350세대, 7～20층)        아파트 3개동(400세대, 9～15층)",
+      "나. 사 업 면 적(㎡)                 9,854.00                     9,887.30          증) 33.30"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001655969841460000",
+   "notice_no": "국토교통부고시 제2022-371호",
+   "date": "2022-06-28",
+   "event_type": "변경승인",
+   "district_label": "인천산곡",
+   "block": "",
+   "project_name": "인천산곡 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656029787868000&tocId=I0000000000000001655969841460000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EB%8C%80%EC%B0%BD+%EB%93%B1+5%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "인천산곡",
+   "project_id": "인천산곡|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 400.0,
+     "current_before": 400.0,
+     "current_after": 400.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9887.3,
+     "current_before": 9887.3,
+     "current_after": 9887.3
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9839.3,
+     "current_before": 9839.3,
+     "current_after": 9839.3
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19029.67,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001624954479477000",
+    "notice_no": "국토교통부고시 제2021-931호",
+    "date": "2021-07-02",
+    "target_index": 0,
+    "district": "인천산곡"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001655969841460000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001655969841460000.txt",
+     "lines": [
+      27,
+      29
+     ],
+     "excerpts": [
+      "인천산곡      인천광역시 부평구                             아파트 3개동",
+      "공공주택 건설사업 산곡동 70-8번지 외 9,887.30 9,839.30          (행복주택 400호)      LH   김현준 좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      214,
+      215
+     ],
+     "excerpts": [
+      "인천산곡 공공주택 건      인천광역시 부평구 산곡동 70-8번지                            아파트 3개동(400호) 및 부대복 ‘16.12.∼ ‘16.12.∼",
+      "9,887.30   9,839.30"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001752651949881000",
+   "notice_no": "국토교통부고시 제2025-399호",
+   "date": "2025-07-21",
+   "event_type": "변경승인",
+   "district_label": "인천산곡",
+   "block": "",
+   "project_name": "인천산곡 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001752736750311000&tocId=I0000000000000001752651949881000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-399%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "인천산곡",
+   "project_id": "인천산곡|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 4,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 400.0,
+     "current_before": 400.0,
+     "current_after": 400.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9887.3,
+     "current_before": 9887.3,
+     "current_after": 9887.3
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9839.3,
+     "current_before": 9839.3,
+     "current_after": 9839.3
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19029.67,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001655969841460000",
+    "notice_no": "국토교통부고시 제2022-371호",
+    "date": "2022-06-28",
+    "target_index": 0,
+    "district": "인천산곡"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001752651949881000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001752651949881000.txt",
+     "lines": [
+      33,
+      34
+     ],
+     "excerpts": [
+      "인천산곡 공공주택                                                           LH 사장   LH 사장   '16.12.~   '16.12.~",
+      "산곡동 70-8번지 외    9,887.30    9,839.30    (행복주택 400세대)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001655969841460000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001655969841460000.txt",
+     "lines": [
+      27,
+      29
+     ],
+     "excerpts": [
+      "인천산곡      인천광역시 부평구                             아파트 3개동",
+      "공공주택 건설사업 산곡동 70-8번지 외 9,887.30 9,839.30          (행복주택 400호)      LH   김현준 좌동"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001762822661751000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

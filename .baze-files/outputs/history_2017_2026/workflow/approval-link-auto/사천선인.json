@@ -1,0 +1,296 @@
+{
+ "district": "사천선인",
+ "target_count": 11,
+ "records": [
+  {
+   "content_id": "00000000000000001545629888386000",
+   "notice_no": "국토교통부고시 제2018-809호",
+   "date": "2018-12-26",
+   "event_type": "최초승인",
+   "district_label": "사천선인",
+   "block": "A-2BL",
+   "project_name": "사천선인 A-2BL 아파트 건설공사 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545629887271000&tocId=00000000000000001545629888386000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-809%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%82%AC%EC%B2%9C%EC%84%A0%EC%9D%B8+A-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "사천선인",
+   "project_id": "사천선인|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001545629888386000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001545629888386000.txt",
+     "lines": [
+      10,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(사천선인 A-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(291세대, 59㎡) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 13,563.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546932581679000",
+   "notice_no": "국토교통부고시 제2018-1034호",
+   "date": "2019-01-10",
+   "event_type": "최초승인",
+   "district_label": "사천선인",
+   "block": "A-3BL",
+   "project_name": "사천선인 A-3BL 공공주택건설사업(공공분양‧행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932581679000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1034%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%82%AC%EC%B2%9C%EC%84%A0%EC%9D%B8+A-3BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "사천선인",
+   "project_id": "사천선인|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546932581679000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932581679000.txt",
+     "lines": [
+      26,
+      37
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(사천선인 A-3BL)",
+      "ㅇ 사 업 면 적 : 25,696.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703805569803000",
+   "notice_no": "국토교통부고시 제2023-971호",
+   "date": "2024-01-04",
+   "event_type": "최초승인",
+   "district_label": "사천선인",
+   "block": "A4BL",
+   "project_name": "사천선인 A4BL 공공주택 건설사업 (공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001704177813849000&tocId=I0000000000000001703805569803000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-971%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%82%AC%EC%B2%9C%EC%84%A0%EC%9D%B8+A4BL%29%29",
+   "target_index": 0,
+   "district": "사천선인",
+   "project_id": "사천선인|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703805569803000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703805569803000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 사천선인 공공주택지구 내 A4BL 공공주택건설(공공임",
+      "ㅇ 사업규모 : 아파트 9개동(공공임대 514세대, 지하1층~지상15층) 및 부대복리시설",
+      "ㅇ 사업면적 : 26,685.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001722492101333000",
+   "notice_no": "국토교통부고시 제2024-413호",
+   "date": "2024-08-06",
+   "event_type": "승인취소",
+   "district_label": "사천선인",
+   "block": "A-3BL",
+   "project_name": "사천선인 A-3BL 공공주택건설사업(공공분양.행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001722582202073000&tocId=I0000000000000001722492101333000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-413%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "사천선인",
+   "project_id": "사천선인|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2018-1034호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001546932581679000",
+    "notice_no": "국토교통부고시 제2018-1034호",
+    "date": "2019-01-10",
+    "target_index": 0,
+    "district": "사천선인"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001722492101333000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001722492101333000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2018-1034호(2019.01.10.)로 승인 고시된 사천선인 A-3BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546932581679000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932581679000.txt",
+     "lines": [
+      26,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(사천선인 A-3BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001735175566611000",
+   "notice_no": "국토교통부고시 제2024-971호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "사천선인",
+   "block": "A-1BL",
+   "project_name": "사천선인 A-1BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735175566611000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-971%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "사천선인",
+   "project_id": "사천선인|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735175566611000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735175566611000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 사천선인 공공주택지구 내 A-1BL 공공주택 건",
+      "ㅇ 사 업 규 모 : 아파트 5개동(661세대, 11~12층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 24,241.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735175761947000",
+   "notice_no": "국토교통부고시 제2024-972호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "사천선인",
+   "block": "A-3BL",
+   "project_name": "사천선인 A-3BL 공공주택 건설사업(공공분양 및 공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735175761947000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-972%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "사천선인",
+   "project_id": "사천선인|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-413호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735175761947000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735175761947000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 사천선인 공공주택지구 내 A-3BL 공공주택건설(공공분양",
+      "ㅇ 사 업 규 모 : 아파트 14개동(682세대, 13층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 32,808.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735175383865000",
+   "notice_no": "국토교통부고시 제2024-970호",
+   "date": "2025-01-02",
+   "event_type": "최초승인",
+   "district_label": "사천선인",
+   "block": "S-3BL",
+   "project_name": "사천선인 S-3BL 공공주택 건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735545488325000&tocId=I0000000000000001735175383865000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-970%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "사천선인",
+   "project_id": "사천선인|S3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735175383865000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735175383865000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 사천선인지구 내 S-3BL 공공주택건설(공공분양) 사업계",
+      "ㅇ 사 업 규 모 : 아파트 8개동(총 362세대, 지상9층~지상13층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 18,792.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001577925522719000",
+   "target_index": 0,
+   "reason": "취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "00000000000000001577925522756000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 취소 고시가 선행 승인번호를 인용하지 않음"
+  },
+  {
+   "content_id": "I0000000000000001735174989208000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 취소 고시가 선행 승인번호를 인용하지 않음"
+  }
+ ]
+}

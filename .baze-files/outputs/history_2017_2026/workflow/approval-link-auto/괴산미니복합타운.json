@@ -1,0 +1,247 @@
+{
+ "district": "괴산미니복합타운",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806136000",
+   "notice_no": "국토교통부고시 제2019-887호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "괴산미니복합",
+   "block": "A1BL",
+   "project_name": "괴산미니복합 A1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806136000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-887%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B4%B4%EC%82%B0%EB%AF%B8%EB%8B%88%EB%B3%B5%ED%95%A9+A1BL%3E%29",
+   "target_index": 0,
+   "district": "괴산미니복합타운",
+   "project_id": "괴산미니복합타운|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806136000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806136000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(괴산미니복합 A1BL)",
+      "ㅇ 사 업 규 모 : 아파트 2개동 (행복주택 350세대, 16~19층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 10,441.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001672291934419000",
+   "notice_no": "국토교통부고시 제2022-892호",
+   "date": "2023-01-03",
+   "event_type": "변경승인",
+   "district_label": "괴산미니복합",
+   "block": "A1BL",
+   "project_name": "괴산미니복합 A1BL 공공주택(행복주택)건설사업 (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672375465150000&tocId=I0000000000000001672291934419000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-892%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B4%B4%EC%82%B0%EB%AF%B8%EB%8B%88%EB%B3%B5%ED%95%A9+A1BL%29%29",
+   "target_index": 0,
+   "district": "괴산미니복합타운",
+   "project_id": "괴산미니복합타운|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 350.0,
+     "current_before": 350.0,
+     "current_after": 350.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 10441.0,
+     "current_before": 10441.0,
+     "current_after": 10441.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 10441.0,
+     "current_before": 10441.0,
+     "current_after": 10441.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 24185.12,
+     "current_before": 24185.12,
+     "current_after": 24873.92
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753806136000",
+    "notice_no": "국토교통부고시 제2019-887호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "괴산미니복합타운"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672291934419000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672291934419000.txt",
+     "lines": [
+      2,
+      25
+     ],
+     "excerpts": [
+      "『공공주택 특별법』 제35조제1항에 따라 괴산미니복합타운 지역개발사업지구 내 A1BL 공공주택",
+      "아파트 2개동 (행복주택 350세대, 16층~19층)",
+      "사업면적                   10,441.00㎡               좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806136000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806136000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(괴산미니복합 A1BL)",
+      "ㅇ 사 업 규 모 : 아파트 2개동 (행복주택 350세대, 16~19층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 10,441.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001735028957130000",
+   "notice_no": "국토교통부고시 제2024-925호",
+   "date": "2024-12-30",
+   "event_type": "최초승인",
+   "district_label": "괴산미니복합타운",
+   "block": "A3BL",
+   "project_name": "괴산미니복합타운 A3BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735028957130000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-925%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "괴산미니복합타운",
+   "project_id": "괴산미니복합타운|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735028957130000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735028957130000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 괴산미니복합타운 내 A3BL 공공주택건설(공공분양) 사업계획을",
+      "ㅇ 사 업 규 모 : 아파트 9개동(총 424세대, 지하2층~지상20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 24,601.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001753401858955000",
+   "notice_no": "국토교통부고시 제2025-420호",
+   "date": "2025-07-30",
+   "event_type": "변경승인",
+   "district_label": "괴산미니복합",
+   "block": "A1BL",
+   "project_name": "괴산미니복합 A1BL 공공주택(행복주택)건설사업 (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001753688587802000&tocId=I0000000000000001753401858955000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-420%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "괴산미니복합타운",
+   "project_id": "괴산미니복합타운|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 350.0,
+     "current_before": 350.0,
+     "current_after": 350.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 10441.0,
+     "current_before": 10441.0,
+     "current_after": 10441.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 10441.0,
+     "current_before": 10441.0,
+     "current_after": 10441.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 24873.92,
+     "current_before": 24873.92,
+     "current_after": 24873.92
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001672291934419000",
+    "notice_no": "국토교통부고시 제2022-892호",
+    "date": "2023-01-03",
+    "target_index": 0,
+    "district": "괴산미니복합타운"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001753401858955000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001753401858955000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』 제35조제1항 및 『주택법』 제15조제4항의 규정에 따라 괴산미니복합타운",
+      "아파트 2개동 (행복주택 350세대, 16층~19층)",
+      "나.사업면적(m²)               10,441.00㎡                 좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001672291934419000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672291934419000.txt",
+     "lines": [
+      2,
+      25
+     ],
+     "excerpts": [
+      "『공공주택 특별법』 제35조제1항에 따라 괴산미니복합타운 지역개발사업지구 내 A1BL 공공주택",
+      "아파트 2개동 (행복주택 350세대, 16층~19층)",
+      "사업면적                   10,441.00㎡               좌 동"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

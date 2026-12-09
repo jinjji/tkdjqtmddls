@@ -1,0 +1,117 @@
+{
+ "district": "광명너부대",
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001575351834734000",
+   "notice_no": "국토교통부고시 제2019-692호",
+   "date": "2019-12-05",
+   "event_type": "최초승인",
+   "district_label": "광명너부대",
+   "block": "",
+   "project_name": "광명너부대 공공임대주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575351833828000&tocId=00000000000000001575351834734000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-692%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EB%AA%85%EB%84%88%EB%B6%80%EB%8C%80%3E%29",
+   "target_index": 0,
+   "district": "광명너부대",
+   "project_id": "광명너부대|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001575351834734000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575351834734000.txt",
+     "lines": [
+      53,
+      71
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(광명너부대)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(240세대, 지하2층∼지상20층) 및 부대․복리시설․공공시설",
+      "ㅇ 사 업 면 적 : 5,828.43㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001587976657437000",
+   "notice_no": "국토교통부고시 제2020-354호",
+   "date": "2020-04-29",
+   "event_type": "정정고시",
+   "district_label": "광명너부대",
+   "block": "",
+   "project_name": "광명너부대 공공임대주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001587976656649000&tocId=00000000000000001587976657437000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-354%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%A4%91+%EC%9D%BC%EB%B6%80%EC%82%AC%ED%95%AD+%EC%A0%95%EC%A0%95%3C%EA%B4%91%EB%AA%85%EB%84%88%EB%B6%80%EB%8C%80%3E%29",
+   "target_index": 0,
+   "district": "광명너부대",
+   "project_id": "광명너부대|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "cited_notice_no": "국토교통부고시 제2019-692호",
+   "predecessor": {
+    "content_id": "00000000000000001575351834734000",
+    "notice_no": "국토교통부고시 제2019-692호",
+    "date": "2019-12-05",
+    "target_index": 0,
+    "district": "광명너부대"
+   },
+   "reason": "정정 고시가 대상 고시번호를 직접 인용(차수 유지)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001587976657437000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001587976657437000.txt",
+     "lines": [
+      35,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인고시 중 일부사항 정정(광명너부대)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001575351834734000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575351834734000.txt",
+     "lines": [
+      53,
+      53
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(광명너부대)"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001608105435854000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001612158307224000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001735026694643000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "I0000000000000001795593730285000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  }
+ ]
+}

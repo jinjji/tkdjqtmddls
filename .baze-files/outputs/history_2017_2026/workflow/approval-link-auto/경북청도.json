@@ -1,0 +1,49 @@
+{
+ "district": "경북청도",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001672186810498000",
+   "notice_no": "국토교통부고시 제2022-869호",
+   "date": "2023-01-02",
+   "event_type": "최초승인",
+   "district_label": "경북청도",
+   "block": "",
+   "project_name": "경북청도 행복주택 및 생활혁신센터 복합개발사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672296668129000&tocId=I0000000000000001672186810498000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-869%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EA%B2%BD%EB%B6%81%EC%B2%AD%EB%8F%84%29+%29",
+   "target_index": 0,
+   "district": "경북청도",
+   "project_id": "경북청도|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672186810498000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672186810498000.txt",
+     "lines": [
+      2,
+      15
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항 규정에 따라 경북청도 공공주택건설(행복주택 및 생활혁신센터)",
+      "ㅇ 사업규모 : 공동주택 1개동(행복주택 90호, 지하1층~지상11층) 및 생활혁신센터, 기타부대시설",
+      "ㅇ 사업면적 : 5,595.83㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001743745399955000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

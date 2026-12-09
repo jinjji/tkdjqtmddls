@@ -1,0 +1,60 @@
+{
+ "district": "양주덕정2",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001483063924728000",
+   "notice_no": "국토교통부고시 제2016-1067호",
+   "date": "2017-01-02",
+   "event_type": "변경승인",
+   "district_label": "양주덕정2",
+   "block": "5BL",
+   "project_name": "양주덕정2지구 공공주택(행복주택 등)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063924728000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1067%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%29%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%3C%EB%B3%80%EA%B2%BD%3E%EC%8A%B9%EC%9D%B8+%EB%B0%8F%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C%3C%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%3E%29",
+   "target_index": 0,
+   "district": "양주덕정2",
+   "project_id": "양주덕정2|5",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-1067",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-1067호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483063924728000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483063924728000.txt",
+     "lines": [
+      29,
+      30
+     ],
+     "excerpts": [
+      "공공주택(행복주택 등)건설사업계획(변경)승인 및 지형도면고시(양주덕정2)",
+      "◉국토교통부고시제2016-1067호"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001500443010920000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001515399581029000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  }
+ ]
+}

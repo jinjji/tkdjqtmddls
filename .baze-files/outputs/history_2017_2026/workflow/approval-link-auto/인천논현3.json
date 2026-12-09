@@ -1,0 +1,48 @@
+{
+ "district": "인천논현3",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514436099137000",
+   "notice_no": "국토교통부고시 제2017-911호",
+   "date": "2017-12-29",
+   "event_type": "최초승인",
+   "district_label": "인천논현3",
+   "block": "",
+   "project_name": "인천논현3 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514436093714000&tocId=00000000000000001514436099137000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-911%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%29",
+   "target_index": 0,
+   "district": "인천논현3",
+   "project_id": "인천논현3|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514436099137000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514436099137000.txt",
+     "lines": [
+      4,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 의거 인천논현3공공주택(행복주택) 건설사업계획을 승",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 260세대, 지하1층/지상16～20층)/부대복리시설 및 지역편의시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001546910711019000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

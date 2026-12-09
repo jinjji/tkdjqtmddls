@@ -1,0 +1,546 @@
+{
+ "district": "수서역세권",
+ "target_count": 10,
+ "records": [
+  {
+   "content_id": "00000000000000001515659105163000",
+   "notice_no": "국토교통부고시 제2018-32호",
+   "date": "2018-01-15",
+   "event_type": "최초승인",
+   "district_label": "수서역세권",
+   "block": "A1BL",
+   "project_name": "수서역세권 공공주택지구 내 A1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001515659104374000&tocId=00000000000000001515659105163000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-32%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%88%98%EC%84%9C%EC%97%AD%EC%84%B8%EA%B6%8C+A1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515659105163000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515659105163000.txt",
+     "lines": [
+      9,
+      23
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(수서역세권 A1BL)",
+      "마. 사 업 규 모 : 아파트 6개동(830세대, 5~16층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 19,327.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001515659105254000",
+   "notice_no": "국토교통부고시 제2018-33호",
+   "date": "2018-01-15",
+   "event_type": "최초승인",
+   "district_label": "수서역세권",
+   "block": "A2BL",
+   "project_name": "수서역세권 공공주택지구 내 A2BL 공공주택건설사업 15",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001515659104374000&tocId=00000000000000001515659105254000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-33%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%88%98%EC%84%9C%EC%97%AD%EC%84%B8%EA%B6%8C+A2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515659105254000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515659105254000.txt",
+     "lines": [
+      9,
+      48
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(수서역세권 A1BL)",
+      "마. 사 업 규 모 : 아파트 11개동(1,080세대, 5~17층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 25,519.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001574815293015000",
+   "notice_no": "국토교통부고시 제2019-667호",
+   "date": "2019-11-28",
+   "event_type": "최초승인",
+   "district_label": "수서역세권",
+   "block": "A3BL",
+   "project_name": "수서역세권 A3블록 공동주택 건설공사 (신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001574815292395000&tocId=00000000000000001574815293015000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-667%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%88%98%EC%84%9C%EC%97%AD%EC%84%B8%EA%B6%8C+A3BL%3E%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001574815293015000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574815293015000.txt",
+     "lines": [
+      24,
+      38
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(수서역세권 A3BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(597세대, 15층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,621.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577753805471000",
+   "notice_no": "국토교통부고시 제2019-869호",
+   "date": "2020-01-02",
+   "event_type": "변경승인",
+   "district_label": "수서역세권",
+   "block": "A1BL",
+   "project_name": "수서역세권 공공주택지구 내 A1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805471000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-869%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%98%EC%84%9C%EC%97%AD%EC%84%B8%EA%B6%8C+A1BL+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 830.0,
+     "current_before": 830.0,
+     "current_after": 830.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19327.0,
+     "current_before": 19327.0,
+     "current_after": 19327.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19327.0,
+     "current_before": 19327.0,
+     "current_after": 19327.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 49066.24,
+     "current_before": 49066.24,
+     "current_after": 46138.05
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001515659105163000",
+    "notice_no": "국토교통부고시 제2018-32호",
+    "date": "2018-01-15",
+    "target_index": 0,
+    "district": "수서역세권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805471000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805471000.txt",
+     "lines": [
+      27,
+      47
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(수서역세권 A1BL 행복주택)",
+      "아파트 6개동(행복주택 830호,          아파트 6개동(행복주택 830호,",
+      "나. 사업면적(㎡)           19,327.00㎡                       좌   동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515659105163000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515659105163000.txt",
+     "lines": [
+      9,
+      23
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(수서역세권 A1BL)",
+      "마. 사 업 규 모 : 아파트 6개동(830세대, 5~16층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 19,327.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001577753805516000",
+   "notice_no": "국토교통부고시 제2019-870호",
+   "date": "2020-01-02",
+   "event_type": "변경승인",
+   "district_label": "수서역세권",
+   "block": "A2BL",
+   "project_name": "수서역세권 공공주택지구 내 A2BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805516000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-870%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%98%EC%84%9C%EC%97%AD%EC%84%B8%EA%B6%8C+A2BL+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1080.0,
+     "current_before": 1080.0,
+     "current_after": 1080.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25519.0,
+     "current_before": 25519.0,
+     "current_after": 25519.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25519.0,
+     "current_before": 25519.0,
+     "current_after": 25519.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 74331.09,
+     "current_before": 74331.09,
+     "current_after": 73422.52
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001515659105254000",
+    "notice_no": "국토교통부고시 제2018-33호",
+    "date": "2018-01-15",
+    "target_index": 0,
+    "district": "수서역세권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805516000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805516000.txt",
+     "lines": [
+      9,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(수서역세권 A2BL 행복주택)",
+      "아파트 11개동(행복주택 1,080호,        아파트 10개동(행복주택 1,080호,",
+      "나. 사업면적(㎡)              25,519.00㎡                    좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515659105254000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515659105254000.txt",
+     "lines": [
+      9,
+      48
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(수서역세권 A1BL)",
+      "마. 사 업 규 모 : 아파트 11개동(1,080세대, 5~17층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 25,519.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "수서역세권 공공주택지구",
+   "block": "A1BL",
+   "project_name": "수서역세권 공공주택지구 A1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 830.0,
+     "current_before": 830.0,
+     "current_after": 830.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19327.0,
+     "current_before": 19327.0,
+     "current_after": 19327.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19327.0,
+     "current_before": 19327.0,
+     "current_after": 19327.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 46138.05,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753805471000",
+    "notice_no": "국토교통부고시 제2019-869호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "수서역세권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      277,
+      279
+     ],
+     "excerpts": [
+      "수서역세권 공공주택",
+      "지구 내 A1BL     서울특별시 강남구 수서동, 자곡동 일                           아파트 6개동(행복주택 830호)     ’17.12.∼",
+      "19,327.00 19,327.00                                      좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805471000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805471000.txt",
+     "lines": [
+      27,
+      47
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(수서역세권 A1BL 행복주택)",
+      "아파트 6개동(행복주택 830호,          아파트 6개동(행복주택 830호,",
+      "나. 사업면적(㎡)           19,327.00㎡                       좌   동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001654667442663000",
+   "notice_no": "국토교통부고시 제2022-320호",
+   "date": "2022-06-13",
+   "event_type": "변경승인",
+   "district_label": "수서역세권",
+   "block": "A3블록",
+   "project_name": "수서역세권 A3블록 공공주택건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001654753565985000&tocId=I0000000000000001654667442663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL+%EB%93%B1+13%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 597.0,
+     "current_before": 597.0,
+     "current_after": 597.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22621.0,
+     "current_before": 22621.0,
+     "current_after": 22621.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22621.0,
+     "current_before": 22621.0,
+     "current_after": 22621.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 81386.59,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001574815293015000",
+    "notice_no": "국토교통부고시 제2019-667호",
+    "date": "2019-11-28",
+    "target_index": 0,
+    "district": "수서역세권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001654667442663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001654667442663000.txt",
+     "lines": [
+      26,
+      53
+     ],
+     "excerpts": [
+      "수서역세권A3블록",
+      "생활권 M3BL   세종특별자치시 금남면                                 (신혼희망타운 597호,                     고시일 고시일",
+      "공공주택건설사업                        22,621.00   22,621.00                    LH    변창흠    김현준"
+     ]
+    },
+    {
+     "content_id": "00000000000000001574815293015000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574815293015000.txt",
+     "lines": [
+      24,
+      38
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(수서역세권 A3BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(597세대, 15층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,621.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001657873527155000",
+   "notice_no": "국토교통부고시 제2022-426호",
+   "date": "2022-07-20",
+   "event_type": "변경승인",
+   "district_label": "수서역세권",
+   "block": "A-2블록",
+   "project_name": "수서역세권 A-2블록 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001658120103029000&tocId=I0000000000000001657873527155000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-5%EB%B8%94%EB%A1%9D+%EB%93%B1+4%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "수서역세권",
+   "project_id": "수서역세권|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1080.0,
+     "current_before": 1080.0,
+     "current_after": 1080.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25519.0,
+     "current_before": 25519.0,
+     "current_after": 25519.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25519.0,
+     "current_before": 25519.0,
+     "current_after": 25519.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 73422.52,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753805516000",
+    "notice_no": "국토교통부고시 제2019-870호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "수서역세권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001657873527155000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657873527155000.txt",
+     "lines": [
+      20,
+      22
+     ],
+     "excerpts": [
+      "수서역세권                                 아파트 10개동(행복",
+      "A-2블록 공공주택                                  1,080호) 및      LH    변창흠 김현준",
+      "서울특별시 강남구    25,519 25,519                                    '17.12.∼ '17.12.∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805516000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805516000.txt",
+     "lines": [
+      9,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(수서역세권 A2BL 행복주택)",
+      "아파트 11개동(행복주택 1,080호,        아파트 10개동(행복주택 1,080호,",
+      "나. 사업면적(㎡)              25,519.00㎡                    좌 동"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001676342038390000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001695347520434000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

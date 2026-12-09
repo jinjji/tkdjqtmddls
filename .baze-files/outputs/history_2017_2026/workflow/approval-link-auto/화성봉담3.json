@@ -1,0 +1,186 @@
+{
+ "district": "화성봉담3",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "I0000000000000001766542270069000",
+   "notice_no": "국토교통부고시 제2025-919호",
+   "date": "2025-12-31",
+   "event_type": "최초승인",
+   "district_label": "화성봉담3",
+   "block": "A-2BL",
+   "project_name": "화성봉담3 A-2BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766975729520000&tocId=I0000000000000001766542270069000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-919%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B43+A-2BL%29%29",
+   "target_index": 0,
+   "district": "화성봉담3",
+   "project_id": "화성봉담3|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766542270069000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766542270069000.txt",
+     "lines": [
+      2,
+      19
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 화성봉담3 공공주택지구 내 A-2BL 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 11개동(총 1,693세대, 지하 1층~지상 35층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 58,210.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001766542510891000",
+   "notice_no": "국토교통부고시 제2025-920호",
+   "date": "2025-12-31",
+   "event_type": "최초승인",
+   "district_label": "화성봉담3",
+   "block": "B-1BL",
+   "project_name": "화성봉담3 B-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766975729520000&tocId=I0000000000000001766542510891000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-920%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B43+B-1BL%29%29",
+   "target_index": 0,
+   "district": "화성봉담3",
+   "project_id": "화성봉담3|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766542510891000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766542510891000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 화성봉담3 공공주택지구 내 B-1BL 공공주택 건",
+      "ㅇ 사 업 규 모 : 아파트 11개동(총 815세대, 지하 2층~지상 33층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 34,437.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001766542752331000",
+   "notice_no": "국토교통부고시 제2025-921호",
+   "date": "2025-12-31",
+   "event_type": "최초승인",
+   "district_label": "화성봉담3",
+   "block": "B-3BL",
+   "project_name": "화성봉담3 B-3BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766975729520000&tocId=I0000000000000001766542752331000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-921%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B43+B-3BL%29%29",
+   "target_index": 0,
+   "district": "화성봉담3",
+   "project_id": "화성봉담3|B3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766542752331000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766542752331000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 화성봉담3 공공주택지구 내 B-3BL 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 15개동(총 1,450세대, 지하 2층~지상 35층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 54,221.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001767589625761000",
+   "notice_no": "국토교통부고시 제2026-9호",
+   "date": "2026-01-08",
+   "event_type": "최초승인",
+   "district_label": "화성봉담3",
+   "block": "A-1BL",
+   "project_name": "화성봉담3 A-1BL 공공주택 건설사업(분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767674600148000&tocId=I0000000000000001767589625761000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-9%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B43+A-1BL%29%29",
+   "target_index": 0,
+   "district": "화성봉담3",
+   "project_id": "화성봉담3|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767589625761000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767589625761000.txt",
+     "lines": [
+      2,
+      14
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 화성봉담3 공공주택지구 내 A-1BL 공공주택 건",
+      "ㅇ 사 업 면 적 : 45,211.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001767589887887000",
+   "notice_no": "국토교통부고시 제2026-10호",
+   "date": "2026-01-08",
+   "event_type": "최초승인",
+   "district_label": "화성봉담3",
+   "block": "A-3BL",
+   "project_name": "화성봉담3 A-3BL 공공주택 건설사업(분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767674600148000&tocId=I0000000000000001767589887887000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-10%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B43+A-3BL%29%29",
+   "target_index": 0,
+   "district": "화성봉담3",
+   "project_id": "화성봉담3|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767589887887000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767589887887000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 화성봉담3 공공주택지구 내 A-3BL 공공주택 건",
+      "ㅇ 사 업 규 모 : 공동주택 14개동(분양전환공공임대 1,231세대, 7～35층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 48,152.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

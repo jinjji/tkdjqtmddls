@@ -1,0 +1,127 @@
+{
+ "district": "청주우암",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806852000",
+   "notice_no": "국토교통부고시 제2019-911호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "청주우암",
+   "block": "",
+   "project_name": "청주우암 청춘허브센터 복합개발사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806852000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-911%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%B2%AD%EC%A3%BC%EC%9A%B0%EC%95%94+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "청주우암",
+   "project_id": "청주우암|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806852000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806852000.txt",
+     "lines": [
+      34,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(청주우암 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 120세대, 15층) 및 청춘허브센터",
+      "ㅇ 사 업 면 적 : 3,033.10㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609824000596000",
+   "notice_no": "국토교통부고시 제2020-1178호",
+   "date": "2021-01-06",
+   "event_type": "변경승인",
+   "district_label": "청주우암",
+   "block": "",
+   "project_name": "청주우암 청춘허브센터 복합개발사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824000596000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1178%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EC%B2%AD%EC%A3%BC%EC%9A%B0%EC%95%94+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "청주우암",
+   "project_id": "청주우암|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 120.0,
+     "current_before": 120.0,
+     "current_after": 120.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3033.1,
+     "current_before": 3033.1,
+     "current_after": 3033.1
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3033.1,
+     "current_before": 3033.1,
+     "current_after": 3033.1
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15612.32,
+     "current_before": 15612.32,
+     "current_after": 14857.36
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753806852000",
+    "notice_no": "국토교통부고시 제2019-911호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "청주우암"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824000596000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824000596000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경 승인(청주우암 행복주택)",
+      "120세대, 15층) 및",
+      "나. 사업면적(m²)              3,033.10                  좌동                   -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806852000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806852000.txt",
+     "lines": [
+      34,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(청주우암 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 120세대, 15층) 및 청춘허브센터",
+      "ㅇ 사 업 면 적 : 3,033.10㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

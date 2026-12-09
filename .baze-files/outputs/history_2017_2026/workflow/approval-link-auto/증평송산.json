@@ -1,0 +1,138 @@
+{
+ "district": "증평송산",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001574323510218000",
+   "notice_no": "국토교통부고시 제2019-658호",
+   "date": "2019-11-25",
+   "event_type": "최초승인",
+   "district_label": "증평송산",
+   "block": "A-5BL",
+   "project_name": "증평송산지구 국민임대주택단지 내 A-5BL 공공주택(국민임대)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001574323508310000&tocId=00000000000000001574323510218000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-658%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%A6%9D%ED%8F%89%EC%86%A1%EC%82%B0+A-5BL%3E%29",
+   "target_index": 0,
+   "district": "증평송산",
+   "project_id": "증평송산|A5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001574323510218000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574323510218000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(국민임대)건설사업계획 승인 및 지형도면(증평송산 A-5BL)",
+      "마. 사 업 규 모 : 아파트 4개동(국민임대 605세대, 10~24층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 15,074.0㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "event_type": "변경승인",
+   "district_label": "증평송산",
+   "block": "A-5BL",
+   "project_name": "증평송산 A-5BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "증평송산",
+   "project_id": "증평송산|A5",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 605.0,
+     "current_before": 605.0,
+     "current_after": 605.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15074.0,
+     "current_before": 15074.0,
+     "current_after": 15074.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15074.0,
+     "current_before": 15074.0,
+     "current_after": 15074.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 47464.01,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001574323510218000",
+    "notice_no": "국토교통부고시 제2019-658호",
+    "date": "2019-11-25",
+    "target_index": 0,
+    "district": "증평송산"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      92,
+      94
+     ],
+     "excerpts": [
+      "증평송산 A-5BL",
+      "충청북도 증평군 증평읍                            아파트 4개동(국민임대 605세대, 86,812,810 `19.12",
+      "9      공공주택건설사업                   15,074.0       15,074.0"
+     ]
+    },
+    {
+     "content_id": "00000000000000001574323510218000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574323510218000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(국민임대)건설사업계획 승인 및 지형도면(증평송산 A-5BL)",
+      "마. 사 업 규 모 : 아파트 4개동(국민임대 605세대, 10~24층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 15,074.0㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001484554098532000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001574323510146000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

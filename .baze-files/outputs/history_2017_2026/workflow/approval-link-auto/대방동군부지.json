@@ -1,0 +1,43 @@
+{
+ "district": "대방동군부지",
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "I0000000000000001735027272800000",
+   "notice_no": "국토교통부고시 제2024-949호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "대방동군부지",
+   "block": "A-1BL",
+   "project_name": "대방동군부지 A-1BL 공공주택건설사업 (통합공공임대, 분양전환형 공공임대, 일반분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735027272800000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-949%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "대방동군부지",
+   "project_id": "대방동군부지|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735027272800000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735027272800000.txt",
+     "lines": [
+      6,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대방동군부지 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(총 1,326세대, 지상 19~29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 43,073.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

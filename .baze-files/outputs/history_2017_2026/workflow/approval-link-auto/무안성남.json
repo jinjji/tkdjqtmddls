@@ -1,0 +1,127 @@
+{
+ "district": "무안성남",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001672016993722000",
+   "notice_no": "국토교통부고시 제2022-844호",
+   "date": "2022-12-29",
+   "event_type": "최초승인",
+   "district_label": "무안성남",
+   "block": "",
+   "project_name": "무안성남 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672130917520000&tocId=I0000000000000001672016993722000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-844%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%AC%B4%EC%95%88%EC%84%B1%EB%82%A8%29%29",
+   "target_index": 0,
+   "district": "무안성남",
+   "project_id": "무안성남|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672016993722000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672016993722000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 무안성남 공공주택(통합공공임대) 건설사업 계획을 승인하였기에 다",
+      "ㅇ 사 업 규 모 : 아파트 1개동(통합공공임대주택 99세대, 12층) 및 부대 복리시설",
+      "ㅇ 사 업 면 적 : 2,264.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001766134536846000",
+   "notice_no": "국토교통부고시 제2025-824호",
+   "date": "2025-12-24",
+   "event_type": "변경승인",
+   "district_label": "무안성남",
+   "block": "",
+   "project_name": "무안성남 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766391536861000&tocId=I0000000000000001766134536846000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-824%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "무안성남",
+   "project_id": "무안성남|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 99.0,
+     "current_before": 99.0,
+     "current_after": 99.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2264.0,
+     "current_before": 2264.0,
+     "current_after": 2264.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2264.0,
+     "current_before": 2264.0,
+     "current_after": 2264.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7909.55,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001672016993722000",
+    "notice_no": "국토교통부고시 제2022-844호",
+    "date": "2022-12-29",
+    "target_index": 0,
+    "district": "무안성남"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766134536846000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766134536846000.txt",
+     "lines": [
+      32,
+      34
+     ],
+     "excerpts": [
+      "무안성남                                  1개동(통합공공임대",
+      "공공주택 건설사업                                99세대, 12층) 및",
+      "무안읍 성남리 2,264.00   2,264.00                                    고시일~       고시일~"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001672016993722000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672016993722000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 무안성남 공공주택(통합공공임대) 건설사업 계획을 승인하였기에 다",
+      "ㅇ 사 업 규 모 : 아파트 1개동(통합공공임대주택 99세대, 12층) 및 부대 복리시설",
+      "ㅇ 사 업 면 적 : 2,264.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

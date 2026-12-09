@@ -1,0 +1,420 @@
+{
+ "district": "의왕초평",
+ "target_count": 7,
+ "records": [
+  {
+   "content_id": "00000000000000001514855170035000",
+   "notice_no": "국토교통부고시 제2017-930호",
+   "date": "2018-01-03",
+   "event_type": "최초승인",
+   "district_label": "의왕초평",
+   "block": "A-4BL",
+   "project_name": "의왕초평 기업형임대주택 공급촉진지구내 내 A-4BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170035000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-930%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%98%EC%99%95%EC%B4%88%ED%8F%89+A-4BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "의왕초평",
+   "project_id": "의왕초평|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855170035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170035000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(의왕초평 A-4BL)",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 225세대 12～16층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 5,284.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001575512844242000",
+   "notice_no": "국토교통부고시 제2019-702호",
+   "date": "2019-12-06",
+   "event_type": "최초승인",
+   "district_label": "의왕초평",
+   "block": "A3BL",
+   "project_name": "의왕초평 A3BL(신혼희망타운) 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575512843231000&tocId=00000000000000001575512844242000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-702%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%99%95%EC%B4%88%ED%8F%89+A3BL%3E%29",
+   "target_index": 0,
+   "district": "의왕초평",
+   "project_id": "의왕초평|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001575512844242000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575512844242000.txt",
+     "lines": [
+      18,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(의왕초평 A3BL)",
+      "ㅇ 사 업 규 모 : 아파트 14개동(신혼희망타운 981세대, 12~25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 41,389.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001575512844277000",
+   "notice_no": "국토교통부고시 제2019-703호",
+   "date": "2019-12-06",
+   "event_type": "승인취소",
+   "district_label": "의왕초평",
+   "block": "A-4BL",
+   "project_name": "의왕초평 기업형임대주택 공급촉진지구 내 A-4BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575512843231000&tocId=00000000000000001575512844277000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-703%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EC%9D%98%EC%99%95%EC%B4%88%ED%8F%89+A-4BL%3E%29",
+   "target_index": 0,
+   "district": "의왕초평",
+   "project_id": "의왕초평|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2017-930호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001514855170035000",
+    "notice_no": "국토교통부고시 제2017-930호",
+    "date": "2018-01-03",
+    "target_index": 0,
+    "district": "의왕초평"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001575512844277000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575512844277000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(의왕초평 A3BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514855170035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170035000.txt",
+     "lines": [
+      11,
+      11
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(의왕초평 A-4BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001606110948490000",
+   "notice_no": "국토교통부고시 제2020-830호",
+   "date": "2020-11-25",
+   "event_type": "변경승인",
+   "district_label": "의왕초평",
+   "block": "A3BL",
+   "project_name": "의왕초평 A3BL(신혼희망타운) 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001606110947975000&tocId=00000000000000001606110948490000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-830%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%98%EC%99%95%EC%B4%88%ED%8F%89+A3BL%29",
+   "target_index": 0,
+   "district": "의왕초평",
+   "project_id": "의왕초평|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 981.0,
+     "current_before": 981.0,
+     "current_after": 981.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41389.0,
+     "current_before": 41389.0,
+     "current_after": 41389.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41389.0,
+     "current_before": 41389.0,
+     "current_after": 41389.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 125707.32,
+     "current_before": 125707.32,
+     "current_after": 126.505
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001575512844242000",
+    "notice_no": "국토교통부고시 제2019-702호",
+    "date": "2019-12-06",
+    "target_index": 0,
+    "district": "의왕초평"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001606110948490000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606110948490000.txt",
+     "lines": [
+      27,
+      46
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(의왕초평 A3BL)",
+      "마. 사업규모        (신혼희망타운[공분·행복] 981세대,              좌 동                     -",
+      "나. 사업면적(㎡)              41,389.00                  좌 동                   -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001575512844242000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575512844242000.txt",
+     "lines": [
+      18,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(의왕초평 A3BL)",
+      "ㅇ 사 업 규 모 : 아파트 14개동(신혼희망타운 981세대, 12~25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 41,389.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703049829254000",
+   "notice_no": "국토교통부고시 제2023-826호",
+   "date": "2023-12-26",
+   "event_type": "최초승인",
+   "district_label": "의왕초평",
+   "block": "A-4BL",
+   "project_name": "의왕초평 A-4BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703150941483000&tocId=I0000000000000001703049829254000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-826%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%9D%98%EC%99%95%EC%B4%88%ED%8F%89+A-4BL%29+%29",
+   "target_index": 0,
+   "district": "의왕초평",
+   "project_id": "의왕초평|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2019-703호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703049829254000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703049829254000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택특별법』제35조제1항에 따라 의왕초평 A-4BL 공공주택건설 사업계획을 승인하였기에",
+      "마. 사 업 규 모 : 아파트 5개동(381세대, 지하2층∼지상12층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 15,256.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735026551260000",
+   "notice_no": "국토교통부고시 제2024-937호",
+   "date": "2024-12-30",
+   "event_type": "변경승인",
+   "district_label": "의왕초평",
+   "block": "A-4BL",
+   "project_name": "의왕초평 A-4BL 민간참여 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735026551260000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-937%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "의왕초평",
+   "project_id": "의왕초평|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 381.0,
+     "current_before": 381.0,
+     "current_after": 381.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15256.0,
+     "current_before": 15256.0,
+     "current_after": 15256.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15256.0,
+     "current_before": 15256.0,
+     "current_after": 15256.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 34026.42,
+     "current_before": 34026.42,
+     "current_after": 33160.43
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703049829254000",
+    "notice_no": "국토교통부고시 제2023-826호",
+    "date": "2023-12-26",
+    "target_index": 0,
+    "district": "의왕초평"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735026551260000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735026551260000.txt",
+     "lines": [
+      2,
+      41
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 의왕초평 A-4BL 민간참여 공공주택건설 사업계획을 변",
+      "아파트 5개동 (381세대,        아파트 3개동 (381세대,     최고층수",
+      "나. 사 업 면 적(㎡)         15,256.00              좌 동                -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703049829254000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703049829254000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택특별법』제35조제1항에 따라 의왕초평 A-4BL 공공주택건설 사업계획을 승인하였기에",
+      "마. 사 업 규 모 : 아파트 5개동(381세대, 지하2층∼지상12층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 15,256.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001769497015239000",
+   "notice_no": "국토교통부고시 제2026-59호",
+   "date": "2026-01-30",
+   "event_type": "변경승인",
+   "district_label": "의왕초평",
+   "block": "A-4BL",
+   "project_name": "의왕초평 A-4BL 민간참여 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001769587129987000&tocId=I0000000000000001769497015239000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-59%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%98%EC%99%95%EC%B4%88%ED%8F%89+A-4BL%29%29",
+   "target_index": 0,
+   "district": "의왕초평",
+   "project_id": "의왕초평|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 381.0,
+     "current_before": 381.0,
+     "current_after": 381.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15256.0,
+     "current_before": 15256.0,
+     "current_after": 15256.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15256.0,
+     "current_before": 15256.0,
+     "current_after": 15256.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33160.43,
+     "current_before": 33160.43,
+     "current_after": 33046.62
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001735026551260000",
+    "notice_no": "국토교통부고시 제2024-937호",
+    "date": "2024-12-30",
+    "target_index": 0,
+    "district": "의왕초평"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001769497015239000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001769497015239000.txt",
+     "lines": [
+      2,
+      40
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 의왕초평 A-4BL 민간참여 공공주택건설 사업계획을 변경승인",
+      "아파트 3개동 (381세대,",
+      "나. 사업면적(㎡)                   15,256.00               좌 동              -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001735026551260000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735026551260000.txt",
+     "lines": [
+      2,
+      41
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 의왕초평 A-4BL 민간참여 공공주택건설 사업계획을 변",
+      "아파트 5개동 (381세대,        아파트 3개동 (381세대,     최고층수",
+      "나. 사 업 면 적(㎡)         15,256.00              좌 동                -"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

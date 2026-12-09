@@ -1,0 +1,127 @@
+{
+ "district": "인천부평",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001640215969260000",
+   "notice_no": "국토교통부고시 제2021-1408호",
+   "date": "2021-12-28",
+   "event_type": "최초승인",
+   "district_label": "인천부평",
+   "block": "",
+   "project_name": "인천부평 도시재생뉴딜 복합개발사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640336816365000&tocId=I0000000000000001640215969260000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EC%9D%B8%EC%B2%9C%EB%B6%80%ED%8F%89%29",
+   "target_index": 0,
+   "district": "인천부평",
+   "project_id": "인천부평|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640215969260000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640215969260000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설(행복주택) 사업계획 승인 및 지형도면 등 고시(인천부평)",
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 인천부평 공공주택(행복350호) 건설사업 계획을 승인하고,",
+      "ㅇ 사 업 면 적 : 8,494.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001752651949881000",
+   "notice_no": "국토교통부고시 제2025-399호",
+   "date": "2025-07-21",
+   "event_type": "변경승인",
+   "district_label": "인천부평",
+   "block": "",
+   "project_name": "인천부평 도시재생뉴딜 복합개발사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001752736750311000&tocId=I0000000000000001752651949881000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-399%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "인천부평",
+   "project_id": "인천부평|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 350.0,
+     "current_before": 350.0,
+     "current_after": 350.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8494.0,
+     "current_before": 8494.0,
+     "current_after": 8494.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8494.0,
+     "current_before": 8494.0,
+     "current_after": 8494.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41669.38,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640215969260000",
+    "notice_no": "국토교통부고시 제2021-1408호",
+    "date": "2021-12-28",
+    "target_index": 0,
+    "district": "인천부평"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001752651949881000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001752651949881000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 인천부평 등 3개소의 공공주택건설(행복주택) 사업계획을",
+      "복합개발사업                                            350세대, 3층~19층) 부평구 청장            '25.06.    '27.12.",
+      "부평동 65-17번지   8,494.00    8,494.00"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640215969260000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640215969260000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설(행복주택) 사업계획 승인 및 지형도면 등 고시(인천부평)",
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 인천부평 공공주택(행복350호) 건설사업 계획을 승인하고,",
+      "ㅇ 사 업 면 적 : 8,494.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

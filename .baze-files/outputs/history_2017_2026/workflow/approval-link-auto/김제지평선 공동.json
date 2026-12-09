@@ -1,0 +1,48 @@
+{
+ "district": "김제지평선 공동",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001638775648302000",
+   "notice_no": "국토교통부고시 제2021-1322호",
+   "date": "2021-12-09",
+   "event_type": "최초승인",
+   "district_label": "김제지평선 공동",
+   "block": "1-2BL",
+   "project_name": "김제지평선 공동1-2BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001638869576978000&tocId=I0000000000000001638775648302000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B9%80%EC%A0%9C%EC%A7%80%ED%8F%89%EC%84%A0+%EA%B3%B5%EB%8F%991-2BL%29",
+   "target_index": 0,
+   "district": "김제지평선 공동",
+   "project_id": "김제지평선 공동|12",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001638775648302000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001638775648302000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김제지평선 공동1-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(행복주택 120세대, 14층 이하) 및 부대‧복리시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001675760118926000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "district": "부산강서",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001483402400830000",
+   "notice_no": "국토교통부고시 제2016-1041호",
+   "date": "2017-01-04",
+   "event_type": "최초승인",
+   "district_label": "부산강서",
+   "block": "",
+   "project_name": "부산강서지구 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483402370190000&tocId=00000000000000001483402400830000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1041%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EA%B0%95%EC%84%9C%3E%29",
+   "target_index": 0,
+   "district": "부산강서",
+   "project_id": "부산강서|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483402400830000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483402400830000.txt",
+     "lines": [
+      15,
+      31
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인(부산강서)",
+      "마. 사 업 규 모 : 아파트 1개동(행복주택 40세대, 지상7층) 및 부대․복리시설,",
+      "나. 사 업 면 적 : 1,274.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001538024781616000",
+   "notice_no": "국토교통부고시 제2018-567호",
+   "date": "2018-09-27",
+   "event_type": "변경승인",
+   "district_label": "부산강서",
+   "block": "",
+   "project_name": "부산강서지구 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001537492231063000&tocId=00000000000000001538024781616000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-567%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%B6%80%EC%82%B0%EA%B0%95%EC%84%9C%E3%80%89%29",
+   "target_index": 0,
+   "district": "부산강서",
+   "project_id": "부산강서|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 40.0,
+     "current_before": 40.0,
+     "current_after": 40.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1274.0,
+     "current_before": 1274.0,
+     "current_after": 1274.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1274.0,
+     "current_before": 1274.0,
+     "current_after": 1274.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2003.53,
+     "current_before": 2003.53,
+     "current_after": 1993.9
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001483402400830000",
+    "notice_no": "국토교통부고시 제2016-1041호",
+    "date": "2017-01-04",
+    "target_index": 0,
+    "district": "부산강서"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001538024781616000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538024781616000.txt",
+     "lines": [
+      3,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(부산강서)",
+      "아파트 1개동(행복주택 40세대,",
+      "나. 사업면적(㎡)                  1,274.00              좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001483402400830000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483402400830000.txt",
+     "lines": [
+      15,
+      31
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인(부산강서)",
+      "마. 사 업 규 모 : 아파트 1개동(행복주택 40세대, 지상7층) 및 부대․복리시설,",
+      "나. 사 업 면 적 : 1,274.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

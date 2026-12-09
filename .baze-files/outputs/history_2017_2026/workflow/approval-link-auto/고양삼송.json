@@ -1,0 +1,329 @@
+{
+ "district": "고양삼송",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001546560843244000",
+   "notice_no": "국토교통부고시 제2018-1016호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "고양삼송",
+   "block": "A-11-2BL",
+   "project_name": "고양삼송 A-11-2BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843244000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1016%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B3%A0%EC%96%91%EC%82%BC%EC%86%A1+A-11-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "고양삼송",
+   "project_id": "고양삼송|A112",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843244000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843244000.txt",
+     "lines": [
+      20,
+      34
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양삼송 A-11-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(777세대, 4∼9층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,007.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001575271317518000",
+   "notice_no": "국토교통부고시 제2019-693호",
+   "date": "2019-12-04",
+   "event_type": "변경승인",
+   "district_label": "고양삼송",
+   "block": "A-11-2BL",
+   "project_name": "고양삼송 A-11-2BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575271316651000&tocId=00000000000000001575271317518000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-693%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%82%BC%EC%86%A1+A-11-2BL%3E%29",
+   "target_index": 0,
+   "district": "고양삼송",
+   "project_id": "고양삼송|A112",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 777.0,
+     "current_before": null,
+     "current_after": 777.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22007.0,
+     "current_before": 22007.0,
+     "current_after": 22007.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22007.0,
+     "current_before": 22007.0,
+     "current_after": 22007.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 51252.44,
+     "current_before": 51252.44,
+     "current_after": 49873.82
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546560843244000",
+    "notice_no": "국토교통부고시 제2018-1016호",
+    "date": "2019-01-07",
+    "target_index": 0,
+    "district": "고양삼송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001575271317518000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575271317518000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양삼송 A-11-2BL)",
+      "나. 사업면적(㎡)                22,007.00                    좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546560843244000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843244000.txt",
+     "lines": [
+      20,
+      34
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양삼송 A-11-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(777세대, 4∼9층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,007.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001577925522470000",
+   "notice_no": "국토교통부고시 제2019-873호",
+   "date": "2020-01-03",
+   "event_type": "최초승인",
+   "district_label": "고양삼송",
+   "block": "A-24BL",
+   "project_name": "고양삼송 A-24BL 민간참여 공공주택건설사업(중소기업전용주택, 행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925522470000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-873%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%82%BC%EC%86%A1+A-24BL%3E%29",
+   "target_index": 0,
+   "district": "고양삼송",
+   "project_id": "고양삼송|A24",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925522470000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925522470000.txt",
+     "lines": [
+      33,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양삼송 A-24BL)",
+      "ㅇ 사 업 규 모 : 아파트 16개동(행복주택 947세대, 5층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 37,510.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001590733662801000",
+   "notice_no": "국토교통부고시 제2020-424호",
+   "date": "2020-06-02",
+   "event_type": "변경승인",
+   "district_label": "고양삼송",
+   "block": "A-11-2BL",
+   "project_name": "고양삼송 A-11-2BL 공공주택건설사업(행복)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590733660162000&tocId=00000000000000001590733662801000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-424%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%82%BC%EC%86%A1+A-11-2BL%3E%29",
+   "target_index": 0,
+   "district": "고양삼송",
+   "project_id": "고양삼송|A112",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 777.0,
+     "current_before": null,
+     "current_after": 777.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22007.0,
+     "current_before": 22007.0,
+     "current_after": 22007.1
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22007.0,
+     "current_before": 22007.0,
+     "current_after": 22007.1
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 49873.82,
+     "current_before": 49873.82,
+     "current_after": 50486.99
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001575271317518000",
+    "notice_no": "국토교통부고시 제2019-693호",
+    "date": "2019-12-04",
+    "target_index": 0,
+    "district": "고양삼송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590733662801000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590733662801000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양삼송 A-11-2BL)",
+      "나. 사업면적(㎡)                       22,007.00                 22,007.10             증 0.10"
+     ]
+    },
+    {
+     "content_id": "00000000000000001575271317518000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575271317518000.txt",
+     "lines": [
+      3,
+      22
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양삼송 A-11-2BL)",
+      "마. 사업규모           (행복 777세대, 7~9층 이하)          (행복 777세대, 7~10층 이하)",
+      "나. 사업면적(㎡)                22,007.00                    좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001596586359248000",
+   "notice_no": "국토교통부고시 제2020-1036호",
+   "date": "2020-08-06",
+   "event_type": "변경승인",
+   "district_label": "고양삼송",
+   "block": "A-24BL",
+   "project_name": "고양삼송 A-24BL 민간참여 공공주택건설사업(중소기업전용주택, 행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001596586358508000&tocId=00000000000000001596586359248000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1036%ED%98%B8%28%EB%AF%BC%EA%B0%84%EC%B0%B8%EC%97%AC+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%82%BC%EC%86%A1+A-24BL%3E%29",
+   "target_index": 0,
+   "district": "고양삼송",
+   "project_id": "고양삼송|A24",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 947.0,
+     "current_before": 947.0,
+     "current_after": 947.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37510.0,
+     "current_before": 37510.0,
+     "current_after": 37486.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37510.0,
+     "current_before": 37510.0,
+     "current_after": 37486.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 65800.48,
+     "current_before": 65800.48,
+     "current_after": 65914.56
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577925522470000",
+    "notice_no": "국토교통부고시 제2019-873호",
+    "date": "2020-01-03",
+    "target_index": 0,
+    "district": "고양삼송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001596586359248000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001596586359248000.txt",
+     "lines": [
+      33,
+      73
+     ],
+     "excerpts": [
+      "민간참여 공공주택건설 사업계획 승인(고양삼송 A-24BL)",
+      "마. 사업규모           (행복주택 947세대, 5층 이하)                   좌동                 -",
+      "나. 사업면적(㎡)                 37,510.00                37.486.80           감 23.2"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925522470000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925522470000.txt",
+     "lines": [
+      33,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양삼송 A-24BL)",
+      "ㅇ 사 업 규 모 : 아파트 16개동(행복주택 947세대, 5층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 37,510.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

@@ -1,0 +1,53 @@
+{
+ "district": "군관사(대방) 위탁개발사업",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001609824000907000",
+   "notice_no": "국토교통부고시 제2020-1188호",
+   "date": "2021-01-06",
+   "event_type": "최초승인",
+   "district_label": "군관사(대방)위탁개발사업",
+   "block": "",
+   "project_name": "군관사(대방)위탁개발사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824000907000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1188%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B5%B0%EA%B4%80%EC%82%AC%28%EB%8C%80%EB%B0%A9%29%EC%9C%84%ED%83%81%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%29",
+   "target_index": 0,
+   "district": "군관사(대방) 위탁개발사업",
+   "project_id": "군관사(대방) 위탁개발사업|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824000907000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824000907000.txt",
+     "lines": [
+      3,
+      16
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(군관사(대방)위탁개발사업)",
+      "나. 사업면적(m²)                         10,706.60               -"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001677811093017000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001766454282363000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

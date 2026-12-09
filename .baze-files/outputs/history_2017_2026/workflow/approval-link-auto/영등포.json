@@ -1,0 +1,43 @@
+{
+ "district": "영등포",
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "I0000000000000001734928960378000",
+   "notice_no": "국토교통부고시 제2024-880호",
+   "date": "2024-12-30",
+   "event_type": "최초승인",
+   "district_label": "영등포",
+   "block": "A-1BL",
+   "project_name": "서울영등포 공공주택지구 A-1BL 공동주택 건설사업 (통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001734928960378000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-880%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "영등포",
+   "project_id": "영등포|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001734928960378000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734928960378000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 서울영등포 공공주택 건설사업(통합공공임대) 사업 계획",
+      "마. 사 업 규 모 : 아파트 1개동 (통합공공임대 370세대, 지상6층～지상26층) 및",
+      "나. 사 업 면 적 : 1,974.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

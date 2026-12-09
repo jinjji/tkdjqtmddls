@@ -1,0 +1,114 @@
+{
+ "district": "대전죽동2",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "I0000000000000001767083741101000",
+   "notice_no": "국토교통부고시 제2025-992호",
+   "date": "2026-01-07",
+   "event_type": "최초승인",
+   "district_label": "대전죽동2",
+   "block": "A-2BL",
+   "project_name": "대전죽동2 A-2BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767083741101000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EC%A0%84%EC%A3%BD%EB%8F%992+A-2BL%29%29",
+   "target_index": 0,
+   "district": "대전죽동2",
+   "project_id": "대전죽동2|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767083741101000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767083741101000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 대전죽동2 공공주택지구 내 A-2BL 공공주택 건설",
+      "ㅇ 사 업 규 모 : 공동주택 11개동(통합공공임대, 1,610세대, 8～28층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 49,769.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001767084392392000",
+   "notice_no": "국토교통부고시 제2025-993호",
+   "date": "2026-01-07",
+   "event_type": "최초승인",
+   "district_label": "대전죽동2",
+   "block": "S-1BL",
+   "project_name": "대전죽동2 S-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767084392392000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-993%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EC%A0%84%EC%A3%BD%EB%8F%992+S-1BL%29%29",
+   "target_index": 0,
+   "district": "대전죽동2",
+   "project_id": "대전죽동2|S1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767084392392000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767084392392000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 대전죽동2 S-1BL 공공주택 건설사업(공공분양)",
+      "ㅇ 사 업 규 모 : 공동주택 12개동(공공분양 871세대, 10～29층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 36,881.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001767084958521000",
+   "notice_no": "국토교통부고시 제2025-998호",
+   "date": "2026-01-07",
+   "event_type": "최초승인",
+   "district_label": "대전죽동2",
+   "block": "A-1BL",
+   "project_name": "대전죽동2 A-1BL 공공주택 건설사업(공공분양/분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767084958521000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-998%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EC%A0%84%EC%A3%BD%EB%8F%992+A-1BL%29%29",
+   "target_index": 0,
+   "district": "대전죽동2",
+   "project_id": "대전죽동2|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767084958521000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767084958521000.txt",
+     "lines": [
+      2,
+      13
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항의 규정에 따라 대전죽동2 공공주택지구 내 A-1BL 공공주택 건설",
+      "ㅇ 사 업 면 적 : 29,998.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

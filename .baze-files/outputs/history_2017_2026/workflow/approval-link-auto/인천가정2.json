@@ -1,0 +1,666 @@
+{
+ "district": "인천가정2",
+ "target_count": 12,
+ "records": [
+  {
+   "content_id": "00000000000000001577753805763000",
+   "notice_no": "국토교통부고시 제2019-878호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "인천가정2",
+   "block": "A-3BL",
+   "project_name": "인천가정2 A-3BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805763000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-878%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-3BL%3E%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805763000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805763000.txt",
+     "lines": [
+      16,
+      30
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천가정2 A-3BL)",
+      "ㅇ 사 업 규 모 : 아파트 2동(행복주택 246세대, 20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 6,500.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001607329385313000",
+   "notice_no": "국토교통부고시 제2020-891호",
+   "date": "2020-12-09",
+   "event_type": "최초승인",
+   "district_label": "인천가정2",
+   "block": "A-1BL",
+   "project_name": "인천가정 A-1BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001607329384812000&tocId=00000000000000001607329385313000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-891%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952%EC%A7%80%EA%B5%AC+A-1BL%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001607329385313000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001607329385313000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천가정2지구 A-1BL)",
+      "아파트 5개동(행복주택 510세대 19층 이하) 및",
+      "나. 사업면적(m²)                            13,915.00                 -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001608531665052000",
+   "notice_no": "국토교통부고시 제2020-1020호",
+   "date": "2020-12-23",
+   "event_type": "최초승인",
+   "district_label": "인천가정2",
+   "block": "A-2BL",
+   "project_name": "인천가정2 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531665052000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1020%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-2BL%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608531665052000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531665052000.txt",
+     "lines": [
+      20,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천가정2 A-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(신혼희망타운 803세대, 803호, 13∼20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 35,686.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001622093452908000",
+   "notice_no": "국토교통부고시 제2021-829호",
+   "date": "2021-06-01",
+   "event_type": "변경승인",
+   "district_label": "인천가정2",
+   "block": "A-3BL",
+   "project_name": "인천가정2 A-3BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001622187235725000&tocId=I0000000000000001622093452908000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-3BL%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 246.0,
+     "current_before": 246.0,
+     "current_after": 246.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6500.0,
+     "current_before": 6500.0,
+     "current_after": 6500.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6500.0,
+     "current_before": 6500.0,
+     "current_after": 6500.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15751.0,
+     "current_before": 15751.0,
+     "current_after": 16385.82
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753805763000",
+    "notice_no": "국토교통부고시 제2019-878호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "인천가정2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001622093452908000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001622093452908000.txt",
+     "lines": [
+      3,
+      29
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천가정2 A-3BL)",
+      "아파트 2개동(행복 246호, 최고    아파트 2개동(행복 246호, 최고",
+      "나. 사업면적(m²)            6,500.00               좌동                -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805763000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805763000.txt",
+     "lines": [
+      16,
+      30
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천가정2 A-3BL)",
+      "ㅇ 사 업 규 모 : 아파트 2동(행복주택 246세대, 20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 6,500.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001631238863930000",
+   "notice_no": "국토교통부고시 제2021-1085호",
+   "date": "2021-09-15",
+   "event_type": "변경승인",
+   "district_label": "인천가정2 공공택지지구",
+   "block": "A-1BL",
+   "project_name": "인천가정 A-1BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001631514062536000&tocId=I0000000000000001631238863930000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952%EC%A7%80%EA%B5%AC+A-1BL%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 510.0,
+     "current_before": 510.0,
+     "current_after": 510.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13915.0,
+     "current_before": 13915.0,
+     "current_after": 13915.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13915.0,
+     "current_before": 13915.0,
+     "current_after": 13915.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 36668.63,
+     "current_before": 36668.63,
+     "current_after": 36678.71
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001607329385313000",
+    "notice_no": "국토교통부고시 제2020-891호",
+    "date": "2020-12-09",
+    "target_index": 0,
+    "district": "인천가정2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001631238863930000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001631238863930000.txt",
+     "lines": [
+      3,
+      28
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (인천가정2지구 A-1BL)",
+      "마. 사업규모             (행복주택 510세대 19층 이하)           좌동",
+      "나. 사업면적(㎡)                13,915.00               좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001607329385313000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001607329385313000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천가정2지구 A-1BL)",
+      "아파트 5개동(행복주택 510세대 19층 이하) 및",
+      "나. 사업면적(m²)                            13,915.00                 -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001667199355526000",
+   "notice_no": "국토교통부고시 제2022-625호",
+   "date": "2022-11-03",
+   "event_type": "변경승인",
+   "district_label": "인천가정2",
+   "block": "A-1BL",
+   "project_name": "인천가정2 A-1BL 공공주택 (행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001667279462890000&tocId=I0000000000000001667199355526000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%95%84%EC%82%B0%ED%83%95%EC%A0%95+2-A14BL+%EB%93%B1+3%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 510.0,
+     "current_before": 510.0,
+     "current_after": 510.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13915.0,
+     "current_before": 13915.0,
+     "current_after": 13915.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13915.0,
+     "current_before": 13915.0,
+     "current_after": 13915.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 36678.71,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001631238863930000",
+    "notice_no": "국토교통부고시 제2021-1085호",
+    "date": "2021-09-15",
+    "target_index": 0,
+    "district": "인천가정2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001667199355526000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001667199355526000.txt",
+     "lines": [
+      22,
+      25
+     ],
+     "excerpts": [
+      "인천가정2                                                    아파트 5개동",
+      "A-1BL 인천가정2                                                (510호,                 사장",
+      "2 공공주택 공공주택 13,915.00        좌동        13,915.00    좌동                     LH   김현준 직무대행   ∼       좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001631238863930000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001631238863930000.txt",
+     "lines": [
+      3,
+      28
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (인천가정2지구 A-1BL)",
+      "마. 사업규모             (행복주택 510세대 19층 이하)           좌동",
+      "나. 사업면적(㎡)                13,915.00               좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001667199355526000",
+   "notice_no": "국토교통부고시 제2022-625호",
+   "date": "2022-11-03",
+   "event_type": "변경승인",
+   "district_label": "인천가정2",
+   "block": "A-3BL",
+   "project_name": "인천가정2 A-3BL 공공주택 (행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001667279462890000&tocId=I0000000000000001667199355526000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%95%84%EC%82%B0%ED%83%95%EC%A0%95+2-A14BL+%EB%93%B1+3%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 1,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 246.0,
+     "current_before": 246.0,
+     "current_after": 246.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6500.0,
+     "current_before": 6500.0,
+     "current_after": 6500.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6500.0,
+     "current_before": 6500.0,
+     "current_after": 6500.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16385.82,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001622093452908000",
+    "notice_no": "국토교통부고시 제2021-829호",
+    "date": "2021-06-01",
+    "target_index": 0,
+    "district": "인천가정2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001667199355526000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001667199355526000.txt",
+     "lines": [
+      22,
+      32
+     ],
+     "excerpts": [
+      "인천가정2                                                    아파트 5개동",
+      "A-3BL 인천가정2                                                (246호,                 사장",
+      "3  공공주택   공공주택  6,500.00     좌동        6,500.00     좌동                     LH   김현준 직무대행   ∼       좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001622093452908000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001622093452908000.txt",
+     "lines": [
+      3,
+      29
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(인천가정2 A-3BL)",
+      "아파트 2개동(행복 246호, 최고    아파트 2개동(행복 246호, 최고",
+      "나. 사업면적(m²)            6,500.00               좌동                -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001677032363423000",
+   "notice_no": "국토교통부고시 제2023-106호",
+   "date": "2023-02-27",
+   "event_type": "변경승인",
+   "district_label": "인천가정2",
+   "block": "A-2BL",
+   "project_name": "인천가정2 A-2BL 공공주택건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001677138191651000&tocId=I0000000000000001677032363423000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-106%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-2BL%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%29%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 803.0,
+     "current_before": 803.0,
+     "current_after": 801.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35686.0,
+     "current_before": 35686.0,
+     "current_after": 35686.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35686.0,
+     "current_before": 35686.0,
+     "current_after": 35686.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 102562.83,
+     "current_before": 102562.83,
+     "current_after": 107580.36
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001608531665052000",
+    "notice_no": "국토교통부고시 제2020-1020호",
+    "date": "2020-12-23",
+    "target_index": 0,
+    "district": "인천가정2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001677032363423000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001677032363423000.txt",
+     "lines": [
+      2,
+      27
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 인천가정2 A-2BL에 대하여 공공주택건설 사업계획을",
+      "사업규모                (신혼희망타운 803세대,               (신혼희망타운 801세대,           감 2세대(아파트)",
+      "사업면적                     35,686.00㎡                    좌 동                      -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001608531665052000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531665052000.txt",
+     "lines": [
+      20,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천가정2 A-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(신혼희망타운 803세대, 803호, 13∼20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 35,686.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001750901480214000",
+   "notice_no": "국토교통부고시 제2025-356호",
+   "date": "2025-07-01",
+   "event_type": "최초승인",
+   "district_label": "인천가정2",
+   "block": "B-2BL",
+   "project_name": "인천가정2 B-2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751004390443000&tocId=I0000000000000001750901480214000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-356%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+B-2BL%29%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|B2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001750901480214000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001750901480214000.txt",
+     "lines": [
+      2,
+      19
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천가정2 공공주택지구 내 B-2BL 공공주택 건",
+      "ㅇ 사 업 규 모 : 아파트 7개동(총 308세대, 5~23층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 18,318.10㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001776750241313000",
+   "notice_no": "국토교통부고시 제2026-205호",
+   "date": "2026-04-24",
+   "event_type": "경미한 변경",
+   "district_label": "인천가정2",
+   "block": "A-2BL",
+   "project_name": "인천가정2 A-2BL 공동주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001776842961001000&tocId=I0000000000000001776750241313000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-205%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0%28%EC%9D%B8%EC%B2%9C%EA%B0%80%EC%A0%952+A-2BL%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%29%29",
+   "target_index": 0,
+   "district": "인천가정2",
+   "project_id": "인천가정2|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 801.0,
+     "current_before": 801.0,
+     "current_after": 801.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35686.0,
+     "current_before": 35686.0,
+     "current_after": 35686.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35686.0,
+     "current_before": 35686.0,
+     "current_after": 35686.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 107580.36,
+     "current_before": 107580.36,
+     "current_after": 107611.59
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001677032363423000",
+    "notice_no": "국토교통부고시 제2023-106호",
+    "date": "2023-02-27",
+    "target_index": 0,
+    "district": "인천가정2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001776750241313000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001776750241313000.txt",
+     "lines": [
+      2,
+      33
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항 및 『건축법 시행령』제12조제3항의 규정에 따라 인천가정2",
+      "바. 사업규모               (신혼희망타운 801세대, 10~24층) 및             좌 동            -",
+      "나. 사업면적(㎡)                     35,686.00                   좌 동            -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001677032363423000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001677032363423000.txt",
+     "lines": [
+      2,
+      27
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 인천가정2 A-2BL에 대하여 공공주택건설 사업계획을",
+      "사업규모                (신혼희망타운 803세대,               (신혼희망타운 801세대,           감 2세대(아파트)",
+      "사업면적                     35,686.00㎡                    좌 동                      -"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001695109961728000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001700723780234000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "district": "김포한강",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001515399579374000",
+   "notice_no": "국토교통부고시 제2017-946호",
+   "date": "2018-01-04",
+   "event_type": "최초승인",
+   "district_label": "김포한강",
+   "block": "AC-1 블록",
+   "project_name": "김포한강 AC-1 블럭 아파트 건설공사 11공구",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399579374000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-946%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95+AC-1+%EB%B8%94%EB%9F%AD%E3%80%89%29",
+   "target_index": 0,
+   "district": "김포한강",
+   "project_id": "김포한강|AC1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515399579374000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399579374000.txt",
+     "lines": [
+      22,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김포한강 AC-1 블럭)",
+      "마. 사 업 규 모 : 아파트 4개동(434세대, 20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 17,564.60㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001555373333669000",
+   "notice_no": "국토교통부고시 제2019-170호",
+   "date": "2019-04-16",
+   "event_type": "최초승인",
+   "district_label": "김포한강",
+   "block": "Aa-12BL",
+   "project_name": "김포한강지구 내 Aa-12BL 공동주택(행복주택) 건설공사",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001555309836251000&tocId=00000000000000001555373333669000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-170%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+   "target_index": 0,
+   "district": "김포한강",
+   "project_id": "김포한강|AA12",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001555373333669000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001555373333669000.txt",
+     "lines": [
+      36,
+      54
+     ],
+     "excerpts": [
+      "「공공주택 특별법」제35조 제1항의 규정에 따라 김포한강 Aa-12BL 공공주택건설사업계획을 승인",
+      "마. 사 업 규 모 : 연립주택 9개동(행복주택 443세대) 및 부대․복리시설",
+      "나. 사 업 면 적 : 30,213.83㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "김포한강",
+   "block": "AC-1BL",
+   "project_name": "김포한강 AC-1BL 공공주택(공공임대) 건설사업(공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "김포한강",
+   "project_id": "김포한강|AC1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 434.0,
+     "current_before": 434.0,
+     "current_after": 434.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17564.6,
+     "current_before": 17564.6,
+     "current_after": 17564.6
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17564.6,
+     "current_before": 17564.6,
+     "current_after": 17564.6
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 47093.51,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001515399579374000",
+    "notice_no": "국토교통부고시 제2017-946호",
+    "date": "2018-01-04",
+    "target_index": 0,
+    "district": "김포한강"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      140,
+      309
+     ],
+     "excerpts": [
+      "김포한강 Aa-12BL",
+      "건설사업           택지개발지구 내 AC-1BL                                434세대) 및 부대복리시설 '20.06. '20.08.",
+      "17,564.60   17,564.60"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515399579374000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399579374000.txt",
+     "lines": [
+      22,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김포한강 AC-1 블럭)",
+      "마. 사 업 규 모 : 아파트 4개동(434세대, 20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 17,564.60㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "김포한강",
+   "block": "Aa-12BL",
+   "project_name": "김포한강 Aa-12BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 1,
+   "district": "김포한강",
+   "project_id": "김포한강|AA12",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 443.0,
+     "current_before": 443.0,
+     "current_after": 443.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 30213.83,
+     "current_before": 30213.83,
+     "current_after": 30213.83
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 30213.83,
+     "current_before": 30213.83,
+     "current_after": 30213.83
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 28496.15,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001555373333669000",
+    "notice_no": "국토교통부고시 제2019-170호",
+    "date": "2019-04-16",
+    "target_index": 0,
+    "district": "김포한강"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      140,
+      143
+     ],
+     "excerpts": [
+      "김포한강 Aa-12BL",
+      "택지개발지구 내 Aa-12BL                               443세대) 및 부대복리시설 '20.12. '21.03.",
+      "공공주택(행복주택)                               30,213.83   30,213.83"
+     ]
+    },
+    {
+     "content_id": "00000000000000001555373333669000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001555373333669000.txt",
+     "lines": [
+      36,
+      54
+     ],
+     "excerpts": [
+      "「공공주택 특별법」제35조 제1항의 규정에 따라 김포한강 Aa-12BL 공공주택건설사업계획을 승인",
+      "마. 사 업 규 모 : 연립주택 9개동(행복주택 443세대) 및 부대․복리시설",
+      "나. 사 업 면 적 : 30,213.83㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

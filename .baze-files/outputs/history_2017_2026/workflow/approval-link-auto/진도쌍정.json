@@ -1,0 +1,211 @@
+{
+ "district": "진도쌍정",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001514538712509000",
+   "notice_no": "국토교통부고시 제2017-979호",
+   "date": "2018-01-02",
+   "event_type": "최초승인",
+   "district_label": "진도쌍정",
+   "block": "",
+   "project_name": "진도쌍정 공공주택(영구임대) 건설사업(공공실버주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538712509000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-979%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EC%98%81%EA%B5%AC%EC%9E%84%EB%8C%80%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%A7%84%EB%8F%84%EC%8C%8D%EC%A0%95+%EA%B3%B5%EA%B3%B5%EC%8B%A4%EB%B2%84%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "진도쌍정",
+   "project_id": "진도쌍정|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538712509000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538712509000.txt",
+     "lines": [
+      28,
+      45
+     ],
+     "excerpts": [
+      "공공주택(영구임대) 건설사업계획 승인(진도쌍정 공공실버주택)",
+      "마. 사 업 규 모 : 아파트 1개동(영구임대 100세대, 9층) 및 공공실버복지관(977.71㎡) 등",
+      "나. 사 업 면 적 : 2,472.20㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001536564736106000",
+   "notice_no": "국토교통부고시 제2018-523호",
+   "date": "2018-08-30",
+   "event_type": "변경승인",
+   "district_label": "진도쌍정",
+   "block": "",
+   "project_name": "진도쌍정 공공주택(영구임대) 건설사업(공공실버주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001535502198381000&tocId=00000000000000001536564736106000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-523%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%A7%84%EB%8F%84%EC%8C%8D%EC%A0%95+%EA%B3%B5%EA%B3%B5%EC%8B%A4%EB%B2%84%EC%A3%BC%ED%83%9D%E3%80%89%29",
+   "target_index": 0,
+   "district": "진도쌍정",
+   "project_id": "진도쌍정|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 100.0,
+     "current_before": 100.0,
+     "current_after": 100.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2472.2,
+     "current_before": 2472.2,
+     "current_after": 2472.2
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2472.2,
+     "current_before": 2472.2,
+     "current_after": 2472.2
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5376.49,
+     "current_before": 5376.49,
+     "current_after": 5288.86
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514538712509000",
+    "notice_no": "국토교통부고시 제2017-979호",
+    "date": "2018-01-02",
+    "target_index": 0,
+    "district": "진도쌍정"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001536564736106000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536564736106000.txt",
+     "lines": [
+      56,
+      73
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(진도쌍정 공공실버주택)",
+      "아파트 1개동 (영구임대 100세대,",
+      "나. 사업면적(㎡)                  2,472.20                                좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538712509000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538712509000.txt",
+     "lines": [
+      28,
+      45
+     ],
+     "excerpts": [
+      "공공주택(영구임대) 건설사업계획 승인(진도쌍정 공공실버주택)",
+      "마. 사 업 규 모 : 아파트 1개동(영구임대 100세대, 9층) 및 공공실버복지관(977.71㎡) 등",
+      "나. 사 업 면 적 : 2,472.20㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "진도쌍정",
+   "block": "",
+   "project_name": "진도쌍정 공공실버주택(영구임대)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "진도쌍정",
+   "project_id": "진도쌍정|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 100.0,
+     "current_before": 100.0,
+     "current_after": 100.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2472.2,
+     "current_before": 2472.2,
+     "current_after": 2472.2
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2472.2,
+     "current_before": 2472.2,
+     "current_after": 2472.2
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5288.86,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001536564736106000",
+    "notice_no": "국토교통부고시 제2018-523호",
+    "date": "2018-08-30",
+    "target_index": 0,
+    "district": "진도쌍정"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      276,
+      279
+     ],
+     "excerpts": [
+      "진도쌍정",
+      "100세대) 및 부대복리시설 '20.08. '21.02.",
+      "공공실버주택        전라남도 진도군 진도읍 쌍정리 157     2,472.20    2,472.20"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536564736106000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536564736106000.txt",
+     "lines": [
+      56,
+      73
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(진도쌍정 공공실버주택)",
+      "아파트 1개동 (영구임대 100세대,",
+      "나. 사업면적(㎡)                  2,472.20                                좌동"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

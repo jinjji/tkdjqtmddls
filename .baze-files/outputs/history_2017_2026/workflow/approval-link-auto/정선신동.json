@@ -1,0 +1,59 @@
+{
+ "district": "정선신동",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001538354175882000",
+   "notice_no": "국토교통부고시 제2018-571호",
+   "date": "2018-10-02",
+   "event_type": "최초승인",
+   "district_label": "정선신동",
+   "block": "A-1",
+   "project_name": "정선신동 지역수요맞춤형 공공주택건설사업(국민임대‧영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001538354173834000&tocId=00000000000000001538354175882000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-571%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%A0%95%EC%84%A0%EC%8B%A0%EB%8F%99+%EC%A7%80%EC%97%AD%EC%88%98%EC%9A%94%EB%A7%9E%EC%B6%A4%ED%98%95%E3%80%89%29",
+   "target_index": 0,
+   "district": "정선신동",
+   "project_id": "정선신동|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001538354175882000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538354175882000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(정선신동 지역수요맞춤형)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(120세대, 8～9층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 5,096.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001576039803727000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001627622934908000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  }
+ ]
+}

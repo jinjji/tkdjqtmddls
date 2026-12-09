@@ -1,0 +1,59 @@
+{
+ "district": "이천장호원",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "I0000000000000001652681972499000",
+   "notice_no": "국토교통부고시 제2022-266호",
+   "date": "2022-05-19",
+   "event_type": "최초승인",
+   "district_label": "이천장호원",
+   "block": "B2BL",
+   "project_name": "이천장호원지구 B2BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001652767071488000&tocId=I0000000000000001652681972499000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%28%EC%9D%B4%EC%B2%9C%EC%9E%A5%ED%98%B8%EC%9B%90%EC%A7%80%EA%B5%AC+B2BL%29",
+   "target_index": 0,
+   "district": "이천장호원",
+   "project_id": "이천장호원|B2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001652681972499000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001652681972499000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획승인(이천장호원지구 B2BL)",
+      "마. 사 업 규 모 : 아파트 5개동(620세대, 11∼20층) 및 부대․복리시설",
+      "나. 사 업 면 적 :     18,493.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001652681657713000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001669772519928000",
+   "target_index": 0,
+   "reason": "사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  },
+  {
+   "content_id": "I0000000000000001704867926528000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  }
+ ]
+}

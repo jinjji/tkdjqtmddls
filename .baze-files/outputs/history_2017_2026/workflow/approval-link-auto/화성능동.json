@@ -1,0 +1,127 @@
+{
+ "district": "화성능동",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001574323509975000",
+   "notice_no": "국토교통부고시 제2019-655호",
+   "date": "2019-11-25",
+   "event_type": "최초승인",
+   "district_label": "화성능동",
+   "block": "B-1BL",
+   "project_name": "화성능동 B-1BL 공공주택건설사업 〔신혼희망타운(공분·행복)〕",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001574323508310000&tocId=00000000000000001574323509975000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-655%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%8A%A5%EB%8F%99B-1BL%3E%29",
+   "target_index": 0,
+   "district": "화성능동",
+   "project_id": "화성능동|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001574323509975000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574323509975000.txt",
+     "lines": [
+      22,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(화성능동B-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(신혼희망타운[공분·행복] 447세대, 20층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 20,455.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001600057524043000",
+   "notice_no": "국토교통부고시 제2020-628호",
+   "date": "2020-09-15",
+   "event_type": "변경승인",
+   "district_label": "화성능동",
+   "block": "B-1BL",
+   "project_name": "화성능동 B-1BL 공공주택건설사업 (신혼희망타운[공분·행복])",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001600057523341000&tocId=00000000000000001600057524043000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-628%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%8A%A5%EB%8F%99+B-1BL%3E%29",
+   "target_index": 0,
+   "district": "화성능동",
+   "project_id": "화성능동|B1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 447.0,
+     "current_before": 447.0,
+     "current_after": 447.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 20455.0,
+     "current_before": 20455.0,
+     "current_after": 20455.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 20455.0,
+     "current_before": 20455.0,
+     "current_after": 20455.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 59043.15,
+     "current_before": 59043.15,
+     "current_after": 59607.2
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001574323509975000",
+    "notice_no": "국토교통부고시 제2019-655호",
+    "date": "2019-11-25",
+    "target_index": 0,
+    "district": "화성능동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001600057524043000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001600057524043000.txt",
+     "lines": [
+      22,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(화성능동 B-1BL)",
+      "마. 사업규모          (신혼희망타운[공분·행복] 447세대,        좌 동                     -",
+      "나. 사업면적(㎡)              20,455.00             좌 동                    -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001574323509975000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574323509975000.txt",
+     "lines": [
+      22,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(화성능동B-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(신혼희망타운[공분·행복] 447세대, 20층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 20,455.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

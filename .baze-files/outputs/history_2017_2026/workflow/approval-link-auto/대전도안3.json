@@ -1,0 +1,59 @@
+{
+ "district": "대전도안3",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001546560842487000",
+   "notice_no": "국토교통부고시 제2018-998호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "대전도안3",
+   "block": "22BL",
+   "project_name": "대전도안3 22BL 행복주택 건설공사 (행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842487000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-998%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EB%8C%80%EC%A0%84%EB%8F%84%EC%95%883+22BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "대전도안3",
+   "project_id": "대전도안3|22",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560842487000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842487000.txt",
+     "lines": [
+      12,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면(대전도안3 22BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(360세대, 25층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 11,910.60㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001577064613792000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

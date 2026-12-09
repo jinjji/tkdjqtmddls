@@ -1,0 +1,53 @@
+{
+ "district": "울산매곡",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001607329385360000",
+   "notice_no": "국토교통부고시 제2020-892호",
+   "date": "2020-12-09",
+   "event_type": "최초승인",
+   "district_label": "울산매곡",
+   "block": "",
+   "project_name": "울산매곡 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001607329384812000&tocId=00000000000000001607329385360000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-892%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%A7%A4%EA%B3%A1%29",
+   "target_index": 0,
+   "district": "울산매곡",
+   "project_id": "울산매곡|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001607329385360000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001607329385360000.txt",
+     "lines": [
+      33,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(울산매곡)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 144세대, 18층) 및 부대‧복리시설,"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001670548020456000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001765933711652000",
+   "target_index": 0,
+   "reason": "사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "district": "청원오창",
+ "target_count": 11,
+ "records": [
+  {
+   "content_id": "00000000000000001483063925022000",
+   "notice_no": "국토교통부고시 제2016-1069호",
+   "date": "2017-01-02",
+   "event_type": "승인취소",
+   "district_label": "청원오창",
+   "block": "2BL",
+   "project_name": "청원오창 2BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063925022000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1069%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EC%B2%AD%EC%9B%90%EC%98%A4%EC%B0%BD2BL%3E%29",
+   "target_index": 0,
+   "district": "청원오창",
+   "project_id": "청원오창|2",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-1070",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-1070호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483063925022000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483063925022000.txt",
+     "lines": [
+      18,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인취소(청원오창2BL)",
+      "◉국토교통부고시제2016-1070호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001483063925240000",
+   "notice_no": "국토교통부고시 제2016-1070호",
+   "date": "2017-01-02",
+   "event_type": "최초승인",
+   "district_label": "청원오창",
+   "block": "2BL",
+   "project_name": "청원오창(2BL) 공공주택(공공임대,공공분양) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063925240000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1070%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%3C%EC%B2%AD%EC%9B%90%EC%98%A4%EC%B0%BD",
+   "target_index": 0,
+   "district": "청원오창",
+   "project_id": "청원오창|2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2016-1069호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483063925240000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483063925240000.txt",
+     "lines": [
+      18,
+      49
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인취소(청원오창2BL)",
+      "나. 사 업 면 적 : 39,339.50㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001483402401231000",
+   "notice_no": "국토교통부고시 제2016-1077호",
+   "date": "2017-01-04",
+   "event_type": "승인취소",
+   "district_label": "청원오창",
+   "block": "1BL",
+   "project_name": "청원오창 1BL 공공주택(행복주택 등) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483402370190000&tocId=00000000000000001483402401231000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1077%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%B2%AD%EC%9B%90%EC%98%A4%EC%B0%BD1BL%3E%29",
+   "target_index": 0,
+   "district": "청원오창",
+   "project_id": "청원오창|1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-1077",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-1077호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483402401231000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483402401231000.txt",
+     "lines": [
+      42,
+      43
+     ],
+     "excerpts": [
+      "공공주택(행복주택 등) 건설사업계획 승인 취소(청원오창1BL)",
+      "◉국토교통부고시제2016-1077호"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001483402401347000",
+   "notice_no": "국토교통부고시 제2016-1078호",
+   "date": "2017-01-04",
+   "event_type": "최초승인",
+   "district_label": "청원오창",
+   "block": "1BL",
+   "project_name": "청원오창(1BL) 공공주택(행복주택, 국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483402370190000&tocId=00000000000000001483402401347000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1078%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%3C%EC%B2%AD%EC%9B%90%EC%98%A4%EC%B0%BD+1BL%3E%29",
+   "target_index": 0,
+   "district": "청원오창",
+   "project_id": "청원오창|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2016-1077호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483402401347000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483402401347000.txt",
+     "lines": [
+      3,
+      15
+     ],
+     "excerpts": [
+      "공공주택(행복주택 등) 건설사업계획 승인 및 지형도면 고시(청원오창 1BL)",
+      "나. 사 업 면 적 : 26,052.50㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001519796631135000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001735203449271000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001735203604129000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001735524794909000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001735525440879000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

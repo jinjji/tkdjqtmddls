@@ -1,0 +1,49 @@
+{
+ "district": "강원인제",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001731309954578000",
+   "notice_no": "국토교통부고시 제2024-614호",
+   "date": "2024-11-15",
+   "event_type": "최초승인",
+   "district_label": "강원인제",
+   "block": "",
+   "project_name": "강원인제 마을정비형 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731481126536000&tocId=I0000000000000001731309954578000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-614%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "강원인제",
+   "project_id": "강원인제|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001731309954578000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731309954578000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 강원인제 마을정비형 공공주택사업을 승인하고, 같은 법",
+      "◦ 사업규모 : 아파트 2개동(통합공공임대 65세대, 지상7층) 및 부대복리시설",
+      "◦ 사업면적 : 4,962.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001764636286817000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  }
+ ]
+}

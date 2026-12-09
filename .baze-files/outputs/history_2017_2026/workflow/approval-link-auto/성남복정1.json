@@ -1,0 +1,908 @@
+{
+ "district": "성남복정1",
+ "target_count": 20,
+ "records": [
+  {
+   "content_id": "00000000000000001609466312446000",
+   "notice_no": "국토교통부고시 제2020-1157호",
+   "date": "2021-01-04",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "C3BL",
+   "project_name": "성남복정1 C3BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312446000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1157%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951+C3BL+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609466312446000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312446000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C3BL 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(행복주택 159세대, 12층 이하) 및 부대‧복리시설, 근린생활시설, 환",
+      "ㅇ 사 업 면 적 : 4,629.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609466312722000",
+   "notice_no": "국토교통부고시 제2020-1164호",
+   "date": "2021-01-04",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "C2BL",
+   "project_name": "성남복정1 C2BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312722000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1164%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951+C2BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609466312722000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312722000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C2BL)",
+      "아파트 2개동(국민임대 250세대, 지하1층∼지상11층) 및",
+      "나. 사업면적(m²)                        6,642.00                 -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609892709238000",
+   "notice_no": "국토교통부고시 제2020-1202호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "A-1BL",
+   "project_name": "성남복정1 택지개발사업지구 내 A-1블럭 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709238000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1202%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951+A-1BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709238000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709238000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (성남복정1 A-1BL)",
+      "마. 사 업 규 모 : 아파트 11개동 (신혼희망타운 629세대, 7～20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 27,849.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609892709278000",
+   "notice_no": "국토교통부고시 제2020-1203호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "A-2BL",
+   "project_name": "성남복정1 택지개발사업지구 내 A-2블럭 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709278000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1203%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951+A-2BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709278000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709278000.txt",
+     "lines": [
+      3,
+      44
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (성남복정1 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(신혼희망타운 387세대, 5∼20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 16,881.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609892709318000",
+   "notice_no": "국토교통부고시 제2020-1204호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "A-3BL",
+   "project_name": "성남복정1 택지개발사업지구 내 A-3블럭 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709318000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1204%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951%EC%A7%80%EA%B5%AC+A-3BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709318000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709318000.txt",
+     "lines": [
+      12,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (성남복정1지구 A-3BL)",
+      "마. 사 업 규 모 : 공동주택 6개동(신혼희망타운 315호 , 15～20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 13,073.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001641042153719000",
+   "notice_no": "국토교통부고시 제2021-1554호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "C4BL",
+   "project_name": "성남복정1 C4BL 공공주택건설사업(영구,국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641042153719000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951+C4BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641042153719000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641042153719000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C4BL)",
+      "나. 사업면적(m²)                   8,363.00                 -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001641048288985000",
+   "notice_no": "국토교통부고시 제2021-1564호",
+   "date": "2022-01-06",
+   "event_type": "변경승인",
+   "district_label": "성남복정1",
+   "block": "A-2BL",
+   "project_name": "성남복정1공공주택지구 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641048288985000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%A7%80%EA%B5%AC+A-2BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 387.0,
+     "current_before": 387.0,
+     "current_after": 387.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16881.0,
+     "current_before": 16881.0,
+     "current_after": 16881.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16881.0,
+     "current_before": 16881.0,
+     "current_after": 16881.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54738.38,
+     "current_before": 54738.38,
+     "current_after": 54469.8
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609892709278000",
+    "notice_no": "국토교통부고시 제2020-1203호",
+    "date": "2021-01-07",
+    "target_index": 0,
+    "district": "성남복정1"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641048288985000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641048288985000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(성남복정1공공주택지구 A-2BL)",
+      "마. 사업규모         (신혼희망타운 387세대, 5∼20층) 및                 좌동",
+      "나. 사업면적(㎡)                 16,881.00                    좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609892709278000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709278000.txt",
+     "lines": [
+      3,
+      44
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (성남복정1 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(신혼희망타운 387세대, 5∼20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 16,881.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001641049255629000",
+   "notice_no": "국토교통부고시 제2021-1565호",
+   "date": "2022-01-06",
+   "event_type": "변경승인",
+   "district_label": "성남복정1",
+   "block": "A-1BL",
+   "project_name": "성남복정1공공주택지구 A-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641049255629000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%A7%80%EA%B5%AC+A-1BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 629.0,
+     "current_before": 629.0,
+     "current_after": 615.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 27849.0,
+     "current_before": 27849.0,
+     "current_after": 27849.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 27849.0,
+     "current_before": 27849.0,
+     "current_after": 27849.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 86000.71,
+     "current_before": 86000.71,
+     "current_after": 86004.78
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609892709238000",
+    "notice_no": "국토교통부고시 제2020-1202호",
+    "date": "2021-01-07",
+    "target_index": 0,
+    "district": "성남복정1"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641049255629000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641049255629000.txt",
+     "lines": [
+      3,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(성남복정1공공주택지구 A-1BL)",
+      "마. 사업규모         (신혼희망타운 629세대, 7∼20층) 및      (공공분양 615세대, 7∼18층) 및",
+      "나. 사업면적(㎡)                 27,849.00                      좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609892709238000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709238000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (성남복정1 A-1BL)",
+      "마. 사 업 규 모 : 아파트 11개동 (신혼희망타운 629세대, 7～20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 27,849.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001641109549215000",
+   "notice_no": "국토교통부고시 제2021-1534호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "C1BL",
+   "project_name": "성남복정1 C1BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641109549215000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951+C1BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641109549215000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641109549215000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C1BL)",
+      "아파트 6개동(행복주택 296세대, 지하1층∼지상15층) 및 부대‧복",
+      "나. 사업면적(m²)                        7,556.00                 -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001641109737731000",
+   "notice_no": "국토교통부고시 제2021-1535호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "성남복정1",
+   "block": "C5BL",
+   "project_name": "성남복정1 C5BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641109737731000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%951+C5BL%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641109737731000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641109737731000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C5BL)",
+      "아파트 6개동(행복주택 310세대, 지하1층∼지상16층) 및 부대‧복",
+      "나. 사업면적(m²)                        7,985.00                 -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001711435490178000",
+   "notice_no": "국토교통부고시 제2024-170호",
+   "date": "2024-03-29",
+   "event_type": "변경승인",
+   "district_label": "성남복정1",
+   "block": "C2BL",
+   "project_name": "성남복정1 C2BL 공공주건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001711524102325000&tocId=I0000000000000001711435490178000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-170%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 250.0,
+     "current_before": 250.0,
+     "current_after": 250.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6642.0,
+     "current_before": 6642.0,
+     "current_after": 6642.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6642.0,
+     "current_before": 6642.0,
+     "current_after": 6642.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 26035.97,
+     "current_before": 26035.97,
+     "current_after": 26035.97
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609466312722000",
+    "notice_no": "국토교통부고시 제2020-1164호",
+    "date": "2021-01-04",
+    "target_index": 0,
+    "district": "성남복정1"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001711435490178000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001711435490178000.txt",
+     "lines": [
+      4,
+      26
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 성남복정1 C2BL에 대하여 공공주택건설 사업계획을",
+      "사업규모       (국민임대 250세대, 지하1층∼지상11층)          좌   동",
+      "사업면적              6,642.00㎡                  좌   동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609466312722000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312722000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C2BL)",
+      "아파트 2개동(국민임대 250세대, 지하1층∼지상11층) 및",
+      "나. 사업면적(m²)                        6,642.00                 -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001711435620697000",
+   "notice_no": "국토교통부고시 제2024-171호",
+   "date": "2024-03-29",
+   "event_type": "변경승인",
+   "district_label": "성남복정1",
+   "block": "C3BL",
+   "project_name": "성남복정1 C3BL 공공주건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001711524102325000&tocId=I0000000000000001711435620697000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-171%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 159.0,
+     "current_before": 159.0,
+     "current_after": 159.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4629.0,
+     "current_before": 4629.0,
+     "current_after": 4629.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4629.0,
+     "current_before": 4629.0,
+     "current_after": 4629.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25514.65,
+     "current_before": 25514.65,
+     "current_after": 20514.65
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609466312446000",
+    "notice_no": "국토교통부고시 제2020-1157호",
+    "date": "2021-01-04",
+    "target_index": 0,
+    "district": "성남복정1"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001711435620697000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001711435620697000.txt",
+     "lines": [
+      4,
+      27
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항에 따라 성남복정1 C3BL에 대하여 공공주택건설 사업계획을",
+      "(행복주택 159세대, 12층 이하) 및",
+      "사업면적              4,629.00㎡                  좌    동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609466312446000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312446000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C3BL 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(행복주택 159세대, 12층 이하) 및 부대‧복리시설, 근린생활시설, 환",
+      "ㅇ 사 업 면 적 : 4,629.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001725496955973000",
+   "notice_no": "국토교통부고시 제2024-471호",
+   "date": "2024-09-10",
+   "event_type": "변경승인",
+   "district_label": "성남복정1",
+   "block": "A-2BL",
+   "project_name": "성남복정1 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001725599454004000&tocId=I0000000000000001725496955973000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-471%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 387.0,
+     "current_before": 387.0,
+     "current_after": 387.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16881.0,
+     "current_before": 16881.0,
+     "current_after": 16881.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16881.0,
+     "current_before": 16881.0,
+     "current_after": 16881.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54469.8,
+     "current_before": 54469.8,
+     "current_after": 54469.8
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001641048288985000",
+    "notice_no": "국토교통부고시 제2021-1564호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "성남복정1"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001725496955973000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001725496955973000.txt",
+     "lines": [
+      3,
+      27
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 성남복정1 A-2BL 공공주택 건설사업(신혼희망타운)",
+      "(신혼희망타운 387세대, 5∼20층) 및 부대․복리시설",
+      "사업면적                     16,881.00㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641048288985000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641048288985000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(성남복정1공공주택지구 A-2BL)",
+      "마. 사업규모         (신혼희망타운 387세대, 5∼20층) 및                 좌동",
+      "나. 사업면적(㎡)                 16,881.00                    좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001743401187407000",
+   "notice_no": "국토교통부고시 제2025-143호",
+   "date": "2025-04-03",
+   "event_type": "변경승인",
+   "district_label": "성남복정1",
+   "block": "C5BL",
+   "project_name": "성남복정1 C5BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001743489587985000&tocId=I0000000000000001743401187407000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-143%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C5",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 310.0,
+     "current_before": 310.0,
+     "current_after": 310.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7985.0,
+     "current_before": 7985.0,
+     "current_after": 7985.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7985.0,
+     "current_before": 7985.0,
+     "current_after": 7985.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33592.82,
+     "current_before": 33592.82,
+     "current_after": 33592.82
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001641109737731000",
+    "notice_no": "국토교통부고시 제2021-1535호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "성남복정1"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001743401187407000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001743401187407000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 성남복정1 C5BL 공공주택 건설사업(행복주택)의 사업계",
+      "사업규모         310세대, 16층 이하) 및         좌동",
+      "사업면적             7,985.00㎡            좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641109737731000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641109737731000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C5BL)",
+      "아파트 6개동(행복주택 310세대, 지하1층∼지상16층) 및 부대‧복",
+      "나. 사업면적(m²)                        7,985.00                 -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001765182523407000",
+   "notice_no": "국토교통부고시 제2025-726호",
+   "date": "2025-12-12",
+   "event_type": "변경승인",
+   "district_label": "성남복정1",
+   "block": "C1BL",
+   "project_name": "성남복정1 C1BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001765353396639000&tocId=I0000000000000001765182523407000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-726%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "성남복정1",
+   "project_id": "성남복정1|C1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 296.0,
+     "current_before": 296.0,
+     "current_after": 272.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7556.0,
+     "current_before": 7556.0,
+     "current_after": 7556.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7556.0,
+     "current_before": 7556.0,
+     "current_after": 7556.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 28000.57,
+     "current_before": 28000.57,
+     "current_after": 28518.44
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001641109549215000",
+    "notice_no": "국토교통부고시 제2021-1534호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "성남복정1"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001765182523407000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001765182523407000.txt",
+     "lines": [
+      6,
+      30
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(성남복정1 C1BL, 행복주택)",
+      "아파트 6개동(행복주택 296세대,             아파트 5개동(행복주택 272세대,",
+      "사업면적                7,556.00㎡                       좌    동               -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641109549215000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641109549215000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남복정1 C1BL)",
+      "아파트 6개동(행복주택 296세대, 지하1층∼지상15층) 및 부대‧복",
+      "나. 사업면적(m²)                        7,556.00                 -"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001641047491756000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 1, 충돌 2) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001661750346537000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 1, 충돌 2) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001725496646247000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001725497241401000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 1, 충돌 2) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001743400521139000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

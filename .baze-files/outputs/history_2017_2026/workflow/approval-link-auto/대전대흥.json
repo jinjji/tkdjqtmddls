@@ -1,0 +1,209 @@
+{
+ "district": "대전대흥",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001609121314940000",
+   "notice_no": "국토교통부고시 제2020-1057호",
+   "date": "2020-12-29",
+   "event_type": "최초승인",
+   "district_label": "대전대흥",
+   "block": "",
+   "project_name": "대전대흥 공공주택(행복) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121314940000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1057%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EC%A0%84%EB%8C%80%ED%9D%A5+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%28%EB%93%9C%EB%A6%BC%ED%83%80%EC%9A%B4%29",
+   "target_index": 0,
+   "district": "대전대흥",
+   "project_id": "대전대흥|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609121314940000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121314940000.txt",
+     "lines": [
+      19,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전대흥 행복주택(드림타운))",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 100세대, 13층), 부대‧복리시설, 근린생활시설",
+      "ㅇ 사 업 면 적 : 1,501.10㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001679534565113000",
+   "notice_no": "국토교통부고시 제2023-163호",
+   "date": "2023-03-28",
+   "event_type": "변경승인",
+   "district_label": "대전대흥 행복주택(드림타운)",
+   "block": "",
+   "project_name": "대전대흥 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001679634438881000&tocId=I0000000000000001679534565113000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-163%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E2%9D%B2%EB%8C%80%EC%A0%84%EB%8C%80%ED%9D%A5+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%28%EB%93%9C%EB%A6%BC%ED%83%80%EC%9A%B4%29%E2%9D%B3%29",
+   "target_index": 0,
+   "district": "대전대흥",
+   "project_id": "대전대흥|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 100.0,
+     "current_before": null,
+     "current_after": 100.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1501.1,
+     "current_before": 1501.1,
+     "current_after": 1501.1
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1501.1,
+     "current_before": 1501.1,
+     "current_after": 1501.1
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6618.71,
+     "current_before": 6618.71,
+     "current_after": 6902.32
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609121314940000",
+    "notice_no": "국토교통부고시 제2020-1057호",
+    "date": "2020-12-29",
+    "target_index": 0,
+    "district": "대전대흥"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001679534565113000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001679534565113000.txt",
+     "lines": [
+      2,
+      25
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 대전대흥 행복주택 건설사업에 대하여 공공주택",
+      "사업면적(㎡)            1,501.10㎡                좌   동                -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609121314940000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121314940000.txt",
+     "lines": [
+      19,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전대흥 행복주택(드림타운))",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 100세대, 13층), 부대‧복리시설, 근린생활시설",
+      "ㅇ 사 업 면 적 : 1,501.10㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001766129431528000",
+   "notice_no": "국토교통부고시 제2025-814호",
+   "date": "2025-12-24",
+   "event_type": "변경승인",
+   "district_label": "대전대흥",
+   "block": "",
+   "project_name": "대전대흥 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766391536861000&tocId=I0000000000000001766129431528000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-814%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "대전대흥",
+   "project_id": "대전대흥|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 100.0,
+     "current_before": null,
+     "current_after": null
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1501.1,
+     "current_before": 1501.1,
+     "current_after": 1501.1
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1501.1,
+     "current_before": 1501.1,
+     "current_after": 1501.1
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6902.32,
+     "current_before": 6902.32,
+     "current_after": 6902.32
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001679534565113000",
+    "notice_no": "국토교통부고시 제2023-163호",
+    "date": "2023-03-28",
+    "target_index": 0,
+    "district": "대전대흥"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766129431528000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766129431528000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 대전대흥 행복주택 건설사업에 대하여 공공주택",
+      "ㅇ 사 업 면 적 : 1,501.10㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001679534565113000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001679534565113000.txt",
+     "lines": [
+      2,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 대전대흥 행복주택 건설사업에 대하여 공공주택",
+      "사업규모        (행복주택 100세대, 3층~13층)    (행복주택 100세대, 3층~13층)        -",
+      "사업면적(㎡)            1,501.10㎡                좌   동                -"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

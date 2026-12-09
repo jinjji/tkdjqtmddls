@@ -1,0 +1,49 @@
+{
+ "district": "청주내덕",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001671179724103000",
+   "notice_no": "국토교통부고시 제2022-776호",
+   "date": "2022-12-21",
+   "event_type": "최초승인",
+   "district_label": "청주내덕",
+   "block": "",
+   "project_name": "청주내덕(통합공공임대) 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001671430080302000&tocId=I0000000000000001671179724103000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-776%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%B2%AD%EC%A3%BC%EB%82%B4%EB%8D%95%29%29",
+   "target_index": 0,
+   "district": "청주내덕",
+   "project_id": "청주내덕|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001671179724103000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001671179724103000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 청주내덕(통합공공임대) 공공주택건설 사업계획을 승인하였기에 다음",
+      "ㅇ 사 업 규 모 : 연립주택 1개동 (통합공공임대주택 80세대, 1~4층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 6,050.30㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001701836398326000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "district": "대구대명",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806303000",
+   "notice_no": "국토교통부고시 제2019-895호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "대구대명",
+   "block": "1BL",
+   "project_name": "대구대명 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806303000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-895%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EB%8C%80%EA%B5%AC%EB%8C%80%EB%AA%85+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "대구대명",
+   "project_id": "대구대명|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806303000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806303000.txt",
+     "lines": [
+      19,
+      34
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(대구대명 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 90세대, 7층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 2,508.50㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001649635319224000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001709784808996000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  }
+ ]
+}

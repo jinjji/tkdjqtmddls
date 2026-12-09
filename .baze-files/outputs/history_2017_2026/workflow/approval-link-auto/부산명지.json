@@ -1,0 +1,79 @@
+{
+ "district": "부산명지",
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001609217116294000",
+   "notice_no": "국토교통부고시 제2020-1106호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "부산명지",
+   "block": "A-5BL",
+   "project_name": "부산명지지구 A-5BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217116294000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1106%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%80%EC%A7%80%EA%B5%AC+A-5BL%29",
+   "target_index": 0,
+   "district": "부산명지",
+   "project_id": "부산명지|A5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217116294000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116294000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 부산명지2 A-6BL 공공주택건설사업(행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 13개동(신혼희망타운 1,390세대, 15~25층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 56,993.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001483402400513000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "00000000000000001505198185395000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001552027788102000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001703723786871000",
+   "target_index": 0,
+   "reason": "사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  },
+  {
+   "content_id": "I0000000000000001703724007129000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  },
+  {
+   "content_id": "I0000000000000001733987611021000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 사이 날짜에 사업 구분이 불명한 다른 고시 존재"
+  }
+ ]
+}

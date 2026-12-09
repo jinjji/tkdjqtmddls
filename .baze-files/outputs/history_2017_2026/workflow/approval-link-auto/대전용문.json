@@ -1,0 +1,127 @@
+{
+ "district": "대전용문",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001577753805338000",
+   "notice_no": "국토교통부고시 제2019-866호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "대전용문",
+   "block": "",
+   "project_name": "대전용문 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805338000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-866%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EC%A0%84%EC%9A%A9%EB%AC%B8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "대전용문",
+   "project_id": "대전용문|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805338000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805338000.txt",
+     "lines": [
+      32,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전용문 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 80세대, 12층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 2,501.80㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001606356433660000",
+   "notice_no": "국토교통부고시 제2020-843호",
+   "date": "2020-11-27",
+   "event_type": "변경승인",
+   "district_label": "대전용문",
+   "block": "",
+   "project_name": "대전용문 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001606356432405000&tocId=00000000000000001606356433660000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-843%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EC%A0%84%EC%9A%A9%EB%AC%B8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "대전용문",
+   "project_id": "대전용문|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 80.0,
+     "current_before": 80.0,
+     "current_after": 80.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2501.8,
+     "current_before": 2501.8,
+     "current_after": 2507.5
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2501.8,
+     "current_before": 2501.8,
+     "current_after": 2507.5
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4374.64,
+     "current_before": 4374.64,
+     "current_after": 4480.73
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753805338000",
+    "notice_no": "국토교통부고시 제2019-866호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "대전용문"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001606356433660000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606356433660000.txt",
+     "lines": [
+      26,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인 (대전용문 행복주택)",
+      "아파트 1개동 (80호,         아파트 1개동 (80호,",
+      "나. 사업면적(㎡)              2,501.80               2,507.50                증 5.70"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805338000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805338000.txt",
+     "lines": [
+      32,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전용문 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 80세대, 12층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 2,501.80㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

@@ -1,0 +1,1240 @@
+{
+ "district": "경산대임",
+ "target_count": 27,
+ "records": [
+  {
+   "content_id": "00000000000000001578273328722000",
+   "notice_no": "국토교통부고시 제2019-958호",
+   "date": "2020-01-07",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A1BL",
+   "project_name": "경산대임 A1BL 공공주택(영구임대, 국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273328722000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-958%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+A1BL%3E%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273328722000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328722000.txt",
+     "lines": [
+      19,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임 A1BL)",
+      "ㅇ 사 업 면 적 : 14,934.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001578273328768000",
+   "notice_no": "국토교통부고시 제2019-998호",
+   "date": "2020-01-07",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A2BL",
+   "project_name": "경산대임 A2BL 공공주택 건설사업(행복주택, 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001578273326179000&tocId=00000000000000001578273328768000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-998%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+A2BL%3E%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001578273328768000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328768000.txt",
+     "lines": [
+      19,
+      59
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임 A1BL)",
+      "ㅇ 사 업 면 적 : 19,169.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115546000",
+   "notice_no": "국토교통부고시 제2020-1087호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-5BL",
+   "project_name": "경산대임 A-5BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115546000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1087%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84%EC%A7%80%EA%B5%AC+A-5BL%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115546000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115546000.txt",
+     "lines": [
+      32,
+      51
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A-5BL)",
+      "ㅇ 사 업 규 모 : 아파트 14개동(신혼희망타운 867호, 5∼29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 39,458.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115586000",
+   "notice_no": "국토교통부고시 제2020-1088호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-6BL",
+   "project_name": "경산대임 A-6BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115586000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1088%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84%EC%A7%80%EA%B5%AC+A-6BL%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115586000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115586000.txt",
+     "lines": [
+      4,
+      38
+     ],
+     "excerpts": [
+      "경산대임 공공주택지구 내 A-5BL",
+      "ㅇ 사 업 규 모 : 아파트 14개동(신혼희망타운 516호, 8~25층) 및 부대복리시설",
+      "ㅇ 사 업 면 적 : 24,910.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115622000",
+   "notice_no": "국토교통부고시 제2020-1090호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-7BL",
+   "project_name": "경산대임 A-7BL 공공주택건설사업 (신혼희망타운[공분·행복])",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115622000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1090%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84%EC%A7%80%EA%B5%AC+A-7BL%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A7",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115622000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115622000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A-7BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(신혼희망타운[공분·행복] 588세대, 25층이하) 및 부대ㆍ복리시설",
+      "ㅇ 사 업 면 적 : 26,717.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115665000",
+   "notice_no": "국토교통부고시 제2020-1091호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-8BL",
+   "project_name": "경산대임 A-8BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115665000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1091%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84%EC%A7%80%EA%B5%AC+A-8BL%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A8",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115665000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115665000.txt",
+     "lines": [
+      3,
+      46
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A-7BL)",
+      "ㅇ 사 업 규 모 : 아파트 11개동(신혼희망 629호, 7∼29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 28,743.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115707000",
+   "notice_no": "국토교통부고시 제2020-1092호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-9BL",
+   "project_name": "경산대임 A-9BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115707000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1092%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84%EC%A7%80%EA%B5%AC+A9BL%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A9",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115707000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115707000.txt",
+     "lines": [
+      12,
+      27
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A9BL)",
+      "ㅇ 사 업 규 모 : 아파트 11개동(신홍희망 697호, 6∼29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 31,806.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115749000",
+   "notice_no": "국토교통부고시 제2020-1093호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "B-1BL",
+   "project_name": "경산대임지구 B-1BL 공공주택 건설공사(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115749000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1093%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84%EC%A7%80%EA%B5%AC+B-1BL%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115749000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115749000.txt",
+     "lines": [
+      12,
+      55
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A9BL)",
+      "ㅇ 사 업 규 모 : 공공분양 6개동(256호, 6~25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 15,816.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001640654066839000",
+   "notice_no": "국토교통부고시 제2021-1469호",
+   "date": "2021-12-31",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A4BL",
+   "project_name": "경산대임 A4BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640787468235000&tocId=I0000000000000001640654066839000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+A4BL+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640654066839000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640654066839000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임 A4BL 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 700세대, 13∼20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 19,606.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001672130263241000",
+   "notice_no": "국토교통부고시 제2022-864호",
+   "date": "2022-12-30",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-3BL",
+   "project_name": "경산대임 A-3BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672216972024000&tocId=I0000000000000001672130263241000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-864%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+A-3BL+%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672130263241000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672130263241000.txt",
+     "lines": [
+      2,
+      35
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임 A-3BL 통합공공임대에 대하여 공공주택건설",
+      "(678세대, 지상 12층～20층)",
+      "사업면적                         25,140.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733112927724000",
+   "notice_no": "국토교통부고시 제2024-704호",
+   "date": "2024-12-06",
+   "event_type": "승인취소",
+   "district_label": "경산대임",
+   "block": "A-5BL",
+   "project_name": "경산대임 A-5BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733112927724000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-704%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A5",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1087호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609217115546000",
+    "notice_no": "국토교통부고시 제2020-1087호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733112927724000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733112927724000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1087호(2020.12.30.)로 승인 고시된 경산대임 A-5BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115546000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115546000.txt",
+     "lines": [
+      32,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A-5BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733113140108000",
+   "notice_no": "국토교통부고시 제2024-705호",
+   "date": "2024-12-06",
+   "event_type": "승인취소",
+   "district_label": "경산대임",
+   "block": "A-6BL",
+   "project_name": "경산대임 A-6BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733113140108000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-705%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1088호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609217115586000",
+    "notice_no": "국토교통부고시 제2020-1088호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733113140108000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733113140108000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1088호(2020.12.30.)로 승인 고시된 경산대임 A-6BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115586000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115586000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "경산대임 공공주택지구 내 A-5BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733113350066000",
+   "notice_no": "국토교통부고시 제2024-706호",
+   "date": "2024-12-06",
+   "event_type": "승인취소",
+   "district_label": "경산대임",
+   "block": "A-9BL",
+   "project_name": "경산대임 A-9BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733113350066000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-706%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A9",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1092호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609217115707000",
+    "notice_no": "국토교통부고시 제2020-1092호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733113350066000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733113350066000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1092호(2020.12.30.)로 승인 고시된 경산대임 A-9BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115707000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115707000.txt",
+     "lines": [
+      12,
+      12
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A9BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733113554504000",
+   "notice_no": "국토교통부고시 제2024-707호",
+   "date": "2024-12-06",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-5BL",
+   "project_name": "경산대임 A-5BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733113554504000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-707%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-704호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733113554504000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733113554504000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임지구 내 A-5BL 공공주택건설(공공분양 및 분양전환",
+      "ㅇ 사 업 규 모 : 아파트 11개동(총 804세대, 지상 12~29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 39,458.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733114661119000",
+   "notice_no": "국토교통부고시 제2024-708호",
+   "date": "2024-12-06",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-6BL",
+   "project_name": "경산대임 A-6BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733114661119000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-708%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-705호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733114661119000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733114661119000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임지구 내 A-6BL 공공주택건설(공공분양 및 분양",
+      "ㅇ 사 업 규 모 : 아파트 11개동(총 497세대, 지상 7~25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 24,910.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733114972575000",
+   "notice_no": "국토교통부고시 제2024-709호",
+   "date": "2024-12-06",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-9BL",
+   "project_name": "경산대임 A-9BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733114972575000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-709%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A9",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-706호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733114972575000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733114972575000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임지구 내 A-9BL 공공주택건설(공공분양 및 분양",
+      "ㅇ 사 업 규 모 : 아파트 13개동(총 701세대, 지상8∼29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 31,806.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733202991303000",
+   "notice_no": "국토교통부고시 제2024-731호",
+   "date": "2024-12-09",
+   "event_type": "승인취소",
+   "district_label": "경산대임",
+   "block": "A1BL",
+   "project_name": "경산대임 A1BL 공공주택(영구임대, 국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733390353095000&tocId=I0000000000000001733202991303000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-731%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2019-958호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001578273328722000",
+    "notice_no": "국토교통부고시 제2019-958호",
+    "date": "2020-01-07",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733202991303000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733202991303000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2019-958호(2020.01.07.)로 승인 고시된 경산대임 A1BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001578273328722000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328722000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임 A1BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733203282633000",
+   "notice_no": "국토교통부고시 제2024-732호",
+   "date": "2024-12-09",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-1BL",
+   "project_name": "경산대임 A-1BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733390353095000&tocId=I0000000000000001733203282633000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-732%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-731호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733203282633000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733203282633000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임 공공주택지구 내 A-1BL 공공주택건설(통합공공",
+      "ㅇ 사 업 규 모 : 아파트 4개동(총 440세대, 지상 15~23층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 14,934.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733989202875000",
+   "notice_no": "국토교통부고시 제2024-780호",
+   "date": "2024-12-17",
+   "event_type": "승인취소",
+   "district_label": "경산대임",
+   "block": "A-8BL",
+   "project_name": "경산대임 A-8BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734073943751000&tocId=I0000000000000001733989202875000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-780%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A8",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1091호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609217115665000",
+    "notice_no": "국토교통부고시 제2020-1091호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733989202875000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733989202875000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1091호(2020.12.30.)로 승인 고시된 경산대임 A-8BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115665000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115665000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A-7BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733989470505000",
+   "notice_no": "국토교통부고시 제2024-781호",
+   "date": "2024-12-18",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-8BL",
+   "project_name": "경산대임 A-8BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734333185355000&tocId=I0000000000000001733989470505000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-781%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A8",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-780호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733989470505000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733989470505000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임지구 내 A-8BL 공공주택건설(공공분양 및 분양",
+      "ㅇ 사 업 규 모 : 아파트 12개동(총 646세대, 지상8∼29층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 28,743.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001734418844440000",
+   "notice_no": "국토교통부고시 제2024-812호",
+   "date": "2024-12-20",
+   "event_type": "승인취소",
+   "district_label": "경산대임",
+   "block": "A2BL",
+   "project_name": "경산대임 A2BL 공공주택 건설사업(행복주택, 국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734510131512000&tocId=I0000000000000001734418844440000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-812%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2019-998호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001578273328768000",
+    "notice_no": "국토교통부고시 제2019-998호",
+    "date": "2020-01-07",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001734418844440000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734418844440000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2019-998호(2020.01.07.)로 승인 고시된 경산대임 A2BL 공공주택건설사업(행복"
+     ]
+    },
+    {
+     "content_id": "00000000000000001578273328768000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001578273328768000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임 A1BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001734419081209000",
+   "notice_no": "국토교통부고시 제2024-813호",
+   "date": "2024-12-23",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-2BL",
+   "project_name": "경산대임 A-2BL 공공주택 건설사업 (통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734597189158000&tocId=I0000000000000001734419081209000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-813%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-812호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001734419081209000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734419081209000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임 공공주택지구 내 A-2BL 공공주택건설(통합",
+      "ㅇ 사 업 규 모 : 아파트 5개동(총 522세대, 지상 11~25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 19,169.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001745886882379000",
+   "notice_no": "국토교통부고시 제2025-216호",
+   "date": "2025-05-02",
+   "event_type": "변경승인",
+   "district_label": "경산대임",
+   "block": "B-1BL",
+   "project_name": "경산대임 B-1BL 공공주택 건설공사(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001746002083728000&tocId=I0000000000000001745886882379000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-216%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|B1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 256.0,
+     "current_before": 256.0,
+     "current_after": 256.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15816.0,
+     "current_before": 15816.0,
+     "current_after": 15816.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15816.0,
+     "current_before": 15816.0,
+     "current_after": 15816.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 38548.54,
+     "current_before": 38548.54,
+     "current_after": 38548.54
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609217115749000",
+    "notice_no": "국토교통부고시 제2020-1093호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001745886882379000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001745886882379000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "『공공주택특별법』제35조제1항에 따라 경산대임 B-1BL 공공주택 건설사업(공공분양) 사업계획",
+      "마. 사 업 규 모        (공공분양 256세대, 6~25층)            좌 동                   -",
+      "나. 사업면적(㎡)               15,816.00               좌   동                 -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115749000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115749000.txt",
+     "lines": [
+      12,
+      55
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A9BL)",
+      "ㅇ 사 업 규 모 : 공공분양 6개동(256호, 6~25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 15,816.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001767082736833000",
+   "notice_no": "국토교통부고시 제2025-983호",
+   "date": "2026-01-05",
+   "event_type": "변경승인",
+   "district_label": "경산대임",
+   "block": "A-3BL",
+   "project_name": "경산대임 A-3BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767162110759000&tocId=I0000000000000001767082736833000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-983%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+A-3BL%29%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 678.0,
+     "current_before": 678.0,
+     "current_after": 874.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25140.0,
+     "current_before": 25140.0,
+     "current_after": 27561.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25140.0,
+     "current_before": 25140.0,
+     "current_after": 27561.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55310.8,
+     "current_before": 55310.8,
+     "current_after": 72599.98
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001672130263241000",
+    "notice_no": "국토교통부고시 제2022-864호",
+    "date": "2022-12-30",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767082736833000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767082736833000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 경산대임 공공주택지구 내 A-3BL 공공주택 건",
+      "공동주택 6개동(통합공공임대 678세대, 공동주택 7개동(통합공공임대 874세대,",
+      "나. 사업면적(㎡)            25,140.00              27,561.00           증 2,421"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001672130263241000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672130263241000.txt",
+     "lines": [
+      2,
+      35
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 경산대임 A-3BL 통합공공임대에 대하여 공공주택건설",
+      "(678세대, 지상 12층～20층)",
+      "사업면적                         25,140.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001767083284174000",
+   "notice_no": "국토교통부고시 제2025-988호",
+   "date": "2026-01-07",
+   "event_type": "승인취소",
+   "district_label": "경산대임",
+   "block": "A-7BL",
+   "project_name": "경산대임 A-7BL 공공주택건설사업 (신혼희망타운[공분·행복])",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767083284174000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-988%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+A-7BL%29%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A7",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1090호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609217115622000",
+    "notice_no": "국토교통부고시 제2020-1090호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767083284174000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767083284174000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1090호(2020.12.30.)로 승인 고시된 경산대임 A-7BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115622000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115622000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경산대임지구 A-7BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001767083453114000",
+   "notice_no": "국토교통부고시 제2025-989호",
+   "date": "2026-01-07",
+   "event_type": "최초승인",
+   "district_label": "경산대임",
+   "block": "A-7BL",
+   "project_name": "경산대임 A-7BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767083453114000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-989%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+A-7BL%29%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|A7",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2025-988호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767083453114000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767083453114000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 경산대임 공공주택지구 내 A-7BL 공공주택",
+      "ㅇ 사 업 규 모 : 공동주택 7개동(공공분양 428세대, 10～25층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 20,483.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001767084570660000",
+   "notice_no": "국토교통부고시 제2025-995호",
+   "date": "2026-01-07",
+   "event_type": "변경승인",
+   "district_label": "경산대임",
+   "block": "B-1BL",
+   "project_name": "경산대임 B-1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767084570660000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-995%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%82%B0%EB%8C%80%EC%9E%84+B-1BL%29%29",
+   "target_index": 0,
+   "district": "경산대임",
+   "project_id": "경산대임|B1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 256.0,
+     "current_before": 256.0,
+     "current_after": 275.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15816.0,
+     "current_before": 15816.0,
+     "current_after": 15816.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15816.0,
+     "current_before": 15816.0,
+     "current_after": 15816.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 38548.54,
+     "current_before": 38548.54,
+     "current_after": 46699.44
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001745886882379000",
+    "notice_no": "국토교통부고시 제2025-216호",
+    "date": "2025-05-02",
+    "target_index": 0,
+    "district": "경산대임"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767084570660000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767084570660000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 경산대임 공공주택지구 내 B-1BL 공공주택 건",
+      "아파트 6개동 (공공분양 256세대, 아파트 8개동 (공공분양 275세대,",
+      "사업면적             15,816.00㎡                좌동                 -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001745886882379000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001745886882379000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "『공공주택특별법』제35조제1항에 따라 경산대임 B-1BL 공공주택 건설사업(공공분양) 사업계획",
+      "마. 사 업 규 모        (공공분양 256세대, 6~25층)            좌 동                   -",
+      "나. 사업면적(㎡)               15,816.00               좌   동                 -"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

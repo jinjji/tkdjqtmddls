@@ -1,0 +1,55 @@
+{
+ "district": "광주우산",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001483402401157000",
+   "notice_no": "국토교통부고시 제2016-1075호",
+   "date": "2017-01-04",
+   "event_type": "변경승인",
+   "district_label": "광주우산",
+   "block": "",
+   "project_name": "광주우산 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483402370190000&tocId=00000000000000001483402401157000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1075%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%9A%B0%EC%82%B0%3E+%EB%B0%8F+%EC%86%8C%EA%B3%B5%EC%9B%90%EC%8B%A4%EC%8B%9C%EA%B3%84%ED%9A%8D+%EC%9D%B8%EA%B0%80%29",
+   "target_index": 0,
+   "district": "광주우산",
+   "project_id": "광주우산|c0",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-1075",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-1075호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483402401157000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483402401157000.txt",
+     "lines": [
+      30,
+      31
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(광주우산) 및 소공원 실시계획 인가",
+      "◉국토교통부고시제2016-1075호"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001537347811038000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001567067268233000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

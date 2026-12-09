@@ -1,0 +1,127 @@
+{
+ "district": "의왕포일2",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514274042108000",
+   "notice_no": "국토교통부고시 제2017-921호",
+   "date": "2017-12-28",
+   "event_type": "최초승인",
+   "district_label": "의왕포일2",
+   "block": "",
+   "project_name": "의왕포일2 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274042108000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-921%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%9D%98%EC%99%95%ED%8F%AC%EC%9D%BC2%3E%29",
+   "target_index": 0,
+   "district": "의왕포일2",
+   "project_id": "의왕포일2|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514274042108000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274042108000.txt",
+     "lines": [
+      27,
+      45
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설 사업계획승인 및 지형도면 고시(의왕포일2)",
+      "마. 사 업 규 모 : 공동주택 1개동(행복주택 110세대, 15층) 및 부대시설",
+      "나. 사 업 면 적 : 2,085.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001543797317197000",
+   "notice_no": "국토교통부고시 제2018-717호",
+   "date": "2018-12-03",
+   "event_type": "변경승인",
+   "district_label": "의왕포일2",
+   "block": "",
+   "project_name": "의왕포일2 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543477909012000&tocId=00000000000000001543797317197000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-717%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%9D%98%EC%99%95%ED%8F%AC%EC%9D%BC2%E3%80%89%29",
+   "target_index": 0,
+   "district": "의왕포일2",
+   "project_id": "의왕포일2|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2017-921호",
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 110.0,
+     "current_before": 110.0,
+     "current_after": 110.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2085.0,
+     "current_before": 2085.0,
+     "current_after": 2085.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2085.0,
+     "current_before": 2085.0,
+     "current_after": 2085.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7145.49,
+     "current_before": 7145.49,
+     "current_after": 6924.36
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514274042108000",
+    "notice_no": "국토교통부고시 제2017-921호",
+    "date": "2017-12-28",
+    "target_index": 0,
+    "district": "의왕포일2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001543797317197000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797317197000.txt",
+     "lines": [
+      29,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(의왕포일2)",
+      "110세대, 15층) 및 부대시설        110세대, 14,15층) 및 부대시설",
+      "나. 사업면적(㎡)                   2,085.00                    좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514274042108000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274042108000.txt",
+     "lines": [
+      27,
+      45
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설 사업계획승인 및 지형도면 고시(의왕포일2)",
+      "마. 사 업 규 모 : 공동주택 1개동(행복주택 110세대, 15층) 및 부대시설",
+      "나. 사 업 면 적 : 2,085.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

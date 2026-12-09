@@ -1,0 +1,1953 @@
+{
+ "district": "평택고덕",
+ "target_count": 67,
+ "records": [
+  {
+   "content_id": "00000000000000001542845068605000",
+   "notice_no": "국토교통부고시 제2018-695호",
+   "date": "2018-11-22",
+   "event_type": "최초승인",
+   "district_label": "평택고덕 국제화계획",
+   "block": "A-7BL",
+   "project_name": "평택고덕 국제화계획지구 내 A-7BL 공공주택건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001542695755674000&tocId=00000000000000001542845068605000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-695%ED%98%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+%EA%B5%AD%EC%A0%9C%ED%99%94%EA%B3%84%ED%9A%8D%EC%A7%80%EA%B5%AC+A-7BL+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%E3%80%88%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%E3%80%89%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A7",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001542845068605000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001542845068605000.txt",
+     "lines": [
+      32,
+      50
+     ],
+     "excerpts": [
+      "평택고덕 국제화계획지구 A-7BL 공공주택건설(신혼희망타운) 사업계획 승인",
+      "마. 사 업 규 모 : 아파트 11개동(신혼희망타운 891세대 18～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 41,185.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546910711723000",
+   "notice_no": "국토교통부고시 제2018-883호",
+   "date": "2018-12-27",
+   "event_type": "변경승인",
+   "district_label": "평택고덕국제화계획",
+   "block": "A-7BL",
+   "project_name": "평택고덕 국제화계획지구 내 A-7BL 공공주택건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545788737076000&tocId=00000000000000001546910711723000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-883%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95%EA%B5%AD%EC%A0%9C%ED%99%94%EA%B3%84%ED%9A%8D%EC%A7%80%EA%B5%AC+A-7BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A7",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 891.0,
+     "current_before": 891.0,
+     "current_after": 891.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41185.0,
+     "current_before": 41185.0,
+     "current_after": 41185.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41185.0,
+     "current_before": 41185.0,
+     "current_after": 41185.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 112401.92,
+     "current_before": 112401.92,
+     "current_after": 112401.92
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001542845068605000",
+    "notice_no": "국토교통부고시 제2018-695호",
+    "date": "2018-11-22",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546910711723000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546910711723000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(평택고덕 국제화계획지구 A-7BL)",
+      "891세대, 18~25층)              행복주택 295세대, 18~25층)",
+      "나. 사업면적(㎡)              41,185.00㎡                        좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001542845068605000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001542845068605000.txt",
+     "lines": [
+      32,
+      50
+     ],
+     "excerpts": [
+      "평택고덕 국제화계획지구 A-7BL 공공주택건설(신혼희망타운) 사업계획 승인",
+      "마. 사 업 규 모 : 아파트 11개동(신혼희망타운 891세대 18～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 41,185.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001546560843034000",
+   "notice_no": "국토교통부고시 제2018-1006호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A57-1BL",
+   "project_name": "평택고덕 A57-1BL 아파트 건설공사 (행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843034000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1006%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A57-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A571",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843034000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843034000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(평택고덕 A57-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(900세대, 25층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 24,000.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546560843663000",
+   "notice_no": "국토교통부고시 제2018-1026호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-2BL",
+   "project_name": "평택고덕 A-2BL 공공주택건설사업(국민임대‧영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843663000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1026%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843663000.txt",
+     "lines": [
+      19,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(평택고덕 Aa-9BL)",
+      "ㅇ 사 업 면 적 : 20,481.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546560843734000",
+   "notice_no": "국토교통부고시 제2018-1027호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-58BL",
+   "project_name": "평택고덕 A-58BL 공공주택건설사업(국민임대‧영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843734000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1027%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-58BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A58",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560843734000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560843734000.txt",
+     "lines": [
+      2,
+      31
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 평택고덕 A-2BL 공공주택건설사업(국민임대‧영구임대)",
+      "ㅇ 사 업 면 적 : 35,531.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001557809016185000",
+   "notice_no": "국토교통부고시 제2019-232호",
+   "date": "2019-05-15",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-39BL",
+   "project_name": "평택고덕 국제화계획지구 내 A-39BL 공공주택건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557809014678000&tocId=00000000000000001557809016185000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-232%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-39BL%3E%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A39",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001557809016185000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001557809016185000.txt",
+     "lines": [
+      3,
+      36
+     ],
+     "excerpts": [
+      "공공주택(보금자리)건설사업계획 승인취소(평택고덕 Aa-6BL)",
+      "ㅇ 사 업 규 모 : 아파트 14개동(808세대, 20층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 40,621.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001576561643581000",
+   "notice_no": "국토교통부고시 제2019-776호",
+   "date": "2019-12-19",
+   "event_type": "변경승인",
+   "district_label": "평택고덕",
+   "block": "A-39BL",
+   "project_name": "평택고덕 A-39BL 공공주택건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576561642822000&tocId=00000000000000001576561643581000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-776%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-39BL%3E%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A39",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 808.0,
+     "current_before": 808.0,
+     "current_after": 811.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 40621.0,
+     "current_before": 40621.0,
+     "current_after": 40621.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 40621.0,
+     "current_before": 40621.0,
+     "current_after": 40621.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 99991.89,
+     "current_before": 99991.89,
+     "current_after": 102142.35
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001557809016185000",
+    "notice_no": "국토교통부고시 제2019-232호",
+    "date": "2019-05-15",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576561643581000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576561643581000.txt",
+     "lines": [
+      21,
+      41
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(평택고덕 A-39BL)",
+      "아파트 14개동(808세대,     아파트 14개동(811세대,",
+      "나. 사업면적(㎡)                40,621.00             좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001557809016185000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001557809016185000.txt",
+     "lines": [
+      3,
+      36
+     ],
+     "excerpts": [
+      "공공주택(보금자리)건설사업계획 승인취소(평택고덕 Aa-6BL)",
+      "ㅇ 사 업 규 모 : 아파트 14개동(808세대, 20층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 40,621.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001576716404097000",
+   "notice_no": "국토교통부고시 제2019-794호",
+   "date": "2019-12-20",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-53BL",
+   "project_name": "평택고덕 A-53BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576716402638000&tocId=00000000000000001576716404097000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-794%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-53BL%3E%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A53",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576716404097000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576716404097000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(평택고덕 A-53BL)",
+      "ㅇ 사 업 규 모 : 아파트 17개동(신혼희망타운 1,167세대, 10~20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 60,240.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001576716404248000",
+   "notice_no": "국토교통부고시 제2019-797호",
+   "date": "2019-12-20",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-54BL",
+   "project_name": "평택고덕 A-54BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576716402638000&tocId=00000000000000001576716404248000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-797%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-54BL%3E%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A54",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576716404248000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576716404248000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(평택고덕 A-54BL)",
+      "ㅇ 사 업 규 모 : 아파트 22개동(1,582세대, 10~20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 81,650.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115468000",
+   "notice_no": "국토교통부고시 제2020-1085호",
+   "date": "2020-12-30",
+   "event_type": "변경승인",
+   "district_label": "평택고덕",
+   "block": "A-54BL",
+   "project_name": "평택고덕 A-54BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115468000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1085%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-54BL%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A54",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1582.0,
+     "current_before": 1582.0,
+     "current_after": 1582.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 81650.0,
+     "current_before": 81650.0,
+     "current_after": 81650.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 81650.0,
+     "current_before": 81650.0,
+     "current_after": 81650.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 189695.07,
+     "current_before": 189695.07,
+     "current_after": 194619.01
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001576716404248000",
+    "notice_no": "국토교통부고시 제2019-797호",
+    "date": "2019-12-20",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115468000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115468000.txt",
+     "lines": [
+      23,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(평택고덕 A-54BL)",
+      "아파트 22개동 1,582세대",
+      "나. 사업면적(㎡)           81,650.00                         좌 동                      -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001576716404248000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576716404248000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(평택고덕 A-54BL)",
+      "ㅇ 사 업 규 모 : 아파트 22개동(1,582세대, 10~20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 81,650.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609217115874000",
+   "notice_no": "국토교통부고시 제2020-1096호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "평택고덕국제화",
+   "block": "A-57-2BL",
+   "project_name": "평택고덕 A-57-2BL 공공주택(신혼희망타운) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115874000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1096%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95%EA%B5%AD%EC%A0%9C%ED%99%94%EC%A7%80%EA%B5%AC+A-57-2BL%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A572",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115874000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115874000.txt",
+     "lines": [
+      26,
+      45
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(평택고덕국제화지구 A-57-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(385세대, 15～25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 17,685.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001640739998176000",
+   "notice_no": "국토교통부고시 제2021-1496호",
+   "date": "2022-01-03",
+   "event_type": "변경승인",
+   "district_label": "평택고덕",
+   "block": "A-53BL",
+   "project_name": "평택고덕 A-53BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640847196394000&tocId=I0000000000000001640739998176000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-53BL%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A53",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1167.0,
+     "current_before": 1167.0,
+     "current_after": 1167.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 60240.0,
+     "current_before": 60240.0,
+     "current_after": 60240.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 60240.0,
+     "current_before": 60240.0,
+     "current_after": 60240.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 146997.96,
+     "current_before": 146997.96,
+     "current_after": 152400.22
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001576716404097000",
+    "notice_no": "국토교통부고시 제2019-794호",
+    "date": "2019-12-20",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640739998176000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640739998176000.txt",
+     "lines": [
+      3,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(평택고덕 A-53BL)",
+      "아파트 17개동 1,167세대            아파트 15개동 1,167세대",
+      "나. 사업면적(㎡)             60,240.00                        좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001576716404097000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576716404097000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(평택고덕 A-53BL)",
+      "ㅇ 사 업 규 모 : 아파트 17개동(신혼희망타운 1,167세대, 10~20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 60,240.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001641194143911000",
+   "notice_no": "국토교통부고시 제2021-1589호",
+   "date": "2022-01-06",
+   "event_type": "승인취소",
+   "district_label": "평택고덕",
+   "block": "Aa-7BL",
+   "project_name": "평택고덕 국제화계획지구 내 Aa-7BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641194143911000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D%29%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Aa-7BL%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AA7",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2013-863",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-863호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641194143911000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641194143911000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택(보금자리주택)건설 사업계획 승인 취소(평택고덕 Aa-7BL)",
+      "국토해양부고시 제2013-863호(2013.12.30.)로 승인 고시된 평택고덕 Aa-7BL 보금자리주택 건설사업"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001641194474824000",
+   "notice_no": "국토교통부고시 제2021-1590호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "Aa-38BL",
+   "project_name": "평택고덕 Aa-38BL 공공주택 건설사업 (국민임대주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641194474824000&isTocOrder=N&name=%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Aa-38BL%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AA38",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641194474824000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641194474824000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공주택건설 사업계획 승인(평택고덕 Aa-38BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(국민임대주택 1,094세대, 23층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 38,630.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001672287223166000",
+   "notice_no": "국토교통부고시 제2022-888호",
+   "date": "2023-01-03",
+   "event_type": "승인취소",
+   "district_label": "평택고덕",
+   "block": "Aab18-2BL",
+   "project_name": "평택고덕 국제화계획지구 Aab18-2BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672375465150000&tocId=I0000000000000001672287223166000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-888%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Aab18-2BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AAB182",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-982",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-982호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672287223166000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672287223166000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2016-982호(2016.12.29)로 승인 고시된 평택고덕 국제화계획지구 및 택지개발지구",
+      "국토교통부고시 제2016-982호(2016.12.29)로 승인 고시된 평택고덕 국제화계획지구 및 택지개발지구"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001672287524235000",
+   "notice_no": "국토교통부고시 제2022-889호",
+   "date": "2023-01-03",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-18-2BL",
+   "project_name": "평택고덕 A-18-2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672375465150000&tocId=I0000000000000001672287524235000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-889%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-18-2BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A182",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672287524235000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672287524235000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택특별법』제35조제1항에 따라 평택고덕국제화지구 내 A-18-2BL 공공주택건설 사업",
+      "ㅇ 사 업 규 모 : 아파트 5개동(공공분양 512호, 24∼27층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 22,972.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001678844143628000",
+   "notice_no": "국토교통부고시 제2023-150호",
+   "date": "2023-03-20",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-19BL",
+   "project_name": "평택고덕 A-19BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001678946666904000&tocId=I0000000000000001678844143628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-150%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-19BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A19",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001678844143628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001678844143628000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택특별법』제35조제1항에 따라 평택고덕국제화지구 내 A-19BL 공공주택 건설사업",
+      "ㅇ 사 업 규 모 : 아파트 4개동(공공분양 479호, 23∼25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 30,764.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703475771870000",
+   "notice_no": "국토교통부고시 제2023-889호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-37BL",
+   "project_name": "평택고덕 A-37BL 공공주택 건설사업 (분양전환형 공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703475771870000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-889%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-37BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A37",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703475771870000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703475771870000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-37BL 공공주택건설(분양",
+      "ㅇ 사업규모 : 아파트 9개동(총 575세대, 12∼23층) 및 부대복리시설",
+      "ㅇ 사업면적 : 38,018.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733104722596000",
+   "notice_no": "국토교통부고시 제2024-699호",
+   "date": "2024-12-06",
+   "event_type": "변경승인",
+   "district_label": "평택고덕",
+   "block": "A-37BL",
+   "project_name": "평택고덕 A-37BL 공공주택 건설사업 (분양전환형 공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733304392319000&tocId=I0000000000000001733104722596000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-699%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A37",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 575.0,
+     "current_before": 575.0,
+     "current_after": 603.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 38018.0,
+     "current_before": 38018.0,
+     "current_after": 38018.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 38018.0,
+     "current_before": 38018.0,
+     "current_after": 38018.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 89989.69,
+     "current_before": 89989.69,
+     "current_after": 90135.4
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703475771870000",
+    "notice_no": "국토교통부고시 제2023-889호",
+    "date": "2023-12-29",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733104722596000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733104722596000.txt",
+     "lines": [
+      2,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-37BL 공공주택건설(분양",
+      "아파트 9개동(총 575세대,    아파트 9개동(총 603세대,",
+      "사업면적             38,018.00㎡              좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703475771870000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703475771870000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-37BL 공공주택건설(분양",
+      "ㅇ 사업규모 : 아파트 9개동(총 575세대, 12∼23층) 및 부대복리시설",
+      "ㅇ 사업면적 : 38,018.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733202639147000",
+   "notice_no": "국토교통부고시 제2024-728호",
+   "date": "2024-12-09",
+   "event_type": "승인취소",
+   "district_label": "평택고덕",
+   "block": "Aa-38BL",
+   "project_name": "평택고덕 Aa-38BL 공공주택 건설사업 (국민임대주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733390353095000&tocId=I0000000000000001733202639147000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-728%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AA38",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2021-1590호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "I0000000000000001641194474824000",
+    "notice_no": "국토교통부고시 제2021-1590호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733202639147000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733202639147000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2021-1590호(2022.01.06.)로 승인 고시된 평택고덕 Aa-38BL 공공주택 건설사업"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641194474824000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641194474824000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공주택건설 사업계획 승인(평택고덕 Aa-38BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733202826570000",
+   "notice_no": "국토교통부고시 제2024-730호",
+   "date": "2024-12-09",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-38BL",
+   "project_name": "평택고덕 A-38BL 공공주택 건설사업 (통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733390353095000&tocId=I0000000000000001733202826570000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-730%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A38",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733202826570000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733202826570000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 평택고덕 국제화계획지구 내 A-38BL 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 6개동(통합공공임대 966세대, 20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 38,630.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735035053374000",
+   "notice_no": "국토교통부고시 제2024-940호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-31BL",
+   "project_name": "평택고덕 A-31BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735035053374000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-940%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A31",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735035053374000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735035053374000.txt",
+     "lines": [
+      2,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-31BL 공공주택건설(공공",
+      "ㅇ 사 업 규 모 : 아파트 6개동(총 690세대, 지상 25~33층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 44,339.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735035250700000",
+   "notice_no": "국토교통부고시 제2024-941호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-35BL",
+   "project_name": "평택고덕 A-35BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735035250700000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-941%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A35",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735035250700000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735035250700000.txt",
+     "lines": [
+      2,
+      34
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-35BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 8개동(총 753세대, 지하1~지상20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 52,914.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735035483039000",
+   "notice_no": "국토교통부고시 제2024-942호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-63BL",
+   "project_name": "평택고덕 A-63BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735035483039000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-942%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A63",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735035483039000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735035483039000.txt",
+     "lines": [
+      2,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-63BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 6개동(총 630세대, 지상 14~27층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 44,107.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735035693370000",
+   "notice_no": "국토교통부고시 제2024-943호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-64BL",
+   "project_name": "평택고덕 A-64BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735035693370000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-943%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A64",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735035693370000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735035693370000.txt",
+     "lines": [
+      2,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-64BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 5개동(총536세대, 지상 21~25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 27,847.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735036196908000",
+   "notice_no": "국토교통부고시 제2024-945호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-34BL",
+   "project_name": "평택고덕 A-34BL 민간참여 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735036196908000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-945%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A34",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735036196908000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735036196908000.txt",
+     "lines": [
+      2,
+      34
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-34BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 8개동(총 679세대, 지하2층~지상20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 33,975.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751343254273000",
+   "notice_no": "국토교통부고시 제2025-372호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-56BL",
+   "project_name": "평택고덕 A-56BL 공공주택 건설사업(분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751343254273000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-372%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-56BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A56",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751343254273000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751343254273000.txt",
+     "lines": [
+      6,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(평택고덕 A-56BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(총 1,499세대, 지상 25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 68,783.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751343512919000",
+   "notice_no": "국토교통부고시 제2025-373호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "Aa-20-2BL",
+   "project_name": "평택고덕 Aa-20-2BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751343512919000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-373%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Aa-20-2BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AA202",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751343512919000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751343512919000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 Aa-20-2BL 공공주택건설",
+      "ㅇ 사 업 규 모 : 아파트 2개동(총 328세대, 지상 21층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 13,568.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751344079351000",
+   "notice_no": "국토교통부고시 제2025-374호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "Abc-25BL",
+   "project_name": "평택고덕 Abc-25BL 민간참여 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751344079351000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-374%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Abc-25BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|ABC25",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751344079351000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751344079351000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 Abc-25BL 민간참여 공공",
+      "ㅇ 사 업 규 모 : 아파트 9개동(총 903세대, 지상 23층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 59,714.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751345868774000",
+   "notice_no": "국토교통부고시 제2025-377호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-18-1BL",
+   "project_name": "평택고덕 A-18-1BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751345868774000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-377%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-18-1BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A181",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751345868774000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751345868774000.txt",
+     "lines": [
+      2,
+      27
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 A-18-1BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 4개동(총 550세대, 지상 27층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 31,856.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751346655972000",
+   "notice_no": "국토교통부고시 제2025-378호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-20-1BL",
+   "project_name": "평택고덕 A-20-1BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751346655972000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-378%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-20-1BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A201",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751346655972000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751346655972000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-20-1BL 민간참여 공공",
+      "ㅇ 사 업 규 모 : 아파트 3개동(총 313세대, 지상 25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 15,872.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751347099153000",
+   "notice_no": "국토교통부고시 제2025-380호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "Aab-28BL",
+   "project_name": "평택고덕 Aab-28BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751347099153000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-380%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Aab-28BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AAB28",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751347099153000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751347099153000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 Aab-28BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 6개동(총 752세대, 지상 21∼25층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 42,197.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751347563139000",
+   "notice_no": "국토교통부고시 제2025-381호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "Ab-32BL",
+   "project_name": "평택고덕 Ab-32BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751347563139000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-381%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+Ab-32BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|AB32",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751347563139000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751347563139000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 Ab-32BL 공공주택건설",
+      "ㅇ 사 업 규 모 : 아파트 6개동(총 580세대, 지상 19~21층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 38,323.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001758180570172000",
+   "notice_no": "국토교통부고시 제2025-532호",
+   "date": "2025-09-23",
+   "event_type": "변경승인",
+   "district_label": "평택고덕",
+   "block": "A-31BL",
+   "project_name": "평택고덕 A-31BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001758269001117000&tocId=I0000000000000001758180570172000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-532%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-31BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A31",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 690.0,
+     "current_before": 690.0,
+     "current_after": 690.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 44339.0,
+     "current_before": 44339.0,
+     "current_after": 44339.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 44339.0,
+     "current_before": 44339.0,
+     "current_after": 44339.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 108100.12,
+     "current_before": 108100.12,
+     "current_after": 10829890.0
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001735035053374000",
+    "notice_no": "국토교통부고시 제2024-940호",
+    "date": "2024-12-31",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001758180570172000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001758180570172000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 A-31BL 공공주택건설",
+      "아파트 6개동(총 690세대, 지상",
+      "나. 사업면적(㎡)        44,339.00                           좌 동              -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001735035053374000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735035053374000.txt",
+     "lines": [
+      2,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-31BL 공공주택건설(공공",
+      "ㅇ 사 업 규 모 : 아파트 6개동(총 690세대, 지상 25~33층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 44,339.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001758523200558000",
+   "notice_no": "국토교통부고시 제2025-536호",
+   "date": "2025-09-25",
+   "event_type": "변경승인",
+   "district_label": "평택고덕",
+   "block": "A-34BL",
+   "project_name": "평택고덕 A-34BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001758618295002000&tocId=I0000000000000001758523200558000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-536%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95+A-34BL%29%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A34",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 679.0,
+     "current_before": 679.0,
+     "current_after": 679.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33975.0,
+     "current_before": 33975.0,
+     "current_after": 33975.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33975.0,
+     "current_before": 33975.0,
+     "current_after": 33975.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 88611.3,
+     "current_before": 88611.3,
+     "current_after": 88695.11
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001735036196908000",
+    "notice_no": "국토교통부고시 제2024-945호",
+    "date": "2024-12-31",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001758523200558000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001758523200558000.txt",
+     "lines": [
+      2,
+      31
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 A-34BL 민간참여 공공주택건설",
+      "아파트 8개동(총 679세대, 지상 20층) 및",
+      "나. 사업면적(㎡)            33,975.00                        좌 동                  -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001735036196908000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735036196908000.txt",
+     "lines": [
+      2,
+      34
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-34BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 8개동(총 679세대, 지하2층~지상20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 33,975.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001761110027558000",
+   "notice_no": "국토교통부고시 제2025-566호",
+   "date": "2025-10-27",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "Abc-12BL",
+   "project_name": "평택고덕 Abc-12BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761206513017000&tocId=I0000000000000001761110027558000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-566%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|ABC12",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001761110027558000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001761110027558000.txt",
+     "lines": [
+      2,
+      31
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 Abc-12BL 공공주택건설(공",
+      "마. 사업규모            아파트 9개동(총 942세대, 지상 19~23층) 및 부대·복리시설        -",
+      "나. 사업면적(㎡)                        66,193.00                     -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001761110585766000",
+   "notice_no": "국토교통부고시 제2025-567호",
+   "date": "2025-10-27",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "Abc-27BL",
+   "project_name": "평택고덕 Abc-27BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761206513017000&tocId=I0000000000000001761110585766000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-567%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|ABC27",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001761110585766000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001761110585766000.txt",
+     "lines": [
+      2,
+      31
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 Abc-27BL 공공주택건설",
+      "아파트 7개동(총 602세대, 지하2층, 지상 12~22층)",
+      "나. 사업면적(㎡)                       39,806.00                      -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001761110944701000",
+   "notice_no": "국토교통부고시 제2025-568호",
+   "date": "2025-10-27",
+   "event_type": "최초승인",
+   "district_label": "평택고덕",
+   "block": "A-65BL",
+   "project_name": "평택고덕 A-65BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761206513017000&tocId=I0000000000000001761110944701000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-568%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A65",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001761110944701000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001761110944701000.txt",
+     "lines": [
+      2,
+      31
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 A-65BL 공공주택건설",
+      "마. 사업규모         아파트 7개동(총 837세대, 지하1층, 지상 22~27층) 및 부대·복리시설       -",
+      "나. 사업면적(㎡)                        58,769.00                       -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001761270191504000",
+   "notice_no": "국토교통부고시 제2025-613호",
+   "date": "2025-10-29",
+   "event_type": "변경승인",
+   "district_label": "평택고덕",
+   "block": "A-35BL",
+   "project_name": "평택고덕 A-35BL 민간참여 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761549322681000&tocId=I0000000000000001761270191504000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-613%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "평택고덕",
+   "project_id": "평택고덕|A35",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 753.0,
+     "current_before": 753.0,
+     "current_after": 753.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52914.0,
+     "current_before": 52914.0,
+     "current_after": 52914.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52914.0,
+     "current_before": 52914.0,
+     "current_after": 52914.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 119510.02,
+     "current_before": 119510.02,
+     "current_after": 119503.87
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001735035250700000",
+    "notice_no": "국토교통부고시 제2024-941호",
+    "date": "2024-12-31",
+    "target_index": 0,
+    "district": "평택고덕"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001761270191504000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001761270191504000.txt",
+     "lines": [
+      2,
+      33
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕 국제화계획지구 내 A-35BL 민간참여 공공주택건설",
+      "아파트 8개동(총 753세대, 지상 20층)",
+      "나. 사업면적(㎡)               52,914.00                 좌 동                  -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001735035250700000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735035250700000.txt",
+     "lines": [
+      2,
+      34
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 평택고덕국제화계획지구 내 A-35BL 민간참여 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 8개동(총 753세대, 지하1~지상20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 52,914.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 1,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001517224251858000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001517224251950000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001542845068688000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546560843592000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546932582784000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001546932582908000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001557809016044000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001602130270259000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001608187535324000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001609217115914000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001609217115952000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001609217116498000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 1,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 2,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 3,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 4,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001626746818341000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001640740371185000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001669868928690000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "I0000000000000001670399147296000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001678843975106000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001694671031039000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001703475554783000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001785375639609000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "I0000000000000001785376077814000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  }
+ ]
+}

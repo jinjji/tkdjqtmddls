@@ -1,0 +1,79 @@
+{
+ "district": "대전동구",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001695357373856000",
+   "notice_no": "국토교통부고시 제2023-559호",
+   "date": "2023-09-27",
+   "event_type": "최초승인",
+   "district_label": "대전동구",
+   "block": "A1BL",
+   "project_name": "대전 동구 A1BL 공공주택건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001695629954749000&tocId=I0000000000000001695357373856000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-559%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EC%A0%84%EB%8F%99%EA%B5%AC+A1BL%29%29",
+   "target_index": 0,
+   "district": "대전동구",
+   "project_id": "대전동구|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001695357373856000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001695357373856000.txt",
+     "lines": [
+      4,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 대전동구 A1BL 공공주택 건설사업(통합공공임대)",
+      "마. 사 업 규 모 : 아파트 1개동 (통합공공임대 420세대, 지하8층～지상35층) 및",
+      "나. 사 업 면 적 : 2,900.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703049566176000",
+   "notice_no": "국토교통부고시 제2023-825호",
+   "date": "2023-12-26",
+   "event_type": "최초승인",
+   "district_label": "대전동구",
+   "block": "A3BL",
+   "project_name": "대전동구 A3BL 공공주택건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703150941483000&tocId=I0000000000000001703049566176000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-825%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EC%A0%84%EB%8F%99%EA%B5%AC+A3BL%29%29",
+   "target_index": 0,
+   "district": "대전동구",
+   "project_id": "대전동구|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703049566176000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703049566176000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 대전동구 A3BL 공공주택건설 사업계획을 승인하였기에",
+      "마. 사 업 규 모 : 아파트 2개동 (공공분양 350세대, 지하5층～지상49층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 5,633.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

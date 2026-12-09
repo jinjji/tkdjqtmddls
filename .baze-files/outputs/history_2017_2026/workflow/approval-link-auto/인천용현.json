@@ -1,0 +1,48 @@
+{
+ "district": "인천용현",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001639374776674000",
+   "notice_no": "국토교통부고시 제2021-1350호",
+   "date": "2021-12-16",
+   "event_type": "최초승인",
+   "district_label": "인천용현",
+   "block": "",
+   "project_name": "인천용현 행복주택(창업지원주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639477813067000&tocId=I0000000000000001639374776674000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%9A%A9%ED%98%84+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%28%EC%B0%BD%EC%97%85%EC%A7%80%EC%9B%90%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "인천용현",
+   "project_id": "인천용현|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001639374776674000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001639374776674000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천용현 행복주택(창업지원주택))",
+      "ㅇ 사 업 규 모 : 아파트 2개동(행복주택 158세대, 10층) 및 부대‧복리시설·근린생활시설·창업지원시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001721190545999000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

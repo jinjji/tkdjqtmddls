@@ -1,0 +1,84 @@
+{
+ "district": "고성서외",
+ "target_count": 9,
+ "records": [
+  {
+   "content_id": "00000000000000001484726002702000",
+   "notice_no": "국토교통부고시 제2017-42호",
+   "date": "2017-01-20",
+   "event_type": "최초승인",
+   "district_label": "고성서외",
+   "block": "A-1",
+   "project_name": "고성서외 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484725960826000&tocId=00000000000000001484726002702000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-42%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%EB%93%B1%29",
+   "target_index": 0,
+   "district": "고성서외",
+   "project_id": "고성서외|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001484726002702000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001484726002702000.txt",
+     "lines": [
+      12,
+      28
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 의거 고성서외 공공주택(행복주택) 건설사업계획을 승인",
+      "마. 사 업 규 모 : 도시형생활주택 1개동(행복주택 200세대,15층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 5,164.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001502322457575000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "00000000000000001538627993441000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001640307839966000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001664839436601000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001701845418311000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001718258230323000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  }
+ ]
+}

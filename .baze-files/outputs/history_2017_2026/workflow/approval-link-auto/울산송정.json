@@ -1,0 +1,110 @@
+{
+ "district": "울산송정",
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001499066431997000",
+   "notice_no": "국토교통부고시 제2017-451호",
+   "date": "2017-07-05",
+   "event_type": "최초승인",
+   "district_label": "울산송정",
+   "block": "B-3BL",
+   "project_name": "울산송정 B-3BL 공공임대주택 건설공사",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001499066387489000&tocId=00000000000000001499066431997000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-451%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%EB%A6%AC%EC%B8%A0%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%9A%B8%EC%82%B0%EC%86%A1%EC%A0%95+B-3BL%3E%29",
+   "target_index": 0,
+   "district": "울산송정",
+   "project_id": "울산송정|B3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001499066431997000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001499066431997000.txt",
+     "lines": [
+      36,
+      53
+     ],
+     "excerpts": [
+      "공공주택(공공임대리츠)건설사업계획승인 (울산송정 B-3BL)",
+      "마. 사 업 규 모 : 아파트 3개동(공공임대 404세대 22～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 25,930.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001507597623672000",
+   "notice_no": "국토교통부고시 제2017-645호",
+   "date": "2017-10-11",
+   "event_type": "최초승인",
+   "district_label": "울산송정",
+   "block": "A-2BL",
+   "project_name": "울산송정 택지개발사업지구 내 A-2BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001507597593502000&tocId=00000000000000001507597623672000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-645%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9A%B8%EC%82%B0%EC%86%A1%EC%A0%95+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "울산송정",
+   "project_id": "울산송정|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001507597623672000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001507597623672000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(울산송정 A-2BL)",
+      "마. 사 업 규 모 : 아파트 5개동(국민임대 946세대, 11∼19층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 31,591.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001513824334714000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001531267173622000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001579761496987000",
+   "target_index": 0,
+   "reason": "같은 날 고시 순서 불명"
+  },
+  {
+   "content_id": "00000000000000001579761496987000",
+   "target_index": 1,
+   "reason": "같은 날 고시 순서 불명"
+  },
+  {
+   "content_id": "00000000000000001579761496987000",
+   "target_index": 2,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

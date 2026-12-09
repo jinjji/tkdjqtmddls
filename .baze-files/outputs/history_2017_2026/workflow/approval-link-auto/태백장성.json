@@ -1,0 +1,127 @@
+{
+ "district": "태백장성",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001638232379815000",
+   "notice_no": "국토교통부고시 제2021-1310호",
+   "date": "2021-12-03",
+   "event_type": "최초승인",
+   "district_label": "태백장성",
+   "block": "",
+   "project_name": "태백장성 공공주택 건설사업 (국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001638345949000000&tocId=I0000000000000001638232379815000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%ED%83%9C%EB%B0%B1+%EC%9E%A5%EC%84%B1%EC%A7%80%EA%B5%AC+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "태백장성",
+   "project_id": "태백장성|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001638232379815000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001638232379815000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 등 고시(태백 장성지구 국민임대주택)",
+      "ㅇ 사 업 규 모 : 공동주택 3개동(국민임대 189세대, 지상5∼10층), 부대시설",
+      "ㅇ 사 업 면 적 : 11,160.9㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001705449375161000",
+   "notice_no": "국토교통부고시 제2024-53호",
+   "date": "2024-01-22",
+   "event_type": "변경승인",
+   "district_label": "태백장성",
+   "block": "",
+   "project_name": "태백장성 공공주택건설사업 (국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001705559310614000&tocId=I0000000000000001705449375161000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-53%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%ED%83%9C%EB%B0%B1%EC%9E%A5%EC%84%B1+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "태백장성",
+   "project_id": "태백장성|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 189.0,
+     "current_before": 189.0,
+     "current_after": 189.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11160.9,
+     "current_before": 11160.9,
+     "current_after": 11298.4
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11160.9,
+     "current_before": 11160.9,
+     "current_after": 11298.4
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11779.19,
+     "current_before": 11779.19,
+     "current_after": 11810.71
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001638232379815000",
+    "notice_no": "국토교통부고시 제2021-1310호",
+    "date": "2021-12-03",
+    "target_index": 0,
+    "district": "태백장성"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001705449375161000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001705449375161000.txt",
+     "lines": [
+      4,
+      29
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 태백 장성지구 공공주택건설사업 계획을 변경 승인하",
+      "(국민임대 189세대, 지상5~10층), 부대시설",
+      "사업면적(㎡)               11,160.90             11,298.40       증 137.5"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001638232379815000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001638232379815000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 등 고시(태백 장성지구 국민임대주택)",
+      "ㅇ 사 업 규 모 : 공동주택 3개동(국민임대 189세대, 지상5∼10층), 부대시설",
+      "ㅇ 사 업 면 적 : 11,160.9㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

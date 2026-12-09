@@ -1,0 +1,126 @@
+{
+ "district": "담양삼만",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001672016824035000",
+   "notice_no": "국토교통부고시 제2022-843호",
+   "date": "2022-12-29",
+   "event_type": "최초승인",
+   "district_label": "담양삼만",
+   "block": "",
+   "project_name": "담양삼만 통합공공임대(중소기업근로자전용)주택",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672130917520000&tocId=I0000000000000001672016824035000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-843%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8B%B4%EC%96%91%EC%82%BC%EB%A7%8C+%ED%86%B5%ED%95%A9%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%28%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EA%B7%BC%EB%A1%9C%EC%9E%90%EC%A0%84%EC%9A%A9%29%29%29",
+   "target_index": 0,
+   "district": "담양삼만",
+   "project_id": "담양삼만|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672016824035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672016824035000.txt",
+     "lines": [
+      2,
+      21
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 담양삼만 통합공공임대(중소기업근로자전용) 공공",
+      "ㅇ 사 업 규 모 : 아파트 2개동(통합공공임대 94세대) 및 부대 복리시설",
+      "ㅇ 사 업 면 적 : 5,597.50㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001730163506270000",
+   "notice_no": "국토교통부고시 제2024-575호",
+   "date": "2024-11-01",
+   "event_type": "변경승인",
+   "district_label": "담양삼만",
+   "block": "",
+   "project_name": "담양삼만 통합공공임대(중소기업근로자전용)주택",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730273634174000&tocId=I0000000000000001730163506270000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-575%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "담양삼만",
+   "project_id": "담양삼만|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 94.0,
+     "current_before": null,
+     "current_after": 94.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5597.5,
+     "current_before": 5597.5,
+     "current_after": 5597.5
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5597.5,
+     "current_before": 5597.5,
+     "current_after": 5597.5
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6130.27,
+     "current_before": 6130.27,
+     "current_after": 6435.05
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001672016824035000",
+    "notice_no": "국토교통부고시 제2022-843호",
+    "date": "2022-12-29",
+    "target_index": 0,
+    "district": "담양삼만"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001730163506270000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001730163506270000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 담양삼만 통합공공임대(중소기업근로자전용) 공공",
+      "사업면적(㎡)               5,597.50㎡                             좌   동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001672016824035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672016824035000.txt",
+     "lines": [
+      2,
+      21
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 담양삼만 통합공공임대(중소기업근로자전용) 공공",
+      "ㅇ 사 업 규 모 : 아파트 2개동(통합공공임대 94세대) 및 부대 복리시설",
+      "ㅇ 사 업 면 적 : 5,597.50㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

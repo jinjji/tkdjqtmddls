@@ -1,0 +1,90 @@
+{
+ "district": "천안신부",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806768000",
+   "notice_no": "국토교통부고시 제2019-909호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "천안신부",
+   "block": "",
+   "project_name": "천안신부 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806768000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-909%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%B2%9C%EC%95%88%EC%8B%A0%EB%B6%80+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "천안신부",
+   "project_id": "천안신부|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806768000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806768000.txt",
+     "lines": [
+      26,
+      44
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(천안신부 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(행복주택 700세대, 8∼20층 이하) 및 부대‧복리시설, 근로자복지관",
+      "ㅇ 사 업 면 적 : 14,909.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609824000684000",
+   "notice_no": "국토교통부고시 제2020-1180호",
+   "date": "2021-01-06",
+   "event_type": "최초승인",
+   "district_label": "천안신부",
+   "block": "",
+   "project_name": "천안신부 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824000684000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1180%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%28%EC%B2%9C%EC%95%88%EC%8B%A0%EB%B6%80+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "천안신부",
+   "project_id": "천안신부|c1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824000684000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824000684000.txt",
+     "lines": [
+      34,
+      60
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(천안신부 행복주택)",
+      "아파트 4개동 (행복주택 700호,                   아파트 4개동 (행복주택 700호,",
+      "나. 사업면적(m²)              14,909.00                             15,052.80            증 143.80"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001665553011933000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001719890811885000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

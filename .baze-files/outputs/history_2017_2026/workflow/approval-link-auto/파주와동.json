@@ -1,0 +1,126 @@
+{
+ "district": "파주와동",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001574323510069000",
+   "notice_no": "국토교통부고시 제2019-656호",
+   "date": "2019-11-25",
+   "event_type": "최초승인",
+   "district_label": "파주와동",
+   "block": "A1BL",
+   "project_name": "파주와동 A1BL 공공주택건설사업〔신혼희망타운(공분·행복)〕",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001574323508310000&tocId=00000000000000001574323510069000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-656%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%8C%8C%EC%A3%BC%EC%99%80%EB%8F%99+A1BL%3E%29",
+   "target_index": 0,
+   "district": "파주와동",
+   "project_id": "파주와동|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001574323510069000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574323510069000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(파주와동 A1BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(434세대, 17～27층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 13,657.20㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001651621223663000",
+   "notice_no": "국토교통부고시 제2022-245호",
+   "date": "2022-05-10",
+   "event_type": "변경승인",
+   "district_label": "파주와동",
+   "block": "A-1BL",
+   "project_name": "파주와동 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001651815009318000&tocId=I0000000000000001651621223663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-1BL+%EB%93%B1+8%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "파주와동",
+   "project_id": "파주와동|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 434.0,
+     "current_before": 434.0,
+     "current_after": 434.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13657.2,
+     "current_before": 13657.2,
+     "current_after": 13657.2
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13415.86,
+     "current_before": 13415.86,
+     "current_after": 13415.86
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 59852.14,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001574323510069000",
+    "notice_no": "국토교통부고시 제2019-656호",
+    "date": "2019-11-25",
+    "target_index": 0,
+    "district": "파주와동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001651621223663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001651621223663000.txt",
+     "lines": [
+      45,
+      47
+     ],
+     "excerpts": [
+      "파주와동 A-1BL      파주와동 공공지원                                   아파트 5개동",
+      "공공주택 건설사업         민간임대주택          13,657.20   13,415.86   (신혼희망타운 434호)   LH    변창흠   김현준"
+     ]
+    },
+    {
+     "content_id": "00000000000000001574323510069000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001574323510069000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(파주와동 A1BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(434세대, 17～27층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 13,657.20㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

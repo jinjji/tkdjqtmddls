@@ -1,0 +1,127 @@
+{
+ "district": "여수국동",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001703308310858000",
+   "notice_no": "국토교통부고시 제2023-926호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "여수국동",
+   "block": "",
+   "project_name": "여수국동 통합공공임대주택 및 공공시설 복합개발사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703308310858000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-926%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%97%AC%EC%88%98%EA%B5%AD%EB%8F%99%29+%29",
+   "target_index": 0,
+   "district": "여수국동",
+   "project_id": "여수국동|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703308310858000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703308310858000.txt",
+     "lines": [
+      4,
+      21
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 여수국동지구 공공주택건설(통합공공임대, 공공시설 복",
+      "마. 사 업 규 모 : 아파트 2개동(통합공공임대 120세대, 지상5층～지상18층) 및",
+      "나. 사 업 면 적 : 3,306.40㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001732086755126000",
+   "notice_no": "국토교통부고시 제2024-647호",
+   "date": "2024-11-25",
+   "event_type": "변경승인",
+   "district_label": "여수국동",
+   "block": "",
+   "project_name": "여수국동 통합공공임대주택 및 공공시설 복합개발사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732168854262000&tocId=I0000000000000001732086755126000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-647%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "여수국동",
+   "project_id": "여수국동|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 120.0,
+     "current_before": 120.0,
+     "current_after": 120.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3306.4,
+     "current_before": 3306.4,
+     "current_after": 3306.4
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3306.4,
+     "current_before": 3306.4,
+     "current_after": 3306.4
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 20173.93,
+     "current_before": 20173.93,
+     "current_after": 15983.61
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703308310858000",
+    "notice_no": "국토교통부고시 제2023-926호",
+    "date": "2023-12-29",
+    "target_index": 0,
+    "district": "여수국동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001732086755126000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001732086755126000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 여수국동지구 공공주택건설(통합공공임대, 공공시설 복",
+      "아파트 2개동(통합공공임대 120세대,    아파트 2개동(통합공공임대 120세대,",
+      "나. 사업면적(㎡)              3,306.40                  좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703308310858000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703308310858000.txt",
+     "lines": [
+      4,
+      21
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 여수국동지구 공공주택건설(통합공공임대, 공공시설 복",
+      "마. 사 업 규 모 : 아파트 2개동(통합공공임대 120세대, 지상5층～지상18층) 및",
+      "나. 사 업 면 적 : 3,306.40㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

@@ -1,0 +1,69 @@
+{
+ "district": "삼척당저",
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001577753805685000",
+   "notice_no": "국토교통부고시 제2019-876호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "삼척당저",
+   "block": "A-1BL",
+   "project_name": "삼척당저 A-1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805685000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-876%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%82%BC%EC%B2%99%EB%8B%B9%EC%A0%80+A-1B%3EL%29",
+   "target_index": 0,
+   "district": "삼척당저",
+   "project_id": "삼척당저|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805685000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805685000.txt",
+     "lines": [
+      26,
+      47
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(삼척당저 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택:130세대, 7층 이하) 및 부대‧복리시설 및 지역편의시설",
+      "ㅇ 사 업 면 적 : 3,082.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001608705348387000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "I0000000000000001664839436601000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "I0000000000000001697682551329000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "I0000000000000001713767965258000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "I0000000000000001716872153698000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  }
+ ]
+}

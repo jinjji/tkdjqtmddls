@@ -1,0 +1,378 @@
+{
+ "district": "부산연산2",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001546560842667000",
+   "notice_no": "국토교통부고시 제2018-1000호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "부산연산2",
+   "block": "",
+   "project_name": "부산연산2 행복주택 건설공사",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842667000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1000%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EB%B6%80%EC%82%B0%EC%97%B0%EC%82%B02%E3%80%89%29",
+   "target_index": 0,
+   "district": "부산연산2",
+   "project_id": "부산연산2|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560842667000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842667000.txt",
+     "lines": [
+      19,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(부산연산2)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(150세대, 9～15층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 3,102.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001576481870426000",
+   "notice_no": "국토교통부고시 제2019-760호",
+   "date": "2019-12-18",
+   "event_type": "변경승인",
+   "district_label": "부산연산2",
+   "block": "",
+   "project_name": "부산연산2 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576481869442000&tocId=00000000000000001576481870426000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-760%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EC%97%B0%EC%82%B02%3E%29",
+   "target_index": 0,
+   "district": "부산연산2",
+   "project_id": "부산연산2|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3102.0,
+     "current_before": 3102.0,
+     "current_after": 3086.5
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3102.0,
+     "current_before": 3102.0,
+     "current_after": 3086.5
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8968.03,
+     "current_before": 8968.03,
+     "current_after": 9029.96
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546560842667000",
+    "notice_no": "국토교통부고시 제2018-1000호",
+    "date": "2019-01-07",
+    "target_index": 0,
+    "district": "부산연산2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576481870426000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576481870426000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(부산연산2)",
+      "아파트 1개동(150세대,",
+      "나. 사업면적(㎡)              3,102.00                 3,086.50         예정지적좌표측"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546560842667000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842667000.txt",
+     "lines": [
+      19,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(부산연산2)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(150세대, 9～15층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 3,102.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "notice_no": "국토교통부고시 제2020-581호",
+   "date": "2020-08-24",
+   "event_type": "변경승인",
+   "district_label": "부산연산2",
+   "block": "",
+   "project_name": "부산연산2 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "부산연산2",
+   "project_id": "부산연산2|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3086.5,
+     "current_before": 3086.5,
+     "current_after": 3086.5
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3086.5,
+     "current_before": 3086.5,
+     "current_after": 3086.5
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9029.96,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001576481870426000",
+    "notice_no": "국토교통부고시 제2019-760호",
+    "date": "2019-12-18",
+    "target_index": 0,
+    "district": "부산연산2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001597912437628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+     "lines": [
+      5,
+      59
+     ],
+     "excerpts": [
+      "부산연산2 공공주택    부산광역시 연제구                                                    35,492,036    '18.12.",
+      "마. 사업규모              (행복주택 150호)                               좌동                        -",
+      "6                                 3,086.50    3,086.50      150세대, 9∼15층) 및"
+     ]
+    },
+    {
+     "content_id": "00000000000000001576481870426000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576481870426000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(부산연산2)",
+      "아파트 1개동(150세대,",
+      "나. 사업면적(㎡)              3,102.00                 3,086.50         예정지적좌표측"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "부산연산2",
+   "block": "",
+   "project_name": "부산연산2 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "부산연산2",
+   "project_id": "부산연산2|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3086.5,
+     "current_before": 3086.5,
+     "current_after": 3086.5
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3086.5,
+     "current_before": 3086.5,
+     "current_after": 3086.5
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9029.96,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001597912437628000",
+    "notice_no": "국토교통부고시 제2020-581호",
+    "date": "2020-08-24",
+    "target_index": 0,
+    "district": "부산연산2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      137,
+      193
+     ],
+     "excerpts": [
+      "부산연산2 공공주택 건                                                     아파트 1개동(행복주택 150호)     ‘18.12.∼ ‘18.12.∼",
+      "나주이창지구 공공주택                                                     아파트 2개동(행복주택 150호)     '20.01.∼ '20.01.∼",
+      "부산광역시 연제구 연산동 856-3      3,086.50   3,086.50"
+     ]
+    },
+    {
+     "content_id": "00000000000000001597912437628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+     "lines": [
+      5,
+      59
+     ],
+     "excerpts": [
+      "부산연산2 공공주택    부산광역시 연제구                                                    35,492,036    '18.12.",
+      "마. 사업규모              (행복주택 150호)                               좌동                        -",
+      "6                                 3,086.50    3,086.50      150세대, 9∼15층) 및"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001649635319224000",
+   "notice_no": "국토교통부고시 제2022-188호",
+   "date": "2022-04-14",
+   "event_type": "변경승인",
+   "district_label": "부산연산2",
+   "block": "",
+   "project_name": "부산연산2 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649745637965000&tocId=I0000000000000001649635319224000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B2%9C%EC%95%88%EB%B6%80%EC%84%B1+A-1BL+%EB%93%B1+6%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "부산연산2",
+   "project_id": "부산연산2|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 4,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3086.5,
+     "current_before": 3086.5,
+     "current_after": 3086.5
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3086.5,
+     "current_before": 3086.5,
+     "current_after": 3086.5
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9029.96,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001624954479477000",
+    "notice_no": "국토교통부고시 제2021-931호",
+    "date": "2021-07-02",
+    "target_index": 0,
+    "district": "부산연산2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      36,
+      38
+     ],
+     "excerpts": [
+      "부산연산2                                            아파트 1개동",
+      "공공주택 건설사업                  3,086.50    3,086.50    (행복주택 150호) 및   LH    김현준   좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      137,
+      193
+     ],
+     "excerpts": [
+      "부산연산2 공공주택 건                                                     아파트 1개동(행복주택 150호)     ‘18.12.∼ ‘18.12.∼",
+      "나주이창지구 공공주택                                                     아파트 2개동(행복주택 150호)     '20.01.∼ '20.01.∼",
+      "부산광역시 연제구 연산동 856-3      3,086.50   3,086.50"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

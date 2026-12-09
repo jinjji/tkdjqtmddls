@@ -1,0 +1,44 @@
+{
+ "district": "송파거여",
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "I0000000000000001631617497715000",
+   "notice_no": "국토교통부고시 제2021-1102호",
+   "date": "2021-09-23",
+   "event_type": "승인취소",
+   "district_label": "송파거여",
+   "block": "A1-14BL",
+   "project_name": "송파거여(위례A1-14BL) 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001631769016477000&tocId=I0000000000000001631617497715000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%28%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%86%A1%ED%8C%8C%EA%B1%B0%EC%97%AC%29",
+   "target_index": 0,
+   "district": "송파거여",
+   "project_id": "송파거여|A114",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-1023",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-1023호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001631617497715000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001631617497715000.txt",
+     "lines": [
+      3,
+      4
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설 사업계획 승인 취소(송파거여)",
+      "국토교통부고시제2015-1023호로 승인 고시된 위례 택지개발사업지구 내 A1-14BL 송파거여 공공주택건설사업"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

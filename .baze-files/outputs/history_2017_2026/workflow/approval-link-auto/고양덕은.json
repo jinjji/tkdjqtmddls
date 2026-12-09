@@ -1,0 +1,292 @@
+{
+ "district": "고양덕은",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001545971756989000",
+   "notice_no": "국토교통부고시 제2018-905호",
+   "date": "2018-12-31",
+   "event_type": "최초승인",
+   "district_label": "고양덕은",
+   "block": "A-1BL",
+   "project_name": "고양덕은 A-1BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545971752137000&tocId=00000000000000001545971756989000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-905%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B3%A0%EC%96%91%EB%8D%95%EC%9D%80+A-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "고양덕은",
+   "project_id": "고양덕은|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001545971756989000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001545971756989000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양덕은 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(국민임대 364세대, 12층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 16,677.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577925523268000",
+   "notice_no": "국토교통부고시 제2019-977호",
+   "date": "2020-01-03",
+   "event_type": "변경승인",
+   "district_label": "고양덕은",
+   "block": "A-1BL",
+   "project_name": "고양덕은 A-1BL 공동주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523268000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-977%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EB%8D%95%EC%9D%80+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "고양덕은",
+   "project_id": "고양덕은|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 364.0,
+     "current_before": null,
+     "current_after": 364.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16677.0,
+     "current_before": 16677.0,
+     "current_after": 16677.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16677.0,
+     "current_before": 16677.0,
+     "current_after": 16677.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29001.8,
+     "current_before": 29001.8,
+     "current_after": 29428.69
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001545971756989000",
+    "notice_no": "국토교통부고시 제2018-905호",
+    "date": "2018-12-31",
+    "target_index": 0,
+    "district": "고양덕은"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925523268000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523268000.txt",
+     "lines": [
+      16,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양덕은 A-1BL)",
+      "나. 사업면적(㎡)              16,677.00                     좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001545971756989000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001545971756989000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(고양덕은 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(국민임대 364세대, 12층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 16,677.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "event_type": "변경승인",
+   "district_label": "고양덕은",
+   "block": "A-1BL",
+   "project_name": "고양덕은 A-1BL 공동주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "고양덕은",
+   "project_id": "고양덕은|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 364.0,
+     "current_before": 364.0,
+     "current_after": 364.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16677.0,
+     "current_before": 16677.0,
+     "current_after": 16677.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16677.0,
+     "current_before": 16677.0,
+     "current_after": 16677.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29428.69,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577925523268000",
+    "notice_no": "국토교통부고시 제2019-977호",
+    "date": "2020-01-03",
+    "target_index": 0,
+    "district": "고양덕은"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      157,
+      159
+     ],
+     "excerpts": [
+      "고양덕은 A-1BL                                                 아파트 4개동",
+      "19    공동주택건설사업                       16,677.00       16,677.00   (국민임대 364호, 14층 이하) 및"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925523268000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523268000.txt",
+     "lines": [
+      16,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(고양덕은 A-1BL)",
+      "마. 사업규모           (국민임대 364세대, 12층 이하)        (국민임대 364호, 14층 이하)",
+      "나. 사업면적(㎡)              16,677.00                     좌 동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인",
+   "district_label": "고양덕은",
+   "block": "A-1BL",
+   "project_name": "고양덕은 A-1BL 공동주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "고양덕은",
+   "project_id": "고양덕은|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 364.0,
+     "current_before": 364.0,
+     "current_after": 364.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16677.0,
+     "current_before": 16677.0,
+     "current_after": 16677.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 16677.0,
+     "current_before": 16677.0,
+     "current_after": 16677.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29428.69,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001603690752265000",
+    "notice_no": "국토교통부고시 제2020-756호",
+    "date": "2020-10-28",
+    "target_index": 0,
+    "district": "고양덕은"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      85,
+      89
+     ],
+     "excerpts": [
+      "고양덕은 A-1BL",
+      "업          은 도시개발구역 내 A-1BL                             364호) 및 부대복리시설",
+      "16,677.00 16,677.00                        ∼       ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      157,
+      159
+     ],
+     "excerpts": [
+      "고양덕은 A-1BL                                                 아파트 4개동",
+      "19    공동주택건설사업                       16,677.00       16,677.00   (국민임대 364호, 14층 이하) 및"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

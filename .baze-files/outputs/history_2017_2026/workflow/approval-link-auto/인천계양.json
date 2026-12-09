@@ -1,0 +1,925 @@
+{
+ "district": "인천계양",
+ "target_count": 21,
+ "records": [
+  {
+   "content_id": "I0000000000000001640907815057000",
+   "notice_no": "국토교통부고시 제2021-1524호",
+   "date": "2022-01-05",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A2BL",
+   "project_name": "인천계양 A2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641195711285000&tocId=I0000000000000001640907815057000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A2BL%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640907815057000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640907815057000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A2BL)",
+      "ㅇ 사 업 규 모 : 아파트 10개동(공공분양 747세대, 12~15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 37,154.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001640908000644000",
+   "notice_no": "국토교통부고시 제2021-1525호",
+   "date": "2022-01-05",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A3BL",
+   "project_name": "인천계양 A3BL 공동주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641195711285000&tocId=I0000000000000001640908000644000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A3BL%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640908000644000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640908000644000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A3BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(538세대, 11~15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 25,597.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001641043045439000",
+   "notice_no": "국토교통부고시 제2021-1555호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A17BL",
+   "project_name": "인천계양지구 A17BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641043045439000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A17BL%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A17",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641043045439000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641043045439000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A17BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(463세대, 13～15층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,022.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001670830426404000",
+   "notice_no": "국토교통부고시 제2022-750호",
+   "date": "2022-12-15",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A9BL",
+   "project_name": "인천계양 A9BL 공공주택 건설사업 (신혼희망타운주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670915221667000&tocId=I0000000000000001670830426404000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-750%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A9BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A9",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001670830426404000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001670830426404000.txt",
+     "lines": [
+      2,
+      14
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A9BL 공",
+      "ㅇ 사업면적 : 22,632.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001671532647035000",
+   "notice_no": "국토교통부고시 제2022-785호",
+   "date": "2022-12-26",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A-1BL",
+   "project_name": "인천계양 A-1BL 공공주택 건설사업(통합공공임대주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001671687756405000&tocId=I0000000000000001671532647035000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-785%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-1BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001671532647035000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001671532647035000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 인천계양 공공주택지구 내 A-1BL 공공주택건설 사업계획을",
+      "ㅇ 사 업 규 모 : 아파트 3개동(통합공공임대주택 714세대, 15층 이하) 및 부대 복리시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703235479017000",
+   "notice_no": "국토교통부고시 제2023-907호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A-18BL",
+   "project_name": "인천계양 A-18BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703235479017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-907%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-18BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A18",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703235479017000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703235479017000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정 따라 인천계양 테크노밸리 공공주택지구 내 A-18BL 공",
+      "ㅇ 사 업 규 모 : 아파트 9개동(통합공공임대 782세대, 15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 26,002.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703236536507000",
+   "notice_no": "국토교통부고시 제2023-908호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A-19BL",
+   "project_name": "인천계양 공공주택 건설사업 A-19BL(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703236536507000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-908%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-19BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A19",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703236536507000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703236536507000.txt",
+     "lines": [
+      9,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A-19BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(통합공공임대 576세대, 4 ~ 14층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 21,121.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703561919458000",
+   "notice_no": "국토교통부고시 제2023-939호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A-10BL",
+   "project_name": "인천계양 공공주택 건설사업 A-10BL(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703561919458000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-939%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-10BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A10",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703561919458000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703561919458000.txt",
+     "lines": [
+      9,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A-10BL)",
+      "ㅇ 사 업 규 모 : 아파트 9개동(통합공공임대 798세대, 12~15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 28,538.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703562144871000",
+   "notice_no": "국토교통부고시 제2023-936호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A-16BL",
+   "project_name": "인천계양 공공주택 건설사업 A-16BL(분양전환 공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703562144871000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-936%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-16BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A16",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703562144871000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703562144871000.txt",
+     "lines": [
+      9,
+      37
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A-16BL)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(분양전환공공임대434세대, 10~15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 19,946.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703579563467000",
+   "notice_no": "국토교통부고시 제2023-923호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A-6BL",
+   "project_name": "인천계양 A6BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703579563467000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-923%ED%98%B8%28+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-6BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703579563467000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703579563467000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A-6BL",
+      "ㅇ 사 업 규 모 : 아파트 13개동(공공분양 672세대, 6~16층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 33,421.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001711704069401000",
+   "notice_no": "국토교통부고시 제2024-178호",
+   "date": "2024-04-04",
+   "event_type": "변경승인",
+   "district_label": "인천계양",
+   "block": "A2BL",
+   "project_name": "인천계양 A2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001712043378277000&tocId=I0000000000000001711704069401000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-178%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 747.0,
+     "current_before": 747.0,
+     "current_after": 747.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37154.0,
+     "current_before": 37154.0,
+     "current_after": 37154.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 37154.0,
+     "current_before": 37154.0,
+     "current_after": 37154.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 105932.22,
+     "current_before": 105932.22,
+     "current_after": 106023.75
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640907815057000",
+    "notice_no": "국토교통부고시 제2021-1524호",
+    "date": "2022-01-05",
+    "target_index": 0,
+    "district": "인천계양"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001711704069401000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001711704069401000.txt",
+     "lines": [
+      3,
+      30
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A2BL 공",
+      "(공공분양 747세대,",
+      "나. 사업면적(㎡)              37,154.00                        좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640907815057000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640907815057000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A2BL)",
+      "ㅇ 사 업 규 모 : 아파트 10개동(공공분양 747세대, 12~15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 37,154.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001766553423690000",
+   "notice_no": "국토교통부고시 제2025-939호",
+   "date": "2025-12-30",
+   "event_type": "최초승인",
+   "district_label": "인천계양",
+   "block": "A22BL",
+   "project_name": "인천계양 A22BL 공공주택 건설사업(통합공공임대, 분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766741798382000&tocId=I0000000000000001766553423690000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-939%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A22BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A22",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766553423690000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766553423690000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천계양 공공주택지구 내 A22BL 공공주택",
+      "ㅇ 사 업 규 모 : 공동주택 8개동(통합공공임대, 분양전환공공임대 556세대, 13～15층 이하) 및 부",
+      "ㅇ 사 업 면 적 : 25,142.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001778718201410000",
+   "notice_no": "국토교통부고시 제2026-236호",
+   "date": "2026-05-19",
+   "event_type": "변경승인",
+   "district_label": "인천계양",
+   "block": "A-6BL",
+   "project_name": "인천계양 A6BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001778830998510000&tocId=I0000000000000001778718201410000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-236%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-6BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 672.0,
+     "current_before": 672.0,
+     "current_after": 663.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33421.0,
+     "current_before": 33421.0,
+     "current_after": 33421.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 33421.0,
+     "current_before": 33421.0,
+     "current_after": 33421.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 97974.73,
+     "current_before": 97974.73,
+     "current_after": 97996.38
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703579563467000",
+    "notice_no": "국토교통부고시 제2023-923호",
+    "date": "2023-12-29",
+    "target_index": 0,
+    "district": "인천계양"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001778718201410000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001778718201410000.txt",
+     "lines": [
+      2,
+      43
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A-6BL",
+      "마. 사업규모                    672세대, 6~16층 이하) 및        663세대, 7~15층) 및",
+      "나. 사업면적(㎡)                       33,421.00               좌     동            -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703579563467000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703579563467000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A-6BL",
+      "ㅇ 사 업 규 모 : 아파트 13개동(공공분양 672세대, 6~16층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 33,421.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001782275128678000",
+   "notice_no": "국토교통부고시 제2026-328호",
+   "date": "2026-06-30",
+   "event_type": "변경승인",
+   "district_label": "인천계양",
+   "block": "A17BL",
+   "project_name": "인천계양 A17BL 공공주택 건설공사(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001782461708892000&tocId=I0000000000000001782275128678000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-328%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A17BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A17",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 463.0,
+     "current_before": 463.0,
+     "current_after": 463.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22022.0,
+     "current_before": 22022.0,
+     "current_after": 22022.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22022.0,
+     "current_before": 22022.0,
+     "current_after": 22022.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 60848.47,
+     "current_before": 60848.47,
+     "current_after": 61849.63
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001641043045439000",
+    "notice_no": "국토교통부고시 제2021-1555호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "인천계양"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001782275128678000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001782275128678000.txt",
+     "lines": [
+      2,
+      39
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조 제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A17BL",
+      "아파트 8개동(463호, 지하2층∼15층)",
+      "나. 사업면적             22,022.00㎡                좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641043045439000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641043045439000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A17BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(463세대, 13～15층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,022.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001782275314548000",
+   "notice_no": "국토교통부고시 제2026-329호",
+   "date": "2026-06-30",
+   "event_type": "변경승인",
+   "district_label": "인천계양",
+   "block": "A-18BL",
+   "project_name": "",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001782461708892000&tocId=I0000000000000001782275314548000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-329%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A-18BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A18",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 782.0,
+     "current_before": null,
+     "current_after": 782.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 26002.0,
+     "current_before": 26002.0,
+     "current_after": 26002.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 26002.0,
+     "current_before": 26002.0,
+     "current_after": 26002.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 73819.05,
+     "current_before": 73819.05,
+     "current_after": 82542.57
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703235479017000",
+    "notice_no": "국토교통부고시 제2023-907호",
+    "date": "2023-12-29",
+    "target_index": 0,
+    "district": "인천계양"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001782275314548000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001782275314548000.txt",
+     "lines": [
+      2,
+      50
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 인천계양 공공주택지구 내 A-18BL 민간참여",
+      "나. 사업면적(㎡)               26,002.00             좌 동                  -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703235479017000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703235479017000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정 따라 인천계양 테크노밸리 공공주택지구 내 A-18BL 공",
+      "ㅇ 사 업 규 모 : 아파트 9개동(통합공공임대 782세대, 15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 26,002.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001782275434173000",
+   "notice_no": "국토교통부고시 제2026-330호",
+   "date": "2026-06-30",
+   "event_type": "변경승인",
+   "district_label": "인천계양",
+   "block": "A19BL",
+   "project_name": "인천계양 A19BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001782461708892000&tocId=I0000000000000001782275434173000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-330%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A19BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A19",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 576.0,
+     "current_before": 576.0,
+     "current_after": 576.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21121.0,
+     "current_before": 21121.0,
+     "current_after": 21121.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21121.0,
+     "current_before": 21121.0,
+     "current_after": 21121.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 56474.67,
+     "current_before": 56474.67,
+     "current_after": 54631.11
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703236536507000",
+    "notice_no": "국토교통부고시 제2023-908호",
+    "date": "2023-12-29",
+    "target_index": 0,
+    "district": "인천계양"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001782275434173000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001782275434173000.txt",
+     "lines": [
+      2,
+      38
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A19BL",
+      "마. 사업규모                 576세대, 14층 이하) 및          576세대, 14층 이하) 및           -",
+      "나. 사업면적(㎡)                     21,121.00               좌     동               -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703236536507000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703236536507000.txt",
+     "lines": [
+      9,
+      36
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A-19BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(통합공공임대 576세대, 4 ~ 14층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 21,121.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001782291617884000",
+   "notice_no": "국토교통부고시 제2026-320호",
+   "date": "2026-06-30",
+   "event_type": "변경승인",
+   "district_label": "인천계양",
+   "block": "A10BL",
+   "project_name": "인천계양 A-10BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001782461708892000&tocId=I0000000000000001782291617884000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-320%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EA%B3%84%EC%96%91+A10BL%29%29",
+   "target_index": 0,
+   "district": "인천계양",
+   "project_id": "인천계양|A10",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 798.0,
+     "current_before": 798.0,
+     "current_after": 778.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 28538.0,
+     "current_before": 28538.0,
+     "current_after": 27661.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 28538.0,
+     "current_before": 28538.0,
+     "current_after": 27661.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 80633.54,
+     "current_before": 80633.54,
+     "current_after": 78799.96
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703561919458000",
+    "notice_no": "국토교통부고시 제2023-939호",
+    "date": "2023-12-29",
+    "target_index": 0,
+    "district": "인천계양"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001782291617884000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001782291617884000.txt",
+     "lines": [
+      2,
+      39
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 인천계양 테크노밸리 공공주택지구 내 A-10BL",
+      "마. 사업규모                   798세대, 12~15층 이하) 및         778세대, 14~15층) 및    감 20세대",
+      "나. 사업면적(㎡)                          28,538.00             27,661.00       감 877.00"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703561919458000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703561919458000.txt",
+     "lines": [
+      9,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(인천계양 A-10BL)",
+      "ㅇ 사 업 규 모 : 아파트 9개동(통합공공임대 798세대, 12~15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 28,538.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001711704418484000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001767921009885000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001774419859086000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001782274814084000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 1, 충돌 3) 또는 선행 인용 없음"
+  }
+ ]
+}

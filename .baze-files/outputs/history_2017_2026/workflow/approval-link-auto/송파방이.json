@@ -1,0 +1,54 @@
+{
+ "district": "송파방이",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001609824000457000",
+   "notice_no": "국토교통부고시 제2020-1150호",
+   "date": "2021-01-06",
+   "event_type": "최초승인",
+   "district_label": "송파방이",
+   "block": "",
+   "project_name": "송파방이 일자리연계형 창업지원주택 복합개발사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824000457000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1150%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%28%EC%86%A1%ED%8C%8C%EB%B0%A9%EC%9D%B4%29",
+   "target_index": 0,
+   "district": "송파방이",
+   "project_id": "송파방이|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824000457000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824000457000.txt",
+     "lines": [
+      513,
+      531
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시(송파방이)",
+      "ㅇ 사 업 규 모 : 복합시설 (아파트 2개동 (행복주택 160세대, 17층) 및 부대‧복리시설, 공공시설,",
+      "ㅇ 사 업 면 적 : 11,276.80㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001640593674579000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "I0000000000000001733130665568000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  }
+ ]
+}

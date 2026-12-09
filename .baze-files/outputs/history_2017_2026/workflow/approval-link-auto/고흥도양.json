@@ -1,0 +1,127 @@
+{
+ "district": "고흥도양",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001767085271663000",
+   "notice_no": "국토교통부고시 제2025-1000호",
+   "date": "2026-01-07",
+   "event_type": "최초승인",
+   "district_label": "고흥도양",
+   "block": "",
+   "project_name": "고흥도양 고령자복지주택 건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767594980374000&tocId=I0000000000000001767085271663000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-1000%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%5B%EA%B3%A0%ED%9D%A5%EB%8F%84%EC%96%91+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%28%EB%AF%BC%EA%B0%84%EC%B0%B8%EC%97%AC%29%5D%29",
+   "target_index": 0,
+   "district": "고흥도양",
+   "project_id": "고흥도양|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767085271663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767085271663000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 고흥도양 고령자복지주택 건설사업(민간참여) 공공주택건",
+      "ㅇ 사 업 규 모 : 아파트 1개동(총 150세대, 지상 15층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 6,798.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001784619162759000",
+   "notice_no": "국토교통부고시 제2026-395호",
+   "date": "2026-07-24",
+   "event_type": "변경승인",
+   "district_label": "고흥도양",
+   "block": "",
+   "project_name": "고흥도양 고령자복지주택 건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001784708376868000&tocId=I0000000000000001784619162759000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-395%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EA%B3%A0%ED%9D%A5%EB%8F%84%EC%96%91+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%29%29",
+   "target_index": 0,
+   "district": "고흥도양",
+   "project_id": "고흥도양|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6798.0,
+     "current_before": 6798.0,
+     "current_after": 6778.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6798.0,
+     "current_before": 6798.0,
+     "current_after": 6778.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11576.8,
+     "current_before": 11576.8,
+     "current_after": 11594.05
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001767085271663000",
+    "notice_no": "국토교통부고시 제2025-1000호",
+    "date": "2026-01-07",
+    "target_index": 0,
+    "district": "고흥도양"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001784619162759000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001784619162759000.txt",
+     "lines": [
+      2,
+      38
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항 및 『주택법』제15조제4항의 규정에 따라 고흥도양 고령자복지",
+      "아파트 1개동(150세대, 지상15층)",
+      "나. 사업면적(㎡)            6,798.00                   6,778.00                감 20.00"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001767085271663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767085271663000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 고흥도양 고령자복지주택 건설사업(민간참여) 공공주택건",
+      "ㅇ 사 업 규 모 : 아파트 1개동(총 150세대, 지상 15층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 6,798.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

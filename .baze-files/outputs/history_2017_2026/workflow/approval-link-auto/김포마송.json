@@ -1,0 +1,304 @@
+{
+ "district": "김포마송",
+ "target_count": 9,
+ "records": [
+  {
+   "content_id": "00000000000000001515399580727000",
+   "notice_no": "국토교통부고시 제2017-1020호",
+   "date": "2018-01-04",
+   "event_type": "최초승인",
+   "district_label": "김포마송",
+   "block": "A-3BL",
+   "project_name": "",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399580727000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-1020%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B9%80%ED%8F%AC%EB%A7%88%EC%86%A1+A-3BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "김포마송",
+   "project_id": "김포마송|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515399580727000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399580727000.txt",
+     "lines": [
+      8,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(김포마송 A-3BL)",
+      "마. 사 업 규 모 : 아파트 8개동(국민임대 1,088세대, 12∼15층) 및 부대 복리시설",
+      "나. 사 업 면 적 : 40,015.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001553838014760000",
+   "notice_no": "국토교통부고시 제2019-150호",
+   "date": "2019-04-02",
+   "event_type": "변경승인",
+   "district_label": "김포마송",
+   "block": "A-3BL",
+   "project_name": "김포마송 택지개발사업지구 내 A-3BL 공공주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001553838012211000&tocId=00000000000000001553838014760000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-150%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B9%80%ED%8F%AC%EB%A7%88%EC%86%A1%EC%A7%80%EA%B5%AC+A-3BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "김포마송",
+   "project_id": "김포마송|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1088.0,
+     "current_before": 1088.0,
+     "current_after": 1088.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 40015.0,
+     "current_before": 40015.0,
+     "current_after": 40015.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 40015.0,
+     "current_before": 40015.0,
+     "current_after": 40015.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 76502.26,
+     "current_before": 76502.26,
+     "current_after": 78483.73
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001515399580727000",
+    "notice_no": "국토교통부고시 제2017-1020호",
+    "date": "2018-01-04",
+    "target_index": 0,
+    "district": "김포마송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001553838014760000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001553838014760000.txt",
+     "lines": [
+      1,
+      23
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시 제2019-150호 | 2019-04-02 | 국토교통부고시제2019-150호(공공주택〈국민임대〉 건설사업계획승인〈김포마송지구 A-3BL〉)",
+      "아파트 8개동 (국민임대1,088세대)",
+      "나. 사업면적(m)  40,015.00  좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515399580727000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399580727000.txt",
+     "lines": [
+      8,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(김포마송 A-3BL)",
+      "마. 사 업 규 모 : 아파트 8개동(국민임대 1,088세대, 12∼15층) 및 부대 복리시설",
+      "나. 사 업 면 적 : 40,015.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001573433110382000",
+   "notice_no": "국토교통부고시 제2019-618호",
+   "date": "2019-11-12",
+   "event_type": "최초승인",
+   "district_label": "김포마송",
+   "block": "B-3BL",
+   "project_name": "김포마송 B-3BL 공공주택건설사업(행복주택‧영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001573433108320000&tocId=00000000000000001573433110382000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-618%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B9%80%ED%8F%AC%EB%A7%88%EC%86%A1+B-3BL%3E%29",
+   "target_index": 0,
+   "district": "김포마송",
+   "project_id": "김포마송|B3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001573433110382000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573433110382000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김포마송 B-3BL)",
+      "ㅇ 사 업 규 모 : 아파트 4개동(행복주택+영구임대 498세대, 15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 13,400.20㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001573628352609000",
+   "notice_no": "국토교통부고시 제2019-620호",
+   "date": "2019-11-15",
+   "event_type": "최초승인",
+   "district_label": "김포마송",
+   "block": "B-7BL",
+   "project_name": "김포마송 B-7BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001573628351297000&tocId=00000000000000001573628352609000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-620%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B9%80%ED%8F%AC%EB%A7%88%EC%86%A1+B-7BL%3E%29",
+   "target_index": 0,
+   "district": "김포마송",
+   "project_id": "김포마송|B7",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001573628352609000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573628352609000.txt",
+     "lines": [
+      34,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김포마송 B-7BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(국민임대 712세대, 16층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 22,241.70㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인",
+   "district_label": "김포마송",
+   "block": "B-7BL",
+   "project_name": "김포마송 B-7BL 공공주택 건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "김포마송",
+   "project_id": "김포마송|B7",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 712.0,
+     "current_before": 712.0,
+     "current_after": 712.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22241.7,
+     "current_before": 22241.7,
+     "current_after": 22241.7
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22241.7,
+     "current_before": 22241.7,
+     "current_after": 22241.7
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 57065.65,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001573628352609000",
+    "notice_no": "국토교통부고시 제2019-620호",
+    "date": "2019-11-15",
+    "target_index": 0,
+    "district": "김포마송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      106,
+      110
+     ],
+     "excerpts": [
+      "김포마송 B-7BL",
+      "업                                                       712호) 및 부대복리시설",
+      "김포마송 택지개발지구 내 B-7BL 22,241.70 22,241.70                             ∼       ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001573628352609000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573628352609000.txt",
+     "lines": [
+      34,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김포마송 B-7BL)",
+      "ㅇ 사 업 규 모 : 아파트 5개동(국민임대 712세대, 16층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 22,241.70㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001541983234879000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001624866781885000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001635992784703000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

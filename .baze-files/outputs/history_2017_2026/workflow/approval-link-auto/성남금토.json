@@ -1,0 +1,169 @@
+{
+ "district": "성남금토",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001609892709356000",
+   "notice_no": "국토교통부고시 제2020-1205호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "성남금토",
+   "block": "A-4BL",
+   "project_name": "성남금토 A-4BL 공공주택 건설사업(신혼희망타운) 170",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709356000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1205%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EA%B8%88%ED%86%A0%EC%A7%80%EA%B5%AC+A-4BL%29",
+   "target_index": 0,
+   "district": "성남금토",
+   "project_id": "성남금토|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709356000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709356000.txt",
+     "lines": [
+      36,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남금토지구 A-4BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(1,150호, 8∼20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 43,271.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001641041610197000",
+   "notice_no": "국토교통부고시 제2021-1553호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "성남금토",
+   "block": "A-2BL",
+   "project_name": "성남금토 A-2BL 공공주택 건설사업(국민+영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641041610197000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EA%B8%88%ED%86%A0+A-2BL%29",
+   "target_index": 0,
+   "district": "성남금토",
+   "project_id": "성남금토|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641041610197000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641041610197000.txt",
+     "lines": [
+      3,
+      29
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남금토 A-2BL)",
+      "마. 사업규모         아파트 6개동 633호(국민 438, 영구 195세대) 및 부대․복리시설       -",
+      "나. 사업면적(㎡)                         19,508.00                   -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001725496210056000",
+   "notice_no": "국토교통부고시 제2024-469호",
+   "date": "2024-09-10",
+   "event_type": "변경승인",
+   "district_label": "성남금토",
+   "block": "A-4BL",
+   "project_name": "성남금토 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001725599454004000&tocId=I0000000000000001725496210056000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-469%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "성남금토",
+   "project_id": "성남금토|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1150.0,
+     "current_before": 1150.0,
+     "current_after": 1150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 43271.0,
+     "current_before": 43271.0,
+     "current_after": 43271.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 43271.0,
+     "current_before": 43271.0,
+     "current_after": 43271.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 151137.76,
+     "current_before": 151137.76,
+     "current_after": 155865.19
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609892709356000",
+    "notice_no": "국토교통부고시 제2020-1205호",
+    "date": "2021-01-07",
+    "target_index": 0,
+    "district": "성남금토"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001725496210056000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001725496210056000.txt",
+     "lines": [
+      3,
+      30
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 성남금토 A-4BL 공공주택 건설사업(신혼희망) 계획을",
+      "아파트 12개동(1,150호, 8∼20층) 및   아파트 11개동(1,150호, 9∼20층)",
+      "나. 사업면적                 43,271.00㎡                   좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609892709356000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709356000.txt",
+     "lines": [
+      36,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남금토지구 A-4BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(1,150호, 8∼20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 43,271.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001697614714826000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

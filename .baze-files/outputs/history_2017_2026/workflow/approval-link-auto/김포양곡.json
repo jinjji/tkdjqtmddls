@@ -1,0 +1,174 @@
+{
+ "district": "김포양곡",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001545971757434000",
+   "notice_no": "국토교통부고시 제2018-916호",
+   "date": "2018-12-31",
+   "event_type": "최초승인",
+   "district_label": "김포양곡",
+   "block": "E-1BL",
+   "project_name": "김포양곡지구 내 E-1BL 공동주택(행복주택) 건설공사",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545971752137000&tocId=00000000000000001545971757434000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-916%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EA%B9%80%ED%8F%AC%EC%96%91%EA%B3%A1+E-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "김포양곡",
+   "project_id": "김포양곡|E1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001545971757434000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001545971757434000.txt",
+     "lines": [
+      40,
+      59
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면(김포양곡 E-1BL)",
+      "마. 사 업 규 모 : 아파트 5개동(행복주택 990세대) 및 부대․복리시설",
+      "나. 사 업 면 적 : 26,003.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609466312405000",
+   "notice_no": "국토교통부고시 제2020-1156호",
+   "date": "2021-01-04",
+   "event_type": "최초승인",
+   "district_label": "김포양곡",
+   "block": "C-1BL",
+   "project_name": "김포양곡 C-1BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312405000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1156%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B9%80%ED%8F%AC%EC%96%91%EA%B3%A1+C-1BL%29%29",
+   "target_index": 0,
+   "district": "김포양곡",
+   "project_id": "김포양곡|C1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609466312405000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312405000.txt",
+     "lines": [
+      36,
+      58
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김포양곡 C-1BL)",
+      "아파트 9개동(행복주택 1,134세대, 7~20층 이하) 및",
+      "나. 사업면적(m²)                       35,471.60                                     -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001654667442663000",
+   "notice_no": "국토교통부고시 제2022-320호",
+   "date": "2022-06-13",
+   "event_type": "변경승인",
+   "district_label": "김포양곡",
+   "block": "C-1BL",
+   "project_name": "김포양곡 C-1BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001654753565985000&tocId=I0000000000000001654667442663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL+%EB%93%B1+13%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "김포양곡",
+   "project_id": "김포양곡|C1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1134.0,
+     "current_before": 1134.0,
+     "current_after": 1134.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35471.6,
+     "current_before": 35471.6,
+     "current_after": 35471.6
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35471.6,
+     "current_before": 35471.6,
+     "current_after": 35471.6
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 78257.69,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609466312405000",
+    "notice_no": "국토교통부고시 제2020-1156호",
+    "date": "2021-01-04",
+    "target_index": 0,
+    "district": "김포양곡"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001654667442663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001654667442663000.txt",
+     "lines": [
+      80,
+      82
+     ],
+     "excerpts": [
+      "김포양곡 C-1BL                                                                    사장",
+      "양곡리 일원                                  (행복주택 1,134호,                   고시일 고시일",
+      "공공주택건설사업                 35,471.60          35,471.60                   LH   직무대행   김현준"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609466312405000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312405000.txt",
+     "lines": [
+      36,
+      58
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(김포양곡 C-1BL)",
+      "아파트 9개동(행복주택 1,134세대, 7~20층 이하) 및",
+      "나. 사업면적(m²)                       35,471.60                                     -"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001576481870308000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

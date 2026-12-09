@@ -1,0 +1,379 @@
+{
+ "district": "경주내남",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "I0000000000000001651643807674000",
+   "notice_no": "국토교통부고시 제2022-246호",
+   "date": "2022-05-10",
+   "event_type": "최초승인",
+   "district_label": "경주내남",
+   "block": "",
+   "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001651815009318000&tocId=I0000000000000001651643807674000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "경주내남",
+   "project_id": "경주내남|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001651643807674000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001651643807674000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경주내남 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 90세대, 5층 이하) 및 사회복지시설",
+      "ㅇ 사 업 면 적 : 4,955.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001670398658847000",
+   "notice_no": "국토교통부고시 제2022-735호",
+   "date": "2022-12-12",
+   "event_type": "경미한 변경",
+   "district_label": "경주내남",
+   "block": "",
+   "project_name": "경주내남 고령자복지주택 건설사업(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001670491722680000&tocId=I0000000000000001670398658847000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-735%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C+%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "경주내남",
+   "project_id": "경주내남|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 90.0,
+     "current_before": 90.0,
+     "current_after": 90.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4955.0,
+     "current_before": 4955.0,
+     "current_after": 5017.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4955.0,
+     "current_before": 4955.0,
+     "current_after": 4955.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5926.17,
+     "current_before": 5926.17,
+     "current_after": 5926.17
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001651643807674000",
+    "notice_no": "국토교통부고시 제2022-246호",
+    "date": "2022-05-10",
+    "target_index": 0,
+    "district": "경주내남"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001670398658847000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001670398658847000.txt",
+     "lines": [
+      4,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항 및『주택법』제15조 제4항에 의거 경주내남 공공주택 건설사업계",
+      "마. 사업 규모        (영구임대 90세대, 5층 이하)            좌동          -",
+      "나. 사업면적(m²)         4,955.00㎡               5,017.00㎡   증 62㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001651643807674000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001651643807674000.txt",
+     "lines": [
+      3,
+      20
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경주내남 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 90세대, 5층 이하) 및 사회복지시설",
+      "ㅇ 사 업 면 적 : 4,955.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001694671224300000",
+   "notice_no": "국토교통부고시 제2023-532호",
+   "date": "2023-09-19",
+   "event_type": "변경승인",
+   "district_label": "경주내남",
+   "block": "",
+   "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001694754575592000&tocId=I0000000000000001694671224300000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-532%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "경주내남",
+   "project_id": "경주내남|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 90.0,
+     "current_before": 90.0,
+     "current_after": 90.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5017.0,
+     "current_before": 5017.0,
+     "current_after": 4955.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4955.0,
+     "current_before": 4955.0,
+     "current_after": 4955.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5926.17,
+     "current_before": 5926.17,
+     "current_after": 6090.16
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001670398658847000",
+    "notice_no": "국토교통부고시 제2022-735호",
+    "date": "2022-12-12",
+    "target_index": 0,
+    "district": "경주내남"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001694671224300000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001694671224300000.txt",
+     "lines": [
+      2,
+      25
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항의 규정에 따라 경주내남 공공주택건설(고령자 복지주택) 사업계획",
+      "1. 사 업 명 : 경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "나. 사업면적(m²)           5017.00㎡                  4955.00㎡       감 62㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001670398658847000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001670398658847000.txt",
+     "lines": [
+      4,
+      32
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항 및『주택법』제15조 제4항에 의거 경주내남 공공주택 건설사업계",
+      "마. 사업 규모        (영구임대 90세대, 5층 이하)            좌동          -",
+      "나. 사업면적(m²)         4,955.00㎡               5,017.00㎡   증 62㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001762315433037000",
+   "notice_no": "국토교통부고시 제2025-646호",
+   "date": "2025-11-10",
+   "event_type": "변경승인",
+   "district_label": "경주내남",
+   "block": "",
+   "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001762412200549000&tocId=I0000000000000001762315433037000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-646%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "경주내남",
+   "project_id": "경주내남|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 90.0,
+     "current_before": 90.0,
+     "current_after": 90.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4955.0,
+     "current_before": 4955.0,
+     "current_after": 4955.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4955.0,
+     "current_before": 4955.0,
+     "current_after": 4955.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6090.16,
+     "current_before": 6090.16,
+     "current_after": 6090.16
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001694671224300000",
+    "notice_no": "국토교통부고시 제2023-532호",
+    "date": "2023-09-19",
+    "target_index": 0,
+    "district": "경주내남"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001762315433037000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001762315433037000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 경주내남 고령자복지주택의 공공주택건설 사업기",
+      "1. 사업명 : 경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "나. 사업면적(㎡)               4,955.00             좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001694671224300000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001694671224300000.txt",
+     "lines": [
+      2,
+      25
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항의 규정에 따라 경주내남 공공주택건설(고령자 복지주택) 사업계획",
+      "1. 사 업 명 : 경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "나. 사업면적(m²)           5017.00㎡                  4955.00㎡       감 62㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001795156464729000",
+   "notice_no": "국토교통부고시 제2026-657호",
+   "date": "2026-11-25",
+   "event_type": "변경승인",
+   "district_label": "경주내남",
+   "block": "",
+   "project_name": "경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001795413327924000&tocId=I0000000000000001795156464729000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-657%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B2%BD%EC%A3%BC%EB%82%B4%EB%82%A8+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "경주내남",
+   "project_id": "경주내남|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 90.0,
+     "current_before": 90.0,
+     "current_after": 90.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4955.0,
+     "current_before": 4955.0,
+     "current_after": 4940.74
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4955.0,
+     "current_before": 4955.0,
+     "current_after": 4940.74
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6090.16,
+     "current_before": 6090.16,
+     "current_after": 6090.16
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001762315433037000",
+    "notice_no": "국토교통부고시 제2025-646호",
+    "date": "2025-11-10",
+    "target_index": 0,
+    "district": "경주내남"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001795156464729000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001795156464729000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 경주내남 고령자복지주택 공공주택건설 사업계획을",
+      "1. 사업명 : 경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "나. 사업면적(㎡)             4,955.00        4,940.740   감 14.30"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001762315433037000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001762315433037000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 경주내남 고령자복지주택의 공공주택건설 사업기",
+      "1. 사업명 : 경주내남 고령자 복지주택 건설사업 (영구임대 90호)",
+      "나. 사업면적(㎡)               4,955.00             좌동"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

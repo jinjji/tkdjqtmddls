@@ -1,0 +1,127 @@
+{
+ "district": "동대구벤처",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514274042037000",
+   "notice_no": "국토교통부고시 제2017-920호",
+   "date": "2017-12-28",
+   "event_type": "최초승인",
+   "district_label": "동대구벤처",
+   "block": "",
+   "project_name": "동대구벤처 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274042037000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-920%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8F%99%EB%8C%80%EA%B5%AC%EB%B2%A4%EC%B2%98%3E%29",
+   "target_index": 0,
+   "district": "동대구벤처",
+   "project_id": "동대구벤처|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514274042037000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274042037000.txt",
+     "lines": [
+      71,
+      87
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인 (동대구벤처)",
+      "마. 사 업 규 모 : 아파트 1개동(행복주택 100세대, 지하4층/지상17층) / 업무시설 및 주민공동시설",
+      "나. 사 업 면 적 : 3,416.80㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001541983235087000",
+   "notice_no": "국토교통부고시 제2018-667호",
+   "date": "2018-11-13",
+   "event_type": "변경승인",
+   "district_label": "동대구벤처",
+   "block": "",
+   "project_name": "동대구벤처 창업지원주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001541983232797000&tocId=00000000000000001541983235087000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-667%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8F%99%EB%8C%80%EA%B5%AC%EB%B2%A4%EC%B2%98%E3%80%89%29",
+   "target_index": 0,
+   "district": "동대구벤처",
+   "project_id": "동대구벤처|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 100.0,
+     "current_before": 100.0,
+     "current_after": 100.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3416.8,
+     "current_before": 3416.8,
+     "current_after": 1838.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3416.8,
+     "current_before": 3416.8,
+     "current_after": 1838.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15158.65,
+     "current_before": 15158.65,
+     "current_after": 17032.26
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514274042037000",
+    "notice_no": "국토교통부고시 제2017-920호",
+    "date": "2017-12-28",
+    "target_index": 0,
+    "district": "동대구벤처"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001541983235087000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001541983235087000.txt",
+     "lines": [
+      35,
+      59
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(동대구벤처)",
+      "아파트 1개동(100세대, 6～17층) 아파트 1개동(100세대, 6～17층)",
+      "나. 사 업 면 적(㎡)                      3,416.80                      1,838.80         감) 1,578.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514274042037000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274042037000.txt",
+     "lines": [
+      71,
+      87
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인 (동대구벤처)",
+      "마. 사 업 규 모 : 아파트 1개동(행복주택 100세대, 지하4층/지상17층) / 업무시설 및 주민공동시설",
+      "나. 사 업 면 적 : 3,416.80㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

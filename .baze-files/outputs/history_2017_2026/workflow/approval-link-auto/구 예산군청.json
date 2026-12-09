@@ -1,0 +1,54 @@
+{
+ "district": "구 예산군청",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001546402928463000",
+   "notice_no": "국토교통부고시 제2018-965호",
+   "date": "2019-01-03",
+   "event_type": "최초승인",
+   "district_label": "(구)예산군청",
+   "block": "",
+   "project_name": "(구)예산군청 행복주택 건설공사",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546402926303000&tocId=00000000000000001546402928463000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-965%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%28%EA%B5%AC%29%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD%E3%80%89%29",
+   "target_index": 0,
+   "district": "구 예산군청",
+   "project_id": "구 예산군청|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546402928463000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546402928463000.txt",
+     "lines": [
+      27,
+      45
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인([구]예산군청)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(150세대, 9층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 5,119.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001577064613751000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

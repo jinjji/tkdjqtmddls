@@ -1,0 +1,64 @@
+{
+ "district": "강화신문",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001528680877008000",
+   "notice_no": "국토교통부고시 제2017-865호",
+   "date": "2017-12-26",
+   "event_type": "최초승인",
+   "district_label": "강화신문",
+   "block": "1BL",
+   "project_name": "강화신문 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513937442170000&tocId=00000000000000001528680877008000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-865%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%3C%EA%B0%95%ED%99%94%EC%8B%A0%EB%AC%B8%3E%29",
+   "target_index": 0,
+   "district": "강화신문",
+   "project_id": "강화신문|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001528680877008000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001528680877008000.txt",
+     "lines": [
+      3,
+      25
+     ],
+     "excerpts": [
+      "공공주택사업 승인 및 지형도면등 고시(강화신문)",
+      "ㅇ   사 업 규 모 : 아파트 2개동(130세대, 6층) 및 부대․복리시설",
+      "ㅇ   사 업 면 적 : 9,900.00 ㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001534491590967000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "I0000000000000001624586679271000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001656392143367000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001716873259882000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  }
+ ]
+}

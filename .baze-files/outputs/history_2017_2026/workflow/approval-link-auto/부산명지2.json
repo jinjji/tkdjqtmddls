@@ -1,0 +1,305 @@
+{
+ "district": "부산명지2",
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001569220237013000",
+   "notice_no": "국토교통부고시 제2019-510호",
+   "date": "2019-09-25",
+   "event_type": "최초승인",
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001569220235825000&tocId=00000000000000001569220237013000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-510%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%802+A-6BL%3E%29",
+   "target_index": 0,
+   "district": "부산명지2",
+   "project_id": "부산명지2|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001569220237013000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001569220237013000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(부산명지2 A-6BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 500세대, 20층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 13,034.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217116253000",
+   "notice_no": "국토교통부고시 제2020-1105호",
+   "date": "2020-12-30",
+   "event_type": "승인취소",
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217116253000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1105%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C+%28%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%802+A-6BL%29",
+   "target_index": 0,
+   "district": "부산명지2",
+   "project_id": "부산명지2|A6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2019-510호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001569220237013000",
+    "notice_no": "국토교통부고시 제2019-510호",
+    "date": "2019-09-25",
+    "target_index": 0,
+    "district": "부산명지2"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217116253000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116253000.txt",
+     "lines": [
+      35,
+      35
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 승인 취소 (부산명지2 A-6BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001569220237013000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001569220237013000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(부산명지2 A-6BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001641193078548000",
+   "notice_no": "국토교통부고시 제2021-1585호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641193078548000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%802+A-6BL%29",
+   "target_index": 0,
+   "district": "부산명지2",
+   "project_id": "부산명지2|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-1105호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641193078548000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641193078548000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (부산명지2 A-6BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(신혼희망 1,358세대, 15~25층) 및 부대복리시설",
+      "ㅇ 사 업 면 적 : 57,027.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703071269392000",
+   "notice_no": "국토교통부고시 제2023-839호",
+   "date": "2023-12-27",
+   "event_type": "승인취소",
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703236888479000&tocId=I0000000000000001703071269392000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-839%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%802+A-6BL%29%29",
+   "target_index": 0,
+   "district": "부산명지2",
+   "project_id": "부산명지2|A6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2021-1585호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "I0000000000000001641193078548000",
+    "notice_no": "국토교통부고시 제2021-1585호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "부산명지2"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703071269392000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703071269392000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "국토교통부고시 제2021-1585호(2021.12.31)로 승인 고시된 부산명지2 A-6BL 공공주택건설 사"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641193078548000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641193078548000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (부산명지2 A-6BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703073742173000",
+   "notice_no": "국토교통부고시 제2023-840호",
+   "date": "2023-12-27",
+   "event_type": "최초승인",
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공동주택 건설사업 (공공분양‧분양전환 공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703236888479000&tocId=I0000000000000001703073742173000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-840%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%802+A-6BL%29%29",
+   "target_index": 0,
+   "district": "부산명지2",
+   "project_id": "부산명지2|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 3,
+   "order": 0,
+   "reason": "국토교통부고시 제2023-839호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703073742173000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703073742173000.txt",
+     "lines": [
+      4,
+      20
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항에 따라 부산명지2 공공주택지구 내 A-6BL 공공주택건설(공공분양‧",
+      "ㅇ 사업규모 : 아파트 13개동(공공분양 758세대, 분양전환 공공임대 372세대, 총 1,130세대",
+      "ㅇ 사업면적 : 55,696.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001766536349038000",
+   "notice_no": "국토교통부고시 제2025-897호",
+   "date": "2025-12-31",
+   "event_type": "변경승인",
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공동주택 건설사업 (공공분양·분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001766975729520000&tocId=I0000000000000001766536349038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-897%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%802+A-6BL%29%29",
+   "target_index": 0,
+   "district": "부산명지2",
+   "project_id": "부산명지2|A6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 3,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1130.0,
+     "current_before": 1130.0,
+     "current_after": 1048.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55696.0,
+     "current_before": 55696.0,
+     "current_after": 55696.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 55696.0,
+     "current_before": 55696.0,
+     "current_after": 55696.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 160192.83,
+     "current_before": 160192.83,
+     "current_after": 149521.3
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703073742173000",
+    "notice_no": "국토교통부고시 제2023-840호",
+    "date": "2023-12-27",
+    "target_index": 0,
+    "district": "부산명지2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001766536349038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001766536349038000.txt",
+     "lines": [
+      6,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(부산명지2 A-6BL)",
+      "사업규모      전환공공임대 1,130세대, 25층 전환공공임대 1,048세대, 25층           감 82세대",
+      "사업면적             55,696.00㎡                   좌동                -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703073742173000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703073742173000.txt",
+     "lines": [
+      4,
+      20
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항에 따라 부산명지2 공공주택지구 내 A-6BL 공공주택건설(공공분양‧",
+      "ㅇ 사업규모 : 아파트 13개동(공공분양 758세대, 분양전환 공공임대 372세대, 총 1,130세대",
+      "ㅇ 사업면적 : 55,696.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

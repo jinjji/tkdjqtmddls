@@ -1,0 +1,54 @@
+{
+ "district": "나라키움 영등포복합청사",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806263000",
+   "notice_no": "국토교통부고시 제2019-893호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "나라키움 영등포복합청사",
+   "block": "",
+   "project_name": "나라키움 영등포복합청사(행복주택/공공업무시설)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806263000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-893%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%82%98%EB%9D%BC%ED%82%A4%EC%9B%80+%EC%98%81%EB%93%B1%ED%8F%AC%EB%B3%B5%ED%95%A9%EC%B2%AD%EC%82%AC%3E%29",
+   "target_index": 0,
+   "district": "나라키움 영등포복합청사",
+   "project_id": "나라키움 영등포복합청사|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806263000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806263000.txt",
+     "lines": [
+      35,
+      53
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(나라키움 영등포복합청사)",
+      "ㅇ 사 업 규 모 : 복합건축물 1개동(행복주택 65세대. 공공업무시설 및 근린생활시설)",
+      "ㅇ 사 업 면 적 : 734.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001591157680356000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001684722033222000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

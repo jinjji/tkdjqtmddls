@@ -1,0 +1,49 @@
+{
+ "district": "안성삼죽",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001609824001894000",
+   "notice_no": "국토교통부고시 제2020-1233호",
+   "date": "2021-01-06",
+   "event_type": "최초승인",
+   "district_label": "안성삼죽",
+   "block": "",
+   "project_name": "안성삼죽 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824001894000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1233%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%95%88%EC%84%B1%EC%82%BC%EC%A3%BD%29",
+   "target_index": 0,
+   "district": "안성삼죽",
+   "project_id": "안성삼죽|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824001894000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824001894000.txt",
+     "lines": [
+      2,
+      48
+     ],
+     "excerpts": [
+      "마. 기타사항에 관한 계획(안성삼죽 공공주택지구에 한함)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(100세대, 4층～8층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 8,284.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001694139624617000",
+   "target_index": 0,
+   "reason": "취소 고시가 선행 승인번호를 인용하지 않음"
+  }
+ ]
+}

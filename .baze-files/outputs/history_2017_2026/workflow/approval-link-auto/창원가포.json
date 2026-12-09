@@ -1,0 +1,109 @@
+{
+ "district": "창원가포",
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001483606091323000",
+   "notice_no": "국토교통부고시 제2017-5호",
+   "date": "2017-01-09",
+   "event_type": "최초승인",
+   "district_label": "창원가포",
+   "block": "A-1BL",
+   "project_name": "창원가포 A-1BL 공공주택건설사업(행복주택, 국민임대, 영구임대) 69",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483606048213000&tocId=00000000000000001483606091323000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-5%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%2C+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%2C%EC%98%81%EA%B5%AC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%B0%BD%EC%9B%90%EA%B0%80%ED%8F%AC+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "창원가포",
+   "project_id": "창원가포|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483606091323000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483606091323000.txt",
+     "lines": [
+      39,
+      53
+     ],
+     "excerpts": [
+      "공공주택(행복주택,국민임대,영구임대)건설사업계획승인(창원가포 A-1BL)",
+      "나. 사 업 면 적 : 21,337.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546932583108000",
+   "notice_no": "국토교통부고시 제2019-5호",
+   "date": "2019-01-10",
+   "event_type": "최초승인",
+   "district_label": "창원가포",
+   "block": "S-1BL",
+   "project_name": "창원가포 S-1BL 아파트 건설공사 (공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932583108000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-5%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%B0%BD%EC%9B%90%EA%B0%80%ED%8F%AC+S-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "창원가포",
+   "project_id": "창원가포|S1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546932583108000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932583108000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(창원가포 S-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(706세대, 25층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 29,884.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001536564736199000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001537347811038000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001606371733212000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001609217116160000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001609217116204000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001684995675226000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

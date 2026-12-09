@@ -1,0 +1,48 @@
+{
+ "district": "익산 제3일반산단",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001640158729216000",
+   "notice_no": "국토교통부고시 제2021-1409호",
+   "date": "2021-12-27",
+   "event_type": "최초승인",
+   "district_label": "익산 제3일반산단",
+   "block": "",
+   "project_name": "익산 제3일반산단 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640312169342000&tocId=I0000000000000001640158729216000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B5%EC%82%B0+%EC%A0%9C3%EC%9D%BC%EB%B0%98%EC%82%B0%EB%8B%A8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "익산 제3일반산단",
+   "project_id": "익산 제3일반산단|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640158729216000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640158729216000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(익산 제3일반산단 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 200세대, 7∼10층) 및 부대·복리시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001675903192638000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

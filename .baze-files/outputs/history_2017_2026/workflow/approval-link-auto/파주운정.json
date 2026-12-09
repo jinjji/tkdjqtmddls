@@ -1,0 +1,59 @@
+{
+ "district": "파주운정",
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "I0000000000000001735035901985000",
+   "notice_no": "국토교통부고시 제2024-944호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "파주운정",
+   "block": "A-40BL",
+   "project_name": "파주운정1,2 A-40BL 공공주택 건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735035901985000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-944%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "파주운정",
+   "project_id": "파주운정|A40",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735035901985000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735035901985000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항에 따라 파주운정1,2 택지개발지구 내 A-40BL 공공주택건설(공공",
+      "ㅇ 사 업 규 모 : 아파트 11개동(총 419세대, 지하3층 ~ 지상10층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 30,695.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001487747945421000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001530232818456000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  }
+ ]
+}

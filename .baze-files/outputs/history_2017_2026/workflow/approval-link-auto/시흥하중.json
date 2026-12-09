@@ -1,0 +1,417 @@
+{
+ "district": "시흥하중",
+ "target_count": 10,
+ "records": [
+  {
+   "content_id": "I0000000000000001641039623401000",
+   "notice_no": "국토교통부고시 제2021-1548호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "시흥하중",
+   "block": "A-2BL",
+   "project_name": "시흥하중 A-2BL 공공주택 건설사업(통합공공임대주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641039623401000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%8B%9C%ED%9D%A5%ED%95%98%EC%A4%91+A-2BL%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001641039623401000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641039623401000.txt",
+     "lines": [
+      3,
+      22
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (시흥하중 A-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 8개동(통합공공임대주택 497호, 20층 이하) 및 부대 복리시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001672187192288000",
+   "notice_no": "국토교통부고시 제2022-870호",
+   "date": "2023-01-02",
+   "event_type": "최초승인",
+   "district_label": "시흥하중",
+   "block": "A-4BL",
+   "project_name": "시흥하중 A-4BL 공동주택건설사업 (신혼희망)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001672296668129000&tocId=I0000000000000001672187192288000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-870%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%8B%9C%ED%9D%A5%ED%95%98%EC%A4%91+A-4BL%29%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001672187192288000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001672187192288000.txt",
+     "lines": [
+      2,
+      15
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 시흥하중 공공주택지구 내 A-4BL 공공주택건설(신혼희",
+      "ㅇ 사업면적 : 25,660.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001701940820409000",
+   "notice_no": "국토교통부고시 제2023-763호",
+   "date": "2023-12-12",
+   "event_type": "최초승인",
+   "district_label": "시흥하중",
+   "block": "A-1BL",
+   "project_name": "시흥하중 A-1BL 공동주택 건설사업 (신혼희망)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001702260821085000&tocId=I0000000000000001701940820409000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-763%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EC%8B%9C%ED%9D%A5%ED%95%98%EC%A4%91+A-1BL%29%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001701940820409000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001701940820409000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 시흥하중 공공주택지구 내 A-1BL 공공주택건설(신혼",
+      "ㅇ 사업규모 : 아파트 4개동(공공분양 404세대, 행복주택 202세대, 총 606세대 3~25층) 및",
+      "ㅇ 사업면적 : 25,221.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735033023163000",
+   "notice_no": "국토교통부고시 제2024-952호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "시흥하중",
+   "block": "A-3BL",
+   "project_name": "시흥하중 A-3BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735033023163000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-952%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735033023163000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735033023163000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 시흥하중 공공주택지구 내 A-3BL 공공주택 건설사업",
+      "ㅇ 사 업 규 모 : 아파트 4개동(총 279세대, 지하1층 ~ 지상5층 ~ 20층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 13,000.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735033242409000",
+   "notice_no": "국토교통부고시 제2024-950호",
+   "date": "2024-12-31",
+   "event_type": "승인취소",
+   "district_label": "시흥하중",
+   "block": "A-2BL",
+   "project_name": "시흥하중 A-2BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735033242409000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-950%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2021-1548호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "I0000000000000001641039623401000",
+    "notice_no": "국토교통부고시 제2021-1548호",
+    "date": "2022-01-06",
+    "target_index": 0,
+    "district": "시흥하중"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735033242409000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735033242409000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2021-1548호(2022.01.06)로 승인 고시된 시흥하중 A-2BL 공공주택건설 사"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001641039623401000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641039623401000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (시흥하중 A-2BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001735033381853000",
+   "notice_no": "국토교통부고시 제2024-951호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "시흥하중",
+   "block": "A-2BL",
+   "project_name": "시흥하중 A-2BL 공공주택 건설사업(분양전환 공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735033381853000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-951%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-950호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735033381853000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735033381853000.txt",
+     "lines": [
+      2,
+      21
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 시흥하중 공공주택지구 내 A-2BL 공공주택건설",
+      "ㅇ 사 업 규 모 : 아파트 7개동(분양전환공공임대 412세대, 지하 2층∼지상 11층∼지상 20층) 및",
+      "ㅇ 사 업 면 적 : 19,611.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735189242147000",
+   "notice_no": "국토교통부고시 제2024-1017호",
+   "date": "2024-12-31",
+   "event_type": "변경승인",
+   "district_label": "시흥하중",
+   "block": "A-1BL",
+   "project_name": "시흥하중 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735189242147000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1017%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 606.0,
+     "current_before": 606.0,
+     "current_after": 600.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25221.0,
+     "current_before": 25221.0,
+     "current_after": 25221.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25221.0,
+     "current_before": 25221.0,
+     "current_after": 25221.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 83727.61,
+     "current_before": 83727.61,
+     "current_after": 82872.78
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001701940820409000",
+    "notice_no": "국토교통부고시 제2023-763호",
+    "date": "2023-12-12",
+    "target_index": 0,
+    "district": "시흥하중"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735189242147000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735189242147000.txt",
+     "lines": [
+      2,
+      33
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 시흥하중 공공주택지구 내 A-1BL 공공주택 건설사업",
+      "아파트 4개동(606호, 3∼25층)    아파트 4개동(600호, 3∼25층)",
+      "나. 사업면적                   25,221.00㎡             좌 동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001701940820409000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001701940820409000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 시흥하중 공공주택지구 내 A-1BL 공공주택건설(신혼",
+      "ㅇ 사업규모 : 아파트 4개동(공공분양 404세대, 행복주택 202세대, 총 606세대 3~25층) 및",
+      "ㅇ 사업면적 : 25,221.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001783497874613000",
+   "notice_no": "국토교통부고시 제2026-363호",
+   "date": "2026-07-13",
+   "event_type": "변경승인",
+   "district_label": "시흥하중",
+   "block": "A-3BL",
+   "project_name": "시흥하중 A-3BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001783580181486000&tocId=I0000000000000001783497874613000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-363%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%8B%9C%ED%9D%A5%ED%95%98%EC%A4%91+A-3BL%29%29",
+   "target_index": 0,
+   "district": "시흥하중",
+   "project_id": "시흥하중|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 279.0,
+     "current_before": 279.0,
+     "current_after": 279.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13000.0,
+     "current_before": 13000.0,
+     "current_after": 13000.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13000.0,
+     "current_before": 13000.0,
+     "current_after": 13000.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 27074.7,
+     "current_before": 27074.7,
+     "current_after": 27280.72
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001735033023163000",
+    "notice_no": "국토교통부고시 제2024-952호",
+    "date": "2024-12-31",
+    "target_index": 0,
+    "district": "시흥하중"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001783497874613000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001783497874613000.txt",
+     "lines": [
+      2,
+      35
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 따라 시흥하중 공공주택지구 내 A-3BL 공공주택",
+      "아파트 4개동(279호,",
+      "나. 사업면적(㎡)           13,000.00                좌 동                 -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001735033023163000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735033023163000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 시흥하중 공공주택지구 내 A-3BL 공공주택 건설사업",
+      "ㅇ 사 업 규 모 : 아파트 4개동(총 279세대, 지하1층 ~ 지상5층 ~ 20층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 13,000.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001735189507306000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001756085501618000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

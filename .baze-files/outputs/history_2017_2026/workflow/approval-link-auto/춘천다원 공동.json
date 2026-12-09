@@ -1,0 +1,43 @@
+{
+ "district": "춘천다원 공동",
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "I0000000000000001761023332234000",
+   "notice_no": "국토교통부고시 제2025-563호",
+   "date": "2025-10-24",
+   "event_type": "최초승인",
+   "district_label": "춘천다원 공동",
+   "block": "4BL",
+   "project_name": "춘천다원 공동4BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761124217171000&tocId=I0000000000000001761023332234000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-563%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "춘천다원 공동",
+   "project_id": "춘천다원 공동|4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001761023332234000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001761023332234000.txt",
+     "lines": [
+      6,
+      21
+     ],
+     "excerpts": [
+      "춘천다원 공동4BL 공공주택 건설사업(통합공공임대) 사업계획 승인",
+      "ㅇ 사 업 규 모 : 공동주택 5개동(통합공공임대 598세대, 지상 8∼20층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 23,885.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

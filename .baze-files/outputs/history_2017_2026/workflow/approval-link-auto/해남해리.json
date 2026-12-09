@@ -1,0 +1,127 @@
+{
+ "district": "해남해리",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001608531664880000",
+   "notice_no": "국토교통부고시 제2020-1012호",
+   "date": "2020-12-23",
+   "event_type": "최초승인",
+   "district_label": "해남해리지구",
+   "block": "2BL",
+   "project_name": "해남해리 2BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531664880000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1012%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%95%B4%EB%82%A8%ED%95%B4%EB%A6%AC+2BL%29",
+   "target_index": 0,
+   "district": "해남해리",
+   "project_id": "해남해리|2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608531664880000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531664880000.txt",
+     "lines": [
+      57,
+      79
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(해남해리 2BL)",
+      "아파트 3개동(국민임대 400세대, 20층 이하) 및",
+      "나. 사업면적(m²)                       12,441.00                   -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001682051865124000",
+   "notice_no": "국토교통부고시 제2023-213호",
+   "date": "2023-04-26",
+   "event_type": "변경승인",
+   "district_label": "해남해리",
+   "block": "2BL",
+   "project_name": "해남해리 2BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001682316573600000&tocId=I0000000000000001682051865124000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-213%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%95%B4%EB%82%A8%ED%95%B4%EB%A6%AC+2BL%29%29",
+   "target_index": 0,
+   "district": "해남해리",
+   "project_id": "해남해리|2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 400.0,
+     "current_before": 400.0,
+     "current_after": 400.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 12441.0,
+     "current_before": 12441.0,
+     "current_after": 12441.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 12441.0,
+     "current_before": 12441.0,
+     "current_after": 12441.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 31802.27,
+     "current_before": 31802.27,
+     "current_after": 31821.28
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001608531664880000",
+    "notice_no": "국토교통부고시 제2020-1012호",
+    "date": "2020-12-23",
+    "target_index": 0,
+    "district": "해남해리"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001682051865124000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001682051865124000.txt",
+     "lines": [
+      2,
+      25
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항의 규정에 따라 해남해리 2BL 공공주택건설 사업계획을 변경 승인",
+      "아파트 3개동(국민임대 400세대, 20층",
+      "나. 사업면적(m²)                12,441.00                좌 동                -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001608531664880000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531664880000.txt",
+     "lines": [
+      57,
+      79
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(해남해리 2BL)",
+      "아파트 3개동(국민임대 400세대, 20층 이하) 및",
+      "나. 사업면적(m²)                       12,441.00                   -"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

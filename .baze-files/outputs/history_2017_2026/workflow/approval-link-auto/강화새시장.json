@@ -1,0 +1,153 @@
+{
+ "district": "강화새시장",
+ "target_count": 7,
+ "records": [
+  {
+   "content_id": "00000000000000001528680876951000",
+   "notice_no": "국토교통부고시 제2017-864호",
+   "date": "2017-12-26",
+   "event_type": "최초승인",
+   "district_label": "강화새시장",
+   "block": "1BL",
+   "project_name": "강화새시장 마을정비형 공공주택사업 256",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513937442170000&tocId=00000000000000001528680876951000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-864%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%3C%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%3E%29",
+   "target_index": 0,
+   "district": "강화새시장",
+   "project_id": "강화새시장|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001528680876951000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001528680876951000.txt",
+     "lines": [
+      4,
+      68
+     ],
+     "excerpts": [
+      "공공주택사업 승인 및 지형도면등 고시(강화새시장)",
+      "가의 40%를 적용하여 산정한다.",
+      "ㅇ   사 업 면 적 : 3,032.00"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001538024781795000",
+   "notice_no": "국토교통부고시 제2018-569호",
+   "date": "2018-09-27",
+   "event_type": "변경승인",
+   "district_label": "강화새시장",
+   "block": "1BL",
+   "project_name": "강화새시장 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001537492231063000&tocId=00000000000000001538024781795000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-569%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%E3%80%88%EA%B0%95%ED%99%94%EC%83%88%EC%8B%9C%EC%9E%A5%E3%80%89%29",
+   "target_index": 0,
+   "district": "강화새시장",
+   "project_id": "강화새시장|1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 40.0,
+     "current_before": 40.0,
+     "current_after": 40.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3032.0,
+     "current_before": 3032.0,
+     "current_after": 3003.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3032.0,
+     "current_before": 3032.0,
+     "current_after": 3003.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2600.83,
+     "current_before": 2600.83,
+     "current_after": 2614.47
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001528680876951000",
+    "notice_no": "국토교통부고시 제2017-864호",
+    "date": "2017-12-26",
+    "target_index": 0,
+    "district": "강화새시장"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001538024781795000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538024781795000.txt",
+     "lines": [
+      12,
+      35
+     ],
+     "excerpts": [
+      "공공주택사업 변경승인 및 지형도면등 고시(강화새시장)",
+      "마. 사업규모             130세대,영구임대 40세대,                좌 동",
+      "ㅇ 사 업 면 적 : (기정) 3,032.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001528680876951000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001528680876951000.txt",
+     "lines": [
+      4,
+      68
+     ],
+     "excerpts": [
+      "공공주택사업 승인 및 지형도면등 고시(강화새시장)",
+      "가의 40%를 적용하여 산정한다.",
+      "ㅇ   사 업 면 적 : 3,032.00"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001549845192950000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "00000000000000001611551468030000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001656392143367000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001673339468221000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001689240527385000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  }
+ ]
+}

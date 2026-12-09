@@ -1,0 +1,253 @@
+{
+ "district": "부천괴안",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001577753805201000",
+   "notice_no": "국토교통부고시 제2019-852호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "부천괴안",
+   "block": "B1BL",
+   "project_name": "부천괴안지구 B1BL 공공주택 건설사업 (신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805201000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-852%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%B2%9C%EA%B4%B4%EC%95%88+B1BL%3E%29",
+   "target_index": 0,
+   "district": "부천괴안",
+   "project_id": "부천괴안|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805201000.txt",
+     "lines": [
+      38,
+      56
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (부천괴안 B1BL)",
+      "마. 사 업 규 모 : 공동주택 4개동(신혼희망타운289호 [공공분양 193호, 행복주택 96호], 18~20층)",
+      "나. 사 업 면 적 : 11,943.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577753806455000",
+   "notice_no": "국토교통부고시 제2019-899호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "부천괴안",
+   "block": "A-1BL",
+   "project_name": "부천괴안 A-1BL 공공주택건설사업(행복주택) 65",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806455000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-899%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%B2%9C%EA%B4%B4%EC%95%88+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "부천괴안",
+   "project_id": "부천괴안|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806455000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806455000.txt",
+     "lines": [
+      35,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(부천괴안 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 500세대, 19층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 11,772.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001660639118213000",
+   "notice_no": "국토교통부고시 제2022-470호",
+   "date": "2022-08-19",
+   "event_type": "변경승인",
+   "district_label": "부천괴안",
+   "block": "A-1BL",
+   "project_name": "부천괴안 A-1BL 공공주택건설(행복주택)사업 (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660715039196000&tocId=I0000000000000001660639118213000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%B2%9C%EA%B4%B4%EC%95%88+A-1BL%29",
+   "target_index": 0,
+   "district": "부천괴안",
+   "project_id": "부천괴안|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 500.0,
+     "current_before": 500.0,
+     "current_after": 499.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11772.0,
+     "current_before": 11772.0,
+     "current_after": 11744.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11772.0,
+     "current_before": 11772.0,
+     "current_after": 11744.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 32582.55,
+     "current_before": 32582.55,
+     "current_after": 35633.05
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753806455000",
+    "notice_no": "국토교통부고시 제2019-899호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "부천괴안"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001660639118213000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001660639118213000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (부천괴안 A-1BL)",
+      "아파트 3개동 (행복주택         500세대,   아파트 3개동 (행복주택 499세대,",
+      "사업면적              11,772.00㎡                   11,744.00㎡                 감28.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806455000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806455000.txt",
+     "lines": [
+      35,
+      52
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(부천괴안 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 500세대, 19층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 11,772.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001752651949881000",
+   "notice_no": "국토교통부고시 제2025-399호",
+   "date": "2025-07-21",
+   "event_type": "변경승인",
+   "district_label": "부천괴안",
+   "block": "A-1BL",
+   "project_name": "부천괴안 A-1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001752736750311000&tocId=I0000000000000001752651949881000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-399%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "부천괴안",
+   "project_id": "부천괴안|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 499.0,
+     "current_before": 499.0,
+     "current_after": 499.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11744.0,
+     "current_before": 11744.0,
+     "current_after": 11744.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11744.0,
+     "current_before": 11744.0,
+     "current_after": 11744.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 35633.05,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001660639118213000",
+    "notice_no": "국토교통부고시 제2022-470호",
+    "date": "2022-08-19",
+    "target_index": 0,
+    "district": "부천괴안"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001752651949881000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001752651949881000.txt",
+     "lines": [
+      24,
+      27
+     ],
+     "excerpts": [
+      "부천괴안 A-1BL                                                          LH 사장   LH 사장",
+      "공공주택지구 내                              499세대, 13~19층)   김현준     이한준      '25.06.    '27.12.",
+      "공공주택 건설사업                  11,744.00   11,744.00"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001660639118213000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001660639118213000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (부천괴안 A-1BL)",
+      "아파트 3개동 (행복주택         500세대,   아파트 3개동 (행복주택 499세대,",
+      "사업면적              11,772.00㎡                   11,744.00㎡                 감28.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001609217115506000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

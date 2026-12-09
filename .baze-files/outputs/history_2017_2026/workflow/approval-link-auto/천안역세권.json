@@ -1,0 +1,211 @@
+{
+ "district": "천안역세권",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001562302758946000",
+   "notice_no": "국토교통부고시 제2019-363호",
+   "date": "2019-07-09",
+   "event_type": "최초승인",
+   "district_label": "천안역세권",
+   "block": "",
+   "project_name": "천안역세권 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001562302755340000&tocId=00000000000000001562302758946000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-363%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%B2%9C%EC%95%88%EC%97%AD%EC%84%B8%EA%B6%8C%3E%29",
+   "target_index": 0,
+   "district": "천안역세권",
+   "project_id": "천안역세권|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001562302758946000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001562302758946000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인 (천안역세권)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(150호, 3~15층) 및 업무시설(1~5층)",
+      "ㅇ 사 업 면 적 : 3,481.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577753806097000",
+   "notice_no": "국토교통부고시 제2019-886호",
+   "date": "2020-01-02",
+   "event_type": "변경승인",
+   "district_label": "천안역세권",
+   "block": "",
+   "project_name": "천안역세권 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806097000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-886%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%B2%9C%EC%95%88%EC%97%AD%EC%84%B8%EA%B6%8C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "천안역세권",
+   "project_id": "천안역세권|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3481.0,
+     "current_before": 3481.0,
+     "current_after": 3479.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3481.0,
+     "current_before": 3481.0,
+     "current_after": 3479.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17974.05,
+     "current_before": 17974.05,
+     "current_after": 19510.63
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001562302758946000",
+    "notice_no": "국토교통부고시 제2019-363호",
+    "date": "2019-07-09",
+    "target_index": 0,
+    "district": "천안역세권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806097000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806097000.txt",
+     "lines": [
+      14,
+      38
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(천안역세권 행복주택)",
+      "아파트 2개동 (150호, 3~15층) 아파트 2개동 (150호, 4~18층)",
+      "나. 사업면적(㎡)             3,481.00                 3,479.80"
+     ]
+    },
+    {
+     "content_id": "00000000000000001562302758946000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001562302758946000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인 (천안역세권)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(150호, 3~15층) 및 업무시설(1~5층)",
+      "ㅇ 사 업 면 적 : 3,481.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "천안역세권",
+   "block": "",
+   "project_name": "천안역세권 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "천안역세권",
+   "project_id": "천안역세권|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3479.8,
+     "current_before": 3479.8,
+     "current_after": 3479.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3479.8,
+     "current_before": 3479.8,
+     "current_after": 3479.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19510.63,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753806097000",
+    "notice_no": "국토교통부고시 제2019-886호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "천안역세권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      137,
+      178
+     ],
+     "excerpts": [
+      "천안역세권 공공주택         충청남도 천안시 서북구 와촌동                              아파트 15개동(행복주택 150호) '19.06.∼ '19.06.∼",
+      "나주이창지구 공공주택                                                     아파트 2개동(행복주택 150호)     '20.01.∼ '20.01.∼",
+      "3,479.80   3,479.80"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806097000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806097000.txt",
+     "lines": [
+      14,
+      38
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(천안역세권 행복주택)",
+      "아파트 2개동 (150호, 3~15층) 아파트 2개동 (150호, 4~18층)",
+      "나. 사업면적(㎡)             3,481.00                 3,479.80"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

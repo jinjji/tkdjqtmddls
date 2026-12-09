@@ -1,0 +1,133 @@
+{
+ "district": "여수서교",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001514855169932000",
+   "notice_no": "국토교통부고시 제2017-929호",
+   "date": "2018-01-03",
+   "event_type": "최초승인",
+   "district_label": "여수서교",
+   "block": "",
+   "project_name": "여수서교 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855169932000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-929%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%97%AC%EC%88%98%EC%84%9C%EA%B5%90%E3%80%89%29",
+   "target_index": 0,
+   "district": "여수서교",
+   "project_id": "여수서교|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855169932000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855169932000.txt",
+     "lines": [
+      13,
+      35
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(여수서교)",
+      "마. 사 업 규 모 : 아파트 5개동(행복주택 430세대, 국민임대 200세대, 영구임대 200세대, 8～26층)",
+      "나. 사 업 면 적 : 2,717.58㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001543797317075000",
+   "notice_no": "국토교통부고시 제2018-716호",
+   "date": "2018-12-03",
+   "event_type": "변경승인",
+   "district_label": "여수서교",
+   "block": "",
+   "project_name": "여수서교 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543477909012000&tocId=00000000000000001543797317075000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-716%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%97%AC%EC%88%98%EC%84%9C%EA%B5%90%E3%80%89%29",
+   "target_index": 0,
+   "district": "여수서교",
+   "project_id": "여수서교|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 200.0,
+     "current_before": 200.0,
+     "current_after": 200.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2717.58,
+     "current_before": 2717.58,
+     "current_after": 2717.58
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2660.0,
+     "current_before": 2660.0,
+     "current_after": 2660.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 14507.09,
+     "current_before": 14507.09,
+     "current_after": 16646.07
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514855169932000",
+    "notice_no": "국토교통부고시 제2017-929호",
+    "date": "2018-01-03",
+    "target_index": 0,
+    "district": "여수서교"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001543797317075000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797317075000.txt",
+     "lines": [
+      45,
+      70
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(여수서교)",
+      "마. 사업규모          (행복주택 200세대, 25층) /        (행복주택 200세대, 23층) /",
+      "나. 사업면적(㎡)               2,717.58                     좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514855169932000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855169932000.txt",
+     "lines": [
+      13,
+      35
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(여수서교)",
+      "마. 사 업 규 모 : 아파트 5개동(행복주택 430세대, 국민임대 200세대, 영구임대 200세대, 8～26층)",
+      "나. 사 업 면 적 : 2,717.58㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

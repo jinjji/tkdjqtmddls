@@ -1,0 +1,96 @@
+{
+ "district": "안양석수",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001609288020713000",
+   "notice_no": "국토교통부고시 제2020-1131호",
+   "date": "2020-12-31",
+   "event_type": "최초승인",
+   "district_label": "안양석수",
+   "block": "",
+   "project_name": "안양석수 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020713000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1131%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%95%88%EC%96%91%EC%84%9D%EC%88%98%29",
+   "target_index": 0,
+   "district": "안양석수",
+   "project_id": "안양석수|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288020713000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020713000.txt",
+     "lines": [
+      32,
+      50
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(안양석수)",
+      "ㅇ 대 지 위 치 : 경기도 안양시 만안구 석수동 259-30번지",
+      "ㅇ 사 업 면 적 : 1,263.30㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001705908837353000",
+   "notice_no": "국토교통부고시 제2024-62호",
+   "date": "2024-01-26",
+   "event_type": "승인취소",
+   "district_label": "안양석수",
+   "block": "",
+   "project_name": "안양석수 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001706084686874000&tocId=I0000000000000001705908837353000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-62%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "안양석수",
+   "project_id": "안양석수|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1131호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609288020713000",
+    "notice_no": "국토교통부고시 제2020-1131호",
+    "date": "2020-12-31",
+    "target_index": 0,
+    "district": "안양석수"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001705908837353000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001705908837353000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1131호(2020.12.24)로 승인 고시된 안양석수 공공주택건설사업계획에"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609288020713000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020713000.txt",
+     "lines": [
+      32,
+      32
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(안양석수)"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

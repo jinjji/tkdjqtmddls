@@ -1,0 +1,471 @@
+{
+ "district": "대구연호",
+ "target_count": 11,
+ "records": [
+  {
+   "content_id": "00000000000000001609466312683000",
+   "notice_no": "국토교통부고시 제2020-1163호",
+   "date": "2021-01-04",
+   "event_type": "최초승인",
+   "district_label": "대구연호",
+   "block": "A-2BL",
+   "project_name": "대구연호 A-2BL 공공주택건설사업(국민임대, 영구임대, 행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312683000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1163%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8+A-2BL%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609466312683000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312683000.txt",
+     "lines": [
+      18,
+      40
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대구연호 A-2BL)",
+      "마. 사업 규모             아파트 10개동(1,260세대) 및 부대‧복리시설                -",
+      "나. 사업면적(m²)                         35,515.00                   -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609892709725000",
+   "notice_no": "국토교통부고시 제2020-1217호",
+   "date": "2021-01-07",
+   "event_type": "최초승인",
+   "district_label": "대구연호",
+   "block": "A-1BL",
+   "project_name": "대구연호지구 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709725000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1217%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8%EC%A7%80%EA%B5%AC+A-1BL%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609892709725000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709725000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대구연호지구 A-1BL)",
+      "ㅇ 사 업 규 모 : 신혼희망타운 15개동(1,392호, 4∼20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 55,538.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001639443864223000",
+   "notice_no": "국토교통부고시 제2021-1356호",
+   "date": "2021-12-17",
+   "event_type": "최초승인",
+   "district_label": "대구연호",
+   "block": "A-3BL",
+   "project_name": "대구연호 A-3BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639557232132000&tocId=I0000000000000001639443864223000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8+A-3BL%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001639443864223000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001639443864223000.txt",
+     "lines": [
+      3,
+      22
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (대구연호 A-3BL)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(행복주택 630세대, 20층 이하) 및 부대‧복리시설"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703477215263000",
+   "notice_no": "국토교통부고시 제2023-894호",
+   "date": "2023-12-29",
+   "event_type": "승인취소",
+   "district_label": "대구연호",
+   "block": "A-1BL",
+   "project_name": "대구연호지구 A-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703477215263000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-894%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8%EC%A7%80%EA%B5%AC+A-1BL%29%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1217호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609892709725000",
+    "notice_no": "국토교통부고시 제2020-1217호",
+    "date": "2021-01-07",
+    "target_index": 0,
+    "district": "대구연호"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703477215263000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703477215263000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1217호(2020.12.31.)로 승인 고시된 대구연호지구 A-1BL 공공주택건"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609892709725000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609892709725000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대구연호지구 A-1BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703477443905000",
+   "notice_no": "국토교통부고시 제2023-895호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "대구연호",
+   "block": "A-1BL",
+   "project_name": "대구연호 A-1BL 공동주택 건설사업 (공공분양, 분양전환공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703477443905000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-895%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8+A-1BL%29%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2023-894호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703477443905000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703477443905000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 대구연호 공공주택지구 내 A-1BL 공공주택건설(공공분",
+      "ㅇ 사업규모 : 아파트 14개동(공공분양 926세대, 분양전환공공임대 468세대, 총 1,394세대",
+      "ㅇ 사업면적 : 54,927.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703721965647000",
+   "notice_no": "국토교통부고시 제2023-973호",
+   "date": "2024-01-03",
+   "event_type": "승인취소",
+   "district_label": "대구연호",
+   "block": "A-2BL",
+   "project_name": "대구연호 A-2BL 공공주택 건설사업(국민임대,영구임대,행복주택 1,260호)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703826218245000&tocId=I0000000000000001703721965647000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-973%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8+A-2BL%29%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1163호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609466312683000",
+    "notice_no": "국토교통부고시 제2020-1163호",
+    "date": "2021-01-04",
+    "target_index": 0,
+    "district": "대구연호"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703721965647000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703721965647000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2020-1163호(2021.01.04)로 승인 고시된 대구연호 A-2BL 공공주택(국민임"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609466312683000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312683000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대구연호 A-2BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703723054324000",
+   "notice_no": "국토교통부고시 제2023-974호",
+   "date": "2024-01-03",
+   "event_type": "최초승인",
+   "district_label": "대구연호",
+   "block": "A-2BL",
+   "project_name": "대구연호 A-2BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703826218245000&tocId=I0000000000000001703723054324000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-974%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8+A-2BL%29%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2023-973호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703723054324000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703723054324000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 대구연호 공공주택지구 내 A-2BL 공공주택건설 사업계획",
+      "ㅇ 사업규모 : 아파트 4개동(통합공공임대         660세대 지하2층~지상20층) 및 부대복리시설",
+      "ㅇ 사업면적 : 19,230.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001703723216207000",
+   "notice_no": "국토교통부고시 제2023-975호",
+   "date": "2024-01-03",
+   "event_type": "승인취소",
+   "district_label": "대구연호",
+   "block": "A-3BL",
+   "project_name": "대구연호 A-3BL 공공주택 건설사업(행복주택 630호)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703826218245000&tocId=I0000000000000001703723216207000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-975%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8+A-3BL%29%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2021-1356호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "I0000000000000001639443864223000",
+    "notice_no": "국토교통부고시 제2021-1356호",
+    "date": "2021-12-17",
+    "target_index": 0,
+    "district": "대구연호"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703723216207000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703723216207000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부고시 제2021-1356호(2021.12.17.)로 승인 고시된 대구연호 A-3BL 공공주택(행복"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001639443864223000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001639443864223000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (대구연호 A-3BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703723511053000",
+   "notice_no": "국토교통부고시 제2023-976호",
+   "date": "2024-01-03",
+   "event_type": "최초승인",
+   "district_label": "대구연호",
+   "block": "A-3BL",
+   "project_name": "대구연호 A-3BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703826218245000&tocId=I0000000000000001703723511053000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-976%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EA%B5%AC%EC%97%B0%ED%98%B8+A-3BL%29%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2023-975호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703723511053000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703723511053000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 대구연호 공공주택지구 내 A-3BL 공공주택건설",
+      "ㅇ 사업규모 : 아파트 6개동(통합공공임대         630세대 지하2층~20층) 및 부대복리시설",
+      "ㅇ 사업면적 : 16,250.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001731589166033000",
+   "notice_no": "국토교통부고시 제2024-626호",
+   "date": "2024-11-20",
+   "event_type": "변경승인",
+   "district_label": "대구연호",
+   "block": "A-2BL",
+   "project_name": "대구연호 A-2BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001731918217796000&tocId=I0000000000000001731589166033000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-626%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "대구연호",
+   "project_id": "대구연호|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 660.0,
+     "current_before": 660.0,
+     "current_after": 622.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19230.0,
+     "current_before": 19230.0,
+     "current_after": 19230.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19230.0,
+     "current_before": 19230.0,
+     "current_after": 19230.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52541.0,
+     "current_before": 52541.0,
+     "current_after": 57809.87
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703723054324000",
+    "notice_no": "국토교통부고시 제2023-974호",
+    "date": "2024-01-03",
+    "target_index": 0,
+    "district": "대구연호"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001731589166033000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001731589166033000.txt",
+     "lines": [
+      2,
+      26
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항에 따라 대구연호 공공주택지구 내 A-2BL 공공주택건설",
+      "아파트 4개동(660세대, 지하2층～20층)    아파트 4개동(622세대,",
+      "나. 사 업 면 적(㎡)                19,230.00                  좌동                  -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703723054324000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703723054324000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 대구연호 공공주택지구 내 A-2BL 공공주택건설 사업계획",
+      "ㅇ 사업규모 : 아파트 4개동(통합공공임대         660세대 지하2층~지상20층) 및 부대복리시설",
+      "ㅇ 사업면적 : 19,230.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001731589507382000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

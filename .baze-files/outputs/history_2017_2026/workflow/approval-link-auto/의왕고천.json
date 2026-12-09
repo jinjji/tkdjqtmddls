@@ -1,0 +1,64 @@
+{
+ "district": "의왕고천",
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001576716404053000",
+   "notice_no": "국토교통부고시 제2019-793호",
+   "date": "2019-12-20",
+   "event_type": "최초승인",
+   "district_label": "의왕고천",
+   "block": "A-2BL",
+   "project_name": "의왕고천지구 A-2BL 공공주택사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576716402638000&tocId=00000000000000001576716404053000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-793%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%99%95%EA%B3%A0%EC%B2%9C+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "의왕고천",
+   "project_id": "의왕고천|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576716404053000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576716404053000.txt",
+     "lines": [
+      27,
+      44
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(의왕고천 A-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 12개동(863세대, 20층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 38,771.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001514274040247000",
+   "target_index": 0,
+   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "I0000000000000001620607897533000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001687310198846000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

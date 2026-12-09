@@ -1,0 +1,55 @@
+{
+ "district": "포항블루밸리",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001483063921343000",
+   "notice_no": "국토교통부고시 제2016-1034호",
+   "date": "2017-01-02",
+   "event_type": "승인취소",
+   "district_label": "포항블루밸리",
+   "block": "A-3BL",
+   "project_name": "포항블루밸리지구 내 A-3BL 주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063921343000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1034%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%ED%8F%AC%ED%95%AD%EB%B8%94%EB%A3%A8%EB%B0%B8%EB%A6%AC+A-3BL%3E%29",
+   "target_index": 0,
+   "district": "포항블루밸리",
+   "project_id": "포항블루밸리|A3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2016-1034",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-1034호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483063921343000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483063921343000.txt",
+     "lines": [
+      25,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(포항블루밸리 A-3BL)",
+      "◉국토교통부고시제2016-1034호"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001606371404508000",
+   "target_index": 0,
+   "reason": "취소 이후 새 승인 없이 변경 고시"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 취소 이후 새 승인 없이 변경 고시"
+  }
+ ]
+}

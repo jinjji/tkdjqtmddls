@@ -1,0 +1,2647 @@
+{
+ "districts": 524,
+ "rows_resolved": 1384,
+ "rows_unresolved": 1378,
+ "districts_fully_resolved": 129,
+ "by_status": {
+  "이력 시작": 892,
+  "연결": 467,
+  "범위 밖 선행 고시": 25
+ },
+ "unresolved_reasons": {
+  "앞선 행 미해결": 532,
+  "기준 기간 내 선행 최초승인 없음": 435,
+  "값 대조 불충분": 183,
+  "블록 없음/혼재로 사업 구분 필요": 139,
+  "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요": 27,
+  "사이 날짜에 사업 구분이 불명한 다른 고시 존재": 23,
+  "최초승인 앞에 열린 회차 존재": 19,
+  "취소 고시가 선행 승인번호를 인용하지 않음": 11,
+  "본문에서 지구명 또는 값 줄을 찾지 못함": 5,
+  "같은 날 고시 순서 불명": 2,
+  "정정 고시가 대상 고시번호를 인용하지 않음": 1,
+  "취소 이후 새 승인 없이 변경 고시": 1
+ },
+ "per_district": {
+  "강동천호": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "강릉교동": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "강릉유천": {
+   "target_count": 8,
+   "resolved": 2,
+   "unresolved": 6
+  },
+  "강원고성": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "강원삼척": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "강원양구": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "강원인제": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "강원정선": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "강원정선2": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "강원횡성": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "강진동성": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "강진호계": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "강화새시장": {
+   "target_count": 7,
+   "resolved": 2,
+   "unresolved": 5
+  },
+  "강화신문": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "강화온수": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "거창숙박시설": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "경기연천": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "경북도청 이전신도시": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "경북의성": {
+   "target_count": 6,
+   "resolved": 2,
+   "unresolved": 4
+  },
+  "경북청도": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "경산대임": {
+   "target_count": 27,
+   "resolved": 27,
+   "unresolved": 0
+  },
+  "경산하양": {
+   "target_count": 9,
+   "resolved": 2,
+   "unresolved": 7
+  },
+  "경주내남": {
+   "target_count": 5,
+   "resolved": 5,
+   "unresolved": 0
+  },
+  "경주안강": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "경주용강1단지": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "경주황성": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "계룡대실": {
+   "target_count": 6,
+   "resolved": 3,
+   "unresolved": 3
+  },
+  "고성남외": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "고성서외": {
+   "target_count": 9,
+   "resolved": 1,
+   "unresolved": 8
+  },
+  "고양덕은": {
+   "target_count": 4,
+   "resolved": 4,
+   "unresolved": 0
+  },
+  "고양삼송": {
+   "target_count": 5,
+   "resolved": 5,
+   "unresolved": 0
+  },
+  "고양일산": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "고양장항": {
+   "target_count": 23,
+   "resolved": 13,
+   "unresolved": 10
+  },
+  "고양지축": {
+   "target_count": 18,
+   "resolved": 8,
+   "unresolved": 10
+  },
+  "고양창릉": {
+   "target_count": 26,
+   "resolved": 25,
+   "unresolved": 1
+  },
+  "고양탄현": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "고양행신2": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "고양향동": {
+   "target_count": 9,
+   "resolved": 0,
+   "unresolved": 9
+  },
+  "고창무장": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "고창율계": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "고창황산": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "고흥남계": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "고흥도양": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "공릉 군관사": {
+   "target_count": 7,
+   "resolved": 1,
+   "unresolved": 6
+  },
+  "공주금흥": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "공주월송": {
+   "target_count": 6,
+   "resolved": 2,
+   "unresolved": 4
+  },
+  "과천과천": {
+   "target_count": 6,
+   "resolved": 6,
+   "unresolved": 0
+  },
+  "과천주암": {
+   "target_count": 7,
+   "resolved": 7,
+   "unresolved": 0
+  },
+  "과천지식정보타운": {
+   "target_count": 36,
+   "resolved": 2,
+   "unresolved": 34
+  },
+  "관악봉천": {
+   "target_count": 8,
+   "resolved": 5,
+   "unresolved": 3
+  },
+  "광명너부대": {
+   "target_count": 6,
+   "resolved": 2,
+   "unresolved": 4
+  },
+  "광명시흥": {
+   "target_count": 17,
+   "resolved": 17,
+   "unresolved": 0
+  },
+  "광명하안2": {
+   "target_count": 7,
+   "resolved": 7,
+   "unresolved": 0
+  },
+  "광양와우": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "광양중동": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "광주농성": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "광주도산": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "광주선운2": {
+   "target_count": 9,
+   "resolved": 7,
+   "unresolved": 2
+  },
+  "광주송정역KTX": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "광주쌍촌": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "광주우산": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "광주월산": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "광주장덕": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "광주진월": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "광주첨단": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "광주효천": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "광주효천1": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "광주효천2": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "괴산미니복합타운": {
+   "target_count": 4,
+   "resolved": 4,
+   "unresolved": 0
+  },
+  "구리갈매역세권": {
+   "target_count": 18,
+   "resolved": 12,
+   "unresolved": 6
+  },
+  "구리수택": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "구미송정": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "구 예산군청": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "국토지리정보원 공공청사 및 행복주택": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "군관사(대방) 위탁개발사업": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "군산금암": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "군산신역세권": {
+   "target_count": 15,
+   "resolved": 2,
+   "unresolved": 13
+  },
+  "군산오룡": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "군포대야미": {
+   "target_count": 10,
+   "resolved": 10,
+   "unresolved": 0
+  },
+  "김제대검산": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "김제지평선 공동": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "김천평화": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "김포고촌2": {
+   "target_count": 5,
+   "resolved": 4,
+   "unresolved": 1
+  },
+  "김포마송": {
+   "target_count": 9,
+   "resolved": 5,
+   "unresolved": 4
+  },
+  "김포양곡": {
+   "target_count": 5,
+   "resolved": 3,
+   "unresolved": 2
+  },
+  "김포장기": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "김포한강": {
+   "target_count": 4,
+   "resolved": 4,
+   "unresolved": 0
+  },
+  "김해율하2": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "김해진례": {
+   "target_count": 9,
+   "resolved": 8,
+   "unresolved": 1
+  },
+  "김해진영2": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "나라키움 남양주복합청사": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "나라키움 영등포복합청사": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "나주이창": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "남양주금곡": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "남양주별내": {
+   "target_count": 7,
+   "resolved": 3,
+   "unresolved": 4
+  },
+  "남양주별내3": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "남양주양정역세권": {
+   "target_count": 9,
+   "resolved": 9,
+   "unresolved": 0
+  },
+  "남양주왕숙": {
+   "target_count": 58,
+   "resolved": 54,
+   "unresolved": 4
+  },
+  "남양주왕숙2": {
+   "target_count": 14,
+   "resolved": 14,
+   "unresolved": 0
+  },
+  "남양주진접2": {
+   "target_count": 34,
+   "resolved": 21,
+   "unresolved": 13
+  },
+  "남원노암": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "남원주역세권": {
+   "target_count": 7,
+   "resolved": 5,
+   "unresolved": 2
+  },
+  "남해고현": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "남해북변": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "남해창선": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "담양담양": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "담양삼만": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "당진우강송산": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "대구국가산단": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "대구대명": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "대구도남": {
+   "target_count": 7,
+   "resolved": 1,
+   "unresolved": 6
+  },
+  "대구 비산동": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "대구연경": {
+   "target_count": 4,
+   "resolved": 2,
+   "unresolved": 2
+  },
+  "대구연호": {
+   "target_count": 11,
+   "resolved": 10,
+   "unresolved": 1
+  },
+  "대구옥포": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "대구읍내": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "대구죽전": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "대구침산": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "대전대흥": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "대전도안2": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "대전도안3": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "대전동구": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "대전둔곡": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "대전목동2": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "대전봉산": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "대전상서": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "대전연축": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "대전용문": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "대전인동": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "대전장대": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "대전죽동2": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "동대구벤처": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "동두천송내": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "동작구 수방사": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "동탄신동": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "동탄첨단": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "동해천곡": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "목포백련": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "목포법원": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "목포상락": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "무안성남": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "문경흥덕": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "문산선유5": {
+   "target_count": 6,
+   "resolved": 0,
+   "unresolved": 6
+  },
+  "밀양가곡": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "밀양부북": {
+   "target_count": 8,
+   "resolved": 5,
+   "unresolved": 3
+  },
+  "보령명천": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "보령웅천": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "봉화춘양": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "봉화해저": {
+   "target_count": 5,
+   "resolved": 0,
+   "unresolved": 5
+  },
+  "부산강동": {
+   "target_count": 4,
+   "resolved": 3,
+   "unresolved": 1
+  },
+  "부산강서": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "부산과학1": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "부산기장": {
+   "target_count": 7,
+   "resolved": 5,
+   "unresolved": 2
+  },
+  "부산대창": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "부산명지": {
+   "target_count": 8,
+   "resolved": 1,
+   "unresolved": 7
+  },
+  "부산명지2": {
+   "target_count": 6,
+   "resolved": 6,
+   "unresolved": 0
+  },
+  "부산모라": {
+   "target_count": 5,
+   "resolved": 0,
+   "unresolved": 5
+  },
+  "부산사상": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "부산송정": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "부산연산2": {
+   "target_count": 5,
+   "resolved": 5,
+   "unresolved": 0
+  },
+  "부산연산5": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "부산장안": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "부산재송": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "부산정관": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "부산좌동": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "부여동남": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "부여동남2": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "부천괴안": {
+   "target_count": 5,
+   "resolved": 4,
+   "unresolved": 1
+  },
+  "부천대장": {
+   "target_count": 26,
+   "resolved": 26,
+   "unresolved": 0
+  },
+  "부천도당": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "부천상동": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "부천역곡": {
+   "target_count": 9,
+   "resolved": 9,
+   "unresolved": 0
+  },
+  "부천영상": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "부천원종": {
+   "target_count": 10,
+   "resolved": 8,
+   "unresolved": 2
+  },
+  "부천종합운동장역세권": {
+   "target_count": 6,
+   "resolved": 6,
+   "unresolved": 0
+  },
+  "부천중동": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "사천선인": {
+   "target_count": 11,
+   "resolved": 7,
+   "unresolved": 4
+  },
+  "사천용현": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "산청산청": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "산청신안": {
+   "target_count": 8,
+   "resolved": 1,
+   "unresolved": 7
+  },
+  "산청옥산": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "삼척당저": {
+   "target_count": 6,
+   "resolved": 1,
+   "unresolved": 5
+  },
+  "상주서문": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "서귀포대정": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "서귀포서홍": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "서귀포성산": {
+   "target_count": 5,
+   "resolved": 0,
+   "unresolved": 5
+  },
+  "서귀포중앙": {
+   "target_count": 8,
+   "resolved": 1,
+   "unresolved": 7
+  },
+  "서울가좌": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "서울강서": {
+   "target_count": 6,
+   "resolved": 1,
+   "unresolved": 5
+  },
+  "서울공릉": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "서울금천": {
+   "target_count": 7,
+   "resolved": 2,
+   "unresolved": 5
+  },
+  "서울노원": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "서울동작": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "서울번동3": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "서울서초": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "서울양원": {
+   "target_count": 6,
+   "resolved": 0,
+   "unresolved": 6
+  },
+  "서울잠실": {
+   "target_count": 4,
+   "resolved": 2,
+   "unresolved": 2
+  },
+  "서울휘경": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "석문국가산업단지": {
+   "target_count": 11,
+   "resolved": 3,
+   "unresolved": 8
+  },
+  "성남고등": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "성남금토": {
+   "target_count": 4,
+   "resolved": 3,
+   "unresolved": 1
+  },
+  "성남낙생": {
+   "target_count": 4,
+   "resolved": 4,
+   "unresolved": 0
+  },
+  "성남복정1": {
+   "target_count": 20,
+   "resolved": 15,
+   "unresolved": 5
+  },
+  "성남복정2": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "성남산단": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "성남신촌": {
+   "target_count": 5,
+   "resolved": 5,
+   "unresolved": 0
+  },
+  "성남위례": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "성남중원": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "성남판교대장": {
+   "target_count": 6,
+   "resolved": 4,
+   "unresolved": 2
+  },
+  "세종서창": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "세종조치원": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "송파방이": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "수서역세권": {
+   "target_count": 10,
+   "resolved": 8,
+   "unresolved": 2
+  },
+  "수원당수": {
+   "target_count": 16,
+   "resolved": 12,
+   "unresolved": 4
+  },
+  "수원당수2": {
+   "target_count": 6,
+   "resolved": 6,
+   "unresolved": 0
+  },
+  "수원매산": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "수원화서": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "순천도시첨단": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "시흥거모": {
+   "target_count": 18,
+   "resolved": 16,
+   "unresolved": 2
+  },
+  "시흥배곧": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "시흥은계": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "시흥장현": {
+   "target_count": 24,
+   "resolved": 11,
+   "unresolved": 13
+  },
+  "시흥정왕": {
+   "target_count": 5,
+   "resolved": 2,
+   "unresolved": 3
+  },
+  "시흥하중": {
+   "target_count": 10,
+   "resolved": 8,
+   "unresolved": 2
+  },
+  "아산온양 주복": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "아산온천": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "아산탕정": {
+   "target_count": 29,
+   "resolved": 8,
+   "unresolved": 21
+  },
+  "아산탕정2": {
+   "target_count": 4,
+   "resolved": 3,
+   "unresolved": 1
+  },
+  "안동운흥": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "안산신길2": {
+   "target_count": 9,
+   "resolved": 8,
+   "unresolved": 1
+  },
+  "안산장상": {
+   "target_count": 8,
+   "resolved": 8,
+   "unresolved": 0
+  },
+  "안성삼죽": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "안성아양": {
+   "target_count": 6,
+   "resolved": 2,
+   "unresolved": 4
+  },
+  "안양매곡": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "안양명학": {
+   "target_count": 6,
+   "resolved": 2,
+   "unresolved": 4
+  },
+  "안양박달": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "안양석수": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "양산사송": {
+   "target_count": 36,
+   "resolved": 17,
+   "unresolved": 19
+  },
+  "양양물치강선": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "양주고읍": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "양주덕정2": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "양주옥정": {
+   "target_count": 15,
+   "resolved": 7,
+   "unresolved": 8
+  },
+  "양주회천": {
+   "target_count": 38,
+   "resolved": 20,
+   "unresolved": 18
+  },
+  "양평공흥": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "여수관문": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "여수국동": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "여수서교": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "여주역세권": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "영광단주": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "영덕영해": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "영동부용": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "영동용산": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "영동황간": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "영암남풍": {
+   "target_count": 8,
+   "resolved": 0,
+   "unresolved": 8
+  },
+  "영암학산": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "영양서부": {
+   "target_count": 5,
+   "resolved": 0,
+   "unresolved": 5
+  },
+  "영월주천": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "예산주교": {
+   "target_count": 6,
+   "resolved": 4,
+   "unresolved": 2
+  },
+  "오산세교2": {
+   "target_count": 18,
+   "resolved": 8,
+   "unresolved": 10
+  },
+  "오산청학": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "옥천삼양": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "옹진대청": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "옹진백령": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "옹진연평": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "완도중도": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "완주삼례": {
+   "target_count": 4,
+   "resolved": 4,
+   "unresolved": 0
+  },
+  "완주삼봉": {
+   "target_count": 9,
+   "resolved": 7,
+   "unresolved": 2
+  },
+  "완주황운": {
+   "target_count": 4,
+   "resolved": 2,
+   "unresolved": 2
+  },
+  "용인구성": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "울릉도동": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "울산남구": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "울산다운2": {
+   "target_count": 35,
+   "resolved": 21,
+   "unresolved": 14
+  },
+  "울산매곡": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "울산선바위": {
+   "target_count": 6,
+   "resolved": 6,
+   "unresolved": 0
+  },
+  "울산송정": {
+   "target_count": 8,
+   "resolved": 2,
+   "unresolved": 6
+  },
+  "울산신정": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "울산태화강변": {
+   "target_count": 7,
+   "resolved": 5,
+   "unresolved": 2
+  },
+  "원주무실": {
+   "target_count": 6,
+   "resolved": 6,
+   "unresolved": 0
+  },
+  "원주태장": {
+   "target_count": 5,
+   "resolved": 2,
+   "unresolved": 3
+  },
+  "원주태장2": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "원주태장5": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "위례": {
+   "target_count": 16,
+   "resolved": 1,
+   "unresolved": 15
+  },
+  "음성금석": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "음성맹동": {
+   "target_count": 4,
+   "resolved": 3,
+   "unresolved": 1
+  },
+  "음성읍내": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "의왕고천": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "의왕군포안산": {
+   "target_count": 13,
+   "resolved": 13,
+   "unresolved": 0
+  },
+  "의왕월암": {
+   "target_count": 8,
+   "resolved": 7,
+   "unresolved": 1
+  },
+  "의왕청계2": {
+   "target_count": 6,
+   "resolved": 6,
+   "unresolved": 0
+  },
+  "의왕초평": {
+   "target_count": 7,
+   "resolved": 7,
+   "unresolved": 0
+  },
+  "의왕포일2": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "의정부고산": {
+   "target_count": 13,
+   "resolved": 6,
+   "unresolved": 7
+  },
+  "의정부법조타운": {
+   "target_count": 12,
+   "resolved": 12,
+   "unresolved": 0
+  },
+  "의정부우정": {
+   "target_count": 10,
+   "resolved": 8,
+   "unresolved": 2
+  },
+  "이천마장": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "이천장호원": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "이천중리": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "익산송학": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "익산 제3일반산단": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "인제서화": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "인천가정": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "인천가정2": {
+   "target_count": 12,
+   "resolved": 10,
+   "unresolved": 2
+  },
+  "인천검단": {
+   "target_count": 54,
+   "resolved": 24,
+   "unresolved": 30
+  },
+  "인천계양": {
+   "target_count": 21,
+   "resolved": 17,
+   "unresolved": 4
+  },
+  "인천논현3": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "인천논현4": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "인천부평": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "인천산곡": {
+   "target_count": 6,
+   "resolved": 5,
+   "unresolved": 1
+  },
+  "인천서창2": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "인천석남": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "인천석남 거북이기지": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "인천석남 어울림센터": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "인천신흥": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "인천영종하늘도시": {
+   "target_count": 31,
+   "resolved": 10,
+   "unresolved": 21
+  },
+  "인천용현": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "장성삼계": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "장성수산": {
+   "target_count": 6,
+   "resolved": 1,
+   "unresolved": 5
+  },
+  "장수계남": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "장항국가생태산업단지": {
+   "target_count": 5,
+   "resolved": 0,
+   "unresolved": 5
+  },
+  "장항성주": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "전남곡성": {
+   "target_count": 6,
+   "resolved": 1,
+   "unresolved": 5
+  },
+  "전북완주3": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "전북장수": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "전주1산단": {
+   "target_count": 4,
+   "resolved": 4,
+   "unresolved": 0
+  },
+  "전주덕진": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "전주우아": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "전주효천": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "정선사북": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "정선신동": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "정선여량": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "정선임계": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "정읍수성": {
+   "target_count": 4,
+   "resolved": 4,
+   "unresolved": 0
+  },
+  "정읍시기": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "정읍연지": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "정읍첨단": {
+   "target_count": 5,
+   "resolved": 2,
+   "unresolved": 3
+  },
+  "제주삼도이동": {
+   "target_count": 8,
+   "resolved": 6,
+   "unresolved": 2
+  },
+  "제주아라": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "제주일도이동": {
+   "target_count": 8,
+   "resolved": 3,
+   "unresolved": 5
+  },
+  "제주첨단과학기술단지": {
+   "target_count": 8,
+   "resolved": 1,
+   "unresolved": 7
+  },
+  "제주혁신": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "제주화북": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "제천청전": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "증평송산": {
+   "target_count": 4,
+   "resolved": 2,
+   "unresolved": 2
+  },
+  "증평창동": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "진도쌍정": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "진주가좌": {
+   "target_count": 6,
+   "resolved": 1,
+   "unresolved": 5
+  },
+  "진주옥봉": {
+   "target_count": 7,
+   "resolved": 0,
+   "unresolved": 7
+  },
+  "진주평거": {
+   "target_count": 10,
+   "resolved": 3,
+   "unresolved": 7
+  },
+  "진천광혜원2": {
+   "target_count": 6,
+   "resolved": 0,
+   "unresolved": 6
+  },
+  "진천문백": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "진천이월": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "창녕말흘": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "창녕영산": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "창원가포": {
+   "target_count": 8,
+   "resolved": 2,
+   "unresolved": 6
+  },
+  "창원노산": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "창원명곡": {
+   "target_count": 7,
+   "resolved": 5,
+   "unresolved": 2
+  },
+  "창원반계": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "창원용원": {
+   "target_count": 6,
+   "resolved": 0,
+   "unresolved": 6
+  },
+  "천안 동남구청사부지도시재생사업": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "천안동면": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "천안두정": {
+   "target_count": 6,
+   "resolved": 0,
+   "unresolved": 6
+  },
+  "천안부성": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "천안신부": {
+   "target_count": 4,
+   "resolved": 2,
+   "unresolved": 2
+  },
+  "천안쌍용": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "천안역세권": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "천안입장": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "철원갈말": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "철원갈말2": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "철원동송": {
+   "target_count": 7,
+   "resolved": 1,
+   "unresolved": 6
+  },
+  "철원철원": {
+   "target_count": 4,
+   "resolved": 3,
+   "unresolved": 1
+  },
+  "청송각산": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "청양교월": {
+   "target_count": 9,
+   "resolved": 1,
+   "unresolved": 8
+  },
+  "청양교월2": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "청원오창": {
+   "target_count": 11,
+   "resolved": 4,
+   "unresolved": 7
+  },
+  "청주개신": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "청주내덕": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "청주동남": {
+   "target_count": 12,
+   "resolved": 4,
+   "unresolved": 8
+  },
+  "청주산남2-1단지": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "청주산단1": {
+   "target_count": 5,
+   "resolved": 4,
+   "unresolved": 1
+  },
+  "청주산단2": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "청주수곡": {
+   "target_count": 3,
+   "resolved": 2,
+   "unresolved": 1
+  },
+  "청주우암": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "청주지북": {
+   "target_count": 12,
+   "resolved": 11,
+   "unresolved": 1
+  },
+  "춘천우두": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "춘천후평": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "충남도청(내포)신도시": {
+   "target_count": 22,
+   "resolved": 5,
+   "unresolved": 17
+  },
+  "충북옥천": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "충북혁신": {
+   "target_count": 10,
+   "resolved": 4,
+   "unresolved": 6
+  },
+  "충북혁신 클러스터": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "충주호암": {
+   "target_count": 9,
+   "resolved": 4,
+   "unresolved": 5
+  },
+  "태백장성": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "태안평천3": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "통영안정": {
+   "target_count": 4,
+   "resolved": 0,
+   "unresolved": 4
+  },
+  "파주법원": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "파주와동": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "파주운정": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "파주운정3": {
+   "target_count": 54,
+   "resolved": 11,
+   "unresolved": 43
+  },
+  "판교 제2테크노밸리": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "판교창조경제밸리": {
+   "target_count": 2,
+   "resolved": 0,
+   "unresolved": 2
+  },
+  "평창장평": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "평창종부": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "평택고덕": {
+   "target_count": 67,
+   "resolved": 39,
+   "unresolved": 28
+  },
+  "평택소사벌": {
+   "target_count": 8,
+   "resolved": 2,
+   "unresolved": 6
+  },
+  "평택청북": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "포항블루밸리": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "포항일월": {
+   "target_count": 5,
+   "resolved": 4,
+   "unresolved": 1
+  },
+  "포항중앙": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "포항흥해": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "하남감일": {
+   "target_count": 20,
+   "resolved": 3,
+   "unresolved": 17
+  },
+  "하남교산": {
+   "target_count": 17,
+   "resolved": 17,
+   "unresolved": 0
+  },
+  "하남미사": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "하동광평": {
+   "target_count": 4,
+   "resolved": 1,
+   "unresolved": 3
+  },
+  "함평기산": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "합천핫들": {
+   "target_count": 5,
+   "resolved": 0,
+   "unresolved": 5
+  },
+  "해남해리": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "행정중심복합도시": {
+   "target_count": 7,
+   "resolved": 5,
+   "unresolved": 2
+  },
+  "행정중심복합도시 2-1생활권": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "행정중심복합도시 4-1생활권": {
+   "target_count": 3,
+   "resolved": 0,
+   "unresolved": 3
+  },
+  "행정중심복합도시 4-2생활권": {
+   "target_count": 19,
+   "resolved": 11,
+   "unresolved": 8
+  },
+  "행정중심복합도시 5-1생활권": {
+   "target_count": 8,
+   "resolved": 5,
+   "unresolved": 3
+  },
+  "행정중심복합도시 5-2생활권": {
+   "target_count": 5,
+   "resolved": 5,
+   "unresolved": 0
+  },
+  "행정중심복합도시 6-2생활권": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "행정중심복합도시 6-3생활권": {
+   "target_count": 11,
+   "resolved": 7,
+   "unresolved": 4
+  },
+  "행정중심복합도시 6-4생활권": {
+   "target_count": 3,
+   "resolved": 1,
+   "unresolved": 2
+  },
+  "홍성오관": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "홍천갈마곡": {
+   "target_count": 6,
+   "resolved": 1,
+   "unresolved": 5
+  },
+  "홍천북방": {
+   "target_count": 5,
+   "resolved": 1,
+   "unresolved": 4
+  },
+  "화성남양뉴타운": {
+   "target_count": 17,
+   "resolved": 4,
+   "unresolved": 13
+  },
+  "화성능동": {
+   "target_count": 2,
+   "resolved": 2,
+   "unresolved": 0
+  },
+  "화성동탄2": {
+   "target_count": 40,
+   "resolved": 20,
+   "unresolved": 20
+  },
+  "화성병점 복합타운": {
+   "target_count": 7,
+   "resolved": 4,
+   "unresolved": 3
+  },
+  "화성봉담": {
+   "target_count": 3,
+   "resolved": 3,
+   "unresolved": 0
+  },
+  "화성봉담2": {
+   "target_count": 10,
+   "resolved": 4,
+   "unresolved": 6
+  },
+  "화성봉담3": {
+   "target_count": 5,
+   "resolved": 5,
+   "unresolved": 0
+  },
+  "화성비봉": {
+   "target_count": 17,
+   "resolved": 2,
+   "unresolved": 15
+  },
+  "화성상리": {
+   "target_count": 2,
+   "resolved": 1,
+   "unresolved": 1
+  },
+  "화성어천": {
+   "target_count": 14,
+   "resolved": 14,
+   "unresolved": 0
+  },
+  "화성태안3": {
+   "target_count": 9,
+   "resolved": 6,
+   "unresolved": 3
+  },
+  "화성향남2": {
+   "target_count": 9,
+   "resolved": 6,
+   "unresolved": 3
+  },
+  "화천신읍": {
+   "target_count": 8,
+   "resolved": 1,
+   "unresolved": 7
+  },
+  "횡성우천2": {
+   "target_count": 5,
+   "resolved": 4,
+   "unresolved": 1
+  },
+  "강릉회산2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "경남혁신": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "경북영천": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "과천갈현": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "광주용산": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "괴산동부": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "군포송정": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "김포양곡2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "남양주 금곡.양정": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "남양주별내2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "남양주장현5": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "대구금호": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "대구대곡2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "대구복현": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "대구성당": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "대구신서": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "대방동군부지": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "대전도안": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "대전중촌2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "목포용해5": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "밀양나노융합국가산단": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "부천옥길": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "상주함창": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "서귀포": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "서울독산": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "서울독산13(광명하안13": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "서울독산13(광명하안13)": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "서울독산 LH13단지": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "서울서계": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "서울 영등포": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "성남서현": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "성남여수": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "송파거여": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "순천선평3": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "순천장천": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "아산배방2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "양산물금2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "양주덕계(양주회천": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "양주덕계 (양주회천 택지개발사업지구 내)": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "양주회정 (양주신도시 옥정·회천)": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "여수수정": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "영등포": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "영암용앙": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "오산청호": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "완도군내": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "용인김량장": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "울산다운": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "울산웅촌": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "원주흥업": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "의령동동": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "의정부민락2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "의정부호원": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "익산남중": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "익산부송1": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "익산인화": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "인천남동도시첨단": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "인천논현2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "인천용마루": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "전주동서학": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "제주동부공원": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "제주봉개": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "제천강저": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "제천서부": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "진도동외": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "진주 남문산역": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "진천성석": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "창원자은3": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "춘천거두2": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "춘천다원 공동": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "충주안림": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "파주교하": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "평택서정(고덕)": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "포천송우2": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "하동 읍내": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "함양안의": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "함평향교": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "행복도시": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "행정중심복합도시 2-2생활권": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "행정중심복합도시 3-2생활권": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "행정중심복합도시3-3생활권": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "화성발안": {
+   "target_count": 1,
+   "resolved": 0,
+   "unresolved": 1
+  },
+  "화천사내": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  },
+  "화천화천": {
+   "target_count": 1,
+   "resolved": 1,
+   "unresolved": 0
+  }
+ }
+}

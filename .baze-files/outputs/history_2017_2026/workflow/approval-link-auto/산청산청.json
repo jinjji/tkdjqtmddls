@@ -1,0 +1,54 @@
+{
+ "district": "산청산청",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "I0000000000000001701936335139000",
+   "notice_no": "국토교통부고시 제2023-766호",
+   "date": "2023-12-13",
+   "event_type": "최초승인",
+   "district_label": "산청산청",
+   "block": "",
+   "project_name": "산청산청 공동주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001702283072519000&tocId=I0000000000000001701936335139000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-766%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%82%B0%EC%B2%AD%EC%82%B0%EC%B2%AD%29+%29",
+   "target_index": 0,
+   "district": "산청산청",
+   "project_id": "산청산청|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001701936335139000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001701936335139000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 산청산청 통합공공임대 공공주택건설 사업계획을 승인하",
+      "마. 사 업 규 모 : 연립주택 2개동 (통합공공임대 30세대, 지하1층～지상4층) 및",
+      "나. 사 업 면 적 : 2,978.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001733199844367000",
+   "target_index": 0,
+   "reason": "양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  },
+  {
+   "content_id": "I0000000000000001795584820652000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 양쪽에 토지명세가 있어 필지별 공부·편입면적 대조 필요"
+  }
+ ]
+}

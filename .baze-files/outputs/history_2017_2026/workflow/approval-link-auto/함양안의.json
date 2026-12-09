@@ -1,0 +1,43 @@
+{
+ "district": "함양안의",
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "I0000000000000001735176015023000",
+   "notice_no": "국토교통부고시 제2024-973호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "함양안의",
+   "block": "",
+   "project_name": "함양안의 마을정비형 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735531728715000&tocId=I0000000000000001735176015023000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-973%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "함양안의",
+   "project_id": "함양안의|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735176015023000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735176015023000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 함양안의 마을정비형 공공주택건설 사업계획을 승인하고, 같은",
+      "◦ 사업규모 : 아파트 2개동(통합공공임대 60호, 지하 1층, 지상 5~6층) 및 부대복리시설",
+      "◦ 사업면적 : 4,963.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

@@ -1,0 +1,79 @@
+{
+ "district": "제주첨단과학기술단지",
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001499066431710000",
+   "notice_no": "국토교통부고시 제2017-448호",
+   "date": "2017-07-05",
+   "event_type": "최초승인",
+   "district_label": "제주첨단과학기술단지",
+   "block": "A23BL",
+   "project_name": "제주첨단과학기술단지 A23BL 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001499066387489000&tocId=00000000000000001499066431710000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-448%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%A0%9C%EC%A3%BC%EC%B2%A8%EB%8B%A8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8B%A8%EC%A7%80+A23BL%3E%29",
+   "target_index": 0,
+   "district": "제주첨단과학기술단지",
+   "project_id": "제주첨단과학기술단지|A23",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001499066431710000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001499066431710000.txt",
+     "lines": [
+      10,
+      24
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획승인 (제주첨단과학기술단지 A23BL)",
+      "마. 사 업 규 모 : 아파트 6개동(행복주택 402세대, 6층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 15,064.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001504051967471000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001521522849454000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001574928392461000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001581900884448000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001590543445393000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001596416264200000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  },
+  {
+   "content_id": "00000000000000001596586359205000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
+  }
+ ]
+}

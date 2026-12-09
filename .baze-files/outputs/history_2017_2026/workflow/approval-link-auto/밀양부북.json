@@ -1,0 +1,219 @@
+{
+ "district": "밀양부북",
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001577753807209000",
+   "notice_no": "국토교통부고시 제2019-925호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "밀양부북",
+   "block": "A2BL",
+   "project_name": "밀양부북 공공주택지구 내 A2BL 공공주택(국민·영구임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753807209000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-925%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%B0%80%EC%96%91%EB%B6%80%EB%B6%81+A2B%3EL%29",
+   "target_index": 0,
+   "district": "밀양부북",
+   "project_id": "밀양부북|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753807209000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753807209000.txt",
+     "lines": [
+      3,
+      16
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(밀양부북 A2BL)",
+      "나. 사업면적(㎡)                          13,105.00"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217116339000",
+   "notice_no": "국토교통부고시 제2020-1107호",
+   "date": "2020-12-30",
+   "event_type": "최초승인",
+   "district_label": "밀양부북",
+   "block": "A-1BL",
+   "project_name": "밀양부북지구 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217116339000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1107%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EB%B0%80%EC%96%91%EB%B6%80%EB%B6%81%EC%A7%80%EA%B5%AC+A-1BL%29",
+   "target_index": 0,
+   "district": "밀양부북",
+   "project_id": "밀양부북|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217116339000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116339000.txt",
+     "lines": [
+      37,
+      54
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(밀양부북지구 A-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 11개동(신혼희망타운 761세대, 16~20층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 40,582.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001733889754682000",
+   "notice_no": "국토교통부고시 제2024-756호",
+   "date": "2024-12-16",
+   "event_type": "승인취소",
+   "district_label": "밀양부북",
+   "block": "A-1BL",
+   "project_name": "밀양부북 A-1BL 공공주택건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733987862718000&tocId=I0000000000000001733889754682000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-756%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "밀양부북",
+   "project_id": "밀양부북|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-1107호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001609217116339000",
+    "notice_no": "국토교통부고시 제2020-1107호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "밀양부북"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733889754682000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733889754682000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토교통부 고시 제2020-1107호(2020.12.23.)로 승인 고시된 밀양부북 A-1BL 공공주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217116339000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217116339000.txt",
+     "lines": [
+      37,
+      37
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(밀양부북지구 A-1BL)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001733890061308000",
+   "notice_no": "국토교통부고시 제2024-757호",
+   "date": "2024-12-17",
+   "event_type": "최초승인",
+   "district_label": "밀양부북",
+   "block": "A-1BL",
+   "project_name": "밀양부북 A-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734073943751000&tocId=I0000000000000001733890061308000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-757%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "밀양부북",
+   "project_id": "밀양부북|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2024-756호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001733890061308000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001733890061308000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 밀양부북지구 내 A-1BL 공공주택건설(공공분양 및 통합",
+      "ㅇ 사 업 규 모 : 아파트 11개동(총 744세대, 지하2층, 지상 16~20층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 40,182.80㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001761112486449000",
+   "notice_no": "국토교통부고시 제2025-569호",
+   "date": "2025-10-28",
+   "event_type": "최초승인",
+   "district_label": "밀양부북",
+   "block": "S-2BL",
+   "project_name": "밀양부북 S-2BL 민간참여 공공주택 건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761289721193000&tocId=I0000000000000001761112486449000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-569%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "밀양부북",
+   "project_id": "밀양부북|S2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001761112486449000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001761112486449000.txt",
+     "lines": [
+      2,
+      36
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 밀양부북 공공주택지구 내 S-2BL 민간참여 공공주택",
+      "(공공분양 322세대, 지하1~20층) 및 부대‧복리시설",
+      "사업면적                          21,483.80㎡              -"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001606365739878000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001688106365270000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001761119188466000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

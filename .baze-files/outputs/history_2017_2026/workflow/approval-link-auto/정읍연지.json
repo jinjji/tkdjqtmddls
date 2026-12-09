@@ -1,0 +1,127 @@
+{
+ "district": "정읍연지",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001640654518901000",
+   "notice_no": "국토교통부고시 제2021-1472호",
+   "date": "2021-12-31",
+   "event_type": "최초승인",
+   "district_label": "정읍연지",
+   "block": "",
+   "project_name": "정읍연지 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640787468235000&tocId=I0000000000000001640654518901000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%A0%95%EC%9D%8D%EC%97%B0%EC%A7%80+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "정읍연지",
+   "project_id": "정읍연지|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640654518901000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640654518901000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(정읍연지 행복주택)",
+      "마. 사업규모                 (행복주택 36호)",
+      "나. 사업면적(㎡)                1,723.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001730079598528000",
+   "notice_no": "국토교통부고시 제2024-568호",
+   "date": "2024-10-31",
+   "event_type": "변경승인",
+   "district_label": "정읍연지",
+   "block": "",
+   "project_name": "정읍연지 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730189700787000&tocId=I0000000000000001730079598528000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-568%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "정읍연지",
+   "project_id": "정읍연지|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 36.0,
+     "current_before": 36.0,
+     "current_after": 36.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1723.0,
+     "current_before": 1723.0,
+     "current_after": 1723.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1723.0,
+     "current_before": 1723.0,
+     "current_after": 1723.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2680.861,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640654518901000",
+    "notice_no": "국토교통부고시 제2021-1472호",
+    "date": "2021-12-31",
+    "target_index": 0,
+    "district": "정읍연지"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001730079598528000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001730079598528000.txt",
+     "lines": [
+      26,
+      28
+     ],
+     "excerpts": [
+      "정읍연지       전북특별자치도                                                          사업승인 사업승인",
+      "(행복주택 36호)       LH    LH",
+      "공공주택 건설사업     정읍시 연지동        1,723.00    1,723.00                              고시일 ∼ 고시일 ∼"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640654518901000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640654518901000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(정읍연지 행복주택)",
+      "마. 사업규모                 (행복주택 36호)",
+      "나. 사업면적(㎡)                1,723.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

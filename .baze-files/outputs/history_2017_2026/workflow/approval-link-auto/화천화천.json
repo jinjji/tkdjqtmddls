@@ -1,0 +1,43 @@
+{
+ "district": "화천화천",
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "I0000000000000001730770439108000",
+   "notice_no": "국토교통부고시 제2024-586호",
+   "date": "2024-11-08",
+   "event_type": "최초승인",
+   "district_label": "화천화천",
+   "block": "",
+   "project_name": "화천화천 공공주택건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730873826244000&tocId=I0000000000000001730770439108000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-586%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "화천화천",
+   "project_id": "화천화천|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001730770439108000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001730770439108000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 화천화천 공공주택 건설사업(통합공공임대) 사업계획을",
+      "마. 사 업 규 모 : 아파트 1개동 (통합공공임대 72세대, 지하1층～지상15층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 2,099.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": []
+}

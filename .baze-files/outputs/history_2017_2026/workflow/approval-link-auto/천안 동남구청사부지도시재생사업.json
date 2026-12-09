@@ -1,0 +1,54 @@
+{
+ "district": "천안 동남구청사부지도시재생사업",
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001507773128892000",
+   "notice_no": "국토교통부고시 제2017-664호",
+   "date": "2017-10-13",
+   "event_type": "최초승인",
+   "district_label": "천안 동남구청사부지 도시재생사업",
+   "block": "2BL",
+   "project_name": "천안 동남구청사부지 도시재생사업 2BL 주상복합 건설사업(국민주택) 48",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001507773096786000&tocId=00000000000000001507773128892000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-664%ED%98%B8%28%EA%B5%AD%EB%AF%BC%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%B2%9C%EC%95%88+%EB%8F%99%EB%82%A8%EA%B5%AC%EC%B2%AD%EC%82%AC%EB%B6%80%EC%A7%80+%EB%8F%84%EC%8B%9C%EC%9E%AC%EC%83%9D%EC%82%AC%EC%97%85+2BL%3E%29",
+   "target_index": 0,
+   "district": "천안 동남구청사부지도시재생사업",
+   "project_id": "천안 동남구청사부지도시재생사업|2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001507773128892000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001507773128892000.txt",
+     "lines": [
+      36,
+      53
+     ],
+     "excerpts": [
+      "국민주택 건설사업계획승인(천안 동남구청사부지 도시재생사업 2BL)",
+      "마. 사 업 규 모 : 아파트 3개동(국민주택 451세대, 44층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 8,718.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001522887560380000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001526878804324000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

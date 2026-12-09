@@ -1,0 +1,263 @@
+{
+ "district": "화성병점 복합타운",
+ "target_count": 7,
+ "records": [
+  {
+   "content_id": "00000000000000001514538711026000",
+   "notice_no": "국토교통부고시 제2017-931호",
+   "date": "2018-01-02",
+   "event_type": "최초승인",
+   "district_label": "화성병점",
+   "block": "A1BL",
+   "project_name": "화성병점 복합타운 내 A1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538711026000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-931%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B3%91%EC%A0%90+A1BL%3E%29",
+   "target_index": 0,
+   "district": "화성병점 복합타운",
+   "project_id": "화성병점 복합타운|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538711026000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711026000.txt",
+     "lines": [
+      25,
+      42
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 승인(화성병점 A1BL)",
+      "마. 사 업 규 모 : 아파트 4개동(862세대, 14∼19층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 25,848.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001575271317563000",
+   "notice_no": "국토교통부고시 제2019-694호",
+   "date": "2019-12-04",
+   "event_type": "변경승인",
+   "district_label": "화성병점",
+   "block": "A1BL",
+   "project_name": "화성병점 A1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575271316651000&tocId=00000000000000001575271317563000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-694%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B3%91%EC%A0%90+A1BL%3E%29",
+   "target_index": 0,
+   "district": "화성병점 복합타운",
+   "project_id": "화성병점 복합타운|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 862.0,
+     "current_before": 862.0,
+     "current_after": 862.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25848.0,
+     "current_before": 25848.0,
+     "current_after": 25848.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25848.0,
+     "current_before": 25848.0,
+     "current_after": 25848.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 48304.39,
+     "current_before": 48304.39,
+     "current_after": 54264.34
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514538711026000",
+    "notice_no": "국토교통부고시 제2017-931호",
+    "date": "2018-01-02",
+    "target_index": 0,
+    "district": "화성병점 복합타운"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001575271317563000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575271317563000.txt",
+     "lines": [
+      33,
+      56
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(화성병점 A1BL)",
+      "마. 사업규모          (행복주택 862세대 14~19층) (행복주택 862세대 16~18층)",
+      "나. 사업면적(㎡)              25,848.00           좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538711026000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711026000.txt",
+     "lines": [
+      25,
+      42
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 승인(화성병점 A1BL)",
+      "마. 사 업 규 모 : 아파트 4개동(862세대, 14∼19층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 25,848.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "화성병점 복합타운",
+   "block": "A1BL",
+   "project_name": "화성병점 복합타운 A1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "화성병점 복합타운",
+   "project_id": "화성병점 복합타운|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 862.0,
+     "current_before": 862.0,
+     "current_after": 862.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25848.0,
+     "current_before": 25848.0,
+     "current_after": 25848.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25848.0,
+     "current_before": 25848.0,
+     "current_after": 25848.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54264.34,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001575271317563000",
+    "notice_no": "국토교통부고시 제2019-694호",
+    "date": "2019-12-04",
+    "target_index": 0,
+    "district": "화성병점 복합타운"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      123,
+      125
+     ],
+     "excerpts": [
+      "화성병점 복합타운 내      경기도 화성시 병점동, 진안동 일원",
+      "아파트 4개동(행복주택 862호)     '17.12.∼ '17.12.∼",
+      "A1BL 공공주택 건설사   (병점복합타운 도시개발사업지구 내        25,848.00 25,848.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001575271317563000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575271317563000.txt",
+     "lines": [
+      33,
+      56
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(화성병점 A1BL)",
+      "마. 사업규모          (행복주택 862세대 14~19층) (행복주택 862세대 16~18층)",
+      "나. 사업면적(㎡)              25,848.00           좌 동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001751344680153000",
+   "notice_no": "국토교통부고시 제2025-375호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "화성병점 복합타운 주상",
+   "block": "1BL",
+   "project_name": "화성병점복합타운 주상1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751344680153000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-375%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B3%91%EC%A0%90+%EB%B3%B5%ED%95%A9%ED%83%80%EC%9A%B4+%EC%A3%BC%EC%83%811BL%29%29",
+   "target_index": 0,
+   "district": "화성병점 복합타운",
+   "project_id": "화성병점 복합타운|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751344680153000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751344680153000.txt",
+     "lines": [
+      2,
+      21
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 화성병점복합타운 주상1BL 공공주택건설(공공분양)",
+      "ㅇ 사업규모 : 아파트 6개동, 오피스텔 1개동,(공공분양 726세대, 54호, 지하3~지상21층) 및",
+      "ㅇ 사업면적 : 17,435.70㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001649909286702000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001769142997549000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001787733002858000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

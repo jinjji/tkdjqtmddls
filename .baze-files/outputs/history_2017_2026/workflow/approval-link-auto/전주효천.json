@@ -1,0 +1,127 @@
+{
+ "district": "전주효천",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001492927192241000",
+   "notice_no": "국토교통부고시 제2017-244호",
+   "date": "2017-04-25",
+   "event_type": "최초승인",
+   "district_label": "전주효천",
+   "block": "A-3블록",
+   "project_name": "전주효천 A-3블럭 공공임대주택 건설공사",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001492927135575000&tocId=00000000000000001492927192241000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-244%ED%98%B8%28%EC%A0%84%EC%A3%BC%ED%9A%A8%EC%B2%9C+A-3%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%3C%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%EB%A6%AC%EC%B8%A0%3E+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "전주효천",
+   "project_id": "전주효천|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001492927192241000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001492927192241000.txt",
+     "lines": [
+      21,
+      36
+     ],
+     "excerpts": [
+      "전주효천 A-3블럭 공공주택건설(공공임대리츠) 사업계획 승인",
+      "마. 사 업 규 모 : 아파트 9개동(818세대, 12~20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 52,508.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001572501336828000",
+   "notice_no": "국토교통부고시 제2019-604호",
+   "date": "2019-11-04",
+   "event_type": "변경승인",
+   "district_label": "전주효천",
+   "block": "A-3BL",
+   "project_name": "전주효천 A-3 BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001572501335163000&tocId=00000000000000001572501336828000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-604%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%A0%84%EC%A3%BC%ED%9A%A8%EC%B2%9C+A-3BL%3E%29",
+   "target_index": 0,
+   "district": "전주효천",
+   "project_id": "전주효천|A3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 818.0,
+     "current_before": 818.0,
+     "current_after": 818.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52508.0,
+     "current_before": 52508.0,
+     "current_after": 52508.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 52508.0,
+     "current_before": 52508.0,
+     "current_after": 52508.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 121612.73,
+     "current_before": 121612.73,
+     "current_after": 121612.73
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001492927192241000",
+    "notice_no": "국토교통부고시 제2017-244호",
+    "date": "2017-04-25",
+    "target_index": 0,
+    "district": "전주효천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001572501336828000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001572501336828000.txt",
+     "lines": [
+      3,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(전주효천 A-3BL)",
+      "아파트 9개동(818세대,",
+      "나. 사업면적(㎡)                52,508.00     좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001492927192241000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001492927192241000.txt",
+     "lines": [
+      21,
+      36
+     ],
+     "excerpts": [
+      "전주효천 A-3블럭 공공주택건설(공공임대리츠) 사업계획 승인",
+      "마. 사 업 규 모 : 아파트 9개동(818세대, 12~20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 52,508.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}

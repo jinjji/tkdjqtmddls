@@ -1,0 +1,127 @@
+{
+ "district": "청주개신",
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514855170600000",
+   "notice_no": "국토교통부고시 제2017-961호",
+   "date": "2018-01-03",
+   "event_type": "최초승인",
+   "district_label": "청주개신",
+   "block": "",
+   "project_name": "청주개신 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170600000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-961%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EC%B2%AD%EC%A3%BC%EA%B0%9C%EC%8B%A0%E3%80%89%29",
+   "target_index": 0,
+   "district": "청주개신",
+   "project_id": "청주개신|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855170600000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170600000.txt",
+     "lines": [
+      12,
+      26
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설 사업계획승인 및 지형도면(청주개신)",
+      "마. 사 업 규 모 : 아파트 1개동 150세대(행복주택 9층), 부대․복리시설 및 교육연구지원시설",
+      "나. 사 업 면 적 : 4,432.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546910711151000",
+   "notice_no": "국토교통부고시 제2018-874호",
+   "date": "2018-12-27",
+   "event_type": "변경승인",
+   "district_label": "청주개신지구",
+   "block": "",
+   "project_name": "청주개신지구 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001545788737076000&tocId=00000000000000001546910711151000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-874%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C%E3%80%88%EC%B2%AD%EC%A3%BC%EA%B0%9C%EC%8B%A0%E3%80%89%29",
+   "target_index": 0,
+   "district": "청주개신",
+   "project_id": "청주개신|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4432.0,
+     "current_before": 4432.0,
+     "current_after": 4432.2
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4382.0,
+     "current_before": 4382.0,
+     "current_after": 4382.2
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4733.62,
+     "current_before": 4733.62,
+     "current_after": 5878.76
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514855170600000",
+    "notice_no": "국토교통부고시 제2017-961호",
+    "date": "2018-01-03",
+    "target_index": 0,
+    "district": "청주개신"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546910711151000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546910711151000.txt",
+     "lines": [
+      45,
+      69
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 및 지형도면 고시(청주개신)",
+      "마. 사업규모             150세대, 9층), 부대‧복리시설 150세대, 11층), 부대‧복리시설",
+      "나. 사업면적(㎡)                 4,432.00                   4,432.20                 증 0.20"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514855170600000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170600000.txt",
+     "lines": [
+      12,
+      26
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설 사업계획승인 및 지형도면(청주개신)",
+      "마. 사 업 규 모 : 아파트 1개동 150세대(행복주택 9층), 부대․복리시설 및 교육연구지원시설",
+      "나. 사 업 면 적 : 4,432.00㎡"
+     ]
+    }
+   ]
+  }
+ ],
+ "unresolved": []
+}
