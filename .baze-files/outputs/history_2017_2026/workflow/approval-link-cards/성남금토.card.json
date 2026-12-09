@@ -1,0 +1,139 @@
+{
+ "district": "성남금토",
+ "labels": [
+  "성남금토"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001609892709356000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1205호",
+   "date": "2021-01-07",
+   "event": "최초승인",
+   "block": "A-4BL",
+   "project": "성남금토 A-4BL 공공주택 건설사업(신혼희망타운) 170",
+   "location": "경기도 성남시 수정구 금토동 일원 (성남금토지구 내 A-4BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1150
+    ],
+    "project_area": [
+     "",
+     43271
+    ],
+    "site_area": [
+     "",
+     43271
+    ],
+    "floor_area": [
+     "",
+     151137.76
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001641041610197000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1553호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "성남금토 A-2BL 공공주택 건설사업(국민+영구임대)",
+   "location": "경기도 성남시 수정구 금토동 성남금토 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     633
+    ],
+    "project_area": [
+     "",
+     19508
+    ],
+    "site_area": [
+     "",
+     19508
+    ],
+    "floor_area": [
+     "",
+     47383.47
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001697614714826000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-583호",
+   "date": "2023-10-23",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "성남금토 A-2BL 공공주택건설사업(국민·영구)",
+   "location": "경기도 성남시 금토동 일원",
+   "values[기정,변경]": {
+    "units": [
+     633,
+     633
+    ],
+    "project_area": [
+     19508,
+     19508
+    ],
+    "site_area": [
+     19508,
+     19508
+    ],
+    "floor_area": [
+     47383.47,
+     48794.06
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001725496210056000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-469호",
+   "date": "2024-09-10",
+   "event": "변경승인",
+   "block": "A-4BL",
+   "project": "성남금토 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     1150,
+     1150
+    ],
+    "project_area": [
+     43271,
+     43271
+    ],
+    "site_area": [
+     43271,
+     43271
+    ],
+    "floor_area": [
+     151137.76,
+     155865.19
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1205호"
+   }
+  }
+ ]
+}

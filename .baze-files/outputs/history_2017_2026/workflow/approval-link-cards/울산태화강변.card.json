@@ -1,0 +1,219 @@
+{
+ "district": "울산태화강변",
+ "labels": [
+  "울산태화강변"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001609217116375000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1108호",
+   "date": "2020-12-30",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "울산태화강변지구 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "location": "울산광역시 울주군 범서읍 굴화리 일원, 울산태화강변 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     435
+    ],
+    "project_area": [
+     "",
+     20855
+    ],
+    "site_area": [
+     "",
+     20855
+    ],
+    "floor_area": [
+     "",
+     62910.04
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001640653724833000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1467호",
+   "date": "2021-12-31",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "울산태화강변 A-1BL 공공주택 건설사업(영구임대, 행복주택)",
+   "location": "울산광역시 울주군 범서읍 굴화리 일원, 울산태화강변 공공주택지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     324
+    ],
+    "project_area": [
+     "",
+     10085
+    ],
+    "site_area": [
+     "",
+     10085
+    ],
+    "floor_area": [
+     "",
+     20418.11
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001703476640221000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-892호",
+   "date": "2023-12-29",
+   "event": "승인취소",
+   "block": "A-2BL",
+   "project": "울산태화강변 A-2BL 공공주택건설사업",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1108호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703476824920000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-893호",
+   "date": "2023-12-29",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "울산태화강변 A-2BL 공공주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     435
+    ],
+    "project_area": [
+     "",
+     20855
+    ],
+    "site_area": [
+     "",
+     20855
+    ],
+    "floor_area": [
+     "",
+     59880.63
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001717047898771000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-294호",
+   "date": "2024-06-04",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "울산태화강변 A-1BL 공공주택 건설사업(영구임대, 행복주택)",
+   "location": "울산광역시 울주군 범서읍 굴화리 일원, 울산태화강변 공공주택지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     324
+    ],
+    "project_area": [
+     "",
+     10085
+    ],
+    "site_area": [
+     "",
+     10085
+    ],
+    "floor_area": [
+     "",
+     20418.11
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001730773059987000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-597호",
+   "date": "2024-11-08",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "울산태화강변 A-1BL 공공주택 건설사업(영구임대, 행복주택)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     324,
+     324
+    ],
+    "project_area": [
+     10085,
+     10085
+    ],
+    "site_area": [
+     10085,
+     10085
+    ],
+    "floor_area": [
+     20418.11,
+     20721.87
+    ]
+   },
+   "TODO": "앞선 행 미해결: 값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001735026885932000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-939호",
+   "date": "2024-12-30",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "울산태화강변 A-2BL 공동주택 건설사업 (공공분양‧분양전환 공공임대)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     435,
+     435
+    ],
+    "project_area": [
+     20855,
+     20855
+    ],
+    "site_area": [
+     20855,
+     20855
+    ],
+    "floor_area": [
+     59880.63,
+     61342.08
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 2,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-893호"
+   }
+  }
+ ]
+}

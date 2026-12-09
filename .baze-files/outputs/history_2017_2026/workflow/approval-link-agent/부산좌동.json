@@ -1,0 +1,117 @@
+{
+ "district": "부산좌동",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514274041930000",
+   "target_index": 0,
+   "district": "부산좌동",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
+   "reason": "본문이 블록을 표기하지 않은 최초승인이다. 같은 필지(해운대구 좌동 1427-1번지)와 면적(2,261.40㎡)·세대(100)가 2018-741 1BL 기정 값과 일치하고, 이 지구에 같은 필지의 다른 사업이 없으므로 최초승인으로 이력을 시작한다.",
+   "basis": "최초승인 + 필지·면적·세대 대조(블록 공란)",
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001514274041930000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274041930000.txt",
+     "lines": [
+      29,
+      49
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-918호",
+      " 『공공주택 특별법』제35조 제1항의 규정에 의거 부산좌동 공공주택(행복주택)건설사업계획을 승인",
+      "  가. 대 지 위 치 : 부산광역시 해운대구 좌동 1427-1번지",
+      "   마. 사 업 규 모 : 아파트 1개동(행복주택100세대, 15층), 부대복리시설, 업무시설(창업지원시설)",
+      "  나. 사 업 면 적 : 2,261.40㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2017-918호",
+   "date": "2017-12-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274041930000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-918%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EB%B6%80%EC%82%B0%EC%A2%8C%EB%8F%99%3E%29",
+   "event_type": "최초승인",
+   "district_label": "부산좌동",
+   "block": "",
+   "project_name": "부산좌동 공공주택(행복주택) 건설사업",
+   "project_id": "부산좌동|41930000"
+  },
+  {
+   "content_id": "00000000000000001544077824675000",
+   "target_index": 0,
+   "district": "부산좌동",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "1BL 변경승인 고시로, 기정 사업면적(2,261.40㎡)·대지면적·세대(100)·연면적(8,812.74㎡)이 2017-918 값과 일치하며 본문은 선행 고시번호를 인용하지 않는다. 변경은 연면적 8,812.74→8,976.73㎡(증 163.99㎡)이다. 카드의 기정 연면적 '43'은 파싱 오류다.",
+   "basis": "본문 기정 값 대조",
+   "predecessor": {
+    "content_id": "00000000000000001514274041930000",
+    "notice_no": "국토교통부고시 제2017-918호",
+    "date": "2017-12-28",
+    "district": "부산좌동",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "item": "사업면적",
+     "prior": 2261.4,
+     "this": 2261.4
+    },
+    {
+     "item": "연면적",
+     "prior": 8812.74,
+     "this": 8976.73
+    },
+    {
+     "item": "세대",
+     "prior": 100,
+     "this": 100
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001544077824675000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544077824675000.txt",
+     "lines": [
+      30,
+      54
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-741호",
+      "『공공주택 특별법』제35조제1항에 따라 부산좌동 1BL 공공주택(행복주택)건설사업계획을 변경 승",
+      " 라. 연 면 적(㎡)                  8,812.74                      8,976.73         증 163.99",
+      " 라. 연 면 적(㎡)                  8,812.74                      8,976.73         증 163.99",
+      "                   아파트 1개동 (행복주택 100세대, 15층) 및"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514274041930000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274041930000.txt",
+     "lines": [
+      29,
+      48
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-918호",
+      "   라. 연 면 적 : 8,812.74㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-741호",
+   "date": "2018-12-06",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543907382613000&tocId=00000000000000001544077824675000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-741%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EC%A2%8C%EB%8F%99+1BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "부산좌동",
+   "block": "1BL",
+   "project_name": "부산좌동 1BL 공공주택(행복주택)건설사업",
+   "project_id": "부산좌동|41930000"
+  }
+ ]
+}

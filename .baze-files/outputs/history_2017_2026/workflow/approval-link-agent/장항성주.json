@@ -1,0 +1,202 @@
+{
+ "district": "장항성주",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001514538711688000",
+   "notice_no": "국토교통부고시 제2017-947호",
+   "date": "2018-01-02",
+   "event_type": "최초승인",
+   "district_label": "장항성주",
+   "block": "1BL",
+   "project_name": "장항성주 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538711688000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-947%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%3C%EC%9E%A5%ED%95%AD%EC%84%B1%EC%A3%BC%3E%29",
+   "target_index": 0,
+   "district": "장항성주",
+   "project_id": "장항성주|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538711688000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택사업승인 및 지형도면등 고시(장항성주)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(100세대, 5～8층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 9,882.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001599637536485000",
+   "target_index": 0,
+   "district": "장항성주",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2020-621호는 장항성주 마을정비형 변경승인으로, 당초 값(사업면적 9,882㎡, 대지 8,920㎡, 연면적 4,615.12㎡, 영구임대 10세대+행복주택 90세대=100세대)이 2017-947호 승인 값과 모두 일치하고 연면적 증 233.39㎡ 및 사업비 변경은 본문에 표기되어 있다. 2017-947호 본문에 블록 구분이 없고 두 고시 모두 단일 사업(아파트 2개동)이므로 블록 혼재 문제 없이 같은 사업으로 연결한다. 선행 인용은 없다.",
+   "basis": "본문 인용 없음. 2017-947(최초, 0차) 승인 값과 2020-621 당초 값 전 항목 일치. 2017-947 원문에 블록 표기 없음(카드의 '1BL'은 목록 표기). 차수 0 -> 1.",
+   "predecessor": {
+    "content_id": "00000000000000001514538711688000",
+    "notice_no": "국토교통부고시 제2017-947호",
+    "date": "2018-01-02",
+    "district": "장항성주",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 100,
+     "current_pre": 100,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 9882,
+     "current_pre": 9882,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 8920,
+     "current_pre": 8920,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 4615.12,
+     "current_pre": 4615.12,
+     "match": true
+    }
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001599637536485000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+     "lines": [
+      2,
+      3
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-621호",
+      "                      공공주택건설 사업계획 변경승인(장항성주 마을정비형)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001599637536485000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+     "lines": [
+      16,
+      18
+     ],
+     "excerpts": [
+      " 나. 사업면적(m²)                 9,882.00              좌동                 -",
+      " 다. 대지면적(m²)                 8,920.00              좌동                 -",
+      " 라. 연면적(m²)                  4,615.12            4,848.51          증 233.39",
+      " 라. 연면적(m²)                  4,615.12            4,848.51          증 233.39",
+      " 라. 연면적(m²)                  4,615.12            4,848.51          증 233.39"
+     ]
+    },
+    {
+     "content_id": "00000000000000001599637536485000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+     "lines": [
+      20,
+      20
+     ],
+     "excerpts": [
+      " 마. 사업 규모              10세대, 행복주택 90세대            좌동                  -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001599637536485000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+     "lines": [
+      24,
+      25
+     ],
+     "excerpts": [
+      " - 당 초 : 10,560,853천원 (주택도시기금 3,682,710천원)",
+      " - 변 경 : 11,106,904천원 (주택도시기금 3,682,710천원)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538711688000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+     "lines": [
+      10,
+      10
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-947호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538711688000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+     "lines": [
+      12,
+      12
+     ],
+     "excerpts": [
+      " 『공공주택 특별법』제35조제1항에 따라 장항성주 마을정비형 공공주택사업을 승인하고, 같은 법 제"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538711688000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+     "lines": [
+      22,
+      25
+     ],
+     "excerpts": [
+      " ㅇ 사 업 면 적 : 9,882.00㎡",
+      " ㅇ 대 지 면 적 : 8,920.00㎡",
+      " ㅇ 연 면 적 : 4,615.12㎡",
+      " ㅇ 사 업 규 모 : 아파트 2개동(100세대, 5～8층) 및 부대․복리시설"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538711688000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+     "lines": [
+      27,
+      27
+     ],
+     "excerpts": [
+      "4. 사 업 비 : 10,560,853천원 (주택도시기금 3,682,710천원)"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-621호",
+   "date": "2020-09-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001599637535488000&tocId=00000000000000001599637536485000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-621%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9E%A5%ED%95%AD%EC%84%B1%EC%A3%BC+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+   "event_type": "변경승인",
+   "district_label": "장항성주",
+   "block": "",
+   "project_name": "장항성주 마을정비형 공공주택 건설사업(영구임대, 행복주택)",
+   "project_id": "장항성주|1"
+  }
+ ]
+}

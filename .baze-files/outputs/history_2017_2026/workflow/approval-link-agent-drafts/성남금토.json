@@ -1,0 +1,46 @@
+{
+ "district": "성남금토",
+ "records": [
+  {
+   "content_id": "I0000000000000001697614714826000",
+   "target_index": 0,
+   "district": "성남금토",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2023-583호는 A-2BL 변경승인이다. 기정 값으로 적힌 사업면적 19,508㎡, 대지면적 19,508㎡, 연면적 47,383.47㎡, 세대 633호(국민 438·영구 195)가 2021-1553호 최초승인 값과 모두 일치하고, 기정 사업기간 '25년 12월도 2021-1553호의 2025.12.과 맞는다. 선행 고시번호 인용은 없으나 기정 값 4개가 모두 일치하고 설명되지 않는 충돌이 없어 2021-1553호를 선행으로 연결한다. 변경은 연면적 47,383.47→48,794.06㎡(증 1,410.59㎡)와 사업비 기금 변경이다.",
+   "basis": "본문 인용 없음. 2021-1553호(카드 행 content I0000000000000001641041610197000, A-2BL 최초승인)와 기정 값 대조: 사업면적·대지면적·연면적·세대·기정 사업기간 일치.",
+   "predecessor": {
+    "content_id": "I0000000000000001641041610197000",
+    "notice_no": "국토교통부고시 제2021-1553호",
+    "date": "2022-01-06",
+    "district": "성남금토",
+    "target_index": 0
+   },
+   "comparisons": [
+    {"field": "project_area", "predecessor_post": 19508, "current_pre": 19508, "match": true},
+    {"field": "site_area", "predecessor_post": 19508, "current_pre": 19508, "match": true},
+    {"field": "floor_area", "predecessor_post": 47383.47, "current_pre": 47383.47, "match": true},
+    {"field": "units", "predecessor_post": 633, "current_pre": 633, "match": true},
+    {"field": "project_period", "predecessor_post": "2025. 12.", "current_pre": "'25년 12월", "match": true}
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001697614714826000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001697614714826000.txt",
+     "lines": [1, 37],
+     "excerpts": ["◉국토교통부고시 제2023-583호", "성남금토 A-2BL 공공주택건설(국민·영구) 사업계획", "19,508.00", "47,383.47", "(국민 438세대, 영구 195세대)", "‘25년 12월"]
+    },
+    {
+     "content_id": "I0000000000000001641041610197000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001641041610197000.txt",
+     "lines": [1, 37],
+     "excerpts": ["◉국토교통부고시 제2021-1553호", "성남금토 A-2BL 공공주택 건설사업(국민+영구임대)", "19,508.00", "47,383.47", "633호(국민 438, 영구 195세대)", "2025. 12."]
+    }
+   ]
+  }
+ ]
+}

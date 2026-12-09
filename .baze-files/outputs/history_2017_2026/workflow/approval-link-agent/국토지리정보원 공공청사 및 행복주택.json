@@ -1,0 +1,127 @@
+{
+ "district": "국토지리정보원 공공청사 및 행복주택",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001609824076881000",
+   "notice_no": "국토교통부고시 제2020-1200호",
+   "date": "2021-01-06",
+   "event_type": "최초승인",
+   "district_label": "국토지리정보원 공공청사 및 행복주택",
+   "block": "",
+   "project_name": "국토지리정보원 공공청사 및 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609824076510000&tocId=00000000000000001609824076881000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1200%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EA%B3%A0%EC%8B%9C+%EB%93%B1%28%EA%B5%AD%ED%86%A0%EC%A7%80%EB%A6%AC%EC%A0%95%EB%B3%B4%EC%9B%90+%EA%B3%B5%EA%B3%B5%EC%B2%AD%EC%82%AC+%EB%B0%8F+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "국토지리정보원 공공청사 및 행복주택",
+   "project_id": "국토지리정보원 공공청사 및 행복주택|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824076881000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824076881000.txt",
+     "lines": [
+      5,
+      1925
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 고시 등(국토지리정보원 공공청사 및 행복주택)",
+      "-        4,900.0     240       600"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001704929438020000",
+   "target_index": 0,
+   "district": "국토지리정보원 공공청사 및 행복주택",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2024-37호는 2020-1200호로 승인된 같은 사업(수원 원천동 111, 대지 46,395㎡, 240세대)의 변경승인입니다. 본문은 선행을 인용하지 않으나 세대·대지면적·공공청사 면적이 선행의 변경 후 값과 일치합니다. 연면적 42,822.46㎡→42,942.91㎡ 변화는 이번 변경의 내용이고 본문에 충돌하는 기정 값은 없어 연결하며, 같은 회차 order 1입니다.",
+   "basis": "인용 없음. 세대 240(선행 236+4 합계), 대지면적 46,395, 공공청사 면적 41,495 일치. 2024-37호 본문에는 기정 연면적이 따로 기재되지 않음. 시행자 명칭·대표자는 선행과 달라졌으나 사업 값과 무관.",
+   "predecessor": {
+    "content_id": "00000000000000001609824076881000",
+    "notice_no": "국토교통부고시 제2020-1200호",
+    "date": "2021-01-06",
+    "district": "국토지리정보원 공공청사 및 행복주택",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor": 240,
+     "notice": 240,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor": 46395,
+     "notice": 46395,
+     "match": true
+    },
+    {
+     "field": "공공청사 면적",
+     "predecessor": 41495,
+     "notice": 41495,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor": 42822.46,
+     "notice": 42942.91,
+     "match": null,
+     "note": "본문에 기정 연면적 미기재, 변경 후 값만 있음"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001704929438020000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001704929438020000.txt",
+     "lines": [
+      1,
+      18
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-37호",
+      "1. 사 업 명 : 국토지리정보원 공공청사 및 행복주택 건설사업(변경없음)",
+      " ㅇ 대 지 면 적 : 46,395.00㎡(공공청사 및 공공업무시설 41,495.00㎡, 행복주택 4,900.00㎡)",
+      " ㅇ 연 면 적 : 42,942.91㎡(공공청사 및 공공업무시설 24,952.21㎡, 행복주택 17,990.70㎡)",
+      " ㅇ 사 업 규 모 : 아파트 1개동(행복주택 240호, 19층) 및 부대‧복리시설, 공공청사,"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609824076881000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824076881000.txt",
+     "lines": [
+      2,
+      36
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-1200호",
+      " ㅇ 대 지 면 적 : 46,395.00㎡(공공청사 41,495.00㎡, 행복주택 4,900.00㎡)",
+      " ㅇ 연     면   적 : 42,822.46㎡(공공청사 23,513.68㎡, 행복주택 19,308.78㎡)",
+      " ㅇ 사 업 규 모 : 아파트 1개동(행복주택 236호, 수원휴먼주택 4호, 19층) 및 부대‧복리시설,"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-37호",
+   "date": "2024-01-16",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001705048259975000&tocId=I0000000000000001704929438020000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B5%AD%ED%86%A0%EC%A7%80%EB%A6%AC%EC%A0%95%EB%B3%B4%EC%9B%90+%EA%B3%B5%EA%B3%B5%EC%B2%AD%EC%82%AC+%EB%B0%8F+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
+   "event_type": "변경승인",
+   "district_label": "국토지리정보원 공공청사 및 행복주택",
+   "block": "",
+   "project_name": "국토지리정보원 공공청사 및 행복주택 건설사업(변경없음)",
+   "project_id": "국토지리정보원 공공청사 및 행복주택|c0"
+  }
+ ]
+}

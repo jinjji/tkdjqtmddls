@@ -1,0 +1,322 @@
+{
+ "district": "대구연호",
+ "labels": [
+  "대구연호"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001609466312683000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1163호",
+   "date": "2021-01-04",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "대구연호 A-2BL 공공주택건설사업(국민임대, 영구임대, 행복주택)",
+   "location": "대구연호 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1260
+    ],
+    "project_area": [
+     "",
+     35515
+    ],
+    "site_area": [
+     "",
+     35515
+    ],
+    "floor_area": [
+     "",
+     93214.73
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001609892709725000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1217호",
+   "date": "2021-01-07",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "대구연호지구 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "대구광역시 수성구 연호동, 이천동 일원 (대구연호지구 내 A-1BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1392
+    ],
+    "project_area": [
+     "",
+     55538
+    ],
+    "site_area": [
+     "",
+     55538
+    ],
+    "floor_area": [
+     "",
+     190905.27
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001639443864223000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1356호",
+   "date": "2021-12-17",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "대구연호 A-3BL 공공주택 건설사업(행복주택)",
+   "location": "대구광역시 수성구 연호동 이천동 일원 대구연호 공공주택지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     630
+    ],
+    "site_area": [
+     "",
+     16258
+    ],
+    "floor_area": [
+     "",
+     43528.52
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001703477215263000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-894호",
+   "date": "2023-12-29",
+   "event": "승인취소",
+   "block": "A-1BL",
+   "project": "대구연호지구 A-1BL 공공주택건설사업",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1217호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703477443905000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-895호",
+   "date": "2023-12-29",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "대구연호 A-1BL 공동주택 건설사업 (공공분양, 분양전환공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1394
+    ],
+    "project_area": [
+     "",
+     54927
+    ],
+    "site_area": [
+     "",
+     54927
+    ],
+    "floor_area": [
+     "",
+     191170.05
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001703721965647000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-973호",
+   "date": "2024-01-03",
+   "event": "승인취소",
+   "block": "A-2BL",
+   "project": "대구연호 A-2BL 공공주택 건설사업(국민임대,영구임대,행복주택 1,260호)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1163호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703723054324000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-974호",
+   "date": "2024-01-03",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "대구연호 A-2BL 공공주택 건설사업(통합공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     660
+    ],
+    "project_area": [
+     "",
+     19230
+    ],
+    "site_area": [
+     "",
+     19230
+    ],
+    "floor_area": [
+     "",
+     52541
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001703723216207000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-975호",
+   "date": "2024-01-03",
+   "event": "승인취소",
+   "block": "A-3BL",
+   "project": "대구연호 A-3BL 공공주택 건설사업(행복주택 630호)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2021-1356호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703723511053000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-976호",
+   "date": "2024-01-03",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "대구연호 A-3BL 공공주택 건설사업(통합공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     630
+    ],
+    "project_area": [
+     "",
+     16250
+    ],
+    "site_area": [
+     "",
+     16250
+    ],
+    "floor_area": [
+     "",
+     49.462
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001731589166033000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-626호",
+   "date": "2024-11-20",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "대구연호 A-2BL 공공주택 건설사업(통합공공임대)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     660,
+     622
+    ],
+    "project_area": [
+     19230,
+     19230
+    ],
+    "site_area": [
+     19230,
+     19230
+    ],
+    "floor_area": [
+     52541,
+     57809.87
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 2,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-974호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001731589507382000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-627호",
+   "date": "2024-11-20",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "대구연호 A-3BL 공공주택 건설사업(통합공공임대)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     630,
+     526
+    ],
+    "project_area": [
+     16250,
+     16250
+    ],
+    "site_area": [
+     16250,
+     16250
+    ],
+    "floor_area": [
+     49462.92,
+     48730.65
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

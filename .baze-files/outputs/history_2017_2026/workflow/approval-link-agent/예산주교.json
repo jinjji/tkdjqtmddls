@@ -1,0 +1,476 @@
+{
+ "district": "예산주교",
+ "notice_count": 6,
+ "target_count": 6,
+ "records": [
+  {
+   "content_id": "00000000000000001577925522832000",
+   "notice_no": "국토교통부고시 제2019-917호",
+   "date": "2020-01-03",
+   "event_type": "최초승인",
+   "district_label": "예산주교",
+   "block": "",
+   "project_name": "예산주교 고령자복지주택 건설공사(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925522832000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-917%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%98%88%EC%82%B0%EC%A3%BC%EA%B5%90+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "예산주교",
+   "project_id": "예산주교|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925522832000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925522832000.txt",
+     "lines": [
+      26,
+      40
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(예산주교 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 144세대, 14층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 4,989.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001602635468307000",
+   "notice_no": "국토교통부고시 제2020-716호",
+   "date": "2020-10-15",
+   "event_type": "변경승인",
+   "district_label": "예산주교",
+   "block": "",
+   "project_name": "예산주교 고령자복지주택 건설공사(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001602635467493000&tocId=00000000000000001602635468307000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-716%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%28%EB%B3%80%EA%B2%BD%29%EC%8A%B9%EC%9D%B8%28%EC%98%88%EC%82%B0%EC%A3%BC%EA%B5%90+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "예산주교",
+   "project_id": "예산주교|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 144.0,
+     "current_before": 144.0,
+     "current_after": 144.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4989.0,
+     "current_before": 4989.0,
+     "current_after": 4992.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4989.0,
+     "current_before": 4989.0,
+     "current_after": 4992.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9130.24,
+     "current_before": 9130.24,
+     "current_after": 9357.08
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577925522832000",
+    "notice_no": "국토교통부고시 제2019-917호",
+    "date": "2020-01-03",
+    "target_index": 0,
+    "district": "예산주교"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001602635468307000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001602635468307000.txt",
+     "lines": [
+      14,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 (변경)승인(예산주교 고령자복지주택)",
+      "ㅇ 사 업 규 모 : (변경전) 아파트 2개동(영구임대 144세대, 14층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : (변경전) 4,989.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925522832000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925522832000.txt",
+     "lines": [
+      26,
+      40
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(예산주교 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 144세대, 14층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 4,989.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001621834320241000",
+   "notice_no": "국토교통부고시 제2021-721호",
+   "date": "2021-05-27",
+   "event_type": "정정고시",
+   "district_label": "예산주교",
+   "block": "",
+   "project_name": "예산주교 고령자복지주택 건설공사(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001621918987679000&tocId=I0000000000000001621834320241000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EC%A0%95%EC%A0%95%EA%B3%A0%EC%8B%9C%28%EC%98%88%EC%82%B0%EC%A3%BC%EA%B5%90+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "예산주교",
+   "project_id": "예산주교|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토교통부고시 제2020-716호",
+   "predecessor": {
+    "content_id": "00000000000000001602635468307000",
+    "notice_no": "국토교통부고시 제2020-716호",
+    "date": "2020-10-15",
+    "target_index": 0,
+    "district": "예산주교"
+   },
+   "reason": "정정 고시가 대상 고시번호를 직접 인용(차수 유지)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001621834320241000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001621834320241000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 정정고시(예산주교 고령자복지주택)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001602635468307000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001602635468307000.txt",
+     "lines": [
+      14,
+      14
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 (변경)승인(예산주교 고령자복지주택)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001653625083636000",
+   "notice_no": "국토교통부고시 제2022-292호",
+   "date": "2022-06-02",
+   "event_type": "변경승인",
+   "district_label": "예산주교",
+   "block": "",
+   "project_name": "예산주교 고령자복지주택 건설공사(영구임대) (변경없음)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001653892306247000&tocId=I0000000000000001653625083636000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%88%EC%82%B0%EC%A3%BC%EA%B5%90+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "예산주교",
+   "project_id": "예산주교|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 144.0,
+     "current_before": 144.0,
+     "current_after": 144.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4992.0,
+     "current_before": 4992.0,
+     "current_after": 4992.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4992.0,
+     "current_before": 4992.0,
+     "current_after": 4992.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9357.08,
+     "current_before": 9357.08,
+     "current_after": 9357.08
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001621834320241000",
+    "notice_no": "국토교통부고시 제2021-721호",
+    "date": "2021-05-27",
+    "target_index": 0,
+    "district": "예산주교"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001653625083636000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001653625083636000.txt",
+     "lines": [
+      3,
+      35
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(예산주교 고령자복지주택)",
+      "사업규모           (영구임대 144세대, 10층 이하)         좌   동",
+      "사업면적                  4,992.00㎡             좌   동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001621834320241000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001621834320241000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 정정고시(예산주교 고령자복지주택)",
+      "ㅇ 사 업 규 모 : (변경전) 아파트 2개동(영구임대 144세대, 14층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : (변경전) 4,989.00㎡, (변경후) 4,992.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001682472761932000",
+   "target_index": 0,
+   "district": "예산주교",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "본문 인용 없이 사업면적 4,992.00·대지면적 4,992.00·연면적 9,357.08·영구임대 144세대가 선행 변경승인(2022-292)의 변경 후 값과 모두 일치하고 충돌 없음. 본문상 변경 사항은 사업시행자와 사업기간뿐이며 변경승인이라 차수 +1.",
+   "basis": "2023-228 사업개요 '(변경없음)' 표의 값 4항목이 2022-292 값과 동일; 같은 지구(충청남도 예산군 예산읍 주교리 200-1번지 일원, 예산주교 고령자복지주택).",
+   "predecessor": {
+    "content_id": "I0000000000000001653625083636000",
+    "notice_no": "국토교통부고시 제2022-292호",
+    "date": "2022-06-02",
+    "district": "예산주교",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_after": 144,
+     "notice_value": 144,
+     "result": "일치"
+    },
+    {
+     "field": "project_area",
+     "predecessor_after": 4992,
+     "notice_value": 4992.0,
+     "result": "일치"
+    },
+    {
+     "field": "site_area",
+     "predecessor_after": 4992,
+     "notice_value": 4992.0,
+     "result": "일치"
+    },
+    {
+     "field": "floor_area",
+     "predecessor_after": 9357.08,
+     "notice_value": 9357.08,
+     "result": "일치"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001682472761932000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001682472761932000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-228호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001682472761932000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001682472761932000.txt",
+     "lines": [
+      26,
+      30
+     ],
+     "excerpts": [
+      "   사업면적(㎡)                           4,992.00㎡               -",
+      "   대지면적(㎡)                           4,992.00㎡               -",
+      "   연 면 적(㎡)                          9,357.08㎡               -",
+      "                            아파트 1개동(영구임대 144세대, 10층이하)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001653625083636000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001653625083636000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-292호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001653625083636000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001653625083636000.txt",
+     "lines": [
+      31,
+      35
+     ],
+     "excerpts": [
+      "    사업면적                  4,992.00㎡             좌   동",
+      "    대지면적                  4,992.00㎡             좌   동",
+      "    연 면 적                 9,357.08㎡             좌   동",
+      "    사업규모           (영구임대 144세대, 10층 이하)         좌   동"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-228호",
+   "date": "2023-05-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001682576592984000&tocId=I0000000000000001682472761932000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-228%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%88%EC%82%B0%EC%A3%BC%EA%B5%90+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "event_type": "변경승인",
+   "district_label": "예산주교",
+   "block": "",
+   "project_name": "예산주교 고령자복지주택 건설사업(영구임대)",
+   "project_id": "예산주교|c0"
+  },
+  {
+   "content_id": "I0000000000000001688105984015000",
+   "target_index": 0,
+   "district": "예산주교",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "경미한 변경(사업면적·대지면적 4,992.00→4,997.10)이라 차수를 올리지 않고 직전 승인 차수(2023-228, 3차)를 유지. 기정 값(4,992·9,357.08·144세대)이 선행 2023-228의 변경 후 값과 일치하고 충돌 없음.",
+   "basis": "2023-379 기정 열: 사업면적·대지면적 4,992.00, 연면적 9,357.08, 영구임대 144세대 — 2023-228 변경 후 값과 동일; 선행 고시번호 인용 없음(사업기간 변경 없음 표기).",
+   "predecessor": {
+    "content_id": "I0000000000000001682472761932000",
+    "notice_no": "국토교통부고시 제2023-228호",
+    "date": "2023-05-01",
+    "district": "예산주교",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_after": 144,
+     "notice_value": 144,
+     "result": "일치"
+    },
+    {
+     "field": "project_area",
+     "predecessor_after": 4992,
+     "notice_value": "4,992.00 기정 → 4,997.10 변경",
+     "result": "일치(기정), 경미 변경"
+    },
+    {
+     "field": "site_area",
+     "predecessor_after": 4992,
+     "notice_value": "4,992.00 기정 → 4,997.10 변경",
+     "result": "일치(기정), 경미 변경"
+    },
+    {
+     "field": "floor_area",
+     "predecessor_after": 9357.08,
+     "notice_value": 9357.08,
+     "result": "일치"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001688105984015000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001688105984015000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-379호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001688105984015000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001688105984015000.txt",
+     "lines": [
+      23,
+      27
+     ],
+     "excerpts": [
+      " 나. 사업면적(㎡)              4,992.00          4,997.10      증 5.10",
+      " 다. 대지면적(㎡)              4,992.00          4,997.10      증 5.10",
+      " 라. 연 면 적(㎡)             9,357.08            좌동            -",
+      " 마. 사업규모           (영구임대 144세대, 10층이하)       좌동            -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001682472761932000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001682472761932000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-228호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001682472761932000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001682472761932000.txt",
+     "lines": [
+      26,
+      27
+     ],
+     "excerpts": [
+      "   사업면적(㎡)                           4,992.00㎡               -",
+      "   대지면적(㎡)                           4,992.00㎡               -"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-379호",
+   "date": "2023-07-05",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001688370859073000&tocId=I0000000000000001688105984015000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-379%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EA%B2%BD%EB%AF%B8%ED%95%9C+%EC%82%AC%ED%95%AD%29+%EA%B3%A0%EC%8B%9C%28%EC%98%88%EC%82%B0%EC%A3%BC%EA%B5%90+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29%29",
+   "event_type": "경미한 변경",
+   "district_label": "예산주교",
+   "block": "",
+   "project_name": "예산주교 고령자복지주택 건설사업(영구임대) (변경없음)",
+   "project_id": "예산주교|c0"
+  }
+ ]
+}

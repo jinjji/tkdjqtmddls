@@ -1,0 +1,589 @@
+{
+ "district": "시흥거모",
+ "labels": [
+  "시흥거모"
+ ],
+ "rows": [
+  {
+   "content_id": "I0000000000000001641183880158000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1576호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "S-1BL",
+   "project": "시흥거모S-1BL 공공주택 건설사업(공공분양)",
+   "location": "경기도 시흥시 군자동, 거모동 일원 시흥거모 공공주택지구 내 S-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     300
+    ],
+    "project_area": [
+     "",
+     17025
+    ],
+    "site_area": [
+     "",
+     17025
+    ],
+    "floor_area": [
+     "",
+     46122.28
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001641192872344000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1584호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "A-5BL",
+   "project": "시흥거모 A-5BL 공공주택 건설사업(신혼희망타운)",
+   "location": "경기도 시흥시 군자동, 거모동 일원 시흥거모 공공주택지구 내 A-5BL",
+   "values[기정,변경]": {
+    "project_area": [
+     "",
+     19250
+    ],
+    "site_area": [
+     "",
+     19250
+    ],
+    "floor_area": [
+     "",
+     65197.06
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001641193524927000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1586호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "A-10BL",
+   "project": "시흥거모 A-10BL 공공주택 건설사업(공공분양)",
+   "location": "경기도 시흥시 군자동, 거모동 일원 시흥거모 공공주택지구 내 A-10BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     308
+    ],
+    "project_area": [
+     "",
+     13602
+    ],
+    "site_area": [
+     "",
+     13602
+    ],
+    "floor_area": [
+     "",
+     42636.32
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001701940459741000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-761호",
+   "date": "2023-12-12",
+   "event": "최초승인",
+   "block": "A-8BL",
+   "project": "시흥거모 A-8BL 공동주택 건설사업 (신혼희망)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     520
+    ],
+    "project_area": [
+     "",
+     21460
+    ],
+    "site_area": [
+     "",
+     21460
+    ],
+    "floor_area": [
+     "",
+     65536.61
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001701940668542000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-762호",
+   "date": "2023-12-12",
+   "event": "최초승인",
+   "block": "A-9BL",
+   "project": "시흥거모 A-9BL 공동주택 건설사업 (신혼희망)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     870
+    ],
+    "project_area": [
+     "",
+     34761
+    ],
+    "site_area": [
+     "",
+     34761
+    ],
+    "floor_area": [
+     "",
+     107505.57
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735000663846000",
+   "target_index": 0,
+   "notice_no": "공공주택본부고시 제2024-903호",
+   "date": "2024-12-30",
+   "event": "최초승인",
+   "block": "A-7BL",
+   "project": "시흥거모 A-7BL 공공주택 건설사업(분양전환형 공공임대)",
+   "location": "경기도 시흥시 거모동 일원",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     565
+    ],
+    "project_area": [
+     "",
+     23732
+    ],
+    "site_area": [
+     "",
+     23732
+    ],
+    "floor_area": [
+     "",
+     75644.78
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001734950472731000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-896호",
+   "date": "2024-12-30",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "시흥거모지구 A-1BL 공공주택 건설사업(통합공공임대)",
+   "location": "경기도 시흥시 거모동, 군자동 일원 (시흥거모 공공주택지구 내 A-1BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     801
+    ],
+    "project_area": [
+     "",
+     22715
+    ],
+    "site_area": [
+     "",
+     22715
+    ],
+    "floor_area": [
+     "",
+     75086.26
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001734950888485000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-897호",
+   "date": "2024-12-30",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "시흥거모지구 A-2BL 공공주택 건설사업(통합공공임대)",
+   "location": "경기도 시흥시 거모동, 군자동 일원 (시흥거모 공공주택지구 내 A-2BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     387
+    ],
+    "project_area": [
+     "",
+     10984
+    ],
+    "site_area": [
+     "",
+     10984
+    ],
+    "floor_area": [
+     "",
+     36118.19
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001734949721375000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-899호",
+   "date": "2024-12-30",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "시흥거모 A-3BL 공공주택 건설사업(통합공공임대)",
+   "location": "경기도 시흥시 거모동 일원(시흥거모 공공주택지구 내 A-3BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     813
+    ],
+    "project_area": [
+     "",
+     25211
+    ],
+    "site_area": [
+     "",
+     25211
+    ],
+    "floor_area": [
+     "",
+     77678.5
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001734945388509000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-901호",
+   "date": "2024-12-30",
+   "event": "최초승인",
+   "block": "A-4BL",
+   "project": "시흥거모 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     510
+    ],
+    "project_area": [
+     "",
+     20954
+    ],
+    "site_area": [
+     "",
+     20954
+    ],
+    "floor_area": [
+     "",
+     68880.89
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001734948743063000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-902호",
+   "date": "2024-12-30",
+   "event": "최초승인",
+   "block": "A-6BL",
+   "project": "시흥거모 A-6BL 공공주택 건설사업(신혼희망타운)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     720
+    ],
+    "project_area": [
+     "",
+     32131
+    ],
+    "site_area": [
+     "",
+     32131
+    ],
+    "floor_area": [
+     "",
+     94834.85
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735278257307000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-1055호",
+   "date": "2025-01-02",
+   "event": "정정고시",
+   "block": "A-7BL",
+   "project": "공공주택건설 사업계획 승인(시흥거모 A-7BL)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": "공공주택본부고시 제2024-903호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001780902936571000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-268호",
+   "date": "2026-06-11",
+   "event": "변경승인",
+   "block": "A-5BL",
+   "project": "시흥거모 A-5BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     460,
+     435
+    ],
+    "project_area": [
+     19250,
+     19253
+    ],
+    "site_area": [
+     19250,
+     19253
+    ],
+    "floor_area": [
+     65197.06,
+     60339.22
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001780908254354000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-274호",
+   "date": "2026-06-11",
+   "event": "변경승인",
+   "block": "A-6BL",
+   "project": "시흥거모 A-6BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     720,
+     720
+    ],
+    "project_area": [
+     32131,
+     32131
+    ],
+    "site_area": [
+     32131,
+     32131
+    ],
+    "floor_area": [
+     94834.85,
+     98258.29
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2024-902호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001782290155640000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-323호",
+   "date": "2026-06-30",
+   "event": "변경승인",
+   "block": "S-1BL",
+   "project": "시흥거모 S-1BL 공공주택 건설사업(공공분양)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     300,
+     300
+    ],
+    "project_area": [
+     17025,
+     16897
+    ],
+    "site_area": [
+     17025,
+     16897
+    ],
+    "floor_area": [
+     46122.28,
+     46279.41
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2021-1576호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001782290822921000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-324호",
+   "date": "2026-06-30",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "시흥거모 A-3BL 공공주택 건설사업(통합공공임대)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     813,
+     813
+    ],
+    "project_area": [
+     25211,
+     25211
+    ],
+    "site_area": [
+     25211,
+     25211
+    ],
+    "floor_area": [
+     77678.5,
+     83513.97
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2024-899호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001785115860234000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-401호",
+   "date": "2026-07-30",
+   "event": "변경승인",
+   "block": "A-10BL",
+   "project": "시흥거모 A-10BL 공공주택 건설사업(공공분양)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     308,
+     301
+    ],
+    "project_area": [
+     13602,
+     13602
+    ],
+    "site_area": [
+     13602,
+     13602
+    ],
+    "floor_area": [
+     42636.32,
+     42557.09
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2021-1586호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001793319974369000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-598호",
+   "date": "2026-11-04",
+   "event": "변경승인",
+   "block": "A-7BL",
+   "project": "시흥거모 A-7BL 공공주택 건설사업(분양전환공공임대)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     565,
+     565
+    ],
+    "project_area": [
+     23732,
+     23737
+    ],
+    "site_area": [
+     23732,
+     23737
+    ],
+    "floor_area": [
+     75644.78,
+     76207.4
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 0, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

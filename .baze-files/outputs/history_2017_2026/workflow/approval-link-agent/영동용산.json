@@ -1,0 +1,235 @@
+{
+ "district": "영동용산",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001538701662087000",
+   "notice_no": "국토교통부고시 제2018-69호",
+   "date": "2018-01-29",
+   "event_type": "최초승인",
+   "district_label": "영동용산",
+   "block": "",
+   "project_name": "영동용산 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001517185904567000&tocId=00000000000000001538701662087000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-69%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "영동용산",
+   "project_id": "영동용산|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001538701662087000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538701662087000.txt",
+     "lines": [
+      45,
+      62
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 의거 영동용산 공공주택(행복주택) 건설사업계획을 승인",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 200세대, 지하1층/지상11～12층) /부대복리시설 및 지역편",
+      "나. 사 업 면 적 : 7,393.0㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001556259287752000",
+   "target_index": 0,
+   "district": "영동용산",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "본문 인용 없이 기정 세대수 200과 기정 사업면적·대지면적·연면적(7,393.00 / 7,180.307 / 9,805.75)이 선행 최초승인(2018-69)의 값과 모두 일치하고 설명되지 않는 충돌이 없어 연결. 변경승인이라 차수 +1.",
+   "basis": "기정 열의 세대수·면적 4항목 전부 일치; 선행 고시번호 인용 없음; 같은 지구(충청북도 영동군 용산면 구촌리 170-1번지 일원, 영동용산).",
+   "predecessor": {
+    "content_id": "00000000000000001538701662087000",
+    "notice_no": "국토교통부고시 제2018-69호",
+    "date": "2018-01-29",
+    "district": "영동용산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_after": 200,
+     "notice_before": 200,
+     "result": "일치"
+    },
+    {
+     "field": "project_area",
+     "predecessor_after": 7393.0,
+     "notice_before": 7393.0,
+     "result": "일치"
+    },
+    {
+     "field": "site_area",
+     "predecessor_after": 7180.307,
+     "notice_before": 7180.307,
+     "result": "일치"
+    },
+    {
+     "field": "floor_area",
+     "predecessor_after": 9805.75,
+     "notice_before": 9805.75,
+     "result": "일치"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001556259287752000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001556259287752000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-194호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001556259287752000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001556259287752000.txt",
+     "lines": [
+      18,
+      22
+     ],
+     "excerpts": [
+      " 나. 사업면적(㎡)                7,393.00                    7,423.10        증 30.10",
+      " 다. 대지면적(㎡)                7,180.307                   7,180.47        증 0.163",
+      " 라. 연 면 적(㎡)               9,805.75                    9,846.35        증 40.60",
+      "                    200세대, 지하1층/11~12층)         200세대, 지하1층/12~13층)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001538701662087000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538701662087000.txt",
+     "lines": [
+      43,
+      61
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-69호",
+      " 나. 사 업 면 적 : 7,393.0㎡",
+      " 다. 대지면적 : 7,180.307㎡",
+      " 라. 연 면        적 : 9,805.75㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2019-194호",
+   "date": "2019-04-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001556259282309000&tocId=00000000000000001556259287752000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-194%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%98%81%EB%8F%99%EC%9A%A9%EC%82%B0%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "영동용산",
+   "block": "",
+   "project_name": "영동용산 공공주택(행복주택) 건설사업",
+   "project_id": "영동용산|c0"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "district": "영동용산",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "본문 인용 없이 세대수 200, 사업면적 7,423.10, 대지면적 7,180.47이 선행 변경승인(2019-194)의 변경 후 값과 모두 일치하고 충돌 없음. 표의 차이는 사업시행기간(당초 '17.12~'21.04, 변경 '17.12~'21.12)뿐이라 변경승인으로 차수 +1.",
+   "basis": "2021 표의 영동용산 행(세대 200호, 사업면적 7,423.10, 대지면적 7,180.47)과 2019-194 변경 후 값 일치; 소재지 동일.",
+   "predecessor": {
+    "content_id": "00000000000000001556259287752000",
+    "notice_no": "국토교통부고시 제2019-194호",
+    "date": "2019-04-30",
+    "district": "영동용산",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_after": 200,
+     "notice_value": 200,
+     "result": "일치"
+    },
+    {
+     "field": "project_area",
+     "predecessor_after": 7423.1,
+     "notice_value": 7423.1,
+     "result": "일치"
+    },
+    {
+     "field": "site_area",
+     "predecessor_after": 7180.47,
+     "notice_value": 7180.47,
+     "result": "일치"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-931호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      252,
+      253
+     ],
+     "excerpts": [
+      "영동용산 공공주택 건          충청북도 영동군 용산면                                아파트 2개동(행복주택 200호)     '17.12.∼ '17.12.∼",
+      "                                           7,423.10   7,180.47"
+     ]
+    },
+    {
+     "content_id": "00000000000000001556259287752000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001556259287752000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-194호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001556259287752000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001556259287752000.txt",
+     "lines": [
+      18,
+      19
+     ],
+     "excerpts": [
+      " 나. 사업면적(㎡)                7,393.00                    7,423.10        증 30.10",
+      " 다. 대지면적(㎡)                7,180.307                   7,180.47        증 0.163"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "영동용산",
+   "block": "",
+   "project_name": "영동용산 공공주택 건설사업(행복주택)",
+   "project_id": "영동용산|c0"
+  }
+ ]
+}

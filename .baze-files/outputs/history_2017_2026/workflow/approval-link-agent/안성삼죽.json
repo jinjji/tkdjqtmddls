@@ -1,0 +1,124 @@
+{
+ "district": "안성삼죽",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001609824001894000",
+   "notice_no": "국토교통부고시 제2020-1233호",
+   "date": "2021-01-06",
+   "event_type": "최초승인",
+   "district_label": "안성삼죽",
+   "block": "",
+   "project_name": "안성삼죽 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609823999505000&tocId=00000000000000001609824001894000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1233%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%95%88%EC%84%B1%EC%82%BC%EC%A3%BD%29",
+   "target_index": 0,
+   "district": "안성삼죽",
+   "project_id": "안성삼죽|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609824001894000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824001894000.txt",
+     "lines": [
+      2,
+      48
+     ],
+     "excerpts": [
+      "마. 기타사항에 관한 계획(안성삼죽 공공주택지구에 한함)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(100세대, 4층～8층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 8,284.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001694139624617000",
+   "target_index": 0,
+   "district": "안성삼죽",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2023-09-15 승인취소(고시 제2023-521호)는 본문 2행에서 고시 제2020-1233호(승인)를 직접 인용하고, 사업명·대지위치·사업면적 8,284㎡·100세대가 승인 고시와 일치합니다. 승인 회차 1을 닫는 취소로 판정합니다.",
+   "basis": "본문 인용 고시번호와 선행 승인 행의 사업명·대지위치·사업면적·세대수 대조. 취소 고시 제목은 승인취소.",
+   "predecessor": {
+    "content_id": "00000000000000001609824001894000",
+    "notice_no": "국토교통부고시 제2020-1233호",
+    "date": "2021-01-06",
+    "district": "안성삼죽",
+    "target_index": 0
+   },
+   "cited_notice_no": "국토교통부고시 제2020-1233호",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001694139624617000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001694139624617000.txt",
+     "lines": [
+      1,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-521호",
+      " 국토교통부고시 제2020-1233(2021.1.16)로 승인 고시된 안성삼죽 공공주택건설 사업계획에 대"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001694139624617000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001694139624617000.txt",
+     "lines": [
+      12,
+      14
+     ],
+     "excerpts": [
+      " 가. 대지위치 : 경기도 안성시 삼죽면 용월리 398-1번지 일원",
+      " 나. 사업면적 : 8,284.00㎡",
+      " 다. 사업규모 : 아파트 2개동(100세대, 4층～8층) 및 부대·복리시설"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609824001894000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824001894000.txt",
+     "lines": [
+      33,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-1233호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609824001894000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609824001894000.txt",
+     "lines": [
+      44,
+      48
+     ],
+     "excerpts": [
+      " ㅇ 대 지 위 치 : 경기도 안성시 삼죽면 용월리 398-1번지 일원",
+      " ㅇ 사 업 면 적 : 8,284.00㎡",
+      " ㅇ 사 업 규 모 : 아파트 2개동(100세대, 4층～8층) 및 부대·복리시설"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-521호",
+   "date": "2023-09-15",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001694592173789000&tocId=I0000000000000001694139624617000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-521%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%95%88%EC%84%B1%EC%82%BC%EC%A3%BD+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+   "event_type": "승인취소",
+   "district_label": "안성삼죽",
+   "block": "",
+   "project_name": "안성삼죽 마을정비형 공공주택사업",
+   "project_id": "안성삼죽|c0"
+  }
+ ]
+}

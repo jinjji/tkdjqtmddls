@@ -1,0 +1,275 @@
+{
+ "district": "의왕월암",
+ "labels": [
+  "의왕월암"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001609217115794000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1094호",
+   "date": "2020-12-30",
+   "event": "최초승인",
+   "block": "A1BL",
+   "project": "의왕월암 A1BL 공공주택 건설사업 (신혼희망타운)",
+   "location": "경기도 의왕시 월암동 일원 의왕월암 공공주택지구 내 A1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     670
+    ],
+    "project_area": [
+     "",
+     29994
+    ],
+    "site_area": [
+     "",
+     29994
+    ],
+    "floor_area": [
+     "",
+     86789.43
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001609217115836000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1095호",
+   "date": "2020-12-30",
+   "event": "최초승인",
+   "block": "A3BL",
+   "project": "의왕월암 A3BL 공공주택 건설사업 (신혼희망타운)",
+   "location": "경기도 의왕시 월암동 일원 의왕월암 공공주택 지구 내 A3BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     642
+    ],
+    "project_area": [
+     "",
+     27057
+    ],
+    "site_area": [
+     "",
+     27057
+    ],
+    "floor_area": [
+     "",
+     85679.43
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001609824001212000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1197호",
+   "date": "2021-01-06",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "의왕월암 A-2BL 공공주택건설사업(영구임대, 행복주택)",
+   "location": "의왕월암 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     890
+    ],
+    "project_area": [
+     "",
+     20181
+    ],
+    "site_area": [
+     "",
+     20181
+    ],
+    "floor_area": [
+     "",
+     61128.41
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001703761843010000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-986호",
+   "date": "2024-01-03",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "의왕월암 A-3BL 공공주택 건설사업 (신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     642,
+     642
+    ],
+    "project_area": [
+     27057,
+     27057
+    ],
+    "site_area": [
+     27057,
+     27057
+    ],
+    "floor_area": [
+     85679.43,
+     87599.15
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1095호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703761603573000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-987호",
+   "date": "2024-01-03",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "의왕월암 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     670,
+     674
+    ],
+    "project_area": [
+     29994,
+     29994
+    ],
+    "site_area": [
+     29994,
+     29994
+    ],
+    "floor_area": [
+     86789.43,
+     87622.26
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1094호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001734662395926000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-863호",
+   "date": "2024-12-26",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "의왕월암 A-2BL 공공주택건설사업(영구임대, 행복주택) (변경없음)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     890,
+     890
+    ],
+    "project_area": [
+     20181,
+     20181
+    ],
+    "site_area": [
+     20181,
+     20181
+    ],
+    "floor_area": [
+     61128.41,
+     61128.41
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001754283934943000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-435호",
+   "date": "2025-08-08",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "의왕월암 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     674,
+     674
+    ],
+    "project_area": [
+     29994,
+     29994
+    ],
+    "site_area": [
+     29994,
+     29994
+    ],
+    "floor_area": [
+     87622.26,
+     87622.26
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2023-987호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001754284400623000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-436호",
+   "date": "2025-08-08",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "의왕월암 A-3BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     642,
+     642
+    ],
+    "project_area": [
+     27057,
+     27057
+    ],
+    "site_area": [
+     27057,
+     27057
+    ],
+    "floor_area": [
+     87599.15,
+     87599.15
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2023-986호"
+   }
+  }
+ ]
+}

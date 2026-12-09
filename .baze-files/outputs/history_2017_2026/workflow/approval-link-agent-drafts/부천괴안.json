@@ -1,0 +1,45 @@
+{
+ "district": "부천괴안",
+ "records": [
+  {
+   "content_id": "00000000000000001609217115506000",
+   "target_index": 0,
+   "district": "부천괴안",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2020-1086호는 B1BL 변경승인이다. 사업명(신혼희망타운)·대지위치(괴안동 49-13번지 일원)·사업면적 11,943㎡·대지면적 11,943㎡·세대 289호가 2019-852호 최초승인과 같다. 변경 전 연면적은 2019-852호의 37,086.50㎡로 본문 변경 후 연면적 36,632.90㎡와 차이가 나며, 이는 변경승인으로 설명되는 차이다. 선행 고시번호 인용은 없으나 기정 값이 선행 최초승인 값과 일치하고 같은 필지·블록이므로 2019-852호를 선행으로 연결한다.",
+   "basis": "본문 인용 없음. 2019-852호(카드 행 content 00000000000000001577753805201000, B1BL 최초승인)와 값 대조: 사업면적·대지면적·세대 일치. 2020-1086호 본문에는 기정 연면적이 따로 적히지 않으므로 기정 연면적은 2019-852호 값으로 대조했다.",
+   "predecessor": {
+    "content_id": "00000000000000001577753805201000",
+    "notice_no": "국토교통부고시 제2019-852호",
+    "date": "2020-01-02",
+    "district": "부천괴안",
+    "target_index": 0
+   },
+   "comparisons": [
+    {"field": "project_area", "predecessor_post": 11943, "current_pre": 11943, "match": true},
+    {"field": "site_area", "predecessor_post": 11943, "current_pre": 11943, "match": true},
+    {"field": "units", "predecessor_post": 289, "current_pre": 289, "match": true},
+    {"field": "floor_area", "predecessor_post": 37086.5, "current_pre": null, "current_post": 36632.9, "match": "변경 후 값 기재, 기정 값은 본문에 없음"}
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115506000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115506000.txt",
+     "lines": [6, 28],
+     "excerpts": ["◉국토교통부고시제2020-1086호", "부천괴안지구 B1BL 공공주택 건설사업 (신혼희망타운)", "11,943.00㎡", "36,632.90㎡", "신혼희망타운289호"]
+    },
+    {
+     "content_id": "00000000000000001577753805201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805201000.txt",
+     "lines": [37, 63],
+     "excerpts": ["◉국토교통부고시제2019-852호", "11,943.00㎡", "37,086.50㎡", "신혼희망타운289호"]
+    }
+   ]
+  }
+ ]
+}

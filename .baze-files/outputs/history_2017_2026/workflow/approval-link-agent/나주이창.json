@@ -1,0 +1,212 @@
+{
+ "district": "나주이창",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001577925522680000",
+   "notice_no": "국토교통부고시 제2019-894호",
+   "date": "2020-01-03",
+   "event_type": "최초승인",
+   "district_label": "나주이창",
+   "block": "",
+   "project_name": "나주이창 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925522680000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-894%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%82%98%EC%A3%BC%EC%9D%B4%EC%B0%BD+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "나주이창",
+   "project_id": "나주이창|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925522680000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925522680000.txt",
+     "lines": [
+      10,
+      43
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(나주이창 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 150세대, 20층 이하), 부대‧복리시설 및 근린생활시설(영",
+      "ㅇ 사 업 면 적 : 7,199.60㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001597912437593000",
+   "notice_no": "국토교통부고시 제2020-580호",
+   "date": "2020-08-24",
+   "event_type": "변경승인",
+   "district_label": "나주이창",
+   "block": "",
+   "project_name": "나주이창지구 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437593000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-580%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%82%98%EC%A3%BC%EC%9D%B4%EC%B0%BD%EC%A7%80%EA%B5%AC%3E%29",
+   "target_index": 0,
+   "district": "나주이창",
+   "project_id": "나주이창|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": null,
+     "current_after": null
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7199.6,
+     "current_before": 7199.6,
+     "current_after": 7199.6
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7199.6,
+     "current_before": 7199.6,
+     "current_after": 49.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8303.6,
+     "current_before": 8303.6,
+     "current_after": 8498.93
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577925522680000",
+    "notice_no": "국토교통부고시 제2019-894호",
+    "date": "2020-01-03",
+    "target_index": 0,
+    "district": "나주이창"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001597912437593000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437593000.txt",
+     "lines": [
+      36,
+      49
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설 사업계획 변경승인(나주이창지구)",
+      "나. 사업면적(㎡)                       7,199.60                                     좌 동                 -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925522680000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925522680000.txt",
+     "lines": [
+      10,
+      43
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(나주이창 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 150세대, 20층 이하), 부대‧복리시설 및 근린생활시설(영",
+      "ㅇ 사 업 면 적 : 7,199.60㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "district": "나주이창",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2021-931호는 54개 블록 변경승인 표의 나주이창지구 행입니다. 인용 번호는 없지만 행복주택 150세대, 사업면적·대지면적 7,199.60㎡, 당초 사업기간 종료 '22.06이 2020-580호 변경 후 값과 일치하고 충돌이 없어 같은 회차 변경승인(order 2)으로 연결합니다. 카드의 2020-580호 대지면적 '49'는 쪽번호(49)를 잘못 읽은 값으로 원문 대지면적은 7,199.60㎡입니다.",
+   "basis": "인용 없음. 세대 150, 사업면적 7,199.60, 대지 7,199.60, 당초 사업기간 종료 2022.06 일치. 표 형식이라 연면적 비교는 본문에 없음.",
+   "predecessor": {
+    "content_id": "00000000000000001597912437593000",
+    "notice_no": "국토교통부고시 제2020-580호",
+    "date": "2020-08-24",
+    "district": "나주이창",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor": 150,
+     "notice": 150,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor": 7199.6,
+     "notice": 7199.6,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor": 7199.6,
+     "notice": 7199.6,
+     "match": true
+    },
+    {
+     "field": "사업기간 당초 종료",
+     "predecessor": "2022.06",
+     "notice": "'22.06",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      1,
+      138
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-931호",
+      "나주이창지구 공공주택                                                     아파트 2개동(행복주택 150호)     '20.01.∼ '20.01.∼",
+      "나주이창지구 공공주택                                                     아파트 2개동(행복주택 150호)     '20.01.∼ '20.01.∼",
+      "                  전라남도 나주시 이창동 714-1      7,199.60   7,199.60",
+      "                  전라남도 나주시 이창동 714-1      7,199.60   7,199.60"
+     ]
+    },
+    {
+     "content_id": "00000000000000001597912437593000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437593000.txt",
+     "lines": [
+      35,
+      61
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-580호",
+      "                             공공주택(행복주택)건설 사업계획 변경승인(나주이창지구)",
+      " 가. 대지위치                    전라남도 나주시 이창동 714-1                                 좌 동                 -",
+      " 나. 사업면적(㎡)                       7,199.60                                     좌 동                 -",
+      "  마. 사업규모              (행복주택 150호)                               좌동                        -",
+      "5. 사업기간 : 사업승인 고시일 ～ 2022. 06."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "나주이창지구",
+   "block": "",
+   "project_name": "나주이창지구 공공주택 건설사업(행복주택)",
+   "project_id": "나주이창|c0"
+  }
+ ]
+}

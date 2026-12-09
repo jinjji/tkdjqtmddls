@@ -1,0 +1,321 @@
+{
+ "district": "의정부우정",
+ "labels": [
+  "의정부우정"
+ ],
+ "rows": [
+  {
+   "content_id": "I0000000000000001641109378830000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1514호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "의정부우정 A-3BL 공공주택 건설사업 (행복주택)",
+   "location": "의정부우정 공공주택지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1059
+    ],
+    "project_area": [
+     "",
+     32400
+    ],
+    "site_area": [
+     "",
+     32400
+    ],
+    "floor_area": [
+     "",
+     68816.78
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001641028240293000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1544호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "의정부우정 A-1BL 공공주택 건설사업 (공공분양)",
+   "location": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     538
+    ],
+    "project_area": [
+     "",
+     25410
+    ],
+    "site_area": [
+     "",
+     25410
+    ],
+    "floor_area": [
+     "",
+     74484.4
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001641038636969000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1545호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "의정부우정 A-2BL 공공주택 건설사업 (공공분양)",
+   "location": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     463
+    ],
+    "project_area": [
+     "",
+     21910
+    ],
+    "site_area": [
+     "",
+     21910
+    ],
+    "floor_area": [
+     "",
+     62592.99
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001641039301838000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1547호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "S-1BL",
+   "project": "의정부우정 S-1BL 공공주택건설사업(통합공공임대)",
+   "location": "의정부시 우정지구내 공공주택지구 내 S-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     763
+    ],
+    "project_area": [
+     "",
+     27659
+    ],
+    "site_area": [
+     "",
+     27659
+    ],
+    "floor_area": [
+     "",
+     64372.31
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001703804911065000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-969호",
+   "date": "2024-01-04",
+   "event": "승인취소",
+   "block": "A-3BL",
+   "project": "의정부우정 A-3BL 공공주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2021-1514호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703805272243000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-970호",
+   "date": "2024-01-04",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "의정부우정 A-3BL 공동주택 건설사업 (공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     640
+    ],
+    "project_area": [
+     "",
+     34400
+    ],
+    "site_area": [
+     "",
+     34400
+    ],
+    "floor_area": [
+     "",
+     85396.59
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735002289523000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-904호",
+   "date": "2024-12-30",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "의정부우정 A-1BL 공공주택 건설사업(공공분양)",
+   "location": "의정부우정 공공주택지구 내 A-1BL (경기도 의정부시 녹양동 일원)",
+   "values[기정,변경]": {
+    "units": [
+     538,
+     538
+    ],
+    "project_area": [
+     25410,
+     25410
+    ],
+    "site_area": [
+     25410,
+     25410
+    ],
+    "floor_area": [
+     74484.4,
+     72378.12
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2021-1544호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001751455049417000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-361호",
+   "date": "2025-07-08",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "의정부우정 A-2BL 공공주택 건설사업(공공분양)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     463,
+     463
+    ],
+    "project_area": [
+     2191000,
+     2191000
+    ],
+    "site_area": [
+     2191000,
+     2191000
+    ],
+    "floor_area": [
+     62593.89,
+     62654.21
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 1, 충돌 3) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001751455482461000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-362호",
+   "date": "2025-07-08",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "의정부우정 A-3BL 공공주택 건설사업(분양전환 공공임대)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     640,
+     640
+    ],
+    "project_area": [
+     32400,
+     32400
+    ],
+    "site_area": [
+     32400,
+     32400
+    ],
+    "floor_area": [
+     85396.59,
+     87811.43
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 2, 충돌 2) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001789603909141000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-498호",
+   "date": "2026-09-28",
+   "event": "변경승인",
+   "block": "S-1BL",
+   "project": "의정부우정 S-1BL 공공주택 건설사업(통합공공임대)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     763,
+     747
+    ],
+    "project_area": [
+     27659,
+     27659
+    ],
+    "site_area": [
+     27659,
+     27659
+    ],
+    "floor_area": [
+     64372.31,
+     65173.25
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2021-1547호"
+   }
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "district": "시흥하중",
+ "labels": [
+  "시흥하중"
+ ],
+ "rows": [
+  {
+   "content_id": "I0000000000000001641039623401000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1548호",
+   "date": "2022-01-06",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "시흥하중 A-2BL 공공주택 건설사업(통합공공임대주택)",
+   "location": "경기도 시흥시 하중동 일원 시흥하중 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     497
+    ],
+    "site_area": [
+     "",
+     19611
+    ],
+    "floor_area": [
+     "",
+     49586.87
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001672187192288000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2022-870호",
+   "date": "2023-01-02",
+   "event": "최초승인",
+   "block": "A-4BL",
+   "project": "시흥하중 A-4BL 공동주택건설사업 (신혼희망)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     584
+    ],
+    "project_area": [
+     "",
+     25660
+    ],
+    "site_area": [
+     "",
+     25660
+    ],
+    "floor_area": [
+     "",
+     83091.15
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001701940820409000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-763호",
+   "date": "2023-12-12",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "시흥하중 A-1BL 공동주택 건설사업 (신혼희망)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     606
+    ],
+    "project_area": [
+     "",
+     25221
+    ],
+    "site_area": [
+     "",
+     25221
+    ],
+    "floor_area": [
+     "",
+     83727.61
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735189242147000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-1017호",
+   "date": "2024-12-31",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "시흥하중 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     606,
+     600
+    ],
+    "project_area": [
+     25221,
+     25221
+    ],
+    "site_area": [
+     25221,
+     25221
+    ],
+    "floor_area": [
+     83727.61,
+     82872.78
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-763호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001735189507306000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-1018호",
+   "date": "2024-12-31",
+   "event": "변경승인",
+   "block": "A-4BL",
+   "project": "시흥하중지구 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     584,
+     584
+    ],
+    "project_area": [
+     25660,
+     25660
+    ],
+    "site_area": [
+     25660,
+     25660
+    ],
+    "floor_area": [
+     83091.15,
+     83821.31
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001735033242409000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-950호",
+   "date": "2024-12-31",
+   "event": "승인취소",
+   "block": "A-2BL",
+   "project": "시흥하중 A-2BL 공공주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2021-1548호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001735033381853000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-951호",
+   "date": "2024-12-31",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "시흥하중 A-2BL 공공주택 건설사업(분양전환 공공임대)",
+   "location": "경기도 시흥시 하중동 일원 (시흥하중 공공주택지구 내 A-2BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     412
+    ],
+    "project_area": [
+     "",
+     19611
+    ],
+    "site_area": [
+     "",
+     19611
+    ],
+    "floor_area": [
+     "",
+     55903.17
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735033023163000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-952호",
+   "date": "2024-12-31",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "시흥하중 A-3BL 공공주택 건설사업(통합공공임대)",
+   "location": "경기도 시흥시 하중동 일원 (시흥하중 공공주택지구 내 A-3BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     279
+    ],
+    "project_area": [
+     "",
+     13000
+    ],
+    "site_area": [
+     "",
+     13000
+    ],
+    "floor_area": [
+     "",
+     27074.7
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001756085501618000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-469호",
+   "date": "2025-08-28",
+   "event": "변경승인",
+   "block": "A-4BL",
+   "project": "시흥하중지구 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     584,
+     584
+    ],
+    "project_area": [
+     25660,
+     25660
+    ],
+    "site_area": [
+     25660,
+     25660
+    ],
+    "floor_area": [
+     83821.31,
+     83797.75
+    ]
+   },
+   "TODO": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001783497874613000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-363호",
+   "date": "2026-07-13",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "시흥하중 A-3BL 공공주택 건설사업(통합공공임대)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     279,
+     279
+    ],
+    "project_area": [
+     13000,
+     13000
+    ],
+    "site_area": [
+     13000,
+     13000
+    ],
+    "floor_area": [
+     27074.7,
+     27280.72
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2024-952호"
+   }
+  }
+ ]
+}

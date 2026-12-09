@@ -1,0 +1,171 @@
+{
+ "district": "대구연경",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001513932562105000",
+   "notice_no": "국토교통부고시 제2017-860호",
+   "date": "2017-12-22",
+   "event_type": "최초승인",
+   "district_label": "대구연경",
+   "block": "A-1BL",
+   "project_name": "대구연경 A-1BL 공공주택 건설사업(공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513932558650000&tocId=00000000000000001513932562105000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-860%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EC%97%B0%EA%B2%BD+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "대구연경",
+   "project_id": "대구연경|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513932562105000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513932562105000.txt",
+     "lines": [
+      13,
+      29
+     ],
+     "excerpts": [
+      "공공주택건설사업계획승인(대구연경 A-1BL)",
+      "마. 사 업 규 모 : 아파트 10개동(공공임대리츠 823세대, 15∼18층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 43,759.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001514274040868000",
+   "target_index": 0,
+   "district": "대구연경",
+   "status": "범위 밖 선행 고시",
+   "cycle": null,
+   "order": null,
+   "reason": "취소 고시는 국토해양부고시 제2011-899호(2012.01.03.) 승인을 취소한다고 명시하며, 기준 기간 내에 이 승인을 가리키는 선행이 없다. 2017-12-22 최초승인(2017-860)은 시행자(NHF 제14호)와 사업유형(공공임대리츠)이 달라 이 취소의 대상으로 연결하지 않는다.",
+   "basis": "본문 인용(취소 대상 고시번호) + 시행자 대조",
+   "predecessor": null,
+   "cited_notice_no": "국토해양부고시 제2011-899호 (2012.01.03.)",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2017-860호",
+     "date": "2017-12-22",
+     "relation": "같은 블록 A-1BL 최초승인이나 시행자(NHF 제14호)와 사업유형(공공임대리츠)이 달라 취소 대상으로 확인되지 않음"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001514274040868000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274040868000.txt",
+     "lines": [
+      28,
+      45
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-902호",
+      "  국토해양부고시제2011-899(2012.01.03.)호로 승인 고시한 대구연경 공공주택지구 내 A-1BL 공공주",
+      "  가. 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 박상우",
+      "  나. 사유 :「공공주택 특별법」제55조제1항제4호에 따른 사정변경(사업유형의 변경 (당초)10년임대+"
+     ]
+    },
+    {
+     "content_id": "00000000000000001513932562105000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513932562105000.txt",
+     "lines": [
+      18,
+      20
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 대구연경 A-1BL 공공주택 건설사업(공공임대리츠)",
+      "  가. 시행자의 명칭 및 대표자 성명 : 주식회사 엔에이치에프제14호 공공임대위탁관리부동산투자회"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2017-902호",
+   "date": "2017-12-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274040868000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-902%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EB%8C%80%EA%B5%AC%EC%97%B0%EA%B2%BD+A-1BL%3E%29",
+   "event_type": "승인취소",
+   "district_label": "대구연경",
+   "block": "A-1BL",
+   "project_name": "대구연경 공공주택지구 내 A-1BL 공공주택건설사업"
+  },
+  {
+   "content_id": "00000000000000001514274040973000",
+   "notice_no": "국토교통부고시 제2017-903호",
+   "date": "2017-12-28",
+   "event_type": "최초승인",
+   "district_label": "대구연경",
+   "block": "A-2BL",
+   "project_name": "대구연경 공공주택지구 내 A-2BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514274034275000&tocId=00000000000000001514274040973000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-903%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EC%97%B0%EA%B2%BD+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "대구연경",
+   "project_id": "대구연경|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514274040973000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514274040973000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "3. 사업시행지역 위치 : 대구광역시 대구연경 공공주택지구 내 A-1BL",
+      "마. 사 업 규 모 : 아파트 5개동(국민,영구 916호, 14～18층) 및 부대・복리시설",
+      "나. 사 업 면 적 : 28,647.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001540269704510000",
+   "target_index": 0,
+   "district": "대구연경",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "변경승인 고시이나 본문에 선행 고시번호 인용이 없고, 기준 기간 내 S-1BL 최초승인 행도 없다. 기정 값(1,754세대·104,533㎡·225,188.94㎡)에 대응하는 선행을 찾지 못해 보류한다.",
+   "basis": "본문 기정 값 및 사업기간(2011. 12. ~ 2021. 3.) 대조",
+   "followup": "본문은 선행 고시를 인용하지 않고 사업기간이 2011년부터다. 2011년 전후 S-1BL 최초승인 고시(국토해양부 고시 등)를 전자관보 원문에서 찾아 인용 번호와 기정 값을 대조한다. 범위 밖으로 확인되면 '범위 밖 선행 고시'로 재분류한다.",
+   "candidates": [],
+   "evidence": [
+    {
+     "content_id": "00000000000000001540269704510000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001540269704510000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-621호",
+      " 마. 사업규모          (10년임대,공공분양 1,754세대,           (10년임대,공공분양 1,812세대,",
+      " 마. 사업규모          (10년임대,공공분양 1,754세대,           (10년임대,공공분양 1,812세대,",
+      "5. 사업기간 : 2011. 12. ~ 2021. 3."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-621호",
+   "date": "2018-10-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001540269703943000&tocId=00000000000000001540269704510000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-621%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8C%80%EA%B5%AC%EC%97%B0%EA%B2%BD+S-1BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "대구연경",
+   "block": "S-1BL",
+   "project_name": "대구연경 S-1BL 공공주택건설사업"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+  "district": "목포상락",
+  "records": [
+    {
+      "content_id": "I0000000000000001742777349916000",
+      "target_index": 0,
+      "district": "목포상락",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "2025-145는 사업개요를 '변경없음'으로 두고 사업기간만 바꾼 변경승인이며, 기정 값(60세대, 사업면적·대지 1,847.90㎡, 연면적 6,871.58㎡)이 2022-775 승인 값과 모두 일치합니다. 사업기간 종전 표기(사업승인 고시일 ～ 2025. 3.)도 2022-775 값과 맞아 차수 0에서 1로 올립니다.",
+      "basis": "본문 인용 없음. 세대, 사업면적, 대지면적, 연면적 4개 항목 일치. 같은 지번(상락동1가 10-13, 10-4번지)과 같은 사업(통합공공임대).",
+      "predecessor": {
+        "content_id": "I0000000000000001671179507204000",
+        "notice_no": "국토교통부고시 제2022-775호",
+        "date": "2022-12-21",
+        "district": "목포상락",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 60,
+          "current_pre": 60,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 1847.9,
+          "current_pre": 1847.9,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 1847.9,
+          "current_pre": 1847.9,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 6871.58,
+          "current_pre": 6871.58,
+          "match": true
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001742777349916000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001742777349916000.txt",
+          "lines": [
+            1,
+            23
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2025-145호",
+            "목포상락 공공주택 건설사업계획(통합공공임대)",
+            "1,847.90㎡",
+            "6,871.58㎡",
+            "60세대",
+            "(종전) 사업승인 고시일"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001671179507204000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001671179507204000.txt",
+          "lines": [
+            1,
+            21
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2022-775호",
+            "통합공공임대 60세대",
+            "1,847.90㎡",
+            "6,871.58㎡",
+            "사업승인 고시일"
+          ]
+        }
+      ]
+    }
+  ]
+}

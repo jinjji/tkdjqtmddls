@@ -1,0 +1,394 @@
+{
+ "district": "청주지북",
+ "labels": [
+  "청주지북"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001546402928727000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-968호",
+   "date": "2019-01-03",
+   "event": "최초승인",
+   "block": "A-4BL",
+   "project": "청주지북 A-4BL 공공주택건설사업(행복주택)",
+   "location": "충청북도 청주시 상당구 지북동 청주지북 A-4BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     285
+    ],
+    "project_area": [
+     "",
+     6998
+    ],
+    "site_area": [
+     "",
+     6998
+    ],
+    "floor_area": [
+     "",
+     19467.71
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001609217116454000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1110호",
+   "date": "2020-12-30",
+   "event": "최초승인",
+   "block": "B-1BL",
+   "project": "청주지북지구 B-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "충청북도 청주시 상당구 지북동 일원",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1148
+    ],
+    "project_area": [
+     "",
+     49066
+    ],
+    "site_area": [
+     "",
+     49066
+    ],
+    "floor_area": [
+     "",
+     151231.21
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001609466312532000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1159호",
+   "date": "2021-01-04",
+   "event": "최초승인",
+   "block": "A-5BL",
+   "project": "청주지북 A-5BL 공공주택건설사업(행복주택)",
+   "location": "충청북도 청주시 상당구 청주지북 공공지원 민간임대주택 공급촉진지구 A-5BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     500
+    ],
+    "project_area": [
+     "",
+     12765
+    ],
+    "site_area": [
+     "",
+     12765
+    ],
+    "floor_area": [
+     "",
+     35023.64
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001673833294175000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-37호",
+   "date": "2023-01-19",
+   "event": "변경승인",
+   "block": "A-4BL",
+   "project": "청주지북 A-4BL 공공주택건설사업 (행복주택) (변경없음)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     285,
+     254
+    ],
+    "project_area": [
+     6998,
+     6998
+    ],
+    "site_area": [
+     6998,
+     6998
+    ],
+    "floor_area": [
+     19467.71,
+     19400.17
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2018-968호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001673833932661000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-39호",
+   "date": "2023-01-19",
+   "event": "변경승인",
+   "block": "A-5BL",
+   "project": "청주지북 A-5BL 공공주택건설사업(행복주택) (변경없음)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     500,
+     488
+    ],
+    "project_area": [
+     12765,
+     12765
+    ],
+    "site_area": [
+     12765,
+     12765
+    ],
+    "floor_area": [
+     35023.64,
+     35052.02
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1159호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703569554955000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-947호",
+   "date": "2023-12-29",
+   "event": "승인취소",
+   "block": "B-1BL",
+   "project": "청주지북지구 B-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1110호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703569714218000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-948호",
+   "date": "2023-12-29",
+   "event": "최초승인",
+   "block": "B-1BL",
+   "project": "청주지북 B-1BL 공공주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     1140
+    ],
+    "project_area": [
+     "",
+     49066
+    ],
+    "site_area": [
+     "",
+     49066
+    ],
+    "floor_area": [
+     "",
+     158504.87
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001730163990356000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-576호",
+   "date": "2024-11-01",
+   "event": "변경승인",
+   "block": "A-4BL",
+   "project": "청주지북 A-4BL 공공주택건설사업 (행복주택) (변경없음)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     254,
+     254
+    ],
+    "project_area": [
+     6998,
+     6998
+    ],
+    "site_area": [
+     6998,
+     6998
+    ],
+    "floor_area": [
+     19400.17,
+     19409.8
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2023-37호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001731588783476000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-625호",
+   "date": "2024-11-20",
+   "event": "변경승인",
+   "block": "B-1BL",
+   "project": "청주지북 B-1BL 공공주택 건설사업",
+   "location": "충청북도 청주시 지북동 일원 (청주지북지구 내 B-1BL)",
+   "values[기정,변경]": {
+    "units": [
+     1140,
+     1140
+    ],
+    "project_area": [
+     49066,
+     49066
+    ],
+    "site_area": [
+     49066,
+     49066
+    ],
+    "floor_area": [
+     158504.87,
+     158548.72
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 2,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-948호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001748505822394000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-281호",
+   "date": "2025-06-04",
+   "event": "경미한 변경",
+   "block": "A-5BL",
+   "project": "청주지북 A-5BL 공공주택건설사업(행복주택) (변경없음)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     488,
+     488
+    ],
+    "project_area": [
+     12765,
+     12764.9
+    ],
+    "site_area": [
+     12765,
+     12764.9
+    ],
+    "floor_area": [
+     35052.02,
+     35052.02
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-39호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001748572008302000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-280호",
+   "date": "2025-06-05",
+   "event": "경미한 변경",
+   "block": "A-4BL",
+   "project": "청주지북 A-4BL 공공주택건설사업 (행복주택) (변경없음)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     254,
+     254
+    ],
+    "project_area": [
+     6998,
+     6998.2
+    ],
+    "site_area": [
+     6998,
+     6998.2
+    ],
+    "floor_area": [
+     19409.8,
+     19409.8
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2024-576호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001753940908026000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-431호",
+   "date": "2025-08-05",
+   "event": "변경승인",
+   "block": "B-1BL",
+   "project": "청주지북 B-1BL 공공주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     1140,
+     1140
+    ],
+    "project_area": [
+     1,
+     49057.5
+    ],
+    "site_area": [
+     49066,
+     49057.5
+    ],
+    "floor_area": [
+     158548.72,
+     158548.72
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

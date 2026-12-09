@@ -1,0 +1,219 @@
+{
+ "district": "부산강동",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "I0000000000000001673343430831000",
+   "notice_no": "국토교통부고시 제2023-30호",
+   "date": "2023-01-16",
+   "event_type": "최초승인",
+   "district_label": "부산강동",
+   "block": "A-2BL",
+   "project_name": "부산강동 A-2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673506141534000&tocId=I0000000000000001673343430831000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-30%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EA%B0%95%EB%8F%99+A-2BL%29%29",
+   "target_index": 0,
+   "district": "부산강동",
+   "project_id": "부산강동|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001673343430831000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001673343430831000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 부산강동 공공주택지구 내 A-2BL 공공주택건설 사업계획",
+      "ㅇ 사 업 규 모 : 아파트 8개동(공공분양 363세대, 7~20층) 및 부대복리시설",
+      "ㅇ 사 업 면 적 : 14,692.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001689150875891000",
+   "notice_no": "국토교통부고시 제2023-425호",
+   "date": "2023-07-18",
+   "event_type": "최초승인",
+   "district_label": "부산강동",
+   "block": "A1BL",
+   "project_name": "부산강동 A1BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001689311872202000&tocId=I0000000000000001689150875891000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-425%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B0%95%EB%8F%99+A1BL%29%29",
+   "target_index": 0,
+   "district": "부산강동",
+   "project_id": "부산강동|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001689150875891000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001689150875891000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 부산강동 A1BL 공공주택건설 사업계획을 승인하",
+      "ㅇ 사 업 규 모 : 아파트 8개동(통합공공임대 683세대) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 17,000.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001751334718879000",
+   "target_index": 0,
+   "district": "부산강동",
+   "status": "연결 보류",
+   "cycle": 1,
+   "order": null,
+   "reason": "2025-376호는 A1BL 변경승인이고 세대(통합공공임대 683세대), 사업면적 17,000㎡, 대지면적 17,000㎡가 후보 2023-425호(A1BL 최초승인) 값과 일치한다. 그러나 2025-376호의 당초 연면적은 61,820.21㎡로 적혀 있고 2023-425호 연면적은 61,560.26㎡이므로 260.05㎡ 차이가 본문상 설명되지 않는다. 본문이 선행 고시번호를 인용하지 않아 연결을 확정하지 않고 보류한다.",
+   "basis": "본문 인용 없음. 후보 2023-425호(카드 행 content I0000000000000001689150875891000)와 값 대조: 세대·사업면적·대지면적 일치, 연면적 불일치. 카드에 있는 A1BL 행은 이 두 건뿐이다.",
+   "followup": "2023-425호 연면적 61,560.26㎡와 2025-376호 당초 연면적 61,820.21㎡의 차이 사유를 확인한다. 카드에 없는 정정·변경 고시 존재 여부를 전자관보 원문에서 확인하고, 두 고시의 사업개요 표를 원문 쪽 기준으로 재대조한다.",
+   "candidates": [
+    {
+     "content_id": "I0000000000000001689150875891000",
+     "notice_no": "국토교통부고시 제2023-425호",
+     "date": "2023-07-18",
+     "relation": "같은 블록(A1BL) 최초승인, 세대·면적 일치, 연면적 불일치"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001751334718879000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001751334718879000.txt",
+     "lines": [
+      25,
+      31
+     ],
+     "excerpts": [
+      " 사업면적                17,000.00㎡                    좌동                -",
+      " 연 면 적              61,820.21㎡                  46,366.06㎡      감 15,454.15㎡",
+      "             아파트 8개동 (통합공공임대 683세대,    아파트 7개동(통합공공임대 516세대,     감 1개동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001689150875891000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001689150875891000.txt",
+     "lines": [
+      15,
+      18
+     ],
+     "excerpts": [
+      " ㅇ 사 업 면 적 : 17,000.00㎡",
+      " ㅇ 연   면 적 : 61,560.26㎡",
+      " ㅇ 사 업 규 모 : 아파트 8개동(통합공공임대 683세대) 및 부대‧복리시설"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-376호",
+   "date": "2025-07-04",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001751442282421000&tocId=I0000000000000001751334718879000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-376%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B0%95%EB%8F%99+A1BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "부산강동",
+   "block": "A1BL",
+   "project_name": "부산강동 A1BL 공공주택 건설사업"
+  },
+  {
+   "content_id": "I0000000000000001770784591322000",
+   "notice_no": "국토교통부고시 제2026-84호",
+   "date": "2026-02-20",
+   "event_type": "변경승인",
+   "district_label": "부산강동",
+   "block": "A-2BL",
+   "project_name": "부산강동 A-2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001770966258140000&tocId=I0000000000000001770784591322000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-84%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B0%95%EB%8F%99+A-2BL%29%29",
+   "target_index": 0,
+   "district": "부산강동",
+   "project_id": "부산강동|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 363.0,
+     "current_before": 363.0,
+     "current_after": 315.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 14692.0,
+     "current_before": null,
+     "current_after": null
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 14692.0,
+     "current_before": 14692.0,
+     "current_after": 14692.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 48946.23,
+     "current_before": 48946.23,
+     "current_after": 44149.92
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001673343430831000",
+    "notice_no": "국토교통부고시 제2023-30호",
+    "date": "2023-01-16",
+    "target_index": 0,
+    "district": "부산강동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001770784591322000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001770784591322000.txt",
+     "lines": [
+      2,
+      33
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 부산강동 공공주택지구 내 A-2BL 공공주택건설 사업계",
+      "아파트 8개동(363세대) 및       아파트 7개동(315세대) 및",
+      "나.대지면적             14,692.00㎡               좌      동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001673343430831000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001673343430831000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 부산강동 공공주택지구 내 A-2BL 공공주택건설 사업계획",
+      "ㅇ 사 업 규 모 : 아파트 8개동(공공분양 363세대, 7~20층) 및 부대복리시설",
+      "ㅇ 사 업 면 적 : 14,692.00㎡"
+     ]
+    }
+   ]
+  }
+ ]
+}

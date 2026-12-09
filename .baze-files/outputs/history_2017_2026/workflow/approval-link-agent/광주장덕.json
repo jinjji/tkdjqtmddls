@@ -1,0 +1,127 @@
+{
+ "district": "광주장덕",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001483063921507000",
+   "notice_no": "국토교통부고시 제2016-1036호",
+   "date": "2017-01-02",
+   "event_type": "최초승인",
+   "district_label": "광주장덕",
+   "block": "C20BL",
+   "project_name": "광주장덕(C20BL) 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063921507000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1036%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%9E%A5%EB%8D%95+C20BL%3E%29",
+   "target_index": 0,
+   "district": "광주장덕",
+   "project_id": "광주장덕|C20",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483063921507000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483063921507000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설 사업계획 승인(광주장덕 C20BL)",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 209세대, 13～17층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 5,515.20㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001657873527155000",
+   "target_index": 0,
+   "district": "광주장덕",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2022-426호는 여러 블록 표의 광주장덕 C20블록 행으로, 당초 사업기간('16.12~'21.05)과 당초 시행자 대표자(박상우)가 2016-1036호 승인 내용과 일치합니다. 선행 인용은 없지만 세대·사업면적·대지면적이 선행의 변경 후 값과 일치하고 충돌이 없어 같은 회차의 변경승인(order 1)으로 연결합니다.",
+   "basis": "인용 없음. 기정 세대 209, 사업면적 5,515.2, 대지 5,515.2 일치 + 당초 사업기간 종료 '21.05 및 당초 대표자 박상우 일치. 블록명 표기만 C20BL/C20블록으로 다름(동일 블록).",
+   "predecessor": {
+    "content_id": "00000000000000001483063921507000",
+    "notice_no": "국토교통부고시 제2016-1036호",
+    "date": "2017-01-02",
+    "district": "광주장덕",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor": 209,
+     "notice": 209,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor": 5515.2,
+     "notice": 5515.2,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor": 5515.2,
+     "notice": 5515.2,
+     "match": true
+    },
+    {
+     "field": "사업기간 당초 종료",
+     "predecessor": "2021.05",
+     "notice": "'21.05",
+     "match": true
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001657873527155000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001657873527155000.txt",
+     "lines": [
+      1,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-426호",
+      "광주장덕 C20블록 광주광역시 광산구 장덕동 5,515. 5,515. 아파트 2개동(행복 209호)                    '16.12.∼ '16.12.∼",
+      "광주장덕 C20블록 광주광역시 광산구 장덕동 5,515. 5,515. 아파트 2개동(행복 209호)                    '16.12.∼ '16.12.∼",
+      "공공주택 건설사업     1293번지 일원    20     20     및 부대⬝복리시설                          '21.05. '26.12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001483063921507000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483063921507000.txt",
+     "lines": [
+      2,
+      21
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2016-1036호",
+      "1. 사 업 명 : 광주장덕(C20BL) 공공주택(행복주택)건설사업",
+      "  나. 사 업 면 적 : 5,515.20㎡",
+      "  마. 사 업 규 모 : 아파트 2개동(행복주택 209세대, 13～17층) 및 부대․복리시설",
+      "5. 사업기간 : 2016. 12. ～ 2021. 05."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-426호",
+   "date": "2022-07-20",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001658120103029000&tocId=I0000000000000001657873527155000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-5%EB%B8%94%EB%A1%9D+%EB%93%B1+4%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "광주장덕",
+   "block": "C20블록",
+   "project_name": "광주장덕 C20블록 공공주택 건설사업",
+   "project_id": "광주장덕|C20"
+  }
+ ]
+}

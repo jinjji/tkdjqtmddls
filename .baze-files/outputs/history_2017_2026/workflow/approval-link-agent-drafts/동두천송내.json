@@ -1,0 +1,95 @@
+{
+  "district": "동두천송내",
+  "records": [
+    {
+      "content_id": "I0000000000000001628572470690000",
+      "target_index": 0,
+      "district": "동두천송내",
+      "status": "연결",
+      "cycle": 1,
+      "order": 3,
+      "reason": "2021-1014 당초 값(세대 420, 사업면적 14,174.30㎡, 대지 13,918.57㎡)이 2021-931 3-3BL 변경승인 후 값과 일치하고, 같은 블록이며 본문에 선행 고시 인용은 없습니다. 2021-1014는 대지 0.17㎡ 감소를 담은 변경승인이므로 차수 2에서 3으로 올립니다.",
+      "basis": "본문 인용 없음. 세대, 사업면적, 대지면적 3개 항목 일치. 2021-931 본문은 연면적을 적지 않아 연면적 34,962.54㎡는 비교 불가이며 충돌도 없음. 2021-931 본문은 54개 블록 표 중 3-3BL 행을 확인. 대지면적 감 0.17㎡(가감속차로)는 '변경승인' 제목을 따라 차수를 올렸으며, 경미한 변경으로 보면 차수 유지가 맞을 수 있음.",
+      "predecessor": {
+        "content_id": "I0000000000000001624954479477000",
+        "notice_no": "국토교통부고시 제2021-931호",
+        "date": "2021-07-02",
+        "district": "동두천송내",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 420,
+          "current_pre": 420,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 14174.3,
+          "current_pre": 14174.3,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 13918.57,
+          "current_pre": 13918.57,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": null,
+          "current_pre": 34962.54,
+          "match": null,
+          "note": "선행 본문에 연면적 기재 없음"
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001628572470690000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001628572470690000.txt",
+          "lines": [
+            3,
+            41
+          ],
+          "excerpts": [
+            "건설사업계획(변경)승인(동두천송내 3-3BL)",
+            "14,174.30",
+            "13,918.57",
+            "34,962.54",
+            "행복주택 260호",
+            "감) 0.17"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001624954479477000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+          "lines": [
+            3,
+            3
+          ],
+          "excerpts": [
+            "변경승인(양산사송 A-1블록 등 54개 블록)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001624954479477000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+          "lines": [
+            265,
+            266
+          ],
+          "excerpts": [
+            "동두천송내 3-3BL 공",
+            "아파트 3개동(행복주택 260호,",
+            "14,174.30 13,918.57"
+          ]
+        }
+      ]
+    }
+  ]
+}

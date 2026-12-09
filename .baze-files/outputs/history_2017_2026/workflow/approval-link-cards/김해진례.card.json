@@ -1,0 +1,288 @@
+{
+ "district": "김해진례",
+ "labels": [
+  "김해진례"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001546841963832000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-997호",
+   "date": "2019-01-09",
+   "event": "최초승인",
+   "block": "B-2BL",
+   "project": "김해진례 B-2BL 공공주택 건설사업",
+   "location": "김해진례 공공지원민간임대주택 공급촉진지구내 B-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     207
+    ],
+    "project_area": [
+     "",
+     5900
+    ],
+    "site_area": [
+     "",
+     5900
+    ],
+    "floor_area": [
+     "",
+     10410.7
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001609892709556000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1211호",
+   "date": "2021-01-07",
+   "event": "최초승인",
+   "block": "C-1BL",
+   "project": "김해진례 C-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "경상남도 김해시 진례면 송정리 일원 (김해진례 공공지원 민간임대주택 공급촉진지구 내)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     680
+    ],
+    "project_area": [
+     "",
+     33035
+    ],
+    "site_area": [
+     "",
+     33035
+    ],
+    "floor_area": [
+     "",
+     87385.62
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001654667442663000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2022-320호",
+   "date": "2022-06-13",
+   "event": "변경승인",
+   "block": "B-2BL",
+   "project": "김해진례 B-2BL 공공주택건설사업(행복주택)",
+   "location": "김해진례 공공지원민간임대주택 공급촉진지구내 B-2BL",
+   "values[기정,변경]": {
+    "units": [
+     207,
+     207
+    ],
+    "project_area": [
+     5900,
+     5900
+    ],
+    "site_area": [
+     5900,
+     5900
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2018-997호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703153486820000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-871호",
+   "date": "2023-12-28",
+   "event": "승인취소",
+   "block": "C-1BL",
+   "project": "김해진례 C-1BL 공공주택 건설사업(신혼희망타운)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1211호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703153663932000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-872호",
+   "date": "2023-12-28",
+   "event": "최초승인",
+   "block": "C1BL",
+   "project": "김해진례 C1BL 공동주택 건설사업(공공분양, 분양전환공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     726
+    ],
+    "project_area": [
+     "",
+     33035
+    ],
+    "site_area": [
+     "",
+     33035
+    ],
+    "floor_area": [
+     "",
+     94361.21
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 2,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001703806053662000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-966호",
+   "date": "2024-01-04",
+   "event": "최초승인",
+   "block": "B-1BL",
+   "project": "김해진례 B-1BL 공동주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     382
+    ],
+    "project_area": [
+     "",
+     17289
+    ],
+    "site_area": [
+     "",
+     17289
+    ],
+    "floor_area": [
+     "",
+     51246.29
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001732767849456000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-683호",
+   "date": "2024-12-04",
+   "event": "변경승인",
+   "block": "C1BL",
+   "project": "김해진례지구 C1BL 공공주택 건설사업",
+   "location": "김해시 진례면 송정리 일원 (김해진례지구 C1BL)",
+   "values[기정,변경]": {
+    "units": [
+     726,
+     726
+    ],
+    "project_area": [
+     33035,
+     33035
+    ],
+    "site_area": [
+     33035,
+     33035
+    ],
+    "floor_area": [
+     94618.45,
+     96227.91
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 2, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001733112064007000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-702호",
+   "date": "2024-12-06",
+   "event": "변경승인",
+   "block": "B1BL",
+   "project": "김해진례 B1BL 공동주택 건설사업 (분양전환형 공공임대)",
+   "location": "경상남도 김해시 진례면 송정리 일원 (김해진례지구 내 B1BL)",
+   "values[기정,변경]": {
+    "units": [
+     382,
+     382
+    ],
+    "project_area": [
+     17289,
+     17289
+    ],
+    "site_area": [
+     17289,
+     17289
+    ],
+    "floor_area": [
+     51246.29,
+     52436.26
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-966호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001761196420077000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-612호",
+   "date": "2025-10-28",
+   "event": "변경승인",
+   "block": "B1BL",
+   "project": "(당 초) 김해진례 B1BL 공동주택 건설사업 (분양전환형 공공임대) (변 경) 김해진례 B1BL 공동주택 건설사업 (분양전환공공임대)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     382,
+     382
+    ],
+    "project_area": [
+     17289,
+     17289
+    ],
+    "site_area": [
+     17289,
+     17289
+    ],
+    "floor_area": [
+     52436.26,
+     52012.92
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2024-702호"
+   }
+  }
+ ]
+}

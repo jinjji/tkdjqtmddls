@@ -1,0 +1,186 @@
+{
+ "district": "청양교월2",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "I0000000000000001637738171315000",
+   "notice_no": "국토교통부고시 제2021-1281호",
+   "date": "2021-11-29",
+   "event_type": "최초승인",
+   "district_label": "청양교월2",
+   "block": "",
+   "project_name": "청양교월2 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001637819993728000&tocId=I0000000000000001637738171315000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C%28%EC%B2%AD%EC%96%91%EA%B5%90%EC%9B%942+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+   "target_index": 0,
+   "district": "청양교월2",
+   "project_id": "청양교월2|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001637738171315000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001637738171315000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 등 고시(청양교월2 마을정비형)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(180세대, 6∼9층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 13,546.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001730079598528000",
+   "notice_no": "국토교통부고시 제2024-568호",
+   "date": "2024-10-31",
+   "event_type": "변경승인",
+   "district_label": "청양교월2 마을정비형",
+   "block": "",
+   "project_name": "청양교월2 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730189700787000&tocId=I0000000000000001730079598528000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-568%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "청양교월2",
+   "project_id": "청양교월2|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 180.0,
+     "current_before": 180.0,
+     "current_after": 180.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13546.0,
+     "current_before": 13546.0,
+     "current_after": 13546.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 13546.0,
+     "current_before": 13546.0,
+     "current_after": 13546.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9351.7,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001637738171315000",
+    "notice_no": "국토교통부고시 제2021-1281호",
+    "date": "2021-11-29",
+    "target_index": 0,
+    "district": "청양교월2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001730079598528000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001730079598528000.txt",
+     "lines": [
+      50,
+      51
+     ],
+     "excerpts": [
+      "청양교월2 마을정비형                                                            LH    LH",
+      "청양읍 교월리       13,546.00   13,546.00   (180세대, 6～9층)             고시일 ∼ 고시일 ∼"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001637738171315000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001637738171315000.txt",
+     "lines": [
+      3,
+      19
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 등 고시(청양교월2 마을정비형)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(180세대, 6∼9층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 13,546.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001753677774152000",
+   "target_index": 0,
+   "district": "청양교월2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2025-07-31 승인취소 고시(제2025-423호)는 제2021-1281호와 제2024-568호로 승인된 사업계획을 취소한다고 직접 인용합니다. 취합표의 '인용 없음' 사유는 맞지 않습니다. 직전 적용 승인은 2024-568호(180세대, 사업면적 13,546.00㎡)이므로 그 회차(1회차)를 닫고, 직전 차수(1차) 다음 차수인 2차로 기록합니다.",
+   "basis": "취소 고시가 선행 승인번호를 본문 머리에서 인용하므로 텍스트 인용으로 연결합니다. 취소 대상 사업의 대지위치(충청남도 청양군 청양읍 교월리 97-2번지 일원)와 사업규모(180세대)가 2024-568호 행과 일치합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001730079598528000",
+    "notice_no": "국토교통부고시 제2024-568호",
+    "date": "2024-10-31",
+    "district": "청양교월2",
+    "target_index": 0
+   },
+   "cited_notice_no": "국토교통부고시 제2024-568호",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001753677774152000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001753677774152000.txt",
+     "lines": [
+      1,
+      17
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-423호",
+      " 국토교통부고시 제2021-1281(2021.11.29.)호 및 제2024-568(2024.10.31.)호로 승인 고시된",
+      " 청양교월2 마을정비형 공공주택건설 사업계획에 대하여『공공주택 특별법』제55조에 따라 승인을",
+      "  가. 대 지 위 치 : 충청남도 청양군 청양읍 교월리 97-2번지 일원",
+      "  마. 사 업 규 모 : 아파트 3개동(180세대, 6∼9층) 및 부대․복리시설"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001730079598528000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001730079598528000.txt",
+     "lines": [
+      1,
+      53
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-568호",
+      "청양교월2 마을정비형                                                            LH    LH",
+      "                청양읍 교월리       13,546.00   13,546.00   (180세대, 6～9층)             고시일 ∼ 고시일 ∼",
+      "                청양읍 교월리       13,546.00   13,546.00   (180세대, 6～9층)             고시일 ∼ 고시일 ∼",
+      "               97-2번지 일원                               및 부대복리시설                  `24.12 `28.12"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-423호",
+   "date": "2025-07-31",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001753773886519000&tocId=I0000000000000001753677774152000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-423%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "승인취소",
+   "district_label": "청양교월2",
+   "block": "",
+   "project_name": "청양교월2 마을정비형 공공주택사업",
+   "project_id": "청양교월2|c0"
+  }
+ ]
+}

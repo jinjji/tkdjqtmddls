@@ -1,0 +1,44 @@
+{
+ "district": "대구대곡2",
+ "notice_count": 1,
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "00000000000000001491982365114000",
+   "target_index": 0,
+   "district": "대구대곡2",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
+   "reason": "2017-220은 '건설사업계획 승인' 제목의 최초승인이고, 같은 B-BL 블록의 선행 승인이 카드에 없어 이력을 시작합니다. 본문 지구명 줄은 텍스트 추출이 깨져 있으나 '대구대 2 지개발사업지구'와 '대구광역시 서구 대구대 2지구'로 읽히며, 블록 B-BL, 395세대, 사업면적 18,467㎡, 연면적 43,770.74㎡가 카드 값과 일치합니다.",
+   "basis": "본문 인용과 선행 고시 없음. 최초승인이므로 차수 0. 깨진 지구명·사업명 줄은 블록 표기와 값 줄로 대조해 같은 사업으로 판단. TODO 사유(지구명 또는 값 줄 미확인)는 본문 2~38행에서 해소. 지구명 글자 일부가 깨져 있어 원문 확인 시 재확인 권장.",
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001491982365114000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001491982365114000.txt",
+     "lines": [
+      2,
+      38
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-220호",
+      "                                택                       )             획               곡   B-BL",
+      "  나. 사 업 면 적 : 18,467.00        ㎡",
+      "  라. 연 면 적 : 43,770.74          ㎡",
+      "  마. 사 업 규 모 : 아파 7개동(공공임대리츠 395세대, 8∼15 ) 및 부대 복리시설"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2017-220호",
+   "date": "2017-04-14",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001491982325116000&tocId=00000000000000001491982365114000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-220%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B3%B5%EA%B3%B5%EC%9E%84%EB%8C%80%EB%A6%AC%EC%B8%A0%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EB%8C%80%EA%B3%A12+B-BL%3E%29",
+   "event_type": "최초승인",
+   "district_label": "대구대곡2",
+   "block": "B-BL",
+   "project_name": "대구대 2 지개발사업지구 내 곡       택             공공주 (공공임대리츠) 건설사업 B-BL              택",
+   "project_id": "대구대곡2|B-BL"
+  }
+ ]
+}

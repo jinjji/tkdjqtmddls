@@ -1,0 +1,95 @@
+{
+  "district": "밀양가곡",
+  "records": [
+    {
+      "content_id": "I0000000000000001697615158462000",
+      "target_index": 0,
+      "district": "밀양가곡",
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "reason": "2023-585는 사업개요를 '(변경없음)'으로 두고 사업기간만 바꾼 변경승인이며, 기정 값(104세대, 사업면적·대지 5,978㎡, 연면적 6,081.53㎡)이 2021-1019 변경 후 값과 모두 일치합니다. 본문 인용은 없고 같은 지번(가곡동 662-77 일원)입니다. 변경승인이므로 차수 1에서 2로 올립니다.",
+      "basis": "본문 인용 없음. 세대, 사업면적, 대지면적, 연면적 4개 항목 일치. 2021-1019 표의 연면적 변경 후 값 6,081.53㎡를 확인하여, 카드의 연면적 값 3,309는 행복주택 대지 면적을 잘못 읽은 것으로 판단.",
+      "predecessor": {
+        "content_id": "I0000000000000001628757314429000",
+        "notice_no": "국토교통부고시 제2021-1019호",
+        "date": "2021-08-18",
+        "district": "밀양가곡",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 104,
+          "current_pre": 104,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 5978,
+          "current_pre": 5978,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 5978,
+          "current_pre": 5978,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 6081.53,
+          "current_pre": 6081.53,
+          "match": true
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001697615158462000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001697615158462000.txt",
+          "lines": [
+            1,
+            21
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2023-585호",
+            "3. 사업개요 (변경없음)",
+            "5,978.00㎡",
+            "6,081.53㎡",
+            "행복주택 104세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001628757314429000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001628757314429000.txt",
+          "lines": [
+            4,
+            4
+          ],
+          "excerpts": [
+            "밀양가곡 공공주택건설 사업계획을 변경승인"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001628757314429000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001628757314429000.txt",
+          "lines": [
+            1,
+            29
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2021-1019호",
+            "5,875.00㎡",
+            "5,978.00㎡",
+            "6,081.53㎡",
+            "아파트 1개동(행복주택 104세대, 16층 이하)"
+          ]
+        }
+      ]
+    }
+  ]
+}

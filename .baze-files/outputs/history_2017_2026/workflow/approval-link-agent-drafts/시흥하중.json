@@ -1,0 +1,198 @@
+{
+  "district": "시흥하중",
+  "records": [
+    {
+      "content_id": "I0000000000000001735189507306000",
+      "target_index": 0,
+      "district": "시흥하중",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "본문 인용 없이 기정 세대수 584, 사업면적·대지면적 25,660.00, 연면적 83,091.15가 선행 최초승인(2022-870)의 값과 모두 일치하고 충돌 없음. 변경승인이라 차수 +1.",
+      "basis": "2024-1018 기정 열이 2022-870 값과 동일(584호, 25,660, 25,660, 83,091.15); 같은 블록 A-4BL, 같은 지구(시흥하중).",
+      "predecessor": {
+        "content_id": "I0000000000000001672187192288000",
+        "notice_no": "국토교통부고시 제2022-870호",
+        "date": "2023-01-02",
+        "district": "시흥하중",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_after": 584,
+          "notice_value": 584,
+          "result": "일치"
+        },
+        {
+          "field": "project_area",
+          "predecessor_after": 25660,
+          "notice_value": 25660.0,
+          "result": "일치"
+        },
+        {
+          "field": "site_area",
+          "predecessor_after": 25660,
+          "notice_value": 25660.0,
+          "result": "일치"
+        },
+        {
+          "field": "floor_area",
+          "predecessor_after": 83091.15,
+          "notice_value": 83091.15,
+          "result": "일치"
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001735189507306000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001735189507306000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-1018호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001735189507306000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001735189507306000.txt",
+          "lines": [
+            29,
+            35
+          ],
+          "excerpts": [
+            "나. 사업면적                25,660.00㎡                좌 동",
+            "다. 대지면적                25,660.00㎡                좌 동",
+            "라. 연 면 적               83,091.15㎡              83,821.31㎡          증 730.16㎡",
+            "아파트 11개동(584호, 7∼25층)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001672187192288000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001672187192288000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2022-870호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001672187192288000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001672187192288000.txt",
+          "lines": [
+            15,
+            18
+          ],
+          "excerpts": [
+            "ㅇ 사업면적 : 25,660.00㎡",
+            "ㅇ 연 면 적 : 83,091.15㎡",
+            "ㅇ 사업규모 : 아파트 11개동 (공공분양 390호, 행복주택 194호, 7층∼25층) 및 부대·복리시설"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001756085501618000",
+      "target_index": 0,
+      "district": "시흥하중",
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "reason": "고시 제목이 '(2차) 변경승인'이고, 기정 값(584세대, 25,660, 25,660, 연면적 83,821.31)이 선행 2024-1018의 변경 후 값과 모두 일치하며 충돌 없음. 차수 +1.",
+      "basis": "2025-469 기정 열이 2024-1018 변경 후 값과 동일; 제목 '(2차)'; 같은 블록 A-4BL.",
+      "predecessor": {
+        "content_id": "I0000000000000001735189507306000",
+        "notice_no": "국토교통부고시 제2024-1018호",
+        "date": "2024-12-31",
+        "district": "시흥하중",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_after": 584,
+          "notice_value": 584,
+          "result": "일치"
+        },
+        {
+          "field": "project_area",
+          "predecessor_after": 25660,
+          "notice_value": 25660.0,
+          "result": "일치"
+        },
+        {
+          "field": "site_area",
+          "predecessor_after": 25660,
+          "notice_value": 25660.0,
+          "result": "일치"
+        },
+        {
+          "field": "floor_area",
+          "predecessor_after": 83821.31,
+          "notice_value": 83821.31,
+          "result": "일치"
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001756085501618000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001756085501618000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2025-469호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001756085501618000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001756085501618000.txt",
+          "lines": [
+            6,
+            6
+          ],
+          "excerpts": [
+            "공공주택건설 사업계획(2차) 변경승인(시흥하중지구 A-4BL)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001756085501618000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001756085501618000.txt",
+          "lines": [
+            27,
+            31
+          ],
+          "excerpts": [
+            "나. 사업면적                25,660.00㎡          좌 동",
+            "다. 대지면적                25,660.00㎡          좌 동",
+            "라. 연 면 적               83,821.31㎡        83,797.75㎡   감 23.56㎡"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001735189507306000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001735189507306000.txt",
+          "lines": [
+            33,
+            33
+          ],
+          "excerpts": [
+            "라. 연 면 적               83,091.15㎡              83,821.31㎡          증 730.16㎡"
+          ]
+        }
+      ]
+    }
+  ]
+}

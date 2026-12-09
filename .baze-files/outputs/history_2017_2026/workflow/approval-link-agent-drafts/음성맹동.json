@@ -1,0 +1,143 @@
+{
+  "district": "음성맹동",
+  "records": [
+    {
+      "content_id": "I0000000000000001701844640709000",
+      "target_index": 0,
+      "district": "음성맹동",
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "reason": "2023-750호는 변경승인 고시이며 사업개요가 '변경없음'으로 표기되어 기정 값이 2021-871호 변경 후 값(세대 294, 사업면적 9,394㎡, 대지 9,009.69㎡, 연면적 22,780.28㎡)과 모두 일치한다. 같은 지구·같은 필지(음성군 맹동면 쌍정리 244-3번지 일원)이며 시행자 기정(김현준)도 2021-871 변경 시행자와 일치하고, 본문이 선행 고시를 인용하지 않으나 설명되지 않는 충돌이 없어 변경승인으로 연결한다.",
+      "basis": "본문 인용 없음. 선행(2021-871 변경 후 값)과 본문 값이 전 항목 일치. 차수 1 -> 2 (변경승인). 2020-755 최초 0차, 2020-884 정정, 2021-871 변경 1차 이후의 변경.",
+      "predecessor": {
+        "content_id": "I0000000000000001623718557659000",
+        "notice_no": "국토교통부고시 제2021-871호",
+        "date": "2021-06-18",
+        "district": "음성맹동",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 294,
+          "current_pre": 294,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 9394,
+          "current_pre": 9394,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 9009.69,
+          "current_pre": 9009.69,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 22780.28,
+          "current_pre": 22780.28,
+          "match": true
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001701844640709000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001701844640709000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2023-750호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001701844640709000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001701844640709000.txt",
+          "lines": [
+            9,
+            9
+          ],
+          "excerpts": [
+            "음성맹동 공공주택건설사업(행복주택) - 변경없음"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001701844640709000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001701844640709000.txt",
+          "lines": [
+            11,
+            12
+          ],
+          "excerpts": [
+            "김현준",
+            "이한준"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001701844640709000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001701844640709000.txt",
+          "lines": [
+            14,
+            19
+          ],
+          "excerpts": [
+            "변경없음",
+            "9,394㎡",
+            "9,009.69㎡",
+            "22,780.28㎡",
+            "행복주택 294세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001623718557659000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001623718557659000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2021-871호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001623718557659000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001623718557659000.txt",
+          "lines": [
+            10,
+            11
+          ],
+          "excerpts": [
+            "김현준"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001623718557659000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001623718557659000.txt",
+          "lines": [
+            17,
+            21
+          ],
+          "excerpts": [
+            "9,394㎡",
+            "9,009.69㎡",
+            "22,780.28㎡",
+            "행복주택 294세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

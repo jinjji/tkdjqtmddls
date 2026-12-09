@@ -1,0 +1,88 @@
+{
+ "district": "고양탄현",
+ "labels": [
+  "고양탄현"
+ ],
+ "rows": [
+  {
+   "content_id": "I0000000000000001703814745931000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-1001호",
+   "date": "2024-01-04",
+   "event": "최초승인",
+   "block": "A3BL",
+   "project": "고양탄현 A3BL 공공주택 건설사업(공공분양)",
+   "location": "경기도 고양시 일산서구 탄현동, 일산동 일원 (고양탄현 공공주택지구 내 A3BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     547
+    ],
+    "project_area": [
+     "",
+     21991
+    ],
+    "site_area": [
+     "",
+     21991
+    ],
+    "floor_area": [
+     "",
+     77001.34
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735016404469000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-910호",
+   "date": "2024-12-30",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "고양탄현 A-1BL 공동주택 건설공사 (통합공공임대)",
+   "location": "고양탄현 공공주택지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     715
+    ],
+    "project_area": [
+     "",
+     20518
+    ],
+    "site_area": [
+     "",
+     20518
+    ],
+    "floor_area": [
+     "",
+     69299.62
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001793759353121000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-616호",
+   "date": "2026-11-09",
+   "event": "승인취소",
+   "block": "A-1BL",
+   "project": "고양탄현 A-1BL 공공주택건설사업(통합공공임대)",
+   "location": "",
+   "values[기정,변경]": {},
+   "TODO": "취소 고시가 선행 승인번호를 인용하지 않음"
+  }
+ ]
+}

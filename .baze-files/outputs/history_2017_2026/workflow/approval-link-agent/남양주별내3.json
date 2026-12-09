@@ -1,0 +1,129 @@
+{
+ "district": "남양주별내3",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001515628948580000",
+   "notice_no": "국토교통부고시 제2018-21호",
+   "date": "2018-01-12",
+   "event_type": "최초승인",
+   "district_label": "남양주별내3",
+   "block": "A-24BL",
+   "project_name": "남양주별내3 A-24BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001515628947282000&tocId=00000000000000001515628948580000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-21%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EB%82%A8%EC%96%91%EC%A3%BC%EB%B3%84%EB%82%B43+A-24BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "남양주별내3",
+   "project_id": "남양주별내3|A24",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515628948580000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515628948580000.txt",
+     "lines": [
+      44,
+      61
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인 (남양주별내3 A-24BL)",
+      "마. 사 업 규 모 : 공동주택 5개동(행복주택 872세대, 8~22층) 및 부대시설",
+      "나. 사 업 면 적 : 22,350.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001543797316765000",
+   "target_index": 0,
+   "district": "남양주별내3",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2018-713 본문(A-24BL 변경승인)은 기정·변경 열 없이 사업면적·대지 22,350㎡, 사업규모 872호를 적고 있고, 이는 2018-21 최초승인의 세대·면적 값과 일치합니다. 같은 블록이고 본문 인용은 없으며, 연면적은 55,820.25㎡에서 56,330.93㎡로 바뀐 것으로 설명됩니다. 변경승인이므로 차수 0에서 1로 올립니다.",
+   "basis": "본문 인용 없음. 세대(872), 사업면적(22,350㎡), 대지면적(22,350㎡) 3개 항목이 선행 변경 후 값과 일치하고 충돌 없음. 연면적은 선행 값과 달라 변경 내용으로 처리.",
+   "predecessor": {
+    "content_id": "00000000000000001515628948580000",
+    "notice_no": "국토교통부고시 제2018-21호",
+    "date": "2018-01-12",
+    "district": "남양주별내3",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 872,
+     "current_pre": 872,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 22350,
+     "current_pre": 22350,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 22350,
+     "current_pre": 22350,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 55820.25,
+     "current_pre": 56330.93,
+     "match": null,
+     "note": "본문에 기정 열이 없고 변경 후 값 56,330.93㎡만 기재됨"
+    }
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001543797316765000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797316765000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-713호",
+      "                      공공주택건설 사업계획 변경승인(남양주별내3 A-24BL)",
+      " ㅇ 사 업 면 적 : 22,350.00㎡",
+      " ㅇ 연       면 적 : 56,330.93㎡",
+      " ㅇ 사 업 규 모 : 아파트 5개동(행복주택 872호, 지하1 ～ 지상22층) 및 부대․복리시설 / 12개동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515628948580000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515628948580000.txt",
+     "lines": [
+      43,
+      61
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-21호",
+      "  나. 사 업 면 적 : 22,350.00㎡",
+      "  라. 연 면 적 : 55,820.25㎡",
+      "  마. 사 업 규 모 : 공동주택 5개동(행복주택 872세대, 8~22층) 및 부대시설"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-713호",
+   "date": "2018-12-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543477909012000&tocId=00000000000000001543797316765000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-713%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%82%A8%EC%96%91%EC%A3%BC%EB%B3%84%EB%82%B43+A-24BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "남양주별내3",
+   "block": "A-24BL",
+   "project_name": "남양주별내3 A-24BL 공공주택(행복주택) 건설사업",
+   "project_id": "남양주별내3|A24"
+  }
+ ]
+}

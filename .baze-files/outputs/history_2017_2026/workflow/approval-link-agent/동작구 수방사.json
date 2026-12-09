@@ -1,0 +1,207 @@
+{
+ "district": "동작구 수방사",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "I0000000000000001686117658548000",
+   "notice_no": "국토교통부고시 제2023-295호",
+   "date": "2023-06-12",
+   "event_type": "최초승인",
+   "district_label": "동작구 수방사",
+   "block": "",
+   "project_name": "동작구 수방사 위탁개발사업 (공공주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001686202800247000&tocId=I0000000000000001686117658548000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-295%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%8F%99%EC%9E%91%EA%B5%AC+%EC%88%98%EB%B0%A9%EC%82%AC%29%29",
+   "target_index": 0,
+   "district": "동작구 수방사",
+   "project_id": "동작구 수방사|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001686117658548000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001686117658548000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항 규정에 따라 동작구 수방사 위탁개발사업 공공주택건설 사업계",
+      "556세대 23~35층) 및 부대복리시설",
+      "나. 사 업 면 적 : 24,160.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001721289838829000",
+   "target_index": 0,
+   "district": "동작구 수방사",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2024-389의 기정 값(사업면적 24,160㎡, 대지 20,291㎡, 연면적 87,636.21㎡, 총 556세대)이 2023-295 최초승인 값과 모두 일치하고, 붙임 도로 표가 제2023-295호를 기정 근거로 인용한다. 카드의 세대 263은 공공분양 세대만 잡힌 파싱 오류이며, 본문 총 세대는 556이다.",
+   "basis": "본문 기정 값 대조 + 붙임 표 인용",
+   "predecessor": {
+    "content_id": "I0000000000000001686117658548000",
+    "notice_no": "국토교통부고시 제2023-295호",
+    "date": "2023-06-12",
+    "district": "동작구 수방사",
+    "target_index": 0
+   },
+   "cited_notice_no": "국토교통부고시 제2023-295호",
+   "comparisons": [
+    {
+     "item": "사업면적",
+     "prior": 24160,
+     "this": 24160
+    },
+    {
+     "item": "대지면적",
+     "prior": 20291,
+     "this": 20291
+    },
+    {
+     "item": "연면적",
+     "prior": 87636.21,
+     "this": 87636.21
+    },
+    {
+     "item": "세대",
+     "prior": 556,
+     "this": 556
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001721289838829000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001721289838829000.txt",
+     "lines": [
+      1,
+      20
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-389호",
+      "  나. 사 업 면 적                24,160.00㎡                   24,179.00㎡   증) 19㎡",
+      "  다. 대 지 면 적                   20,291.00㎡                20,095.00㎡   감) 196㎡",
+      "                       556세대 23~35층) 및 부대복리시설"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001721289838829000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001721289838829000.txt",
+     "lines": [
+      173,
+      173
+     ],
+     "excerpts": [
+      "기정 중로                3      A                       72                                 제2023-295호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001686117658548000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001686117658548000.txt",
+     "lines": [
+      1,
+      18
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-295호",
+      "  나. 사 업 면 적 : 24,160.00㎡",
+      "  다. 대 지 면 적 : 20,291.00㎡",
+      "                556세대 23~35층) 및 부대복리시설"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-389호",
+   "date": "2024-07-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001721367135446000&tocId=I0000000000000001721289838829000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-389%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "동작구 수방사",
+   "block": "",
+   "project_name": "동작구 수방사 위탁개발사업 (공공주택)",
+   "project_id": "동작구 수방사|c0"
+  },
+  {
+   "content_id": "I0000000000000001736990970502000",
+   "target_index": 0,
+   "district": "동작구 수방사",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2025-20의 기정 사업면적 24,179㎡와 대지 20,095㎡가 2024-389 변경 후 값과 일치하고, 세대(556)와 연면적(87,636.21㎡)도 충돌이 없다. 본문은 선행 고시번호를 인용하지 않는다. 이번 변경은 사업면적 24,170.60㎡(감 8.40㎡)다.",
+   "basis": "본문 기정 값과 선행 변경 후 값 대조",
+   "predecessor": {
+    "content_id": "I0000000000000001721289838829000",
+    "notice_no": "국토교통부고시 제2024-389호",
+    "date": "2024-07-23",
+    "district": "동작구 수방사",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "item": "사업면적",
+     "prior": 24179,
+     "this": 24170.6
+    },
+    {
+     "item": "대지면적",
+     "prior": 20095,
+     "this": 20095
+    },
+    {
+     "item": "세대",
+     "prior": 556,
+     "this": 556
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001736990970502000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001736990970502000.txt",
+     "lines": [
+      1,
+      19
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-20호",
+      " 나. 사 업 면 적           24,179.00㎡           24,170.60㎡   감) 8.40㎡",
+      " 나. 사 업 면 적           24,179.00㎡           24,170.60㎡   감) 8.40㎡",
+      " 다. 대 지 면 적           20,095.00㎡              좌동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001721289838829000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001721289838829000.txt",
+     "lines": [
+      15,
+      16
+     ],
+     "excerpts": [
+      "  나. 사 업 면 적                24,160.00㎡                   24,179.00㎡   증) 19㎡",
+      "  다. 대 지 면 적                   20,291.00㎡                20,095.00㎡   감) 196㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-20호",
+   "date": "2025-01-21",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001737094977151000&tocId=I0000000000000001736990970502000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-20%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "동작구 수방사",
+   "block": "",
+   "project_name": "동작구 수방사 위탁개발사업 (공공주택)",
+   "project_id": "동작구 수방사|c0"
+  }
+ ]
+}

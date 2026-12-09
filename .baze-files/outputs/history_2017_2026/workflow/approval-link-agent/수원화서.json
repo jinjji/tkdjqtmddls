@@ -1,0 +1,207 @@
+{
+ "district": "수원화서",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001609288020601000",
+   "notice_no": "국토교통부고시 제2020-1128호",
+   "date": "2020-12-31",
+   "event_type": "최초승인",
+   "district_label": "수원화서",
+   "block": "",
+   "project_name": "수원화서 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020601000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1128%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C%28%EC%88%98%EC%9B%90%ED%99%94%EC%84%9C%29",
+   "target_index": 0,
+   "district": "수원화서",
+   "project_id": "수원화서|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288020601000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020601000.txt",
+     "lines": [
+      40,
+      60
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면고시(수원화서)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 500세대, 29층 이하) 및 부대‧복리시설, 수익시설,",
+      "ㅇ 사 업 면 적 : 7,864.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001700723965790000",
+   "notice_no": "국토교통부고시 제2023-690호",
+   "date": "2023-11-28",
+   "event_type": "변경승인",
+   "district_label": "수원화서",
+   "block": "",
+   "project_name": "수원화서 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001700799884164000&tocId=I0000000000000001700723965790000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-690%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%88%98%EC%9B%90%ED%99%94%EC%84%9C%29%29",
+   "target_index": 0,
+   "district": "수원화서",
+   "project_id": "수원화서|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 500.0,
+     "current_before": 500.0,
+     "current_after": 500.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7864.0,
+     "current_before": 7864.0,
+     "current_after": 7864.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7864.0,
+     "current_before": 7864.0,
+     "current_after": 7864.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 48165.74,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609288020601000",
+    "notice_no": "국토교통부고시 제2020-1128호",
+    "date": "2020-12-31",
+    "target_index": 0,
+    "district": "수원화서"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001700723965790000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001700723965790000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항에 따라 수원화서 지구의 공공주택건설(행복주택)",
+      "수원화서 공공주택                               택 500세대, 29층 이             ‘2020.12. ‘2020.12",
+      "건설사업(행복주              7,864.00 7,864.00 하) 및 부대‧복리시설,                 ∼         ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609288020601000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020601000.txt",
+     "lines": [
+      40,
+      60
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면고시(수원화서)",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 500세대, 29층 이하) 및 부대‧복리시설, 수익시설,",
+      "ㅇ 사 업 면 적 : 7,864.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001785110501647000",
+   "target_index": 0,
+   "district": "수원화서",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2026-404호는 수원화서 행복주택 변경승인이다. 기정 값인 대지면적 7,864㎡와 세대 500호, 기정 사업기간 종료 2027.11은 2023-690호 변경 후 상태와 일치한다. 2023-690호는 대표자와 사업기간만 바꾸고 세대 500·대지 7,864㎡를 유지했다. 2026-404호는 대지면적 7,864→7,592.10㎡, 연면적 48,165.74→44,833.02㎡, 세대 500→450으로 바꾼다. 선행 고시번호 인용은 없으나 직전 변경이 2023-690호이고 기정 값과 충돌이 없어 2023-690호를 선행으로 연결하며 차수는 2가 된다.",
+   "basis": "본문 인용 없음. 2023-690호(카드 행 content I0000000000000001700723965790000, 변경승인 order 1)와 기정 값 대조: 대지면적·세대·기정 사업기간 종료일 일치. 2023-690호 본문에는 연면적이 없어 연면적은 기정 값으로 대조하지 않았다.",
+   "predecessor": {
+    "content_id": "I0000000000000001700723965790000",
+    "notice_no": "국토교통부고시 제2023-690호",
+    "date": "2023-11-28",
+    "district": "수원화서",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "site_area",
+     "predecessor_post": 7864,
+     "current_pre": 7864,
+     "match": true
+    },
+    {
+     "field": "units",
+     "predecessor_post": 500,
+     "current_pre": 500,
+     "match": true
+    },
+    {
+     "field": "project_period_end",
+     "predecessor_post": "2027.11",
+     "current_pre": "2027.11",
+     "match": true
+    }
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001785110501647000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001785110501647000.txt",
+     "lines": [
+      34,
+      52
+     ],
+     "excerpts": [
+      "  나.대지면적              7,864.00㎡               7,592.10㎡          감)271.90㎡",
+      "  나.대지면적              7,864.00㎡               7,592.10㎡          감)271.90㎡",
+      "               500세대, 지하1층, 29층 이하),   450세대, 지하1층, 27층 이하),",
+      "               500세대, 지하1층, 29층 이하),   450세대, 지하1층, 27층 이하),",
+      "  아.사업기간       사업승인 고시일 ～ 2027.11.      사업승인 고시일 ～ 2029.12.",
+      "  아.사업기간       사업승인 고시일 ～ 2027.11.      사업승인 고시일 ～ 2029.12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001700723965790000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001700723965790000.txt",
+     "lines": [
+      1,
+      22
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-690호",
+      "수원화서 공공주택                               택 500세대, 29층 이             ‘2020.12. ‘2020.12",
+      "건설사업(행복주              7,864.00 7,864.00 하) 및 부대‧복리시설,                 ∼         ∼",
+      "택)                                      수익시설, 공공편익시                ‘2023.11. ‘2027.11."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2026-404호",
+   "date": "2026-07-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001785224913094000&tocId=I0000000000000001785110501647000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-404%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EA%B3%A0%EC%8B%9C%28%EC%88%98%EC%9B%90%ED%99%94%EC%84%9C%29%29",
+   "event_type": "변경승인",
+   "district_label": "수원화서",
+   "block": "",
+   "project_name": "수원화서 공공주택 건설사업(행복주택)",
+   "project_id": "수원화서|c0"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "district": "충북옥천",
+ "records": [
+  {
+   "content_id": "I0000000000000001663289451438000",
+   "target_index": 0,
+   "district": "충북옥천",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2022-527은 충북옥천 마을정비형 공공주택사업의 변경승인입니다. 본문 기정값(사업면적·대지면적 4,386.40㎡, 연면적 4,130.54㎡, 영구임대 34세대와 국민임대 36세대 합계 70세대, 사업기간 종료 2022.12.)이 최초승인 2019-931의 적용값과 모두 일치합니다. 원문 블록 표기는 없지만 주소(금구리 72-3번지 일원)와 사업명이 같고 같은 지구에 다른 사업이 없어 같은 사업입니다. 연면적 4,130.54 -> 4,099.76(감 30.78)과 사업기간 종료 2022.12. -> 2025.01.은 본문 변경표와 변경 항목에 명시되어 있어 변경승인으로 차수 0 -> 1로 연결합니다.",
+   "basis": "블록 표기 없음. 주소·사업명·기정 면적·연면적·세대·사업기간 시작 기준으로 2019-931과 같은 단일 사업 확인. 원문 변경표로 변경 항목 확인.",
+   "predecessor": {
+    "content_id": "00000000000000001577753807289000",
+    "notice_no": "국토교통부고시 제2019-931호",
+    "date": "2020-01-02",
+    "district": "충북옥천",
+    "target_index": 0
+   },
+   "comparisons": [
+    {"field": "project_area", "predecessor_post": 4386.4, "current_pre": 4386.4, "match": true},
+    {"field": "floor_area", "predecessor_post": 4130.54, "current_pre": 4130.54, "match": true},
+    {"field": "units", "predecessor_post": 70, "current_pre": 70, "match": true},
+    {"field": "period_end", "predecessor_post": "2022.12", "current_pre": "2022.12", "match": true}
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001663289451438000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001663289451438000.txt",
+     "lines": [1, 7],
+     "excerpts": ["◉국토교통부고시 제2022-527호", "충북옥천 마을정비형 공공주택사업"]
+    },
+    {
+     "content_id": "I0000000000000001663289451438000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001663289451438000.txt",
+     "lines": [16, 23],
+     "excerpts": ["금구리 72-3번지 일원", "4,386.40", "4,130.54", "4,099.76"]
+    },
+    {
+     "content_id": "I0000000000000001663289451438000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001663289451438000.txt",
+     "lines": [33, 34],
+     "excerpts": ["사업승인 고시일 ～ 2022. 12.", "사업승인 고시일 ～ 2025. 01."]
+    },
+    {
+     "content_id": "00000000000000001577753807289000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753807289000.txt",
+     "lines": [2, 20],
+     "excerpts": ["◉국토교통부고시제2019-931호", "금구리 72-3번지 일원", "4,386.40㎡", "영구임대 34세대, 국민임대 36세대", "사업승인고시일 ～ 2022. 12."]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001683679522690000",
+   "target_index": 0,
+   "district": "충북옥천",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "2023-247은 충북옥천 마을정비형 공공주택사업(영구·국민임대)의 변경승인입니다. 기정 사업면적·대지면적 4,386.40㎡, 기정 연면적 4,099.76㎡, 기정 사업기간 종료 2025.01.이 2022-527의 변경 후 값과 일치하고, 세대(영구임대 34, 국민임대 36)와 주소(금구리 72-3번지 일원)도 같습니다. 사업명의 '(영구·국민임대)' 부기는 같은 사업의 용도 표기이며 연면적 4,099.76 -> 4,157.91(증 58.15)과 사업기간 종료 2025.01. -> 2025.06.은 본문 변경표에 명시되어 있습니다. 기정 시행자 대표자 표기(김현준)는 2022-527 변경 후 표기(직무대행 이정관)와 다르지만 면적·연면적·세대·사업기간 비교 대상이 아니므로 판정에 영향을 주지 않았습니다. 차수 1 -> 2로 연결합니다.",
+   "basis": "본문 인용 없음. 주소·기정 면적·연면적·세대·사업기간이 2022-527 변경 후 값과 일치. 대표자 표기 차이는 비교 항목 밖으로 기록만 남김.",
+   "predecessor": {
+    "content_id": "I0000000000000001663289451438000",
+    "notice_no": "국토교통부고시 제2022-527호",
+    "date": "2022-09-21",
+    "district": "충북옥천",
+    "target_index": 0
+   },
+   "comparisons": [
+    {"field": "project_area", "predecessor_post": 4386.4, "current_pre": 4386.4, "match": true},
+    {"field": "floor_area", "predecessor_post": 4099.76, "current_pre": 4099.76, "match": true},
+    {"field": "units", "predecessor_post": 70, "current_pre": 70, "match": true},
+    {"field": "period_end", "predecessor_post": "2025.01", "current_pre": "2025.01", "match": true}
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001683679522690000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001683679522690000.txt",
+     "lines": [1, 7],
+     "excerpts": ["◉국토교통부고시 제2023-247호", "충북옥천 마을정비형 공공주택사업(영구·국민임대)"]
+    },
+    {
+     "content_id": "I0000000000000001683679522690000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001683679522690000.txt",
+     "lines": [24, 36],
+     "excerpts": ["4,386.40", "4,099.76", "4,157.91", "영구임대 34세대, 국민임대 36세대", "사업승인 고시일 ～ 2025. 01.", "사업승인 고시일 ～ 2025. 06."]
+    },
+    {
+     "content_id": "I0000000000000001663289451438000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001663289451438000.txt",
+     "lines": [23, 34],
+     "excerpts": ["4,099.76", "사업승인 고시일 ～ 2025. 01."]
+    }
+   ]
+  }
+ ]
+}

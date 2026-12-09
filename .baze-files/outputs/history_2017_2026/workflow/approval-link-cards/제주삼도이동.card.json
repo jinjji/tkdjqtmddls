@@ -1,0 +1,262 @@
+{
+ "district": "제주삼도이동",
+ "labels": [
+  "제주삼도이동"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001577753806680000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-906호",
+   "date": "2020-01-02",
+   "event": "최초승인",
+   "block": "H-1BL",
+   "project": "제주삼도이동 H-1BL 공공주택건설사업(행복주택)",
+   "location": "제주특별자치도 제주시 삼도이동 1172-3등 4필지",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     60
+    ],
+    "project_area": [
+     "",
+     1582
+    ],
+    "site_area": [
+     "",
+     1582
+    ],
+    "floor_area": [
+     "",
+     4082.06
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001577753806728000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-907호",
+   "date": "2020-01-02",
+   "event": "최초승인",
+   "block": "H-2BL",
+   "project": "제주삼도이동 H-2BL 공공주택건설사업(행복주택)",
+   "location": "제주특별자치도 제주시 삼도이동 1179-4",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     38
+    ],
+    "project_area": [
+     "",
+     844
+    ],
+    "site_area": [
+     "",
+     844
+    ],
+    "floor_area": [
+     "",
+     2048.1
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001609217115348000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1082호",
+   "date": "2020-12-30",
+   "event": "변경승인",
+   "block": "H-1",
+   "project": "제주삼도이동 H-1 행복주택 건설사업",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     60,
+     54
+    ],
+    "project_area": [
+     1582,
+     1582
+    ],
+    "site_area": [
+     1582,
+     1582
+    ],
+    "floor_area": [
+     4082.06,
+     3639.44
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-906호"
+   }
+  },
+  {
+   "content_id": "00000000000000001609217115385000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1083호",
+   "date": "2020-12-30",
+   "event": "변경승인",
+   "block": "H-2",
+   "project": "제주삼도이동 H-2 행복주택 건설사업",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     38,
+     34
+    ],
+    "project_area": [
+     844,
+     844
+    ],
+    "site_area": [
+     844,
+     844
+    ],
+    "floor_area": [
+     2048.1,
+     1919.43
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-907호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001655969841460000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2022-371호",
+   "date": "2022-06-28",
+   "event": "변경승인",
+   "block": "H-1BL",
+   "project": "제주삼도이동 H-1BL 공공주택 건설사업(행복주택)",
+   "location": "제주특별자치도 제주시 삼도이동 1172-3번지 등 4필지",
+   "values[기정,변경]": {
+    "units": [
+     54,
+     54
+    ],
+    "project_area": [
+     1582,
+     1582
+    ],
+    "site_area": [
+     1582,
+     1582
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2020-1082호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001655969841460000",
+   "target_index": 1,
+   "notice_no": "국토교통부고시 제2022-371호",
+   "date": "2022-06-28",
+   "event": "변경승인",
+   "block": "H-2BL",
+   "project": "제주삼도이동 H-2BL 공공주택 건설사업(행복주택)",
+   "location": "제주특별자치도 제주시 삼도이동 1179-4",
+   "values[기정,변경]": {
+    "units": [
+     34,
+     34
+    ],
+    "project_area": [
+     844,
+     844
+    ],
+    "site_area": [
+     844,
+     844
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2020-1083호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001700722956870000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-685호",
+   "date": "2023-11-28",
+   "event": "변경승인",
+   "block": "H-1",
+   "project": "제주삼도이동 H-1 행복주택 건설사업",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     54,
+     54
+    ],
+    "project_area": [
+     1582,
+     1573.4
+    ],
+    "site_area": [
+     1582,
+     1573.4
+    ],
+    "floor_area": [
+     3639.44,
+     3639.44
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001700723142202000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-686호",
+   "date": "2023-11-28",
+   "event": "변경승인",
+   "block": "H-2",
+   "project": "제주삼도이동 H-2 행복주택 건설사업",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     34,
+     34
+    ],
+    "project_area": [
+     844,
+     854.1
+    ],
+    "site_area": [
+     844,
+     854.1
+    ],
+    "floor_area": [
+     1919.43,
+     1919.43
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

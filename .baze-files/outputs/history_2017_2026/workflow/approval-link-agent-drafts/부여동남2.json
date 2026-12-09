@@ -1,0 +1,53 @@
+{
+ "district": "부여동남2",
+ "records": [
+  {
+   "content_id": "I0000000000000001682471924767000",
+   "target_index": 0,
+   "district": "부여동남2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2023-224호는 부여동남2 마을정비형 사업의 변경승인이며, 사업명·대지위치(동남리 62번지 일원)·사업면적 15,094㎡·대지면적 15,094㎡·연면적 9,222.91㎡·사업규모(행복주택 50세대, 국민임대 100세대)가 2020-1113호와 모두 같다. 본문 블록 표기는 없지만 같은 지구에 이 사업 외 다른 블록 행이 없고, 2020-1113호 별첨3 획지표도 1BL 단일 블록이므로 같은 사업으로 본다. 변경 내용은 사업시행자 대표자와 사업기간(2023.12→2026.12)이다.",
+   "basis": "본문 인용 없음. 2020-1113호(카드 행 content 00000000000000001609121315670000, 1BL)와 값 대조: 사업면적·대지면적·연면적·세대 일치, 변경 항목은 사업시행자와 사업기간으로 본문에 명시. 블록 없음은 사업명 동일·단일 블록 근거로 보완.",
+   "predecessor": {
+    "content_id": "00000000000000001609121315670000",
+    "notice_no": "국토교통부고시 제2020-1113호",
+    "date": "2020-12-29",
+    "district": "부여동남2",
+    "target_index": 0
+   },
+   "comparisons": [
+    {"field": "project_name", "predecessor_post": "부여동남2 마을정비형 공공주택사업", "current_pre": "부여동남2 마을정비형 공공주택사업", "match": true},
+    {"field": "project_area", "predecessor_post": 15094, "current_pre": 15094, "match": true},
+    {"field": "site_area", "predecessor_post": 15094, "current_pre": 15094, "match": true},
+    {"field": "floor_area", "predecessor_post": 9222.91, "current_pre": 9222.91, "match": true},
+    {"field": "units", "predecessor_post": 150, "current_pre": 150, "match": true}
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001682471924767000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001682471924767000.txt",
+     "lines": [1, 40],
+     "excerpts": ["◉국토교통부고시 제2023-224호", "부여동남2 마을정비형 공공주택사업", "3. 사업개요 (변경없음)", "15,094", "9,222.91", "(변경) 사업승인 고시일 ～ 2026. 12."]
+    },
+    {
+     "content_id": "00000000000000001609121315670000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315670000.txt",
+     "lines": [12, 39],
+     "excerpts": ["◉국토교통부고시제2020-1113호", "1. 사 업 명 : 부여동남2 마을정비형 공공주택사업", "15,094.00㎡", "9,222.91㎡", "행복주택 50세대, 국민임대 100세대"]
+    },
+    {
+     "content_id": "00000000000000001609121315670000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315670000.txt",
+     "lines": [163, 163],
+     "excerpts": ["1BL"]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "district": "천안 동남구청사부지도시재생사업",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001507773128892000",
+   "notice_no": "국토교통부고시 제2017-664호",
+   "date": "2017-10-13",
+   "event_type": "최초승인",
+   "district_label": "천안 동남구청사부지 도시재생사업",
+   "block": "2BL",
+   "project_name": "천안 동남구청사부지 도시재생사업 2BL 주상복합 건설사업(국민주택) 48",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001507773096786000&tocId=00000000000000001507773128892000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-664%ED%98%B8%28%EA%B5%AD%EB%AF%BC%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%B2%9C%EC%95%88+%EB%8F%99%EB%82%A8%EA%B5%AC%EC%B2%AD%EC%82%AC%EB%B6%80%EC%A7%80+%EB%8F%84%EC%8B%9C%EC%9E%AC%EC%83%9D%EC%82%AC%EC%97%85+2BL%3E%29",
+   "target_index": 0,
+   "district": "천안 동남구청사부지도시재생사업",
+   "project_id": "천안 동남구청사부지도시재생사업|2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001507773128892000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001507773128892000.txt",
+     "lines": [
+      36,
+      53
+     ],
+     "excerpts": [
+      "국민주택 건설사업계획승인(천안 동남구청사부지 도시재생사업 2BL)",
+      "마. 사 업 규 모 : 아파트 3개동(국민주택 451세대, 44층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 8,718.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001522887560380000",
+   "target_index": 0,
+   "district": "천안 동남구청사부지도시재생사업",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "2018-205는 2017-664(최초승인, 2017.10.13.) 뒤의 변경승인이지만, 선행 적용값과 비교하면 사업면적 8,718.00 -> 8,812.00㎡, 연면적 73,081.40 -> 77,143.79㎡, 사업기간 종료 2020.09 -> 2021.04가 모두 달라지는데 본문에 기정표나 변경 사유, 선행 고시 인용이 없습니다. 세대수 451과 시작월 2014.05만 일치하므로 설명되지 않는 면적·사업기간 차이로 보류합니다.",
+   "basis": "본문 인용 없음. 세대수(451세대)와 사업기간 시작월만 일치. 사업면적·연면적·사업기간 종료월 차이는 본문에서 설명되지 않음.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2017-664호",
+     "date": "2017-10-13",
+     "relation": "직전 최초승인(카드 행, 이력 시작 0차)"
+    }
+   ],
+   "followup": "2018-205 관보 원문(2018.04.06. 제19230호)에서 기정 사업면적·연면적·사업기간 표기와 변경 사유가 있는지 확인합니다. 설명이 나오면 2017-664와 대조해 재판정하고, 없으면 보류를 유지합니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001522887560380000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522887560380000.txt",
+     "lines": [
+      41,
+      62
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-205호",
+      " 나. 사 업 면 적 : 8,812.00㎡",
+      " 마. 사 업 규 모 : 아파트 3개동(국민주택 451세대, 47층) 및 부대․복리시설",
+      "5. 사업기간 : 2014. 05. ～ 2021. 04."
+     ]
+    },
+    {
+     "content_id": "00000000000000001507773128892000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001507773128892000.txt",
+     "lines": [
+      35,
+      56
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-664호",
+      "  나. 사 업 면 적 : 8,718.00㎡",
+      "  라. 연 면 적 : 73,081.40㎡",
+      "5. 사업기간 : 2014. 05. ～ 2020. 09."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-205호",
+   "date": "2018-04-06",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001522887559366000&tocId=00000000000000001522887560380000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-205%ED%98%B8%28%EA%B5%AD%EB%AF%BC%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%B2%9C%EC%95%88+%EB%8F%99%EB%82%A8%EA%B5%AC%EC%B2%AD%EC%82%AC%EB%B6%80%EC%A7%80%EB%8F%84%EC%8B%9C%EC%9E%AC%EC%83%9D%EC%82%AC%EC%97%85+2BL%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "천안 동남구청사부지도시재생사업",
+   "block": "2BL",
+   "project_name": "천안 동남구청사부지 도시재생사업 2BL 주상복합 건설사업(국민주택)",
+   "project_id": "천안 동남구청사부지도시재생사업|2BL"
+  },
+  {
+   "content_id": "00000000000000001526878804324000",
+   "target_index": 0,
+   "district": "천안 동남구청사부지도시재생사업",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "reason": "2018-289는 2018-205를 명시 인용하고 그 사업개요와 사업기간을 정정하는 정정고시입니다. 본문 사업면적 8,812.00㎡, 연면적 77,143.79㎡, 세대 451, 사업기간 2014.05.~2021.04.가 인용 대상과 같아 정정 대상은 2018-205로 특정됩니다. 정정은 차수를 유지하지만 선행 2018-205가 보류 상태라 회차와 차수는 비워 둡니다.",
+   "basis": "본문 인용(국토교통부 고시 제2018-205호)과 정정 대상 항목 대조. 면적·연면적·세대·사업기간이 인용 고시와 동일하며 정정은 의제처리 누락 보완.",
+   "predecessor": {
+    "content_id": "00000000000000001522887560380000",
+    "notice_no": "국토교통부고시 제2018-205호",
+    "date": "2018-04-06",
+    "district": "천안 동남구청사부지도시재생사업",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 8812,
+     "current_pre": 8812,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 77143.79,
+     "current_pre": 77143.79,
+     "match": true
+    },
+    {
+     "field": "units",
+     "predecessor_post": 451,
+     "current_pre": 451,
+     "match": true
+    },
+    {
+     "field": "period",
+     "predecessor_post": "2014.05~2021.04",
+     "current_pre": "2014.05~2021.04",
+     "match": true
+    }
+   ],
+   "cited_notice_no": "국토교통부고시 제2018-205호",
+   "evidence": [
+    {
+     "content_id": "00000000000000001526878804324000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001526878804324000.txt",
+     "lines": [
+      39,
+      61
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-289호",
+      "국토교통부 고시 제2018-205호(2018.04.02.)로 사업승인 고시된 천안 동남구청사부지 도시재생사업",
+      "     나. 사 업 면 적 : 8,812.00㎡",
+      "5. 사업기간 : 2014. 05. ～ 2021. 04."
+     ]
+    },
+    {
+     "content_id": "00000000000000001522887560380000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001522887560380000.txt",
+     "lines": [
+      41,
+      56
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-205호",
+      " 나. 사 업 면 적 : 8,812.00㎡",
+      " 마. 사 업 규 모 : 아파트 3개동(국민주택 451세대, 47층) 및 부대․복리시설"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-289호",
+   "date": "2018-05-23",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001526878803728000&tocId=00000000000000001526878804324000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-289%ED%98%B8%28%EA%B5%AD%EB%AF%BC%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%EC%A4%91%EC%A0%95%EC%A0%95%E3%80%88%EC%B2%9C%EC%95%88+%EB%8F%99%EB%82%A8%EA%B5%AC%EC%B2%AD%EC%82%AC%EB%B6%80%EC%A7%80%EB%8F%84%EC%8B%9C%EC%9E%AC%EC%83%9D%EC%82%AC%EC%97%85+2BL%E3%80%89%29",
+   "event_type": "정정고시",
+   "district_label": "천안 동남구청사부지도시재생사업",
+   "block": "2BL",
+   "project_name": "천안 동남구청사부지 도시재생사업 2BL 주상복합 건설사업(국민주택)",
+   "project_id": "천안 동남구청사부지도시재생사업|2BL"
+  }
+ ]
+}

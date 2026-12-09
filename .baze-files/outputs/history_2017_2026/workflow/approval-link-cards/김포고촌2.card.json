@@ -1,0 +1,152 @@
+{
+ "district": "김포고촌2",
+ "labels": [
+  "김포고촌2"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001577753806220000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-892호",
+   "date": "2020-01-02",
+   "event": "최초승인",
+   "block": "A2BL",
+   "project": "김포고촌2 A2BL 공공주택건설사업(행복주택)",
+   "location": "김포고촌2 A2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     385
+    ],
+    "project_area": [
+     "",
+     12648
+    ],
+    "site_area": [
+     "",
+     12648
+    ],
+    "floor_area": [
+     "",
+     25434.57
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "김포고촌2 A-2BL 공공주택 건설사업(행복주택)",
+   "location": "경기도 김포시 고촌읍 일원",
+   "values[기정,변경]": {
+    "units": [
+     385,
+     385
+    ],
+    "project_area": [
+     12648,
+     12648
+    ],
+    "site_area": [
+     12648,
+     12648
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-892호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703813487931000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-995호",
+   "date": "2024-01-04",
+   "event": "최초승인",
+   "block": "A1BL",
+   "project": "김포고촌2 A1BL 공공주택 건설사업",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     350
+    ],
+    "project_area": [
+     "",
+     24067
+    ],
+    "site_area": [
+     "",
+     24067
+    ],
+    "floor_area": [
+     "",
+     59883.6
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001726183891003000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-492호",
+   "date": "2024-09-23",
+   "event": "승인취소",
+   "block": "A2BL",
+   "project": "김포고촌2 A2BL 공공주택건설사업(행복주택)",
+   "location": "",
+   "values[기정,변경]": {},
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2021-931호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001734572011365000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-836호",
+   "date": "2024-12-26",
+   "event": "변경승인",
+   "block": "A1BL",
+   "project": "김포고촌2 A1BL 공공주택 조성사업(공공분양/통합공공임대)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     350,
+     350
+    ],
+    "project_area": [
+     24067,
+     24067
+    ],
+    "site_area": [
+     24067,
+     24067
+    ],
+    "floor_area": [
+     59883.6,
+     59551.55
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  }
+ ]
+}

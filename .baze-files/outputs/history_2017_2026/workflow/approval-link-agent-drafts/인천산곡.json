@@ -1,0 +1,122 @@
+{
+  "district": "인천산곡",
+  "records": [
+    {
+      "content_id": "I0000000000000001762822661751000",
+      "target_index": 0,
+      "district": "인천산곡",
+      "status": "연결",
+      "cycle": 1,
+      "order": 4,
+      "reason": "2025-653호는 인천산곡 경미한 변경 고시로, 기정 사업면적 9,887.30㎡, 대지면적 9,839.30㎡, 세대 400이 2025-399호 변경승인 후 값(9,887.30㎡, 9,839.30㎡, 400세대)과 일치한다. 같은 지구·같은 사업(인천산곡 공공주택, 부평구 산곡동 70-8번지 외 2필지)이며, 본문이 선행 고시를 인용하지 않으나 설명되지 않는 충돌이 없다. 경미한 변경이므로 차수는 유지(4차)한다.",
+      "basis": "본문 인용 없음. 기정 값과 2025-399 변경 후 값 일치. 변경 후 사업면적 9,797.30㎡·대지 9,797.30㎡(감 90·42)만 변경. 경미한 변경은 차수 유지.",
+      "predecessor": {
+        "content_id": "I0000000000000001752651949881000",
+        "notice_no": "국토교통부고시 제2025-399호",
+        "date": "2025-07-21",
+        "district": "인천산곡",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 400,
+          "current_pre": 400,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 9887.3,
+          "current_pre": 9887.3,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 9839.3,
+          "current_pre": 9839.3,
+          "match": true
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001762822661751000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001762822661751000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2025-653호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001762822661751000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001762822661751000.txt",
+          "lines": [
+            27,
+            29
+          ],
+          "excerpts": [
+            "9,887.30",
+            "9,797.30",
+            "9,839.30"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001762822661751000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001762822661751000.txt",
+          "lines": [
+            31,
+            31
+          ],
+          "excerpts": [
+            "19,029.67"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001762822661751000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001762822661751000.txt",
+          "lines": [
+            35,
+            35
+          ],
+          "excerpts": [
+            "400세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001752651949881000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001752651949881000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2025-399호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001752651949881000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001752651949881000.txt",
+          "lines": [
+            32,
+            36
+          ],
+          "excerpts": [
+            "인천산곡 공공주택",
+            "9,887.30",
+            "9,839.30",
+            "400세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

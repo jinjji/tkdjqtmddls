@@ -1,0 +1,269 @@
+{
+ "district": "철원철원",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806809000",
+   "notice_no": "국토교통부고시 제2019-910호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "철원철원",
+   "block": "",
+   "project_name": "철원철원 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806809000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-910%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%B2%A0%EC%9B%90%EC%B2%A0%EC%9B%90+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "철원철원",
+   "project_id": "철원철원|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806809000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806809000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(철원철원 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 90세대, 9층 이하) 및 공공청사(보건지소)",
+      "ㅇ 사 업 면 적 : 3,516.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001640838441181000",
+   "notice_no": "국토교통부고시 제2021-1508호",
+   "date": "2022-01-04",
+   "event_type": "변경승인",
+   "district_label": "철원철원",
+   "block": "",
+   "project_name": "철원철원 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001640932863034000&tocId=I0000000000000001640838441181000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B2%A0%EC%9B%90%EC%B2%A0%EC%9B%90+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "철원철원",
+   "project_id": "철원철원|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 90.0,
+     "current_before": 90.0,
+     "current_after": 90.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3516.0,
+     "current_before": 3516.0,
+     "current_after": 3519.7
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3516.0,
+     "current_before": 3516.0,
+     "current_after": 3519.7
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 5932.24,
+     "current_before": 5932.24,
+     "current_after": 6650.54
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753806809000",
+    "notice_no": "국토교통부고시 제2019-910호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "철원철원"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001640838441181000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640838441181000.txt",
+     "lines": [
+      3,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(철원철원 행복주택)",
+      "(행복주택 90세대, 지하1층~지상9층) 및 부   (행복주택 90세대, 지하1층~지상12층 이하)",
+      "나. 사업면적(㎡)                 3,516.00                     3,519.70            증 3.70"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806809000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806809000.txt",
+     "lines": [
+      11,
+      25
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(철원철원 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 90세대, 9층 이하) 및 공공청사(보건지소)",
+      "ㅇ 사 업 면 적 : 3,516.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001732767622723000",
+   "notice_no": "국토교통부고시 제2024-682호",
+   "date": "2024-12-04",
+   "event_type": "변경승인",
+   "district_label": "철원철원",
+   "block": "",
+   "project_name": "철원철원 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733126610344000&tocId=I0000000000000001732767622723000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-682%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "철원철원",
+   "project_id": "철원철원|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 90.0,
+     "current_before": 90.0,
+     "current_after": 90.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3519.7,
+     "current_before": 3519.7,
+     "current_after": 3519.7
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3519.7,
+     "current_before": 3519.7,
+     "current_after": 3519.7
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6650.54,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001640838441181000",
+    "notice_no": "국토교통부고시 제2021-1508호",
+    "date": "2022-01-04",
+    "target_index": 0,
+    "district": "철원철원"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001732767622723000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001732767622723000.txt",
+     "lines": [
+      2,
+      22
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 철원철원 등 2개소 공공주택건설 사업계획을 변경승인",
+      "철원철원                                       90세대, 12층) 및",
+      "화지리 45-5번지   3,519.70   3,519.70                  LH 김현준   LH 이한준   고시일~       고시일~"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001640838441181000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001640838441181000.txt",
+     "lines": [
+      3,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(철원철원 행복주택)",
+      "(행복주택 90세대, 지하1층~지상9층) 및 부   (행복주택 90세대, 지하1층~지상12층 이하)",
+      "나. 사업면적(㎡)                 3,516.00                     3,519.70            증 3.70"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001748405476488000",
+   "target_index": 0,
+   "district": "철원철원",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2025-06-02 변경승인(제2025-276호)입니다. 기정 사업면적·대지면적 3,519.70㎡, 90세대, 사업기간 2025.06이 선행 2024-682호 변경승인 적용값과 일치합니다. 이번 변경으로 사업면적·대지면적은 3,484.6㎡, 연면적은 6,721.67㎡가 됩니다. 본문에는 선행 고시번호 인용이 없어 값 대조로 연결하며, 선행이 2차이므로 이번 행은 3차입니다.",
+   "basis": "같은 지구(철원철원, 강원도 철원군 화지리 45-5번지 일원)의 단일 블록 행을 대상으로 하고 다른 사업 행과 섞지 않았습니다. 기정 사업면적·대지면적·사업기간이 선행 적용값과 일치하고 충돌하는 값이 없습니다. 연면적 기정값 6,650.54㎡는 2024-682호 본문에 없어 비교하지 않았습니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001732767622723000",
+    "notice_no": "국토교통부고시 제2024-682호",
+    "date": "2024-12-04",
+    "district": "철원철원",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001748405476488000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001748405476488000.txt",
+     "lines": [
+      1,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-276호",
+      "1. 사 업 명 : 철원철원 행복주택 건설사업",
+      "  나. 사업면적(㎡)               3,519.70       3,484.6      감 35.1",
+      "  라. 연 면 적(㎡)              6,650.54       6,721.67     증 71.13",
+      "                     (행복주택 90세대,"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001732767622723000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001732767622723000.txt",
+     "lines": [
+      1,
+      22
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-682호",
+      "  철원철원                                       90세대, 12층) 및",
+      "          화지리 45-5번지   3,519.70   3,519.70                  LH 김현준   LH 이한준   고시일~       고시일~",
+      "          화지리 45-5번지   3,519.70   3,519.70                  LH 김현준   LH 이한준   고시일~       고시일~"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-276호",
+   "date": "2025-06-02",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001748506334899000&tocId=I0000000000000001748405476488000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-276%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "철원철원",
+   "block": "",
+   "project_name": "철원철원 행복주택 건설사업",
+   "project_id": "철원철원|c0"
+  }
+ ]
+}

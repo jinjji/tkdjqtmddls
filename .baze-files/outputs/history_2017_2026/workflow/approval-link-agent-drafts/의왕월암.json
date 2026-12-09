@@ -1,0 +1,127 @@
+{
+  "district": "의왕월암",
+  "records": [
+    {
+      "content_id": "I0000000000000001734662395926000",
+      "target_index": 0,
+      "district": "의왕월암",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "2024-863호는 A-2BL 변경승인 고시이며 사업개요가 '변경없음'(기정 표기)으로 되어 있고 기정 값(사업면적 20,181㎡, 대지 20,181㎡, 연면적 61,128.41㎡, 영구임대 178세대+행복주택 712세대=890세대)이 2020-1197호 승인 값과 모두 일치한다. 같은 지구·같은 블록(A-2BL)이며, 변경 내역은 대표자 성명과 사업기간뿐이다. 본문이 선행 고시를 인용하지 않으나 설명되지 않는 충돌이 없어 변경승인으로 연결한다.",
+      "basis": "본문 인용 없음. 2020-1197(A-2BL 최초, 0차) 승인 값과 2024-863 기정 값 전 항목 일치. A-2BL의 다른 변경 이력이 카드에 없어 선행은 2020-1197. 차수 0 -> 1.",
+      "predecessor": {
+        "content_id": "00000000000000001609824001212000",
+        "notice_no": "국토교통부고시 제2020-1197호",
+        "date": "2021-01-06",
+        "district": "의왕월암",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 890,
+          "current_pre": 890,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 20181,
+          "current_pre": 20181,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 20181,
+          "current_pre": 20181,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 61128.41,
+          "current_pre": 61128.41,
+          "match": true
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001734662395926000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001734662395926000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-863호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001734662395926000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001734662395926000.txt",
+          "lines": [
+            25,
+            29
+          ],
+          "excerpts": [
+            "20,181.00㎡",
+            "61,128.41㎡",
+            "712세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001734662395926000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001734662395926000.txt",
+          "lines": [
+            34,
+            34
+          ],
+          "excerpts": [
+            "(기 정) 사업승인 고시일"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001734662395926000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001734662395926000.txt",
+          "lines": [
+            40,
+            40
+          ],
+          "excerpts": [
+            "변경내역 : 대표자 성명 및 사업기간 변경"
+          ]
+        },
+        {
+          "content_id": "00000000000000001609824001212000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001609824001212000.txt",
+          "lines": [
+            25,
+            25
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2020-1197호"
+          ]
+        },
+        {
+          "content_id": "00000000000000001609824001212000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001609824001212000.txt",
+          "lines": [
+            37,
+            40
+          ],
+          "excerpts": [
+            "20,181.00㎡",
+            "61,128.41㎡",
+            "영구임대 178세대, 행복주택 712세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

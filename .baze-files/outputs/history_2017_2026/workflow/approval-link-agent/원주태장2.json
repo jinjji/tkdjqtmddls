@@ -1,0 +1,162 @@
+{
+ "district": "원주태장2",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001576481870144000",
+   "notice_no": "국토교통부고시 제2019-751호",
+   "date": "2019-12-18",
+   "event_type": "최초승인",
+   "district_label": "원주태장2",
+   "block": "A-1BL",
+   "project_name": "원주태장2 A-1BL 공공주택 건설사업(영구임대, 행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576481869442000&tocId=00000000000000001576481870144000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-751%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1%3C%EC%9B%90%EC%A3%BC%ED%83%9C%EC%9E%A52+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "원주태장2",
+   "project_id": "원주태장2|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001576481870144000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576481870144000.txt",
+     "lines": [
+      32,
+      43
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 등(원주태장2 A-1BL)",
+      "ㅇ 사 업 면 적 : 16,619.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001597801226013000",
+   "target_index": 0,
+   "district": "원주태장2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "기정 사업면적·대지면적 16,619㎡, 세대 690, 연면적 42,294.58㎡가 2019-751 최초승인 값과 일치하고, 사업기간 종료 2023.02도 일치. 본문에 선행 고시번호 인용 없음.",
+   "basis": "본문 텍스트 대조(면적·연면적·사업기간)",
+   "predecessor": {
+    "content_id": "00000000000000001576481870144000",
+    "notice_no": "국토교통부고시 제2019-751호",
+    "date": "2019-12-18",
+    "district": "원주태장2",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업면적 16,619=16,619",
+    "연면적 42,294.58=42,294.58",
+    "사업기간 종료 2023.02=2023.02"
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001597801226013000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597801226013000.txt",
+     "lines": [
+      56,
+      67
+     ],
+     "excerpts": [
+      "나. 사업면적(㎡)                 16,619.00               좌동",
+      "라. 연 면 적(㎡)                42,294.58             42,228.33            감 66.25",
+      "라. 연 면 적(㎡)                42,294.58             42,228.33            감 66.25",
+      "5. 사업기간 : 2019. 12. ～ 2023. 02"
+     ]
+    },
+    {
+     "content_id": "00000000000000001576481870144000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576481870144000.txt",
+     "lines": [
+      45,
+      49
+     ],
+     "excerpts": [
+      " ㅇ 연     면 적 : 42,294.58㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2023. 02."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-576호",
+   "date": "2020-08-20",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597801224914000&tocId=00000000000000001597801226013000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-576%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9B%90%EC%A3%BC%ED%83%9C%EC%9E%A52+A-1BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "원주태장2",
+   "block": "A-1BL",
+   "project_name": "원주태장2 A-1BL 공공주택 건설사업(영구임대, 행복주택)",
+   "project_id": "원주태장2|A1"
+  },
+  {
+   "content_id": "I0000000000000001669868226935000",
+   "target_index": 0,
+   "district": "원주태장2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "기정 사업면적·대지면적 16,619㎡, 세대 690(영구임대 160·행복주택 530), 사업기간 당초 종료 2023.02가 2020-576 변경 후 값과 일치. 본문에 선행 고시번호 인용 없음.",
+   "basis": "본문 텍스트 대조(면적·세대·사업기간)",
+   "predecessor": {
+    "content_id": "00000000000000001597801226013000",
+    "notice_no": "국토교통부고시 제2020-576호",
+    "date": "2020-08-20",
+    "district": "원주태장2",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업면적 16,619=16,619",
+    "세대 690=690",
+    "사업기간 당초 2023.02=2023.02"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001669868226935000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001669868226935000.txt",
+     "lines": [
+      37,
+      41
+     ],
+     "excerpts": [
+      " 원주태장2 A-1BL                                                                           ‘2019.12.   사업승인",
+      " 공공주택건설사업                  16,619.00        16,619.00                   LH   변창흠 이한준      ～        고시일∼",
+      "(영구임대, 행복주택)                                                                           ‘2023.02.   ‘2023.12.",
+      "(영구임대, 행복주택)                                                                           ‘2023.02.   ‘2023.12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001597801226013000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597801226013000.txt",
+     "lines": [
+      56,
+      67
+     ],
+     "excerpts": [
+      "나. 사업면적(㎡)                 16,619.00               좌동",
+      "5. 사업기간 : 2019. 12. ～ 2023. 02"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-708호",
+   "date": "2022-12-06",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001669964183990000&tocId=I0000000000000001669868226935000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-708%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%B0%BD%EC%9B%90%EB%AA%85%EA%B3%A1+A-2BL+%EB%93%B1+8%EA%B0%9C+%EB%B8%94%EB%A1%9D%29%29",
+   "event_type": "변경승인",
+   "district_label": "원주태장2",
+   "block": "A-1BL",
+   "project_name": "원주태장2 A-1BL 공공주택건설사업(영구임대, 행복주택)",
+   "project_id": "원주태장2|A1"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "district": "목포상락",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001671179507204000",
+   "notice_no": "국토교통부고시 제2022-775호",
+   "date": "2022-12-21",
+   "event_type": "최초승인",
+   "district_label": "목포상락",
+   "block": "",
+   "project_name": "목포상락 통합공공임대 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001671430080302000&tocId=I0000000000000001671179507204000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-775%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%EB%AA%A9%ED%8F%AC%EC%83%81%EB%9D%BD%29+%29",
+   "target_index": 0,
+   "district": "목포상락",
+   "project_id": "목포상락|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001671179507204000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001671179507204000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 목포상락 통합공공임대 공공주택 건설사업계획을",
+      "ㅇ 사 업 규 모 : 아파트 1개동(통합공공임대 60세대/공공편익시설(1층))",
+      "ㅇ 사 업 면 적 : 1,847.90㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001742777349916000",
+   "target_index": 0,
+   "district": "목포상락",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2025-145는 사업개요를 '변경없음'으로 두고 사업기간만 바꾼 변경승인이며, 기정 값(60세대, 사업면적·대지 1,847.90㎡, 연면적 6,871.58㎡)이 2022-775 승인 값과 모두 일치합니다. 사업기간 종전 표기(사업승인 고시일 ～ 2025. 3.)도 2022-775 값과 맞아 차수 0에서 1로 올립니다.",
+   "basis": "본문 인용 없음. 세대, 사업면적, 대지면적, 연면적 4개 항목 일치. 같은 지번(상락동1가 10-13, 10-4번지)과 같은 사업(통합공공임대).",
+   "predecessor": {
+    "content_id": "I0000000000000001671179507204000",
+    "notice_no": "국토교통부고시 제2022-775호",
+    "date": "2022-12-21",
+    "district": "목포상락",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "units",
+     "predecessor_post": 60,
+     "current_pre": 60,
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 1847.9,
+     "current_pre": 1847.9,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 1847.9,
+     "current_pre": 1847.9,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 6871.58,
+     "current_pre": 6871.58,
+     "match": true
+    }
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001742777349916000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001742777349916000.txt",
+     "lines": [
+      1,
+      23
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-145호",
+      "  『공공주택 특별법』제35조제1항의 규정에 따라 목포상락 공공주택 건설사업계획(통합공공임대)",
+      " ㅇ 사 업 면 적 : 1,847.90㎡",
+      " ㅇ 연   면 적 : 6,871.58㎡",
+      " ㅇ 사 업 규 모 : 아파트 1개동(통합공공임대 60세대/공공편익시설(업무시설,1층))",
+      "5. 사업기간 : (종전) 사업승인 고시일 ～ 2025. 3. → (변경) 사업승인 고시일 ～ 2025. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001671179507204000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001671179507204000.txt",
+     "lines": [
+      1,
+      21
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-775호",
+      " ㅇ 사 업 규 모 : 아파트 1개동(통합공공임대 60세대/공공편익시설(1층))",
+      " ㅇ 사 업 면 적 : 1,847.90㎡",
+      " ㅇ 연   면 적 : 6,871.58㎡",
+      "5. 사업기간 : 사업승인 고시일 ～ 2025. 03."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2025-145호",
+   "date": "2025-03-27",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001742882940732000&tocId=I0000000000000001742777349916000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-145%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "목포상락",
+   "block": "",
+   "project_name": "목포상락 공공주택 건설사업 (통합공공임대)",
+   "project_id": "목포상락|c0"
+  }
+ ]
+}

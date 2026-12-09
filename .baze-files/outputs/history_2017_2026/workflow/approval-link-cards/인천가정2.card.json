@@ -1,0 +1,399 @@
+{
+ "district": "인천가정2",
+ "labels": [
+  "인천가정2",
+  "인천가정2 공공택지지구"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001577753805763000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-878호",
+   "date": "2020-01-02",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "인천가정2 A-3BL 공공주택건설사업(행복주택)",
+   "location": "인천가정2 공공주택사업지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     246
+    ],
+    "project_area": [
+     "",
+     6500
+    ],
+    "site_area": [
+     "",
+     6500
+    ],
+    "floor_area": [
+     "",
+     15751
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001607329385313000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-891호",
+   "date": "2020-12-09",
+   "event": "최초승인",
+   "block": "A-1BL",
+   "project": "인천가정 A-1BL 공공주택건설사업(행복주택)",
+   "location": "인천가정2 공공택지지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     510
+    ],
+    "project_area": [
+     "",
+     13915
+    ],
+    "site_area": [
+     "",
+     13915
+    ],
+    "floor_area": [
+     "",
+     36668.63
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001608531665052000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1020호",
+   "date": "2020-12-23",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "인천가정2 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "location": "인천광역시 서구 가정동, 심곡동, 연희동, 창라동 일원 (인천가정2 공공주택지구 내 A-2BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     803
+    ],
+    "project_area": [
+     "",
+     35686
+    ],
+    "site_area": [
+     "",
+     35686
+    ],
+    "floor_area": [
+     "",
+     102562.83
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001622093452908000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-829호",
+   "date": "2021-06-01",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "인천가정2 A-3BL 공공주택 건설사업(행복주택)",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     246,
+     246
+    ],
+    "project_area": [
+     6500,
+     6500
+    ],
+    "site_area": [
+     6500,
+     6500
+    ],
+    "floor_area": [
+     15751,
+     16385.82
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-878호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001631238863930000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-1085호",
+   "date": "2021-09-15",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "인천가정 A-1BL 공공주택건설사업(행복주택)",
+   "location": "인천가정2 공공택지지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     510,
+     510
+    ],
+    "project_area": [
+     13915,
+     13915
+    ],
+    "site_area": [
+     13915,
+     13915
+    ],
+    "floor_area": [
+     36668.63,
+     36678.71
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-891호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001667199355526000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2022-625호",
+   "date": "2022-11-03",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "인천가정2 A-1BL 공공주택 (행복주택) 건설사업",
+   "location": "인천가정2 공공주택 사업지구 내",
+   "values[기정,변경]": {
+    "units": [
+     510,
+     510
+    ],
+    "project_area": [
+     13915,
+     13915
+    ],
+    "site_area": [
+     13915,
+     13915
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2021-1085호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001667199355526000",
+   "target_index": 1,
+   "notice_no": "국토교통부고시 제2022-625호",
+   "date": "2022-11-03",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "인천가정2 A-3BL 공공주택 (행복주택) 건설사업",
+   "location": "인천가정2 공공주택 사업지구 내",
+   "values[기정,변경]": {
+    "units": [
+     246,
+     246
+    ],
+    "project_area": [
+     6500,
+     6500
+    ],
+    "site_area": [
+     6500,
+     6500
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2021-829호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001677032363423000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-106호",
+   "date": "2023-02-27",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "인천가정2 A-2BL 공공주택건설사업(신혼희망타운)",
+   "location": "인천가정2 공공주택지구내 A-2BL (인천광역시 서구 가정동, 심곡동, 연희동, 청라동 일원)",
+   "values[기정,변경]": {
+    "units": [
+     803,
+     801
+    ],
+    "project_area": [
+     35686,
+     35686
+    ],
+    "site_area": [
+     35686,
+     35686
+    ],
+    "floor_area": [
+     102562.83,
+     107580.36
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2020-1020호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001695109961728000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-546호",
+   "date": "2023-09-22",
+   "event": "경미한 변경",
+   "block": "A-1BL",
+   "project": "인천가정2 A-1BL 공공주택(행복주택)건설사업",
+   "location": "인천가정2 공공택지 지구 내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     510,
+     510
+    ],
+    "project_area": [
+     13915,
+     13915
+    ],
+    "site_area": [
+     13915,
+     13915
+    ],
+    "floor_area": [
+     36678.71,
+     36678.71
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001700723780234000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-689호",
+   "date": "2023-11-28",
+   "event": "경미한 변경",
+   "block": "A-3BL",
+   "project": "인천가정2 A-3BL 공공주택(행복주택)건설사업",
+   "location": "인천가정2 공공택지 지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     246,
+     246
+    ],
+    "project_area": [
+     6500,
+     6500
+    ],
+    "site_area": [
+     6500,
+     6500
+    ],
+    "floor_area": [
+     16385.82,
+     16385.82
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001750901480214000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-356호",
+   "date": "2025-07-01",
+   "event": "최초승인",
+   "block": "B-2BL",
+   "project": "인천가정2 B-2BL 공공주택 건설사업(공공분양)",
+   "location": "인천광역시 서구 가정동 일원 (인천가정2 공공주택지구 내 B-2BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     308
+    ],
+    "project_area": [
+     "",
+     18318.1
+    ],
+    "site_area": [
+     "",
+     18318.1
+    ],
+    "floor_area": [
+     "",
+     51560.59
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001776750241313000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-205호",
+   "date": "2026-04-24",
+   "event": "경미한 변경",
+   "block": "A-2BL",
+   "project": "인천가정2 A-2BL 공동주택 건설사업(신혼희망타운)",
+   "location": "인천광역시 서구 가정동 58-2",
+   "values[기정,변경]": {
+    "units": [
+     801,
+     801
+    ],
+    "project_area": [
+     35686,
+     35686
+    ],
+    "site_area": [
+     35686,
+     35686
+    ],
+    "floor_area": [
+     107580.36,
+     107611.59
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-106호"
+   }
+  }
+ ]
+}

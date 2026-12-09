@@ -1,0 +1,296 @@
+{
+ "district": "완주삼봉",
+ "labels": [
+  "완주삼봉"
+ ],
+ "rows": [
+  {
+   "content_id": "00000000000000001484121226426000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2016-1076호",
+   "date": "2017-01-13",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "완주삼봉 공공주택지구내 A-1BL 공공주택(행복주택 등)건설사업",
+   "location": "완주군 삼례읍 수계리, 봉동읍 고천리 일원 완주삼봉 공공주택지구내 A-1BL",
+   "values[기정,변경]": {
+    "units": [
+     1092,
+     1092
+    ],
+    "project_area": [
+     30446,
+     30446
+    ],
+    "site_area": [
+     30446,
+     30446
+    ],
+    "floor_area": [
+     62782.1,
+     64367.8
+    ]
+   },
+   "auto": {
+    "status": "범위 밖 선행 고시",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001543365030500000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-709호",
+   "date": "2018-11-29",
+   "event": "변경승인",
+   "block": "A-1BL",
+   "project": "완주삼봉 공공주택지구 내 A-1BL 공공주택(행복주택 등) 건설사업",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     1092,
+     1092
+    ],
+    "project_area": [
+     30446,
+     31167
+    ],
+    "site_area": [
+     30446,
+     31167
+    ],
+    "floor_area": [
+     64367.8,
+     64367.8
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001545971756388000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-868호",
+   "date": "2018-12-31",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "완주삼봉 A-2BL 공공주택건설사업 (신혼희망타운)",
+   "location": "완주삼봉 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     820
+    ],
+    "project_area": [
+     "",
+     35727
+    ],
+    "site_area": [
+     "",
+     35727
+    ],
+    "floor_area": [
+     "",
+     100943.21
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001573714689370000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-637호",
+   "date": "2019-11-18",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "완주삼봉 A-2BL 공공주택건설사업 (신혼희망타운)",
+   "location": "좌 동",
+   "values[기정,변경]": {
+    "units": [
+     820,
+     820
+    ],
+    "project_area": [
+     35727,
+     35727
+    ],
+    "site_area": [
+     35727,
+     35727
+    ],
+    "floor_area": [
+     100943.21,
+     105953.55
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2018-868호"
+   }
+  },
+  {
+   "content_id": "00000000000000001574323509818000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-653호",
+   "date": "2019-11-25",
+   "event": "최초승인",
+   "block": "A-3BL",
+   "project": "완주삼봉 A-3BL 아파트 건설공사 (행복주택)",
+   "location": "완주삼봉 택지개발지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     450
+    ],
+    "project_area": [
+     "",
+     12316
+    ],
+    "site_area": [
+     "",
+     12316
+    ],
+    "floor_area": [
+     "",
+     30595.05
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-581호",
+   "date": "2020-08-24",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "완주삼봉 A-3BL 아파트 건설공사(행복주택)",
+   "location": "전라북도 완주군 완주삼봉 택지개발지구 내 A-3BL",
+   "values[기정,변경]": {
+    "units": [
+     450,
+     450
+    ],
+    "project_area": [
+     12316,
+     12316
+    ],
+    "site_area": [
+     12316,
+     12316
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2019-653호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event": "변경승인",
+   "block": "A-3BL",
+   "project": "완주삼봉 A-3BL 공공주택 건설사업(행복주택)",
+   "location": "전라북도 완주군 삼례읍 수계리, 봉동읍 고천리 일원 (완주삼봉 택지개발사업지구 내 A-3BL)",
+   "values[기정,변경]": {
+    "units": [
+     450,
+     450
+    ],
+    "project_area": [
+     12316,
+     12316
+    ],
+    "site_area": [
+     12316,
+     12316
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 2,
+    "predecessor": "국토교통부고시 제2020-581호"
+   }
+  },
+  {
+   "content_id": "I0000000000000001703805825424000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-972호",
+   "date": "2024-01-04",
+   "event": "최초승인",
+   "block": "S-1BL",
+   "project": "완주삼봉 S-1BL 공동주택 건설사업 (분양전환 공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     710
+    ],
+    "project_area": [
+     "",
+     35026.7
+    ],
+    "site_area": [
+     "",
+     35026.7
+    ],
+    "floor_area": [
+     "",
+     101841.09
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001735026324978000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2024-936호",
+   "date": "2024-12-30",
+   "event": "변경승인",
+   "block": "S-1BL",
+   "project": "완주삼봉 S-1BL 공동주택 건설사업 (분양전환 공공임대)",
+   "location": "",
+   "values[기정,변경]": {
+    "units": [
+     710,
+     710
+    ],
+    "project_area": [
+     1,
+     ""
+    ],
+    "site_area": [
+     35026.7,
+     35026.7
+    ],
+    "floor_area": [
+     101841.09,
+     100224.56
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
+}

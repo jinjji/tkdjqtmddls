@@ -1,0 +1,180 @@
+{
+ "district": "영동부용",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001577925523226000",
+   "notice_no": "국토교통부고시 제2019-957호",
+   "date": "2020-01-03",
+   "event_type": "최초승인",
+   "district_label": "영동부용",
+   "block": "",
+   "project_name": "영동부용 고령자복지주택 건설공사(영구임대/국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523226000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-957%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%98%81%EB%8F%99%EB%B6%80%EC%9A%A9+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%3E%29",
+   "target_index": 0,
+   "district": "영동부용",
+   "project_id": "영동부용|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577925523226000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523226000.txt",
+     "lines": [
+      39,
+      56
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(영동부용 고령자복지주택)",
+      "ㅇ 사 업 면 적 : 4,900.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001616732743887000",
+   "target_index": 0,
+   "district": "영동부용",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2021-03-31 변경승인(고시 제265호)은 선행 고시번호를 인용하지 않습니다. 세대 208(영구임대 168+국민임대 40), 사업면적 4,900㎡, 대지면적 4,900㎡, 대지위치 '부용리 85번지 외1필지'가 고시 제2019-957호(2020-01-03 최초승인)와 일치하고, 토지명세 편입 합계 4,900.00㎡도 맞습니다. 본문에는 기정 표가 없고 변경 후 연면적 11,812.81㎡(선행 11,802.61㎡)와 사업기간 2022.12(선행 2021.12)만 적혀 있어, 이 차이는 변경승인으로 고시된 변경분으로 보았습니다. 이 판단은 기정 표가 없는 점을 감안해 보수적으로 기록합니다.",
+   "basis": "세대·사업면적·대지면적·지번과 토지명세 편입 합계 대조. 기정 표가 없어 연면적·사업기간 차이는 변경분으로 해석. 선행 인용 없음.",
+   "predecessor": {
+    "content_id": "00000000000000001577925523226000",
+    "notice_no": "국토교통부고시 제2019-957호",
+    "date": "2020-01-03",
+    "district": "영동부용",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "세대수",
+     "predecessor_after": "168+40=208",
+     "current_before": "168+40=208",
+     "result": "일치"
+    },
+    {
+     "field": "사업면적·대지면적",
+     "predecessor_after": "4,900.00",
+     "current_before": "4,900.00",
+     "result": "일치"
+    },
+    {
+     "field": "연면적",
+     "predecessor_after": "11,802.61",
+     "current_before": "(기정 표 없음) 변경 후 11,812.81",
+     "result": "차이 10.20, 본문 기정 표 없음"
+    },
+    {
+     "field": "사업기간 종기",
+     "predecessor_after": "2021. 12.",
+     "current_before": "(기정 표 없음) 변경 후 2022. 12.",
+     "result": "차이, 변경분"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001616732743887000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001616732743887000.txt",
+     "lines": [
+      1,
+      3
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제265호",
+      "                공공주택건설 사업계획 변경승인(영동부용 고령자복지주택)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001616732743887000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001616732743887000.txt",
+     "lines": [
+      13,
+      17
+     ],
+     "excerpts": [
+      "ㅇ 대 지 위 치 : 충북 영동군 영동읍 부용리 85번지 외1필지",
+      "ㅇ 사 업 면 적 : 4,900.00㎡",
+      "ㅇ 연 면 적 : 11,812.81㎡",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 168세대, 국민임대 40세대, 15층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 168세대, 국민임대 40세대, 15층 이하) 및 부대‧복리시설"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001616732743887000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001616732743887000.txt",
+     "lines": [
+      20,
+      20
+     ],
+     "excerpts": [
+      "5. 사업기간 : 사업승인 고시일 ∼ 2022. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001616732743887000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001616732743887000.txt",
+     "lines": [
+      14,
+      35
+     ],
+     "excerpts": [
+      "1 영동군     85     전    5,442.00    4,793.73   1/1         영**              영**",
+      "2         116    답    1,212.00     106.27    1/1         강**              강**",
+      "ㅇ 사 업 면 적 : 4,900.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925523226000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523226000.txt",
+     "lines": [
+      38,
+      39
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-957호",
+      "                        공공주택건설 사업계획 승인(영동부용 고령자복지주택)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577925523226000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577925523226000.txt",
+     "lines": [
+      55,
+      62
+     ],
+     "excerpts": [
+      " ㅇ 대 지 위 치 : 충북 영동군 영동읍 부용리 85번지 외1필지",
+      " ㅇ 사 업 면 적 : 4,900.00㎡",
+      " ㅇ 연    면 적 : 11,802.61㎡",
+      " ㅇ 사 업 규 모 : 아파트 2개동(영구임대 168세대, 국민임대 40세대, 15층 이하) 및 부대‧복리시설",
+      " ㅇ 사 업 규 모 : 아파트 2개동(영구임대 168세대, 국민임대 40세대, 15층 이하) 및 부대‧복리시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제265호",
+   "date": "2021-03-31",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001617007725026000&tocId=I0000000000000001616732743887000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EB%8F%99%EB%B6%80%EC%9A%A9+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "event_type": "변경승인",
+   "district_label": "영동부용",
+   "block": "",
+   "project_name": "영동부용 고령자복지주택 건설공사(영구임대/국민임대)",
+   "project_id": "영동부용|c0"
+  }
+ ]
+}

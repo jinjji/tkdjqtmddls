@@ -1,0 +1,158 @@
+{
+ "district": "아산온양 주복",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "I0000000000000001734418244122000",
+   "notice_no": "국토교통부고시 제2024-809호",
+   "date": "2024-12-23",
+   "event_type": "최초승인",
+   "district_label": "아산온양 주복",
+   "block": "1BL",
+   "project_name": "아산온양 주복1BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001734597189158000&tocId=I0000000000000001734418244122000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-809%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "아산온양 주복",
+   "project_id": "아산온양 주복|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001734418244122000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734418244122000.txt",
+     "lines": [
+      2,
+      15
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 아산온양 주복1BL 공공주택 건설사업계획을 승인",
+      "ㅇ 사 업 면 적 : 6,721.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001774342903620000",
+   "target_index": 0,
+   "district": "아산온양 주복",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2026-03-30 변경승인(고시 제2026-153호)은 본문에 선행 고시번호를 인용하지 않습니다. 기정 세대수 318세대(270+48)와 대지면적 6,721㎡, 기정 연면적 34,532.02㎡가 고시 제2024-809호(2024-12-23 최초승인)의 값과 일치하고, 변경 연면적 32,993.24㎡는 본문 변경표의 값입니다. 설명되지 않는 충돌이 없어 직전 승인 행에 연결합니다.",
+   "basis": "본문 기정 값과 선행 최초승인 값 대조(지구·블록 아산온양 주복1BL, 대지위치 충청남도 아산시 온천동 3145 일치). 선행 고시 인용 없음.",
+   "predecessor": {
+    "content_id": "I0000000000000001734418244122000",
+    "notice_no": "국토교통부고시 제2024-809호",
+    "date": "2024-12-23",
+    "district": "아산온양 주복",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "세대수",
+     "predecessor_after": "270+48=318",
+     "current_before": "270+48=318",
+     "result": "일치"
+    },
+    {
+     "field": "대지면적",
+     "predecessor_after": "6,721.00",
+     "current_before": "6,721.00",
+     "result": "일치"
+    },
+    {
+     "field": "연면적",
+     "predecessor_after": "34,532.02",
+     "current_before": "34,532.02",
+     "result": "일치, 변경 32,993.24"
+    }
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001774342903620000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001774342903620000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2026-153호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001774342903620000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001774342903620000.txt",
+     "lines": [
+      7,
+      7
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 아산온양 주복1BL 공공주택 건설사업(통합공공임대) (변경없음)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001774342903620000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001774342903620000.txt",
+     "lines": [
+      21,
+      27
+     ],
+     "excerpts": [
+      "  가.대지위치        충청남도 아산시 온천동 3145              좌     동",
+      "  나.대지면적               6,721.00㎡               좌     동",
+      "  다.연 면 적              34,532.02㎡             32,993.24㎡         감)1,538.78㎡",
+      "  다.연 면 적              34,532.02㎡             32,993.24㎡         감)1,538.78㎡",
+      "                270세대, 지하2층∼지상20층),",
+      "               48세대, 지하2층∼지상14층) 및"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001734418244122000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734418244122000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-809호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001734418244122000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001734418244122000.txt",
+     "lines": [
+      14,
+      19
+     ],
+     "excerpts": [
+      " ㅇ 대 지 위 치 : 충청남도 아산시 온천동 3145",
+      " ㅇ 사 업 면 적 : 6,721.00㎡",
+      " ㅇ 연   면   적 : 34,532.02㎡",
+      " ㅇ 사 업 규 모 : 아파트 3개동(통합공공임대 270세대, 지하2층∼지상20층),",
+      "               오피스텔 1개동(통합공공임대 48세대, 지하2층∼지상14층) 및 부대‧복리시설"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2026-153호",
+   "date": "2026-03-30",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001774509097892000&tocId=I0000000000000001774342903620000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2026-153%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%95%84%EC%82%B0%EC%98%A8%EC%96%91+%EC%A3%BC%EB%B3%B51BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "아산온양 주복",
+   "block": "1BL",
+   "project_name": "아산온양 주복1BL 공공주택 건설사업(통합공공임대)",
+   "project_id": "아산온양 주복|1"
+  }
+ ]
+}

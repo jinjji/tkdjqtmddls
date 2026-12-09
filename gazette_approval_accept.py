@@ -61,7 +61,7 @@ def accept(district):
             parent = records.get((pred["content_id"], pred["target_index"]))
             if parent and parent.get("project_id"):
                 r["project_id"] = parent["project_id"]
-        elif r["status"] == "이력 시작" and not r.get("project_id"):
+        elif r["status"] in ("이력 시작", "연결 보류") and not r.get("project_id"):
             r["project_id"] = f"{district}|{r['block'] or r['content_id'][-8:]}"
     result = {"district": district, "notice_count": group["notice_count"],
               "target_count": group["target_count"],

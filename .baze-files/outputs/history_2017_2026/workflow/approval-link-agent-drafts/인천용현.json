@@ -1,0 +1,103 @@
+{
+  "district": "인천용현",
+  "records": [
+    {
+      "content_id": "I0000000000000001721190545999000",
+      "target_index": 0,
+      "district": "인천용현",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "2024-386호는 7개소 일괄 변경승인 고시 중 인천용현 행복주택(창업지원주택) 항목으로, 사업면적·대지면적 7,617.50㎡와 세대 158이 2021-1350호 승인 값과 일치한다. 변경 내용은 사업시행자 대표자명과 사업기간뿐이며, 같은 지구·같은 필지(미추홀구 용현동 664-3번지 일원)다. 선행 인용은 없으나 설명되지 않는 충돌이 없어 변경승인으로 연결한다.",
+      "basis": "본문 인용 없음. 2021-1350(최초, 0차) 대지면적·세대와 2024-386 기정 값 일치. 차수 0 -> 1.",
+      "predecessor": {
+        "content_id": "I0000000000000001639374776674000",
+        "notice_no": "국토교통부고시 제2021-1350호",
+        "date": "2021-12-16",
+        "district": "인천용현",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 158,
+          "current_pre": 158,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 7617.5,
+          "current_pre": 7617.5,
+          "match": true
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001721190545999000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001721190545999000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-386호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001721190545999000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001721190545999000.txt",
+          "lines": [
+            2,
+            3
+          ],
+          "excerpts": [
+            "변경승인(사업시행자 대표자명, 사업기간)"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001721190545999000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001721190545999000.txt",
+          "lines": [
+            63,
+            65
+          ],
+          "excerpts": [
+            "인천용현 행복주택",
+            "7,617.50",
+            "158세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001639374776674000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001639374776674000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2021-1350호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001639374776674000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001639374776674000.txt",
+          "lines": [
+            10,
+            20
+          ],
+          "excerpts": [
+            "인천용현 행복주택(창업지원주택) 건설사업",
+            "7,617.50㎡",
+            "158세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

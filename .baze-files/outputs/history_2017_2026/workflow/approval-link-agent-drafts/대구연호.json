@@ -1,0 +1,85 @@
+{
+  "district": "대구연호",
+  "records": [
+    {
+      "content_id": "I0000000000000001731589507382000",
+      "target_index": 0,
+      "district": "대구연호",
+      "status": "연결",
+      "cycle": 2,
+      "order": 1,
+      "reason": "2024-627 본문 당초 값(사업면적·대지 16,250㎡, 연면적 49,462.92㎡, 630세대)이 2023-976 승인 값과 모두 일치하고, 같은 A-3BL 블록이며 본문에 선행 인용은 없습니다. 2023-975 승인취소 뒤 새 회차 2의 최초승인이 선행이므로 변경승인으로 차수 0에서 1로 올립니다.",
+      "basis": "본문 인용 없음. 세대, 사업면적, 대지면적, 연면적 4개 항목이 선행 승인 값과 일치하고 충돌 없음. 선행 본문의 연면적 표기는 '49.462.92㎡'로 쉼표 대신 마침표가 찍혀 있어 같은 값(49,462.92㎡)으로 봄. 회차는 2023-975 취소 이후 2023-976부터 2.",
+      "predecessor": {
+        "content_id": "I0000000000000001703723511053000",
+        "notice_no": "국토교통부고시 제2023-976호",
+        "date": "2024-01-03",
+        "district": "대구연호",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 630,
+          "current_pre": 630,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 16250,
+          "current_pre": 16250,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 16250,
+          "current_pre": 16250,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 49462.92,
+          "current_pre": 49462.92,
+          "match": true,
+          "note": "선행 본문 표기 49.462.92㎡는 쉼표 오기로 판단"
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "I0000000000000001731589507382000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001731589507382000.txt",
+          "lines": [
+            1,
+            27
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-627호",
+            "변경승인(대구연호 A-3BL)",
+            "49,462.92",
+            "630세대,",
+            "48,730.65",
+            "526세대,"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001703723511053000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001703723511053000.txt",
+          "lines": [
+            1,
+            18
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2023-976호",
+            "16,250.00㎡",
+            "49.462.92㎡",
+            "아파트 6개동(통합공공임대",
+            "630세대"
+          ]
+        }
+      ]
+    }
+  ]
+}

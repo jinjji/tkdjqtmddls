@@ -1,0 +1,547 @@
+{
+ "district": "제주삼도이동",
+ "notice_count": 7,
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806680000",
+   "notice_no": "국토교통부고시 제2019-906호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "제주삼도이동",
+   "block": "H-1BL",
+   "project_name": "제주삼도이동 H-1BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806680000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-906%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%A0%9C%EC%A3%BC%EC%82%BC%EB%8F%84%EC%9D%B4%EB%8F%99+H-1BL%3E%29",
+   "target_index": 0,
+   "district": "제주삼도이동",
+   "project_id": "제주삼도이동|H1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806680000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806680000.txt",
+     "lines": [
+      19,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(제주삼도이동 H-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 60세대, 11층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 1,582.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001577753806728000",
+   "notice_no": "국토교통부고시 제2019-907호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "제주삼도이동",
+   "block": "H-2BL",
+   "project_name": "제주삼도이동 H-2BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806728000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-907%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%A0%9C%EC%A3%BC%EC%82%BC%EB%8F%84%EC%9D%B4%EB%8F%99+H-2BL%3E%29",
+   "target_index": 0,
+   "district": "제주삼도이동",
+   "project_id": "제주삼도이동|H2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806728000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806728000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(제주삼도이동 H-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 38세대, 11층 이하)",
+      "ㅇ 사 업 면 적 : 844.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001609217115348000",
+   "notice_no": "국토교통부고시 제2020-1082호",
+   "date": "2020-12-30",
+   "event_type": "변경승인",
+   "district_label": "제주삼도이동",
+   "block": "H-1",
+   "project_name": "제주삼도이동 H-1 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115348000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1082%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A0%9C%EC%A3%BC%EC%82%BC%EB%8F%84%EC%9D%B4%EB%8F%99+H-1%29",
+   "target_index": 0,
+   "district": "제주삼도이동",
+   "project_id": "제주삼도이동|H1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 60.0,
+     "current_before": 60.0,
+     "current_after": 54.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1582.0,
+     "current_before": 1582.0,
+     "current_after": 1582.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1582.0,
+     "current_before": 1582.0,
+     "current_after": 1582.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4082.06,
+     "current_before": 4082.06,
+     "current_after": 3639.44
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753806680000",
+    "notice_no": "국토교통부고시 제2019-906호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "제주삼도이동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115348000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115348000.txt",
+     "lines": [
+      12,
+      30
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(제주삼도이동 H-1)",
+      "마. 사업 규모                60세대, 지상11층) 및                    54세대, 지상8층) 및                -",
+      "나. 사업면적(m²)                 1,582.00                            좌동                    -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806680000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806680000.txt",
+     "lines": [
+      19,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(제주삼도이동 H-1BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 60세대, 11층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 1,582.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001609217115385000",
+   "notice_no": "국토교통부고시 제2020-1083호",
+   "date": "2020-12-30",
+   "event_type": "변경승인",
+   "district_label": "제주삼도이동",
+   "block": "H-2",
+   "project_name": "제주삼도이동 H-2 행복주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609217113580000&tocId=00000000000000001609217115385000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1083%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A0%9C%EC%A3%BC%EC%82%BC%EB%8F%84%EC%9D%B4%EB%8F%99+H-2%29",
+   "target_index": 0,
+   "district": "제주삼도이동",
+   "project_id": "제주삼도이동|H2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 38.0,
+     "current_before": 38.0,
+     "current_after": 34.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 844.0,
+     "current_before": 844.0,
+     "current_after": 844.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 844.0,
+     "current_before": 844.0,
+     "current_after": 844.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 2048.1,
+     "current_before": 2048.1,
+     "current_after": 1919.43
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753806728000",
+    "notice_no": "국토교통부고시 제2019-907호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "제주삼도이동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609217115385000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115385000.txt",
+     "lines": [
+      3,
+      23
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(제주삼도이동 H-2)",
+      "38세대, 지상11층)               34세대, 지상8층)",
+      "나. 사업면적(m²)               844.00                      좌동                 -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806728000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806728000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(제주삼도이동 H-2BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 38세대, 11층 이하)",
+      "ㅇ 사 업 면 적 : 844.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001655969841460000",
+   "notice_no": "국토교통부고시 제2022-371호",
+   "date": "2022-06-28",
+   "event_type": "변경승인",
+   "district_label": "제주삼도이동",
+   "block": "H-1BL",
+   "project_name": "제주삼도이동 H-1BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656029787868000&tocId=I0000000000000001655969841460000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EB%8C%80%EC%B0%BD+%EB%93%B1+5%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "제주삼도이동",
+   "project_id": "제주삼도이동|H1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 54.0,
+     "current_before": 54.0,
+     "current_after": 54.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1582.0,
+     "current_before": 1582.0,
+     "current_after": 1582.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1582.0,
+     "current_before": 1582.0,
+     "current_after": 1582.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3639.44,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609217115348000",
+    "notice_no": "국토교통부고시 제2020-1082호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "제주삼도이동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001655969841460000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001655969841460000.txt",
+     "lines": [
+      32,
+      35
+     ],
+     "excerpts": [
+      "제주삼도이동       제주특별자치도",
+      "1,582.00 1,582.00 (행복주택 54호, 지상8층)     LH   장충모 김현준"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115348000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115348000.txt",
+     "lines": [
+      12,
+      30
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(제주삼도이동 H-1)",
+      "마. 사업 규모                60세대, 지상11층) 및                    54세대, 지상8층) 및                -",
+      "나. 사업면적(m²)                 1,582.00                            좌동                    -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001655969841460000",
+   "notice_no": "국토교통부고시 제2022-371호",
+   "date": "2022-06-28",
+   "event_type": "변경승인",
+   "district_label": "제주삼도이동",
+   "block": "H-2BL",
+   "project_name": "제주삼도이동 H-2BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656029787868000&tocId=I0000000000000001655969841460000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%B6%80%EC%82%B0%EB%8C%80%EC%B0%BD+%EB%93%B1+5%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 1,
+   "district": "제주삼도이동",
+   "project_id": "제주삼도이동|H2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 34.0,
+     "current_before": 34.0,
+     "current_after": 34.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 844.0,
+     "current_before": 844.0,
+     "current_after": 844.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 844.0,
+     "current_before": 844.0,
+     "current_after": 844.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1919.43,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609217115385000",
+    "notice_no": "국토교통부고시 제2020-1083호",
+    "date": "2020-12-30",
+    "target_index": 0,
+    "district": "제주삼도이동"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001655969841460000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001655969841460000.txt",
+     "lines": [
+      32,
+      42
+     ],
+     "excerpts": [
+      "제주삼도이동       제주특별자치도",
+      "제주시 삼도이동      844.00    844.00    (행복주택 34호, 지상8층)   LH   장충모 김현준"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609217115385000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609217115385000.txt",
+     "lines": [
+      3,
+      23
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(제주삼도이동 H-2)",
+      "38세대, 지상11층)               34세대, 지상8층)",
+      "나. 사업면적(m²)               844.00                      좌동                 -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001700722956870000",
+   "target_index": 0,
+   "district": "제주삼도이동",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2023-11-28 변경승인(제2023-685호, H-1)입니다. 선행 인용은 없지만 기정 54세대, 사업면적·대지면적 1,582.00㎡, 연면적 3,639.44㎡, 사업기간 2019.12~2023.12가 제2022-371호(2022-06-28) H-1BL 적용값과 모두 일치합니다. 변경 사업면적·대지면적 1,573.40㎡(감 8.60)는 본문에 명시되어 있고 이 고시에는 토지명세가 없습니다. 직전 차수 2 다음인 3으로 기록합니다.",
+   "basis": "H-1 행만 판정했습니다. 같은 고시의 H-2 행(제2023-686호)과 섞지 않았습니다. 본문 대지위치가 '1172-3등 3필지'로 2022-371의 '4필지'와 표기가 다르지만 지번 1172-3이 같고 면적 감소가 본문에 명시되어 있습니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001655969841460000",
+    "notice_no": "국토교통부고시 제2022-371호",
+    "date": "2022-06-28",
+    "district": "제주삼도이동",
+    "target_index": 0
+   },
+   "comparisons": {
+    "세대수": "54 = 54",
+    "사업면적·대지면적": "1,582.00 = 1,582.00",
+    "연면적": "3,639.44 = 3,639.44",
+    "사업기간": "2019.12~2023.12 = 2019.12~2023.12"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001700722956870000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001700722956870000.txt",
+     "lines": [
+      1,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-685호",
+      " 1. 사 업 명 : 제주삼도이동 H-1 행복주택 건설사업",
+      "나. 사업면적(m²)             1,582.00          1,573.40   감 8.60",
+      "나. 사업면적(m²)             1,582.00          1,573.40   감 8.60",
+      "나. 사업면적(m²)             1,582.00          1,573.40   감 8.60",
+      "마. 사업 규모            54세대, 지상8층) 및          좌동          -",
+      "라. 연면적(m²)              3,639.44           좌동          -",
+      " 5. 사업기간 : 2019. 12. ～ 2023. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001655969841460000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001655969841460000.txt",
+     "lines": [
+      1,
+      36
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-371호",
+      "                            1,582.00 1,582.00 (행복주택 54호, 지상8층)     LH   장충모 김현준",
+      "                            1,582.00 1,582.00 (행복주택 54호, 지상8층)     LH   장충모 김현준",
+      "공공주택 건설사업     1172-3번지 등                                                          2022. 12.   2023. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-685호",
+   "date": "2023-11-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001700799884164000&tocId=I0000000000000001700722956870000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-685%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A0%9C%EC%A3%BC%EC%82%BC%EB%8F%84%EC%9D%B4%EB%8F%99+H-1%29%29",
+   "event_type": "변경승인",
+   "district_label": "제주삼도이동",
+   "block": "H-1",
+   "project_name": "제주삼도이동 H-1 행복주택 건설사업",
+   "project_id": "제주삼도이동|H1"
+  },
+  {
+   "content_id": "I0000000000000001700723142202000",
+   "target_index": 0,
+   "district": "제주삼도이동",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "2023-11-28 변경승인(제2023-686호, H-2)입니다. 선행 인용은 없지만 기정 34세대, 사업면적·대지면적 844.00㎡, 연면적 1,919.43㎡, 사업기간 2019.12~2023.12가 제2022-371호 H-2BL 적용값과 모두 일치합니다. 변경 사업면적·대지면적 854.10㎡(증 10.10)는 본문에 명시되어 있고 이 고시에는 토지명세가 없습니다. 직전 차수 2 다음인 3으로 기록합니다.",
+   "basis": "H-2 행만 판정했습니다. 같은 고시의 H-1 행과 섞지 않았습니다. 지번 1179-4가 2022-371 H-2BL과 같습니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001655969841460000",
+    "notice_no": "국토교통부고시 제2022-371호",
+    "date": "2022-06-28",
+    "district": "제주삼도이동",
+    "target_index": 1
+   },
+   "comparisons": {
+    "세대수": "34 = 34",
+    "사업면적·대지면적": "844.00 = 844.00",
+    "연면적": "1,919.43 = 1,919.43",
+    "사업기간": "2019.12~2023.12 = 2019.12~2023.12"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001700723142202000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001700723142202000.txt",
+     "lines": [
+      1,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-686호",
+      " 1. 사 업 명 : 제주삼도이동 H-2 행복주택 건설사업",
+      " 나. 사업면적(m²)             844.00               854.10   증 10.10",
+      " 나. 사업면적(m²)             844.00               854.10   증 10.10",
+      " 나. 사업면적(m²)             844.00               854.10   증 10.10",
+      "                     34세대, 지상8층)",
+      " 라. 연면적(m²)              1,919.43             좌동         -",
+      " 5. 사업기간 : 2019. 12. ～ 2023. 12."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001655969841460000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001655969841460000.txt",
+     "lines": [
+      36,
+      44
+     ],
+     "excerpts": [
+      "              제주시 삼도이동      844.00    844.00    (행복주택 34호, 지상8층)   LH   장충모 김현준",
+      "              제주시 삼도이동      844.00    844.00    (행복주택 34호, 지상8층)   LH   장충모 김현준",
+      "                 1179-4                             및 부대시설",
+      "공공주택 건설사업     1172-3번지 등                                                          2022. 12.   2023. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-686호",
+   "date": "2023-11-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001700799884164000&tocId=I0000000000000001700723142202000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-686%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%A0%9C%EC%A3%BC%EC%82%BC%EB%8F%84%EC%9D%B4%EB%8F%99+H-2%29%29",
+   "event_type": "변경승인",
+   "district_label": "제주삼도이동",
+   "block": "H-2",
+   "project_name": "제주삼도이동 H-2 행복주택 건설사업",
+   "project_id": "제주삼도이동|H2"
+  }
+ ]
+}

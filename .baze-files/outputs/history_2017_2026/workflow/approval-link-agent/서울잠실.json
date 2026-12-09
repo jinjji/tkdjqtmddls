@@ -1,0 +1,316 @@
+{
+ "district": "서울잠실",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001514855170407000",
+   "notice_no": "국토교통부고시 제2017-958호",
+   "date": "2018-01-03",
+   "event_type": "최초승인",
+   "district_label": "서울잠실",
+   "block": "",
+   "project_name": "서울잠실 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170407000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-958%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "서울잠실",
+   "project_id": "서울잠실|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514855170407000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170407000.txt",
+     "lines": [
+      21,
+      34
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 의거 서울잠실 공공주택(행복주택) 건설사업계획을 승인",
+      "마. 사 업 규 모 : 아파트 1개동(행복주택 50세대, 지하1층/지상6층) / 부대복리시설 및 지역편의시설",
+      "나. 사 업 면 적 : 1,082.30㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001543797316874000",
+   "notice_no": "국토교통부고시 제2018-714호",
+   "date": "2018-12-03",
+   "event_type": "변경승인",
+   "district_label": "서울잠실",
+   "block": "",
+   "project_name": "서울잠실 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543477909012000&tocId=00000000000000001543797316874000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-714%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%9C%EC%9A%B8%EC%9E%A0%EC%8B%A4%E3%80%89%29",
+   "target_index": 0,
+   "district": "서울잠실",
+   "project_id": "서울잠실|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 50.0,
+     "current_before": 50.0,
+     "current_after": 40.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1082.3,
+     "current_before": 1082.3,
+     "current_after": 1082.3
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1082.3,
+     "current_before": 1082.3,
+     "current_after": 1082.3
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 1630.22,
+     "current_before": 1630.22,
+     "current_after": 1522.02
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514855170407000",
+    "notice_no": "국토교통부고시 제2017-958호",
+    "date": "2018-01-03",
+    "target_index": 0,
+    "district": "서울잠실"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001543797316874000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797316874000.txt",
+     "lines": [
+      26,
+      50
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획 변경승인(서울잠실)",
+      "(행복주택 50세대, 지하1층, (행복주택 40세대, 지상6층)",
+      "나. 사업면적(㎡)                1,082.30㎡             좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514855170407000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514855170407000.txt",
+     "lines": [
+      21,
+      34
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조 제1항의 규정에 의거 서울잠실 공공주택(행복주택) 건설사업계획을 승인",
+      "마. 사 업 규 모 : 아파트 1개동(행복주택 50세대, 지하1층/지상6층) / 부대복리시설 및 지역편의시설",
+      "나. 사 업 면 적 : 1,082.30㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "district": "서울잠실",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "본 고시의 세대수 50세대(기정·변경 공통 표기)는 2018-714 변경 적용값 40세대와 충돌한다. 61블록 기간 변경 표이고 선행 고시번호 인용이 없어 직전 고시를 2017-958(50세대)과 2018-714(40세대) 중 하나로 특정할 수 없다.",
+   "basis": "기간만 당초·변경으로 나눈 복수 사업 표 규칙 적용 시도. 앞선 두 고시의 수치(50 대 40)가 달라 게재 순서로 특정할 수 없음. 필지·면적(1,082.3㎡)은 일치.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2017-958호",
+     "date": "2018-01-03",
+     "relation": "최초승인, 50세대·1,082.3㎡ (본 고시 기정 세대수와 일치)"
+    },
+    {
+     "notice_no": "국토교통부고시 제2018-714호",
+     "date": "2018-12-03",
+     "relation": "변경승인, 50세대→40세대(감 10세대) (본 고시 세대수와 충돌)"
+    }
+   ],
+   "followup": "전자관보에서 2018-714호의 서울잠실 행(세대수 50→40 변경) 원문과 본 고시 2020-410호의 서울잠실 행 원문을 열어, 본 고시 세대수 표기가 기정 유지인지 오기인지 확인하고, 2021-1169호 정정이 어느 고시를 고쳤는지 확인한다. 확인 후 직전 고시와 차수를 재판정한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-410호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      90,
+      93
+     ],
+     "excerpts": [
+      "  서울잠실",
+      "                서울특별시 송파구 잠실동 197-2,                               아파트 1개동(행복주택 '17.12.∼ '17.12.∼",
+      "공공주택(행복주택)                               1,082.30    1,082.30",
+      "                      197-6번지                                     50세대) 및 부대복리시설 '19.12. '22.03."
+     ]
+    },
+    {
+     "content_id": "00000000000000001543797316874000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797316874000.txt",
+     "lines": [
+      25,
+      27
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-714호",
+      "                          공공주택 건설사업계획 변경승인(서울잠실)",
+      "『공공주택 특별법』제35조제1항에 따라 서울잠실 공공주택(행복주택) 건설사업계획을 변경승인하였"
+     ]
+    },
+    {
+     "content_id": "00000000000000001543797316874000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797316874000.txt",
+     "lines": [
+      50,
+      51
+     ],
+     "excerpts": [
+      "                   (행복주택 50세대, 지하1층, (행복주택 40세대, 지상6층)",
+      "  마. 사업규모                                                         감 10세대"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "event_type": "변경승인",
+   "district_label": "서울잠실",
+   "block": "",
+   "project_name": "서울잠실 공공주택(행복주택) 건설사업",
+   "project_id": "서울잠실|97199000"
+  },
+  {
+   "content_id": "I0000000000000001634710420009000",
+   "target_index": 0,
+   "district": "서울잠실",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "reason": "정정 고시라 차수는 유지되지만, 본문이 고친 고시를 특정하지 않는다. 정정표의 기정 50세대·연면적 1,630.22㎡는 2017-958·2020-410 쪽 값이고 변경 40세대·1,522.02㎡는 2018-714 적용값과 같아 어느 고시의 적용값을 고친 것인지 정할 수 없다.",
+   "basis": "정정 고시는 정정 대상 고시를 번호·날짜로 명시해야 기정값 대조가 가능함(가이드 정정 규칙). 본 고시 본문에는 대상 번호 없음.",
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2020-410호",
+     "date": "2020-05-29",
+     "relation": "정정 기정 50세대와 같은 표기의 61블록 변경승인"
+    },
+    {
+     "notice_no": "국토교통부고시 제2018-714호",
+     "date": "2018-12-03",
+     "relation": "정정 변경 40세대·연면적 1,522.02㎡와 같은 적용값"
+    }
+   ],
+   "followup": "정정 대상 고시(2018-714호 또는 2020-410호)를 전자관보에서 확인하고, 정정 전후 값(50/1,630.22 → 40/1,522.02)이 그 고시의 기정·변경과 맞는지 대조한다. 확인되면 정정 대상 고시의 차수에 맞춰 2020-410호 행을 재판정한다.",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001634710420009000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001634710420009000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2021-1169호",
+      "                  공공주택 건설사업계획 변경(정정) 승인(서울잠실)",
+      " 『공공주택 특별법』제35조제1항에 따라 서울잠실 공공주택(행복주택) 건설사업계획 변경승인 고시내용 중 정정"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001634710420009000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001634710420009000.txt",
+     "lines": [
+      30,
+      30
+     ],
+     "excerpts": [
+      "라. 연 면 적(㎡)                1,630.22㎡              1,522.02㎡          감 108.20㎡"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001634710420009000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001634710420009000.txt",
+     "lines": [
+      33,
+      37
+     ],
+     "excerpts": [
+      "                                                 아파트 1개동",
+      "                                                 아파트 1개동",
+      "마. 사업규모                                   (행복주택 40세대, 지상6층) / 부대복리   감 10세대",
+      "                   (행복주택 50세대) 및 부대복리시설",
+      "                                              시설 및 지역편의시설"
+     ]
+    },
+    {
+     "content_id": "00000000000000001543797316874000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797316874000.txt",
+     "lines": [
+      25,
+      27
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-714호",
+      "                          공공주택 건설사업계획 변경승인(서울잠실)",
+      "『공공주택 특별법』제35조제1항에 따라 서울잠실 공공주택(행복주택) 건설사업계획을 변경승인하였"
+     ]
+    },
+    {
+     "content_id": "00000000000000001543797316874000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001543797316874000.txt",
+     "lines": [
+      50,
+      51
+     ],
+     "excerpts": [
+      "                   (행복주택 50세대, 지하1층, (행복주택 40세대, 지상6층)",
+      "  마. 사업규모                                                         감 10세대"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2021-1169호",
+   "date": "2021-10-25",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001634781847615000&tocId=I0000000000000001634710420009000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%28%EC%A0%95%EC%A0%95%29+%EC%8A%B9%EC%9D%B8%28%EC%84%9C%EC%9A%B8%EC%9E%A0%EC%8B%A4%29",
+   "event_type": "정정고시",
+   "district_label": "서울잠실",
+   "block": "",
+   "project_name": "서울잠실 공공주택(행복주택) 건설사업",
+   "project_id": "서울잠실|20009000"
+  }
+ ]
+}

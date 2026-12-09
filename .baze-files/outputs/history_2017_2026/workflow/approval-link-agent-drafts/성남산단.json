@@ -1,0 +1,46 @@
+{
+ "district": "성남산단",
+ "records": [
+  {
+   "content_id": "00000000000000001606356433618000",
+   "target_index": 0,
+   "district": "성남산단",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2020-842호는 A-3BL 변경승인이다. 사업면적 2,500㎡, 대지면적 2,500㎡, 세대 194(행복주택)가 2019-902호 최초승인 값과 일치하고 사업기간(2023.04)도 같다. 본문에는 기정 연면적 표가 없고 변경 후 연면적 14,430.12㎡만 적혀 있어 2019-902호 연면적 14,372.60㎡와 비교할 기정 값이 없으며, 설명되지 않는 충돌도 없다. 사업명에 '지역전략산업지원주택'이 추가된 것은 본문 사업명 변경으로 설명된다. 선행 고시번호 인용은 없다.",
+   "basis": "본문 인용 없음. 2019-902호(카드 행 content 00000000000000001577753806502000, A-3BL 최초승인)와 값 대조: 사업면적·대지면적·세대·사업기간 일치, 연면적은 본문에 기정 표 없음.",
+   "predecessor": {
+    "content_id": "00000000000000001577753806502000",
+    "notice_no": "국토교통부고시 제2019-902호",
+    "date": "2020-01-02",
+    "district": "성남산단",
+    "target_index": 0
+   },
+   "comparisons": [
+    {"field": "project_area", "predecessor_post": 2500, "current_pre": 2500, "match": true},
+    {"field": "site_area", "predecessor_post": 2500, "current_pre": 2500, "match": true},
+    {"field": "units", "predecessor_post": 194, "current_pre": 194, "match": true},
+    {"field": "project_period", "predecessor_post": "2023. 04.", "current_pre": "2023. 04.", "match": true},
+    {"field": "floor_area", "predecessor_post": 14372.6, "current_pre": null, "current_post": 14430.12, "match": "본문에 기정 값 없음"}
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001606356433618000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606356433618000.txt",
+     "lines": [2, 22],
+     "excerpts": ["◉국토교통부고시제2020-842호", "성남산단 A-3BL 공공주택건설사업(행복주택, 지역전략산업지원주택)", "2,500.00㎡", "14,430.12㎡", "행복주택 194세대", "2023. 04."]
+    },
+    {
+     "content_id": "00000000000000001577753806502000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806502000.txt",
+     "lines": [18, 38],
+     "excerpts": ["◉국토교통부고시제2019-902호", "2,500.00㎡", "14,372.60㎡", "행복주택 194세대", "2023. 04."]
+    }
+   ]
+  }
+ ]
+}

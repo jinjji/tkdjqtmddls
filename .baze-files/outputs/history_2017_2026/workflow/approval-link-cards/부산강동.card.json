@@ -1,0 +1,135 @@
+{
+ "district": "부산강동",
+ "labels": [
+  "부산강동"
+ ],
+ "rows": [
+  {
+   "content_id": "I0000000000000001673343430831000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-30호",
+   "date": "2023-01-16",
+   "event": "최초승인",
+   "block": "A-2BL",
+   "project": "부산강동 A-2BL 공공주택 건설사업(공공분양)",
+   "location": "부산광역시 강서구 강동동 일원 부산강동 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     363
+    ],
+    "project_area": [
+     "",
+     14692
+    ],
+    "site_area": [
+     "",
+     14692
+    ],
+    "floor_area": [
+     "",
+     48946.23
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001689150875891000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-425호",
+   "date": "2023-07-18",
+   "event": "최초승인",
+   "block": "A1BL",
+   "project": "부산강동 A1BL 공공주택 건설사업",
+   "location": "부산광역시 강서구 강동동 일원 (부산강동 공공주택지구 내 A1BL)",
+   "values[기정,변경]": {
+    "units": [
+     "",
+     683
+    ],
+    "project_area": [
+     "",
+     17000
+    ],
+    "site_area": [
+     "",
+     17000
+    ],
+    "floor_area": [
+     "",
+     61560.26
+    ]
+   },
+   "auto": {
+    "status": "이력 시작",
+    "cycle": 1,
+    "order": 0,
+    "predecessor": null
+   }
+  },
+  {
+   "content_id": "I0000000000000001751334718879000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2025-376호",
+   "date": "2025-07-04",
+   "event": "변경승인",
+   "block": "A1BL",
+   "project": "부산강동 A1BL 공공주택 건설사업",
+   "location": "좌동",
+   "values[기정,변경]": {
+    "units": [
+     683,
+     516
+    ],
+    "project_area": [
+     17000,
+     17000
+    ],
+    "site_area": [
+     17000,
+     17000
+    ],
+    "floor_area": [
+     61820.21,
+     46366.06
+    ]
+   },
+   "TODO": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "I0000000000000001770784591322000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2026-84호",
+   "date": "2026-02-20",
+   "event": "변경승인",
+   "block": "A-2BL",
+   "project": "부산강동 A-2BL 공공주택 건설사업(공공분양)",
+   "location": "부산광역시 강서구 강동동 일원 부산강동 공공주택지구 내 A-2BL",
+   "values[기정,변경]": {
+    "units": [
+     363,
+     315
+    ],
+    "site_area": [
+     14692,
+     14692
+    ],
+    "floor_area": [
+     48946.23,
+     44149.92
+    ]
+   },
+   "auto": {
+    "status": "연결",
+    "cycle": 1,
+    "order": 1,
+    "predecessor": "국토교통부고시 제2023-30호"
+   }
+  }
+ ]
+}

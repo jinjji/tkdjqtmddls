@@ -1,0 +1,156 @@
+{
+  "district": "장항성주",
+  "records": [
+    {
+      "content_id": "00000000000000001599637536485000",
+      "target_index": 0,
+      "district": "장항성주",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "2020-621호는 장항성주 마을정비형 변경승인으로, 당초 값(사업면적 9,882㎡, 대지 8,920㎡, 연면적 4,615.12㎡, 영구임대 10세대+행복주택 90세대=100세대)이 2017-947호 승인 값과 모두 일치하고 연면적 증 233.39㎡ 및 사업비 변경은 본문에 표기되어 있다. 2017-947호 본문에 블록 구분이 없고 두 고시 모두 단일 사업(아파트 2개동)이므로 블록 혼재 문제 없이 같은 사업으로 연결한다. 선행 인용은 없다.",
+      "basis": "본문 인용 없음. 2017-947(최초, 0차) 승인 값과 2020-621 당초 값 전 항목 일치. 2017-947 원문에 블록 표기 없음(카드의 '1BL'은 목록 표기). 차수 0 -> 1.",
+      "predecessor": {
+        "content_id": "00000000000000001514538711688000",
+        "notice_no": "국토교통부고시 제2017-947호",
+        "date": "2018-01-02",
+        "district": "장항성주",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_post": 100,
+          "current_pre": 100,
+          "match": true
+        },
+        {
+          "field": "project_area",
+          "predecessor_post": 9882,
+          "current_pre": 9882,
+          "match": true
+        },
+        {
+          "field": "site_area",
+          "predecessor_post": 8920,
+          "current_pre": 8920,
+          "match": true
+        },
+        {
+          "field": "floor_area",
+          "predecessor_post": 4615.12,
+          "current_pre": 4615.12,
+          "match": true
+        }
+      ],
+      "cited_notice_no": null,
+      "evidence": [
+        {
+          "content_id": "00000000000000001599637536485000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+          "lines": [
+            2,
+            3
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2020-621호",
+            "변경승인(장항성주 마을정비형)"
+          ]
+        },
+        {
+          "content_id": "00000000000000001599637536485000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+          "lines": [
+            16,
+            18
+          ],
+          "excerpts": [
+            "9,882.00",
+            "8,920.00",
+            "4,615.12",
+            "4,848.51",
+            "증 233.39"
+          ]
+        },
+        {
+          "content_id": "00000000000000001599637536485000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+          "lines": [
+            20,
+            20
+          ],
+          "excerpts": [
+            "10세대, 행복주택 90세대"
+          ]
+        },
+        {
+          "content_id": "00000000000000001599637536485000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001599637536485000.txt",
+          "lines": [
+            24,
+            25
+          ],
+          "excerpts": [
+            "10,560,853천원",
+            "11,106,904천원"
+          ]
+        },
+        {
+          "content_id": "00000000000000001514538711688000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+          "lines": [
+            10,
+            10
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2017-947호"
+          ]
+        },
+        {
+          "content_id": "00000000000000001514538711688000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+          "lines": [
+            16,
+            16
+          ],
+          "excerpts": [
+            "장항성주 마을정비형 공공주택사업"
+          ]
+        },
+        {
+          "content_id": "00000000000000001514538711688000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+          "lines": [
+            22,
+            25
+          ],
+          "excerpts": [
+            "9,882.00㎡",
+            "8,920.00㎡",
+            "4,615.12㎡",
+            "100세대"
+          ]
+        },
+        {
+          "content_id": "00000000000000001514538711688000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001514538711688000.txt",
+          "lines": [
+            27,
+            27
+          ],
+          "excerpts": [
+            "10,560,853천원"
+          ]
+        }
+      ]
+    }
+  ]
+}

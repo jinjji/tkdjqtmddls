@@ -1,0 +1,248 @@
+{
+ "district": "완주황운",
+ "notice_count": 4,
+ "target_count": 4,
+ "records": [
+  {
+   "content_id": "00000000000000001514538711785000",
+   "notice_no": "국토교통부고시 제2017-948호",
+   "date": "2018-01-02",
+   "event_type": "최초승인",
+   "district_label": "완주황운",
+   "block": "",
+   "project_name": "완주황운 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514538709427000&tocId=00000000000000001514538711785000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-948%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%EB%93%B1%3C%EC%99%84%EC%A3%BC%ED%99%A9%EC%9A%B4%3E%29",
+   "target_index": 0,
+   "district": "완주황운",
+   "project_id": "완주황운|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001514538711785000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711785000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택사업 승인 및 지형도면등 고시(완주황운)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(80세대, 5～6층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 8,316.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "완주황운 마을정비형",
+   "block": "",
+   "project_name": "완주황운 마을정비형 공공주택(국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "완주황운",
+   "project_id": "완주황운|c0",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 80.0,
+     "current_before": 80.0,
+     "current_after": 80.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8316.0,
+     "current_before": 8316.0,
+     "current_after": 8316.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8316.0,
+     "current_before": 8316.0,
+     "current_after": 8316.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4624.32,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001514538711785000",
+    "notice_no": "국토교통부고시 제2017-948호",
+    "date": "2018-01-02",
+    "target_index": 0,
+    "district": "완주황운"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      201,
+      204
+     ],
+     "excerpts": [
+      "완주황운 마을정비형",
+      "일원                                       80세대) 및 부대복리시설 '20.12. '24.03.",
+      "공공주택(국민임대)                           8,316.00      8,316.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001514538711785000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001514538711785000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택사업 승인 및 지형도면등 고시(완주황운)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(80세대, 5～6층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 8,316.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001671085886664000",
+   "target_index": 0,
+   "district": "완주황운",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "기정 세대 80, 사업면적 8,316㎡, 사업기간 2024.03이 2020-410 변경 후 값과 일치. 사업면적·대지면적 0.76㎡ 감소는 측량 결과 반영이라고 본문에 명시됨. 본문에 선행 고시번호 인용 없음.",
+   "basis": "본문 텍스트 대조(세대·면적·사업기간) + 본문 사유 문구",
+   "predecessor": {
+    "content_id": "00000000000000001590553197199000",
+    "notice_no": "국토교통부고시 제2020-410호",
+    "date": "2020-05-29",
+    "district": "완주황운",
+    "target_index": 0
+   },
+   "comparisons": [
+    "세대 80=80",
+    "사업면적 8,316=8,316",
+    "사업기간 '24.03=2024.03",
+    "면적 변경 0.76㎡ 측량 반영(본문 명시)"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001671085886664000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001671085886664000.txt",
+     "lines": [
+      23,
+      127
+     ],
+     "excerpts": [
+      "  사업면적             8,316.00㎡                 8,315.24㎡           감 0.76㎡",
+      " 5. 사업기간    (기정) 사업승인 고시일 ~ 2024.03.",
+      "주) 변경은 토지 측량 결과 반영에 따른 사항임."
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      201,
+      204
+     ],
+     "excerpts": [
+      "완주황운 마을정비형",
+      "공공주택(국민임대)                           8,316.00      8,316.00",
+      "                       일원                                       80세대) 및 부대복리시설 '20.12. '24.03."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-765호",
+   "date": "2022-12-20",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001671174041536000&tocId=I0000000000000001671085886664000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2022-765%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%99%84%EC%A3%BC%ED%99%A9%EC%9A%B4%29%29",
+   "event_type": "변경승인",
+   "district_label": "완주황운",
+   "block": "",
+   "project_name": "완주황운 마을정비형 공공주택사업(국민임대)",
+   "project_id": "완주황운|c0"
+  },
+  {
+   "content_id": "I0000000000000001730079598528000",
+   "target_index": 0,
+   "district": "완주황운",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "기정 사업면적·대지면적 8,315.24㎡, 세대 80, 사업시행기간 당초 2024.12가 2022-765 변경 후 값과 일치. 본문 변경내역은 사업시행자 대표자와 사업시행기간 변경으로 명시됨.",
+   "basis": "본문 텍스트 대조(면적·세대·사업기간) + 본문 변경내역 문구",
+   "predecessor": {
+    "content_id": "I0000000000000001671085886664000",
+    "notice_no": "국토교통부고시 제2022-765호",
+    "date": "2022-12-20",
+    "district": "완주황운",
+    "target_index": 0
+   },
+   "comparisons": [
+    "사업면적 8,315.24=8,315.24",
+    "세대 80=80",
+    "사업시행기간 당초 '24.12=2024.12"
+   ],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001730079598528000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001730079598528000.txt",
+     "lines": [
+      34,
+      77
+     ],
+     "excerpts": [
+      "완주황운 마을정비형  전북특별자치도                                                              사업승인 사업승인",
+      "  공공주택사업   완주군 소양면 황운리        8,315.24    8,315.24                          좌동   고시일 ∼ 고시일 ∼",
+      "   (국민임대)    837번지 일원                                                             `24.12 `25.04",
+      "※ 변경내역 : 사업시행자 대표자 및 사업시행기간 변경. 끝."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001671085886664000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001671085886664000.txt",
+     "lines": [
+      23,
+      35
+     ],
+     "excerpts": [
+      "            (변경) 사업승인 고시일 ~ 2024.12",
+      "  사업면적             8,316.00㎡                 8,315.24㎡           감 0.76㎡"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2024-568호",
+   "date": "2024-10-31",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001730189700787000&tocId=I0000000000000001730079598528000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-568%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "완주황운 마을정비형",
+   "block": "",
+   "project_name": "완주황운 마을정비형 공공주택사업(국민임대)",
+   "project_id": "완주황운|c0"
+  }
+ ]
+}

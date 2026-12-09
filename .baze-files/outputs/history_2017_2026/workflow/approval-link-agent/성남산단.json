@@ -1,0 +1,137 @@
+{
+ "district": "성남산단",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001577753806502000",
+   "notice_no": "국토교통부고시 제2019-902호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "성남산단",
+   "block": "A-3BL",
+   "project_name": "성남산단 A-3BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753806502000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-902%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%84%B1%EB%82%A8%EC%82%B0%EB%8B%A8+A-3BL%3E%29",
+   "target_index": 0,
+   "district": "성남산단",
+   "project_id": "성남산단|A3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753806502000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806502000.txt",
+     "lines": [
+      19,
+      33
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(성남산단 A-3BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 194세대, 18층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 2,500.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001606356433618000",
+   "target_index": 0,
+   "district": "성남산단",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2020-842호는 A-3BL 변경승인이다. 사업면적 2,500㎡, 대지면적 2,500㎡, 세대 194(행복주택)가 2019-902호 최초승인 값과 일치하고 사업기간(2023.04)도 같다. 본문에는 기정 연면적 표가 없고 변경 후 연면적 14,430.12㎡만 적혀 있어 2019-902호 연면적 14,372.60㎡와 비교할 기정 값이 없으며, 설명되지 않는 충돌도 없다. 사업명에 '지역전략산업지원주택'이 추가된 것은 본문 사업명 변경으로 설명된다. 선행 고시번호 인용은 없다.",
+   "basis": "본문 인용 없음. 2019-902호(카드 행 content 00000000000000001577753806502000, A-3BL 최초승인)와 값 대조: 사업면적·대지면적·세대·사업기간 일치, 연면적은 본문에 기정 표 없음.",
+   "predecessor": {
+    "content_id": "00000000000000001577753806502000",
+    "notice_no": "국토교통부고시 제2019-902호",
+    "date": "2020-01-02",
+    "district": "성남산단",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_area",
+     "predecessor_post": 2500,
+     "current_pre": 2500,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 2500,
+     "current_pre": 2500,
+     "match": true
+    },
+    {
+     "field": "units",
+     "predecessor_post": 194,
+     "current_pre": 194,
+     "match": true
+    },
+    {
+     "field": "project_period",
+     "predecessor_post": "2023. 04.",
+     "current_pre": "2023. 04.",
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 14372.6,
+     "current_pre": null,
+     "current_post": 14430.12,
+     "match": "본문에 기정 값 없음"
+    }
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001606356433618000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606356433618000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-842호",
+      "1. 사 업 명 : 성남산단 A-3BL 공공주택건설사업(행복주택, 지역전략산업지원주택)",
+      " ㅇ 사 업 면 적 : 2,500.00㎡",
+      " ㅇ 연   면 적 : 14,430.12㎡",
+      " ㅇ 사 업 규 모 : 아파트 1개동(행복주택 194세대, 18층 이하) 및 부대‧복리시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2023. 04."
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753806502000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753806502000.txt",
+     "lines": [
+      18,
+      36
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-902호",
+      " ㅇ 사 업 면 적 : 2,500.00㎡",
+      " ㅇ 연   면 적 : 14,372.60㎡",
+      " ㅇ 사 업 규 모 : 아파트 1개동(행복주택 194세대, 18층 이하) 및 부대‧복리시설",
+      "5. 사업기간 : 사업승인 고시일 ～ 2023. 04."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-842호",
+   "date": "2020-11-27",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001606356432405000&tocId=00000000000000001606356433618000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-842%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%EC%82%B0%EB%8B%A8+A-3BL%29",
+   "event_type": "변경승인",
+   "district_label": "성남산단",
+   "block": "A-3BL",
+   "project_name": "성남산단 A-3BL 공공주택건설사업(행복주택, 지역전략산업지원주택)",
+   "project_id": "성남산단|A3"
+  }
+ ]
+}

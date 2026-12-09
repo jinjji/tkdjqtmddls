@@ -1,0 +1,148 @@
+{
+ "district": "부여동남2",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001609121315670000",
+   "notice_no": "국토교통부고시 제2020-1113호",
+   "date": "2020-12-29",
+   "event_type": "최초승인",
+   "district_label": "부여동남2",
+   "block": "1BL",
+   "project_name": "부여동남2 마을정비형 공공주택사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121315670000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1113%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%EB%93%B1+%EA%B3%A0%EC%8B%9C+%28%EB%B6%80%EC%97%AC%EB%8F%99%EB%82%A82+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
+   "target_index": 0,
+   "district": "부여동남2",
+   "project_id": "부여동남2|1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609121315670000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315670000.txt",
+     "lines": [
+      13,
+      191
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 및 지형도면 등 고시(부여동남2 마을정비형)",
+      "용적률        ∙ 150% 이하",
+      "ㅇ 사 업 면 적 : 15,094.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001682471924767000",
+   "target_index": 0,
+   "district": "부여동남2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "2023-224호는 부여동남2 마을정비형 사업의 변경승인이며, 사업명·대지위치(동남리 62번지 일원)·사업면적 15,094㎡·대지면적 15,094㎡·연면적 9,222.91㎡·사업규모(행복주택 50세대, 국민임대 100세대)가 2020-1113호와 모두 같다. 본문 블록 표기는 없지만 같은 지구에 이 사업 외 다른 블록 행이 없고, 2020-1113호 별첨3 획지표도 1BL 단일 블록이므로 같은 사업으로 본다. 변경 내용은 사업시행자 대표자와 사업기간(2023.12→2026.12)이다.",
+   "basis": "본문 인용 없음. 2020-1113호(카드 행 content 00000000000000001609121315670000, 1BL)와 값 대조: 사업면적·대지면적·연면적·세대 일치, 변경 항목은 사업시행자와 사업기간으로 본문에 명시. 블록 없음은 사업명 동일·단일 블록 근거로 보완.",
+   "predecessor": {
+    "content_id": "00000000000000001609121315670000",
+    "notice_no": "국토교통부고시 제2020-1113호",
+    "date": "2020-12-29",
+    "district": "부여동남2",
+    "target_index": 0
+   },
+   "comparisons": [
+    {
+     "field": "project_name",
+     "predecessor_post": "부여동남2 마을정비형 공공주택사업",
+     "current_pre": "부여동남2 마을정비형 공공주택사업",
+     "match": true
+    },
+    {
+     "field": "project_area",
+     "predecessor_post": 15094,
+     "current_pre": 15094,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 15094,
+     "current_pre": 15094,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 9222.91,
+     "current_pre": 9222.91,
+     "match": true
+    },
+    {
+     "field": "units",
+     "predecessor_post": 150,
+     "current_pre": 150,
+     "match": true
+    }
+   ],
+   "cited_notice_no": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001682471924767000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001682471924767000.txt",
+     "lines": [
+      1,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-224호",
+      "1. 사 업 명 : 부여동남2 마을정비형 공공주택사업",
+      "3. 사업개요 (변경없음)",
+      "   나. 사업면적(㎡)                    15,094",
+      "   라. 연 면 적(㎡)                   9,222.91",
+      "           (변경) 사업승인 고시일 ～ 2026. 12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001609121315670000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315670000.txt",
+     "lines": [
+      12,
+      27
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-1113호",
+      "1. 사 업 명 : 부여동남2 마을정비형 공공주택사업",
+      " ㅇ 사 업 면 적 : 15,094.00㎡",
+      " ㅇ 연   면 적 : 9,222.91㎡",
+      " ㅇ 사 업 규 모 : 아파트 6개동(행복주택 50세대, 국민임대 100세대, 3층 이하) 및 부대․복리시설"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609121315670000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315670000.txt",
+     "lines": [
+      165,
+      165
+     ],
+     "excerpts": [
+      " 1BL   15,094     ①                            15,094     복리시설과 「주택건설기준 등에 관한"
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2023-224호",
+   "date": "2023-05-01",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001682576592984000&tocId=I0000000000000001682471924767000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-224%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%97%AC%EB%8F%99%EB%82%A82+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29%29",
+   "event_type": "변경승인",
+   "district_label": "부여동남2",
+   "block": "",
+   "project_name": "부여동남2 마을정비형 공공주택사업",
+   "project_id": "부여동남2|1"
+  }
+ ]
+}

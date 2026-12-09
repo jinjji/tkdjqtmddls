@@ -1,0 +1,201 @@
+{
+  "district": "완주삼봉",
+  "records": [
+    {
+      "content_id": "00000000000000001543365030500000",
+      "target_index": 0,
+      "district": "완주삼봉",
+      "status": "연결",
+      "cycle": 1,
+      "order": 2,
+      "reason": "본문 인용 없이 기정 세대 1,092(행복주택 545 + 국민임대 372 + 영구임대 175), 사업면적·대지면적 30,446, 연면적 64,367.80이 선행 A-1BL 변경승인(2016-1076)의 변경 후 값과 모두 일치하고 충돌 없음. 변경승인이라 차수 +1.",
+      "basis": "2018-709 기정 열이 2016-1076 변경 후 값과 동일; 같은 블록 A-1BL, 같은 지구(완주삼봉 A-1BL). 선행 2016-1076은 2017-01-13 고시로 자체 최초승인이 기준 기간 밖이라 auto 행 기준 cycle 1 order 1.",
+      "predecessor": {
+        "content_id": "00000000000000001484121226426000",
+        "notice_no": "국토교통부고시 제2016-1076호",
+        "date": "2017-01-13",
+        "district": "완주삼봉",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_after": 1092,
+          "notice_value": 1092,
+          "result": "일치"
+        },
+        {
+          "field": "project_area",
+          "predecessor_after": 30446,
+          "notice_value": 30446.0,
+          "result": "일치"
+        },
+        {
+          "field": "site_area",
+          "predecessor_after": 30446,
+          "notice_value": 30446.0,
+          "result": "일치"
+        },
+        {
+          "field": "floor_area",
+          "predecessor_after": 64367.8,
+          "notice_value": 64367.8,
+          "result": "일치"
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "00000000000000001543365030500000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001543365030500000.txt",
+          "lines": [
+            8,
+            8
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2018-709호"
+          ]
+        },
+        {
+          "content_id": "00000000000000001543365030500000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001543365030500000.txt",
+          "lines": [
+            24,
+            28
+          ],
+          "excerpts": [
+            "나. 사업면적(㎡)                  30,446.00                    31,167.00         증 721",
+            "라. 연 면 적(㎡)                  64,367.80                    좌 동               -",
+            "아파트 4개동 (행복주택 545세대,",
+            "마. 사업규모             국민임대 372세대, 영구임대 175세대)               좌 동                 -"
+          ]
+        },
+        {
+          "content_id": "00000000000000001484121226426000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001484121226426000.txt",
+          "lines": [
+            12,
+            12
+          ],
+          "excerpts": [
+            "◉국토교통부고시제2016-1076호"
+          ]
+        },
+        {
+          "content_id": "00000000000000001484121226426000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/00000000000000001484121226426000.txt",
+          "lines": [
+            26,
+            29
+          ],
+          "excerpts": [
+            "나. 사 업 면 적(㎡)                 30,446.00㎡          좌동",
+            "라. 연 면 적(㎡)                   62,782.10㎡      64,367.80㎡ 증 1,585.7㎡",
+            "라. 연 면 적(㎡)                   62,782.10㎡      64,367.80㎡ 증 1,585.7㎡",
+            "마. 사 업 규 모         아파트 4개동 (행복주택 545세대, 국민임대      좌동"
+          ]
+        }
+      ]
+    },
+    {
+      "content_id": "I0000000000000001735026324978000",
+      "target_index": 0,
+      "district": "완주삼봉",
+      "status": "연결",
+      "cycle": 1,
+      "order": 1,
+      "reason": "본문 인용 없이 기정 사업면적·대지면적 35,026.70, 연면적 101,841.09, 710세대가 선행 최초승인(2023-972)의 값과 모두 일치하고 충돌 없음. 변경승인(연면적 감 1,616.53)이라 차수 +1. 카드의 기정 사업면적 '1' 값은 파싱 오류로 판단(본문 기정은 35,026.70).",
+      "basis": "2024-936 기정 열: 사업면적·대지면적 35,026.70, 연면적 101,841.09, 아파트 8개동 총 710세대 — 2023-972 승인 값과 동일; 같은 블록 S-1BL, 같은 지구.",
+      "predecessor": {
+        "content_id": "I0000000000000001703805825424000",
+        "notice_no": "국토교통부고시 제2023-972호",
+        "date": "2024-01-04",
+        "district": "완주삼봉",
+        "target_index": 0
+      },
+      "comparisons": [
+        {
+          "field": "units",
+          "predecessor_after": 710,
+          "notice_value": 710,
+          "result": "일치"
+        },
+        {
+          "field": "project_area",
+          "predecessor_after": 35026.7,
+          "notice_value": 35026.7,
+          "result": "일치(카드 값 '1'은 파싱 오류)"
+        },
+        {
+          "field": "site_area",
+          "predecessor_after": 35026.7,
+          "notice_value": 35026.7,
+          "result": "일치"
+        },
+        {
+          "field": "floor_area",
+          "predecessor_after": 101841.09,
+          "notice_value": 101841.09,
+          "result": "일치"
+        }
+      ],
+      "evidence": [
+        {
+          "content_id": "I0000000000000001735026324978000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001735026324978000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2024-936호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001735026324978000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001735026324978000.txt",
+          "lines": [
+            21,
+            27
+          ],
+          "excerpts": [
+            "나. 사업면적(㎡)             35,026.70          좌    동",
+            "라. 연 면 적(㎡)            101,841.09        100,224.56    감 1,616.53",
+            "아파트 8개동 (총 710세대"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001703805825424000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001703805825424000.txt",
+          "lines": [
+            1,
+            1
+          ],
+          "excerpts": [
+            "◉국토교통부고시 제2023-972호"
+          ]
+        },
+        {
+          "content_id": "I0000000000000001703805825424000",
+          "source_type": "compiled_text",
+          "source_path": "data/pdf_text/I0000000000000001703805825424000.txt",
+          "lines": [
+            13,
+            16
+          ],
+          "excerpts": [
+            "ㅇ 사업면적 : 35,026.70㎡",
+            "ㅇ 연 면 적 : 101,841.09㎡",
+            "ㅇ 사업규모 : 아파트 8개동(분양전환 공공임대 710세대, 지하2~지상25층) 및 부대복리시설"
+          ]
+        }
+      ]
+    }
+  ]
+}
