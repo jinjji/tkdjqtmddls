@@ -307,42 +307,6 @@
    "predecessor": null
   },
   {
-   "content_id": "00000000000000001609466312489000",
-   "notice_no": "국토교통부고시 제2020-1158호",
-   "date": "2021-01-04",
-   "event_type": "최초승인",
-   "district_label": "오산세교2",
-   "block": "A-6BL",
-   "project_name": "오산세교2 A-6BL 공공주택 건설사업(행복+영구임대)",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312489000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1158%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-6BL%29",
-   "target_index": 0,
-   "district": "오산세교2",
-   "project_id": "오산세교2|A6",
-   "status": "이력 시작",
-   "basis": "규칙 기반 자동 연결",
-   "followup": null,
-   "cycle": 1,
-   "order": 0,
-   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
-   "evidence": [
-    {
-     "content_id": "00000000000000001609466312489000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001609466312489000.txt",
-     "lines": [
-      35,
-      57
-     ],
-     "excerpts": [
-      "공공주택건설 사업계획 승인(오산세교2 A-6BL)",
-      "마. 사업규모           아파트 6개동 863호(행복 603, 영구 260세대) 및 부대․복리시설       -",
-      "나. 사업면적(㎡)                         24,233.00                     -"
-     ]
-    }
-   ],
-   "predecessor": null
-  },
-  {
    "content_id": "I0000000000000001623396604496000",
    "notice_no": "국토교통부고시 제2021-866호",
    "date": "2021-06-16",
@@ -771,6 +735,11 @@
    "content_id": "I0000000000000001629176469181000",
    "target_index": 0,
    "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+  },
+  {
+   "content_id": "00000000000000001609466312489000",
+   "target_index": 0,
+   "reason": "본문 재판정은 에이전트 결과 참조"
   }
  ]
 }
