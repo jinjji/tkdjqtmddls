@@ -1,0 +1,94 @@
+{
+ "content_id": "00000000000000001514274040171000",
+ "notice_no": "국토교통부고시 제2017-893호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "창원용원",
+   "block": null,
+   "project_name": "창원용원 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 창원시 진해구 용원동 1346,1346-1번지",
+    "after": "경상남도 창원시 진해구 용원동 1346,1346-1번지",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "경상남도1346,1346-1번지 창원시 진해구 용원동 좌동"
+   },
+   "project_area": {
+    "before": 6585.0,
+    "after": 6585.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "6,585.00m2 좌동"
+   },
+   "site_area": {
+    "before": 6585.0,
+    "after": 6585.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "6,585.00m2 좌동"
+   },
+   "floor_area": {
+    "before": 36816.99,
+    "after": 38753.48,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "36,816.99m2 38,753.48m2"
+   },
+   "units": {
+    "before": 400,
+    "after": 401,
+    "unit": "세대",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "아파트 3개동 아파트 3개동 (행복주택 400세대, 3∼19층) (행복주택 401세대, 3∼19층)",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 400,
+      "after": 401
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 401,
+    "lines": [
+     26,
+     30
+    ],
+    "quote": "(행복주택 400세대, 3∼19층) (행복주택 401세대, 3∼19층)",
+    "old_csv_wrong_because": "기존 CSV 401(변경 값)이 맞음. 자동값 802는 당초 400과 변경 401을 합산한 오류"
+   },
+   "other_facts": {
+    "사업기간": {
+     "after": "2017. 12. ~ 2020. 07."
+    },
+    "변경내역": "연면적 증 1,936.49, 세대수 증 1, 지하주차장 진입구 이동, 세대내 배연창 적용, 지하층 수 2→3"
+   }
+  }
+ ],
+ "notes": ""
+}

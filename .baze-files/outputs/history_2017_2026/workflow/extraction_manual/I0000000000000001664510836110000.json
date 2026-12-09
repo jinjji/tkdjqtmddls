@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001664510836110000",
+ "notice_no": "국토교통부고시 제2022-561호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "정선사북",
+   "block": null,
+   "project_name": "정선사북 공공주택 건설사업 (행복주택/국민임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "강원도 정선군 사북리 사북읍 344-4번지",
+    "lines": [
+     13
+    ],
+    "quote": "(대지위치) 강원도 정선군 사북리 사북읍 344-4번지"
+   },
+   "project_area": {
+    "before": null,
+    "after": 7505.16,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "(사업면적) 7,505.16m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 7505.16,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "(대지면적) 7,505.16m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 8503.53,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "(연 면 적) 8,503.53m2"
+   },
+   "units": {
+    "before": null,
+    "after": 150,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "120+30",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 120
+     },
+     {
+      "type": "국민임대",
+      "before": null,
+      "after": 30
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 4,
+    "lines": [
+     17
+    ],
+    "quote": "아파트 4개동(행복주택 120세대, 국민임대 30세대, 10층 이하)"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2025. 12.",
+    "사업비": "24,112,416천원"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 120+30으로 계산. 위치는 원문 표기 그대로('사북리 사북읍')."
+}

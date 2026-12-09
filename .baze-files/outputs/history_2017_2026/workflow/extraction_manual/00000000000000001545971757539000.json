@@ -1,0 +1,84 @@
+{
+ "content_id": "00000000000000001545971757539000",
+ "notice_no": "국토교통부고시 제2018-917호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천논현4",
+   "block": "16BL",
+   "project_name": "인천논현4 행복주택 건설공사",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "인천시 남동구 논현동 588-2번지 논현2 택지개발사업지구 내 16BL",
+    "lines": [
+     50
+    ],
+    "quote": "대 지 위 치 : 인천시 남동구 논현동 588-2번지 논현2 택지개발사업지구 내 16BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 11118.8,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "사 업 면 적 : 11,118.8m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 11118.8,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "대 지 면 적 : 11,118.8m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 22394.6,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "연 면 적 : 22,394.6m2"
+   },
+   "units": {
+    "before": null,
+    "after": 340,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 340
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 3,
+    "lines": [
+     54
+    ],
+    "quote": "아파트 3개동(행복주택 340세대, 7~12층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "2018. 12. ~ 2021. 12."
+    },
+    "사업비": "45,466,590천원(주택도시기금 15,742,000천원)"
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음. 대지위치는 논현2 택지개발사업지구 내 16BL. 붙임 지구단위계획은 키워드로 확인."
+}

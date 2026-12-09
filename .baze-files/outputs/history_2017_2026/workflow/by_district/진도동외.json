@@ -1,0 +1,31 @@
+{
+ "district_label": "진도동외",
+ "rows": [
+  {
+   "content_id": "00000000000000001526710859628000",
+   "notice_no": "국토교통부고시 제2018-288호",
+   "date": "2018-05-21",
+   "event_type": "변경승인",
+   "district_label": "진도동외",
+   "block": "",
+   "project_name": "진도동외 공공주택지구 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "전라남도 진도군 진도읍 동외리 1094-1번지 일원",
+   "units_before": "",
+   "units_after": 150,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 15125,
+   "site_area_before": "",
+   "site_area_after": 15125,
+   "floor_area_before": "",
+   "floor_area_after": 7989.77
+  }
+ ]
+}

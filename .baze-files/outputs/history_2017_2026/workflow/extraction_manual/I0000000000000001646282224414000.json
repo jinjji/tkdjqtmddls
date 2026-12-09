@@ -1,0 +1,97 @@
+{
+ "content_id": "I0000000000000001646282224414000",
+ "notice_no": "국토교통부고시 제2022-120호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "경산하양",
+   "block": "A-4BL",
+   "project_name": "경산하양 A-4BL 공공주택건설사업 (국민임대, 영구임대)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "경상북도 경산시 하양읍 경산하양 택지개발사업지구 내 A-4BL",
+    "after": "좌동",
+    "lines": [
+     16,
+     17,
+     18
+    ],
+    "quote": "경상북도 경산시 하양읍 경산하양 택지개발사업지구 내 A-4BL"
+   },
+   "project_area": {
+    "before": 20795.0,
+    "after": 20796.3,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m2) 20,795.00 20,796.30 증1.30"
+   },
+   "site_area": {
+    "before": 20795.0,
+    "after": 20796.3,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "다. 대지면적(m2) 20,795.00 20,796.30 증1.30"
+   },
+   "floor_area": {
+    "before": 52196.17,
+    "after": 52196.17,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "라. 연 면 적(m2) 52,196.17 좌 동"
+   },
+   "units": {
+    "before": 723,
+    "after": 723,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 603,
+      "after": 603
+     },
+     {
+      "type": "영구임대",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "아파트 4개동 (국민임대 603세대, 영구임대 120 세대, 25층 이하) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 723,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "국민임대 603세대, 영구임대 120 세대",
+    "old_csv_wrong_because": "기존 CSV 603은 국민임대 유형값만 적음. 합계 723(603+120, 계산값). 변경 '좌동'이라 기정=변경."
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합으로 계산함."
+}

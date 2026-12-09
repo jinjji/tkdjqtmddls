@@ -1,0 +1,305 @@
+{
+ "content_id": "00000000000000001504774044048000",
+ "notice_no": "국토교통부고시 제2017-604호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 4,
+ "targets": [
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S1BL",
+   "project_name": "과천지식정보타운 공공주택지구 내 S1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S1BL",
+    "after": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S1BL",
+    "lines": [
+     20,
+     21,
+     23
+    ],
+    "quote": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S1BL"
+   },
+   "project_area": {
+    "before": 24077.0,
+    "after": 24077.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "24,077.00"
+   },
+   "site_area": {
+    "before": 24077.0,
+    "after": 24077.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "24,077.00 24,077.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 815,
+    "after": 815,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 597,
+      "after": 597
+     },
+     {
+      "type": "영구임대",
+      "before": 218,
+      "after": 218
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     19,
+     21,
+     22
+    ],
+    "quote": "아파트 4개동 영구임대 218세대) (국민임대597세대,",
+    "computed": true,
+    "computed_from": "597+218"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "원문 텍스트 깨짐('~‘‘122.0.1027'), 판독 불가",
+    "변경내역": "사업시행기간 조정"
+   }
+  },
+  {
+   "district_label": "강릉유천",
+   "block": "A-1BL",
+   "project_name": "강릉유천 공공주택지구 내 A-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 A-1BL",
+    "after": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 A-1BL",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 34874.8,
+    "after": 34874.8,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "34,874.80"
+   },
+   "site_area": {
+    "before": 34615.6,
+    "after": 34615.6,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "34,874.80 34,615.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 1054,
+    "after": 1054,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 264,
+      "after": 264
+     },
+     {
+      "type": "국민임대",
+      "before": 790,
+      "after": 790
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     25,
+     26,
+     27
+    ],
+    "quote": "아파트 5개동(영구임대 264세대, 국민임대 790세대)",
+    "computed": true,
+    "computed_from": "264+790"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "원문 텍스트 깨짐('~‘‘018.8.1122'), 판독 불가",
+    "변경내역": "사업시행기간 조정"
+   }
+  },
+  {
+   "district_label": "행정중심복합도시 3-2생활권",
+   "block": "M2BL",
+   "project_name": "행정중심복합도시 3-2생활권 M2BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 새롬동 행정중심복합도시 3-2생활권 M2BL",
+    "after": "세종특별자치시 새롬동 행정중심복합도시 3-2생활권 M2BL",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "세종특별자치시 새롬동 행정중심복합도시 3-2생활권 M2BL"
+   },
+   "project_area": {
+    "before": 31168.0,
+    "after": 31168.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "31,168.00"
+   },
+   "site_area": {
+    "before": 30922.0,
+    "after": 30922.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "31,168.00 30,922.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 674,
+    "after": 674,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 674,
+      "after": 674
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "아파트 5개동(국민임대 674세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "‘12.12~‘18.08",
+    "변경내역": "사업시행기간 조정"
+   }
+  },
+  {
+   "district_label": "울릉도동지구",
+   "block": null,
+   "project_name": "울릉도동지구 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 울릉군 울릉읍 도동리 247-8번지 일원",
+    "after": "경상북도 울릉군 울릉읍 도동리 247-8번지 일원",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "경상북도 울릉군 울릉읍 도동리 247-8번지 일원"
+   },
+   "project_area": {
+    "before": 10839.0,
+    "after": 10839.0,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "10,839.00"
+   },
+   "site_area": {
+    "before": 10839.0,
+    "after": 10839.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "10,839.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 72,
+    "after": 72,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 72,
+      "after": 72
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "아파트 2개동(국민임대 72세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "‘13.12~‘19.10",
+    "변경내역": "사업시행기간 조정"
+   }
+  }
+ ],
+ "notes": "4개 블록 각 한 대상. 변경내역은 사업시행기간 조정뿐이며 면적·규모는 기정/변경 열이 없는 단일 값이므로 before와 after를 같은 값으로 기재. 세대수 합계는 본문에 없어 유형별 합으로 계산: S1BL 597+218=815, 강릉유천 A-1BL 264+790=1054. 강릉유천 대지면적은 본문 34,615.60㎡(기존 CSV 34156.5는 본문과 다름). 울릉도동 대지면적은 줄 32의 10,839.00(사업면적 줄 31과 동일 값). S1BL·강릉유천 사업시행기간은 텍스트 깨짐으로 판독 불가."
+}

@@ -1,0 +1,402 @@
+{
+ "content_id": "I0000000000000001713767965258000",
+ "notice_no": "국토교통부고시 제2024-212호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 5,
+ "targets": [
+  {
+   "district_label": "삼척당저",
+   "block": "A-1BL",
+   "project_name": "삼척당저 A-1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 삼척시 당저동 166-10번지 일원",
+    "after": "강원도 삼척시 당저동 166-10번지 일원",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "강원도 삼척시 당저동 166-10번지 일원"
+   },
+   "project_area": {
+    "before": 3005.0,
+    "after": 3005.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "3,005.00"
+   },
+   "site_area": {
+    "before": 3005.0,
+    "after": 3005.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "3,005.00 3,005.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 127,
+    "after": 127,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 127,
+      "after": 127
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     15,
+     17,
+     19
+    ],
+    "quote": "아파트 1개동 (행복주택 127세대, 7층 이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 이한준",
+     "after": "좌동"
+    },
+    "사업기간": {
+     "before": "‘19.12∼`24.04.",
+     "after": "‘19.12∼`24.06."
+    }
+   }
+  },
+  {
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남 B-1BL 민간참여 공공주택 건설사업(신혼희망)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구도남 공공주택지구 내 B-1BL",
+    "after": "대구도남 공공주택지구 내 B-1BL",
+    "lines": [
+     28,
+     30,
+     32
+    ],
+    "quote": "대구도남 공공주택지구 내 B-1BL"
+   },
+   "project_area": {
+    "before": 41659.0,
+    "after": 41659.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "41,659.00"
+   },
+   "site_area": {
+    "before": 41659.0,
+    "after": 41659.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "41,659.00 41,659.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 825,
+    "after": 825,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 825,
+      "after": 825
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     27,
+     29,
+     31
+    ],
+    "quote": "아파트 5개동 (신혼희망타운 825세대)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 장충모, 계룡건설산업(주) 이승찬, (주)서한 조종수, 우미건설(주) 배영한, (주)신흥디앤씨 윤시흥",
+     "after": "LH 이한준, 그 외 공동시행자 좌동"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일 ∼ `24.04",
+     "after": "사업승인 고시일 ∼ `26.08"
+    }
+   }
+  },
+  {
+   "district_label": "파주운정3",
+   "block": "A-23BL",
+   "project_name": "파주운정3 A-23BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 파주시 동패동 파주운정3지구 내 A-23BL",
+    "after": "경기도 파주시 동패동 파주운정3지구 내 A-23BL",
+    "lines": [
+     41,
+     43,
+     45
+    ],
+    "quote": "경기도 파주시 동패동 파주운정3지구 내 A-23BL"
+   },
+   "project_area": {
+    "before": 53554.0,
+    "after": 53554.0,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "53,554.00"
+   },
+   "site_area": {
+    "before": 53554.0,
+    "after": 53554.0,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "53,554.00 53,554.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1012,
+    "after": 1012,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 1012,
+      "after": 1012
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     40,
+     42,
+     44
+    ],
+    "quote": "아파트 13개동 (1,012세대, 15~28층)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일 ∼ `24.12",
+     "after": "사업승인 고시일 ∼ `26.02"
+    }
+   }
+  },
+  {
+   "district_label": "파주운정3",
+   "block": "A24BL",
+   "project_name": "파주운정3 A24BL 공공주택 건설사업(국민임대/영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "파주운정3 택지개발지구 내 A24BL",
+    "after": "파주운정3 택지개발지구 내 A24BL",
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "파주운정3 택지개발 지구 내 A24BL"
+   },
+   "project_area": {
+    "before": 37340.0,
+    "after": 37340.0,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "37,340.00"
+   },
+   "site_area": {
+    "before": 37340.0,
+    "after": 37340.0,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "37,340.00 37,340.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1078,
+    "after": 1078,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 806,
+      "after": 806
+     },
+     {
+      "type": "영구임대",
+      "before": 272,
+      "after": 272
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     48,
+     49,
+     51,
+     53
+    ],
+    "quote": "아파트 7개동 (국민임대 806세대, 영구임대 272세대, 18층",
+    "computed": true,
+    "computed_from": "806+272"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 이한준",
+     "after": "좌동"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일 ∼ `24.09",
+     "after": "사업승인 고시일 ∼ `25.01"
+    }
+   }
+  },
+  {
+   "district_label": "파주운정3지구",
+   "block": "A47BL",
+   "project_name": "파주운정3지구 A47BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 파주시 목동동 일원 파주운정3지구 내 A47BL",
+    "after": "경기도 파주시 목동동 일원 파주운정3지구 내 A47BL",
+    "lines": [
+     59,
+     61,
+     63
+    ],
+    "quote": "경기도 파주시 목동동 일원 파주운정3지구 내 A47BL"
+   },
+   "project_area": {
+    "before": 25339.0,
+    "after": 25339.0,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "25,339.00"
+   },
+   "site_area": {
+    "before": 25339.0,
+    "after": 25339.0,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "25,339.00 25,339.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 882,
+    "after": 882,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 882,
+      "after": 882
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     58,
+     59,
+     61
+    ],
+    "quote": "아파트 10개동 (행복주택 882세대, 28층"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일 ∼ `24.12",
+     "after": "사업승인 고시일 ∼ `25.06"
+    }
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 파주운정3 A24BL 세대수 합계는 유형별 합 806+272로 계산. 파주운정3 A-23BL은 사업규모에 유형 표기가 없어 사업명의 (공공분양)을 유형으로 적음. 파주운정3지구 A47BL은 원문 사업명 표기('파주운정3지구')를 그대로 둠."
+}

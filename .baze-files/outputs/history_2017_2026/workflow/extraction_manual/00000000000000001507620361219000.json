@@ -1,0 +1,84 @@
+{
+ "content_id": "00000000000000001507620361219000",
+ "notice_no": "국토교통부고시 제2017-654호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "통영안정지구",
+   "block": null,
+   "project_name": "통영안정지구 공공주택건설사업",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경상남도 통영시 광도면 안정리 1544번지 일원",
+    "unit": null,
+    "lines": [
+     18
+    ],
+    "quote": "대 지 위 치 : 경상남도 통영시 광도면 안정리 1544번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 28452.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "사 업 면 적 : 28,452.00m2(진입도로 1,584.1m2 포함)"
+   },
+   "site_area": {
+    "before": null,
+    "after": 26867.9,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "대 지 면 적 : 26,867.90m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 32870.27,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "연 면 적 : 32,870.27m2"
+   },
+   "units": {
+    "before": null,
+    "after": 610,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대",
+      "before": null,
+      "after": 610,
+      "grouped": true
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 5,
+    "lines": [
+     22
+    ],
+    "quote": "아파트 5개동 610세대(국민임대ᆞ영구임대, 10 ~ 15층)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "other_facts": {
+    "사업기간": "2017. 10. ~ 2020. 12.",
+    "사업비": "62,803,835천원"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "prior_notice_no": null,
+   "project_discriminator": null,
+   "resolution": null
+  }
+ ],
+ "notes": "최초승인이라 before 없음. 사업면적 28,452.00㎡(기존 CSV 일치, 자동파서값 2017.0은 사업기간 오독). 별첨1(토지명세)은 키워드·머리글 확인만 함, 다른 고시 혼입 없음."
+}

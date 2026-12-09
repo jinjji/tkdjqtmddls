@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001764663769813000",
+ "notice_no": "국토교통부고시 제2025-707호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천남동도시첨단",
+   "block": "A-1BL",
+   "project_name": "인천남동도시첨단 A-1BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "인천광역시 남동구 도림동 일원 (인천남동도시첨단 산업단지 내 A-1BL)",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "인천광역시 남동구 도림동 일원 (인천남동도시첨단 산업단지 내 A-1BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 3042.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "사업면적(m2) 3,042.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 3042.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "대지면적(m2) 3,042.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 9856.39,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "연 면 적(m2) 9,856.39"
+   },
+   "units": {
+    "before": null,
+    "after": 100,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": null,
+      "after": 100
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 1,
+    "lines": [
+     26
+    ],
+    "quote": "아파트 1개동(총 100세대, 지하 2층 ~ 지상 10층)"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "41,980,187천원",
+    "사업기간": "사업승인고시일 ~ 2029.04"
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음."
+}

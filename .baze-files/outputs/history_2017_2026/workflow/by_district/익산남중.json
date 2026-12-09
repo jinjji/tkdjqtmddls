@@ -1,0 +1,31 @@
+{
+ "district_label": "익산남중",
+ "rows": [
+  {
+   "content_id": "I0000000000000001785140597595000",
+   "notice_no": "국토교통부고시 제2026-411호",
+   "date": "2026-07-30",
+   "event_type": "최초승인",
+   "district_label": "익산남중",
+   "block": "",
+   "project_name": "익산남중 공공주택 복합개발사업",
+   "project_discriminator": "",
+   "location": "전북특별자치도 익산시 남중동 97-7번지 일원",
+   "units_before": "",
+   "units_after": 180,
+   "units_by_type": "통합공공임대 180",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 6875.63,
+   "site_area_before": "",
+   "site_area_after": 6875.63,
+   "floor_area_before": "",
+   "floor_area_after": 12174.58
+  }
+ ]
+}

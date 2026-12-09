@@ -1,0 +1,102 @@
+{
+ "content_id": "I0000000000000001673849598587000",
+ "notice_no": "국토교통부고시 제2023-44호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "안양박달",
+   "block": null,
+   "project_name": "안양박달 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "경기도 안양시 만안구 박달동 46-4 일원",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "경기도 안양시 만안구 박달동 46-4 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": "국토교통부고시 제2020-1199호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "사정변경(상위계획 변경, 행복주택→통합공공임대 등)"
+   }
+  },
+  {
+   "district_label": "횡성우천2",
+   "block": null,
+   "project_name": "횡성우천2 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "강원도 횡성군 우천면 양적리 54-2번지 일원",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "강원도 횡성군 우천면 양적리 54-2번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": "국토교통부고시 제2021-1435호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "사정변경(상위계획 변경, 행복주택→통합공공임대 등)"
+   }
+  }
+ ],
+ "notes": "승인취소 고시. 블록별 한 대상. 면적·세대수 미기재는 정상. location.after는 '사업시행지역' 열 값. 비고란의 선행 승인 고시번호를 prior_notice_no에 기재."
+}

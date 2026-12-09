@@ -1,0 +1,111 @@
+{
+ "content_id": "00000000000000001609824000457000",
+ "notice_no": "국토교통부고시 제2020-1150호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "송파방이",
+   "block": null,
+   "project_name": "송파방이 일자리연계형 창업지원주택 복합개발사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "서울특별시 송파구 방이동 52번지 일원",
+    "lines": [
+     526
+    ],
+    "quote": "대 지 위 치 : 서울특별시 송파구 방이동 52번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 11276.8,
+    "unit": "㎡",
+    "lines": [
+     527
+    ],
+    "quote": "사 업 면 적 : 11,276.80m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "by_part": [
+     {
+      "part": "복합시설",
+      "value": 4346.7
+     },
+     {
+      "part": "근린공원",
+      "value": 6930.1
+     }
+    ],
+    "unit": "㎡",
+    "lines": [
+     528
+    ],
+    "quote": "대 지 면 적 : 복합시설 4,346.70m2 근린공원 6,930.10m2",
+    "missing": "대지면적 합계 미기재(부분별만 기재, 합 11,276.8은 사업면적과 같음)"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "by_part": [
+     {
+      "part": "복합시설",
+      "value": 27284.37
+     },
+     {
+      "part": "공영주차장",
+      "value": 11921.6
+     },
+     {
+      "part": "근린공원 경로당 및 기계실",
+      "value": 366.23
+     }
+    ],
+    "unit": "㎡",
+    "lines": [
+     529,
+     530
+    ],
+    "quote": "연 면 적 : 복합시설 27,284.37m2 공영주차장 11,921.60m2 근린공원 경로당 및 기계실 366.23m2",
+    "missing": "연면적 합계 미기재(부분별만 기재)"
+   },
+   "units": {
+    "before": null,
+    "after": 160,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 160
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 2,
+    "lines": [
+     531
+    ],
+    "quote": "사 업 규 모 : 복합시설 (아파트 2개동 (행복주택 160세대, 17층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2024. 02."
+    },
+    "사업비": "83,778,966천원"
+   }
+  }
+ ],
+ "notes": "최초승인, 기정 없음. 본문 구간 중 별첨1·2(지구단위계획, 공원 등)는 키워드로 확인했고 사업개요는 모두 읽음. 대지·연면적은 시설별 값만 기재되어 by_part로 적음."
+}

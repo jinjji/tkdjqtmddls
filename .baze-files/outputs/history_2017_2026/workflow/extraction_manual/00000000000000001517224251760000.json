@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001517224251760000",
+ "notice_no": "국토교통부고시 제2018-63호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "여수관문",
+   "block": "A-1BL",
+   "project_name": "여수관문 A-1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 여수시 관문동 251-2번지 일원",
+    "after": "전라남도 여수시 관문동 251-2번지 일원",
+    "lines": [
+     49,
+     50,
+     51
+    ],
+    "quote": "전라남도 여수시 관문동 251-2번지 일원"
+   },
+   "project_area": {
+    "before": 3097.0,
+    "after": 3047.0,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "사업면적(m2) 3,097.00 3,047.00 감) 50.00"
+   },
+   "site_area": {
+    "before": 3097.0,
+    "after": 3047.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "대지면적(m2) 3,097.00 3,047.00 감) 50.00"
+   },
+   "floor_area": {
+    "before": 13538.52,
+    "after": 14115.42,
+    "unit": "㎡",
+    "lines": [
+     57
+    ],
+    "quote": "연 면 적(m2) 13,538.52 14,115.42 증) 576.90"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 1,
+    "lines": [
+     58,
+     59,
+     61
+    ],
+    "quote": "도시형생활주택 2개동 도시형생활주택 1개동 (행복주택 200세대, 15층) / (행복주택 200세대, 15층) / 세대수(호) 200 좌 동"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 14115.42,
+    "lines": [
+     54,
+     57
+    ],
+    "quote": "건축면적(m2) 1,773.33 1,907.60 연 면 적(m2) 13,538.52 14,115.42",
+    "old_csv_wrong_because": "자동값 1907.6은 건축면적(라목) 변경값이며 연면적은 사시목 14,115.42"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "2016.10~2019.04",
+     "after": "2016.10~2019.11"
+    },
+    "건축면적": {
+     "before": 1773.33,
+     "after": 1907.6
+    }
+   }
+  }
+ ],
+ "notes": "B 묶음: 연면적은 14115.42 채택."
+}

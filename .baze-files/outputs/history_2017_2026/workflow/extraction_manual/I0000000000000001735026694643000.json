@@ -1,0 +1,183 @@
+{
+ "content_id": "I0000000000000001735026694643000",
+ "notice_no": "국토교통부고시 제2024-938호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "시흥정왕",
+   "block": null,
+   "project_name": "시흥정왕 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 시흥시 정왕동 1799-2번지 일원",
+    "after": "경기도 시흥시 정왕동 1799-2번지 일원",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "경기도 시흥시 정왕동 부대.복리시설, 고시일 고시일 1799-2번지 일원 근린생활시설 및 ∼ ∼"
+   },
+   "project_area": {
+    "before": 8360.0,
+    "after": 8360.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "건설사업 8,360.00 8,283.00"
+   },
+   "site_area": {
+    "before": 8283.0,
+    "after": 8283.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "건설사업 8,360.00 8,283.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 470,
+    "after": 470,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 470,
+      "before": 470
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "아파트 2개동 (행복주택 470세대, LH LH"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2024.12.",
+     "after": "사업승인 고시일∼2026.05."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "이정관",
+      "after": "이한준"
+     },
+     "시흥시": {
+      "before": "임병택",
+      "after": "좌동"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경",
+    "기타시설": "부대.복리시설, 근린생활시설 및 업무시설 2개동(어울림플랫폼, 보건소)"
+   }
+  },
+  {
+   "district_label": "광명너부대",
+   "block": null,
+   "project_name": "광명너부대 공공임대주택(국민임대 70호, 행복주택 170호) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 광명시 광명동 776-16번지 일원",
+    "after": "경기도 광명시 광명동 776-16번지 일원",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "경기도 광명시 광명동 70세대, 행복주택 170세대 776-16번지 일원 20층 이하) 및"
+   },
+   "project_area": {
+    "before": 5824.0,
+    "after": 5824.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "(국민임대 70호, 5,824.00 5,824.00 ∼ ∼"
+   },
+   "site_area": {
+    "before": 5824.0,
+    "after": 5824.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "(국민임대 70호, 5,824.00 5,824.00 ∼ ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 240,
+    "after": 240,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "after": 70,
+      "before": 70
+     },
+     {
+      "type": "행복주택",
+      "after": 170,
+      "before": 170
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "아파트 3개동 (국민임대 변창흠 이한준 경기도 광명시 광명동 70세대, 행복주택 170세대",
+    "computed": true,
+    "computed_from": "70+170"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2019.02∼2024.12.",
+     "after": "2019.02∼2026.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "변창흠",
+      "after": "이한준"
+     },
+     "광명시": {
+      "before": "박승원",
+      "after": "좌동"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 광명너부대 세대수 합계는 유형별 합 70+170으로 계산. 시흥정왕 사업면적 8,360.00은 업무시설 등 포함 사업 전체 값, 대지면적 8,283.00."
+}

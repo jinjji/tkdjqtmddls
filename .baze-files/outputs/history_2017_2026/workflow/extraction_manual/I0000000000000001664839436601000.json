@@ -1,0 +1,548 @@
+{
+ "content_id": "I0000000000000001664839436601000",
+ "notice_no": "국토교통부고시 제2022-569호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 7,
+ "targets": [
+  {
+   "district_label": "고성서외지구",
+   "block": null,
+   "project_name": "고성서외지구 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 고성군 고성읍 서외리 228번지 일원",
+    "after": "경상남도 고성군 고성읍 서외리 228번지 일원",
+    "lines": [
+     14,
+     17,
+     18
+    ],
+    "quote": "경상남도 고성군 고성읍 서외리 228번지 일원"
+   },
+   "project_area": {
+    "before": 5133.22,
+    "after": 5133.22,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "5,133.22"
+   },
+   "site_area": {
+    "before": 5133.22,
+    "after": 5133.22,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "5,133.22 5,133.22"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "아파트 1개동 (200호, 15층이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준, 고성군 백두현",
+     "after": "LH 사장 직무대행 이정관, 고성군 이상근"
+    },
+    "사업기간": {
+     "before": "2016.12.∼2022.12.",
+     "after": "사업승인 고시일∼2023.12."
+    }
+   }
+  },
+  {
+   "district_label": "강릉교동",
+   "block": "H-1BL",
+   "project_name": "강릉교동(H-1BL) 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 강릉시 포남동 652-16번지 일원",
+    "after": "강원도 강릉시 포남동 652-16번지 일원",
+    "lines": [
+     21,
+     25
+    ],
+    "quote": "강원도 강릉시 포남동 652-16번지 일원"
+   },
+   "project_area": {
+    "before": 5923.1,
+    "after": 5923.1,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "5,923.10"
+   },
+   "site_area": {
+    "before": 4781.7,
+    "after": 4781.7,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "5,923.10 4,781.70"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 180,
+    "after": 180,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 180,
+      "after": 180
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "아파트 2개동 (180호, 19층이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 사장 직무대행 이정관"
+    },
+    "사업기간": {
+     "before": "2016.12.∼2022.12.",
+     "after": "사업승인 고시일∼2025.02."
+    }
+   }
+  },
+  {
+   "district_label": "대구침산",
+   "block": null,
+   "project_name": "대구침산 공공주택 건설공사(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구광역시 북구 침산동 1663-344번지 일원",
+    "after": "대구광역시 북구 침산동 1663-344번지 일원",
+    "lines": [
+     28,
+     32
+    ],
+    "quote": "대구광역시 북구 침산동 1663-344번지 일원"
+   },
+   "project_area": {
+    "before": 1328.0,
+    "after": 1328.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "1,328.00"
+   },
+   "site_area": {
+    "before": 1328.0,
+    "after": 1328.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "1,328.00 1,328.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 28,
+    "after": 28,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 28,
+      "after": 28
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "아파트 1개동 (28호, 6층 이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 사장 직무대행 이정관"
+    },
+    "사업기간": {
+     "before": "2019.12.∼2022.10.",
+     "after": "사업승인 고시일∼2023.06."
+    }
+   }
+  },
+  {
+   "district_label": "산청신안",
+   "block": null,
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "after": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "lines": [
+     34,
+     36,
+     38
+    ],
+    "quote": "경상남도 산청군 신안면 하정리 754-1번지 일원"
+   },
+   "project_area": {
+    "before": 3498.0,
+    "after": 3498.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "3,498.00"
+   },
+   "site_area": {
+    "before": 3498.0,
+    "after": 3498.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "3,498.00 3,498.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 82,
+    "after": 82,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 52,
+      "after": 52
+     },
+     {
+      "type": "국민임대",
+      "before": 30,
+      "after": 30
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     33,
+     34,
+     36
+    ],
+    "quote": "아파트 1개동 (행복52호+국민 30호, 12층 이하)",
+    "computed": true,
+    "computed_from": "52+30"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준, 산청군 이재근",
+     "after": "LH 사장 직무대행 이정관, 산청군 이승화"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼2023.02.",
+     "after": "사업승인 고시일∼2023.12."
+    },
+    "부대시설": "부대·복리시설, 공공청사(면사무소)"
+   }
+  },
+  {
+   "district_label": "삼척당저",
+   "block": "A-1BL",
+   "project_name": "삼척당저 A-1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 삼척시 당저동 166-10번지 일원",
+    "after": "강원도 삼척시 당저동 166-10번지 일원",
+    "lines": [
+     42,
+     47
+    ],
+    "quote": "강원도 삼척시 당저동 166-10번지 일원"
+   },
+   "project_area": {
+    "before": 3082.0,
+    "after": 3082.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "3,082.00"
+   },
+   "site_area": {
+    "before": 3082.0,
+    "after": 3082.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "3,082.00 3,082.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 127,
+    "after": 127,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 127,
+      "after": 127
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     42,
+     45
+    ],
+    "quote": "아파트 1개동 (127호, 7층 이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 사장 직무대행 장충모, 삼척시 김양호",
+     "after": "LH 사장 직무대행 이정관, 삼척시 박상수"
+    },
+    "사업기간": {
+     "before": "2019.12.∼2022.11.",
+     "after": "사업승인 고시일∼2024.04."
+    }
+   }
+  },
+  {
+   "district_label": "진주가좌",
+   "block": null,
+   "project_name": "진주가좌 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 진주시 가좌동 843번지 일원",
+    "after": "경상남도 진주시 가좌동 843번지 일원",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "경상남도 진주시 가좌동 843번지 일원"
+   },
+   "project_area": {
+    "before": 1897.8,
+    "after": 1897.8,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "1,897.80"
+   },
+   "site_area": {
+    "before": 1897.8,
+    "after": 1897.8,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "1,897.80 1,897.80"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 150,
+      "after": 150
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "기숙사 1개동 (150호, 13층이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 사장 직무대행 이정관"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼2022.12.",
+     "after": "사업승인 고시일∼2024.06."
+    },
+    "건물유형": "기숙사"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S11BL",
+   "project_name": "과천지식정보타운 S11BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "과천지식정보타운 공공주택지구 내",
+    "after": "과천지식정보타운 공공주택지구 내",
+    "lines": [
+     54,
+     56
+    ],
+    "quote": "과천지식정보타운 공공주택지구 내"
+   },
+   "project_area": {
+    "before": 20934.0,
+    "after": 20934.0,
+    "unit": "㎡",
+    "lines": [
+     55
+    ],
+    "quote": "20,934.00"
+   },
+   "site_area": {
+    "before": 20934.0,
+    "after": 20934.0,
+    "unit": "㎡",
+    "lines": [
+     55
+    ],
+    "quote": "20,934.00 20,934.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 846,
+    "after": 846,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 846,
+      "after": 846
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     53,
+     55
+    ],
+    "quote": "아파트 5개동 (846호, 25층이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 사장 직무대행 이정관"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼2022.09.",
+     "after": "사업승인 고시일∼2025.12."
+    }
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 산청신안 세대수 합계는 유형별 합 52+30으로 계산. 사업규모 칸에 유형 표기가 없는 행은 사업명의 (행복주택)을 유형으로 적음. 강릉교동은 사업명의 '(H-1BL)'을 블록으로 적음. 대상 7개(제목 '7개 블록'과 일치)."
+}

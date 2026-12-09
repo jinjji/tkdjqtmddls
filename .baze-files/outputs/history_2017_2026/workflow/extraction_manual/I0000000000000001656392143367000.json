@@ -1,0 +1,762 @@
+{
+ "content_id": "I0000000000000001656392143367000",
+ "notice_no": "국토교통부고시 제2022-385호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 9,
+ "targets": [
+  {
+   "district_label": "울산다운",
+   "block": "A-5BL",
+   "project_name": "울산다운 A-5BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-5BL",
+    "after": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-5BL",
+    "lines": [
+     14,
+     15,
+     17,
+     18,
+     20
+    ],
+    "quote": "울산광역시 중구                        아파트 9개동 울산다운 A-5BL 다운동 울주군 범서읍                                                              2018. 12. 2018. 12. 공공주택건설사업 서사리, 척과리 일원 28,043.00 28,043.00                           LH    변창흠    김현준    ∼         ∼ 울산다운2지구 내                    지하2층 ~ 25층 이하) A-5BL                      및 부대.복리시설"
+   },
+   "project_area": {
+    "before": 28043.0,
+    "after": 28043.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "공공주택건설사업 서사리, 척과리 일원 28,043.00 28,043.00                           LH    변창흠    김현준    ∼         ∼"
+   },
+   "site_area": {
+    "before": 28043.0,
+    "after": 28043.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "공공주택건설사업 서사리, 척과리 일원 28,043.00 28,043.00                           LH    변창흠    김현준    ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 701,
+    "after": 701,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 701,
+      "after": 701
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "울산광역시 중구                        아파트 9개동 (국민임대 701호,"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2018. 12.~2023. 10.",
+     "after": "2018. 12.~2025. 05."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "울산다운2",
+   "block": "A-2BL",
+   "project_name": "울산다운2 A-2BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-2BL",
+    "after": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-2BL",
+    "lines": [
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "quote": "울산광역시 중구                        아파트 5개동 울산다운2 A-2BL 다운동 울주군 범서읍                    (영구임대 420호,                                 2017. 12. 2017. 12. 공공주택건설사업 서사리, 척과리 일원 23,992.00 23,992.00    국민임대 244호,             LH    박상우    김현준       ∼         ∼ (국민임대, 영구임대) 울산다운2지구 내                        9층 ~ 18층)                                 2022. 07. 2027. 03. A-2BL                      및 부대.복리시설"
+   },
+   "project_area": {
+    "before": 23992.0,
+    "after": 23992.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "공공주택건설사업 서사리, 척과리 일원 23,992.00 23,992.00    국민임대 244호,             LH    박상우    김현준       ∼         ∼"
+   },
+   "site_area": {
+    "before": 23992.0,
+    "after": 23992.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "공공주택건설사업 서사리, 척과리 일원 23,992.00 23,992.00    국민임대 244호,             LH    박상우    김현준       ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 664,
+    "after": 664,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 420,
+      "after": 420
+     },
+     {
+      "type": "국민임대",
+      "before": 244,
+      "after": 244
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "quote": "울산광역시 중구                        아파트 5개동 울산다운2 A-2BL 다운동 울주군 범서읍                    (영구임대 420호,                                 2017. 12. 2017. 12. 공공주택건설사업 서사리, 척과리 일원 23,992.00 23,992.00    국민임대 244호,             LH    박상우    김현준       ∼         ∼",
+    "computed": true,
+    "computed_from": "420+244"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2017. 12.~2022. 07.",
+     "after": "2017. 12.~2027. 03."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 박상우",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "경주안강",
+   "block": null,
+   "project_name": "경주안강 고령자복지주택 건설공사(영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 경주시 안강읍 산대리 2020번지",
+    "after": "경상북도 경주시 안강읍 산대리 2020번지",
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "quote": "고령자복지주택     경상북도 경주시                      (영구임대 103호, 안강읍 산대리   4,995.00 4,995.00                          LH    직무대행 김현준    ∼         ∼ 건설공사        2020번지                         9층 이하)"
+   },
+   "project_area": {
+    "before": 4995.0,
+    "after": 4995.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "안강읍 산대리   4,995.00 4,995.00                          LH    직무대행 김현준    ∼         ∼"
+   },
+   "site_area": {
+    "before": 4995.0,
+    "after": 4995.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "안강읍 산대리   4,995.00 4,995.00                          LH    직무대행 김현준    ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 103,
+    "after": 103,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 103,
+      "after": 103
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "경주안강                                      아파트 1개동 고령자복지주택     경상북도 경주시                      (영구임대 103호,"
+   },
+   "housing_types": [
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2019. 12.~2022. 12.",
+     "after": "2019. 12~2023. 02."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "영암남풍",
+   "block": null,
+   "project_name": "영암남풍 고령자복지주택 건설공사(영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 영암군 남풍리 2-3일원",
+    "after": "전라남도 영암군 남풍리 2-3일원",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "고령자복지주택       전라남도 영암군                            (영구임대 100호, 건설공사        남풍리 2-3일원                             12층 이하)"
+   },
+   "project_area": {
+    "before": 4911.0,
+    "after": 4911.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "4,911.00   4,911.00                    LH    김현준    김현준       ∼         ∼"
+   },
+   "site_area": {
+    "before": 4911.0,
+    "after": 4911.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "4,911.00   4,911.00                    LH    김현준    김현준       ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 100,
+    "after": 100,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 100,
+      "after": 100
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "영암남풍                                             아파트 1개동 고령자복지주택       전라남도 영암군                            (영구임대 100호,"
+   },
+   "housing_types": [
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2019. 12.~2022. 12.",
+     "after": "2019. 12.~2023. 06."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "인천검단",
+   "block": "AA19BL",
+   "project_name": "인천검단 AA19BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천검단 택지개발사업지구 내 AA19BL",
+    "after": "인천검단 택지개발사업지구 내 AA19BL",
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "quote": "인천검단 AA19BL 인천검단                                  (국민임대 991호,                          2019. 12. 2019. 12. 공공주택건설사업 택지개발사업지구 내 43,767.00 43,767.00            영구임대 332호,      LH    변창흠    김현준       ∼         ∼ (국민임대, 영구임대) AA19BL                                 20층 이하) 및                           2022. 12. 2025. 12."
+   },
+   "project_area": {
+    "before": 43767.0,
+    "after": 43767.0,
+    "unit": "㎡",
+    "lines": [
+     42
+    ],
+    "quote": "공공주택건설사업 택지개발사업지구 내 43,767.00 43,767.00            영구임대 332호,      LH    변창흠    김현준       ∼         ∼"
+   },
+   "site_area": {
+    "before": 43767.0,
+    "after": 43767.0,
+    "unit": "㎡",
+    "lines": [
+     42
+    ],
+    "quote": "공공주택건설사업 택지개발사업지구 내 43,767.00 43,767.00            영구임대 332호,      LH    변창흠    김현준       ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1323,
+    "after": 1323,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 991,
+      "after": 991
+     },
+     {
+      "type": "영구임대",
+      "before": 332,
+      "after": 332
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "quote": "아파트 6개동 인천검단 AA19BL 인천검단                                  (국민임대 991호,                          2019. 12. 2019. 12. 공공주택건설사업 택지개발사업지구 내 43,767.00 43,767.00            영구임대 332호,      LH    변창흠    김현준       ∼         ∼",
+    "computed": true,
+    "computed_from": "991+332"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2019. 12.~2022. 12.",
+     "after": "2019. 12.~2025. 12."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "강화새시장 마을정비형",
+   "block": null,
+   "project_name": "강화새시장 마을정비형 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 강화군 강화읍 신문리 226번지 일원",
+    "after": "인천광역시 강화군 강화읍 신문리 226번지 일원",
+    "lines": [
+     46,
+     48,
+     50
+    ],
+    "quote": "인천광역시 강화군                                                   사장      2017. 12. 2017. 12. 강화읍 신문리      3,037.00   3,037.00                    LH    직무대행 김현준    ∼         ∼ 226번지 일원                                                  장충모      2022. 07. 2023. 07."
+   },
+   "project_area": {
+    "before": 3037.0,
+    "after": 3037.0,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "강화읍 신문리      3,037.00   3,037.00                    LH    직무대행 김현준    ∼         ∼"
+   },
+   "site_area": {
+    "before": 3037.0,
+    "after": 3037.0,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "강화읍 신문리      3,037.00   3,037.00                    LH    직무대행 김현준    ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 40,
+    "after": 40,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 40,
+      "after": 40
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "강화새시장                                             아파트 1개동 마을정비형                                              (행복 40호,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2017. 12.~2022. 07.",
+     "after": "2017. 12.~2023. 07."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "영양서부지구 마을정비형",
+   "block": null,
+   "project_name": "영양서부지구 마을정비형 공공주택건설사업(국민임대, 행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 영양군 영양읍 서부리 180-4번지 일원",
+    "after": "경상북도 영양군 영양읍 서부리 180-4번지 일원",
+    "lines": [
+     54,
+     55,
+     56
+    ],
+    "quote": "마을정비형       경상북도 영양군                             (국민임대 68호, 영양읍 서부리      4,203.80   4,203.80                    LH    김현준    김현준       ∼         ∼ 공공주택건설사업      180-4번지 일원                          행복 42호 7 ~ 9층)"
+   },
+   "project_area": {
+    "before": 4203.8,
+    "after": 4203.8,
+    "unit": "㎡",
+    "lines": [
+     55
+    ],
+    "quote": "영양읍 서부리      4,203.80   4,203.80                    LH    김현준    김현준       ∼         ∼"
+   },
+   "site_area": {
+    "before": 4203.8,
+    "after": 4203.8,
+    "unit": "㎡",
+    "lines": [
+     55
+    ],
+    "quote": "영양읍 서부리      4,203.80   4,203.80                    LH    김현준    김현준       ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 110,
+    "after": 110,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 68,
+      "after": 68
+     },
+     {
+      "type": "행복주택",
+      "before": 42,
+      "after": 42
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     53,
+     54,
+     56
+    ],
+    "quote": "영양서부지구                                             아파트 1개동                            2018. 03. 2018. 03. 마을정비형       경상북도 영양군                             (국민임대 68호, 공공주택건설사업      180-4번지 일원                          행복 42호 7 ~ 9층)",
+    "computed": true,
+    "computed_from": "68+42"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2018. 03.~2022. 07.",
+     "after": "2018. 03.~2022. 12."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "강화신문 마을정비형",
+   "block": null,
+   "project_name": "강화신문 마을정비형 공공주택건설사업(행복주택, 영구임대, 국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 강화군 강화읍 신문리 596-1번지 일원",
+    "after": "인천광역시 강화군 강화읍 신문리 596-1번지 일원",
+    "lines": [
+     60,
+     61,
+     62
+    ],
+    "quote": "마을정비형     인천광역시 강화군                             (행복주택 40호,                           2017. 12. 2017. 12. 공공주택건설사업      강화읍 신문리       9,894.10 9,894.10      영구임대 30호,       LH    김현준    김현준       ∼         ∼ (행복주택, 영구임대, 596-1번지 일원                          국민임대 60호, 4층)                          2023 .01. 2024. 06."
+   },
+   "project_area": {
+    "before": 9894.1,
+    "after": 9894.1,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "공공주택건설사업      강화읍 신문리       9,894.10 9,894.10      영구임대 30호,       LH    김현준    김현준       ∼         ∼"
+   },
+   "site_area": {
+    "before": 9894.1,
+    "after": 9894.1,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "공공주택건설사업      강화읍 신문리       9,894.10 9,894.10      영구임대 30호,       LH    김현준    김현준       ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 130,
+    "after": 130,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 40,
+      "after": 40
+     },
+     {
+      "type": "영구임대",
+      "before": 30,
+      "after": 30
+     },
+     {
+      "type": "국민임대",
+      "before": 60,
+      "after": 60
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     59,
+     60,
+     61,
+     62
+    ],
+    "quote": "강화신문                                            아파트 3개동 마을정비형     인천광역시 강화군                             (행복주택 40호,                           2017. 12. 2017. 12. 공공주택건설사업      강화읍 신문리       9,894.10 9,894.10      영구임대 30호,       LH    김현준    김현준       ∼         ∼ (행복주택, 영구임대, 596-1번지 일원                          국민임대 60호, 4층)                          2023 .01. 2024. 06.",
+    "computed": true,
+    "computed_from": "40+30+60"
+   },
+   "housing_types": [
+    "행복주택",
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2017. 12.~2023 .01.",
+     "after": "2017. 12.~2024. 06."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "화성비봉 공공주택지구",
+   "block": "A-4BL",
+   "project_name": "화성비봉 공공주택지구 내 A-4BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "화성비봉 공공주택지구 내 A-4BL (경기도 화성시 비봉면 삼화리, 구포리 일원)",
+    "after": "화성비봉 공공주택지구 내 A-4BL (경기도 화성시 비봉면 삼화리, 구포리 일원)",
+    "lines": [
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70
+    ],
+    "quote": "화성비봉        화성비봉                                아파트 10개동 공공주택지구 내   공공주택지구    내                          (국민임대 545호,                        2019. 01. 2019. 01. A-4BL A-4BL                   27,515.00 27,515.00   영구임대 182호,       LH    변창흠    김현준    ∼         ∼ (경기도 화성시 공공주택건설사업     비봉면 삼화리,                               20층 이하)                         2022. 10. 2023. 10. (국민임대, 영구임대)   구포리 일원)                            및 부대.복리시설"
+   },
+   "project_area": {
+    "before": 27515.0,
+    "after": 27515.0,
+    "unit": "㎡",
+    "lines": [
+     67
+    ],
+    "quote": "A-4BL                   27,515.00 27,515.00   영구임대 182호,       LH    변창흠    김현준    ∼         ∼"
+   },
+   "site_area": {
+    "before": 27515.0,
+    "after": 27515.0,
+    "unit": "㎡",
+    "lines": [
+     67
+    ],
+    "quote": "A-4BL                   27,515.00 27,515.00   영구임대 182호,       LH    변창흠    김현준    ∼         ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 727,
+    "after": 727,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 545,
+      "after": 545
+     },
+     {
+      "type": "영구임대",
+      "before": 182,
+      "after": 182
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     64,
+     65,
+     67
+    ],
+    "quote": "화성비봉        화성비봉                                아파트 10개동 공공주택지구 내   공공주택지구    내                          (국민임대 545호,                        2019. 01. 2019. 01. A-4BL                   27,515.00 27,515.00   영구임대 182호,       LH    변창흠    김현준    ∼         ∼",
+    "computed": true,
+    "computed_from": "545+182"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2019. 01.~2022. 10.",
+     "after": "2019. 01.~2023. 10."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  }
+ ],
+ "notes": "변경승인(사업시행자 대표자명, 사업기간). '※ 변경내역 : 사업시행자 대표자 성명 및 사업시행기간 변경'(72행). 표에는 면적·사업규모가 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. 대표자와 사업시행기간 당초/변경은 other_facts에 적음. 세대수 단위는 원문대로 '호'. 제목의 9개 블록과 본문 대상 수 9가 일치. 울산다운 A-5BL: 표의 사업명칭은 '울산다운 A-5BL'(제목은 '울산다운2 A-5BL', 소재지는 울산다운2지구 내 A-5BL). 지구명은 표 표기대로 적음 울산다운2 A-2BL: 세대수 합계는 유형별 합 420+244로 계산 인천검단 AA19BL: 세대수 합계는 유형별 합 991+332로 계산 강화새시장 마을정비형: 사업규모 원문은 '(행복 40호' 영양서부지구 마을정비형: 세대수 합계는 유형별 합 68+42로 계산 강화신문 마을정비형: 세대수 합계는 유형별 합 40+30+60로 계산 화성비봉 공공주택지구 A-4BL: 세대수 합계는 유형별 합 545+182로 계산"
+}

@@ -1,0 +1,95 @@
+{
+ "content_id": "I0000000000000001734418244122000",
+ "notice_no": "국토교통부고시 제2024-809호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "아산온양 주복",
+   "block": "1BL",
+   "project_name": "아산온양 주복1BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "충청남도 아산시 온천동 3145",
+    "unit": null,
+    "lines": [
+     14
+    ],
+    "quote": "대 지 위 치 : 충청남도 아산시 온천동 3145"
+   },
+   "project_area": {
+    "before": null,
+    "after": 6721.0,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "사 업 면 적 : 6,721.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 6721.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "대 지 면 적 : 6,721.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 34532.02,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "연   면   적 : 34,532.02m2"
+   },
+   "units": {
+    "before": null,
+    "after": 318,
+    "unit": "세대",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "아파트 3개동(통합공공임대 270세대, 지하2층∼지상20층), 오피스텔 1개동(통합공공임대 48세대",
+    "computed": true,
+    "computed_from": "270+48",
+    "by_type": [
+     {
+      "type": "통합공공임대(아파트)",
+      "before": null,
+      "after": 270
+     },
+     {
+      "type": "통합공공임대(오피스텔)",
+      "before": null,
+      "after": 48
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 4
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 318,
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "통합공공임대 270세대 ... 통합공공임대 48세대",
+    "old_csv_wrong_because": "기존 CSV 270은 아파트 3개동분만이며 오피스텔 48세대를 포함한 사업 전체는 318(자동값 일치). 아파트 270 / 오피스텔 48 모두 통합공공임대로 한 사업에 포함"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 270+48로 계산(본문에 합계 없음). 건물 수는 아파트 3 + 오피스텔 1."
+}

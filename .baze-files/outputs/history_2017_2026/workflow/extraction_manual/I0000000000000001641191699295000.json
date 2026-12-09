@@ -1,0 +1,84 @@
+{
+ "content_id": "I0000000000000001641191699295000",
+ "notice_no": "국토교통부고시 제2021-1582호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주왕숙",
+   "block": "B-17BL",
+   "project_name": "남양주왕숙 B-17BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍, 진건읍, 퇴계원읍 일원 (남양주왕숙 내 B-17BL)",
+    "lines": [
+     15
+    ],
+    "quote": "가. 대 지 위 치 : 경기도 남양주시 진접읍, 진건읍, 퇴계원읍 일원 (남양주왕숙 내 B-17BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 29201.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "나. 사 업 면 적 : 29,201.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 29201.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "다. 대 지 면 적 : 29,201.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 84881.83,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "라. 연 적 : 84,881.83m2"
+   },
+   "units": {
+    "before": null,
+    "after": 499,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 499
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 8,
+    "lines": [
+     19
+    ],
+    "quote": "마. 사 업 규 모 : 아파트 8개동(499세대, 9~25층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인고시일 ~ 2026. 12."
+    },
+    "사업비": "236,814,579천원"
+   }
+  }
+ ],
+ "notes": "최초승인이므로 기정 없음(before=null). 연면적 항목명이 원문에 '연 적'(글자 누락)으로 되어 있으나 연면적으로 판단. 유형(공공분양)은 사업명 기준."
+}

@@ -1,0 +1,330 @@
+{
+ "content_id": "I0000000000000001684995675226000",
+ "notice_no": "국토교통부고시 제2023-268호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 4,
+ "targets": [
+  {
+   "district_label": "시흥장현",
+   "block": "A-3BL",
+   "project_name": "시흥장현 A-3BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "시흥장현 공공주택지구 내 A-3BL(경기도 시흥시 장현동 일원)",
+    "after": "시흥장현 공공주택지구 내 A-3BL(경기도 시흥시 장현동 일원)",
+    "lines": [
+     11,
+     13,
+     15,
+     16
+    ],
+    "quote": "시흥장현 아파트 6개동 공공주택지구 내 (공공분양 534세대, A-3BL(경기도 시흥시 15 ~ 25층) (공공분양) 장현동 일원) 장충모 2023.12. 2024.04."
+   },
+   "project_area": {
+    "before": 25152.0,
+    "after": 25152.0,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "공공주택 건설사업 25,152.00 25,152.00 LH 직무대행 이한준 ∼ 고시일∼"
+   },
+   "site_area": {
+    "before": 25152.0,
+    "after": 25152.0,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "공공주택 건설사업 25,152.00 25,152.00 LH 직무대행 이한준 ∼ 고시일∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 534,
+    "after": 534,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "after": 534,
+      "before": 534
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "시흥장현 아파트 6개동 공공주택지구 내 (공공분양 534세대,"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2019.12.∼2023.12.",
+     "after": "사업승인 고시일∼2024.04."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "양주회천지구",
+   "block": "A-24BL",
+   "project_name": "양주회천지구 A-24BL 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 회정동 일원 (양주회천 A-24BL)",
+    "after": "경기도 양주시 회정동 일원 (양주회천 A-24BL)",
+    "lines": [
+     20,
+     21,
+     23
+    ],
+    "quote": "양주회천지구 A-24BL 경기도 양주시 회정동 (공공분양 869세대, 직무대행 일원 (양주회천 48,796.00 48,796.00 LH 이한준 고시일∼ 고시일∼ A-24BL) 2023.11. 2024.07."
+   },
+   "project_area": {
+    "before": 48796.0,
+    "after": 48796.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "일원 (양주회천 48,796.00 48,796.00 LH 이한준 고시일∼ 고시일∼"
+   },
+   "site_area": {
+    "before": 48796.0,
+    "after": 48796.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "일원 (양주회천 48,796.00 48,796.00 LH 이한준 고시일∼ 고시일∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 869,
+    "after": 869,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "after": 869,
+      "before": 869
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "공동주택 8개동 양주회천지구 A-24BL 경기도 양주시 회정동 (공공분양 869세대, 직무대행"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2023.11.",
+     "after": "사업승인 고시일∼2024.07."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경",
+    "건물유형": "공동주택 8개동"
+   }
+  },
+  {
+   "district_label": "파주운정3",
+   "block": "A-17BL",
+   "project_name": "파주운정3 A-17BL 공동주택 건설공사(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "파주운정3 택지개발사업지구 내 A-17BL",
+    "after": "파주운정3 택지개발사업지구 내 A-17BL",
+    "lines": [
+     26,
+     28,
+     29
+    ],
+    "quote": "파주운정3 A-17BL 파주운정3 사장 사업승인 사업승인 공동주택 건설공사 택지개발사업지구 내 32,930.00 32,930.00 LH 직무대행 이한준 고시일∼ 고시일∼ A-17BL 15 ~ 25층)"
+   },
+   "project_area": {
+    "before": 32930.0,
+    "after": 32930.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "공동주택 건설공사 택지개발사업지구 내 32,930.00 32,930.00 LH 직무대행 이한준 고시일∼ 고시일∼"
+   },
+   "site_area": {
+    "before": 32930.0,
+    "after": 32930.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "공동주택 건설공사 택지개발사업지구 내 32,930.00 32,930.00 LH 직무대행 이한준 고시일∼ 고시일∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 660,
+    "after": 660,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "after": 660,
+      "before": 660
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "아파트 8개동 (660세대,"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2023.11.",
+     "after": "사업승인 고시일∼2024.02."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "창원가포지구",
+   "block": "A-2BL",
+   "project_name": "창원가포지구 A-2BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 창원시 마산합포구 가포동 일원. 창원가포 공공주택지구 내 A-2BL",
+    "after": "경상남도 창원시 마산합포구 가포동 일원. 창원가포 공공주택지구 내 A-2BL",
+    "lines": [
+     32,
+     33,
+     35,
+     36,
+     38
+    ],
+    "quote": "창원가포지구 경상남도 창원시 아파트 4개동 마산합포구 가포동 사장 사업승인 사업승인 일원. 창원가포 18,763.00 18,763.00 LH 직무대행 이한준 고시일∼ 고시일∼ 공공주택 건설사업 공공주택지구 내 18 ~ 20층) (공공분양) A-2BL 및 부대.복리시설"
+   },
+   "project_area": {
+    "before": 18763.0,
+    "after": 18763.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "일원. 창원가포 18,763.00 18,763.00 LH 직무대행 이한준 고시일∼ 고시일∼"
+   },
+   "site_area": {
+    "before": 18763.0,
+    "after": 18763.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "일원. 창원가포 18,763.00 18,763.00 LH 직무대행 이한준 고시일∼ 고시일∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 402,
+    "after": 402,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "after": 402,
+      "before": 402
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "창원가포지구 경상남도 창원시 아파트 4개동 A-2BL (공공분양 402세대,"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2023.05.",
+     "after": "사업승인 고시일∼2023.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 파주운정3 A-17BL 사업규모에는 '(660세대,'만 있고 유형(공공분양)은 사업명과 고시 전문(3행)에서 가져옴. 시흥장현 A-3BL 사업기간 기정은 2019.12.∼2023.12., 변경은 사업승인 고시일∼2024.04.로 읽음."
+}

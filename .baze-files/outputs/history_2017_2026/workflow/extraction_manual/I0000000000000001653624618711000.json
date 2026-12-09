@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001653624618711000",
+ "notice_no": "국토교통부고시 제2022-289호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "시흥장현",
+   "block": "A-6BL",
+   "project_name": "시흥장현지구 택지개발사업 내 A-6BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 시흥시 장현동 일원 (시흥장현 택지개발사업지구 내 A-6BL)",
+    "after": "경기도 시흥시 장현동 일원 (시흥장현 택지개발사업지구 내 A-6BL)",
+    "lines": [
+     23,
+     25,
+     27
+    ],
+    "quote": "경기도 시흥시 장현동 일원 (시흥장현 택지개발사업지구 내 A-6BL)"
+   },
+   "project_area": {
+    "before": 38838.0,
+    "after": 38838.0,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "38,838.00   38,838.00"
+   },
+   "site_area": {
+    "before": 38838.0,
+    "after": 38838.0,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "38,838.00   38,838.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 1058,
+    "after": 1058,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대",
+      "before": 1058,
+      "after": 1058,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "아파트 6개동(국민임대, 영구임대 1,058세대, 25층"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.09~'22.06",
+     "after": "'18.09~'23.01"
+    },
+    "대표자": "변창흠 → 김현준",
+    "변경내역": "사업시행기간 조정"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행기간 조정뿐이라 before=after. 국민임대·영구임대 구분 없이 합계 1,058세대만 기재."
+}

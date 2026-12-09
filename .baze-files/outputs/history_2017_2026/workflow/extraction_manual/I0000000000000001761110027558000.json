@@ -1,0 +1,80 @@
+{
+ "content_id": "I0000000000000001761110027558000",
+ "notice_no": "국토교통부고시 제2025-566호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "평택고덕",
+   "block": "Abc-12BL",
+   "project_name": "평택고덕 Abc-12BL 민간참여 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 고덕동, 고덕면 일원 (고덕국제화계획지구 내 Abc-12BL)",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "경기도 평택시 고덕동, 고덕면 일원 (고덕국제화계획지구 내 Abc-12BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 66193,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "사업면적(m2) 66,193.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 66193,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "대지면적(m2) 66,193.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 148380.86,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "연 면 적(m2) 148,380.86"
+   },
+   "units": {
+    "before": null,
+    "after": 942,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": null,
+    "buildings_after": 9,
+    "lines": [
+     31
+    ],
+    "quote": "아파트 9개동(총 942세대, 지상 19~23층) 및 부대·복리시설"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "after": "사업승인고시일 ~ 2028.12"
+    },
+    "사업비": {
+     "after": "548,181,000천원"
+    }
+   }
+  }
+ ],
+ "notes": "민간참여 공공분양. 최초승인이라 기정 없음."
+}

@@ -1,0 +1,31 @@
+{
+ "district_label": "창원가포지구",
+ "rows": [
+  {
+   "content_id": "I0000000000000001684995675226000",
+   "notice_no": "국토교통부고시 제2023-268호",
+   "date": "2023-05-31",
+   "event_type": "변경승인",
+   "district_label": "창원가포지구",
+   "block": "A-2BL",
+   "project_name": "창원가포지구 A-2BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": "",
+   "location": "경상남도 창원시 마산합포구 가포동 일원. 창원가포 공공주택지구 내 A-2BL",
+   "units_before": 402,
+   "units_after": 402,
+   "units_by_type": "공공분양 402",
+   "housing_types": "공공분양",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 18763,
+   "project_area_after": 18763,
+   "site_area_before": 18763,
+   "site_area_after": 18763,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "content_id": "I0000000000000001624866781885000",
+ "notice_no": "국토교통부고시 제2021-922호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "김포마송",
+   "block": "B-5BL",
+   "project_name": "김포마송 B-5BL 공공주택(행복주택) 건설공사",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 김포시 통진읍 마송리 579번지 일원",
+    "after": "경기도 김포시 통진읍 마송리 579번지 일원",
+    "lines": [
+     22,
+     23,
+     24
+    ],
+    "quote": "경기도 김포시 통진읍 마송리 579번지 가. 대지위치 좌동 일원"
+   },
+   "project_area": {
+    "before": 11997.0,
+    "after": 11944.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "나. 사업면적(m2) 11,997.00 11,944.00 감 53"
+   },
+   "site_area": {
+    "before": 11958.0,
+    "after": 11944.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "다. 대지면적(m2) 11,958.00 11,944.00 감 14"
+   },
+   "floor_area": {
+    "before": 31404.82,
+    "after": 31357.3,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "라. 연 면 적(m2) 31,404.82 31,357.30 감 47.52"
+   },
+   "units": {
+    "before": 500,
+    "after": 500,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 500,
+      "after": 500
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     31,
+     32,
+     33
+    ],
+    "quote": "500호/아파트 2개동 바. 사업규모 (행복 500세대, 16∼18층) 좌동 및 부대‧복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ∼ 2021. 3",
+     "after": "사업승인 고시일 ∼ 2021. 7"
+    }
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "붙임 지구단위계획은 키워드로 확인."
+}

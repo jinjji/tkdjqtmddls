@@ -1,0 +1,31 @@
+{
+ "district_label": "보령웅천지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001547442820961000",
+   "notice_no": "국토교통부고시 제2019-23호",
+   "date": "2019-01-15",
+   "event_type": "변경승인",
+   "district_label": "보령웅천지구",
+   "block": "",
+   "project_name": "보령웅천지구 마을정비형 공공주택사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 100,
+   "units_after": 100,
+   "units_by_type": "행복주택 80 / 국민임대 20",
+   "housing_types": "행복주택 / 국민임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 4750,
+   "project_area_after": 4767,
+   "site_area_before": 4750,
+   "site_area_after": 4589,
+   "floor_area_before": 4728.14,
+   "floor_area_after": 4755.62
+  }
+ ]
+}

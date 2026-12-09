@@ -1,0 +1,104 @@
+{
+ "content_id": "00000000000000001519601813943000",
+ "notice_no": "국토교통부고시 제2018-123호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "충남도청(내포) 신도시",
+   "block": "RM6BL",
+   "project_name": "충남도청(내포) 신도시 RM6BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 홍성군 홍북면⦁예산군 삽교읍 일원 충남도청(내포)신도시 내 RM6BL",
+    "after": "충청남도 홍성군 홍북면⦁예산군 삽교읍 일원 충남도청(내포)신도시 내 RM6BL",
+    "lines": [
+     41,
+     42,
+     44,
+     45
+    ],
+    "quote": "충청남도 홍성군 홍북면⦁예산군 삽교읍 일원 충남도청(내포)신도시 내 RM6BL"
+   },
+   "project_area": {
+    "before": 46532.0,
+    "after": 29839.0,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "나. 사 업 면 적(m2) 46,532.00 29,839.00 감 16,693"
+   },
+   "site_area": {
+    "before": 46532.0,
+    "after": 29839.0,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "다. 대 지 면 적(m2) 46,532.00 29,839.00 감 16,693"
+   },
+   "floor_area": {
+    "before": 62942.63,
+    "after": 61196.76,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "라. 연 면 적(m2) 62,942.63 61,196.76 감 1,745.87"
+   },
+   "units": {
+    "before": 854,
+    "after": 854,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "604+250",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 604,
+      "after": 604
+     },
+     {
+      "type": "영구임대",
+      "before": 250,
+      "after": 250
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "아파트 5개동(국민임대 604세대 영구임대 250세대, 12~20층)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 61196.76,
+    "lines": [
+     53
+    ],
+    "quote": "라. 연 면 적(m2) 62,942.63 61,196.76 감 1,745.87",
+    "old_csv_wrong_because": "기존 CSV 61196.76이 변경 후 연면적으로 맞음. 자동값 42는 층수 등 오파싱"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "2013.12 ~ 2020.11",
+     "after": "2013.12 ~ 2021.05"
+    },
+    "사업비": "88,873,388천원(주택도시기금 25,663,480천원)"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 604+250로 계산, 기정·변경 동일. 면적은 감소 변경. 기존 CSV 세대수 250은 영구임대만 적은 것."
+}

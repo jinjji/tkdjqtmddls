@@ -1,0 +1,60 @@
+{
+ "content_id": "00000000000000001612921927141000",
+ "notice_no": "국토교통부고시 제2021-182호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강릉교동",
+   "block": "H-1BL",
+   "project_name": "강릉교동H-1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": "국토교통부 제2020-1081호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "변경내역": "토지 분할에 따른 원 지번 변경 정정 (포남동 652-2 → 652-12) 및 도시계획시설(소로2-185호선) 추가",
+    "정정지번": {
+     "before": "포남동 652-2",
+     "after": "포남동 652-12",
+     "lines": [
+      20,
+      21
+     ]
+    }
+   }
+  }
+ ],
+ "notes": "정정고시로 사업개요 표 없음(토지 명세표 지번 정정, 공공시설 귀속, 도시계획시설사업 추가). 별첨 전체 읽음."
+}

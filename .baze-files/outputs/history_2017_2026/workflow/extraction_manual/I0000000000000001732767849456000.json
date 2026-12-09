@@ -1,0 +1,102 @@
+{
+ "content_id": "I0000000000000001732767849456000",
+ "notice_no": "국토교통부고시 제2024-683호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "김해진례",
+   "block": "C1BL",
+   "project_name": "김해진례지구 C1BL 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "김해시 진례면 송정리 일원 (김해진례지구 C1BL)",
+    "after": "김해시 진례면 송정리 일원 (김해진례지구 C1BL)",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "김해시 진례면 송정리 일원 (김해진례지구 C1BL)"
+   },
+   "project_area": {
+    "before": 33035.0,
+    "after": 33035.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "사업면적             33,035.00m2                   좌동"
+   },
+   "site_area": {
+    "before": 33035.0,
+    "after": 33035.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "대지면적             33,035.00m2                   좌동"
+   },
+   "floor_area": {
+    "before": 94618.45,
+    "after": 96227.91,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "연 면 적           94,618.45m2                 96,227.91m2      증 1,609.46m2"
+   },
+   "units": {
+    "before": 726,
+    "after": 726,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 387,
+      "after": 387
+     },
+     {
+      "type": "공공임대",
+      "before": 339,
+      "after": 339
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "아파트 10개동 (공분387세대, 공임339세대 B2~25층이하)",
+    "computed": true,
+    "computed_from": "387+339"
+   },
+   "housing_types": [
+    "공공분양",
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 726,
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "공분387세대, 공임339세대",
+    "old_csv_wrong_because": "기존 CSV 339는 공공임대 유형 값만 적은 것이고 공공분양 387이 빠짐. 사업 전체는 387+339=726"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "승인고시일 ~ 27.12월",
+     "after": "승인고시일 ~ 28.03월"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 387+339로 계산(본문에 합계 없음). 공분=공공분양, 공임=공공임대로 해석. 사업규모는 좌동."
+}

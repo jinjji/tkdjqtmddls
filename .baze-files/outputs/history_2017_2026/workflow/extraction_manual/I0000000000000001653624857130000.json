@@ -1,0 +1,83 @@
+{
+ "content_id": "I0000000000000001653624857130000",
+ "notice_no": "국토교통부고시 제2022-290호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "AA34BL",
+   "project_name": "인천검단지구 택지개발사업 내 AA34BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 서구 당하동 일원 (인천광역시 택지개발사업지구 내 AA34BL)",
+    "after": "인천광역시 서구 당하동 일원 (인천광역시 택지개발사업지구 내 AA34BL)",
+    "lines": [
+     25,
+     27,
+     29
+    ],
+    "quote": "인천광역시 서구 당하동 일원 (인천광역시 택지개발사업지구 내 AA34BL)"
+   },
+   "project_area": {
+    "before": 55778.0,
+    "after": 55778.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "55,778.00   55,778.00   1,746세대"
+   },
+   "site_area": {
+    "before": 55778.0,
+    "after": 55778.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "55,778.00   55,778.00   1,746세대"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 1746,
+    "after": 1746,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 1746,
+      "after": 1746
+     }
+    ],
+    "buildings_before": 16,
+    "buildings_after": 16,
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "아파트 16개동(국민임대 1,746세대, 25층이하)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'20.01~'22.12",
+     "after": "'20.01~'23.09"
+    },
+    "변경내역": "사업시행기간 조정"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행기간 조정뿐이라 면적·세대수는 before=after로 적음. 표 칸이 줄마다 쪼개져 있어 인용은 조각을 이어 붙임."
+}

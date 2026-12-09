@@ -1,0 +1,31 @@
+{
+ "district_label": "행정중심복합도시 6-2",
+ "rows": [
+  {
+   "content_id": "I0000000000000001776672083222000",
+   "notice_no": "국토교통부고시 제2026-202호",
+   "date": "2026-04-23",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시 6-2",
+   "block": "M5BL",
+   "project_name": "행정중심복합도시 6-2 M5BL 공공주택 건설사업(공공분양, 분양전환 공공임대)",
+   "project_discriminator": "",
+   "location": "세종특별자치시 연기면 한별리 238-5답 일원(행정중심복합도시 6-2 생활권 내 M5BL)",
+   "units_before": "",
+   "units_after": 999,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 50341,
+   "site_area_before": "",
+   "site_area_after": 50341,
+   "floor_area_before": "",
+   "floor_area_after": 146839.35
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001508734470525000",
+ "notice_no": "국토교통부고시 제2017-687호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "대구옥포",
+   "block": "A-3BL",
+   "project_name": "대구옥포지구 A-3BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구옥포 보금자리주택지구 내 A-3BL",
+    "after": "대구옥포 공공주택지구 내 A-3BL",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "대구옥포 보금자리주택지구 내 대구옥포 공공주택지구 내 A-3BL A-3BL"
+   },
+   "project_area": {
+    "before": 34855.0,
+    "after": 34855.0,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "나. 사 업 면 적(m2) 34,855.00 좌 동"
+   },
+   "site_area": {
+    "before": 34855.0,
+    "after": 34855.0,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "다. 대 지 면 적(m2) 34,855.00 좌 동"
+   },
+   "floor_area": {
+    "before": 71114.21,
+    "after": 81184.67,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "라. 연 면 적(m2) 71,114.21 81,184.67 증 10,070.46"
+   },
+   "units": {
+    "before": 697,
+    "after": 688,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 697,
+      "after": 688
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 8,
+    "lines": [
+     53,
+     54,
+     55
+    ],
+    "quote": "공공분양 아파트 공공분양 아파트 11개동(697세대, 10∼18층) 및 8개동(688세대, 10∼18층) 및 감 9세대"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "site_area",
+    "adopted": 34855.0,
+    "lines": [
+     51
+    ],
+    "quote": "다. 대 지 면 적(m2) 34,855.00 좌 동",
+    "old_csv_wrong_because": "기존 CSV 34855가 맞음. 자동값 128은 쪽번호(줄 48 '128')를 잘못 읽은 값"
+   },
+   "other_facts": {
+    "사업기간": "2005. 12. ~ 2020. 05.",
+    "변경내역": "세대수 감 9, 연면적 증 10,070.46㎡"
+   }
+  }
+ ],
+ "notes": "자동값 128은 쪽번호(줄 48)를 읽은 것으로 대지면적 아님; 대지면적은 줄 51의 34,855.00. 세대수 697→688(감 9)."
+}

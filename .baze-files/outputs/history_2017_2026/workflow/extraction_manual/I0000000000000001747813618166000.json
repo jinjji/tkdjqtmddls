@@ -1,0 +1,94 @@
+{
+ "content_id": "I0000000000000001747813618166000",
+ "notice_no": "국토교통부고시 제2025-254호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "대구죽전",
+   "block": null,
+   "project_name": "대구죽전 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구광역시 달서구 죽전동 74-23일원",
+    "after": "대구광역시 달서구 죽전동 74-23일원",
+    "lines": [
+     23
+    ],
+    "quote": "대구광역시 달서구 죽전동 74-23일원"
+   },
+   "project_area": {
+    "before": 2892.5,
+    "after": 2895.3,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "나. 사업면적(m2)                 2,892.50                2,895.30           증 2.80m2"
+   },
+   "site_area": {
+    "before": 2405.7,
+    "after": 2410.3,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "다. 대지면적(m2)                 2,405.70                2,410.30           증 4.60m2"
+   },
+   "floor_area": {
+    "before": 4980.95,
+    "after": 4980.95,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "마. 연 면 적(m2)                4,980.95                (좌   동)"
+   },
+   "units": {
+    "before": 50,
+    "after": 50,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 50,
+      "after": 50
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     32
+    ],
+    "quote": "아파트 1개동(행복주택 50호, 7층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 4980.95,
+    "lines": [
+     27
+    ],
+    "quote": "4,980.95",
+    "old_csv_wrong_because": "자동값 485.0은 기반도로 면적(감 1.80). 연면적은 4,980.95 좌동"
+   },
+   "other_facts": {
+    "기반도로면적": {
+     "before": 486.8,
+     "after": 485.0,
+     "unit": "㎡"
+    },
+    "사업기간": "사업승인고시일 ~ 2025. 09.",
+    "변경내역": "사업면적·대지면적·기반도로 변경"
+   }
+  }
+ ],
+ "notes": "세대수는 본문에 '행복주택 50호'로 기재(단위 호). 연면적 4,980.95는 좌동."
+}

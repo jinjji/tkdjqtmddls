@@ -1,0 +1,541 @@
+{
+ "content_id": "I0000000000000001730079598528000",
+ "notice_no": "국토교통부고시 제2024-568호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 7,
+ "targets": [
+  {
+   "district_label": "화성봉담",
+   "block": "8BL",
+   "project_name": "화성봉담 8BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "화성봉담 택지개발사업지구 내 8BL",
+    "after": "화성봉담 택지개발사업지구 내 8BL",
+    "lines": [
+     18,
+     20,
+     22
+    ],
+    "quote": "화성봉담 8BL       화성봉담                                                           사업승인 사업승인 공공주택 건설사업    택지개발사업지구 내      27,913.00   27,913.00                             고시일 ∼ 고시일 ∼ (행복주택)         8BL                                                            `24.03 `28.03"
+   },
+   "project_area": {
+    "before": 27913.0,
+    "after": 27913.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "공공주택 건설사업    택지개발사업지구 내      27,913.00   27,913.00                             고시일 ∼ 고시일 ∼"
+   },
+   "site_area": {
+    "before": 27913.0,
+    "after": 27913.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "공공주택 건설사업    택지개발사업지구 내      27,913.00   27,913.00                             고시일 ∼ 고시일 ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 678,
+    "after": 678,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 678,
+      "after": 678
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "아파트 9개동 (행복주택 678세대,  LH         LH"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.03",
+     "after": "사업승인 고시일~`28.03"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 장충모",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "정읍연지",
+   "block": null,
+   "project_name": "정읍연지 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전북특별자치도 정읍시 연지동 65-1번지 일원",
+    "after": "전북특별자치도 정읍시 연지동 65-1번지 일원",
+    "lines": [
+     26,
+     28,
+     30
+    ],
+    "quote": "정읍연지       전북특별자치도                                                          사업승인 사업승인 공공주택 건설사업     정읍시 연지동        1,723.00    1,723.00                              고시일 ∼ 고시일 ∼ (행복주택)      65-1번지 일원                                                         `24.10 `27.10"
+   },
+   "project_area": {
+    "before": 1723.0,
+    "after": 1723.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "공공주택 건설사업     정읍시 연지동        1,723.00    1,723.00                              고시일 ∼ 고시일 ∼"
+   },
+   "site_area": {
+    "before": 1723.0,
+    "after": 1723.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "공공주택 건설사업     정읍시 연지동        1,723.00    1,723.00                              고시일 ∼ 고시일 ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 36,
+    "after": 36,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 36,
+      "after": 36
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "아파트 1개동 (행복주택 36호)       LH    LH"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.10",
+     "after": "사업승인 고시일~`27.10"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "완주황운 마을정비형",
+   "block": null,
+   "project_name": "완주황운 마을정비형 공공주택사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전북특별자치도 완주군 소양면 황운리 837번지 일원",
+    "after": "전북특별자치도 완주군 소양면 황운리 837번지 일원",
+    "lines": [
+     34,
+     36,
+     38
+    ],
+    "quote": "완주황운 마을정비형  전북특별자치도                                                              사업승인 사업승인 공공주택사업   완주군 소양면 황운리        8,315.24    8,315.24                          좌동   고시일 ∼ 고시일 ∼ (국민임대)    837번지 일원                                                             `24.12 `25.04"
+   },
+   "project_area": {
+    "before": 8315.24,
+    "after": 8315.24,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "공공주택사업   완주군 소양면 황운리        8,315.24    8,315.24                          좌동   고시일 ∼ 고시일 ∼"
+   },
+   "site_area": {
+    "before": 8315.24,
+    "after": 8315.24,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "공공주택사업   완주군 소양면 황운리        8,315.24    8,315.24                          좌동   고시일 ∼ 고시일 ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "아파트 2개동 (국민임대 80세대,      LH"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.12",
+     "after": "사업승인 고시일~`25.04"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 이한준",
+     "after": "좌동"
+    },
+    "변경내역": "사업시행자 대표자 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "전북완주3 마을정비형",
+   "block": null,
+   "project_name": "전북완주3 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전북특별자치도 완주군 상관면 신리 616번지 일원",
+    "after": "전북특별자치도 완주군 상관면 신리 616번지 일원",
+    "lines": [
+     42,
+     44,
+     46
+    ],
+    "quote": "전북특별자치도                                                             사업승인 사업승인 완주군 상관면 신리        8,889.00    8,889.00                          좌동   고시일 ∼ 고시일 ∼ 616번지 일원                                                             `24.12 `27.12"
+   },
+   "project_area": {
+    "before": 8889.0,
+    "after": 8889.0,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "완주군 상관면 신리        8,889.00    8,889.00                          좌동   고시일 ∼ 고시일 ∼"
+   },
+   "site_area": {
+    "before": 8889.0,
+    "after": 8889.0,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "완주군 상관면 신리        8,889.00    8,889.00                          좌동   고시일 ∼ 고시일 ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 135,
+    "after": 135,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 135,
+      "after": 135
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     41,
+     45
+    ],
+    "quote": "아파트 3개동 공공주택사업                                              135세대, 9층이하)    이한준"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.12",
+     "after": "사업승인 고시일~`27.12"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 이한준",
+     "after": "좌동"
+    },
+    "변경내역": "사업시행자 대표자 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "청양교월2 마을정비형",
+   "block": null,
+   "project_name": "청양교월2 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 청양군 청양읍 교월리 97-2번지 일원",
+    "after": "충청남도 청양군 청양읍 교월리 97-2번지 일원",
+    "lines": [
+     49,
+     51,
+     53
+    ],
+    "quote": "충청남도 청양군                                 아파트 3개동                 사업승인 사업승인 청양읍 교월리       13,546.00   13,546.00   (180세대, 6~9층)             고시일 ∼ 고시일 ∼ 97-2번지 일원                               및 부대복리시설                  `24.12 `28.12"
+   },
+   "project_area": {
+    "before": 13546.0,
+    "after": 13546.0,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "청양읍 교월리       13,546.00   13,546.00   (180세대, 6~9층)             고시일 ∼ 고시일 ∼"
+   },
+   "site_area": {
+    "before": 13546.0,
+    "after": 13546.0,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "청양읍 교월리       13,546.00   13,546.00   (180세대, 6~9층)             고시일 ∼ 고시일 ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 180,
+    "after": 180,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "충청남도 청양군                                 아파트 3개동                 사업승인 사업승인 청양읍 교월리       13,546.00   13,546.00   (180세대, 6~9층)             고시일 ∼ 고시일 ∼"
+   },
+   "housing_types": [],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.12",
+     "after": "사업승인 고시일~`28.12"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "청주산단1",
+   "block": null,
+   "project_name": "청주산단1 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 흥덕구 송정동 140-41번지 일원",
+    "after": "충청북도 청주시 흥덕구 송정동 140-41번지 일원",
+    "lines": [
+     57,
+     59,
+     61
+    ],
+    "quote": "충청북도 청주시                                               이한준       사업승인 사업승인 흥덕구 송정동       10,623.00   10,623.00                             고시일 ∼ 고시일 ∼ 140-41번지 일원                                            청주시   청주시  `24.12 `25.02"
+   },
+   "project_area": {
+    "before": 10623.0,
+    "after": 10623.0,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "흥덕구 송정동       10,623.00   10,623.00                             고시일 ∼ 고시일 ∼"
+   },
+   "site_area": {
+    "before": 10623.0,
+    "after": 10623.0,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "흥덕구 송정동       10,623.00   10,623.00                             고시일 ∼ 고시일 ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 552,
+    "after": 552,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 552,
+      "after": 552
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "아파트 3개동             좌동 청주산단1 행복주택                                           (행복주택552세대,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.12",
+     "after": "사업승인 고시일~`25.02"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 이한준, 청주시 한범덕",
+     "after": "좌동(LH 이한준), 청주시 이범석"
+    },
+    "변경내역": "사업시행자 대표자 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "수원시 매산동",
+   "block": null,
+   "project_name": "수원시 매산동 행정복지센터 복합개발사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 수원시 팔달구 매산로2가 40-30번지 일원",
+    "after": "경기도 수원시 팔달구 매산로2가 40-30번지 일원",
+    "lines": [
+     66,
+     67,
+     69,
+     71
+    ],
+    "quote": "수원시 매산동                                              58호(5~12층),          좌동 경기도 수원시 팔달구                                             이한준 매산로2가 40-30번지   1,271.00    1,271.00 일원                                                  수원시"
+   },
+   "project_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "unit": "㎡",
+    "lines": [
+     69
+    ],
+    "quote": "매산로2가 40-30번지   1,271.00    1,271.00"
+   },
+   "site_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "unit": "㎡",
+    "lines": [
+     69
+    ],
+    "quote": "매산로2가 40-30번지   1,271.00    1,271.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 58,
+    "after": 58,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 58,
+      "after": 58
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": null,
+    "lines": [
+     66
+    ],
+    "quote": "수원시 매산동                                              58호(5~12층),          좌동"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'20.12~`24.10",
+     "after": "'20.12~`25.01"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 이한준, 수원시 이재준",
+     "after": "좌동, 좌동"
+    },
+    "변경내역": "사업시행자 대표자 및 사업시행기간 변경"
+   }
+  }
+ ],
+ "notes": "변경승인(사업시행자 대표자명, 사업시행기간). '※ 변경내역 : 사업시행자 대표자 및 사업시행기간 변경'(77행). 표에는 면적·사업규모가 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. 대표자와 사업시행기간 당초/변경은 other_facts에 적음. 세대수 단위는 블록마다 원문(세대/호)대로 적음. 제목의 7개소와 본문 대상 수 7이 일치. 정읍연지: 사업규모는 아파트 1개동(행복주택 36호) 및 부대복리시설, 업무시설 전북완주3 마을정비형: 사업명칭에 유형 표기 없음. 유형은 사업규모의 (국민임대 135세대)에서 가져옴 청양교월2 마을정비형: 사업규모는 '아파트 3개동 (180세대, 6~9층)'으로 주택 유형 표기가 없어 by_type을 비움 청주산단1: 공동시행(LH, 청주시) 수원시 매산동: 사업규모는 행복주택 58호(5~12층), 근린생활시설(1층), 공공청사(행정복지센터 2~3층), 지역특화시설(4~5층)으로 동수 기재 없음. 공동시행(LH, 수원시)"
+}

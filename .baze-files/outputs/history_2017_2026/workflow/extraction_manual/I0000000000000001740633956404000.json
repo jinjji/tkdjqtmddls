@@ -1,0 +1,50 @@
+{
+ "content_id": "I0000000000000001740633956404000",
+ "notice_no": "국토교통부고시 제2025-97호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "정선여량 마을정비형",
+   "block": null,
+   "project_name": "정선여량 마을정비형 공공주택건설 사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "정정 대상은 토지조서 소재지 지번뿐, 사업개요 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2024-615호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "수용 또는 사용할 토지 조서 중 소재지 지번 오류 정정 (정선군 여량면 여량리 317-19 → 371-19)"
+   }
+  }
+ ],
+ "notes": "정정 고시로 토지조서 지번 오류만 정정함. 사업개요(면적, 세대수) 기재 없음이 정상. 선행 고시 제2024-615호(관보 제20874호 2024.11.15.)."
+}

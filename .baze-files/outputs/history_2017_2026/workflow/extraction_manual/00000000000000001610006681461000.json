@@ -1,0 +1,101 @@
+{
+ "content_id": "00000000000000001610006681461000",
+ "notice_no": "국토교통부고시 제2021-9호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천검단 택지개발지구 내 AA10-2BL",
+    "after": "인천검단 택지개발지구 내 AA10-2BL",
+    "lines": [
+     35
+    ],
+    "quote": "인천검단 택지개발지구 내 AA10-2BL 좌 동"
+   },
+   "project_area": {
+    "before": 39377.0,
+    "after": 38625.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "39,377.00 38,625.00"
+   },
+   "site_area": {
+    "before": 39377.0,
+    "after": 38625.0,
+    "unit": "㎡",
+    "lines": [
+     37
+    ],
+    "quote": "39,377.00 38,625.00"
+   },
+   "floor_area": {
+    "before": 88445.49,
+    "after": 86476.74,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "88,445.49 86,476.74"
+   },
+   "units": {
+    "before": 1188,
+    "after": 1152,
+    "unit": "세대",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "국민임대890세대, 국민임대 854세대, 영구임대 298세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 890,
+      "after": 854
+     },
+     {
+      "type": "영구임대",
+      "before": 298,
+      "after": 298
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "computed": true,
+    "computed_from": "기정 890+298, 변경 854+298"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1152,
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "국민임대 854세대, 영구임대 298세대",
+    "old_csv_wrong_because": "기존 CSV 298은 영구임대만 적은 값. 변경 합계는 854+298=1152(자동값 1152 일치)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2022. 12.",
+     "after": "사업승인 고시일 ~ 2023. 12."
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합으로 계산(기정 890+298, 변경 854+298)"
+}

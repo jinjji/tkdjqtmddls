@@ -1,0 +1,31 @@
+{
+ "district_label": "인천남동도시첨단",
+ "rows": [
+  {
+   "content_id": "I0000000000000001764663769813000",
+   "notice_no": "국토교통부고시 제2025-707호",
+   "date": "2025-12-05",
+   "event_type": "최초승인",
+   "district_label": "인천남동도시첨단",
+   "block": "A-1BL",
+   "project_name": "인천남동도시첨단 A-1BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": "",
+   "location": "인천광역시 남동구 도림동 일원 (인천남동도시첨단 산업단지 내 A-1BL)",
+   "units_before": "",
+   "units_after": 100,
+   "units_by_type": "통합공공임대 100",
+   "housing_types": "통합공공임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 3042,
+   "site_area_before": "",
+   "site_area_after": 3042,
+   "floor_area_before": "",
+   "floor_area_after": 9856.39
+  }
+ ]
+}

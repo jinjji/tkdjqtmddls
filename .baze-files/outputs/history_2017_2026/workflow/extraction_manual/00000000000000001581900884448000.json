@@ -1,0 +1,82 @@
+{
+ "content_id": "00000000000000001581900884448000",
+ "notice_no": "국토교통부고시 제2020-203호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "제주첨단과학기술단지",
+   "block": "A23BL",
+   "project_name": "제주첨단과학기술단지 A23BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 제주시 월평동 717-3번지",
+    "after": "제주특별자치도 제주시 월평동 717-3번지",
+    "lines": [
+     52,
+     54
+    ],
+    "quote": "제주특별자치도 제주시 월평동 717-3번지"
+   },
+   "project_area": {
+    "before": 15064.0,
+    "after": 15064.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "15,064.00 14,776.77"
+   },
+   "site_area": {
+    "before": 14776.77,
+    "after": 14776.77,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "15,064.00 14,776.77"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 402,
+    "after": 402,
+    "unit": "세대",
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "아파트 6개동(행복주택 402세대)",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 402,
+      "after": 402
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'16.11 ~ '20.02.",
+     "after": "'16.11. ~ '20.05."
+    },
+    "변경내역": "사업기간 변경(증 3개월)"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업기간뿐이라 면적·세대수는 기정=변경(표에 단일 값). 별첨 없음"
+}

@@ -1,0 +1,174 @@
+{
+ "content_id": "I0000000000000001672292278880000",
+ "notice_no": "국토교통부고시 제2022-891호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "양산사송",
+   "block": "A-1BL",
+   "project_name": "양산사송 A-1BL (신혼희망)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송 공공주택지구 내 A-1BL",
+    "after": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송 공공주택지구 내 A-1BL",
+    "lines": [
+     20,
+     22,
+     24,
+     26
+    ],
+    "quote": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송 공공주택지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 63359.0,
+    "after": 63374.7,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "63,359.00 63,374.70 63,359.00 63,374.70"
+   },
+   "site_area": {
+    "before": 63359.0,
+    "after": 63374.7,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "63,359.00 63,374.70 63,359.00 63,374.70"
+   },
+   "floor_area": {
+    "before": 157018.75,
+    "after": 157018.75,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "157,018.75 좌동"
+   },
+   "units": {
+    "before": 1188,
+    "after": 1188,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 792,
+      "after": 792
+     },
+     {
+      "type": "행복주택",
+      "before": 396,
+      "after": 396
+     }
+    ],
+    "buildings_before": 18,
+    "buildings_after": 18,
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "아파트 18개동 (공공분양 792호, 행복주택 396호)",
+    "computed": true,
+    "computed_from": "792+396"
+   },
+   "housing_types": [
+    "공공분양",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "비고": "지적확정 측량결과 반영",
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 이한준"
+    }
+   }
+  },
+  {
+   "district_label": "양산사송",
+   "block": "H-1BL",
+   "project_name": "양산사송 H-1BL (행복주택)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송 공공주택지구 내 H-1BL",
+    "after": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송 공공주택지구 내 H-1BL",
+    "lines": [
+     28,
+     30,
+     32,
+     34
+    ],
+    "quote": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송 공공주택지구 내 H-1BL"
+   },
+   "project_area": {
+    "before": 5926.0,
+    "after": 5936.9,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "5,926.00 5,936.90 5,926.00 5,936.90"
+   },
+   "site_area": {
+    "before": 5926.0,
+    "after": 5936.9,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "5,926.00 5,936.90 5,926.00 5,936.90"
+   },
+   "floor_area": {
+    "before": 12184.72,
+    "after": 12184.72,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "12,184.72 좌동"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "아파트 2개동(행복주택 200호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "비고": "지적확정 측량결과 반영",
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 이한준"
+    }
+   }
+  }
+ ],
+ "notes": "A-1BL 세대수 합계는 본문에 없어 유형별 합 792+396으로 계산. 사업규모는 기정/변경 구분 없는 단일 열이라 before=after. 연면적 변경 열은 '좌동'."
+}

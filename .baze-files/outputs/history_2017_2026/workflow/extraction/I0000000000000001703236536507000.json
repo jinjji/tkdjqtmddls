@@ -4,10 +4,10 @@
  "date": "2023-12-29",
  "type": "최초승인",
  "title": "국토교통부고시제2023-908호(공공주택건설 사업계획 승인(인천계양 A-19BL))",
- "text_source": "data/pdf_text/I0000000000000001703236536507000.txt",
- "status": "overview_not_parsed",
+ "text_source": "data/pdf_text_supplement/I0000000000000001703236536507000.txt",
+ "status": "partial",
  "reasons": [
-  "3. 사업개요 표/항목을 읽지 못함"
+  "읽지 못한 항목: scale"
  ],
  "targets": [
   {
@@ -15,13 +15,48 @@
    "blocks": [
     "A-19"
    ],
-   "name_line": null
+   "name_line": null,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 21121.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,121.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 21121.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "21,121.00m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 56474.67,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "56,474.67m2",
+    "note": null,
+    "lines": [
+     26
+    ]
+   },
+   "table_columns": null
   }
  ],
  "section": "header",
  "section_lines": [
-  2,
-  11
+  5,
+  33
  ],
- "mode": null
+ "mode": "single"
 }

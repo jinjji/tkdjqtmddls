@@ -1,0 +1,76 @@
+{
+ "content_id": "I0000000000000001641193900204000",
+ "notice_no": "국토교통부고시 제2021-1588호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "아산탕정",
+   "block": "2-A8BL",
+   "project_name": "아산탕정2-A8BL 민간참여 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "아산탕정 택지개발지구 내 2-A8BL",
+    "lines": [
+     31
+    ],
+    "quote": "대지위치 아산탕정 택지개발지구 내 2-A8BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 41251,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "사업면적(m2) 41,251.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 41251,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "대지면적(m2) 41,251.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 106758.575,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "연 면 적(m2) 106,758.575"
+   },
+   "units": {
+    "before": null,
+    "after": 682,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": null,
+    "buildings_after": 9,
+    "lines": [
+     35
+    ],
+    "quote": "아파트 9개동(682세대, 29층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "after": "사업승인고시일 ~ 2024.04"
+    }
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음."
+}

@@ -1,0 +1,154 @@
+{
+ "content_id": "I0000000000000001645601799641000",
+ "notice_no": "국토교통부고시 제2022-106호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "인천영종하늘도시",
+   "block": "A24BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A24BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시내 A24BL",
+    "after": "인천광역시 중구 중산동 일원 영종하늘도시내 A24BL",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "인천광역시 중구 중산동 일원 영종하늘도시내 A24BL"
+   },
+   "project_area": {
+    "before": 46631.0,
+    "after": 46631.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "인천광역시 중구 중산동 일원 46,631.0"
+   },
+   "site_area": {
+    "before": 46631.0,
+    "after": 46631.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "46,631.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 638,
+    "after": 638,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 638,
+      "after": 638
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "아파트 8 개동 ( 공공분양 638 세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'12.12.∼'22.03.",
+     "after": "'12.12.∼'28.06."
+    },
+    "변경내역": "사업시행기간 조정"
+   }
+  },
+  {
+   "district_label": "인천영종하늘도시",
+   "block": "A62BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A62BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시내 A62BL",
+    "after": "인천광역시 중구 중산동 일원 영종하늘도시내 A62BL",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "인천광역시 중구 중산동 일원 영종하늘도시내 A62BL"
+   },
+   "project_area": {
+    "before": 58316.0,
+    "after": 58316.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "인천광역시 중구 중산동 일원 58,316.0"
+   },
+   "site_area": {
+    "before": 58316.0,
+    "after": 58316.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "58,316.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 792,
+    "after": 792,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 792,
+      "after": 792
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "아파트 11 개동 ( 공공분양 792 세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'12.12.∼'22.03.",
+     "after": "'12.12.∼'28.06."
+    },
+    "변경내역": "사업시행기간 조정"
+   }
+  }
+ ],
+ "notes": "2개 블록 각각 한 대상. 사업면적 칸은 '46,631.0'+'0'으로 줄이 쪼개져 있음. 기정/변경 열이 없고 변경내역이 사업시행기간 조정뿐이라 before=after."
+}

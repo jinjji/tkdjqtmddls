@@ -1,0 +1,42 @@
+{
+ "district_label": "제주봉개",
+ "rows": [
+  {
+   "content_id": "00000000000000001543797317381000",
+   "notice_no": "국토교통부고시 제2018-724호",
+   "date": "2018-12-03",
+   "event_type": "변경승인",
+   "district_label": "제주봉개",
+   "block": "",
+   "project_name": "제주봉개지구 공공주택(행복주택, 국민임대)건설사업",
+   "project_discriminator": "",
+   "location": "제주특별자치도 제주시 봉개동 1890번지 일원",
+   "units_before": 540,
+   "units_after": 540,
+   "units_by_type": "국민임대·행복주택 540",
+   "housing_types": "국민임대 / 행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "project_area",
+    "adopted": 34837.4,
+    "lines": [
+     24,
+     26,
+     27,
+     28
+    ],
+    "quote": "34,837.40m2 (진입도로 5,793.6m2 포함)",
+    "old_csv_wrong_because": "기존 CSV 34837.4가 맞음. 자동값 5793.6은 진입도로 면적(사업면적 내 일부)을 잘못 읽음. 기정 34832.0."
+   },
+   "project_area_before": 34832,
+   "project_area_after": 34837.4,
+   "site_area_before": 29382,
+   "site_area_after": 29043.8,
+   "floor_area_before": 25777.52,
+   "floor_area_after": 25777.52
+  }
+ ]
+}

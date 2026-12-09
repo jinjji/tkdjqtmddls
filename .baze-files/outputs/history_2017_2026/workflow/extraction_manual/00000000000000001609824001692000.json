@@ -1,0 +1,85 @@
+{
+ "content_id": "00000000000000001609824001692000",
+ "notice_no": "국토교통부고시 제2020-1226호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남해창선",
+   "block": null,
+   "project_name": "남해창선 고령자복지주택 건설공사(영구임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경상남도 남해군 창선면 수산리 461-1번지 외 5필지 일원",
+    "lines": [
+     30
+    ],
+    "quote": "대 지 위 치 : 경상남도 남해군 창선면 수산리 461-1번지 외 5필지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 4754.0,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "사 업 면 적 : 4,754.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 4716.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "대 지 면 적 : 4,716.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 5018.71,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "연   면 적 : 5,018.71m2"
+   },
+   "units": {
+    "before": null,
+    "after": 64,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "고령자복지주택",
+      "before": null,
+      "after": 64
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 4,
+    "lines": [
+     34
+    ],
+    "quote": "연립주택 4개동(고령자복지주택 64세대, 4층 이하) 및 사회복지시설"
+   },
+   "housing_types": [
+    "고령자복지주택(영구임대)"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "site_area",
+    "adopted": 4716.0,
+    "lines": [
+     32
+    ],
+    "quote": "대 지 면 적 : 4,716.00m2",
+    "old_csv_wrong_because": "기존 CSV 4754는 사업면적(31행) 값을 대지면적으로 옮김. 대지면적은 4,716."
+   }
+  }
+ ],
+ "notes": ""
+}

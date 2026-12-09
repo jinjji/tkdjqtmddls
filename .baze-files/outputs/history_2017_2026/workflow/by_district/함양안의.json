@@ -1,0 +1,31 @@
+{
+ "district_label": "함양안의",
+ "rows": [
+  {
+   "content_id": "I0000000000000001735176015023000",
+   "notice_no": "국토교통부고시 제2024-973호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "함양안의",
+   "block": "",
+   "project_name": "함양안의 마을정비형 공공주택 건설사업",
+   "project_discriminator": "",
+   "location": "경상남도 함양군 안의면 당본리 80번지 일원",
+   "units_before": "",
+   "units_after": 60,
+   "units_by_type": "통합공공임대 60",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 4963,
+   "site_area_before": "",
+   "site_area_after": 4963,
+   "floor_area_before": "",
+   "floor_area_after": 4205.93
+  }
+ ]
+}

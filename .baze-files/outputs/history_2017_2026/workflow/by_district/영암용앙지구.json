@@ -1,0 +1,31 @@
+{
+ "district_label": "영암용앙지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001509002080800000",
+   "notice_no": "국토교통부고시 제2017-696호",
+   "date": "2017-10-30",
+   "event_type": "변경승인",
+   "district_label": "영암용앙지구",
+   "block": "",
+   "project_name": "영암용앙지구 공공주택(행복주택)건설사업",
+   "project_discriminator": "",
+   "location": "전라남도 영암군 삼호읍 용앙리 1688-1번지 일원",
+   "units_before": "",
+   "units_after": 250,
+   "units_by_type": "",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 8466,
+   "site_area_before": "",
+   "site_area_after": 8466,
+   "floor_area_before": "",
+   "floor_area_after": 10850.74
+  }
+ ]
+}

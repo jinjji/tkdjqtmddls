@@ -1,0 +1,31 @@
+{
+ "district_label": "화성병점 복합타운 주상",
+ "rows": [
+  {
+   "content_id": "I0000000000000001751344680153000",
+   "notice_no": "국토교통부고시 제2025-375호",
+   "date": "2025-07-04",
+   "event_type": "최초승인",
+   "district_label": "화성병점 복합타운 주상",
+   "block": "1BL",
+   "project_name": "화성병점복합타운 주상1BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": "",
+   "location": "",
+   "units_before": "",
+   "units_after": 54,
+   "units_by_type": "공공분양 726",
+   "housing_types": "공공분양",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 17435.7,
+   "site_area_before": "",
+   "site_area_after": 17435.7,
+   "floor_area_before": "",
+   "floor_area_after": 121295.36
+  }
+ ]
+}

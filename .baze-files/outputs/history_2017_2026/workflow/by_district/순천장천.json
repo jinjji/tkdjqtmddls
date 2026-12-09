@@ -1,0 +1,31 @@
+{
+ "district_label": "순천장천",
+ "rows": [
+  {
+   "content_id": "I0000000000000001672017289055000",
+   "notice_no": "국토교통부고시 제2022-846호",
+   "date": "2022-12-29",
+   "event_type": "최초승인",
+   "district_label": "순천장천",
+   "block": "",
+   "project_name": "순천장천 공공주택 건설사업 (통합공공임대주택)",
+   "project_discriminator": "",
+   "location": "전라남도 순천시 장천동 30-24번지 일원",
+   "units_before": "",
+   "units_after": 30,
+   "units_by_type": "통합공공임대주택 30",
+   "housing_types": "통합공공임대주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 813.6,
+   "site_area_before": "",
+   "site_area_after": 813.6,
+   "floor_area_before": "",
+   "floor_area_after": 2345.68
+  }
+ ]
+}

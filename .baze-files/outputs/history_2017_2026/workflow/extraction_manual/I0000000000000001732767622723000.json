@@ -1,0 +1,172 @@
+{
+ "content_id": "I0000000000000001732767622723000",
+ "notice_no": "국토교통부고시 제2024-682호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "철원철원",
+   "block": null,
+   "project_name": "철원철원 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 철원군 화지리 45-5번지 일원",
+    "after": "강원도 철원군 화지리 45-5번지 일원",
+    "lines": [
+     20,
+     22,
+     24
+    ],
+    "quote": "강원도 철원군 사업승인 사업승인 화지리 45-5번지 3,519.70 3,519.70 LH 김현준 LH 이한준 고시일~ 고시일~ 일원 도시재생시설 `24.12. `25.06."
+   },
+   "project_area": {
+    "before": 3519.7,
+    "after": 3519.7,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "화지리 45-5번지 3,519.70 3,519.70 LH 김현준 LH 이한준 고시일~ 고시일~"
+   },
+   "site_area": {
+    "before": 3519.7,
+    "after": 3519.7,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "화지리 45-5번지 3,519.70 3,519.70 LH 김현준 LH 이한준 고시일~ 고시일~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 90,
+    "after": 90,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 90,
+      "before": 90
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     18,
+     19,
+     21
+    ],
+    "quote": "아파트 1개동(행복주택 철원철원 90세대, 12층) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~'24.12.",
+     "after": "사업승인 고시일~'25.06."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경",
+    "기타시설": "부대복리시설, 도시재생시설(보건소)"
+   }
+  },
+  {
+   "district_label": "부산송정",
+   "block": null,
+   "project_name": "부산송정 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 해운대구 송정동 310-9",
+    "after": "부산광역시 해운대구 송정동 310-9",
+    "lines": [
+     31,
+     33,
+     35
+    ],
+    "quote": "부산광역시 사업승인 사업승인 해운대구 송정동 1,172.50 1,172.50 LH 김현준 LH 이한준 고시일~ 고시일~ 310-9 `24.12. `26.12."
+   },
+   "project_area": {
+    "before": 1172.5,
+    "after": 1172.5,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "해운대구 송정동 1,172.50 1,172.50 LH 김현준 LH 이한준 고시일~ 고시일~"
+   },
+   "site_area": {
+    "before": 1172.5,
+    "after": 1172.5,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "해운대구 송정동 1,172.50 1,172.50 LH 김현준 LH 이한준 고시일~ 고시일~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 23,
+    "after": 23,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 23,
+      "before": 23
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     30,
+     32,
+     34
+    ],
+    "quote": "다세대주택 부산송정 2개동(행복주택 행복주택 건설사업 23세대, 4층) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~'24.12.",
+     "after": "사업승인 고시일~'26.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경",
+    "건물유형": "다세대주택 2개동"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음."
+}

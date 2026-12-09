@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001553838014841000",
+ "notice_no": "국토교통부고시 제2019-152호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "장항국가생태산단",
+   "block": "A-1BL",
+   "project_name": "장항국가생태산단 A-1BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 서천군 장항읍, 마서면일원 (장항국가생태산업단지 내 A-1BL)",
+    "after": "충청남도 서천군 장항읍, 마서면일원 (장항국가생태산업단지 내 A-1BL)",
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "quote": "장항국가생태산업단지 내 A-1BL 장항국가생태산업단지 내 A-1BL (충청남도 서천군 장항읍, (충청남도 서천군 장항읍, 마서면일원) 마서면일원)"
+   },
+   "project_area": {
+    "before": 18974.0,
+    "after": 18974.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m) 18,974.00 18,974.00"
+   },
+   "site_area": {
+    "before": 18974.0,
+    "after": 18974.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "다. 대지면적(m) 18,974.00 18,974.00"
+   },
+   "floor_area": {
+    "before": 29997.75,
+    "after": 33147.47,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "라. 연면적(m) 29,997.75 33,147.47 증 3,149.72"
+   },
+   "units": {
+    "before": 460,
+    "after": 460,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 460,
+      "after": 460
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     23
+    ],
+    "quote": "아파트 3개동 (국민임대 460세대) 아파트 3개동 (국민임대 460세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2013.12 ~ 2021.06",
+     "after": "2013.12 ~ 2021.06"
+    },
+    "사업비": "41,488,031천원"
+   }
+  }
+ ],
+ "notes": "변경 내용은 연면적 증가. 사업규모는 기정·변경 동일."
+}

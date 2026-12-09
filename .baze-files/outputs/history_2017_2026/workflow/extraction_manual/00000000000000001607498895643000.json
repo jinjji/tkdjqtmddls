@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001607498895643000",
+ "notice_no": "국토교통부고시 제2020-919호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "오산세교2",
+   "block": "A-11BL",
+   "project_name": "오산세교2 A-11BL 공공주택 건설사업(국민+영구임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 오산시 궐동, 금암동 일원 오산세교2 택지개발지구 내 A-11BL",
+    "lines": [
+     46,
+     47,
+     48
+    ],
+    "quote": "경기도 오산시 궐동, 금암동 일원 오산세교2 택지개발지구 내 A-11BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 21999.0,
+    "unit": "㎡",
+    "lines": [
+     49
+    ],
+    "quote": "나. 사업면적(m2) 21,999.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 21999.0,
+    "unit": "㎡",
+    "lines": [
+     50
+    ],
+    "quote": "다. 대지면적(m2) 21,999.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 47803.85,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "라. 연 면 적(m2) 47,803.85"
+   },
+   "units": {
+    "before": null,
+    "after": 612,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민",
+      "before": null,
+      "after": 516
+     },
+     {
+      "type": "영구",
+      "before": null,
+      "after": 96
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 5,
+    "lines": [
+     52
+    ],
+    "quote": "아파트 5개동 612호(국민 516, 영구 96세대) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "사업승인 고시일(착공예정일 ‘22.12) ~ 2025. 12."
+   }
+  }
+ ],
+ "notes": "최초승인. 합계 612호 본문 명시(516+96)."
+}

@@ -1,0 +1,31 @@
+{
+ "district_label": "석문국가산업단지 내",
+ "rows": [
+  {
+   "content_id": "I0000000000000001778487571207000",
+   "notice_no": "국토교통부고시 제2026-226호",
+   "date": "2026-05-14",
+   "event_type": "변경승인",
+   "district_label": "석문국가산업단지 내",
+   "block": "B-3BL",
+   "project_name": "석문국가산업단지 내 B-3BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": "",
+   "units_after": "",
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 63144,
+   "project_area_after": 63144,
+   "site_area_before": 63144,
+   "site_area_after": 63144,
+   "floor_area_before": 145742.4,
+   "floor_area_after": 145742.4
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "content_id": "I0000000000000001664511222132000",
+ "notice_no": "국토교통부고시 제2022-562호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부산사상",
+   "block": null,
+   "project_name": "부산사상 공공주택 건설사업 (행복주택)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "부산광역시 사상구 삼락동 380-17번지 일원",
+    "unit": null,
+    "lines": [
+     12
+    ],
+    "quote": "(대지위치) 부산광역시 사상구 삼락동 380-17번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 5744.5,
+    "unit": "㎡",
+    "lines": [
+     13
+    ],
+    "quote": "(사업면적) 5,744.50m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 5744.5,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "(대지면적) 5,744.50m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 10817.36,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "(연 면 적) 10,817.36m2"
+   },
+   "units": {
+    "before": null,
+    "after": 200,
+    "unit": "세대",
+    "lines": [
+     16
+    ],
+    "quote": "아파트 2개동 (행복주택 200세대, 15층 이하)",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 200
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 2
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "최초승인이라 before 없음."
+}

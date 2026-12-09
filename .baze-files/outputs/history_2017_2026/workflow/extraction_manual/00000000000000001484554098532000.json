@@ -1,0 +1,1196 @@
+{
+ "content_id": "00000000000000001484554098532000",
+ "notice_no": "국토교통부고시 제2017-43호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 17,
+ "targets": [
+  {
+   "district_label": "광주효천2",
+   "block": "B-5BL",
+   "project_name": "광주효천2 공공주택지구 내 B-5BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 남구 노대동, 행암동, 송암동 일원 광주효천2지구 내 B-5BL",
+    "after": "광주광역시 남구 노대동, 행암동, 송암동 일원 광주효천2지구 내 B-5BL",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "광주광역시 남구 노대동, 행암동, 송암동 일원 광주효천2지구 내 B-5BL"
+   },
+   "project_area": {
+    "before": 30145.6,
+    "after": 30145.6,
+    "unit": "㎡",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "30,145.60"
+   },
+   "site_area": {
+    "before": 30145.6,
+    "after": 30145.6,
+    "unit": "㎡",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "30,145.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 521,
+    "after": 521,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 521,
+      "after": 521
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "아파트 7개동(공공분양 521세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'11.11.∼'17.08.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "목포백련",
+   "block": "A-1BL",
+   "project_name": "목포백련 도시개발사업지구 내 A-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 목포시 연산동 525번지 일원 목포백련 도시개발사업지구 내 A-1BL",
+    "after": "전라남도 목포시 연산동 525번지 일원 목포백련 도시개발사업지구 내 A-1BL",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "전라남도 목포시 연산동 525번지 일원 목 포백련 도시개발사업지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 19573.0,
+    "after": 19573.0,
+    "unit": "㎡",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "19,573.00"
+   },
+   "site_area": {
+    "before": 19573.0,
+    "after": 19573.0,
+    "unit": "㎡",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "19,573.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 356,
+    "after": 356,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 356,
+      "after": 356
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "아파트 6개동(공공분양 356세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'12.12.∼'19.12.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "부산정관",
+   "block": "A-1BL",
+   "project_name": "부산정관 택지개발사업지구 내 A-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 기장군 정관면 일원 부산정관 택지개발사업지구 내 A-1BL",
+    "after": "부산광역시 기장군 정관면 일원 부산정관 택지개발사업지구 내 A-1BL",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "부산광역시 기장군 정관면 일원 부산정관 택지개발사업지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 75038.9,
+    "after": 75038.9,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "75,038.90"
+   },
+   "site_area": {
+    "before": 75038.9,
+    "after": 75038.9,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "75,038.90 75,038.90"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1934,
+    "after": 1934,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 16,
+    "buildings_after": 16,
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "1,9아파트 16개동(국민임대 34세대)",
+    "computed": true,
+    "computed_from": "세대수가 두 줄로 쪼개져 표기됨(1,9+34세대 → 1934)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'13.12.∼'17.09.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "서귀포 성산",
+   "block": null,
+   "project_name": "서귀포 성산 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 서귀포시 성산읍 고성리 1141-1번지 일원",
+    "after": "제주특별자치도 서귀포시 성산읍 고성리 1141-1번지 일원",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "제주특별자치도 서귀포시 성산읍 고성리 1141-1번지 일원"
+   },
+   "project_area": {
+    "before": 27710.91,
+    "after": 27710.91,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "27,710.91"
+   },
+   "site_area": {
+    "before": 25414.23,
+    "after": 25414.23,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "25,414.23"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 346,
+    "after": 346,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 346,
+      "after": 346
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "아파트 8개동(국민임대 346세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'07.06.∼'20.12.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "아산탕정지구",
+   "block": "1-A2BL",
+   "project_name": "아산탕정지구 내 1-A2BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 천안시 불당동 일원 아산탕정택지개발사업지구 내 1-A2BL",
+    "after": "충청남도 천안시 불당동 일원 아산탕정택지개발사업지구 내 1-A2BL",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "충청남도 천안시 불당동 일원 아산탕정택지 개발사업지구 내 1-A2BL"
+   },
+   "project_area": {
+    "before": 13703.0,
+    "after": 13703.0,
+    "unit": "㎡",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "13,703.00"
+   },
+   "site_area": {
+    "before": 13703.0,
+    "after": 13703.0,
+    "unit": "㎡",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "13,703.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 223,
+    "after": 223,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 223,
+      "after": 223
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "아파트 2개동(공공분양 223세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'09.12.∼'20.12.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "양주옥정지구",
+   "block": "A-22BL",
+   "project_name": "양주옥정지구 내 A-22BL 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 산북동, 삼숭동, 덕정동, 덕계동, 회정동, 고암동, 회암동, 율정동, 옥정동 일원 양주신도시(옥정)택지개발사업지구 내 A-22BL",
+    "after": "경기도 양주시 산북동, 삼숭동, 덕정동, 덕계동, 회정동, 고암동, 회암동, 율정동, 옥정동 일원 양주신도시(옥정)택지개발사업지구 내 A-22BL",
+    "lines": [
+     32,
+     34,
+     35
+    ],
+    "quote": "경기도 양주시 산북동, 삼숭동, 덕정동, 덕계동, 회정동, 고암동, 회암동, 율정동, 옥정동 일원 양주신도시(옥정)택지개발사업지구 내 A-22BL"
+   },
+   "project_area": {
+    "before": 67601.0,
+    "after": 67601.0,
+    "unit": "㎡",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "67,601.00"
+   },
+   "site_area": {
+    "before": 67601.0,
+    "after": 67601.0,
+    "unit": "㎡",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "67,601.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1278,
+    "after": 1278,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 12,
+    "buildings_after": 12,
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "1,2아파트12개동(국민임대 78세대)",
+    "computed": true,
+    "computed_from": "세대수가 두 줄로 쪼개져 표기됨(1,2+78세대 → 1278)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'08.12.∼'21.05.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "양주회천지구",
+   "block": "A-3BL",
+   "project_name": "양주회천지구 내 A-3BL 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-3BL",
+    "after": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-3BL",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-3BL"
+   },
+   "project_area": {
+    "before": 80513.0,
+    "after": 80513.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "80,513.00"
+   },
+   "site_area": {
+    "before": 80513.0,
+    "after": 80513.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "80,513.00 80,513.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1982,
+    "after": 1982,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 19,
+    "buildings_after": 19,
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "1,9아파트 19개동(국민임대 82세대)",
+    "computed": true,
+    "computed_from": "세대수가 두 줄로 쪼개져 표기됨(1,9+82세대 → 1982)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'08.12.∼'22.10.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "양주회천지구",
+   "block": "A-8BL",
+   "project_name": "양주회천지구 내 A-8BL 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-8BL",
+    "after": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-8BL",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-8BL"
+   },
+   "project_area": {
+    "before": 31840.0,
+    "after": 31840.0,
+    "unit": "㎡",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "31,840.00"
+   },
+   "site_area": {
+    "before": 31840.0,
+    "after": 31840.0,
+    "unit": "㎡",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "31,840.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 778,
+    "after": 778,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 778,
+      "after": 778
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "아파트 7개동(국민임대 778세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'08.12.∼'22.10.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "양주회천지구",
+   "block": "A-10BL",
+   "project_name": "양주회천지구 내 A-10BL 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-10BL",
+    "after": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-10BL",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "경기도 양주시 회정동, 덕정동, 덕계동, 고암동, 산북동 일원 양주회천택지개발사업지구내A-10BL"
+   },
+   "project_area": {
+    "before": 31883.0,
+    "after": 31883.0,
+    "unit": "㎡",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "31,883.00"
+   },
+   "site_area": {
+    "before": 31883.0,
+    "after": 31883.0,
+    "unit": "㎡",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "31,883.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 778,
+    "after": 778,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 778,
+      "after": 778
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "아파트 7개동(국민임대 778세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'08.12.∼'22.10.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "증평송산",
+   "block": "B-1BL",
+   "project_name": "증평송산 국민임대주택단지 내B-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 증평군 증평읍 송산리 증평송산 국민임대단지 내 B-1BL",
+    "after": "충청북도 증평군 증평읍 송산리 증평송산 국민임대단지 내 B-1BL",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "충청북도 증평군 증평읍 송산리 증평송산 국민임대단지 내 B-1BL"
+   },
+   "project_area": {
+    "before": 30149.0,
+    "after": 30149.0,
+    "unit": "㎡",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "30,149.00"
+   },
+   "site_area": {
+    "before": 30149.0,
+    "after": 30149.0,
+    "unit": "㎡",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "30,149.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 513,
+    "after": 513,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 513,
+      "after": 513
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "아파트 7개동(공공분양 513세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'12.12.∼'21.12.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "청주동남",
+   "block": "A-1BL",
+   "project_name": "청주동남 택지개발사업지구 내A-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-1BL",
+    "after": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-1BL",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 50738.0,
+    "after": 50738.0,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "50,738.00"
+   },
+   "site_area": {
+    "before": 50738.0,
+    "after": 50738.0,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "50,738.00 50,738.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1454,
+    "after": 1454,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "1,4아파트 7개동(공공분양 54세대)",
+    "computed": true,
+    "computed_from": "세대수가 두 줄로 쪼개져 표기됨(1,4+54세대 → 1454)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'12.12.∼'21.05.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "청주동남",
+   "block": "A-3BL",
+   "project_name": "청주동남 택지개발사업지구 내A-3BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-3BL",
+    "after": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-3BL",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-3BL"
+   },
+   "project_area": {
+    "before": 44407.0,
+    "after": 44407.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "44,407.00"
+   },
+   "site_area": {
+    "before": 44407.0,
+    "after": 44407.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "44,407.00 44,407.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1310,
+    "after": 1310,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "1,3아파트 7개동(국민임대 10세대)",
+    "computed": true,
+    "computed_from": "세대수가 두 줄로 쪼개져 표기됨(1,3+10세대 → 1310)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'12.12.∼'21.10.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "청주동남",
+   "block": "A-6BL",
+   "project_name": "청주동남 택지개발사업지구 내A-6BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-6BL",
+    "after": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-6BL",
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "충청북도 청주시 상당구 용암동, 용정동, 운동동 일원 청주동남 택지개발사업지구 내 A-6BL"
+   },
+   "project_area": {
+    "before": 31942.0,
+    "after": 31942.0,
+    "unit": "㎡",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "31,942.00"
+   },
+   "site_area": {
+    "before": 31942.0,
+    "after": 31942.0,
+    "unit": "㎡",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "31,942.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 943,
+    "after": 943,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 943,
+      "after": 943
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "아파트 4개동(국민임대 943세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'12.12.∼'21.10.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "충북혁신지구",
+   "block": "B5BL",
+   "project_name": "충북혁신지구 내 B5BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 진천군 덕산면, 음성군 맹동면일원 충북진천.음성혁신도시개발사업지구 내 B5BL",
+    "after": "충청북도 진천군 덕산면, 음성군 맹동면일원 충북진천.음성혁신도시개발사업지구 내 B5BL",
+    "lines": [
+     59,
+     61
+    ],
+    "quote": "충청북도 진천군 덕산면, 음성군 맹동면일원 충 북진천.음성혁신도시개발사업지구 내 B5BL"
+   },
+   "project_area": {
+    "before": 56310.0,
+    "after": 56310.0,
+    "unit": "㎡",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "56,310.00"
+   },
+   "site_area": {
+    "before": 56310.0,
+    "after": 56310.0,
+    "unit": "㎡",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "56,310.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 913,
+    "after": 913,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 913,
+      "after": 913
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "아파트 11개동(공공분양 913세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'09.12.∼'21.12.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "충주호암",
+   "block": "B1BL",
+   "project_name": "충주호암 택지개발사업지구 내 B1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 충주시 호암동, 지현동 일원 충주호암 택지개발사업지구 내 B1BL",
+    "after": "충청북도 충주시 호암동, 지현동 일원 충주호암 택지개발사업지구 내 B1BL",
+    "lines": [
+     62,
+     64
+    ],
+    "quote": "충청북도 충주시 호암동, 지현동 일원 충 주호암 택지개발사업지구 내 B1BL"
+   },
+   "project_area": {
+    "before": 48070.0,
+    "after": 48070.0,
+    "unit": "㎡",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "48.070.00",
+    "computed": true,
+    "computed_from": "원문 '48.070.00'(천 단위 쉼표가 마침표로 표기)을 48,070.00으로 읽음"
+   },
+   "site_area": {
+    "before": 48070.0,
+    "after": 48070.0,
+    "unit": "㎡",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "48.070.00",
+    "computed": true,
+    "computed_from": "원문 '48.070.00'(천 단위 쉼표가 마침표로 표기)을 48,070.00으로 읽음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 838,
+    "after": 838,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 838,
+      "after": 838
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "아파트 10개동(공공분양 838세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'12.12.∼'21.12.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "파주운정3",
+   "block": "A16BL",
+   "project_name": "파주운정3 택지개발사업지구 내 A16BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 파주시 교하동, 다율동 일원 파주운정3 택지개발사업지구 내 A16BL",
+    "after": "경기도 파주시 교하동, 다율동 일원 파주운정3 택지개발사업지구 내 A16BL",
+    "lines": [
+     65,
+     66
+    ],
+    "quote": "경기도 파주시 교하동, 다율동 일원 파주 운정3 택지개발사업지구 내 A16BL"
+   },
+   "project_area": {
+    "before": 59729.0,
+    "after": 59729.0,
+    "unit": "㎡",
+    "lines": [
+     65
+    ],
+    "quote": "59,729.00"
+   },
+   "site_area": {
+    "before": 59729.0,
+    "after": 59729.0,
+    "unit": "㎡",
+    "lines": [
+     65
+    ],
+    "quote": "59,729.00 59,729.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 924,
+    "after": 924,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "10년임대",
+      "before": 924,
+      "after": 924
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     65,
+     66
+    ],
+    "quote": "아파트 9개동(10년임대 924세대)"
+   },
+   "housing_types": [
+    "10년임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'12.12.∼'21.07.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  },
+  {
+   "district_label": "화성동탄(2)",
+   "block": "A87BL",
+   "project_name": "화성동탄(2) 택지개발사업지구 내 A87BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 석우동, 반송동, 동탄면 금곡리, 목리, 방교리, 산척리, 송리, 신리, 영천리, 오산리, 장지리, 중리, 청계리일원 화성동탄2 택지개발사업지구내A87BL",
+    "after": "경기도 화성시 석우동, 반송동, 동탄면 금곡리, 목리, 방교리, 산척리, 송리, 신리, 영천리, 오산리, 장지리, 중리, 청계리일원 화성동탄2 택지개발사업지구내A87BL",
+    "lines": [
+     67,
+     68,
+     69,
+     70,
+     71,
+     72
+    ],
+    "quote": "경기도 화성시 석우동, 반송동, 동탄면 금곡리, 목리, 방교리, 산척리, 송리, 신리, 영천리, 오산리, 장지리, 중리, 청계리일원화성동탄2 택지개발사업지구내A87BL"
+   },
+   "project_area": {
+    "before": 44931.0,
+    "after": 44931.0,
+    "unit": "㎡",
+    "lines": [
+     71
+    ],
+    "quote": "44,931.00"
+   },
+   "site_area": {
+    "before": 44931.0,
+    "after": 44931.0,
+    "unit": "㎡",
+    "lines": [
+     71
+    ],
+    "quote": "44,931.00 44,931.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 762,
+    "after": 762,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 762,
+      "after": 762
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     70,
+     71
+    ],
+    "quote": "아파트 7개동(공공분양 762세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": "'11.12.∼'19.09.",
+    "사업시행자": "한국토지주택공사 사장 박상우"
+   }
+  }
+ ],
+ "notes": "변경 고시이나 본문 표에 기정/변경 열이 없고 변경 후 값만 기재되어 before와 after를 같은 값으로 적음(변경 내역 요약도 본문에 없음). PDF 텍스트에서 사업규모 칸의 세대수 앞부분이 다음 칸 앞에 붙어 쪼개진 경우(예: '1,9아파트 ... 34세대')는 이어 읽어 합쳤고 computed로 표시(부산정관 A-1BL 1934, 양주옥정 A-22BL 1278, 양주회천 A-3BL 1982, 청주동남 A-1BL 1454, A-3BL 1310; 이 5건은 단일 유형이라 by_type을 비우고 유형은 housing_types에 적음). 충주호암 B1BL 면적 '48.070.00'은 48,070.00으로 읽음. 서귀포 성산은 사업면적 27,710.91, 대지면적 25,414.23으로 다른 행들과 같은 열 순서로 판단. 사업명칭과 소재지 칸이 한 줄에 섞여 있어 소재지는 행별 조각을 이어 적음. 대상 17개(제목 '17개 블록'과 일치).",
+ "common_facts": {
+  "사업시행자": "한국토지주택공사 사장 박상우",
+  "주소": "경상남도 진주시 충의로 19(충무공동)"
+ }
+}

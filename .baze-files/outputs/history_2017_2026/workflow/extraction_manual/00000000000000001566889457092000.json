@@ -1,0 +1,154 @@
+{
+ "content_id": "00000000000000001566889457092000",
+ "notice_no": "국토교통부고시 제2019-448호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "청주산남2-1단지",
+   "block": null,
+   "project_name": "청주산남2-1단지 공공주택건설사업 (영구임대증축 및 주거복지동)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 서원구 구룡산로 290(주공아파트)",
+    "after": "충청북도 청주시 서원구 구룡산로 290(주공아파트)",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "충청북도 청주시 서원구 구룡산로 290(주공아파트)"
+   },
+   "project_area": {
+    "before": 32015.9,
+    "after": 32015.9,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "32,015.90 32,015.90"
+   },
+   "site_area": {
+    "before": 32015.9,
+    "after": 32015.9,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "32,015.90 32,015.90"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1339,
+    "after": 1339,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "장기공공임대",
+      "before": 1339,
+      "after": 1339
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "아파트6개동(장기공공임대) 1,339세대"
+   },
+   "housing_types": [
+    "장기공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'15.12.∼'19.12.",
+     "after": "'15.12.∼'20.04."
+    },
+    "사업 성격": "영구임대증축 및 주거복지동"
+   }
+  },
+  {
+   "district_label": "경주용강1단지",
+   "block": null,
+   "project_name": "경주용강1단지 공공주택건설사업 (영구임대증축 및 주거복지동)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 경주시 승삼1길 34(용강동)",
+    "after": "경상북도 경주시 승삼1길 34(용강동)",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "경상북도 경주시 승삼1길 34(용강동)"
+   },
+   "project_area": {
+    "before": 34803.6,
+    "after": 34803.6,
+    "unit": "㎡",
+    "lines": [
+     50
+    ],
+    "quote": "34,803.60 34,803.60"
+   },
+   "site_area": {
+    "before": 34803.6,
+    "after": 34803.6,
+    "unit": "㎡",
+    "lines": [
+     50
+    ],
+    "quote": "34,803.60 34,803.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1210,
+    "after": 1210,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "장기공공임대",
+      "before": 1210,
+      "after": 1210
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "아파트8개동(장기공공임대) 1,210세대"
+   },
+   "housing_types": [
+    "장기공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'16.05.∼'19.08.",
+     "after": "'16.05.∼'20.01."
+    },
+    "사업 성격": "영구임대증축 및 주거복지동"
+   }
+  }
+ ],
+ "notes": "2개 단지 각각 한 대상. 변경내역은 사업기간뿐(58~59줄)이고 면적·세대수는 기정 열이 없어 before=after."
+}

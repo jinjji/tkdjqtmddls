@@ -1,0 +1,186 @@
+{
+ "content_id": "00000000000000001579761496909000",
+ "notice_no": "국토교통부고시 제2020-36호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 4,
+ "targets": [
+  {
+   "district_label": "양주회천",
+   "block": "A-3BL",
+   "project_name": "양주 신도시(회천) 택지개발사업지구 내 A-3BL 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "양주회천 택지개발사업지구 내 A-3블록",
+    "lines": [
+     42
+    ],
+    "quote": "양주회천 택지개발사업지구 내 A-3블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": "국토해양부고시 제2008-730호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "토지이용계획 변경으로 일반분양용지 또는 단독주택용지 전환(공공주택 특별법 제55조)"
+   }
+  },
+  {
+   "district_label": "양주회천",
+   "block": "A-8BL",
+   "project_name": "양주 신도시(회천) 택지개발사업지구 내 A-8BL 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "양주회천 택지개발사업지구 내 A-8블록",
+    "lines": [
+     45
+    ],
+    "quote": "양주회천 택지개발사업지구 내 A-8블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": "국토해양부고시 제2008-731호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "토지이용계획 변경으로 일반분양용지 또는 단독주택용지 전환(공공주택 특별법 제55조)"
+   }
+  },
+  {
+   "district_label": "양주회천",
+   "block": "A-12BL",
+   "project_name": "양주 신도시(회천) 택지개발사업지구 내 A-12BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "양주회천 택지개발사업지구 내 A-12블록",
+    "lines": [
+     48
+    ],
+    "quote": "양주회천 택지개발사업지구 내 A-12블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2009-619호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "토지이용계획 변경으로 일반분양용지 또는 단독주택용지 전환(공공주택 특별법 제55조)"
+   }
+  },
+  {
+   "district_label": "양주회천",
+   "block": "A-13BL",
+   "project_name": "양주 신도시(회천) 택지개발사업지구 내 A-13BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "양주회천 택지개발사업지구 내 A-13블록",
+    "lines": [
+     51
+    ],
+    "quote": "양주회천 택지개발사업지구 내 A-13블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2009-621호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "토지이용계획 변경으로 일반분양용지 또는 단독주택용지 전환(공공주택 특별법 제55조)"
+   }
+  }
+ ],
+ "notes": "승인취소 고시. 4개 블록(본문 '舊 A-3BL' 등) 각각 한 대상. 면적·세대수 미기재는 정상. location.after는 '사업시행 지역' 열 값."
+}

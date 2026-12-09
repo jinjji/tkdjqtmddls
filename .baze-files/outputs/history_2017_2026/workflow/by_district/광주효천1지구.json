@@ -1,0 +1,31 @@
+{
+ "district_label": "광주효천1지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001513932561019000",
+   "notice_no": "국토교통부고시 제2017-849호",
+   "date": "2017-12-22",
+   "event_type": "변경승인",
+   "district_label": "광주효천1지구",
+   "block": "A-3BL",
+   "project_name": "광주효천1지구 A-3BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": "",
+   "location": "광주광역시 남구 송하동, 임암동 및 서구 매월동 일원",
+   "units_before": 400,
+   "units_after": 400,
+   "units_by_type": "행복주택 400",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 7000,
+   "project_area_after": 7000,
+   "site_area_before": "",
+   "site_area_after": "",
+   "floor_area_before": 15581.97,
+   "floor_area_after": 16162.65
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "content_id": "I0000000000000001792635486024000",
+ "notice_no": "국토교통부고시 제2026-582호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "화성동탄2",
+   "block": "C-27BL",
+   "project_name": "화성동탄2 C-27BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 동탄면 일원 (화성동탄2 공공주택지구 내 C-27BL)",
+    "after": "경기도 화성시 동탄면 일원 (화성동탄2 공공주택지구 내 C-27BL)",
+    "lines": [
+     25,
+     26,
+     27
+    ],
+    "quote": "경기도 화성시 동탄면 일원 좌 동 (화성동탄2 공공주택지구 내 C-27BL)"
+   },
+   "project_area": {
+    "before": 45583.0,
+    "after": 45583.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "사업면적(m2) 45,583.00 좌 동"
+   },
+   "site_area": {
+    "before": 45583.0,
+    "after": 45583.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "대지면적(m2) 45,583.00 좌 동"
+   },
+   "floor_area": {
+    "before": 87184.62,
+    "after": 87184.62,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "연 면 적(m2) 87,184.62 좌 동"
+   },
+   "units": {
+    "before": 473,
+    "after": 473,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 473,
+      "after": 473
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "아파트 7개동(공공분양 473세대, 1~20층), 오피스텔 1개동(90호, 18층)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 473,
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "아파트 7개동(공공분양 473세대, 1~20층), 오피스텔 1개동(90호, 18층)",
+    "old_csv_wrong_because": "자동값 90은 오피스텔 호수이며 세대수는 공공분양 473세대"
+   },
+   "other_facts": {
+    "오피스텔": {
+     "before": 90,
+     "after": 90,
+     "unit": "호"
+    },
+    "변경내역": "오피스텔 발코니 외기차단용 창호 설치 등",
+    "대표자": {
+     "before": "사장 이한준",
+     "after": "사장 이성훈"
+    }
+   }
+  }
+ ],
+ "notes": "B 묶음: 473세대 채택(오피스텔 90호는 별도)."
+}

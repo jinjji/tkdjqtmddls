@@ -4,10 +4,10 @@
  "date": "2023-12-29",
  "type": "최초승인",
  "title": "국토교통부고시제2023-932호(공공주택건설 사업계획 승인(남양주왕숙 A-12BL))",
- "text_source": "data/pdf_text/I0000000000000001703560663298000.txt",
- "status": "overview_not_parsed",
+ "text_source": "data/pdf_text_supplement/I0000000000000001703560663298000.txt",
+ "status": "partial",
  "reasons": [
-  "3. 사업개요 표/항목을 읽지 못함"
+  "읽지 못한 항목: scale"
  ],
  "targets": [
   {
@@ -15,13 +15,48 @@
    "blocks": [
     "A-12"
    ],
-   "name_line": null
+   "name_line": null,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 24977.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,977.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 24977.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "24,977.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 72637.47,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "72,637.47m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "table_columns": null
   }
  ],
  "section": "header",
  "section_lines": [
-  2,
-  13
+  5,
+  32
  ],
- "mode": null
+ "mode": "single"
 }

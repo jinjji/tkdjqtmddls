@@ -1,0 +1,85 @@
+{
+ "content_id": "I0000000000000001647247739619000",
+ "notice_no": "국토교통부고시 제2022-136호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "음성금석지구",
+   "block": "A2BL",
+   "project_name": "음성금석지구 내 A2BL 공공주택건설사업(국민임대)",
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 음성군 금왕읍 금석리 76-3번지 일원 (음성금석 택지개발사업지구 내 A2BL)",
+    "after": "충청북도 음성군 금왕읍 금석리 76-3번지 일원 (음성금석 택지개발사업지구 내 A2BL)",
+    "lines": [
+     19,
+     21,
+     23,
+     25
+    ],
+    "quote": "음성금석 택지개발사업지구 내 A2BL (충청북도 음성군 금왕읍 금석리 76-3번지 일원)"
+   },
+   "project_area": {
+    "before": 21236.5,
+    "after": 21236.5,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "21,236.50 21,236.50"
+   },
+   "site_area": {
+    "before": 21236.5,
+    "after": 21236.5,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "21,236.50 21,236.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 500,
+    "after": 500,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 500,
+      "after": 500
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     20,
+     22,
+     24
+    ],
+    "quote": "아파트 5개동(국민임대 500세대, 4~17층) 및 부 대·복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'19.10. ~ '22.10.",
+     "after": "'19.10. ~ '23.03."
+    },
+    "변경내역": "사업시행기간 조정"
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null
+  }
+ ],
+ "notes": "변경내역은 사업시행기간 조정뿐이라 면적·세대수 before=after로 적음(기정 열 없음). 본문에 연면적 없음."
+}

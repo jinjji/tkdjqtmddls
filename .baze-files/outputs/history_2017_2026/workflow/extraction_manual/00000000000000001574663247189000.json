@@ -1,0 +1,101 @@
+{
+ "content_id": "00000000000000001574663247189000",
+ "notice_no": "국토교통부고시 제2019-664호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "양산사송",
+   "block": "A-5BL",
+   "project_name": "양산사송 A-5BL 공공주택건설사업(국민+영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "양산사송 택지개발지구 내 A-5BL (양산시 동면 일원)",
+    "after": "양산사송 택지개발지구 내 A-5BL (양산시 동면 일원)",
+    "lines": [
+     14,
+     15,
+     16
+    ],
+    "quote": "양산사송 택지개발지구 내 A-5BL (양산시 동면 일원)"
+   },
+   "project_area": {
+    "before": 36556.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "나. 사업면적(m2) 36,556.00 36,590.00 증 34.00"
+   },
+   "site_area": {
+    "before": 36556.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "다. 대지면적(m2) 36,556.00 36,590.00 증 34.00"
+   },
+   "floor_area": {
+    "before": 64597.47,
+    "after": 66438.26,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "라. 연 면 적(m2) 64,597.47 66,438.26 증 1,840.79"
+   },
+   "units": {
+    "before": 1020,
+    "after": 1020,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민",
+      "before": 520,
+      "after": 521
+     },
+     {
+      "type": "영구",
+      "before": 500,
+      "after": 499
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "아파트 5개동 1,020세대 아파트 5개동 1,020세대 (국민 520, 영구 500세대) (국민 521, 영구 499세대)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1020,
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "아파트 5개동 1,020세대 (국민 521, 영구 499세대)",
+    "old_csv_wrong_because": "기존 CSV 499는 영구임대 유형 값만 적은 것. 사업 전체는 1,020세대(기정·변경 동일)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "2017.12 ~ 2022. 12.",
+     "after": "2017.12 ~ 2022. 05."
+    }
+   }
+  }
+ ],
+ "notes": "총 1,020세대 불변, 유형별만 변경."
+}

@@ -1,0 +1,271 @@
+{
+ "content_id": "I0000000000000001669868928690000",
+ "notice_no": "국토교통부고시 제2022-709호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "아산탕정",
+   "block": "2-A2BL",
+   "project_name": "아산탕정 2-A2BL (신혼희망)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "충청남도 아산시 탕정면 매곡리 320번지 일원",
+    "after": "충청남도 아산시 탕정면 매곡리 320번지 일원",
+    "lines": [
+     25,
+     27,
+     29
+    ],
+    "quote": "충청남도 아산시 탕정면 매곡리 320번지 일원"
+   },
+   "project_area": {
+    "before": 49468.0,
+    "after": 49469.9,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "49,468.00 49,469.90"
+   },
+   "site_area": {
+    "before": 49468.0,
+    "after": 49469.9,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "49,468.00 49,469.90 49,468.00 49,469.90"
+   },
+   "floor_area": {
+    "before": 122744.56,
+    "after": 122744.56,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "122.744.56 좌동",
+    "computed": true,
+    "computed_from": "원문 '122.744.56'(천 단위 쉼표가 마침표로 표기)을 122,744.56으로 읽음; 변경은 좌동"
+   },
+   "units": {
+    "before": 1062,
+    "after": 1062,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 708,
+      "after": 708
+     },
+     {
+      "type": "행복주택",
+      "before": 354,
+      "after": 354
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     24,
+     26,
+     27,
+     28
+    ],
+    "quote": "아파트 10개동 (공공분양708호 행복주택354호)",
+    "computed": true,
+    "computed_from": "708+354"
+   },
+   "housing_types": [
+    "공공분양",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 이한준"
+    },
+    "비고": "지적확정측량 결과"
+   }
+  },
+  {
+   "district_label": "아산탕정",
+   "block": "2-A15BL",
+   "project_name": "아산탕정 2-A15BL (국민,영구)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "충청남도 아산시 배방읍 택지개발지구내 2-A15BL",
+    "after": "충청남도 아산시 배방읍 택지개발지구내 2-A15BL",
+    "lines": [
+     32,
+     34,
+     36,
+     38
+    ],
+    "quote": "충청남도 아산시 배방읍 택지개발 지구내 2-A15BL"
+   },
+   "project_area": {
+    "before": 52422.0,
+    "after": 52398.7,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "52,422.00 52,398.70"
+   },
+   "site_area": {
+    "before": 52422.0,
+    "after": 52398.7,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "52,422.00 52,398.70 52,422.00 52,398.70"
+   },
+   "floor_area": {
+    "before": 103643.48,
+    "after": 103643.48,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "103,643.48 좌동"
+   },
+   "units": {
+    "before": 1442,
+    "after": 1442,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 1082,
+      "after": 1082
+     },
+     {
+      "type": "영구임대",
+      "before": 360,
+      "after": 360
+     }
+    ],
+    "buildings_before": 22,
+    "buildings_after": 22,
+    "lines": [
+     32,
+     34,
+     36
+    ],
+    "quote": "아파트 22개동 (국민임대1,082호 영구임대 360호)",
+    "computed": true,
+    "computed_from": "1082+360"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 이한준"
+    },
+    "비고": "지적확정측량 결과"
+   }
+  },
+  {
+   "district_label": "평택고덕",
+   "block": "A57-1BL",
+   "project_name": "평택고덕 A57-1BL (행복주택)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "경기도 평택시 평택고덕공공택지지구내 A57-1BL",
+    "after": "경기도 평택시 평택고덕공공택지지구내 A57-1BL",
+    "lines": [
+     40,
+     42,
+     44,
+     46
+    ],
+    "quote": "경기도 평택시 평택고덕공공 택지지구내 A57-1BL"
+   },
+   "project_area": {
+    "before": 24000.0,
+    "after": 24000.0,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "24,000.00 좌동"
+   },
+   "site_area": {
+    "before": 24000.0,
+    "after": 24000.0,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "24,000.00 좌동"
+   },
+   "floor_area": {
+    "before": 58553.33,
+    "after": 58255.1,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "58,553.33 58,255.10"
+   },
+   "units": {
+    "before": 900,
+    "after": 900,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 900,
+      "after": 900
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "아파트 5개동 (행복주택900호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 이한준"
+    },
+    "비고": "부대시설 누락 중복 등"
+   }
+  }
+ ],
+ "notes": "경미한 변경. 사업면적·대지면적·연면적은 기정/변경(연면적은 당초/변경) 열이 있어 따로 적음. 사업규모는 한 값만 기재되어 before와 after를 같은 값으로 적음. 세대수 합계는 유형별 합으로 계산(2-A2BL 708+354, 2-A15BL 1082+360). 2-A2BL 연면적 원문 '122.744.56'은 122,744.56으로 읽음. 2-A2BL은 사업명에 '(신혼희망)'이 있으나 사업규모 표기는 공공분양708호·행복주택354호라 그대로 적음.",
+ "common_facts": {
+  "사업시행자": {
+   "before": "한국토지주택공사 사장 변창흠",
+   "after": "한국토지주택공사 사장 이한준"
+  },
+  "주소": "경상남도 진주시 충의로 19(충무공동)"
+ }
+}

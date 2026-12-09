@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001747634257957000",
+ "notice_no": "국토교통부고시 제2025-248호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "block": null,
+   "project_discriminator": null,
+   "prior_notice_no": "국토교통부고시 제2024-810호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "district_label": "평창장평",
+   "project_name": "평창장평 고령자복지주택 건설사업 (통합공공임대)",
+   "event_type": "정정고시",
+   "location": {
+    "before": "강원특별자치도 평창군 용평면 장평리 317-2일원",
+    "after": "강원특별자치도 평창군 용평면 장평리 317-2일원",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "ᄋ 대 지 위 치 : 강원특별자치도 평창군 용평면 장평리 317-2일원"
+   },
+   "project_area": {
+    "before": 4990.0,
+    "after": 4990.0,
+    "unit": "㎡",
+    "lines": [
+     22,
+     28
+    ],
+    "quote": "ᄋ 사 업 면 적 : 4,990.00m2"
+   },
+   "site_area": {
+    "before": 4990.0,
+    "after": 4990.0,
+    "unit": "㎡",
+    "lines": [
+     24,
+     29
+    ],
+    "quote": "ᄋ 대 지 면 적 : 4,990.00m2"
+   },
+   "floor_area": {
+    "before": 5300.46,
+    "after": 5300.46,
+    "unit": "㎡",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "ᄋ 연 면 적 : 5,300.46m2"
+   },
+   "units": {
+    "before": 68,
+    "after": 68,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": 68,
+      "after": 68
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 1개동(총 68세대, 지상1층~10층) 및 부대·복리시설"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "other_facts": {
+    "정정내용": "토지세목조서, 의제사항, 지형도면 고시 누락 오류 정정",
+    "사업기간": "사업승인고시일 ~ 2027. 1.(사용검사 예정일)"
+   }
+  }
+ ],
+ "notes": "정정고시. 관보 제20900호(2024.12.23) 고시 제2024-810호 중 오류 정정. 관보내용과 정정사항 단이 섞여 있으나 두 단의 사업개요 값 동일(변경 없음)이라 before/after 같은 값. 본문 1-213 확인."
+}

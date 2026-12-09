@@ -1,0 +1,238 @@
+{
+ "content_id": "I0000000000000001667199355526000",
+ "notice_no": "국토교통부고시 제2022-625호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "아산탕정",
+   "block": "2-A14BL",
+   "project_name": "아산탕정 2-A14BL 공공주택 (행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "아산탕정 택지개발 사업지구 내",
+    "after": "아산탕정 택지개발 사업지구 내",
+    "lines": [
+     15,
+     17,
+     19
+    ],
+    "quote": "아산탕정 택지개발 사업지구 내"
+   },
+   "project_area": {
+    "before": 33950.0,
+    "after": 33892.2,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "33,950.00 33,892.20 33,950.00 33,892.20"
+   },
+   "site_area": {
+    "before": 33950.0,
+    "after": 33892.2,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "33,950.00 33,892.20 33,950.00 33,892.20"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1139,
+    "after": 1139,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1139,
+      "after": 1139
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "아파트 10개동 (1,139호,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 사장 변창흠",
+     "after": "LH 사장 직무대행 이정관"
+    },
+    "사업기간": {
+     "before": "'19.12.∼'22.09.",
+     "after": "'19.12.∼'22.11."
+    }
+   }
+  },
+  {
+   "district_label": "인천가정2",
+   "block": "A-1BL",
+   "project_name": "인천가정2 A-1BL 공공주택 (행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천가정2 공공주택 사업지구 내",
+    "after": "인천가정2 공공주택 사업지구 내",
+    "lines": [
+     23,
+     25,
+     27
+    ],
+    "quote": "인천가정2 공공주택 사업지구 내"
+   },
+   "project_area": {
+    "before": 13915.0,
+    "after": 13915.0,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "13,915.00 좌동 13,915.00 좌동"
+   },
+   "site_area": {
+    "before": 13915.0,
+    "after": 13915.0,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "13,915.00 좌동 13,915.00 좌동"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 510,
+    "after": 510,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 510,
+      "after": 510
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "아파트 5개동 (510호,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 사장 김현준",
+     "after": "LH 사장 직무대행 이정관"
+    },
+    "사업기간": {
+     "before": "'20.12.∼'23.12.",
+     "after": "좌동"
+    }
+   }
+  },
+  {
+   "district_label": "인천가정2",
+   "block": "A-3BL",
+   "project_name": "인천가정2 A-3BL 공공주택 (행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천가정2 공공주택 사업지구 내",
+    "after": "인천가정2 공공주택 사업지구 내",
+    "lines": [
+     30,
+     32,
+     34
+    ],
+    "quote": "인천가정2 공공주택 사업지구 내"
+   },
+   "project_area": {
+    "before": 6500.0,
+    "after": 6500.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "6,500.00 좌동 6,500.00 좌동"
+   },
+   "site_area": {
+    "before": 6500.0,
+    "after": 6500.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "6,500.00 좌동 6,500.00 좌동"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 246,
+    "after": 246,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 246,
+      "after": 246
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "아파트 2개동 (246호,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 사장 김현준",
+     "after": "LH 사장 직무대행 이정관"
+    },
+    "사업기간": {
+     "before": "'19.12.∼'23.12.",
+     "after": "좌동"
+    }
+   }
+  }
+ ],
+ "notes": "3개 블록 각각 한 대상. 사업규모는 기정/변경 구분 없는 단일 열이라 before=after. 유형은 사업명칭의 '(행복주택)' 기준."
+}

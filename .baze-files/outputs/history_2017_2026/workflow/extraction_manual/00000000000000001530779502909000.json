@@ -1,0 +1,83 @@
+{
+ "content_id": "00000000000000001530779502909000",
+ "notice_no": "국토교통부고시 제2018-406호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "block": null,
+   "project_discriminator": null,
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "district_label": "목포법원",
+   "project_name": "목포법원 공공주택(행복주택) 건설사업",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "전라남도 목포시 용해동 824번지 일원",
+    "lines": [
+     43
+    ],
+    "quote": "대 지 위 치 : 전라남도 목포시 용해동 824번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 10852.0,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "사 업 면 적 : 10,852.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 10604.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "대 지 면 적 : 10,604.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 23593.01,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "연 면 적 : 23,593.01m2"
+   },
+   "units": {
+    "before": null,
+    "after": 400,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 400
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 2,
+    "lines": [
+     47
+    ],
+    "quote": "사 업 규 모 : 아파트 2개동(행복주택 400세대, 20층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2021. 12."
+    }
+   }
+  }
+ ],
+ "notes": "본문 1-256줄 확인(붙임은 키워드 확인). 다른 고시 머리글 없음."
+}

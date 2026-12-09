@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001538627993441000",
+ "notice_no": "국토교통부고시 제2018-597호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고성서외지구",
+   "block": null,
+   "project_name": "고성서외지구 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 고성군 고성읍 서외리 228번지 일원",
+    "after": "경상남도 고성군 고성읍 서외리 228번지 일원",
+    "lines": [
+     35
+    ],
+    "quote": "경상남도 고성군 고성읍 서외리 228번지 일원"
+   },
+   "project_area": {
+    "before": 5164.0,
+    "after": 5133.2,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "나. 사 업 면 적 : 기정 – 5,164.00m2 변경 – 5,133.20m2"
+   },
+   "site_area": {
+    "before": 5164.0,
+    "after": 5133.2,
+    "unit": "㎡",
+    "lines": [
+     37
+    ],
+    "quote": "다. 대 지 면 적 : 기정 – 5,164.00m2 변경 – 5,133.20m2"
+   },
+   "floor_area": {
+    "before": 9599.12,
+    "after": 9599.12,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "라. 연 면 적 : 9,599.12m2"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     39
+    ],
+    "quote": "아파트 1개동(행복주택 200세대,15층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "other_facts": {
+    "사업기간": "2016. 11. ~ 2020. 06."
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "project_area",
+    "adopted": {
+     "before": 5164.0,
+     "after": 5133.2
+    },
+    "lines": [
+     36
+    ],
+    "quote": "기정 – 5,164.00m2 변경 – 5,133.20m2",
+    "old_csv_wrong_because": "자동 파서의 5164는 기정 값을 읽은 것이며, 변경 후 값 5,133.20이 맞음(기존 CSV 5133.2 정확)"
+   }
+  }
+ ],
+ "notes": "연면적·세대수는 기정/변경 구분 없이 한 값만 기재되어 before=after로 적음. 붙임1 토지명세는 키워드로 확인."
+}

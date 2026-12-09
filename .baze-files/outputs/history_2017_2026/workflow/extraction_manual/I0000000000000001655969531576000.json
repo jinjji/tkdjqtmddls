@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001655969531576000",
+ "notice_no": "국토교통부고시 제2022-370호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "화성동탄(2)",
+   "block": "A-104BL",
+   "project_name": "화성동탄(2) 공공주택건설공사(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 신동 일원 화성동탄(2) 공공주택지구 내 A-104BL",
+    "after": "경기도 화성시 신동 일원 화성동탄(2) 공공주택지구 내 A-104BL",
+    "lines": [
+     16,
+     18,
+     19,
+     20,
+     22
+    ],
+    "quote": "경기도 화성시 신동 일원 화성동탄(2) 공 공주택지구 내 A-104BL"
+   },
+   "project_area": {
+    "before": 57821.0,
+    "after": 57821.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "57,821.00"
+   },
+   "site_area": {
+    "before": 57821.0,
+    "after": 57821.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "57,821.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 1171,
+    "after": 1171,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 1171,
+      "after": 1171
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     16,
+     18,
+     20,
+     22
+    ],
+    "quote": "아파트 13개동 (신혼 희망타운 1,171세대, 20층이하) 및 부대‧복 리시설"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자대표자": {
+     "before": "변창흠",
+     "after": "김현준"
+    },
+    "사업시행기간": {
+     "before": "2018.12 ~ 2022.06",
+     "after": "2018.12 ~ 2022.12"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경(2차 변경)"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명·사업시행기간뿐이라 면적·규모는 기정=변경으로 적음(열 구분 없이 한 값만 기재). 사업면적과 대지면적 두 열이 모두 57,821.00."
+}

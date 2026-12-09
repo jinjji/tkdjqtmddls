@@ -4,24 +4,104 @@
  "date": "2017-02-21",
  "type": "변경승인",
  "title": "국토교통부고시제2017-96호(공공주택<행복주택> 건설사업계획 변경승인<광주진월 A-5BL>)",
- "text_source": "data/pdf_text/00000000000000001487545984030000.txt",
- "status": "overview_not_parsed",
- "reasons": [
-  "3. 사업개요 표/항목을 읽지 못함"
- ],
+ "text_source": "data/pdf_text_supplement/00000000000000001487545984030000.txt",
+ "status": "ok",
+ "reasons": [],
  "targets": [
   {
-   "project_name": null,
+   "project_name": "광주진월 행복주택 건설사업",
    "blocks": [
     "A-5"
    ],
-   "name_line": null
+   "name_line": 11,
+   "location": {
+    "before": null,
+    "after": "광주광역시",
+    "lines": [
+     17
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 14843.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,843.60",
+    "note": "좌동 -",
+    "lines": [
+     18
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 14843.6,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "14,843.60",
+    "note": "좌동 -",
+    "lines": [
+     19
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "면 적",
+    "after_raw": null,
+    "note": "30,416.44 30,903.53 증487.09",
+    "lines": [
+     20
+    ]
+   },
+   "scale": {
+    "lines": [
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "note": null,
+    "after": {
+     "units_total": 530,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 530,
+       "unit": "세대",
+       "raw": "530세대"
+      }
+     ],
+     "housing_types": [
+      "행복주택"
+     ],
+     "buildings": null,
+     "raw": "(행복주택530세대,10∼15층)"
+    },
+    "before": {
+     "units_total": null,
+     "units_total_method": null,
+     "unit_pairs": [],
+     "unit_bare": [],
+     "housing_types": [],
+     "buildings": null,
+     "raw": "부대.복리시설"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
   }
  ],
  "section": "header",
  "section_lines": [
-  31,
-  38
+  5,
+  31
  ],
- "mode": null
+ "mode": "table"
 }

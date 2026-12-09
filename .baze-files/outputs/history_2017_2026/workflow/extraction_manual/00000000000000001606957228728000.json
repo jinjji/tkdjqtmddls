@@ -1,0 +1,114 @@
+{
+ "content_id": "00000000000000001606957228728000",
+ "notice_no": "국토교통부고시 제2020-874호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "양산사송",
+   "block": "A-8BL",
+   "project_name": "양산사송 공공주택지구 내 A-8BL 공동주택 건설사업(국민·영구·행복)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "양산사송 공공주택지구 내 A-8BL (경상북도 양산시 동면 사송리, 내송리 일원)",
+    "after": "양산사송 공공주택지구 내 A-8BL (경상북도 양산시 동면 사송리, 내송리 일원)",
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "quote": "양산사송 공공주택지구 내 A-8BL (경상북도 양산시 동면 사송리, 내송리 일원) 좌 동"
+   },
+   "project_area": {
+    "before": 26666.0,
+    "after": 26666.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "나. 사업면적(m2) 26,666.00 좌 동"
+   },
+   "site_area": {
+    "before": 26666.0,
+    "after": 26666.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "다. 대지면적(m2) 26,666.00 좌 동"
+   },
+   "floor_area": {
+    "before": 61546.47,
+    "after": 62518.44,
+    "unit": "㎡",
+    "lines": [
+     37
+    ],
+    "quote": "라. 연 면 적(m2) 61,546.47 62,518.44 증 971.97"
+   },
+   "units": {
+    "before": 808,
+    "after": 808,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "403+255+150",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 403,
+      "after": 403
+     },
+     {
+      "type": "영구임대",
+      "before": 255,
+      "after": 255
+     },
+     {
+      "type": "행복주택",
+      "before": 150,
+      "after": 150
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     38,
+     39,
+     40,
+     41,
+     42
+    ],
+    "quote": "국민임대 403세대, 영구임대 255세대, 행복주택 150세대"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 808,
+    "lines": [
+     39,
+     40,
+     41
+    ],
+    "quote": "국민임대 403세대, 영구임대 255세대, 행복주택 150세대",
+    "old_csv_wrong_because": "기존 CSV 808이 합계로 맞음. 자동값 150은 행복주택만"
+   },
+   "other_facts": {
+    "사업비": {
+     "before": "99,991,998천원(주택도시기금 28,028,380천원)",
+     "after": "138,817,771천원(주택도시기금 30,618,258천원)"
+    },
+    "사업기간": "2018. 12. ~ 2023. 07."
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 403+255+150로 계산, 기정·변경 동일(층수만 10층 이하 -> 19층 이하). 자동값 150은 행복주택만 읽은 것."
+}

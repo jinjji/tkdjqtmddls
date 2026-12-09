@@ -1,0 +1,31 @@
+{
+ "district_label": "인천논현2",
+ "rows": [
+  {
+   "content_id": "00000000000000001488957947123000",
+   "notice_no": "국토교통부고시 제2017-136호",
+   "date": "2017-03-10",
+   "event_type": "변경승인",
+   "district_label": "인천논현2",
+   "block": "4BL",
+   "project_name": "인천논현2 택지개발사업지구 내 4BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "인천시남동구 논현동 635-3 인천논현2 택지개발사업지구 내 4BL",
+   "units_before": "",
+   "units_after": 412,
+   "units_by_type": "행복주택 412",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 10458.1,
+   "site_area_before": "",
+   "site_area_after": 10458.1,
+   "floor_area_before": "",
+   "floor_area_after": 22098.95
+  }
+ ]
+}

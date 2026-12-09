@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001546932581679000",
+ "notice_no": "국토교통부고시 제2018-1034호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "사천선인",
+   "block": "A-3BL",
+   "project_name": "사천선인 A-3BL 공공주택건설사업(공공분양‧행복주택)",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경상남도 사천시 선인지구 내 A-3BL",
+    "lines": [
+     36
+    ],
+    "quote": "대 지 위 치 : 경상남도 사천시 선인지구 내 A-3BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 25696.0,
+    "unit": "㎡",
+    "lines": [
+     37
+    ],
+    "quote": "사 업 면 적 : 25,696.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 25696.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "대 지 면 적 : 25,696.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 66638.82,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "연 면 적 : 66,638.82m2"
+   },
+   "units": {
+    "before": null,
+    "after": 696,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양(신혼희망타운)",
+      "before": null,
+      "after": 366
+     },
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 330
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 9,
+    "lines": [
+     45
+    ],
+    "quote": "아파트 9개동(공공분양(신혼희망타운) 366세대, 행복주택 330세대, 13층 이하)",
+    "computed": true,
+    "computed_from": "366+330"
+   },
+   "housing_types": [
+    "공공분양(신혼희망타운)",
+    "행복주택"
+   ],
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2021. 10."
+   },
+   "resolution": {
+    "field": "units",
+    "adopted": 696,
+    "lines": [
+     45
+    ],
+    "quote": "공공분양(신혼희망타운) 366세대, 행복주택 330세대",
+    "old_csv_wrong_because": "기존 CSV 696(366+330)이 맞음. 자동값 366은 공공분양만 읽은 것."
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "project_discriminator": null
+  }
+ ],
+ "notes": "최초승인이라 before null. 세대수 합계는 유형별 합 366+330으로 계산. 본문 중간에 관보 쪽 머리글(48쪽) 삽입됨."
+}

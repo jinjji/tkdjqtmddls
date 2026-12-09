@@ -1,0 +1,31 @@
+{
+ "district_label": "평택고덕국제화계획",
+ "rows": [
+  {
+   "content_id": "00000000000000001546910711723000",
+   "notice_no": "국토교통부고시 제2018-883호",
+   "date": "2018-12-27",
+   "event_type": "변경승인",
+   "district_label": "평택고덕국제화계획",
+   "block": "A-7BL",
+   "project_name": "평택고덕 국제화계획지구 내 A-7BL 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 891,
+   "units_after": 891,
+   "units_by_type": "공공분양 596 / 행복주택 295",
+   "housing_types": "공공분양 / 행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 41185,
+   "project_area_after": 41185,
+   "site_area_before": 41185,
+   "site_area_after": 41185,
+   "floor_area_before": 112401.92,
+   "floor_area_after": 112401.92
+  }
+ ]
+}

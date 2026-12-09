@@ -1,0 +1,31 @@
+{
+ "district_label": "대전목동2",
+ "rows": [
+  {
+   "content_id": "00000000000000001483402401064000",
+   "notice_no": "국토교통부고시 제2016-1073호",
+   "date": "2017-01-04",
+   "event_type": "최초승인",
+   "district_label": "대전목동2",
+   "block": "",
+   "project_name": "대전목동(2) 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": 98,
+   "units_after": 98,
+   "units_by_type": "복리시설 98",
+   "housing_types": "복리시설 / 행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 3052.1,
+   "project_area_after": 3052.1,
+   "site_area_before": 3052.1,
+   "site_area_after": 3052.1,
+   "floor_area_before": 4451.4,
+   "floor_area_after": 4567.79
+  }
+ ]
+}

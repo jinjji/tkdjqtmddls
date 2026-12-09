@@ -1,0 +1,39 @@
+{
+ "district_label": "군관사(공릉)위탁개발사업",
+ "rows": [
+  {
+   "content_id": "00000000000000001614737606830000",
+   "notice_no": "국토교통부고시 제2021-219호",
+   "date": "2021-03-04",
+   "event_type": "최초승인",
+   "district_label": "군관사(공릉)위탁개발사업",
+   "block": "",
+   "project_name": "군관사(공릉)위탁개발사업",
+   "project_discriminator": "",
+   "location": "서울특별시 노원구 공릉동 240-1 일원",
+   "units_before": "",
+   "units_after": 280,
+   "units_by_type": "군관사 100 / 신혼희망타운 180",
+   "housing_types": "군관사 / 신혼희망타운",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "units",
+    "adopted": 280,
+    "lines": [
+     44
+    ],
+    "quote": "군관사100세대, 신혼희망타운180세대",
+    "old_csv_wrong_because": "자동 파서의 100은 군관사만 읽은 값, 기존 CSV 280(100+180)이 맞음"
+   },
+   "project_area_before": "",
+   "project_area_after": 13589,
+   "site_area_before": "",
+   "site_area_after": 13589,
+   "floor_area_before": "",
+   "floor_area_after": 43215.78
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001519796631135000",
+ "notice_no": "국토교통부고시 제2018-95호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "청원오창",
+   "block": "1BL",
+   "project_name": "청원오창(1BL) 공공주택(행복주택, 국민임대) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 청원구 오창읍 장대리 381번지 일원 청원오창 1BL",
+    "after": "충청북도 청주시 청원구 오창읍 장대리 381번지 일원 청원오창 1BL",
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "quote": "충청북도 청주시 청원구 가. 대 지 위 치 오창읍 장대리 381번지 일원 좌 동 청원오창 1BL"
+   },
+   "project_area": {
+    "before": 26052.5,
+    "after": 26089.0,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "나. 사 업 면 적(m2) 26,052.50 26,089.00 증 36.5"
+   },
+   "site_area": {
+    "before": 19651.9,
+    "after": 19564.0,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "다. 대 지 면 적(m2) 19,651.90 19,564.00 감 87.9"
+   },
+   "floor_area": {
+    "before": 54290.6,
+    "after": 54290.6,
+    "unit": "㎡",
+    "lines": [
+     49
+    ],
+    "quote": "라. 연 면 적(m2) 54,290.60 좌 동"
+   },
+   "units": {
+    "before": 794,
+    "after": 794,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 326,
+      "after": 326
+     },
+     {
+      "type": "국민임대",
+      "before": 468,
+      "after": 468
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "computed": true,
+    "computed_from": "326+468",
+    "lines": [
+     50,
+     51,
+     52,
+     53
+    ],
+    "quote": "아파트 5개동 (행복주택 326세대, 마. 사 업 규 모 좌 동 국민임대468세대) 및"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 794,
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "행복주택 326세대, 국민임대468세대",
+    "old_csv_wrong_because": "자동값 326은 행복주택만 읽음. 합계 794(326+468)가 사업 전체이며 기존 CSV가 맞음"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "2016. 12. ~ 2019. 12.",
+     "after": "2016. 12. ~ 2020. 09."
+    },
+    "변경내역": "사업면적 증 36.5, 대지면적 감 87.9, 사업기간 증 9개월"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 326+468로 계산(본문에 합계 없음). 연면적·사업규모는 '좌동'이라 before/after 동일. 붙임 토지명세표는 키워드로만 확인."
+}

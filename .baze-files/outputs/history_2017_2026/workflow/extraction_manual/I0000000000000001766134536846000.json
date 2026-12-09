@@ -1,0 +1,174 @@
+{
+ "content_id": "I0000000000000001766134536846000",
+ "notice_no": "국토교통부고시 제2025-824호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "강진호계",
+   "block": null,
+   "project_name": "강진호계 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 강진군 군동면 호계리 890번지 일원",
+    "after": "전라남도 강진군 군동면 호계리 890번지 일원",
+    "lines": [
+     18,
+     20,
+     22
+    ],
+    "quote": "전라남도 강진군 LH 사장 LH 사장 사업승인 사업승인 군동면 호계리 7,527.00 7,527.00 직무대행 직무대행 고시일~ 고시일~ 890번지 일원 이정관 이상욱 `25.12. `28.12."
+   },
+   "project_area": {
+    "before": 7527.0,
+    "after": 7527.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "군동면 호계리 7,527.00 7,527.00 직무대행 직무대행 고시일~ 고시일~"
+   },
+   "site_area": {
+    "before": 7527.0,
+    "after": 7527.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "군동면 호계리 7,527.00 7,527.00 직무대행 직무대행 고시일~ 고시일~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 100,
+    "after": 100,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 100,
+      "before": 100
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     17,
+     19,
+     21
+    ],
+    "quote": "아파트 강진호계 2개동(행복주택 공공주택 건설사업 100세대, 11층 이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~'25.12.",
+     "after": "사업승인 고시일~'28.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 이정관",
+      "after": "사장 직무대행 이상욱"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "무안성남",
+   "block": null,
+   "project_name": "무안성남 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 무안군 무안읍 성남리 813-50 일원",
+    "after": "전라남도 무안군 무안읍 성남리 813-50 일원",
+    "lines": [
+     31,
+     33,
+     35
+    ],
+    "quote": "전라남도 무안군 사업승인 사업승인 무안읍 성남리 2,264.00 2,264.00 고시일~ 고시일~ 813-50 일원 `25.12. `28.12."
+   },
+   "project_area": {
+    "before": 2264.0,
+    "after": 2264.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "무안읍 성남리 2,264.00 2,264.00 고시일~ 고시일~"
+   },
+   "site_area": {
+    "before": 2264.0,
+    "after": 2264.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "무안읍 성남리 2,264.00 2,264.00 고시일~ 고시일~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 99,
+    "after": 99,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "after": 99,
+      "before": 99
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     30,
+     32,
+     34
+    ],
+    "quote": "아파트 이상욱 무안성남 1개동(통합공공임대 공공주택 건설사업 99세대, 12층) 및"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~'25.12.",
+     "after": "사업승인 고시일~'28.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "이한준",
+      "after": "사장 직무대행 이상욱"
+     },
+     "무안군": {
+      "before": "무안군수 김산",
+      "after": "좌동"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 및 사업시행기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음."
+}

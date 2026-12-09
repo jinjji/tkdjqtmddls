@@ -1,0 +1,87 @@
+{
+ "content_id": "I0000000000000001723532529282000",
+ "notice_no": "국토교통부고시 제2024-431호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "울산다운2지구",
+   "block": "B-7BL",
+   "project_name": "울산다운2지구 B-7BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산 울주군 범서읍 서사리 235 일원",
+    "after": "울산 울주군 범서읍 서사리 235 일원",
+    "lines": [
+     21,
+     23,
+     25
+    ],
+    "quote": "(울산 울주군 범서읍 서사리 235 일원)"
+   },
+   "project_area": {
+    "before": 35711.0,
+    "after": 35711.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "35,711.00 35,711.00"
+   },
+   "site_area": {
+    "before": 35711.0,
+    "after": 35711.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "35,711.00 35,711.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 446,
+    "after": 446,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 446,
+      "after": 446
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "아파트 7개동 (공공분양 446호) 및"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경",
+    "사업시행자 대표자": {
+     "before": "변창흠",
+     "after": "이한준"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일 ~ 2024.09.",
+     "after": "사업승인 고시일 ~ 2028.04."
+    }
+   }
+  }
+ ],
+ "notes": "한 줄짜리 개요 표. 변경내역은 사업시행자 대표자와 사업시행기간뿐이라 면적·규모는 before=after. 사업면적·대지면적 열은 35,711.00 두 값(앞이 사업면적, 뒤가 대지면적)."
+}

@@ -1,0 +1,56 @@
+{
+ "content_id": "00000000000000001558500744133000",
+ "notice_no": "국토교통부고시 제2019-251호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부천상동지구",
+   "block": "주-15BL",
+   "project_name": "부천상동지구 주-15BL 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": "부천시 원미구 상동 463-2번지 일원",
+    "lines": [
+     123
+    ],
+    "quote": "◦사업위치 : 부천시 원미구 상동 463-2번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "정정 대상은 도시·군관리계획 결정사항 추가분이며 사업개요 표 없음. 별첨4의 사업면적 5,467.80은 주차장 실시계획 인가 면적이라 사업 전체 값으로 쓰지 않음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 대지면적 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음(주차장 연면적 7,172.46→8,645.84는 시설 값)"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 사업규모·세대수 없음"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": "국토교통부고시 제2018-871호",
+   "other_facts": {
+    "사업기간": "2016. 12. ~ 2022. 06.(별첨4)",
+    "변경내역": "도시·군관리계획 결정사항 누락분 추가 정정(토지명세, 지구단위계획, 시설사업 시행자 지정, 실시계획 인가)"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "사업개요가 없는 정정고시(도시계획 결정사항 추가). 전체 구간 확인함. 지구명은 제목 표기 '부천상동지구 주-15BL'."
+}

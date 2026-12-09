@@ -1,0 +1,25 @@
+{
+ "content_id": "00000000000000001609824076881000",
+ "notice_no": "국토교통부고시 제2020-1200호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [{
+  "district_label": "국토지리정보원 공공청사 및 행복주택", "block": null,
+  "project_name": "국토지리정보원 공공청사 및 행복주택 건설사업", "project_discriminator": null,
+  "event_type": "최초승인",
+  "location": {"before": null, "after": "경기도 수원시 영통구 원천동 111", "lines": [31], "quote": "대 지 위 치 : 경기도 수원시 영통구 원천동 111"},
+  "project_area": {"before": null, "after": null, "missing": "본문에 사업면적 항목 없음(대지면적만 기재)"},
+  "site_area": {"before": null, "after": 46395.00, "unit": "㎡", "by_part": [{"part": "공공청사", "value": 41495.00}, {"part": "행복주택", "value": 4900.00}], "lines": [32], "quote": "대 지 면 적 : 46,395.00m2(공공청사 41,495.00m2, 행복주택 4,900.00m2)"},
+  "floor_area": {"before": null, "after": 42822.46, "unit": "㎡", "by_part": [{"part": "공공청사", "value": 23513.68}, {"part": "행복주택", "value": 19308.78}], "lines": [34], "quote": "연 면 적 : 42,822.46m2(공공청사 23,513.68m2, 행복주택 19,308.78m2)"},
+  "units": {"before": null, "after": 240, "unit": "세대", "computed": true, "computed_from": "236+4",
+   "by_type": [{"type": "행복주택", "before": null, "after": 236}, {"type": "수원휴먼주택", "before": null, "after": 4}],
+   "buildings_before": null, "buildings_after": 1, "lines": [36], "quote": "아파트 1개동(행복주택 236호, 수원휴먼주택 4호, 19층)"},
+  "housing_types": ["행복주택", "수원휴먼주택"],
+  "prior_notice_no": null,
+  "needs_followup": false, "followup_reason": null,
+  "resolution": null,
+  "other_facts": {"사업시행자": "국토지리정보원 원장 사공호상; 한국토지주택공사 사장 직무대행 장충모", "사업비": "73,605,888천원 (주택도시기금 14,584,328천원)", "사업기간": {"before": null, "after": "사업승인 고시일 ~ 2023. 12."}}
+ }],
+ "notes": "세대수 합계는 유형별 합 236+4로 계산. 사업 대상은 사업명 1건. 본문 구간 2434줄 중 사업개요(2~58줄)와 별첨1(토지명세, 1필지)을 확인했고 별첨2 지구단위계획 지침(81~2435줄)은 전문 정독 대신 키워드 검색(사업명·세대·면적·머리글)으로 다른 사업이나 사업개요가 없음을 확인."
+}

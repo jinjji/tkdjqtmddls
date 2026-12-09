@@ -1,0 +1,23 @@
+{
+ "content_id": "00000000000000001608021434716000",
+ "notice_no": "국토교통부고시 제2020-945호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [{
+  "district_label": "화성향남2지구", "block": "A21BL",
+  "project_name": "화성향남2 A21BL 공공주택(행복주택) 건설사업", "project_discriminator": null,
+  "event_type": "최초승인",
+  "location": {"before": null, "after": "경기도 화성시 향남읍 하길리 1494 일원", "lines": [17], "quote": "대 지 위 치 : 경기도 화성시 향남읍 하길리 1494 일원"},
+  "project_area": {"before": null, "after": 26912.0, "unit": "㎡", "lines": [19], "quote": "사 업 면 적 : 26,912.00m2"},
+  "site_area": {"before": null, "after": 26912.0, "unit": "㎡", "lines": [21], "quote": "대 지 면 적 : 26,912.00m2"},
+  "floor_area": {"before": null, "after": 41863.04, "unit": "㎡", "lines": [23], "quote": "연     면   적 : 41,863.04m2"},
+  "units": {"before": null, "after": 605, "unit": "세대", "by_type": [{"type": "행복주택", "before": null, "after": 605}], "buildings_before": null, "buildings_after": 5, "lines": [25], "quote": "사 업 규 모 : 아파트 5개동(행복주택 605세대 20층 이하) 및 부대.복리시설"},
+  "housing_types": ["행복주택"],
+  "prior_notice_no": null,
+  "needs_followup": false, "followup_reason": null,
+  "resolution": null,
+  "other_facts": {"사업시행자": "한국토지주택공사", "사업기간": {"before": null, "after": "'20.12(착공예정) ~ '23.05."}, "사업비": "103,537,531천원"}
+ }],
+ "notes": "최초승인이라 기정 없음. 본문 구간(1698줄)은 사업개요(2~41줄) 이후 대부분 별첨 도시관리계획 조서(도로 표 등)로, 사업개요 부분만 정독하고 별첨(도로·지구단위계획 조서)은 정독하지 않고 키워드(세대·사업계획·행복주택) 검색으로 다른 사업 대상이 없음을 확인함."
+}

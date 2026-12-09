@@ -1,0 +1,94 @@
+{
+ "content_id": "I0000000000000001735202260104000",
+ "notice_no": "국토교통부고시 제2024-1030호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부산과학1",
+   "block": "부산과학1블럭",
+   "project_name": "부산과학1 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 강서구 지사동 1216번지 (부산과학 일반산업단지 내 부산과학1블럭)",
+    "after": "부산광역시 강서구 지사동 1216번지 (부산과학 일반산업단지 내 부산과학1블럭)",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "quote": "부산광역시 강서구 지사동 1216번지 (부산과학 일반산업단지 내 부산과학1블럭) 좌 동"
+   },
+   "project_area": {
+    "before": 6561.6,
+    "after": 6561.6,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "나. 사업면적(m2) 6,561.60 좌 동"
+   },
+   "site_area": {
+    "before": 6561.6,
+    "after": 6561.6,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m2) 6,561.60 좌 동"
+   },
+   "floor_area": {
+    "before": 36442.7,
+    "after": 36442.7,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "라. 연 면 적(m2) 36,442.70 좌 동"
+   },
+   "units": {
+    "before": 540,
+    "after": 540,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 540,
+      "after": 540
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "quote": "아파트 2개동 (행복주택 540세대, 최고 9~18층) 좌 동"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일. ~ 2024. 12.",
+     "after": "사업승인 고시일. ~ 2025. 12."
+    },
+    "사업비": {
+     "before": "42,124,885천원(주택도시기금 19,364,400천원)",
+     "after": "42,124,885천원(주택도시기금 19,947,600천원)"
+    },
+    "변경내역": "사업기간 12개월 연장, 주택도시기금 오기정정, 시행자 대표자 변경"
+   }
+  }
+ ],
+ "notes": "사업 대상은 1개. 별첨1의 도시계획시설(주차장)사업(같은 부지 지하1층, 6,561.6㎡)은 별도 주택사업이 아니라 부대 시설사업이라 대상에서 제외."
+}

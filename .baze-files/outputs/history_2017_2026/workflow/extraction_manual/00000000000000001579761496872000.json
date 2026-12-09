@@ -1,0 +1,139 @@
+{
+ "content_id": "00000000000000001579761496872000",
+ "notice_no": "국토교통부고시 제2020-35호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "아산탕정",
+   "block": "2-A6BL",
+   "project_name": "아산탕정 택지개발사업지구 내 2-A6BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "아산탕정 택지개발사업지구 내 2-A6블록",
+    "lines": [
+     57
+    ],
+    "quote": "아산탕정 택지개발사업지구 내 2-A6블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2010-792호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "토지이용계획 변경으로 일반분양용지 등 전환(공공주택 특별법 제55조)"
+   }
+  },
+  {
+   "district_label": "아산탕정",
+   "block": "2-A7BL",
+   "project_name": "아산탕정 택지개발사업지구 내 2-A7BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "아산탕정 택지개발사업지구 내 2-A7블록",
+    "lines": [
+     60
+    ],
+    "quote": "아산탕정 택지개발사업지구 내 2-A7블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2010-793호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "토지이용계획 변경으로 일반분양용지 등 전환(공공주택 특별법 제55조)"
+   }
+  },
+  {
+   "district_label": "아산탕정",
+   "block": "2-A9BL",
+   "project_name": "아산탕정 택지개발사업지구 내 2-A9BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "아산탕정 택지개발사업지구 내 2-A9블록",
+    "lines": [
+     63
+    ],
+    "quote": "아산탕정 택지개발사업지구 내 2-A9블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2010-794호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "토지이용계획 변경으로 일반분양용지 등 전환(공공주택 특별법 제55조)"
+   }
+  }
+ ],
+ "notes": "승인취소 고시. 3개 블록 각각 한 대상. 면적·세대수 미기재는 정상. location.after는 '사업시행 지역' 열 값."
+}

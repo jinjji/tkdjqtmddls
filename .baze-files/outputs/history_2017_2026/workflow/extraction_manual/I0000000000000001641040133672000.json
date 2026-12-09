@@ -1,0 +1,101 @@
+{
+ "content_id": "I0000000000000001641040133672000",
+ "notice_no": "국토교통부고시 제2021-1549호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주왕숙",
+   "block": "A-13BL",
+   "project_name": "남양주왕숙 A-13BL 공공주택건설사업{신혼희망타운(공공분양, 행복주택)}",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍, 진건읍, 퇴계원읍 일원 남양주왕숙 공공주택지구 내 A-13BL",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "경기도 남양주시 진접읍, 진건읍, 퇴계원읍 일원 남양주왕숙 공공주택지구 내 A-13BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 37416.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m2) 37,416.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 37416.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "다. 대지면적(m2) 37,416.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 125704.15,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "라. 연면적(m2) 125,704.15"
+   },
+   "units": {
+    "before": null,
+    "after": 1029,
+    "unit": "세대",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "아파트 13개동(공공분양 679세대, 행복주택 350세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 679
+     },
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 350
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 13,
+    "computed": true,
+    "computed_from": "679+350"
+   },
+   "housing_types": [
+    "공공분양",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1029,
+    "lines": [
+     24
+    ],
+    "quote": "공공분양 679세대, 행복주택 350세대",
+    "old_csv_wrong_because": "기존 CSV 1029가 맞음. 자동값 679는 공공분양만 읽은 것이며 본문 합계는 679+350=1029"
+   },
+   "other_facts": {
+    "사업기간": {
+     "after": "사업승인고시일 ~ 2027. 09."
+    },
+    "사업비": "344,159,900천원"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 679+350으로 계산"
+}

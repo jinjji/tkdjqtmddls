@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001703561272741000",
+ "notice_no": "국토교통부고시 제2023-941호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "하남교산지구",
+   "block": "B-3BL",
+   "project_name": "하남교산지구 공공주택 건설사업 B-3BL(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 하남시 교산동 일원 (하남교산 공공주택지구 내 B-3BL)",
+    "lines": [
+     22
+    ],
+    "quote": "ᄋ 대 지 위 치 경기도 하남시 교산동 일원 하남교산 공공주택지구 내   : ( B-3BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 42621.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "ᄋ 사 업 면 적   : 42,621.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 42621.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "ᄋ 대 지 면 적   : 42,621.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 141540.44,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "ᄋ 연    면  적 : 141,540.44m2"
+   },
+   "units": {
+    "before": null,
+    "after": 837,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": null,
+      "after": 837
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 13,
+    "lines": [
+     26
+    ],
+    "quote": "ᄋ 사 업 규 모 아파트 개동  : 13 통합공공임대 세대 지하 지상 층 이하( 837 , 2 40 )∼ 및 부대복리시설 ‧"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "571,167,527천원(주택도시기금 62,775,000천원)",
+    "사업기간": "사업승인 고시일 ~ 2033.11.",
+    "비고": "사업명·제목은 공공분양, 사업규모는 통합공공임대 837세대로 기재(원문 그대로)"
+   }
+  }
+ ],
+ "notes": "2023-12-29 관보 글자층에서 문장 속 숫자 일부가 빠져 있으나 사업개요 값은 온전함. 최초승인이라 before는 null. 제목은 '하남교산지구 B-3BL(공공분양)'이나 본문 사업규모는 통합공공임대로 기재되어 원문대로 적음(주 세션 확인 권장)."
+}

@@ -1,0 +1,85 @@
+{
+ "content_id": "I0000000000000001645589115347000",
+ "notice_no": "국토교통부고시 제2022-102호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고양장항",
+   "block": "S-1BL",
+   "project_name": "고양장항 S-1BL 공공주택건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 일산동구 장항동, 일산서구 대화동 고양장항 공공주택지구 내 S-1BL",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "가. 대 지 위 치 : 경기도 고양시 일산동구 장항동, 일산서구 대화동 고양장항 공공주택지구 내 S-1BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 1562123.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "나. 사 업 면 적 : 1,562,123.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 52379.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "다. 대 지 면 적 : 52,379.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 138839.37,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "라. 연 : 138,839.37m2"
+   },
+   "units": {
+    "before": null,
+    "after": 869,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 869
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 10,
+    "lines": [
+     20
+    ],
+    "quote": "마. 사 업 규 모 : 아파트 10개동 (공공분양 869세대, 6~28층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2026. 04."
+    },
+    "사업비": "371,960,090천원"
+   }
+  }
+ ],
+ "notes": "최초승인이므로 기정 없음(before=null). 사업면적(1,562,123㎡)이 대지면적(52,379㎡)보다 훨씬 큰 것은 지구 전체 면적이 기재된 것으로 보이나 원문 그대로 적음. 연면적 항목명 '연 적'은 글자 누락."
+}

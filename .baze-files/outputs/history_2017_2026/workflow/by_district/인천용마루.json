@@ -1,0 +1,31 @@
+{
+ "district_label": "인천용마루",
+ "rows": [
+  {
+   "content_id": "00000000000000001483948505404000",
+   "notice_no": "국토교통부고시 제2017-24호",
+   "date": "2017-01-11",
+   "event_type": "변경승인",
+   "district_label": "인천용마루",
+   "block": "3BL",
+   "project_name": "인천용마루 주거환경개선 사업지구 내 3BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 1500,
+   "units_after": 1500,
+   "units_by_type": "행복주택 1500",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 26651.6,
+   "project_area_after": 26651.6,
+   "site_area_before": 26651.6,
+   "site_area_after": 26651.6,
+   "floor_area_before": 84146.21,
+   "floor_area_after": 84146.21
+  }
+ ]
+}

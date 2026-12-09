@@ -1,0 +1,31 @@
+{
+ "district_label": "의정부민락2",
+ "rows": [
+  {
+   "content_id": "00000000000000001507773128731000",
+   "notice_no": "국토교통부고시 제2017-662호",
+   "date": "2017-10-13",
+   "event_type": "변경승인",
+   "district_label": "의정부민락2",
+   "block": "A-6블록",
+   "project_name": "의정부민락2 공공주택지구 내 A-6블럭 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 1540,
+   "units_after": 1540,
+   "units_by_type": "공공분양 1540",
+   "housing_types": "공공분양",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 59768,
+   "project_area_after": 59740,
+   "site_area_before": 59768,
+   "site_area_after": 59740,
+   "floor_area_before": 169922.13,
+   "floor_area_after": 169922.13
+  }
+ ]
+}

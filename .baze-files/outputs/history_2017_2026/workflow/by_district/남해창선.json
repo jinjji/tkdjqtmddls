@@ -1,0 +1,65 @@
+{
+ "district_label": "남해창선",
+ "rows": [
+  {
+   "content_id": "00000000000000001609824001692000",
+   "notice_no": "국토교통부고시 제2020-1226호",
+   "date": "2021-01-06",
+   "event_type": "최초승인",
+   "district_label": "남해창선",
+   "block": "",
+   "project_name": "남해창선 고령자복지주택 건설공사(영구임대)",
+   "project_discriminator": "",
+   "location": "경상남도 남해군 창선면 수산리 461-1번지 외 5필지 일원",
+   "units_before": "",
+   "units_after": 64,
+   "units_by_type": "고령자복지주택 64",
+   "housing_types": "고령자복지주택(영구임대)",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "site_area",
+    "adopted": 4716.0,
+    "lines": [
+     32
+    ],
+    "quote": "대 지 면 적 : 4,716.00m2",
+    "old_csv_wrong_because": "기존 CSV 4754는 사업면적(31행) 값을 대지면적으로 옮김. 대지면적은 4,716."
+   },
+   "project_area_before": "",
+   "project_area_after": 4754,
+   "site_area_before": "",
+   "site_area_after": 4716,
+   "floor_area_before": "",
+   "floor_area_after": 5018.71
+  },
+  {
+   "content_id": "I0000000000000001647914518171000",
+   "notice_no": "국토교통부고시 제2022-155호",
+   "date": "2022-03-25",
+   "event_type": "변경승인",
+   "district_label": "남해창선",
+   "block": "",
+   "project_name": "남해창선 고령자복지주택 건설사업(영구임대)",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": 64,
+   "units_after": 64,
+   "units_by_type": "영구 64",
+   "housing_types": "영구",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 4754,
+   "project_area_after": 4754,
+   "site_area_before": 4716,
+   "site_area_after": 4716,
+   "floor_area_before": 5018.71,
+   "floor_area_after": 4849.6
+  }
+ ]
+}

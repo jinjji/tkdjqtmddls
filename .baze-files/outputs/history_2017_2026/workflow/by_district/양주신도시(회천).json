@@ -1,0 +1,31 @@
+{
+ "district_label": "양주신도시(회천)",
+ "rows": [
+  {
+   "content_id": "I0000000000000001672304287209000",
+   "notice_no": "국토교통부고시 제2022-904호",
+   "date": "2023-01-04",
+   "event_type": "최초승인",
+   "district_label": "양주신도시(회천)",
+   "block": "A-26BL",
+   "project_name": "양주신도시(회천) A-26BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": "",
+   "location": "경기도 양주시 고암동, 덕계동, 덕정동, 산북동 일원 (양주신도시(회천) 택지개발지구 내 A-26BL)",
+   "units_before": "",
+   "units_after": 815,
+   "units_by_type": "공공분양 815",
+   "housing_types": "공공분양",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 37370,
+   "site_area_before": "",
+   "site_area_after": 37370,
+   "floor_area_before": "",
+   "floor_area_after": 116463.39
+  }
+ ]
+}

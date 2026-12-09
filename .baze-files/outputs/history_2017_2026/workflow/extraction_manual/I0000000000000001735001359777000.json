@@ -1,0 +1,81 @@
+{
+ "content_id": "I0000000000000001735001359777000",
+ "notice_no": "공공주택본부고시 제2024-909호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주진접2",
+   "block": "A-1BL",
+   "project_name": "남양주진접2 A-1BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 일원 (남양주진접2 공공주택지구 내 A-1BL)",
+    "lines": [
+     20
+    ],
+    "quote": "대 지 위 치 : 경기도 남양주시 진접읍 일원 (남양주진접2 공공주택지구 내 A-1BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 34972.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "사 업 면 적 : 34,972.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 34972.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "대 지 면 적 : 34,972.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 120449.87,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "연 면 적 : 120,449.87m2"
+   },
+   "units": {
+    "before": null,
+    "after": 920,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 920
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 9,
+    "lines": [
+     24
+    ],
+    "quote": "아파트 9개동(총 920세대, 지하2층, 지상13층~29층)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "419,047,296천원",
+    "사업기간": "사업승인고시일 ~ 2028.02"
+   }
+  }
+ ],
+ "notes": "고시번호가 공공주택본부고시. 최초승인이라 기정 없음."
+}

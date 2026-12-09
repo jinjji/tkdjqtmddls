@@ -1,0 +1,85 @@
+{
+ "content_id": "I0000000000000001641182073086000",
+ "notice_no": "국토교통부고시 제2021-1569호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주왕숙",
+   "block": "B-1BL",
+   "project_name": "남양주왕숙 공공주택지구 내 B-1BL 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 연평리, 내곡리, 내각리, 진건읍 신월리, 진관리, 사능리, 퇴계원읍 퇴계원리 일원 남양주왕숙 공공주택지구 내 B-1 BL",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "가. 대 지 위 치 : 경기도 남양주시 진접읍 연평리, 내곡리, 내각리, 진건읍 신월리, 진관리, 사능리, 퇴계원읍 퇴계원리 일원 남양주왕숙 공공주택지구 내 B-1 BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 31431.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "나. 사 업 면 적 : 31,431.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 31431.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "다. 대 지 면 적 : 31,431.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 98041.78,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "라. 연 : 98,041.78m2"
+   },
+   "units": {
+    "before": null,
+    "after": 560,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 560
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 9,
+    "lines": [
+     20
+    ],
+    "quote": "마. 사 업 규 모 : 아파트 9개동(공공분양 560세대 13~25층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2026. 12."
+    },
+    "사업비": "259,542,693천원"
+   }
+  }
+ ],
+ "notes": "최초승인이므로 기정 없음(before=null). 연면적 항목명이 '연 적'(글자 누락)으로 되어 있으나 연면적으로 판단."
+}

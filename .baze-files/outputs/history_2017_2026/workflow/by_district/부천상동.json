@@ -1,0 +1,31 @@
+{
+ "district_label": "부천상동",
+ "rows": [
+  {
+   "content_id": "00000000000000001546910710825000",
+   "notice_no": "국토교통부고시 제2018-871호",
+   "date": "2018-12-27",
+   "event_type": "변경승인",
+   "district_label": "부천상동",
+   "block": "주-15BL",
+   "project_name": "부천상동지구 주-15BL 행복주택건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 761,
+   "units_after": 630,
+   "units_by_type": "행복주택 630",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 5467.8,
+   "project_area_after": 5467.8,
+   "site_area_before": 5467.8,
+   "site_area_after": 5467.8,
+   "floor_area_before": 58089.84,
+   "floor_area_after": 62610.75
+  }
+ ]
+}

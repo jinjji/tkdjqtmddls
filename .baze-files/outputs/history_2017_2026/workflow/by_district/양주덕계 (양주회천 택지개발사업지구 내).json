@@ -1,0 +1,31 @@
+{
+ "district_label": "양주덕계 (양주회천 택지개발사업지구 내)",
+ "rows": [
+  {
+   "content_id": "00000000000000001546560842724000",
+   "notice_no": "국토교통부고시 제2018-1001호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "양주덕계 (양주회천 택지개발사업지구 내)",
+   "block": "A-15BL",
+   "project_name": "양주덕계 공공주택(행복주택)건설사업",
+   "project_discriminator": "",
+   "location": "경기도 양주시 양주회천 택지개발사업지구 내 A-15BL",
+   "units_before": "",
+   "units_after": 880,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 22243,
+   "site_area_before": "",
+   "site_area_after": 22243,
+   "floor_area_before": "",
+   "floor_area_after": 50652.9
+  }
+ ]
+}

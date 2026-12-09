@@ -1,0 +1,100 @@
+{
+ "content_id": "I0000000000000001634534409054000",
+ "notice_no": "국토교통부고시 제2021-1152호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "장성수산지구",
+   "block": null,
+   "project_name": "장성수산지구 마을정비형 공공주택사업 (영구·국민)",
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 장성군 장성읍 수산리 191번지 일원",
+    "after": "전라남도 장성군 장성읍 수산리 191번지 일원",
+    "lines": [
+     16
+    ],
+    "quote": "대 지 위 치 : 전라남도 장성군 장성읍 수산리 191번지 일원"
+   },
+   "project_area": {
+    "before": 11623.0,
+    "after": 11623.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "사 업 면 적 : 11,623.00m2"
+   },
+   "site_area": {
+    "before": 11623.0,
+    "after": 11623.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 면 적 : 11,623.00m2"
+   },
+   "floor_area": {
+    "before": 7926.96,
+    "after": 8086.09,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "연 면 적 : 기정) 7,926.96m2 → 변경) 8,086.09m2, 증) 159.13m2"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 40,
+      "after": 40
+     },
+     {
+      "type": "국민임대",
+      "before": 110,
+      "after": 110
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     20
+    ],
+    "quote": "아파트 3개동(영구임대 40세대, 국민임대 110세대 8층 이하)",
+    "computed": true,
+    "computed_from": "40+110"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "변창흠",
+     "after": "김현준"
+    },
+    "사업기간": "사업승인 고시일 ~ 2022. 12."
+   },
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 8086.09,
+    "lines": [
+     19
+    ],
+    "quote": "기정) 7,926.96m2 → 변경) 8,086.09m2",
+    "old_csv_wrong_because": "자동값 7926.96은 기정 값이고 변경 후 값은 8,086.09. 기존 CSV 8086.09(변경 후)가 맞고 기정은 7926.96."
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "project_discriminator": null
+  }
+ ],
+ "notes": "변경 사항은 연면적(7,926.96→8,086.09)과 사업시행자 대표자. 사업면적·대지면적·세대수는 기정 열 없어 before=after. 세대수 합계는 유형별 합 40+110으로 계산. 사업기간 2022.12 종료."
+}

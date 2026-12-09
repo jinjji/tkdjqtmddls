@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001700723965790000",
+ "notice_no": "국토교통부고시 제2023-690호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "수원화서",
+   "block": null,
+   "project_name": "수원화서 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 수원시 팔달구 화서동 643번지",
+    "after": "경기도 수원시 팔달구 화서동 643번지",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "경기도 수원시 팔달구 화서동 643번지"
+   },
+   "project_area": {
+    "before": 7864.0,
+    "after": 7864.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "7,864.00 7,864.00"
+   },
+   "site_area": {
+    "before": 7864.0,
+    "after": 7864.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "7,864.00 7,864.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 500,
+    "after": 500,
+    "unit": "세대",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "아파트 3개동(행복주택 500세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 500,
+      "after": 500
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "장충모",
+     "after": "이한준"
+    },
+    "사업기간": {
+     "before": "2020.12 ~ 2023.11.",
+     "after": "2020.12 ~ 2027.11."
+    },
+    "변경내역": "사업시행자 대표자명, 사업기간"
+   }
+  }
+ ],
+ "notes": "변경은 대표자명·사업기간뿐이라 면적·세대수는 기정=변경(표에 단일 값)"
+}

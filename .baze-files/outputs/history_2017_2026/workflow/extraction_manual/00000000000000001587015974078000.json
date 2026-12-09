@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001587015974078000",
+ "notice_no": "국토교통부고시 제2020-332호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "판교창조경제밸리",
+   "block": "A1BL",
+   "project_name": "판교창조경제밸리 A1BL 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 성남시 수정구 금토동 293-1일원 (판교창조경제밸리 A1BL)",
+    "after": "경기도 성남시 수정구 금토동 293-1일원 (판교창조경제밸리 A1BL)",
+    "lines": [
+     15,
+     16,
+     17
+    ],
+    "quote": "경기도 성남시 수정구 금토동 293-1일원 (판교창조경제밸리 A1BL)"
+   },
+   "project_area": {
+    "before": 6393,
+    "after": 6393,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "나. 사 업 면 적(m2) 6,393 좌 동"
+   },
+   "site_area": {
+    "before": 6393,
+    "after": 6393,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "다. 대 지 면 적(m2) 6,393 좌 동"
+   },
+   "floor_area": {
+    "before": 29220.03,
+    "after": 29263.99,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "라. 연 면 적(m2) 29,220.03 29,263.99 증 43.96"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "quote": "아파트 1개동(행복주택 200세대, 10층)및 부대ᆞ복리시설, 마. 규 모 좌 동"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 200,
+    "lines": [
+     21,
+     22,
+     24
+    ],
+    "quote": "아파트 1개동(행복주택 200세대, 10층)",
+    "old_csv_wrong_because": "기존 CSV 200이 맞음. 자동값 281은 행복주택 200세대에 오피스텔 81호를 더한 것으로 주택 세대수가 아님"
+   },
+   "other_facts": {
+    "사업기간": "2016. 12. ~ 2020. 12.",
+    "변경내역": "연면적 증 43.96㎡",
+    "오피스텔": "1개동 81호 9층"
+   }
+  }
+ ],
+ "notes": "규모 변경 없음(좌동): 세대수 before=after=200. 같은 건물군의 오피스텔 81호(별도 1개동)는 주택 세대수에서 제외; 자동값 281은 200+81로 판단되며 부적절, 기존 CSV 200이 맞음. 연면적만 증 43.96."
+}

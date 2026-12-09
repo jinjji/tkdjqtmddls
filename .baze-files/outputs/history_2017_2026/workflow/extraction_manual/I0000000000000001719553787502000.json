@@ -1,0 +1,254 @@
+{
+ "content_id": "I0000000000000001719553787502000",
+ "notice_no": "국토교통부고시 제2024-360호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "강동천호",
+   "block": null,
+   "project_name": "강동천호 공공청사 및 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 강동구 천호동 555번지 일원",
+    "after": "서울특별시 강동구 천호동 555번지 일원",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "강동천호 공공청사 및 서울특별시 강동구 행복주택 건설사업 천호동 555번지 일원"
+   },
+   "project_area": {
+    "before": 2366.2,
+    "after": 2366.2,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "2,366.20 1,926.30 부대복리시설, 고시일~ 고시일~"
+   },
+   "site_area": {
+    "before": 1926.3,
+    "after": 1926.3,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "2,366.20 1,926.30 부대복리시설, 고시일~ 고시일~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 94,
+    "after": 94,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 94,
+      "before": 94
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "아파트 1개동 (행복주택 94세대, LH LH"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~'24.07.",
+     "after": "사업승인 고시일~'25.05."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "이한준"
+     },
+     "강동구청": {
+      "before": "이정훈",
+      "after": "이수희"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경",
+    "기타시설": "부대복리시설, 복합시설(근린생활시설, 공공청사, 업무시설)"
+   }
+  },
+  {
+   "district_label": "세종조치원",
+   "block": null,
+   "project_name": "세종조치원 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 조치원읍 원리 141-53, 141-73, 151-3, 151-5",
+    "after": "세종특별자치시 조치원읍 원리 141-53, 141-73, 151-3, 151-5",
+    "lines": [
+     29,
+     31,
+     33,
+     35
+    ],
+    "quote": "세종특별자치시 조치원읍 원리 141-53, 141-73, 151-3, 151-5"
+   },
+   "project_area": {
+    "before": 4494.0,
+    "after": 4494.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "건설사업 4,494.00 4,494.00 12~13층) 및 직무대행 이한준 고시일~ 고시일~"
+   },
+   "site_area": {
+    "before": 4494.0,
+    "after": 4494.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "건설사업 4,494.00 4,494.00 12~13층) 및 직무대행 이한준 고시일~ 고시일~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 151,
+    "after": 151,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 151,
+      "before": 151
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "아파트 3개동 세종조치원 공공주택 (행복주택 151세대, LH LH 사업승인 사업승인"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~'24.12.",
+     "after": "사업승인 고시일~'25.06."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "직무대행 이정관",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경",
+    "기타시설": "부대복리시설, 판매시설, 업무시설"
+   }
+  },
+  {
+   "district_label": "행정중심복합도시 6-3생활권",
+   "block": "M1BL",
+   "project_name": "행정중심복합도시 6-3생활권 M1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 연기면 산울리 일원 행정중심복합도시 6-3생활권 M1BL",
+    "after": "세종특별자치시 연기면 산울리 일원 행정중심복합도시 6-3생활권 M1BL",
+    "lines": [
+     39,
+     40,
+     42,
+     43
+    ],
+    "quote": "행정중심복합도시 세종특별자치시 아파트 2개동 6-3생활권 M1BL 연기면 산울리 일원 (행복주택 238세대, LH LH ‘16.12.∼ ‘16.12.∼ 공공주택(행복주택) 행정중심복합도시 6~10층 ) 및 이한준 이한준 `25.01. `25.11. 건설사업 6-3생활권 M1BL 부대복리시설"
+   },
+   "project_area": {
+    "before": 7469.0,
+    "after": 7469.0,
+    "unit": "㎡",
+    "lines": [
+     41
+    ],
+    "quote": "7,469.00 7,469.00"
+   },
+   "site_area": {
+    "before": 7469.0,
+    "after": 7469.0,
+    "unit": "㎡",
+    "lines": [
+     41
+    ],
+    "quote": "7,469.00 7,469.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 238,
+    "after": 238,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 238,
+      "before": 238
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "행정중심복합도시 세종특별자치시 아파트 2개동 6-3생활권 M1BL 연기면 산울리 일원 (행복주택 238세대, LH LH ‘16.12.∼ ‘16.12.∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'16.12.∼'25.01.",
+     "after": "'16.12.∼'25.11."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "이한준",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 강동천호 사업면적(2,366.20)은 공공청사 등 복합시설을 포함한 사업 전체 값, 대지면적은 1,926.30."
+}

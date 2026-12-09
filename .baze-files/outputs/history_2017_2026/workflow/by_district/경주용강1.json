@@ -1,0 +1,31 @@
+{
+ "district_label": "경주용강1",
+ "rows": [
+  {
+   "content_id": "00000000000000001489388197309000",
+   "notice_no": "국토교통부고시 제2017-147호",
+   "date": "2017-03-15",
+   "event_type": "변경승인",
+   "district_label": "경주용강1",
+   "block": "",
+   "project_name": "경주용강1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 978,
+   "units_after": 1210,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 34803.6,
+   "project_area_after": 34803.6,
+   "site_area_before": 34803.6,
+   "site_area_after": 34803.6,
+   "floor_area_before": 44624.02,
+   "floor_area_after": 55873.63
+  }
+ ]
+}

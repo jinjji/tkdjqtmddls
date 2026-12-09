@@ -1,0 +1,83 @@
+{
+ "content_id": "00000000000000001609892709435000",
+ "notice_no": "국토교통부고시 제2020-1207호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "서울강서지구",
+   "project_name": "서울강서지구(신혼희망) 민간참여 공공주택 건설사업",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "서울특별시 강서구 화곡동 980-19번지 일원",
+    "lines": [
+     20
+    ],
+    "quote": "ᄋ 대 지 위 치 : 서울특별시 강서구 화곡동 980-19번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 19510.6,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "ᄋ 사 업 면 적 : 19,510.60m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 16178.2,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "ᄋ 대 지 면 적 : 16,178.20m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 64773.803,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "ᄋ 연 면 적 : 64,773.803m2"
+   },
+   "units": {
+    "before": null,
+    "after": 523,
+    "unit": "세대",
+    "lines": [
+     24
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 5개동(523호) 및 부대‧복리시설, 근린생활시설",
+    "by_type": [],
+    "buildings_before": null,
+    "buildings_after": 5
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "resolution": {
+    "field": "site_area",
+    "adopted": 16178.2,
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ᄋ 대 지 면 적 : 16,178.20m2",
+    "old_csv_wrong_because": "기존 CSV 대지면적 19510.6은 사업면적 값(19,510.60)을 대지면적에 잘못 넣은 것. 대지면적은 16,178.20."
+   },
+   "other_facts": {
+    "사업기간": "사업승인고시일 ~ 2023.12"
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "project_discriminator": null,
+   "block": null
+  }
+ ],
+ "notes": "최초승인이라 before는 null. 사업개요 전체 읽음, 별첨1(지구단위계획)은 키워드 확인. 유형은 사업명 기준."
+}

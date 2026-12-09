@@ -1,0 +1,66 @@
+{
+ "district_label": "여수관문",
+ "rows": [
+  {
+   "content_id": "00000000000000001517224251760000",
+   "notice_no": "국토교통부고시 제2018-63호",
+   "date": "2018-01-31",
+   "event_type": "변경승인",
+   "district_label": "여수관문",
+   "block": "A-1BL",
+   "project_name": "여수관문 A-1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "전라남도 여수시 관문동 251-2번지 일원",
+   "units_before": 200,
+   "units_after": 200,
+   "units_by_type": "행복주택 200",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "floor_area",
+    "adopted": 14115.42,
+    "lines": [
+     54,
+     57
+    ],
+    "quote": "건축면적(m2) 1,773.33 1,907.60 연 면 적(m2) 13,538.52 14,115.42",
+    "old_csv_wrong_because": "자동값 1907.6은 건축면적(라목) 변경값이며 연면적은 사시목 14,115.42"
+   },
+   "project_area_before": 3097,
+   "project_area_after": 3047,
+   "site_area_before": 3097,
+   "site_area_after": 3047,
+   "floor_area_before": 13538.52,
+   "floor_area_after": 14115.42
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "여수관문",
+   "block": "A-1BL",
+   "project_name": "여수관문 A-1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "전라남도 여수시 관문동 251-2번지 일원",
+   "units_before": 200,
+   "units_after": 200,
+   "units_by_type": "행복주택 200",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 3047,
+   "project_area_after": 3047,
+   "site_area_before": 3047,
+   "site_area_after": 3047,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

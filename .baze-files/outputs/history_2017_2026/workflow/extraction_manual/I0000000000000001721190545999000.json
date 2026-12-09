@@ -1,0 +1,559 @@
+{
+ "content_id": "I0000000000000001721190545999000",
+ "notice_no": "국토교통부고시 제2024-386호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 7,
+ "targets": [
+  {
+   "district_label": "부천원종",
+   "block": "A-1BL",
+   "project_name": "부천원종 A-1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부천원종 공공주택지구 내 A-1BL",
+    "after": "부천원종 공공주택지구 내 A-1BL",
+    "lines": [
+     18,
+     20,
+     22
+    ],
+    "quote": "부천원종 공공주택지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 9951.0,
+    "after": 9951.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "9,951.00"
+   },
+   "site_area": {
+    "before": 9951.0,
+    "after": 9951.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "9,951.00 9,951.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 422,
+    "after": 422,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 422,
+      "after": 422
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     17,
+     18,
+     20,
+     22
+    ],
+    "quote": "아파트 4개동(행복주택 422세대, 8층~15층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 직무대행 이정관",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일~`25.02.",
+     "after": "사업승인 고시일~`26.04."
+    }
+   }
+  },
+  {
+   "district_label": "부천원종",
+   "block": "A-2BL",
+   "project_name": "부천원종 A-2BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부천원종 공공주택지구 내 A-2BL",
+    "after": "부천원종 공공주택지구 내 A-2BL",
+    "lines": [
+     25,
+     27,
+     29
+    ],
+    "quote": "부천원종 공공주택지구 내 A-2BL"
+   },
+   "project_area": {
+    "before": 11083.0,
+    "after": 11083.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "11,083.00"
+   },
+   "site_area": {
+    "before": 11083.0,
+    "after": 11083.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "11,083.00 11,083.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 472,
+    "after": 472,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 472,
+      "after": 472
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     24,
+     25,
+     27,
+     29
+    ],
+    "quote": "아파트 4개동(행복주택 472세대, 14층 이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 직무대행 이정관",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일~`25.02.",
+     "after": "사업승인 고시일~`26.06."
+    }
+   }
+  },
+  {
+   "district_label": "부천원종",
+   "block": "B2BL",
+   "project_name": "부천원종 B2BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 부천시 원종동 일원(부천원종 공공주택지구 내 B2BL)",
+    "after": "경기도 부천시 원종동 일원(부천원종 공공주택지구 내 B2BL)",
+    "lines": [
+     31,
+     33,
+     35,
+     37
+    ],
+    "quote": "경기도 부천시 원종동 일원(부천원종 공공주택지구 내 B2BL)"
+   },
+   "project_area": {
+    "before": 25152.0,
+    "after": 25152.0,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "25,152.00"
+   },
+   "site_area": {
+    "before": 25152.0,
+    "after": 25152.0,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "25,152.00 25,152.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 591,
+    "after": 591,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 591,
+      "after": 591
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     31,
+     33,
+     35
+    ],
+    "quote": "아파트 8개동(신혼희망타운 591세대, 13~15층)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일~`24.09.",
+     "after": "사업승인 고시일~`25.12."
+    }
+   }
+  },
+  {
+   "district_label": "인천영종",
+   "block": "A33BL",
+   "project_name": "인천영종 A33BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 영종하늘도시 내 A33BL",
+    "after": "인천광역시 중구 중산동 영종하늘도시 내 A33BL",
+    "lines": [
+     39,
+     41,
+     43
+    ],
+    "quote": "인천광역시 중구 중산동 영종하늘도시 내 A33BL"
+   },
+   "project_area": {
+    "before": 33467.0,
+    "after": 33467.0,
+    "unit": "㎡",
+    "lines": [
+     41
+    ],
+    "quote": "33,467.00"
+   },
+   "site_area": {
+    "before": 33467.0,
+    "after": 33467.0,
+    "unit": "㎡",
+    "lines": [
+     41
+    ],
+    "quote": "33,467.00 33,467.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 447,
+    "after": 447,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 447,
+      "after": 447
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     38,
+     40,
+     42
+    ],
+    "quote": "아파트 8개동(공공분양 447호, 11~19층)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일~`24.08.",
+     "after": "사업승인 고시일~`25.03."
+    }
+   }
+  },
+  {
+   "district_label": "인천영종",
+   "block": "A60BL",
+   "project_name": "인천영종 A60BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 운서동, 운남동, 운북동, 중산동 일원 (영종하늘도시 개발사업지구 내 A60BL)",
+    "after": "인천광역시 중구 운서동, 운남동, 운북동, 중산동 일원 (영종하늘도시 개발사업지구 내 A60BL)",
+    "lines": [
+     45,
+     46,
+     48,
+     50,
+     52,
+     53
+    ],
+    "quote": "인천광역시 중구 운서동, 운남동, 운북동, 중산동 일원 (영종하늘도시 개발사업지구 내 A60BL)"
+   },
+   "project_area": {
+    "before": 41624.9,
+    "after": 41624.9,
+    "unit": "㎡",
+    "lines": [
+     49
+    ],
+    "quote": "41,624.90"
+   },
+   "site_area": {
+    "before": 41624.9,
+    "after": 41624.9,
+    "unit": "㎡",
+    "lines": [
+     49
+    ],
+    "quote": "41,624.90 41,624.90"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 675,
+    "after": 675,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 675,
+      "after": 675
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     46,
+     48,
+     50
+    ],
+    "quote": "아파트 9개동 (공공분양 675세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일~`24.12.",
+     "after": "사업승인 고시일~`25.05."
+    }
+   }
+  },
+  {
+   "district_label": "정읍첨단",
+   "block": "A1-2BL",
+   "project_name": "정읍첨단 A1-2BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라북도 정읍시 신정동 일원 정읍첨단과학 일반산업단지 내 A1-2BL",
+    "after": "전라북도 정읍시 신정동 일원 정읍첨단과학 일반산업단지 내 A1-2BL",
+    "lines": [
+     54,
+     56,
+     58,
+     60,
+     61
+    ],
+    "quote": "전라북도 정읍시 신정동 일원 정읍첨단과학 일반산업단지 내 A1-2BL"
+   },
+   "project_area": {
+    "before": 34268.0,
+    "after": 34268.0,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "34,268.00"
+   },
+   "site_area": {
+    "before": 34268.0,
+    "after": 34268.0,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "34,268.00 34,268.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 551,
+    "after": 551,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 551,
+      "after": 551
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     55,
+     57,
+     59
+    ],
+    "quote": "아파트 7개동(공공분양 551세대)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "‘12.12.~`24.07.",
+     "after": "‘12.12.~`29.06."
+    }
+   }
+  },
+  {
+   "district_label": "인천용현",
+   "block": null,
+   "project_name": "인천용현 행복주택(창업지원주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 미추홀구 용현동 664-3번지 일원",
+    "after": "인천광역시 미추홀구 용현동 664-3번지 일원",
+    "lines": [
+     63,
+     64,
+     65
+    ],
+    "quote": "인천광역시 미추홀구 용현동 664-3번지 일원"
+   },
+   "project_area": {
+    "before": 7617.5,
+    "after": 7617.5,
+    "unit": "㎡",
+    "lines": [
+     64
+    ],
+    "quote": "7,617.50"
+   },
+   "site_area": {
+    "before": 7617.5,
+    "after": 7617.5,
+    "unit": "㎡",
+    "lines": [
+     64
+    ],
+    "quote": "7,617.50 7,617.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 158,
+    "after": 158,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 158,
+      "after": 158
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     62,
+     63,
+     64
+    ],
+    "quote": "아파트 2개동(행복주택 158세대, 10층)"
+   },
+   "housing_types": [
+    "행복주택",
+    "창업지원주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준, 인천광역시 박남춘",
+     "after": "LH 이한준, 인천광역시 유정복"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일~`24.06.",
+     "after": "사업승인 고시일~`29.12."
+    },
+    "부대시설": "부대복리시설·근린생활시설·창업지원시설"
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 표 하나에 7개 사업이 행별로 기재되어 각각 한 대상으로 분리."
+}

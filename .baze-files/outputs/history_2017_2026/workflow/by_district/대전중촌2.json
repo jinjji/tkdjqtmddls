@@ -1,0 +1,31 @@
+{
+ "district_label": "대전중촌2",
+ "rows": [
+  {
+   "content_id": "00000000000000001489388197098000",
+   "notice_no": "국토교통부고시 제2017-145호",
+   "date": "2017-03-15",
+   "event_type": "변경승인",
+   "district_label": "대전중촌2",
+   "block": "",
+   "project_name": "대전중촌2단지 공공주택건설사업(영구임대 증축 및 주거복지동)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 948,
+   "units_after": 1060,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 26671,
+   "project_area_after": 26671,
+   "site_area_before": 26671,
+   "site_area_after": 26671,
+   "floor_area_before": 44212.09,
+   "floor_area_after": 51281.16
+  }
+ ]
+}

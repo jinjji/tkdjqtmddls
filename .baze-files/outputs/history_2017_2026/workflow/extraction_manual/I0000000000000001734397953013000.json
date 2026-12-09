@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001734397953013000",
+ "notice_no": "국토교통부고시 제2024-794호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고양창릉",
+   "block": "A-4BL",
+   "project_name": "고양창릉 A-4BL 공동주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "고양창릉 공공주택지구 내 A-4BL",
+    "after": "고양창릉 공공주택지구 내 A-4BL",
+    "lines": [
+     22
+    ],
+    "quote": "가. 대지위치        고양창릉 공공주택지구 내 A-4BL          좌 동"
+   },
+   "project_area": {
+    "before": 45272.0,
+    "after": 45272.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "나. 사업면적(m2)          45,272.00               좌 동                -"
+   },
+   "site_area": {
+    "before": 45272.0,
+    "after": 45272.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "다. 대지면적(m2)          45,272.00               좌 동                -"
+   },
+   "floor_area": {
+    "before": 121901.44,
+    "after": 124299.56,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "라. 연 면 적(m2)         121,901.44            124,299.56       증 2,398.12"
+   },
+   "units": {
+    "before": 900,
+    "after": 900,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 603,
+      "after": 603
+     },
+     {
+      "type": "행복주택",
+      "before": 297,
+      "after": 297
+     }
+    ],
+    "buildings_before": 15,
+    "buildings_after": 15,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "아파트 15개동              아파트 15개동 (공공분양 603세대,          (공공분양 603세대, 마. 사업규모          행복주택 297세대,           행복주택 297세대,          증 2개층",
+    "computed": true,
+    "computed_from": "603+297"
+   },
+   "housing_types": [
+    "공공분양",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 900,
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "공공분양 603세대, 행복주택 297세대",
+    "old_csv_wrong_because": "기존 CSV 297은 행복주택만의 값(합계 아님)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2028. 01",
+     "after": "사업승인 고시일 ~ 2028. 05"
+    },
+    "사업비(천원)": {
+     "before": 408684753,
+     "after": 530018359
+    },
+    "층수": {
+     "before": "지하2층, 지상9~18층",
+     "after": "지하2층, 지상9~20층"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 603+297로 계산(기정·변경 동일). 기존 CSV 297은 행복주택만 읽은 값이라 틀림, 자동추출 900이 맞음."
+}

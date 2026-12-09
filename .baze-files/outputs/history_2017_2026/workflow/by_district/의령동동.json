@@ -1,0 +1,31 @@
+{
+ "district_label": "의령동동",
+ "rows": [
+  {
+   "content_id": "00000000000000001498090369223000",
+   "notice_no": "국토교통부고시 제2017-415호",
+   "date": "2017-06-23",
+   "event_type": "변경승인",
+   "district_label": "의령동동",
+   "block": "A-5BL",
+   "project_name": "의령동동 A-5BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": 194,
+   "units_after": 196,
+   "units_by_type": "행복주택 196",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 13545,
+   "project_area_after": 13545,
+   "site_area_before": 13545,
+   "site_area_after": 13545,
+   "floor_area_before": 10154.6,
+   "floor_area_after": 11132.28
+  }
+ ]
+}

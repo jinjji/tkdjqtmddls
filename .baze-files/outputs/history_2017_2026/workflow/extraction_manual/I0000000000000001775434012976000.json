@@ -1,0 +1,90 @@
+{
+ "content_id": "I0000000000000001775434012976000",
+ "notice_no": "국토교통부고시 제2026-174호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부산사상",
+   "block": null,
+   "project_name": "부산사상 공공주택건설사업(행복주택)",
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 사상구 삼락동 380-17번지 일원",
+    "after": "부산광역시 사상구 삼락동 380-17번지 일원",
+    "lines": [
+     17,
+     19,
+     21,
+     23
+    ],
+    "quote": "부산광역시 사상구 삼락동 380-17번지 일원"
+   },
+   "project_area": {
+    "before": 5744.5,
+    "after": 5744.5,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "5,744.50 5,744.50"
+   },
+   "site_area": {
+    "before": 5744.5,
+    "after": 5744.5,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "5,744.50 5,744.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     17,
+     19,
+     21,
+     23
+    ],
+    "quote": "아파트 2개동(행복주택 200세대, 15층 이하) 및 부대‧복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "other_facts": {
+    "변경내역": "사업시행자 대표자 성명, 사업시행기간 변경",
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 이정관",
+     "after": "LH 사장 직무대행 조경숙"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일~'25.12.",
+     "after": "사업승인 고시일~'29.12."
+    }
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null
+  }
+ ],
+ "notes": "변경내역은 사업시행자 대표자 성명·사업시행기간뿐이라 면적·세대수 before=after. 본문에 연면적 없음. 소재지 표는 줄이 섞여 있으나 한 사업."
+}

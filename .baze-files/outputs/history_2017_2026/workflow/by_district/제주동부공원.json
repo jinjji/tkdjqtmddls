@@ -1,0 +1,31 @@
+{
+ "district_label": "제주동부공원",
+ "rows": [
+  {
+   "content_id": "I0000000000000001733988455341000",
+   "notice_no": "국토교통부고시 제2024-777호",
+   "date": "2024-12-18",
+   "event_type": "최초승인",
+   "district_label": "제주동부공원",
+   "block": "A-1BL",
+   "project_name": "제주동부공원 A-1BL 공공주택 건설사업 (통합공공임대)",
+   "project_discriminator": "",
+   "location": "제주특별자치도 제주시 화북이동, 도련일동 일원 (제주동부 공공지원민간임대주택 공급촉진지구 내 A-1BL)",
+   "units_before": "",
+   "units_after": 350,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 12211,
+   "site_area_before": "",
+   "site_area_after": 12211,
+   "floor_area_before": "",
+   "floor_area_after": 31959.4
+  }
+ ]
+}

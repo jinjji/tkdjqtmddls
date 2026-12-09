@@ -1,0 +1,31 @@
+{
+ "district_label": "공릉 군관사 위탁개발사업",
+ "rows": [
+  {
+   "content_id": "I0000000000000001749606351737000",
+   "notice_no": "국토교통부고시 제2025-308호",
+   "date": "2025-06-17",
+   "event_type": "변경승인",
+   "district_label": "공릉 군관사 위탁개발사업",
+   "block": "",
+   "project_name": "공릉 군관사 위탁개발사업 공동주택 건설사업(신혼희망, 군관사) (변경없음)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 588,
+   "units_after": 588,
+   "units_by_type": "복리시설 총세대수 294 / 신혼희망 공공분양 142 / 타 운 행복주택 60 / 이주자용 공공분양 12 / 군 관 사 80",
+   "housing_types": "복리시설 총세대수 / 신혼희망 공공분양 / 타 운 행복주택 / 이주자용 공공분양 / 군 관 사",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 14468.7,
+   "project_area_after": 14468.7,
+   "site_area_before": 14468.7,
+   "site_area_after": 14468.7,
+   "floor_area_before": 47791.52,
+   "floor_area_after": 47791.52
+  }
+ ]
+}

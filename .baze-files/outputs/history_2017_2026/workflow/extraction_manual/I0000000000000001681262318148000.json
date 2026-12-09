@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001681262318148000",
+ "notice_no": "국토교통부고시 제2023-200호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "동해천곡",
+   "project_name": "동해천곡 고령자복지주택 건설사업(영구임대, 행복주택)",
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 동해시 천곡동 산6번지 일원",
+    "after": "강원도 동해시 천곡동 산6번지 일원",
+    "lines": [
+     30
+    ],
+    "quote": "가. 대지위치 강원도 동해시 천곡동 산6번지 일원 좌 동"
+   },
+   "project_area": {
+    "before": 18749.0,
+    "after": 18397.0,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "나. 사업면적(m2) 18,749m2 18,397m2 감 352"
+   },
+   "site_area": {
+    "before": 16545.0,
+    "after": 16193.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "다. 대지면적(m2) 16,545m2, 16,193m2 감 352"
+   },
+   "floor_area": {
+    "before": 24765.28,
+    "after": 25095.4,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "라. 연 면 적(m2) 24,765.28m2, 25,095.40m2 감 330.12"
+   },
+   "units": {
+    "before": 402,
+    "after": 402,
+    "unit": "세대",
+    "lines": [
+     35,
+     36,
+     37
+    ],
+    "quote": "아파트 4개동(고령자복지주택 402호(영구202 호, 행복200호), 15층이하) 및 부대‧복리시설 좌 동",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 202,
+      "after": 202
+     },
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4
+   },
+   "housing_types": [
+    "영구임대",
+    "행복주택"
+   ],
+   "resolution": {
+    "field": "units",
+    "adopted": 402,
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "고령자복지주택 402호(영구202 호, 행복200호)",
+    "old_csv_wrong_because": "기존 CSV 402가 맞음. 자동값 200은 행복 200호만 읽은 것(합계는 영구202+행복200)."
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2024.06",
+     "after": "사업승인고시일 ~ 2025.03"
+    },
+    "사업비": {
+     "before": "60,800,000천원",
+     "after": "61,518,132천원"
+    }
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "project_discriminator": null,
+   "block": null
+  }
+ ],
+ "notes": "세대수는 규모 칸에 합계 402호로 명시(좌동). 사업개요 전체 읽음, 별첨1~4는 키워드 확인."
+}

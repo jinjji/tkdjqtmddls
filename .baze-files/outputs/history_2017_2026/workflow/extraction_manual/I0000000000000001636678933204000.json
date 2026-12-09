@@ -1,0 +1,78 @@
+{
+ "content_id": "I0000000000000001636678933204000",
+ "notice_no": "국토교통부고시 제2021-1238호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "AA6BL",
+   "project_name": "인천검단 AA6BL 민간참여 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "인천검단지구 내 AA6BL",
+    "lines": [
+     29
+    ],
+    "quote": "가. 대지위치                       인천검단지구 내 AA6BL            -"
+   },
+   "project_area": {
+    "before": null,
+    "after": 40514.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "나. 사업면적(m2)                        40,514.00             -"
+   },
+   "site_area": {
+    "before": null,
+    "after": 40514.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "다. 대지면적(m2)                        40,514.00             -"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 106761.67,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "라. 연 면 적(m2)                       106,761.67            -"
+   },
+   "units": {
+    "before": null,
+    "after": 822,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": null,
+    "buildings_after": 13,
+    "lines": [
+     35
+    ],
+    "quote": "마. 사업규모               아파트 13개동(822세대, 15층) 및 부대ᆞ복리시설    -"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인고시일 ~ 2023.12.(사용검사 예정일)"
+    },
+    "사업비": "236,990,158천원"
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음. 본문에 유형별 세대수 구분 없음(사업명에 공공분양)."
+}

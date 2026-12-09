@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001701845648486000",
+ "notice_no": "국토교통부고시 제2023-753호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "익산송학 행복주택",
+   "block": null,
+   "project_name": "익산송학 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라북도 익산시 송학동 97-22, 97-24번지 일원",
+    "after": "전라북도 익산시 송학동 97-22, 97-24번지 일원",
+    "unit": null,
+    "lines": [
+     12,
+     14,
+     16
+    ],
+    "quote": "전라북도 익산시 송학동 97-22, 97-24번지 일원"
+   },
+   "project_area": {
+    "before": 1917.0,
+    "after": 1917.0,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "1,917.00   1,917.00"
+   },
+   "site_area": {
+    "before": 1917.0,
+    "after": 1917.0,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "1,917.00   1,917.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "세대",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "아파트1개동(행복주택 80세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "장충모",
+     "after": "이한준"
+    },
+    "사업기간": {
+     "before": "2020.12 ~ 2023.11",
+     "after": "2020.12 ~ 2027.09"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 대표자·사업기간뿐이라 면적·세대수는 before=after. 업무시설·근린생활시설 병설."
+}

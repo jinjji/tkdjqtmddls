@@ -1,0 +1,1037 @@
+{
+ "content_id": "I0000000000000001654667442663000",
+ "notice_no": "국토교통부고시 제2022-320호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 13,
+ "targets": [
+  {
+   "district_label": "부산기장",
+   "block": "A2BL",
+   "project_name": "부산기장 A2BL 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산기장 공공지원민간임대주택 공급촉진지구 내 A2BL",
+    "after": "부산기장 공공지원민간임대주택 공급촉진지구 내 A2BL",
+    "lines": [
+     19,
+     21,
+     23
+    ],
+    "quote": "부산기장 A2BL     부산기장 공공지원민간임 공공주택건설사업      대주택 공급촉진지구 내 30,664.00        30,664.00                    LH    변창흠    김현준 (신혼희망타운)          A2BL"
+   },
+   "project_area": {
+    "before": 30664.0,
+    "after": 30664.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "공공주택건설사업      대주택 공급촉진지구 내 30,664.00        30,664.00                    LH    변창흠    김현준"
+   },
+   "site_area": {
+    "before": 30664.0,
+    "after": 30664.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "공공주택건설사업      대주택 공급촉진지구 내 30,664.00        30,664.00                    LH    변창흠    김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 728,
+    "after": 728,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 728,
+      "after": 728
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "아파트 8개동                         사업승인 사업승인 (신혼희망타운 728호,                     고시일 고시일"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2022.06.",
+     "after": "사업승인 고시일~2022.08."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 금남면 집현리785-20답 일원",
+    "after": "세종특별자치시 금남면 집현리785-20답 일원",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "생활권 M3BL   세종특별자치시 금남면                                 (신혼희망타운 597호,                     고시일 고시일 공공주택건설사업    집현리785-20답 일원                                 12층 ~ 20층)                        ∼         ∼"
+   },
+   "project_area": {
+    "before": 28256.0,
+    "after": 28256.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "28,256.00   28,256.00                    LH    변창흠    김현준"
+   },
+   "site_area": {
+    "before": 28256.0,
+    "after": 28256.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "28,256.00   28,256.00                    LH    변창흠    김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 597,
+    "after": 597,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 597,
+      "after": 597
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "행정중심복합도시 4-2                                               아파트 7개동                         사업승인 사업승인 생활권 M3BL   세종특별자치시 금남면                                 (신혼희망타운 597호,                     고시일 고시일"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2022.06.",
+     "after": "사업승인 고시일~2022.08."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "울산다운2지구",
+   "block": "A-9BL",
+   "project_name": "울산다운2지구 A-9BL 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-9BL",
+    "after": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-9BL",
+    "lines": [
+     30,
+     31,
+     32,
+     34,
+     36
+    ],
+    "quote": "울산광역시 중구 다운동                                 아파트 16개동                        사업승인 사업승인 울산다운2지구 A-9BL                                                                    사장 울주군 범서읍 서사리,                              (신혼희망타운1,252호,                    고시일 고시일 척과리 일원 울산다운2지                                 8층 ~ 25층)                        ∼        ∼ 구 내 A-9BL                                및 부대ᆞ복리시설                        2023.12. 2025.06."
+   },
+   "project_area": {
+    "before": 71777.0,
+    "after": 71777.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "공공주택건설사업                   71,777.00        71,777.00                    LH    직무대행   김현준"
+   },
+   "site_area": {
+    "before": 71777.0,
+    "after": 71777.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "공공주택건설사업                   71,777.00        71,777.00                    LH    직무대행   김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1252,
+    "after": 1252,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 1252,
+      "after": 1252
+     }
+    ],
+    "buildings_before": 16,
+    "buildings_after": 16,
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "울산광역시 중구 다운동                                 아파트 16개동                        사업승인 사업승인 울주군 범서읍 서사리,                              (신혼희망타운1,252호,                    고시일 고시일"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.12.",
+     "after": "사업승인 고시일~2025.06."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S-3BL",
+   "project_name": "과천지식정보타운 S-3BL 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동, 문원동 일원 과천지식 정보타운 공공주택지구 내 S-3BL",
+    "after": "경기도 과천시 갈현동, 문원동 일원 과천지식 정보타운 공공주택지구 내 S-3BL",
+    "lines": [
+     37,
+     38,
+     40,
+     41
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동,                                아파트 7개동                         사업승인 사업승인 S-3BL         문원동 일원                                 (신혼희망타운 547호,                     고시일 고시일 공공주택건설사업       과천지식 정보타운                                  18층 ~ 36층)                         ∼         ∼ (신혼희망타운)     공공주택지구 내 S-3BL                             및 부대ᆞ복리시설                        2023. 12. 2024. 06."
+   },
+   "project_area": {
+    "before": 21910.0,
+    "after": 21910.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "21,910.00      21,910.00                    LH    변창흠    김현준"
+   },
+   "site_area": {
+    "before": 21910.0,
+    "after": 21910.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "21,910.00      21,910.00                    LH    변창흠    김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 547,
+    "after": 547,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 547,
+      "after": 547
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동,                                아파트 7개동                         사업승인 사업승인 S-3BL         문원동 일원                                 (신혼희망타운 547호,                     고시일 고시일"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.12.",
+     "after": "사업승인 고시일~2024.06."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "양주회천",
+   "block": "A-17BL",
+   "project_name": "양주회천 A-17BL 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "양주회천 공공주택지구 내 A17BL",
+    "after": "양주회천 공공주택지구 내 A17BL",
+    "lines": [
+     43,
+     44,
+     46
+    ],
+    "quote": "양주회천 A-17BL                                                                     사장 양주회천 공공주택지구                              (신혼희망타운 760호,                      고시일 고시일 내 A17BL                              27층 이하) 및 부대ᆞ복                        ∼        ∼"
+   },
+   "project_area": {
+    "before": 35718.0,
+    "after": 35718.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "공공주택건설사업                        35,718.00   35,718.00                    LH    직무대행   김현준"
+   },
+   "site_area": {
+    "before": 35718.0,
+    "after": 35718.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "공공주택건설사업                        35,718.00   35,718.00                    LH    직무대행   김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 760,
+    "after": 760,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 760,
+      "after": 760
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "아파트 10개동                         사업승인 사업승인 양주회천 공공주택지구                              (신혼희망타운 760호,                      고시일 고시일"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2022.12.",
+     "after": "사업승인 고시일~2023.04."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "수서역세권",
+   "block": "A3블록",
+   "project_name": "수서역세권 A3블록 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 강남구 수서동 187번지 일원 수서역세권 공공주택지구 내 A3BL",
+    "after": "서울특별시 강남구 수서동 187번지 일원 수서역세권 공공주택지구 내 A3BL",
+    "lines": [
+     50,
+     51,
+     52,
+     54,
+     56
+    ],
+    "quote": "서울특별시 강남구                                 아파트 8개동                         사업승인 사업승인 수서역세권A3블록 수서동 187번지 일원                             (신혼희망타운 597호,                     고시일 고시일 수서역세권                                    15층 이하)                          ∼        ∼ 공공주택지구 내 A3BL                              및 부대ᆞ복리시설                        2022.09. 2023.06."
+   },
+   "project_area": {
+    "before": 22621.0,
+    "after": 22621.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "공공주택건설사업                        22,621.00   22,621.00                    LH    변창흠    김현준"
+   },
+   "site_area": {
+    "before": 22621.0,
+    "after": 22621.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "공공주택건설사업                        22,621.00   22,621.00                    LH    변창흠    김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 597,
+    "after": 597,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 597,
+      "after": 597
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "서울특별시 강남구                                 아파트 8개동                         사업승인 사업승인 수서동 187번지 일원                             (신혼희망타운 597호,                     고시일 고시일"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2022.09.",
+     "after": "사업승인 고시일~2023.06."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "의정부고산",
+   "block": "S6BL",
+   "project_name": "의정부고산 S6BL 공공주택건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "의정부고산 공공주택지구 내 S6BL",
+    "after": "의정부고산 공공주택지구 내 S6BL",
+    "lines": [
+     59,
+     60,
+     62
+    ],
+    "quote": "의정부고산S6BL 의정부고산                                  (신혼희망타운 880호,                     고시일 고시일 공공주택지구 내 S6BL                                25층 이하)                          ∼        ∼"
+   },
+   "project_area": {
+    "before": 38319.0,
+    "after": 38319.0,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "공공주택건설사업                        38,319.00   38,319.00                    LH    변창흠    김현준"
+   },
+   "site_area": {
+    "before": 38319.0,
+    "after": 38319.0,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "공공주택건설사업                        38,319.00   38,319.00                    LH    변창흠    김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 880,
+    "after": 880,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 880,
+      "after": 880
+     }
+    ],
+    "buildings_before": 12,
+    "buildings_after": 12,
+    "lines": [
+     58,
+     60
+    ],
+    "quote": "아파트 12개동                        사업승인 사업승인 의정부고산                                  (신혼희망타운 880호,                     고시일 고시일"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2022.08.",
+     "after": "사업승인 고시일~2023.02."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "양산사송",
+   "block": "H-1BL",
+   "project_name": "양산사송 H-1BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송공공택지지구 내 H-1BL",
+    "after": "경상남도 양산시 동면 사송리, 내송리 일원 양산사송공공택지지구 내 H-1BL",
+    "lines": [
+     65,
+     66,
+     67,
+     69,
+     71
+    ],
+    "quote": "경상남도 양산시 동면 사 양산사송 H-1BL                                                아파트 2개동                            2017.01.   2017.01. 송리, 내송리 일원 양산사송공공택지지구 내 H-1BL"
+   },
+   "project_area": {
+    "before": 5926.0,
+    "after": 5926.0,
+    "unit": "㎡",
+    "lines": [
+     68
+    ],
+    "quote": "공공주택건설사업                    5,926.00        5,926.00     (행복주택 200호)     LH    김현준    좌동       ∼          ∼"
+   },
+   "site_area": {
+    "before": 5926.0,
+    "after": 5926.0,
+    "unit": "㎡",
+    "lines": [
+     68
+    ],
+    "quote": "공공주택건설사업                    5,926.00        5,926.00     (행복주택 200호)     LH    김현준    좌동       ∼          ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     66,
+     68
+    ],
+    "quote": "양산사송 H-1BL                                                아파트 2개동                            2017.01.   2017.01. 공공주택건설사업                    5,926.00        5,926.00     (행복주택 200호)     LH    김현준    좌동       ∼          ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2017.01.~2022.06.",
+     "after": "2017.01.~2022.12."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "좌동"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "청주산단2",
+   "block": null,
+   "project_name": "청주산단2 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 흥덕구 복대동 100-15외 1필지",
+    "after": "충청북도 청주시 흥덕구 복대동 100-15외 1필지",
+    "lines": [
+     72,
+     76,
+     78
+    ],
+    "quote": "청주산단2       충청북도 청주시 흥덕구 1,873.00         1,873.00      아파트 1개동        LH    사장     김현준    2019.12.   2019.12. 복대동 100-15외 1필지                           2층 ~ 9층 이하)          장충모 및 부대ᆞ복리시설       청주시 한범덕     한범덕"
+   },
+   "project_area": {
+    "before": 1873.0,
+    "after": 1873.0,
+    "unit": "㎡",
+    "lines": [
+     72
+    ],
+    "quote": "청주산단2       충청북도 청주시 흥덕구 1,873.00         1,873.00      아파트 1개동        LH    사장     김현준    2019.12.   2019.12."
+   },
+   "site_area": {
+    "before": 1873.0,
+    "after": 1873.0,
+    "unit": "㎡",
+    "lines": [
+     72
+    ],
+    "quote": "청주산단2       충청북도 청주시 흥덕구 1,873.00         1,873.00      아파트 1개동        LH    사장     김현준    2019.12.   2019.12."
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 30,
+    "after": 30,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 30,
+      "after": 30
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     72,
+     74
+    ],
+    "quote": "청주산단2       충청북도 청주시 흥덕구 1,873.00         1,873.00      아파트 1개동        LH    사장     김현준    2019.12.   2019.12. (행복주택 30호,          직무대행"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2019.12.~2022.09.",
+     "after": "2019.12.~2023.02."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모, 청주시 한범덕",
+     "after": "LH 김현준, 청주시 한범덕"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "김포양곡",
+   "block": "C-1BL",
+   "project_name": "김포양곡 C-1BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 김포시 양촌읍 양곡리 일원 김포양곡택지개발지구내 C-1BL",
+    "after": "경기도 김포시 양촌읍 양곡리 일원 김포양곡택지개발지구내 C-1BL",
+    "lines": [
+     79,
+     80,
+     81,
+     83,
+     85
+    ],
+    "quote": "경기도 김포시 양촌읍                                  아파트 9개동                       사업승인 사업승인 김포양곡 C-1BL                                                                    사장 양곡리 일원                                  (행복주택 1,134호,                   고시일 고시일 김포양곡택지개발지구내                                 7층 ~ 20층 이하)                     ∼        ∼ C-1BL                                  및 부대ᆞ복리시설                       2023.03. 2023.09."
+   },
+   "project_area": {
+    "before": 35471.6,
+    "after": 35471.6,
+    "unit": "㎡",
+    "lines": [
+     82
+    ],
+    "quote": "공공주택건설사업                 35,471.60          35,471.60                   LH   직무대행   김현준"
+   },
+   "site_area": {
+    "before": 35471.6,
+    "after": 35471.6,
+    "unit": "㎡",
+    "lines": [
+     82
+    ],
+    "quote": "공공주택건설사업                 35,471.60          35,471.60                   LH   직무대행   김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1134,
+    "after": 1134,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1134,
+      "after": 1134
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     79,
+     81
+    ],
+    "quote": "경기도 김포시 양촌읍                                  아파트 9개동                       사업승인 사업승인 양곡리 일원                                  (행복주택 1,134호,                   고시일 고시일"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.03.",
+     "after": "사업승인 고시일~2023.09."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "김해진례",
+   "block": "B-2BL",
+   "project_name": "김해진례 B-2BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "김해진례 공공지원민간임대주택 공급촉진지구내 B-2BL",
+    "after": "김해진례 공공지원민간임대주택 공급촉진지구내 B-2BL",
+    "lines": [
+     87,
+     89,
+     91
+    ],
+    "quote": "김해진례 B-2BL    김해진례 공공지원민간 공공주택건설사업     임대주택 공급촉진지구내 5,900.00          5,900.00                    LH   박상우    김현준 (행복주택)          B-2BL"
+   },
+   "project_area": {
+    "before": 5900.0,
+    "after": 5900.0,
+    "unit": "㎡",
+    "lines": [
+     89
+    ],
+    "quote": "공공주택건설사업     임대주택 공급촉진지구내 5,900.00          5,900.00                    LH   박상우    김현준"
+   },
+   "site_area": {
+    "before": 5900.0,
+    "after": 5900.0,
+    "unit": "㎡",
+    "lines": [
+     89
+    ],
+    "quote": "공공주택건설사업     임대주택 공급촉진지구내 5,900.00          5,900.00                    LH   박상우    김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 207,
+    "after": 207,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 207,
+      "after": 207
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     86,
+     88
+    ],
+    "quote": "아파트 1개동                        사업승인 사업승인 (행복주택 207호,                     고시일 고시일"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2022.06.",
+     "after": "사업승인 고시일~2025.11."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 박상우",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "화성동탄(2)",
+   "block": "지원 6-2BL",
+   "project_name": "화성동탄(2) 지원 6-2BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
+    "after": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
+    "lines": [
+     94,
+     95,
+     96,
+     97,
+     99
+    ],
+    "quote": "화성동탄(2)                                                (행복주택 280호, 경기도 화성시 화성동탄(2)                                                               2018.12.   2018.12. 지원 6-2BL                                                 18층 이하) 택지개발사업 지구내        10,753.00   10,753.00                   LH   변창흠    김현준      ∼          ∼ 지원6-2BL                                                                    2022.06.   2022.09."
+   },
+   "project_area": {
+    "before": 10753.0,
+    "after": 10753.0,
+    "unit": "㎡",
+    "lines": [
+     97
+    ],
+    "quote": "택지개발사업 지구내        10,753.00   10,753.00                   LH   변창흠    김현준      ∼          ∼"
+   },
+   "site_area": {
+    "before": 10753.0,
+    "after": 10753.0,
+    "unit": "㎡",
+    "lines": [
+     97
+    ],
+    "quote": "택지개발사업 지구내        10,753.00   10,753.00                   LH   변창흠    김현준      ∼          ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 280,
+    "after": 280,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 280,
+      "after": 280
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     93,
+     94
+    ],
+    "quote": "오피스텔 1개동 화성동탄(2)                                                (행복주택 280호,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2018.12.~2022.06.",
+     "after": "2018.12.~2022.09."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "공주월송",
+   "block": "A-4BL",
+   "project_name": "공주월송 A-4BL 공공주택건설사업(국민임대, 영구임대, 행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충남남도 공주시 공주월송지구 내 A-4BL",
+    "after": "충남남도 공주시 공주월송지구 내 A-4BL",
+    "lines": [
+     103,
+     105,
+     107
+    ],
+    "quote": "공주월송 A-4BL                                              (국민임대 374호, 공공주택건설사업      충남남도 공주시                                   영구임대 150호, (국민임대, 영구임대, 공주월송지구 내 A-4BL                              행복주택 296호)"
+   },
+   "project_area": {
+    "before": 27452.6,
+    "after": 27452.6,
+    "unit": "㎡",
+    "lines": [
+     106
+    ],
+    "quote": "27,452.60        27,452.60                   LH   김현준    좌동       ∼          ∼"
+   },
+   "site_area": {
+    "before": 27452.6,
+    "after": 27452.6,
+    "unit": "㎡",
+    "lines": [
+     106
+    ],
+    "quote": "27,452.60        27,452.60                   LH   김현준    좌동       ∼          ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 820,
+    "after": 820,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 374,
+      "after": 374
+     },
+     {
+      "type": "영구임대",
+      "before": 150,
+      "after": 150
+     },
+     {
+      "type": "행복주택",
+      "before": 296,
+      "after": 296
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     102,
+     103,
+     105,
+     107
+    ],
+    "quote": "아파트 8개동 공주월송 A-4BL                                              (국민임대 374호, 공공주택건설사업      충남남도 공주시                                   영구임대 150호, (국민임대, 영구임대, 공주월송지구 내 A-4BL                              행복주택 296호)",
+    "computed": true,
+    "computed_from": "374+150+296"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2019.12.~2022.06.",
+     "after": "2019.12.~2022.09."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "좌동"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  }
+ ],
+ "notes": "변경승인(사업시행자 대표자명, 사업기간). '※ 변경내역 : 사업시행자 대표자 성명 및 사업시행기간 변경'(113행). 표에는 면적·사업규모가 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. 대표자와 사업시행기간 당초/변경은 other_facts에 적음. 세대수 단위는 원문대로 '호'. 제목의 13개 블록과 본문 대상 수 13이 일치. 청주산단2: 공동시행(LH, 청주시) 화성동탄(2) 지원 6-2BL: 사업규모는 오피스텔 1개동(행복주택 280호) 및 부대복리시설, 문화 및 집회시설, 산업시설 공주월송 A-4BL: 세대수 합계는 유형별 합 374+150+296로 계산 공주월송 A-4BL: 소재지의 '충남남도'는 원문 표기"
+}

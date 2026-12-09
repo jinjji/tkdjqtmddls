@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001500443010920000",
+ "notice_no": "국토교통부고시 제2017-489호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "양주덕정2지구",
+   "block": "5BL",
+   "project_name": "양주덕정2지구 공공주택(행복주택 등)건설사업",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 양주시 고암동 583-1번지",
+    "unit": null,
+    "lines": [
+     15
+    ],
+    "quote": "대 지 위 치 : 경기도 양주시 고암동 583-1번지"
+   },
+   "project_area": {
+    "before": null,
+    "after": 14026.7,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "사 업 면 적 : 14,026.70m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 14026.7,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "대 지 면 적 : 14,026.70m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 31937.95,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "연 면 적 : 31,937.95m2"
+   },
+   "units": {
+    "before": null,
+    "after": 371,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 216
+     },
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 155
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 3,
+    "lines": [
+     19
+    ],
+    "quote": "아파트 3개동(행복주택 216세대, 공공분양 155세대, 15∼25층)",
+    "computed": true,
+    "computed_from": "216+155"
+   },
+   "housing_types": [
+    "행복주택",
+    "공공분양"
+   ],
+   "prior_notice_no": "국토교통부고시 제2015-958호",
+   "other_facts": {
+    "사업기간": "2015. 12. ~ 2018. 9.",
+    "사업비": "49,807,498천원",
+    "변경내역": "지형도면 고시(사업계획은 2015-958호로 기승인)"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "project_discriminator": null,
+   "resolution": null
+  }
+ ],
+ "notes": "지형도면 고시이며 사업계획 승인 내용은 선행 2015-958호 내용을 기재. before 없음. 세대수 합계는 유형별 합 216+155로 계산. 블록 5BL은 지구단위계획 표(줄 77 '신설 공동E 14,026.7 5 BL')의 면적이 사업면적과 일치해 판단. 이하 지구단위계획 표는 키워드 확인."
+}

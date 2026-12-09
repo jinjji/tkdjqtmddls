@@ -1,0 +1,145 @@
+{
+ "content_id": "I0000000000000001672186532488000",
+ "notice_no": "국토교통부고시 제2022-871호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "평택소사벌",
+   "block": "A-7BL",
+   "project_name": "평택소사벌 A-7BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 평택시 비전동 1030번지(평택소사벌 공공주택지구 내 A-7BL)",
+    "after": "경기도 평택시 비전동 1030번지(평택소사벌 공공주택지구 내 A-7BL)",
+    "lines": [
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "quote": "평택소사벌 경기도 평택시 아파트 3개동 사업승인 사업승인 A-7BL 비전동 1030번지 (행복주택 350세대, 고시일 고시일 (평택소사벌 12,710.00 12,710.00 LH 변창흠 이한준 공공주택건설사업 공공주택지구 내 20층 이하) 및 ∼ ∼ (행복주택) A-7BL) 부대·복리시설 2022.12. 2023. 6."
+   },
+   "project_area": {
+    "before": 12710.0,
+    "after": 12710.0,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "(평택소사벌 12,710.00 12,710.00 LH 변창흠 이한준"
+   },
+   "site_area": {
+    "before": 12710.0,
+    "after": 12710.0,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "(평택소사벌 12,710.00 12,710.00 LH 변창흠 이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 350,
+    "after": 350,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 350,
+      "after": 350
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "평택소사벌 경기도 평택시 아파트 3개동 사업승인 사업승인 A-7BL 비전동 1030번지 (행복주택 350세대, 고시일 고시일"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "진주옥봉",
+   "block": "A-1BL",
+   "project_name": "진주옥봉 A-1BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 진주시 옥봉동 700-1번지외 22필지",
+    "after": "경상남도 진주시 옥봉동 700-1번지외 22필지",
+    "lines": [
+     20,
+     21,
+     23,
+     24
+    ],
+    "quote": "진주옥봉 A-1BL 경상남도 진주시 옥봉동 (행복주택 500세대, 고시일 고시일 700-1번지외 15층 이하) 및 ∼ ∼ (행복주택) 22필지 부대·복리시설 2022.12. 2023. 9."
+   },
+   "project_area": {
+    "before": 15099.3,
+    "after": 15099.3,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "공공주택건설사업 15,099.30 12,666.10 LH 이한준 좌동"
+   },
+   "site_area": {
+    "before": 12666.1,
+    "after": 12666.1,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "공공주택건설사업 15,099.30 12,666.10 LH 이한준 좌동"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 500,
+    "after": 500,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 500,
+      "after": 500
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "아파트 3개동 사업승인 사업승인 옥봉동 (행복주택 500세대, 고시일 고시일"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "변경승인(사업시행자 대표자명, 사업기간). '※ 상기외 변경사항 없음'(27행)이므로 면적·세대수·동수 before=after. A-7BL: 대표자 변창흠->이한준, 기간 ~2022.12.->~2023.6. A-1BL: 대표자 이한준 좌동, 기간 ~2022.12.->~2023.9. 시행자 LH. 표가 세로로 섞여 있어 소재지는 13~17행/20~24행의 소재지 열 조각을 이어 붙임."
+}

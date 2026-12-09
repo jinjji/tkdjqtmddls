@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001765933207948000",
+ "notice_no": "국토교통부고시 제2025-768호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부산대창",
+   "block": null,
+   "project_name": "부산대창 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 중구 대창동1가 40",
+    "after": "부산광역시 중구 대창동1가 40",
+    "lines": [
+     18,
+     20,
+     21
+    ],
+    "quote": "부산광역시 중구 대창동1가 40"
+   },
+   "project_area": {
+    "before": 1778.5,
+    "after": 1778.5,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "1,778.50 1,778.50"
+   },
+   "site_area": {
+    "before": 1778.5,
+    "after": 1778.5,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "1,778.50 1,778.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 180,
+    "after": 180,
+    "unit": "호",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "오피스텔 1개동 (행복주택 180호)",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 180,
+      "after": 180
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "김현준(사장 직무대행) 이상욱 중 표 배치상 당초 김현준, 변경 이상욱"
+    },
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2025. 12.",
+     "after": "사업승인고시일 ~ 2028. 12."
+    },
+    "변경내역": "사업시행자 대표자 성명, 사업시행기간 변경"
+   }
+  }
+ ],
+ "notes": "세대수는 '호'로 기재(오피스텔). 변경은 대표자·기간뿐이라 면적·규모는 기정=변경"
+}

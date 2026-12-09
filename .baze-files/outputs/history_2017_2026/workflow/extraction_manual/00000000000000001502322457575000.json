@@ -1,0 +1,57 @@
+{
+ "content_id": "00000000000000001502322457575000",
+ "notice_no": "국토교통부고시 제2017-527호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고성서외",
+   "block": null,
+   "project_name": "고성서외 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": "경상남도 고성군 고성읍 서외리 228번지 일원",
+    "lines": [
+     80,
+     81,
+     84
+    ],
+    "quote": "경상남도 고성군 고성읍 서외리 228번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "정정 고시로 사업개요 없음(용도지역 5,164㎡는 변경 면적이라 사업면적으로 쓰지 않음)"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 대지면적 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": "국토교통부고시 제2017-42호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "변경내역": "도시·군관리계획(용도지역) 결정사항 누락분 추가: 자연녹지 -> 제2종일반주거 5,164㎡"
+   }
+  }
+ ],
+ "notes": "정정고시로 본문은 고성군관리계획 용도지역 조서뿐이며 사업개요(면적·세대수) 없음."
+}

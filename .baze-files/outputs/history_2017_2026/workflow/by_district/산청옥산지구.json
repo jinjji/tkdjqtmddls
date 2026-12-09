@@ -1,0 +1,31 @@
+{
+ "district_label": "산청옥산지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001603869373335000",
+   "notice_no": "국토교통부고시 제2020-761호",
+   "date": "2020-10-30",
+   "event_type": "변경승인",
+   "district_label": "산청옥산지구",
+   "block": "",
+   "project_name": "산청옥산지구 마을정비형 공공주택 건설사업(국민+행복+영구임대)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 150,
+   "units_after": 150,
+   "units_by_type": "행복 30, 영구 20",
+   "housing_types": "행복 30, 영구",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 10228.8,
+   "project_area_after": 10228.8,
+   "site_area_before": 10228.8,
+   "site_area_after": 10228.8,
+   "floor_area_before": 8055.32,
+   "floor_area_after": 8246.69
+  }
+ ]
+}

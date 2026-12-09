@@ -1,0 +1,117 @@
+{
+ "content_id": "I0000000000000001628573568364000",
+ "notice_no": "국토교통부고시 제2021-1015호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "산청신안 행복주택",
+   "project_name": "산청신안 행복주택 건설사업(공동주택·공공청사)",
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "after": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "경상남도 산청군 신안면 하정리 754-1번지 일원"
+   },
+   "project_area": {
+    "before": 3493.0,
+    "after": 3498.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "나. 사업면적(m2) 3,493.00 3,498.00"
+   },
+   "site_area": {
+    "before": 3493.0,
+    "after": 3498.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "다. 대지면적(m2) 2,589.00 904.00 2,580.00 918.00",
+    "computed": true,
+    "computed_from": "2589+904 / 2580+918",
+    "by_part": [
+     {
+      "part": "공동주택",
+      "before": 2589.0,
+      "after": 2580.0
+     },
+     {
+      "part": "공공청사",
+      "before": 904.0,
+      "after": 918.0
+     }
+    ]
+   },
+   "floor_area": {
+    "before": 6999.65,
+    "after": 6999.65,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "라. 연면적(m2) 6,005.78 993.87 좌동",
+    "computed": true,
+    "computed_from": "6005.78+993.87",
+    "by_part": [
+     {
+      "part": "공동주택",
+      "value": 6005.78
+     },
+     {
+      "part": "공공청사",
+      "value": 993.87
+     }
+    ]
+   },
+   "units": {
+    "before": 82,
+    "after": 82,
+    "unit": "세대",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "공동주택: 1개동(행복주택 52세대, 국민임대 30세대, 12층)",
+    "computed": true,
+    "computed_from": "52+30",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 52,
+      "after": 52
+     },
+     {
+      "type": "국민임대",
+      "before": 30,
+      "after": 30
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2023.02",
+    "변경내역": "사업면적·공동주택/공공청사 대지면적 변경(경미한 사항)"
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null,
+   "block": null
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 52+30으로 계산. 사업규모는 변경 '좌동'이라 before=after. 사업개요 전체 읽음, 별첨1~3(토지명세·도시관리계획)은 키워드 확인."
+}

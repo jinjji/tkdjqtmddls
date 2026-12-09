@@ -1,0 +1,78 @@
+{
+ "content_id": "I0000000000000001735000663846000",
+ "notice_no": "공공주택본부고시 제2024-903호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "시흥거모",
+   "block": "A-7BL",
+   "project_name": "시흥거모 A-7BL 공공주택 건설사업(분양전환형 공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 시흥시 거모동 일원",
+    "unit": null,
+    "lines": [
+     16
+    ],
+    "quote": "대 지 위 치 : 경기도 시흥시 거모동 일원(시흥거모 공공주택지구 내 A-7BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 23732.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "사 업 면 적 : 23,732.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 23732.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 면 적 : 23,732.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 75644.78,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "연   면   적 : 75,644.78m2"
+   },
+   "units": {
+    "before": null,
+    "after": 565,
+    "unit": "세대",
+    "lines": [
+     20
+    ],
+    "quote": "아파트 8개동(분양전환형 공공임대 565세대",
+    "by_type": [
+     {
+      "type": "분양전환형 공공임대",
+      "before": null,
+      "after": 565
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 8
+   },
+   "housing_types": [
+    "분양전환형 공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "최초승인이라 before 없음."
+}

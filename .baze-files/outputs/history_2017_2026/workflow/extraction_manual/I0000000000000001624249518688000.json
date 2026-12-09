@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001624249518688000",
+ "notice_no": "국토교통부고시 제2021-891호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "수원당수",
+   "block": "A-2BL",
+   "project_name": "수원당수 A-2BL 공공주택건설사업 (행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 수원시 권선구 당수동 일원 (수원당수 A-2BL)",
+    "after": "경기도 수원시 권선구 당수동 일원 (수원당수 A-2BL)",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "quote": "경기도 수원시 권선구 당수동 일원 가. 대지위치                                                     좌 동                    - (수원당수 A-2BL)"
+   },
+   "project_area": {
+    "before": 27998.0,
+    "after": 27993.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "나. 사업면적(m2)                27,998.00                        27,993.00            감 5.00"
+   },
+   "site_area": {
+    "before": 27998.0,
+    "after": 27993.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "다. 대지면적(m2)                27,998.00                        27,993.00            감 5.00"
+   },
+   "floor_area": {
+    "before": 77781.0,
+    "after": 78329.4,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "라. 연 면 적(m2)               77,781.00                        78,329.40            증 548.40"
+   },
+   "units": {
+    "before": 1150,
+    "after": 1150,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공주택(행복)",
+      "before": 1150,
+      "after": 1150
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 6,
+    "lines": [
+     33
+    ],
+    "quote": "마. 사업규모       (공공주택(행복) 1,150세대, 21층이하) 및 부대   (공공주택(행복) 1,150세대, 20층이하) 및 부대    감 1층"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2023. 06."
+    },
+    "사업비": "140,716,270천원"
+   }
+  }
+ ],
+ "notes": "제목·메타는 '승인'이나 본문은 '이미 정/변경' 열이 있고 변경승인하였다고 적혀 있어 event_type을 변경승인으로 함(기정은 '이미 정' 열). 대지위치는 변경 칸 좌 동이라 기정=변경."
+}

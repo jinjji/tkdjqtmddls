@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001483948505133000",
+ "notice_no": "국토교통부고시 제2017-22호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "서울가좌",
+   "block": null,
+   "project_name": "가좌 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 마포구 성산동 134-2번지 일원",
+    "after": "서울특별시 마포구 성산동 134-2번지 일원",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "서울특별시 마포구 성산동 134-2번지 일원"
+   },
+   "project_area": {
+    "before": 8543.49,
+    "after": 8524,
+    "unit": "㎡",
+    "lines": [
+     42
+    ],
+    "quote": "나. 사 업 면 적(m2) 8,543.49m2 8,524m2 정정"
+   },
+   "site_area": {
+    "before": 8543.49,
+    "after": 8524,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "다. 대 지 면 적(m2) 8,543.49m2 8,524m2 정정"
+   },
+   "floor_area": {
+    "before": 24379.33,
+    "after": 24379.33,
+    "unit": "㎡",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "라 연 면 적(m2) 24,379.33m2 좌 동"
+   },
+   "units": {
+    "before": 1500,
+    "after": 1500,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1500,
+      "after": 1500
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "아파트 5개동(행복주택 1,500세대, 24∼29층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": "국토교통부고시 제2015-796호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "2013. 08. ~ 2017. 12.",
+    "시행자대표자": {
+     "before": "이 재 영",
+     "after": "박 상 우"
+    },
+    "변경내역": "면적 정정, 복합커뮤니티센터 내부 전용계단 삭제"
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적 정정(8,543.49→8,524). 규모는 복합커뮤니티센터 내부 전용계단 삭제만 변경, 세대수 불변(before=after). 연면적 좌동."
+}

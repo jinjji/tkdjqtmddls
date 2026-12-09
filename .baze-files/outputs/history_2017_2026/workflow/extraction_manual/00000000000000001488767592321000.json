@@ -1,0 +1,99 @@
+{
+ "content_id": "00000000000000001488767592321000",
+ "notice_no": "국토교통부고시 제2017-127호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "성남고등",
+   "block": "A-1BL",
+   "project_name": "성남고등 A-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 성남시 성남고등 공공주택지구 내 A-1BL",
+    "after": "경기도 성남시 성남고등 공공주택지구 내 A-1BL",
+    "lines": [
+     20
+    ],
+    "quote": "경기도 성남시 성남고등 공공주택지구 내 A-1BL 좌동"
+   },
+   "project_area": {
+    "before": 40479.0,
+    "after": 40479.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "나. 사 업 면 적 40,479.00m2 좌동"
+   },
+   "site_area": {
+    "before": 40479.0,
+    "after": 40479.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "다. 대 지 면 적 40,479.00m2 좌동"
+   },
+   "floor_area": {
+    "before": 91372.74,
+    "after": 92449.38,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "라. 연 면 적 91,372.74m2 92,449.38m2 증1,076.64m2"
+   },
+   "units": {
+    "before": 1520,
+    "after": 1520,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1040,
+      "after": 1040
+     },
+     {
+      "type": "국민임대",
+      "before": 480,
+      "after": 480
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "아파트 11개동(행복주택 1,040세대, 국민임대 480세대, 11~15층) 및 부대 복리시설",
+    "computed": true,
+    "computed_from": "1040+480"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1520,
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "행복주택 1,040세대, 국민임대 480세대",
+    "old_csv_wrong_because": "기존 CSV 1040은 행복주택 유형 값만 적음. 사업 전체는 1,040+480=1,520"
+   },
+   "other_facts": {
+    "사업기간": "2016. 11. ~ 2019. 06.",
+    "변경내역": "연면적 증 1,076.64㎡; 시행자에 위탁관리부동산투자회사 추가"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 1040+480로 계산(규모 좌동, 불변). 본문에 합계 세대수 명시 없음."
+}

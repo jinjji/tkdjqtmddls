@@ -1,0 +1,102 @@
+{
+ "content_id": "I0000000000000001735203256337000",
+ "notice_no": "국토교통부고시 제2024-1039호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "AA19BL",
+   "project_name": "인천검단 AA19BL 민간참여 공공주택 건설사업(영구, 국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천검단 택지개발사업지구 내 AA19BL",
+    "after": "인천검단 택지개발사업지구 내 AA19BL",
+    "lines": [
+     36
+    ],
+    "quote": "인천검단 택지개발사업지구 내 AA19BL 좌 동"
+   },
+   "project_area": {
+    "before": 43767.0,
+    "after": 43201.0,
+    "unit": "㎡",
+    "lines": [
+     37
+    ],
+    "quote": "사 업 면 적(m2) 43,767.00 43,201.00 감 566.00"
+   },
+   "site_area": {
+    "before": 43767.0,
+    "after": 43201.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "대지면적(m2) 43,767.00 43,201.00 감 566.00"
+   },
+   "floor_area": {
+    "before": 97513.46,
+    "after": 101943.87,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "연 면 적(m2) 97,513.46 101,943.87 증 4,430.41"
+   },
+   "units": {
+    "before": 1323,
+    "after": 1323,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 991,
+      "after": 991
+     },
+     {
+      "type": "영구임대",
+      "before": 332,
+      "after": 332
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "computed": true,
+    "computed_from": "991+332",
+    "lines": [
+     40,
+     41,
+     42
+    ],
+    "quote": "아파트6개동 (국민임대991호, 영구임대 좌 동 332호, 20층이하)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1323,
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "국민임대991호, 영구임대 332호",
+    "old_csv_wrong_because": "자동값 332는 영구임대만 읽은 것이며 합계는 991+332=1323"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "2019.12. ∼ 2025.12.",
+     "after": "2019.12. ∼ 2027.09."
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 991+332로 계산."
+}

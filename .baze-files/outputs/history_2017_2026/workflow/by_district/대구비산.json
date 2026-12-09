@@ -1,0 +1,31 @@
+{
+ "district_label": "대구비산",
+ "rows": [
+  {
+   "content_id": "00000000000000001544689873703000",
+   "notice_no": "국토교통부고시 제2018-796호",
+   "date": "2018-12-17",
+   "event_type": "변경승인",
+   "district_label": "대구비산",
+   "block": "",
+   "project_name": "대구 비산동 공공주택(행복주택)건설공사",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 40,
+   "units_after": 40,
+   "units_by_type": "행복주택 40",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 1626,
+   "project_area_after": 1626,
+   "site_area_before": 1619.06,
+   "site_area_after": 1619.06,
+   "floor_area_before": 2709.51,
+   "floor_area_after": 2715.35
+  }
+ ]
+}

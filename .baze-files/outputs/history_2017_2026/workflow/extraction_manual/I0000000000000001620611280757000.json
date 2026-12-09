@@ -1,0 +1,59 @@
+{
+ "content_id": "I0000000000000001620611280757000",
+ "notice_no": "국토교통부고시 제2021-697호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천논현4",
+   "block": null,
+   "project_name": "인천논현4 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": "인천광역시 논현동 588-2번지 일원",
+    "lines": [
+     51
+    ],
+    "quote": "1. 사업시행지의 위치 : 인천광역시 논현동 588-2번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "정정 고시로 사업개요(사업면적) 없음. 도시계획시설(도로) 면적만 기재"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 대지면적 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": "국토교통부고시 제2020-829호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "변경내역": "도시·군관리계획 결정사항 누락분 추가(무상귀속, 시설사업 시행자 지정, 실시계획 인가)",
+    "시행자대표": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 김현준"
+    }
+   }
+  }
+ ],
+ "notes": "정정고시이며 사업개요(면적·세대수) 항목이 본문에 없음. 위치는 도시계획시설사업 시행지 기재(붙임3). 면적 77,960.6㎡ 등은 도로(대로3-23) 면적이라 사업면적으로 쓰지 않음."
+}

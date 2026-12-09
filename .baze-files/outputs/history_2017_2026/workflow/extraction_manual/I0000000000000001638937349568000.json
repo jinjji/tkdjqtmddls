@@ -1,0 +1,94 @@
+{
+ "content_id": "I0000000000000001638937349568000",
+ "notice_no": "국토교통부고시 제2021-1337호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "양산사송",
+   "block": "A-5BL",
+   "project_name": "양산사송 A-5BL 공공주택건설사업(국민+영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "양산시 동면 사송리, 내송리 일원 공공주택지구 내 A-5BL",
+    "after": "양산시 동면 사송리, 내송리 일원 공공주택지구 내 A-5BL",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "quote": "양산시 동면 사송리, 내송리 일원 가. 대지 위치 좌동 공공주택지구 내 A-5BL"
+   },
+   "project_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "사업면적(m2) 36,590.00 좌동"
+   },
+   "site_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "대지면적(m2) 36,590.00 좌동"
+   },
+   "floor_area": {
+    "before": 66438.26,
+    "after": 64789.96,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "연면적(m2) 66,438.26 64,789.96 감 1,648.30"
+   },
+   "units": {
+    "before": 1020,
+    "after": 985,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민",
+      "before": 521,
+      "after": 521
+     },
+     {
+      "type": "영구",
+      "before": 499,
+      "after": 464
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     26
+    ],
+    "quote": "(국민 521, 영구 499세대, 지하1층∼ (국민 521, 영구 464세대,",
+    "computed": true,
+    "computed_from": "521+499 / 521+464"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": {
+     "before": "129,345,353천원",
+     "after": "125,289,120천원"
+    },
+    "사업기간": "2017.12 ~ 2022.05"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 521+499=1020(기정), 521+464=985(변경)로 계산. 대지위치는 변경 칸이 좌동이라 기정과 동일."
+}

@@ -1,0 +1,117 @@
+{
+ "content_id": "00000000000000001609121315023000",
+ "notice_no": "국토교통부고시 제2020-1059호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "block": null,
+   "project_discriminator": null,
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "district_label": "산청신안",
+   "project_name": "산청신안 행복주택 건설사업",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "lines": [
+     45
+    ],
+    "quote": "대 지 위 치 : 경상남도 산청군 신안면 하정리 754-1번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 3493.0,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "사 업 면 적 : 3,493.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 3493.0,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "대 지 면 적 : 공동주택(2,589.00m2) / 공공청사(904.00m2)",
+    "computed": true,
+    "computed_from": "2589+904",
+    "by_part": [
+     {
+      "part": "공동주택",
+      "value": 2589.0
+     },
+     {
+      "part": "공공청사",
+      "value": 904.0
+     }
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 6999.65,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "연 면 적 : 공동주택(6,005.78m2) / 공공청사(993.87m2)",
+    "computed": true,
+    "computed_from": "6005.78+993.87",
+    "by_part": [
+     {
+      "part": "공동주택",
+      "value": 6005.78
+     },
+     {
+      "part": "공공청사",
+      "value": 993.87
+     }
+    ]
+   },
+   "units": {
+    "before": null,
+    "after": 82,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 52
+     },
+     {
+      "type": "국민임대",
+      "before": null,
+      "after": 30
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 1,
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "공동주택 : 1개동(행복주택 52세대, 국민임대 30세대, 12층) 및 부대시설 공공청사(군계획시설) : 면사무소(3층)",
+    "computed": true,
+    "computed_from": "52+30"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2023. 02."
+    },
+    "부대시설": "공공청사(군계획시설) 면사무소 3층"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 52+30으로 계산. 대지면적·연면적은 공동주택/공공청사 합(2589+904=3493은 사업면적과 일치)으로 계산. 본문 28-248 확인(별첨은 키워드 확인)."
+}

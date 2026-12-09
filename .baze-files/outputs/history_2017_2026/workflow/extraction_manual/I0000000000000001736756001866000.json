@@ -1,0 +1,176 @@
+{
+ "content_id": "I0000000000000001736756001866000",
+ "notice_no": "국토교통부고시 제2025-14호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "대구죽전",
+   "block": null,
+   "project_name": "대구죽전 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구광역시 달서구 죽전동 74-23 일원",
+    "after": "대구광역시 달서구 죽전동 74-23 일원",
+    "lines": [
+     20,
+     22,
+     24,
+     26
+    ],
+    "quote": "대구광역시 달서구 죽전동 74-23 일원"
+   },
+   "project_area": {
+    "before": 2892.5,
+    "after": 2892.5,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "2,892.50"
+   },
+   "site_area": {
+    "before": 2892.5,
+    "after": 2892.5,
+    "unit": "㎡",
+    "lines": [
+     20,
+     28
+    ],
+    "quote": "2,405.70 486.80 도로",
+    "computed": true,
+    "computed_from": "2405.70+486.80",
+    "by_part": [
+     {
+      "part": "공동주택 등(아파트·부대복리시설·사회적경제지원센터)",
+      "value": 2405.7
+     },
+     {
+      "part": "도로",
+      "value": 486.8
+     }
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 50,
+    "after": 50,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 50,
+      "after": 50
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "아파트 1개동 (행복주택 50호, 7층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": "LH 이한준(좌동), 달서구 이태훈(좌동)",
+    "사업기간": {
+     "before": "사업승인 고시일∼2025.01.",
+     "after": "사업승인 고시일∼2025.09."
+    },
+    "변경내역": "사업기간 변경"
+   }
+  },
+  {
+   "district_label": "경주황성",
+   "block": null,
+   "project_name": "경주황성 고령자복지주택 건설사업(영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 경주시 황성동 1068-9,10 일원",
+    "after": "경상북도 경주시 황성동 1068-9,10 일원",
+    "lines": [
+     32,
+     34,
+     36,
+     38,
+     40
+    ],
+    "quote": "경상북도 경주시 황성동 1068-9,10 일원"
+   },
+   "project_area": {
+    "before": 4951.2,
+    "after": 4951.2,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "4,951.20"
+   },
+   "site_area": {
+    "before": 4951.2,
+    "after": 4951.2,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "4,951.20 4,951.20"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 137,
+    "after": 137,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 137,
+      "after": 137
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "아파트 1개동 (영구임대 137세대,"
+   },
+   "housing_types": [
+    "영구임대",
+    "고령자복지주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": "LH 이한준(좌동), 경주시 주낙영(좌동)",
+    "사업기간": {
+     "before": "사업승인 고시일∼2025.03.",
+     "after": "사업승인 고시일∼2025.11."
+    },
+    "변경내역": "사업기간 변경",
+    "부대시설": "사회복지시설"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업기간뿐이고 면적·사업규모는 한 값만 기재되어 before와 after를 같은 값으로 적음. 대구죽전 대지면적은 2,405.70(아파트·부대복리시설·사회적경제지원센터)과 도로 486.80으로 나뉘어 by_part에 적고, 전체는 2,405.70+486.80=2,892.50으로 계산(사업면적과 일치)."
+}

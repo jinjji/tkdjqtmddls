@@ -1,0 +1,31 @@
+{
+ "district_label": "과천갈현",
+ "rows": [
+  {
+   "content_id": "I0000000000000001766540133858000",
+   "notice_no": "국토교통부고시 제2025-913호",
+   "date": "2025-12-31",
+   "event_type": "최초승인",
+   "district_label": "과천갈현",
+   "block": "A-1BL",
+   "project_name": "과천갈현 A-1BL 민간참여 공공주택 건설사업(공공분양/분양전환 공공임대)",
+   "project_discriminator": "",
+   "location": "경기도 과천시 갈현동 일원(과천갈현 공공주택지구 내 A-1BL)",
+   "units_before": "",
+   "units_after": 594,
+   "units_by_type": "공공분양 298 / 공공임대 296",
+   "housing_types": "공공분양 / 공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 23738,
+   "site_area_before": "",
+   "site_area_after": 23738,
+   "floor_area_before": "",
+   "floor_area_after": 89182.22
+  }
+ ]
+}

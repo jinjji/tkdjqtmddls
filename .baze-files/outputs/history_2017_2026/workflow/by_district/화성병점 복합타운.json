@@ -1,0 +1,31 @@
+{
+ "district_label": "화성병점 복합타운",
+ "rows": [
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "화성병점 복합타운",
+   "block": "A1BL",
+   "project_name": "화성병점 복합타운 A1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": "",
+   "location": "경기도 화성시 병점동, 진안동 일원 (병점복합타운 도시개발사업지구 내 A1BL)",
+   "units_before": 862,
+   "units_after": 862,
+   "units_by_type": "행복주택 862",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 25848,
+   "project_area_after": 25848,
+   "site_area_before": 25848,
+   "site_area_after": 25848,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

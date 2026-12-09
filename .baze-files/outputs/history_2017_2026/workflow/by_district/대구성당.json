@@ -1,0 +1,31 @@
+{
+ "district_label": "대구성당",
+ "rows": [
+  {
+   "content_id": "I0000000000000001703308052412000",
+   "notice_no": "국토교통부고시 제2023-925호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "대구성당",
+   "block": "",
+   "project_name": "대구성당 공공주택건설(통합공공임대 219호, 공공시설) 사업계획",
+   "project_discriminator": "",
+   "location": "대구광역시 달서구 성당동 72-10 일원",
+   "units_before": "",
+   "units_after": 219,
+   "units_by_type": "통합공공임대 219",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 8711.85,
+   "site_area_before": "",
+   "site_area_after": 8711.85,
+   "floor_area_before": "",
+   "floor_area_after": 25748.62
+  }
+ ]
+}

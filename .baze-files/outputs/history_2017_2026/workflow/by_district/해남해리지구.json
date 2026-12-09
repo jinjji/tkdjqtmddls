@@ -1,0 +1,31 @@
+{
+ "district_label": "해남해리지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001608531664880000",
+   "notice_no": "국토교통부고시 제2020-1012호",
+   "date": "2020-12-23",
+   "event_type": "최초승인",
+   "district_label": "해남해리지구",
+   "block": "2BL",
+   "project_name": "해남해리 2BL 공공주택건설사업(국민임대)",
+   "project_discriminator": "",
+   "location": "전라남도 해남군 해남읍 해리 696번지 일원 해남해리지구 내 2BL",
+   "units_before": "",
+   "units_after": 400,
+   "units_by_type": "국민임대 400",
+   "housing_types": "국민임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 12441,
+   "site_area_before": "",
+   "site_area_after": 12441,
+   "floor_area_before": "",
+   "floor_area_after": 31802.27
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "content_id": "00000000000000001560903373347000",
+ "notice_no": "국토교통부고시 제2019-301호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고흥남계",
+   "block": "1BL",
+   "project_name": "고흥남계 1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "전라남도 고흥군 고흥읍 남계리, 등암리 일원 고흥남계 택지개발사업지구 내 1BL",
+    "after": "전라남도 고흥군 고흥읍 남계리, 등암리 일원 고흥남계 택지개발사업지구 내 1BL",
+    "lines": [
+     51,
+     52,
+     53
+    ],
+    "quote": "전라남도 고흥군 고흥읍 남계리, 등암리 일원 고흥남계 택지개발사업지구 내 1BL"
+   },
+   "project_area": {
+    "before": 12041.0,
+    "after": 12041.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "나. 사업면적(m2) 12,041.00 - -"
+   },
+   "site_area": {
+    "before": 12041.0,
+    "after": 12041.0,
+    "unit": "㎡",
+    "lines": [
+     55
+    ],
+    "quote": "다. 대지면적(m2) 12,041.00 - -"
+   },
+   "floor_area": {
+    "before": 26862.0,
+    "after": 26862.0,
+    "unit": "㎡",
+    "lines": [
+     56
+    ],
+    "quote": "라. 연 면 적(m2) 26,862.00 - -"
+   },
+   "units": {
+    "before": 362,
+    "after": 362,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 362,
+      "after": 362
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "quote": "아파트 4개동 (국민임대 362세대, 13~15층) 및 부대‧복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": "국토교통부 제2018-525호(2018.8.30)",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "사업비 기정 59,440,447천원(주택도시기금 16,289,300천원) -> 정정 56,370,007천원(주택도시기금 13,218,860천원), 비고 기금정정",
+    "사업기간": "2008. 12. ~ 2020. 06."
+   }
+  }
+ ],
+ "notes": "정정고시: 표는 기정/정정 2열이며 정정 열이 '-'인 항목은 변경 없음이라 before와 after를 같은 값으로 적음. 정정 대상은 사업비(기금정정)뿐."
+}

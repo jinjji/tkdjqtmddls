@@ -1,0 +1,87 @@
+{
+ "content_id": "I0000000000000001733112064007000",
+ "notice_no": "국토교통부고시 제2024-702호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "김해진례",
+   "block": "B1BL",
+   "project_name": "김해진례 B1BL 공동주택 건설사업 (분양전환형 공공임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 김해시 진례면 송정리 일원 (김해진례지구 내 B1BL)",
+    "after": "경상남도 김해시 진례면 송정리 일원 (김해진례지구 내 B1BL)",
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "quote": "경상남도 김해시 진례면 송정리 일원 (김해진례지구 내 B1BL)"
+   },
+   "project_area": {
+    "before": 17289.0,
+    "after": 17289.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "사업면적       17,289.00m2                          좌동"
+   },
+   "site_area": {
+    "before": 17289.0,
+    "after": 17289.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "대지면적       17,289.00m2                          좌동"
+   },
+   "floor_area": {
+    "before": 51246.29,
+    "after": 52436.26,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "연 면 적51,246.29m2                            52,436.26m2       증 1,189.97m2"
+   },
+   "units": {
+    "before": 382,
+    "after": 382,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "분양전환형 공공임대",
+      "before": 382,
+      "after": 382
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 7,
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "아파트 6개동 아파트 7개동 (분양전환형 공공임대_382세대, (분양전환형 공공임대_382세대,"
+   },
+   "housing_types": [
+    "분양전환형 공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2028. 03.",
+     "after": "좌동"
+    },
+    "변경내역": "연면적 증, 동수 6→7 변경, 사업비 증"
+   }
+  }
+ ],
+ "notes": "변경 값 좌동 항목은 기정과 동일값으로 기재. 변경 고시."
+}

@@ -1,0 +1,95 @@
+{
+ "content_id": "I0000000000000001764807353862000",
+ "notice_no": "국토교통부고시 제2025-713호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강원정선2",
+   "block": null,
+   "project_name": "강원정선2 마을정비형 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+    "after": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+    "lines": [
+     18
+    ],
+    "quote": "대지위치 : 강원특별자치도 정선군 북평면 북평리 694-22번지 일원"
+   },
+   "project_area": {
+    "before": 6517.0,
+    "after": 6517.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "사업면적 : 6,517.00m2"
+   },
+   "site_area": {
+    "before": 6517.0,
+    "after": 6517.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "대지면적 : 6,517.00m2"
+   },
+   "floor_area": {
+    "before": 5408.76,
+    "after": 5414.48,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "연면적(변경) : (기정) 5,408.76m2 (변경) 5,414.48m2"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     22
+    ],
+    "quote": "아파트 3개동(통합공공임대 80호, 지하 1층, 지상 5~7층) 및 부대복리시설"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 5414.48,
+    "lines": [
+     21
+    ],
+    "quote": "(기정) 5,408.76m2 (변경) 5,414.48m2",
+    "old_csv_wrong_because": "기존 CSV 5414.48은 변경 후 값으로 맞음(기정은 5408.76)"
+   },
+   "other_facts": {
+    "사업비": {
+     "before": "29,134,345천원(주택도시기금 7,078,440천원)",
+     "after": "28,346,670천원(주택도시기금 7,078,440천원)"
+    },
+    "사업시행자 대표자": {
+     "before": "사장 이한준",
+     "after": "사장 직무대행 이상욱"
+    }
+   }
+  }
+ ],
+ "notes": "연면적만 변경(기정 5,408.76 -> 변경 5,414.48). 면적·규모는 기정/변경 구분 없이 하나만 적혀 before=after. 기존 CSV 5414.48은 변경 값이고 자동값 5408.76은 기정 값."
+}

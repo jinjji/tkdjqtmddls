@@ -1,0 +1,90 @@
+{
+ "content_id": "I0000000000000001770105908381000",
+ "notice_no": "국토교통부고시 제2026-68호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "정선임계",
+   "block": null,
+   "project_name": "정선임계 마을정비형 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원특별자치도 정선군 임계면 송계리 632번지 일원",
+    "after": "강원특별자치도 정선군 임계면 송계리 632번지 일원",
+    "lines": [
+     15
+    ],
+    "quote": "대지위치 : 강원특별자치도 정선군 임계면 송계리 632번지 일원"
+   },
+   "project_area": {
+    "before": 4675,
+    "after": 4631,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "사업면적 : (기정) 4,675.00m2, (변경) 4,631.00m2"
+   },
+   "site_area": {
+    "before": 4675,
+    "after": 4631,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "대지면적 : (기정) 4,675.00m2, (변경) 4,631.00m2"
+   },
+   "floor_area": {
+    "before": 4699.02,
+    "after": 4699.02,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "연면적 : 4,699.02m2"
+   },
+   "units": {
+    "before": 70,
+    "after": 70,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": 70,
+      "after": 70
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     19
+    ],
+    "quote": "아파트 2개동(통합공공임대 70호, 지상 7층)"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "project_area",
+    "adopted": 4631,
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "(기정) 4,675.00m2, (변경) 4,631.00m2",
+    "old_csv_wrong_because": "기존 CSV 4631은 변경후 값으로 맞음(대지면적도 동일). 자동 파서 4675는 기정 값을 변경값으로 읽은 것"
+   },
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2028.05 (변경없음)",
+    "변경내역": "사업시행자 대표자, 사업면적·대지면적 변경"
+   }
+  }
+ ],
+ "notes": "사업·대지면적 기정 4,675 -> 변경 4,631(변경후 4,631 채택). 연면적·세대수는 변경 없어 before=after. 본문 서두에 '경미한 변경 내용'이라 표현하나 제목은 변경 승인이라 변경승인으로 분류."
+}

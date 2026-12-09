@@ -1,0 +1,31 @@
+{
+ "district_label": "인천 영종하늘도시 내",
+ "rows": [
+  {
+   "content_id": "I0000000000000001625530694908000",
+   "notice_no": "국토교통부고시 제2021-946호",
+   "date": "2021-07-09",
+   "event_type": "변경승인",
+   "district_label": "인천 영종하늘도시 내",
+   "block": "A10BL",
+   "project_name": "인천 영종하늘도시 내 A10BL",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": "",
+   "units_after": "",
+   "units_by_type": "",
+   "housing_types": "공공분양",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 43963,
+   "project_area_after": 43962,
+   "site_area_before": 43963,
+   "site_area_after": 43962,
+   "floor_area_before": 87838.2,
+   "floor_area_after": 92262.62
+  }
+ ]
+}

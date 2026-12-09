@@ -1,0 +1,50 @@
+{
+ "content_id": "I0000000000000001735022752455000",
+ "notice_no": "국토교통부고시 제2024-932호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "화성어천",
+   "block": "A-5BL",
+   "project_name": "공공주택건설 사업계획 승인(화성어천 A-5BL)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "공공주택본부고시 제2024-845호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "기관명칭 오류"
+   }
+  }
+ ],
+ "notes": "정정고시. 기관명칭 오류 정정(공공주택본부고시 → 국토교통부고시 제2024-845호). 사업개요 값 없음(정상)."
+}

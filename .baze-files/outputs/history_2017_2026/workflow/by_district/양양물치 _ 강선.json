@@ -1,0 +1,31 @@
+{
+ "district_label": "양양물치 / 강선",
+ "rows": [
+  {
+   "content_id": "00000000000000001484292610466000",
+   "notice_no": "국토교통부고시 제2017-35호",
+   "date": "2017-01-17",
+   "event_type": "변경승인",
+   "district_label": "양양물치 / 강선",
+   "block": "1BL",
+   "project_name": "양양물치·강선지구 내 1BL 공공주택(국민임대)건설사업",
+   "project_discriminator": "",
+   "location": "강원도 양양군 양양물치·강선 택지개발사업지구 내 1BL",
+   "units_before": "",
+   "units_after": 178,
+   "units_by_type": "국민임대 178",
+   "housing_types": "국민임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 8819.9,
+   "site_area_before": "",
+   "site_area_after": 8819.9,
+   "floor_area_before": "",
+   "floor_area_after": 9814.67
+  }
+ ]
+}

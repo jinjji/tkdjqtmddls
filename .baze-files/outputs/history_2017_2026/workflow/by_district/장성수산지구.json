@@ -1,0 +1,39 @@
+{
+ "district_label": "장성수산지구",
+ "rows": [
+  {
+   "content_id": "I0000000000000001634534409054000",
+   "notice_no": "국토교통부고시 제2021-1152호",
+   "date": "2021-10-21",
+   "event_type": "변경승인",
+   "district_label": "장성수산지구",
+   "block": "",
+   "project_name": "장성수산지구 마을정비형 공공주택사업 (영구·국민)",
+   "project_discriminator": "",
+   "location": "전라남도 장성군 장성읍 수산리 191번지 일원",
+   "units_before": 150,
+   "units_after": 150,
+   "units_by_type": "영구임대 40 / 국민임대 110",
+   "housing_types": "영구임대 / 국민임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "floor_area",
+    "adopted": 8086.09,
+    "lines": [
+     19
+    ],
+    "quote": "기정) 7,926.96m2 → 변경) 8,086.09m2",
+    "old_csv_wrong_because": "자동값 7926.96은 기정 값이고 변경 후 값은 8,086.09. 기존 CSV 8086.09(변경 후)가 맞고 기정은 7926.96."
+   },
+   "project_area_before": 11623,
+   "project_area_after": 11623,
+   "site_area_before": 11623,
+   "site_area_after": 11623,
+   "floor_area_before": 7926.96,
+   "floor_area_after": 8086.09
+  }
+ ]
+}

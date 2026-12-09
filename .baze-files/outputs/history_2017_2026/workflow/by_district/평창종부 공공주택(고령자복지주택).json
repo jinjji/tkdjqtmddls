@@ -1,0 +1,31 @@
+{
+ "district_label": "평창종부 공공주택(고령자복지주택)",
+ "rows": [
+  {
+   "content_id": "I0000000000000001706166585321000",
+   "notice_no": "국토교통부고시 제2024-69호",
+   "date": "2024-01-30",
+   "event_type": "경미한 변경",
+   "district_label": "평창종부 공공주택(고령자복지주택)",
+   "block": "",
+   "project_name": "평창종부 공공주택(고령자복지주택) 건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 116,
+   "units_after": 116,
+   "units_by_type": "영구임대 116",
+   "housing_types": "영구임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 3377.02,
+   "project_area_after": 3347.9,
+   "site_area_before": 3377.02,
+   "site_area_after": 3347.9,
+   "floor_area_before": 7496.53,
+   "floor_area_after": 7496.53
+  }
+ ]
+}

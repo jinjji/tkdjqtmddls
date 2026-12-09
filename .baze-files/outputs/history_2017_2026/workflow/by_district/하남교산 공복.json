@@ -1,0 +1,31 @@
+{
+ "district_label": "하남교산 공복",
+ "rows": [
+  {
+   "content_id": "I0000000000000001766540896989000",
+   "notice_no": "국토교통부고시 제2025-916호",
+   "date": "2025-12-31",
+   "event_type": "최초승인",
+   "district_label": "하남교산 공복",
+   "block": "4BL",
+   "project_name": "하남교산 공복4BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": "",
+   "location": "경기도 하남시 천현동, 항동, 하사창동, 교산동, 상사창동, 춘궁동, 덕풍동, 창우동 일원 (하남교산 공공주택지구 내 공복4BL)",
+   "units_before": "",
+   "units_after": 238,
+   "units_by_type": "통합공공임대 238",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 7558,
+   "site_area_before": "",
+   "site_area_after": 7558,
+   "floor_area_before": "",
+   "floor_area_after": 32796.87
+  }
+ ]
+}

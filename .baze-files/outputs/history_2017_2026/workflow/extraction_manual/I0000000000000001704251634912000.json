@@ -1,0 +1,84 @@
+{
+ "content_id": "I0000000000000001704251634912000",
+ "notice_no": "국토교통부고시 제2024-8호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주왕숙",
+   "block": "A-12BL",
+   "project_name": "남양주왕숙 A-12BL 공공주택건설 사업계획(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "경기도 남양주시 진전읍 일원 (남양주왕숙 공공주택지구 내 A-18BL)",
+    "after": "경기도 남양주시 진전읍 일원 (남양주왕숙 공공주택지구 내 A-12BL)",
+    "lines": [
+     12,
+     13,
+     14
+    ],
+    "quote": "경기도 남양주시 진전읍 일원 경기도 남양주시 진전읍 일원 (남양주왕숙 공공주택지구 내 A-18BL) (남양주왕숙 공공주택지구 내 A-12BL)"
+   },
+   "project_area": {
+    "before": 24977.0,
+    "after": 24977.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "ᄋ 사 업 면 적(m2) 24,977.00 해당없음"
+   },
+   "site_area": {
+    "before": 24977.0,
+    "after": 24977.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "ᄋ 대 지 면 적(m2) 24,977.00 해당없음"
+   },
+   "floor_area": {
+    "before": 72637.47,
+    "after": 72637.47,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "ᄋ연 면 적(m2) 72,637.47 해당없음"
+   },
+   "units": {
+    "before": 836,
+    "after": 836,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": 836,
+      "after": 836
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     22,
+     23,
+     24
+    ],
+    "quote": "아파트 11개동(통합공공임대 836세대, 20층 이하) 및 부대‧복리시설"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": "국토교통부고시 제2023-932호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "대지위치의 블록 표기 A-18BL을 A-12BL로 정정"
+   }
+  }
+ ],
+ "notes": "정정고시: 대지위치(A-18BL을 A-12BL로)만 정정. 나머지 항목은 정정사항이 '해당없음'이라 관보내용 값=정정 후 값으로 적음. 정정 대상 선행고시 2023-932호(관보 제20656호)."
+}

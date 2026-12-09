@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001640654518901000",
+ "notice_no": "국토교통부고시 제2021-1472호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "정읍연지",
+   "block": null,
+   "project_name": "정읍연지 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "전라북도 정읍시 연지동 65-1번지 일원",
+    "lines": [
+     18
+    ],
+    "quote": "전라북도 정읍시 연지동 65-1번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 1723.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "사업면적(m2) 1,723.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 1723.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "대지면적(m2) 1,723.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 2680.861,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "연 면 적(m2) 2,680.861m2"
+   },
+   "units": {
+    "before": null,
+    "after": 36,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 36
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 1,
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "아파트 1개동 (행복주택 36호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "10,314,359천원",
+    "사업기간": "사업승인 고시일 ~ 2024.10"
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음. 세대수는 원문 단위 '호'."
+}

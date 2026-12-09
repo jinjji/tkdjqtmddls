@@ -1,0 +1,66 @@
+{
+ "district_label": "정선임계",
+ "rows": [
+  {
+   "content_id": "I0000000000000001732169052019000",
+   "notice_no": "국토교통부고시 제2024-644호",
+   "date": "2024-11-26",
+   "event_type": "최초승인",
+   "district_label": "정선임계",
+   "block": "1BL",
+   "project_name": "정선임계 마을정비형 공공주택 건설사업",
+   "project_discriminator": "",
+   "location": "강원특별자치도 정선군 임계면 송계리 632번지 일원",
+   "units_before": "",
+   "units_after": 70,
+   "units_by_type": "통함공공임대 70",
+   "housing_types": "통함공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 4675,
+   "site_area_before": "",
+   "site_area_after": 4675,
+   "floor_area_before": "",
+   "floor_area_after": 4699.02
+  },
+  {
+   "content_id": "I0000000000000001770105908381000",
+   "notice_no": "국토교통부고시 제2026-68호",
+   "date": "2026-02-06",
+   "event_type": "변경승인",
+   "district_label": "정선임계",
+   "block": "",
+   "project_name": "정선임계 마을정비형 공공주택 건설사업",
+   "project_discriminator": "",
+   "location": "강원특별자치도 정선군 임계면 송계리 632번지 일원",
+   "units_before": 70,
+   "units_after": 70,
+   "units_by_type": "통합공공임대 70",
+   "housing_types": "통합공공임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "project_area",
+    "adopted": 4631,
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "(기정) 4,675.00m2, (변경) 4,631.00m2",
+    "old_csv_wrong_because": "기존 CSV 4631은 변경후 값으로 맞음(대지면적도 동일). 자동 파서 4675는 기정 값을 변경값으로 읽은 것"
+   },
+   "project_area_before": 4675,
+   "project_area_after": 4631,
+   "site_area_before": 4675,
+   "site_area_after": 4631,
+   "floor_area_before": 4699.02,
+   "floor_area_after": 4699.02
+  }
+ ]
+}

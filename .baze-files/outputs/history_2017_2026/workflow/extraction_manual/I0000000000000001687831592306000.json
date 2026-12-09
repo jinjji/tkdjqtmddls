@@ -1,0 +1,80 @@
+{
+ "content_id": "I0000000000000001687831592306000",
+ "notice_no": "국토교통부고시 제2023-361호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강원 홍천북방",
+   "block": null,
+   "project_name": "강원도 홍천북방 고령자 복지주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 홍천군 북방면 하화계리 산6 일원",
+    "after": "강원도 홍천군 북방면 하화계리 산6 일원",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 위 치 : 강원도 홍천군 북방면 하화계리 산6 일원"
+   },
+   "project_area": {
+    "before": 9685,
+    "after": 9685,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "사 업 면 적 : 9,685.0m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요에 대지면적 항목 없음(사업면적만 기재)"
+   },
+   "floor_area": {
+    "before": 9064.36,
+    "after": 9064.36,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "연   면 적 : 9,064.36m2"
+   },
+   "units": {
+    "before": 128,
+    "after": 128,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "고령자복지주택",
+      "before": 128,
+      "after": 128
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     21
+    ],
+    "quote": "사 업 규 모 : 아파트 2개동(고령자복지주택 128세대, 15층 이하)"
+   },
+   "housing_types": [
+    "고령자복지주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2023.06.",
+     "after": "사업승인 고시일 ~ 2023.12."
+    },
+    "변경내역": "사업기간 변경"
+   }
+  }
+ ],
+ "notes": "사업개요 변경없음이라 before=after. 변경 내용은 사업기간(2023.06 -> 2023.12)뿐. 대지면적 항목 없음."
+}

@@ -1,0 +1,31 @@
+{
+ "district_label": "완도군내",
+ "rows": [
+  {
+   "content_id": "00000000000000001519805356738000",
+   "notice_no": "국토교통부고시 제2018-130호",
+   "date": "2018-03-05",
+   "event_type": "변경승인",
+   "district_label": "완도군내",
+   "block": "",
+   "project_name": "완도군내지구 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 410,
+   "units_after": 410,
+   "units_by_type": "영구임대·국민임대 410",
+   "housing_types": "영구임대·국민임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 20922,
+   "project_area_after": 20922,
+   "site_area_before": 20498,
+   "site_area_after": 20498,
+   "floor_area_before": 22178.84,
+   "floor_area_after": 23324.86
+  }
+ ]
+}

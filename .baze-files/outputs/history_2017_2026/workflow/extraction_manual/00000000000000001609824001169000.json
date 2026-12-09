@@ -1,0 +1,94 @@
+{
+ "content_id": "00000000000000001609824001169000",
+ "notice_no": "국토교통부고시 제2020-1195호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "파주운정3",
+   "block": "A37BL",
+   "project_name": "파주운정3 A37BL 공공주택건설사업(국민+영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "파주운정3 택지개발지구 내 A37BL (파주시 다율동 일원)",
+    "after": "파주운정3 택지개발지구 내 A37BL (파주시 다율동 일원)",
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "quote": "파주운정3 택지개발지구 내 A37BL (파주시 다율동 일원) 좌 동"
+   },
+   "project_area": {
+    "before": 61162.0,
+    "after": 60683.2,
+    "unit": "㎡",
+    "lines": [
+     60
+    ],
+    "quote": "사업면적(m2) 61,162.00 60,683.20 감 478.8"
+   },
+   "site_area": {
+    "before": 61162.0,
+    "after": 60683.2,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "대지면적(m2) 61,162.00 60,683.20 감 478.8"
+   },
+   "floor_area": {
+    "before": 128153.93,
+    "after": 128096.69,
+    "unit": "㎡",
+    "lines": [
+     62
+    ],
+    "quote": "연 면 적(m2) 128,153.93 128,096.690 감 57.24"
+   },
+   "units": {
+    "before": 1810,
+    "after": 1810,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민",
+      "before": 1358,
+      "after": 1358
+     },
+     {
+      "type": "영구",
+      "before": 452,
+      "after": 452
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "아파트 8개동 1,810세대 (국민 1,358, 영구 452세대)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": {
+     "before": "269,217,724천원",
+     "after": "269,217,724천원"
+    },
+    "사업기간": "2018.09 ~ 2022.12",
+    "사유": "주택건설사업계획 변경에 따른 사업비 조정"
+   }
+  }
+ ],
+ "notes": "원문 블록 표기 A37BL. 기정·변경 세대수 동일(1,810)."
+}

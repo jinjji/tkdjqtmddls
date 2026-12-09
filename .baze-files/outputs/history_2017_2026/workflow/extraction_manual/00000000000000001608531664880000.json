@@ -1,0 +1,83 @@
+{
+ "content_id": "00000000000000001608531664880000",
+ "notice_no": "국토교통부고시 제2020-1012호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "해남해리지구",
+   "block": "2BL",
+   "project_name": "해남해리 2BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "전라남도 해남군 해남읍 해리 696번지 일원 해남해리지구 내 2BL",
+    "lines": [
+     73,
+     75
+    ],
+    "quote": "전라남도 해남군 해남읍 해리 696번지 일원 해남해리지구 내 2BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 12441.0,
+    "unit": "㎡",
+    "lines": [
+     76
+    ],
+    "quote": "나. 사업면적(m2) 12,441.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 12441.0,
+    "unit": "㎡",
+    "lines": [
+     77
+    ],
+    "quote": "다. 대지면적(m2) 12,441.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 31802.27,
+    "unit": "㎡",
+    "lines": [
+     78
+    ],
+    "quote": "라. 연면적(m2) 31,802.27"
+   },
+   "units": {
+    "before": null,
+    "after": 400,
+    "unit": "세대",
+    "lines": [
+     79
+    ],
+    "quote": "아파트 3개동(국민임대 400세대, 20층 이하)",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": null,
+      "after": 400
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 3
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "after": "2020. 12. ~ 2024. 8."
+    }
+   }
+  }
+ ],
+ "notes": "지구명은 대지위치의 원문 표기 '해남해리지구'를 사용(제목은 해남해리)"
+}

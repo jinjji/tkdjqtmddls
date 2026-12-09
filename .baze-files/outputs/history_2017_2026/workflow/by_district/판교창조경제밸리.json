@@ -1,0 +1,67 @@
+{
+ "district_label": "판교창조경제밸리",
+ "rows": [
+  {
+   "content_id": "00000000000000001516091720494000",
+   "notice_no": "국토교통부고시 제2018-39호",
+   "date": "2018-01-18",
+   "event_type": "변경승인",
+   "district_label": "판교창조경제밸리",
+   "block": "A1BL",
+   "project_name": "판교창조경제밸리 A1BL 공공주택(행복주택)건설사업",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": 277,
+   "units_after": 281,
+   "units_by_type": "행복주택 200 / 오피스텔 81",
+   "housing_types": "행복주택 / 오피스텔",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 6402,
+   "project_area_after": 6393,
+   "site_area_before": 6402,
+   "site_area_after": 6393,
+   "floor_area_before": 27924.22,
+   "floor_area_after": 29220.03
+  },
+  {
+   "content_id": "00000000000000001587015974078000",
+   "notice_no": "국토교통부고시 제2020-332호",
+   "date": "2020-04-20",
+   "event_type": "변경승인",
+   "district_label": "판교창조경제밸리",
+   "block": "A1BL",
+   "project_name": "판교창조경제밸리 A1BL 공공주택(행복주택)건설사업",
+   "project_discriminator": "",
+   "location": "경기도 성남시 수정구 금토동 293-1일원 (판교창조경제밸리 A1BL)",
+   "units_before": 200,
+   "units_after": 200,
+   "units_by_type": "행복주택 200",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "units",
+    "adopted": 200,
+    "lines": [
+     21,
+     22,
+     24
+    ],
+    "quote": "아파트 1개동(행복주택 200세대, 10층)",
+    "old_csv_wrong_because": "기존 CSV 200이 맞음. 자동값 281은 행복주택 200세대에 오피스텔 81호를 더한 것으로 주택 세대수가 아님"
+   },
+   "project_area_before": 6393,
+   "project_area_after": 6393,
+   "site_area_before": 6393,
+   "site_area_after": 6393,
+   "floor_area_before": 29220.03,
+   "floor_area_after": 29263.99
+  }
+ ]
+}

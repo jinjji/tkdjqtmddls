@@ -1,0 +1,466 @@
+{
+ "content_id": "I0000000000000001649635319224000",
+ "notice_no": "국토교통부고시 제2022-188호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 6,
+ "targets": [
+  {
+   "district_label": "천안부성",
+   "block": "A-1BL",
+   "project_name": "천안부성 A-1블록 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "천안시 서북구 부대동 240-4번지 일원 도시개발사업 A-1BL",
+    "after": "천안시 서북구 부대동 240-4번지 일원 도시개발사업 A-1BL",
+    "lines": [
+     14,
+     16,
+     18
+    ],
+    "quote": "천안시 서북구 부대동 240-4번지 일원 도시개발사업 A-1BL"
+   },
+   "project_area": {
+    "before": 16500.0,
+    "after": 16500.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "16,500.00"
+   },
+   "site_area": {
+    "before": 16500.0,
+    "after": 16500.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "16,500.00 16,500.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 730,
+    "after": 730,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 730,
+      "after": 730
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "아파트 4개동 (행복주택 730호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠, 천안시 박상돈",
+     "after": "LH 김현준, 천안시 좌동"
+    },
+    "사업기간": {
+     "before": "'15.12.∼'22.10.",
+     "after": "'15.12.∼'23.01."
+    }
+   }
+  },
+  {
+   "district_label": "남양주금곡",
+   "block": null,
+   "project_name": "남양주금곡 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "남양주시 금곡동 687-16번지 일원",
+    "after": "남양주시 금곡동 687-16번지 일원",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "남양주시 금곡동 687-16번지 일원"
+   },
+   "project_area": {
+    "before": 13520.7,
+    "after": 13520.7,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "13,520.70"
+   },
+   "site_area": {
+    "before": 7859.0,
+    "after": 7859.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "13,520.70 7,859.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 352,
+    "after": 352,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 352,
+      "after": 352
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "아파트 1개동 (행복주택 352호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠, 남양주시 조광한",
+     "after": "LH 김현준, 남양주시 좌동"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼'22.06.",
+     "after": "사업승인 고시일∼'23.01."
+    },
+    "부대시설": "부대복리시설, 공공청사"
+   }
+  },
+  {
+   "district_label": "대구대명",
+   "block": null,
+   "project_name": "대구대명 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구광역시 남구 대명동 930번지",
+    "after": "대구광역시 남구 대명동 930번지",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "대구광역시 남구 대명동 930번지"
+   },
+   "project_area": {
+    "before": 2508.5,
+    "after": 2508.5,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "2,508.50"
+   },
+   "site_area": {
+    "before": 2508.5,
+    "after": 2508.5,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "2,508.50 2,508.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 90,
+    "after": 90,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 90,
+      "after": 90
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "아파트 1개동 (행복주택 90호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼‘22.04.",
+     "after": "사업승인 고시일∼‘24.12.."
+    }
+   }
+  },
+  {
+   "district_label": "부산송정",
+   "block": null,
+   "project_name": "부산송정 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 해운대구 송정동 310-9번지",
+    "after": "부산광역시 해운대구 송정동 310-9번지",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "부산광역시 해운대구 송정동 310-9번지"
+   },
+   "project_area": {
+    "before": 1172.5,
+    "after": 1172.5,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "1,172.50"
+   },
+   "site_area": {
+    "before": 1172.5,
+    "after": 1172.5,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "1,172.50 1,172.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 90,
+    "after": 90,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 90,
+      "after": 90
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "다세대주택 2개동 (행복주택 90호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼'22.12.",
+     "after": "사업승인 고시일∼'24.12."
+    },
+    "건물유형": "다세대주택"
+   }
+  },
+  {
+   "district_label": "부산연산2",
+   "block": null,
+   "project_name": "부산연산2 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 연제구 연산동 856-3번지",
+    "after": "부산광역시 연제구 연산동 856-3번지",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "부산광역시 연제구 연산동 856-3번지"
+   },
+   "project_area": {
+    "before": 3086.5,
+    "after": 3086.5,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "3,086.50"
+   },
+   "site_area": {
+    "before": 3086.5,
+    "after": 3086.5,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "3,086.50 3,086.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 150,
+      "after": 150
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "아파트 1개동 (행복주택 150호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "좌동"
+    },
+    "사업기간": {
+     "before": "'18.12.∼'22.08.",
+     "after": "'18.12.∼'22.09."
+    }
+   }
+  },
+  {
+   "district_label": "안양명학",
+   "block": null,
+   "project_name": "안양명학 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 안양시 만안구 안양동 1287-2외 1필지",
+    "after": "경기도 안양시 만안구 안양동 1287-2외 1필지",
+    "lines": [
+     42,
+     44,
+     46
+    ],
+    "quote": "경기도 안양시 만안구 안양동 1287-2외 1필지"
+   },
+   "project_area": {
+    "before": 2652.13,
+    "after": 2652.13,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "2,652.13"
+   },
+   "site_area": {
+    "before": 2652.13,
+    "after": 2652.13,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "2,652.13 2,652.13"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 24,
+    "after": 24,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 24,
+      "after": 24
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "연립주택 1개동 (행복주택 24호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "좌동"
+    },
+    "사업기간": {
+     "before": "'19.11.∼'22.03.",
+     "after": "'19.11.∼'22.05."
+    },
+    "건물유형": "연립주택",
+    "부대시설": "지역자치센터(제1종 근린생활시설), 공영주차장"
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 천안부성은 사업명칭에 'A-1블록', 소재지에 'A-1BL'로 적혀 있어 block은 소재지 표기 'A-1BL'로 적음. 남양주금곡은 사업면적 13,520.70, 대지면적 7,859.00으로 원문 값 그대로(공공청사 포함 사업)."
+}

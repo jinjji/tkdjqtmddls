@@ -4,10 +4,10 @@
  "date": "2023-12-29",
  "type": "최초승인",
  "title": "국토교통부고시제2023-933호(공공주택건설 사업계획 승인(남양주왕숙 A-14BL))",
- "text_source": "data/pdf_text/I0000000000000001703561030818000.txt",
- "status": "overview_not_parsed",
+ "text_source": "data/pdf_text_supplement/I0000000000000001703561030818000.txt",
+ "status": "partial",
  "reasons": [
-  "3. 사업개요 표/항목을 읽지 못함"
+  "읽지 못한 항목: scale"
  ],
  "targets": [
   {
@@ -15,13 +15,54 @@
    "blocks": [
     "A-14"
    ],
-   "name_line": null
+   "name_line": null,
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진접읍 일원 남양주왕숙 공공주택지구 내  ( A-14BL)",
+    "lines": [
+     22
+    ]
+   },
+   "project_area": {
+    "before": null,
+    "after": 26602.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,602.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 26602.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "26,602.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 82122.85,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "82,122.85m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "table_columns": null
   }
  ],
  "section": "header",
  "section_lines": [
-  2,
-  14
+  5,
+  31
  ],
- "mode": null
+ "mode": "single"
 }

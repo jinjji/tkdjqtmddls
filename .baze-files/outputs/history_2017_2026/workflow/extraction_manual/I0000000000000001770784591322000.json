@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001770784591322000",
+ "notice_no": "국토교통부고시 제2026-84호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부산강동",
+   "block": "A-2BL",
+   "project_name": "부산강동 A-2BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 강서구 강동동 일원 부산강동 공공주택지구 내 A-2BL",
+    "after": "부산광역시 강서구 강동동 일원 부산강동 공공주택지구 내 A-2BL",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "부산광역시 강서구 강동동 일원 부산강동 공공주택지구 내 A-2BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 사업면적 항목 없음"
+   },
+   "site_area": {
+    "before": 14692.0,
+    "after": 14692.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "나.대지면적             14,692.00m2               좌      동"
+   },
+   "floor_area": {
+    "before": 48946.23,
+    "after": 44149.92,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "라.연 면 적            48,946.23m2              44,149.92m2         감)4,796.31m2"
+   },
+   "units": {
+    "before": 363,
+    "after": 315,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 363,
+      "after": 315
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 7,
+    "lines": [
+     33,
+     34,
+     35
+    ],
+    "quote": "아파트 8개동(363세대) 및 아파트 7개동(315세대) 및 감)1개동, 48호"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일~2027.06",
+     "after": "사업승인고시일~2029.03"
+    },
+    "시행자대표": {
+     "before": "사장 이 한 준",
+     "after": "사장 직무대행 조 경 숙"
+    }
+   }
+  }
+ ],
+ "notes": "본문에 사업면적 항목 없음. 세대수 유형은 사업명의 공공분양."
+}

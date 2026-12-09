@@ -1,0 +1,31 @@
+{
+ "district_label": "행복도시",
+ "rows": [
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인",
+   "district_label": "행복도시",
+   "block": "3-3M2BL",
+   "project_name": "행복도시 3-3M2BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": "",
+   "location": "세종특별자치시 소담동 일원 행정중심복합도시 3-3생활권 내 M2BL",
+   "units_before": 1100,
+   "units_after": 1100,
+   "units_by_type": "국민임대 1100",
+   "housing_types": "국민임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 43161,
+   "project_area_after": 43161,
+   "site_area_before": 42749.85,
+   "site_area_after": 42749.85,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

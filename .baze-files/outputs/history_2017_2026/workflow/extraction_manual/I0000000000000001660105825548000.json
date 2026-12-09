@@ -1,0 +1,468 @@
+{
+ "content_id": "I0000000000000001660105825548000",
+ "notice_no": "국토교통부고시 제2022-461호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 6,
+ "targets": [
+  {
+   "district_label": "서울금천",
+   "block": null,
+   "project_name": "서울금천 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 금천구 가산동 219-21번지 일원",
+    "after": "서울특별시 금천구 가산동 219-21번지 일원",
+    "lines": [
+     40,
+     42,
+     44
+    ],
+    "quote": "서울금천              서울특별시 공공주택 건설사업          금천구 가산동      3,699.00    3,699.00 (행복주택)          219-21번지 일원"
+   },
+   "project_area": {
+    "before": 3699.0,
+    "after": 3699.0,
+    "unit": "㎡",
+    "lines": [
+     42
+    ],
+    "quote": "공공주택 건설사업          금천구 가산동      3,699.00    3,699.00"
+   },
+   "site_area": {
+    "before": 3699.0,
+    "after": 3699.0,
+    "unit": "㎡",
+    "lines": [
+     42
+    ],
+    "quote": "공공주택 건설사업          금천구 가산동      3,699.00    3,699.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 282,
+    "after": 282,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 282,
+      "after": 282
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     41
+    ],
+    "quote": "아파트 2개동(행복주택 282호) ‘18.12.   ‘18.12."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "‘18.12.~‘22.12.",
+     "after": "‘18.12.~‘23.06."
+    },
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 김현준",
+     "after": "좌동"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "서울번동3",
+   "block": null,
+   "project_name": "서울번동3 고령자복지주택건설사업(영구임대/행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 강북구 오현로 208 (번동주공3단지)",
+    "after": "서울특별시 강북구 오현로 208 (번동주공3단지)",
+    "lines": [
+     45,
+     47,
+     49
+    ],
+    "quote": "서울번동3      서울특별시 강북구                                        아파트 1개동          '19.12. 고령자복지주택건설사업       오현로 208        37,954.00   37,954.00    (268세대, 지하1층~지상15층)       ~ (영구임대/행복주택)    (번동주공3단지)                                 및 부대ᆞ복리시설 (증축분)        ‘22.12."
+   },
+   "project_area": {
+    "before": 37954.0,
+    "after": 37954.0,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "고령자복지주택건설사업       오현로 208        37,954.00   37,954.00    (268세대, 지하1층~지상15층)       ~"
+   },
+   "site_area": {
+    "before": 37954.0,
+    "after": 37954.0,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "고령자복지주택건설사업       오현로 208        37,954.00   37,954.00    (268세대, 지하1층~지상15층)       ~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 268,
+    "after": 268,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대/행복주택",
+      "before": 268,
+      "after": 268,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "서울번동3      서울특별시 강북구                                        아파트 1개동          '19.12. 고령자복지주택건설사업       오현로 208        37,954.00   37,954.00    (268세대, 지하1층~지상15층)       ~"
+   },
+   "housing_types": [
+    "영구임대/행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'19.12.~‘22.12.",
+     "after": "‘19.12.~‘23.04."
+    },
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 직무대행 장충모, 서울특별시 강북구 구청장 박겸수",
+     "after": "한국토지주택공사 사장 김현준, 서울특별시 강북구 구청장 이순희"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "관악봉천",
+   "block": "H-1BL",
+   "project_name": "관악봉천 H-1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 관악구 봉천동 180-311번지",
+    "after": "서울특별시 관악구 봉천동 180-311번지",
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "서울특별시 관악구                                                                 `'20.03 봉천동 180-311번지                                                             ∼'25.03."
+   },
+   "project_area": {
+    "before": 2567.6,
+    "after": 2567.6,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "공공주택 건설사업                       2,567.60    2,567.60    (행복주택 140세대, 4층 이하)       ∼"
+   },
+   "site_area": {
+    "before": 2567.6,
+    "after": 2567.6,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "공공주택 건설사업                       2,567.60    2,567.60    (행복주택 140세대, 4층 이하)       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 140,
+    "after": 140,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 140,
+      "after": 140
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "관악봉천 H-1BL                                                공동주택(기숙사) 3개동         '`20.03 공공주택 건설사업                       2,567.60    2,567.60    (행복주택 140세대, 4층 이하)       ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'20.03~'23.06.",
+     "after": "'20.03~'25.03."
+    },
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "관악봉천",
+   "block": "H-2BL",
+   "project_name": "관악봉천 H-2BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 관악구 봉천동 180-5번지",
+    "after": "서울특별시 관악구 봉천동 180-5번지",
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "서울특별시 관악구                                                              `'20.03 봉천동 180-5번지                                                            ∼'25.03."
+   },
+   "project_area": {
+    "before": 1301.0,
+    "after": 1301.0,
+    "unit": "㎡",
+    "lines": [
+     57
+    ],
+    "quote": "공공주택 건설사업                       1,301.00    1,301.00    (행복주택 36세대, 4층 이하) 및   ∼"
+   },
+   "site_area": {
+    "before": 1301.0,
+    "after": 1301.0,
+    "unit": "㎡",
+    "lines": [
+     57
+    ],
+    "quote": "공공주택 건설사업                       1,301.00    1,301.00    (행복주택 36세대, 4층 이하) 및   ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 36,
+    "after": 36,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 36,
+      "after": 36
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     55,
+     57
+    ],
+    "quote": "관악봉천 H-2BL                                                 공동주택(기숙사) 1개동     '`20.03 공공주택 건설사업                       1,301.00    1,301.00    (행복주택 36세대, 4층 이하) 및   ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'20.03~'23.06.",
+     "after": "'20.03~'25.03."
+    },
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "관악봉천",
+   "block": "H-3BL",
+   "project_name": "관악봉천 H-3BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 관악구 봉천동 180-255번지",
+    "after": "서울특별시 관악구 봉천동 180-255번지",
+    "lines": [
+     61,
+     63
+    ],
+    "quote": "서울특별시 관악구                                                              `'20.12 봉천동 180-255번지                                                          ∼'25.03."
+   },
+   "project_area": {
+    "before": 1181.6,
+    "after": 1181.6,
+    "unit": "㎡",
+    "lines": [
+     62
+    ],
+    "quote": "공공주택 건설사업                       1,181.60    1,181.60    (행복주택 60세대, 4층 이하) 및   ∼"
+   },
+   "site_area": {
+    "before": 1181.6,
+    "after": 1181.6,
+    "unit": "㎡",
+    "lines": [
+     62
+    ],
+    "quote": "공공주택 건설사업                       1,181.60    1,181.60    (행복주택 60세대, 4층 이하) 및   ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 60,
+    "after": 60,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 60,
+      "after": 60
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     60,
+     62
+    ],
+    "quote": "관악봉천 H-3BL                                                 공동주택(기숙사) 1개동     `'20.12 공공주택 건설사업                       1,181.60    1,181.60    (행복주택 60세대, 4층 이하) 및   ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'20.12~'23.06.",
+     "after": "'20.12~'25.03."
+    },
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 김현준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "포항중앙",
+   "block": null,
+   "project_name": "포항중앙 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 포항시 북구 동빈1가 90번지 일원",
+    "after": "경상북도 포항시 북구 동빈1가 90번지 일원",
+    "lines": [
+     65,
+     67,
+     69
+    ],
+    "quote": "포항중앙           경상북도 포항시                                                      ‘18.12. 공공주택 건설사업          북구 동빈1가      2,780.00    2,780.00                              ∼ (행복주택)           90번지 일원                                                      '22.12."
+   },
+   "project_area": {
+    "before": 2780.0,
+    "after": 2780.0,
+    "unit": "㎡",
+    "lines": [
+     67
+    ],
+    "quote": "공공주택 건설사업          북구 동빈1가      2,780.00    2,780.00                              ∼"
+   },
+   "site_area": {
+    "before": 2780.0,
+    "after": 2780.0,
+    "unit": "㎡",
+    "lines": [
+     67
+    ],
+    "quote": "공공주택 건설사업          북구 동빈1가      2,780.00    2,780.00                              ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     66
+    ],
+    "quote": "아파트 1개동(행복주택 120호)               ‘18.12."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "‘18.12.~'22.12.",
+     "after": "‘18.12.~'23.02."
+    },
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 김현준",
+     "after": "좌동"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경승인(사업시행자 대표자 성명, 사업기간). '1. 사업시행자' 표(12~31행)에서 대표자 당초/변경, '2. 사업개요' 표에서 사업기간 당초/변경을 읽어 other_facts에 적음. 사업개요 표에는 면적·사업규모가 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. '※ 상기 사항외 변경사항 없음'(70행). 세대수 단위는 블록마다 원문(세대/호)대로 적음. 제목의 6개 블록과 본문 대상 수 6이 일치. 서울번동3: 사업규모는 '아파트 1개동(268세대, 지하1층~지상15층) 및 부대ᆞ복리시설 (증축분)'으로 유형별 세대수가 없어 묶음으로 적음. 사업·대지면적 37,954㎡는 번동주공3단지 전체 면적으로 보임. 공동시행(LH, 강북구). 사업시행기간 칸의 당초/변경 값이 세로로 겹쳐 있어, 시작월이 같고 종료월이 늘어나는 순서로 당초/변경을 나눠 읽음 관악봉천 H-1BL: 사업규모는 공동주택(기숙사) 3개동. 사업시행기간 칸의 당초/변경 값이 세로로 겹쳐 있어, 시작월이 같고 종료월이 늘어나는 순서로 당초/변경을 나눠 읽음 관악봉천 H-2BL: 사업규모는 공동주택(기숙사) 1개동. 사업시행기간 칸의 당초/변경 값이 세로로 겹쳐 있어, 시작월이 같고 종료월이 늘어나는 순서로 당초/변경을 나눠 읽음 관악봉천 H-3BL: 사업규모는 공동주택(기숙사) 1개동. 사업시행기간 칸의 당초/변경 값이 세로로 겹쳐 있어, 시작월이 같고 종료월이 늘어나는 순서로 당초/변경을 나눠 읽음 포항중앙: 사업시행기간 칸의 당초/변경 값이 세로로 겹쳐 있어, 시작월이 같고 종료월이 늘어나는 순서로 당초/변경을 나눠 읽음"
+}

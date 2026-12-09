@@ -1,0 +1,91 @@
+{
+ "content_id": "I0000000000000001641042153719000",
+ "notice_no": "국토교통부고시 제2021-1554호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "성남복정1",
+   "block": "C4BL",
+   "project_name": "성남복정1 C4BL 공공주택건설사업(영구,국민임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 성남시 수정구 복정동, 창곡동 일원 성남복정1 공공주택지구 내 C4BL",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "경기도 성남시 수정구 복정동, 창곡동 일원 성남복정1 공공주택지구 내 C4BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 8363.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m2) 8,363.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 8363.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "다. 대지면적(m2) 8,363.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 37298.07,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "라. 연면적(m2) 37,298.07"
+   },
+   "units": {
+    "before": null,
+    "after": 398,
+    "unit": "세대",
+    "lines": [
+     24
+    ],
+    "quote": "아파트 4개동(영구임대 298세대, 국민임대 100세대,",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": null,
+      "after": 298
+     },
+     {
+      "type": "국민임대",
+      "before": null,
+      "after": 100
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 4,
+    "computed": true,
+    "computed_from": "298+100"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "after": "사업승인고시일 ~ 2025. 03."
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 298+100으로 계산"
+}

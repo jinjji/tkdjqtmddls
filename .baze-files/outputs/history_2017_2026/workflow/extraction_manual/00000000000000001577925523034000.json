@@ -1,0 +1,109 @@
+{
+ "content_id": "00000000000000001577925523034000",
+ "notice_no": "국토교통부고시 제2019-947호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "울산다운2",
+   "block": "A-4BL",
+   "project_name": "울산다운2 A-4BL 공공주택(행복주택, 국민임대) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-4BL",
+    "after": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-4BL",
+    "lines": [
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "quote": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 가. 대지위치                                               좌 동 울산다운2 공공주택지구 내 A-4BL"
+   },
+   "project_area": {
+    "before": 14009.0,
+    "after": 14009.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "나. 사업면적(m2)               14,009.00                    좌 동"
+   },
+   "site_area": {
+    "before": 14009.0,
+    "after": 14009.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "다. 대지면적(m2)               14,009.00                    좌 동"
+   },
+   "floor_area": {
+    "before": 27107.76,
+    "after": 28015.14,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "라. 연 면 적(m2)              27,107.76                  28,015.14          증 907.38"
+   },
+   "units": {
+    "before": 388,
+    "after": 388,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 194,
+      "after": 194
+     },
+     {
+      "type": "국민임대",
+      "before": 194,
+      "after": 194
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "마. 사업규모         (행복 194세대, 국민 194세대, (행복 194세대, 국민 194세대, 12~20층) 및 부대‧복리시설 15~20층) 및 부대‧복리시설",
+    "computed": true,
+    "computed_from": "194+194"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 388,
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "행복 194세대, 국민 194세대",
+    "old_csv_wrong_because": "기존 CSV 388이 맞음. 자동추출값 194는 행복 또는 국민 한 유형만 읽은 값"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "2018.12 ~ 2022.12",
+     "after": "2018.12 ~ 2022.12"
+    },
+    "사업비(천원)": {
+     "before": 50882574,
+     "after": 54692612
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 194+194로 계산(기존 CSV 388 일치; 자동추출 194는 유형 하나만 읽은 값). 대지위치·사업면적·대지면적·사업규모 세대수는 변경 칸이 좌 동이라 기정=변경. 사업기간은 기정/변경 구분 없이 1건 기재."
+}

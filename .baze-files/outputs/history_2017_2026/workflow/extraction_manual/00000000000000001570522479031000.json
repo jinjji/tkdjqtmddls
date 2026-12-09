@@ -1,0 +1,99 @@
+{
+ "content_id": "00000000000000001570522479031000",
+ "notice_no": "국토교통부고시 제2019-546호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "보령명천",
+   "block": "A-1블럭",
+   "project_name": "보령명천 A-1블럭 공공주택건설사업(국민임대, 영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "보령명천 택지개발지구 내 A-1블럭 (충청남도 보령시 명천동 일원)",
+    "after": "보령명천 택지개발지구 내 A-1블럭 (충청남도 보령시 명천동 일원)",
+    "lines": [
+     15,
+     16,
+     17
+    ],
+    "quote": "보령명천 택지개발지구 내 A-1블럭 (충청남도 보령시 명천동 일원)"
+   },
+   "project_area": {
+    "before": 45190.0,
+    "after": 45190.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "나. 사업면적(m2) 45,190.00 좌 동"
+   },
+   "site_area": {
+    "before": 45190.0,
+    "after": 45190.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "다. 대지면적(m2) 45,190.00 좌 동"
+   },
+   "floor_area": {
+    "before": 96011.35,
+    "after": 98487.65,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "라. 연 면 적(m2) 96,011.35 98,487.65 증 2,476.30"
+   },
+   "units": {
+    "before": 1382,
+    "after": 1382,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민",
+      "before": 1116,
+      "after": 1116
+     },
+     {
+      "type": "영구",
+      "before": 266,
+      "after": 266
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "아파트 6개동 1,382세대 아파트 6개동 1,382세대 (국민 1,116, 영구 266세대) (국민 1,116, 영구 266세대)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1382,
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "아파트 6개동 1,382세대",
+    "old_csv_wrong_because": "기존 CSV 266은 영구임대 유형 값만 적음. 사업 전체는 1,382세대(국민 1,116+영구 266)"
+   },
+   "other_facts": {
+    "사업기간": "2017. 12. ~ 2021. 12.",
+    "변경내역": "연면적 증 2,476.30㎡, 구조 벽식→벽식+라멘"
+   }
+  }
+ ],
+ "notes": "세대수 불변. 블록 표기는 원문 'A-1블럭'."
+}

@@ -1,0 +1,82 @@
+{
+ "content_id": "00000000000000001587976657437000",
+ "notice_no": "국토교통부고시 제2020-354호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "광명너부대",
+   "block": null,
+   "project_name": "광명너부대 공공임대주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "경기도 광명시 광명동 776-16번지 일원",
+    "after": "경기도 광명시 광명동 776-16번지 일원",
+    "lines": [
+     55
+    ],
+    "quote": "경기도 광명시 광명동 776-16번지 일원"
+   },
+   "project_area": {
+    "before": 5828.43,
+    "after": 5828.0,
+    "unit": "㎡",
+    "lines": [
+     56
+    ],
+    "quote": "나. 사 업 면 적(m2) 5,828.43 5,828.00 오기사항 정정"
+   },
+   "site_area": {
+    "before": 5828.43,
+    "after": 5828.0,
+    "unit": "㎡",
+    "lines": [
+     57
+    ],
+    "quote": "다. 대 지 면 적(m2) 5,828.43 5,828.00 오기사항 정정"
+   },
+   "floor_area": {
+    "before": 23882.35,
+    "after": 23882.35,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "라. 연 면 적(m2) 23,882.35 좌 동"
+   },
+   "units": {
+    "before": 240,
+    "after": 240,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": 240,
+      "after": 240
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "아파트 3개동(240세대, 지하2층∼지상20층) 및 마. 사 업 규 모 좌 동"
+   },
+   "housing_types": [
+    "공공임대"
+   ],
+   "prior_notice_no": "국토교통부고시 제2019-692호",
+   "other_facts": {
+    "사업기간": "2019. 02. ~ 2024. 06.",
+    "변경내역": "사업면적·대지면적 오기 정정, 수용·사용 토지 서류 추가"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "세대수·연면적 변경은 좌동(기정=변경). 붙임1 토지명세는 키워드로 확인(사업개요 아님)."
+}

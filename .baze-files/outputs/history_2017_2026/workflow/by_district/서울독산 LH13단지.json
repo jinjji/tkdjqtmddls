@@ -1,0 +1,31 @@
+{
+ "district_label": "서울독산 LH13단지",
+ "rows": [
+  {
+   "content_id": "I0000000000000001639029589851000",
+   "notice_no": "국토교통부고시 제2021-1334호",
+   "date": "2021-12-14",
+   "event_type": "변경승인",
+   "district_label": "서울독산 LH13단지",
+   "block": "",
+   "project_name": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 3337,
+   "units_after": 3337,
+   "units_by_type": "영구임대 3316 / 행복주택 21",
+   "housing_types": "영구임대 / 행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 100920.7,
+   "project_area_after": 100920.7,
+   "site_area_before": 100920.7,
+   "site_area_after": 100920.7,
+   "floor_area_before": 175767.25,
+   "floor_area_after": 175767.25
+  }
+ ]
+}

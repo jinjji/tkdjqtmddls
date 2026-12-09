@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001761110585766000",
+ "notice_no": "국토교통부고시 제2025-567호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "평택고덕",
+   "block": "Abc-27BL",
+   "project_name": "평택고덕 Abc-27BL 민간참여 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 고덕동, 고덕면 일원 (고덕국제화계획지구 내 Abc-27BL)",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "경기도 평택시 고덕동, 고덕면 일원 (고덕국제화계획지구 내 Abc-27BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 39806.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "나. 사업면적(m2)                       39,806.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 39806.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "다. 대지면적(m2)                       39,806.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "라. 연 면 적(m2)                      98.447.44",
+    "note": "일자별 관보 PDF 13쪽 원문을 직접 확인: 원문 자체가 '98.447.44'로 표기됨(98,447.44의 오기로 보이나 확정하지 않고 비워 둠).",
+    "raw_text": "98.447.44"
+   },
+   "units": {
+    "before": null,
+    "after": 602,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 602
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 7,
+    "lines": [
+     31,
+     32,
+     33
+    ],
+    "quote": "아파트 7개동(총 602세대, 지하2층, 지상 12~22층)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "사업승인고시일 ~ 2031.12.",
+    "사업비": "351,924,000천원(주택도시기금 45,150,000천원)"
+   }
+  }
+ ],
+ "notes": "최초승인이므로 기정 없음. 연면적 원문 '98.447.44'는 쉼표 오기로 의심되나 추측하지 않고 비움. 유형 공공분양은 도입문 '(공공분양)'. [주 세션: 원문 PDF 확인 결과 원문 표기 자체가 오기. 값은 비우고 원문 표기를 raw_text에 보존]"
+}

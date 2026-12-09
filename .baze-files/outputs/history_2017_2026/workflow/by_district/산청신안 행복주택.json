@@ -1,0 +1,31 @@
+{
+ "district_label": "산청신안 행복주택",
+ "rows": [
+  {
+   "content_id": "I0000000000000001628573568364000",
+   "notice_no": "국토교통부고시 제2021-1015호",
+   "date": "2021-08-13",
+   "event_type": "경미한 변경",
+   "district_label": "산청신안 행복주택",
+   "block": "",
+   "project_name": "산청신안 행복주택 건설사업(공동주택·공공청사)",
+   "project_discriminator": "",
+   "location": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+   "units_before": 82,
+   "units_after": 82,
+   "units_by_type": "행복주택 52 / 국민임대 30",
+   "housing_types": "행복주택 / 국민임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 3493,
+   "project_area_after": 3498,
+   "site_area_before": 3493,
+   "site_area_after": 3498,
+   "floor_area_before": 6999.65,
+   "floor_area_after": 6999.65
+  }
+ ]
+}

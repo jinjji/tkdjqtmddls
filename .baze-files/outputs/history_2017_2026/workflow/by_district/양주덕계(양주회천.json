@@ -1,0 +1,31 @@
+{
+ "district_label": "양주덕계(양주회천",
+ "rows": [
+  {
+   "content_id": "00000000000000001609466312363000",
+   "notice_no": "국토교통부고시 제2020-1155호",
+   "date": "2021-01-04",
+   "event_type": "변경승인",
+   "district_label": "양주덕계(양주회천",
+   "block": "A-15BL",
+   "project_name": "양주덕계[양주회천 A-15BL] 공공주택 건설사업 (행복주택)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 880,
+   "units_after": 880,
+   "units_by_type": "행복 880",
+   "housing_types": "행복",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 22243,
+   "project_area_after": 22243,
+   "site_area_before": 22243,
+   "site_area_after": 22243,
+   "floor_area_before": 50652.9,
+   "floor_area_after": 54990.97
+  }
+ ]
+}

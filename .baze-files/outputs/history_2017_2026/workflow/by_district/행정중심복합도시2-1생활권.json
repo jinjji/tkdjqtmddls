@@ -1,0 +1,31 @@
+{
+ "district_label": "행정중심복합도시2-1생활권",
+ "rows": [
+  {
+   "content_id": "00000000000000001515144558257000",
+   "notice_no": "국토교통부고시 제2018-14호",
+   "date": "2018-01-09",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시2-1생활권",
+   "block": "M6BL",
+   "project_name": "행정중심복합도시 2-1생활권 M6BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 1536,
+   "units_after": 1538,
+   "units_by_type": "국민임대 1538",
+   "housing_types": "국민임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 56496,
+   "project_area_after": 56496,
+   "site_area_before": 55769,
+   "site_area_after": 55972.17,
+   "floor_area_before": 125893.14,
+   "floor_area_after": 137830.04
+  }
+ ]
+}

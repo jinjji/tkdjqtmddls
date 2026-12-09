@@ -1,0 +1,31 @@
+{
+ "district_label": "화성발안",
+ "rows": [
+  {
+   "content_id": "00000000000000001490312376960000",
+   "notice_no": "국토교통부고시 제2017-180호",
+   "date": "2017-03-27",
+   "event_type": "변경승인",
+   "district_label": "화성발안",
+   "block": "",
+   "project_name": "화성발안 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": "",
+   "units_after": "",
+   "units_by_type": "",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 8932.36,
+   "project_area_after": 8932.36,
+   "site_area_before": 8932.36,
+   "site_area_after": 8932.36,
+   "floor_area_before": 34349.59,
+   "floor_area_after": 35173.23
+  }
+ ]
+}

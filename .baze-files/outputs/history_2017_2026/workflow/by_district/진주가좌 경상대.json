@@ -1,0 +1,31 @@
+{
+ "district_label": "진주가좌 경상대",
+ "rows": [
+  {
+   "content_id": "00000000000000001608509782474000",
+   "notice_no": "국토교통부고시 제2020-978호",
+   "date": "2020-12-22",
+   "event_type": "최초승인",
+   "district_label": "진주가좌 경상대",
+   "block": "",
+   "project_name": "진주가좌 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "경상남도 진주시 가좌동 843번지 일원(경상대학교 가좌캠퍼스 내)",
+   "units_before": "",
+   "units_after": 150,
+   "units_by_type": "",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": "",
+   "site_area_before": "",
+   "site_area_after": 1897.8,
+   "floor_area_before": "",
+   "floor_area_after": 4865.39
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "content_id": "00000000000000001495091642954000",
+ "notice_no": "국토교통부고시 제2017-307호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "화성봉담2",
+   "block": "A-1블럭",
+   "project_name": "화성봉담2 A-1블럭 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도화성시봉담읍상리192-2일원",
+    "after": "경기도화성시봉담읍상리192-2일원",
+    "lines": [
+     21
+    ],
+    "quote": "가. 대지위치 경기도화성시봉담읍상리192-2일원 좌 동 -"
+   },
+   "project_area": {
+    "before": 57477.0,
+    "after": 41745.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "나. 사업면적(m2) 57,477.00 41,745.00 감 15,732.00"
+   },
+   "site_area": {
+    "before": 57477.0,
+    "after": 41745.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m2) 57,477.00 41,745.00 감 15,732.00"
+   },
+   "floor_area": {
+    "before": 115285.05,
+    "after": 102712.85,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "라. 연 면 적(m2) 115,285.05 102,712.85 감 12,572.20"
+   },
+   "units": {
+    "before": 809,
+    "after": 898,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "아파트",
+      "before": 809,
+      "after": 898
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 7,
+    "lines": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "quote": "아파트13개동(809세대, 10~20층) 및부대.복리시설 아파트7개동(898세대, 19~25층) 및부대.복리시설 -"
+   },
+   "housing_types": [
+    "아파트"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "197,065,186천원",
+    "사업기간": "2008. 12. ~ 2019. 10.",
+    "변경내역": "사업면적·대지면적 감 15,732.00, 연면적 감 12,572.20, 세대수 809->898, 13개동->7개동"
+   }
+  }
+ ],
+ "notes": "대지위치 변경 칸 '좌 동'이므로 after는 당초와 동일."
+}

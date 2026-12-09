@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001609466312489000",
+ "notice_no": "국토교통부고시 제2020-1158호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "오산세교2",
+   "block": "A-6BL",
+   "project_name": "오산세교2 A-6BL 공공주택 건설사업(행복+영구임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 오산시 궐동, 금암동 일원 오산세교2 택지개발지구 내 A-6BL",
+    "lines": [
+     50,
+     51,
+     52
+    ],
+    "quote": "경기도 오산시 궐동, 금암동 일원 오산세교2 택지개발지구 내 A-6BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 24233.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "나. 사업면적(m2) 24,233.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 24233.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "다. 대지면적(m2) 24,233.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 53951.98,
+    "unit": "㎡",
+    "lines": [
+     55
+    ],
+    "quote": "라. 연 면 적(m2) 53,951.98"
+   },
+   "units": {
+    "before": null,
+    "after": 863,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복",
+      "before": null,
+      "after": 603
+     },
+     {
+      "type": "영구",
+      "before": null,
+      "after": 260
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 6,
+    "lines": [
+     57
+    ],
+    "quote": "아파트 6개동 863호(행복 603, 영구 260세대) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "행복주택",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2024. 03."
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음. 본문에 합계 863호 명시(603+260과 일치)."
+}

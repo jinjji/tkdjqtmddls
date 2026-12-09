@@ -1,0 +1,57 @@
+{
+ "notices": 84,
+ "groups": {
+  "A": 84
+ },
+ "batches": 8,
+ "batch_sizes": [
+  [
+   "batch-01",
+   "sonnet",
+   6,
+   1748
+  ],
+  [
+   "batch-02",
+   "sonnet",
+   12,
+   1242
+  ],
+  [
+   "batch-03",
+   "sonnet",
+   12,
+   571
+  ],
+  [
+   "batch-04",
+   "sonnet",
+   12,
+   499
+  ],
+  [
+   "batch-05",
+   "sonnet",
+   12,
+   464
+  ],
+  [
+   "batch-06",
+   "sonnet",
+   12,
+   423
+  ],
+  [
+   "batch-07",
+   "sonnet",
+   12,
+   377
+  ],
+  [
+   "batch-08",
+   "sonnet",
+   6,
+   170
+  ]
+ ]
+}

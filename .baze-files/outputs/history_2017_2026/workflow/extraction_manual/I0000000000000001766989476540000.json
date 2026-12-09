@@ -1,0 +1,182 @@
+{
+ "content_id": "I0000000000000001766989476540000",
+ "notice_no": "국토교통부고시 제2025-950호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "강화온수",
+   "block": null,
+   "project_name": "강화온수 마을정비형 공공주택사업(영구·국민·행복)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 강화군 길상면 온수리30-1번지 일원",
+    "after": "인천광역시 강화군 길상면 온수리30-1번지 일원",
+    "lines": [
+     16,
+     18,
+     20,
+     22
+    ],
+    "quote": "인천광역시 강화군 길상면 온수리30-1번지 일원"
+   },
+   "project_area": {
+    "before": 9851.0,
+    "after": 9851.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "9,851.00 9,851.00"
+   },
+   "site_area": {
+    "before": 9851.0,
+    "after": 9851.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "9,851.00 9,851.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 140,
+    "after": 140,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 20,
+      "after": 20
+     },
+     {
+      "type": "국민임대",
+      "before": 50,
+      "after": 50
+     },
+     {
+      "type": "행복주택",
+      "before": 70,
+      "after": 70
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     15,
+     16,
+     18,
+     20
+    ],
+    "quote": "아파트 3개동 (영구임대 20세대, 국민임대 50세대, 행복주택 70세대,",
+    "computed": true,
+    "computed_from": "20+50+70"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 사장 이한준",
+     "after": "LH 사장 직무대행 이상욱"
+    },
+    "사업기간": {
+     "before": "2018.12.~2025.12.",
+     "after": "2018.12.~2029.12."
+    }
+   }
+  },
+  {
+   "district_label": "서울노원",
+   "block": null,
+   "project_name": "서울노원 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 노원구 공릉동 172-19",
+    "after": "서울특별시 노원구 공릉동 172-19",
+    "lines": [
+     25,
+     27,
+     29,
+     31
+    ],
+    "quote": "서울특별시 노원구 공릉동 172-19"
+   },
+   "project_area": {
+    "before": 4918.0,
+    "after": 4918.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "4,918.00 4,918.00"
+   },
+   "site_area": {
+    "before": 4918.0,
+    "after": 4918.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "4,918.00 4,918.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 138,
+    "after": 138,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 138,
+      "after": 138
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     24,
+     26,
+     28
+    ],
+    "quote": "기숙사 1개동(행복주 택 138세대,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "건축물 유형": "기숙사",
+    "사업시행자 대표자": {
+     "before": "LH 사장 이한준",
+     "after": "LH 사장 직무대행 이상욱"
+    },
+    "사업기간": {
+     "before": "2020.12.~2025.12.",
+     "after": "2020.12.~2026.12."
+    }
+   }
+  }
+ ],
+ "notes": "2개 사업 각각 한 대상. 강화온수 세대수 합계는 유형별 합 20+50+70으로 계산. 면적·사업규모는 기정/변경 열이 없고 변경내역이 대표자·사업기간이라 before=after. 서울노원은 기숙사 1개동."
+}

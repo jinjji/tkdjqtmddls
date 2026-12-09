@@ -1,0 +1,31 @@
+{
+ "district_label": "보령웅천",
+ "rows": [
+  {
+   "content_id": "I0000000000000001627361060683000",
+   "notice_no": "국토교통부고시 제2021-988호",
+   "date": "2021-07-30",
+   "event_type": "변경승인",
+   "district_label": "보령웅천",
+   "block": "",
+   "project_name": "보령웅천지구 마을정비형 공공주택사업",
+   "project_discriminator": "",
+   "location": "충청남도 보령시 웅천읍 대창리 975번지 일원",
+   "units_before": 100,
+   "units_after": 100,
+   "units_by_type": "행복주택 80 / 국민임대 20",
+   "housing_types": "행복주택 / 국민임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 4767,
+   "project_area_after": 4739.4,
+   "site_area_before": 4589,
+   "site_area_after": 4739.4,
+   "floor_area_before": 4755.62,
+   "floor_area_after": 4717.82
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "content_id": "00000000000000001514855170600000",
+ "notice_no": "국토교통부고시 제2017-961호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "청주개신",
+   "block": null,
+   "project_name": "청주개신 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "충청북도 청주시 서원구 사창동 380-1 일원 (국립 충북대학교 개신캠퍼스 내)",
+    "lines": [
+     22
+    ],
+    "quote": "대 지 위 치 : 충청북도 청주시 서원구 사창동 380-1 일원 (국립 충북대학교 개신캠퍼스 내)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 4432.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "사 업 면 적 : 4,432.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 4382.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "대 지 면 적 : 4,382.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 4733.62,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "연 면 적 : 4,733.62m2"
+   },
+   "units": {
+    "before": null,
+    "after": 150,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 150
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 1,
+    "lines": [
+     26
+    ],
+    "quote": "사 업 규 모 : 아파트 1개동 150세대(행복주택 9층), 부대.복리시설 및 교육연구지원시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "2017. 12. ~ 2021. 12."
+    },
+    "사업비": "13,098,907천원"
+   }
+  }
+ ],
+ "notes": "블록 없음. 별첨1~3(도시관리계획 등)은 키워드로 확인했으며 별도 사업 대상 없음."
+}

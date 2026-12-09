@@ -1,0 +1,194 @@
+{
+ "content_id": "I0000000000000001742259872017000",
+ "notice_no": "국토교통부고시 제2025-139호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "동해천곡",
+   "block": null,
+   "project_name": "동해천곡 고령자복지주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 동해시 천곡동 산6번지 일원",
+    "after": "강원도 동해시 천곡동 산6번지 일원",
+    "lines": [
+     21,
+     23,
+     25
+    ],
+    "quote": "강원도 동해시 고시일 고시일 천곡동 18,397 16,193 건설사업 산6번지 일원"
+   },
+   "project_area": {
+    "before": 18397,
+    "after": 18397,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "천곡동 18,397 16,193"
+   },
+   "site_area": {
+    "before": 16193,
+    "after": 16193,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "천곡동 18,397 16,193"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 402,
+    "after": 402,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "after": 202,
+      "before": 202
+     },
+     {
+      "type": "행복주택",
+      "after": 200,
+      "before": 200
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     19,
+     22,
+     24
+    ],
+    "quote": "아파트 4개동 이한준 고령자 (영구202호, 행복주택 복지주택 200호, 15층이하), ∼ ∼",
+    "computed": true,
+    "computed_from": "202+200"
+   },
+   "housing_types": [
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2025.03.",
+     "after": "사업승인 고시일∼2027.06."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "이한준",
+      "after": "좌동"
+     },
+     "동해시": {
+      "before": "심규언",
+      "after": "좌동"
+     }
+    },
+    "변경내역": "사업기간 변경",
+    "공동시행자": "LH, 동해시"
+   }
+  },
+  {
+   "district_label": "인제서화",
+   "block": null,
+   "project_name": "인제서화 고령자복지주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 인제군 서화면 천도리 586, 586-7번지 일원",
+    "after": "강원도 인제군 서화면 천도리 586, 586-7번지 일원",
+    "lines": [
+     31,
+     34,
+     36,
+     38,
+     40
+    ],
+    "quote": "강원도 인제군 아파트 1개동 서화면 천도리 (영구임대 40세대, LH 고시일 고시일 586, 2,638 2,638 국민임대40세대, 좌동 586-7번지 11층이하) 및 일원 사회복지시설"
+   },
+   "project_area": {
+    "before": 2638,
+    "after": 2638,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "586, 2,638 2,638 국민임대40세대, 좌동"
+   },
+   "site_area": {
+    "before": 2638,
+    "after": 2638,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "586, 2,638 2,638 국민임대40세대, 좌동"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "after": 40,
+      "before": 40
+     },
+     {
+      "type": "국민임대",
+      "after": 40,
+      "before": 40
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     31,
+     34,
+     36
+    ],
+    "quote": "강원도 인제군 아파트 1개동 서화면 천도리 (영구임대 40세대, LH 고시일 고시일 586, 2,638 2,638 국민임대40세대, 좌동",
+    "computed": true,
+    "computed_from": "40+40"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2025.05.",
+     "after": "사업승인 고시일∼2027.06."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "이한준",
+      "after": "좌동"
+     }
+    },
+    "변경내역": "사업기간 변경",
+    "기타시설": "사회복지시설"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 세대수 합계는 유형별 합으로 계산(동해천곡 202+200, 인제서화 40+40). 동해천곡 유형 원문 표기는 '영구202호'."
+}

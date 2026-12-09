@@ -1,0 +1,99 @@
+{
+ "content_id": "I0000000000000001640908523049000",
+ "notice_no": "국토교통부고시 제2021-1528호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "위례",
+   "block": "A2-7BL",
+   "project_name": "위례 A2-7BL 위탁개발사업 공동주택 건설사업 (신혼희망, 군관사)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "서울특별시 송파구 거여동, 장지동, 경기도 성남시 수정구 창곡동, 복정동, 경기도 하남시 학암동, 감이동 일원 위례 택지개발 사업지구 내 A2-7BL",
+    "lines": [
+     16,
+     17,
+     18
+    ],
+    "quote": "서울특별시 송파구 거여동, 장지동, 경기도 성남시 수정구 창곡동, 복정동, 경기도 하남시 학암동, 감이동 일원 위례 택지개발 사업지구 내 A2-7BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 52722.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "ᄋ 사 업 면 적 : 52,722.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 52722.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "ᄋ 대 지 면 적 : 52,722.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 178661.2,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "ᄋ 연 : 178,661.20m2"
+   },
+   "units": {
+    "before": null,
+    "after": 1289,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택(신혼희망타운)",
+      "before": null,
+      "after": 199
+     },
+     {
+      "type": "공공분양(신혼희망타운)",
+      "before": null,
+      "after": 440
+     },
+     {
+      "type": "임대(군관사)",
+      "before": null,
+      "after": 650
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 22,
+    "lines": [
+     111,
+     113,
+     116,
+     119
+    ],
+    "quote": "기정 A2-7 60~85m2 52,722.0 1,289 변경 A2-7 60m2이하 199 60m2이하 52,722.0 440 60~85m2 650",
+    "computed": true,
+    "computed_from": "199+440+650"
+   },
+   "housing_types": [
+    "신혼희망타운",
+    "군관사"
+   ],
+   "prior_notice_no": null,
+   "other_facts": {
+    "사업기간": "사업승인고시일 ~ 2025. 12.",
+    "세대수 출처": "지구단위계획 별표3-3 A2-7 블록 행(기정 임대 1,289세대 → 변경 199+440+650)"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "사업개요에 세대수 없음(아파트 22개동만 기재). 세대수 합계는 유형별 합 199+440+650=1289로 계산(별표3-3의 A2-7 블록 변경 행, 기정 1,289와 동일). 기정 before는 신규 사업이라 null."
+}

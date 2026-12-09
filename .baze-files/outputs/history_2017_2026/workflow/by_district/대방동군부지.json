@@ -1,0 +1,31 @@
+{
+ "district_label": "대방동군부지",
+ "rows": [
+  {
+   "content_id": "I0000000000000001735027272800000",
+   "notice_no": "국토교통부고시 제2024-949호",
+   "date": "2024-12-31",
+   "event_type": "최초승인",
+   "district_label": "대방동군부지",
+   "block": "A-1BL",
+   "project_name": "대방동군부지 A-1BL 공공주택건설사업 (통합공공임대, 분양전환형 공공임대, 일반분양)",
+   "project_discriminator": "",
+   "location": "서울특별시 동작구 대방동 6번지 일원 (서울대방 공공주택지구 내 A-1BL)",
+   "units_before": "",
+   "units_after": 1326,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 43073,
+   "site_area_before": "",
+   "site_area_after": 43073,
+   "floor_area_before": "",
+   "floor_area_after": 167605.7
+  }
+ ]
+}

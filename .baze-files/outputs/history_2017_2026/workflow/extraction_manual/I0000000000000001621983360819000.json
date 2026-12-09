@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001621983360819000",
+ "notice_no": "국토교통부고시 제2021-824호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "안양박달",
+   "block": null,
+   "project_name": "안양박달 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "경기도 안양시 만안구 박달동 46-4 일원",
+    "after": "경기도 안양시 만안구 박달동 46-4 일원",
+    "lines": [
+     16,
+     17,
+     18
+    ],
+    "quote": "경기도 안양시 만안구 가. 대지위치 좌 동 박달동 46-4 일원"
+   },
+   "project_area": {
+    "before": 2009.8,
+    "after": 2009.9,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m2) 2,009.80 2,009.90 증 0.10"
+   },
+   "site_area": {
+    "before": 1170.8,
+    "after": 1170.8,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m2) 1,170.80 1,170.80"
+   },
+   "floor_area": {
+    "before": 5975.11,
+    "after": 5975.11,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "라. 연 면 적(m2) 5,975.11 5,975.11"
+   },
+   "units": {
+    "before": 22,
+    "after": 22,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 22,
+      "after": 22
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     29
+    ],
+    "quote": "아파트 1개동(행복주택 22세대, 5층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2019. 12. ∼ 2023. 01.",
+     "after": "2019. 12. ∼ 2023. 06."
+    },
+    "변경내역": "지적분할측량결과 사업면적 정정(증 0.10), 사업기간 변경"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "정정고시. 열 이름은 '이미 정'(기정)과 '변경'. 선행 고시번호는 본문에 명시 없음. 붙임(도시관리계획·토지명세)은 키워드로 확인."
+}

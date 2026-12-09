@@ -1,0 +1,31 @@
+{
+ "district_label": "양주회정 (양주신도시 옥정·회천)",
+ "rows": [
+  {
+   "content_id": "00000000000000001546560842809000",
+   "notice_no": "국토교통부고시 제2018-1002호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "양주회정 (양주신도시 옥정·회천)",
+   "block": "A-10(2)BL",
+   "project_name": "양주회정 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "경기도 양주시 회정동 일원 양주신도시(옥정·회천) 내 A-10(2)BL",
+   "units_before": "",
+   "units_after": 680,
+   "units_by_type": "행복주택 680",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 15980,
+   "site_area_before": "",
+   "site_area_after": 15980,
+   "floor_area_before": "",
+   "floor_area_after": 39540.93
+  }
+ ]
+}

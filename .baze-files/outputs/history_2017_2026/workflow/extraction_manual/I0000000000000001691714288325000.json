@@ -1,0 +1,161 @@
+{
+ "content_id": "I0000000000000001691714288325000",
+ "notice_no": "국토교통부고시 제2023-471호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "음성읍내",
+   "block": null,
+   "project_name": "음성읍내 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 음성군 음성읍 읍내리 613-12",
+    "after": "충청북도 음성군 음성읍 읍내리 613-12",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "충청북도 음성군 음성읍 읍내리 613-12"
+   },
+   "project_area": {
+    "before": 1601.2,
+    "after": 1601.2,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "1,601.20 1,601.20"
+   },
+   "site_area": {
+    "before": 1601.2,
+    "after": 1601.2,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "1,601.20 1,601.20"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 56,
+    "after": 56,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 56,
+      "after": 56
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": null,
+    "lines": [
+     14
+    ],
+    "quote": "•행복주택 56호(4~13층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업규모 기타": "도시재생시설(1~3층), 주거복합시설1동",
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "'2020.12.~'2023. 9.",
+     "after": "'2020.12~'2024. 1."
+    }
+   }
+  },
+  {
+   "district_label": "수원매산",
+   "block": null,
+   "project_name": "수원시 매산동 행정복지센터 복합개발사업 (행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 수원시 팔달구 매산로2가 40-30번지 일원",
+    "after": "경기도 수원시 팔달구 매산로2가 40-30번지 일원",
+    "lines": [
+     22,
+     24,
+     26
+    ],
+    "quote": "경기도 수원시 팔달구 매산로2가 40-30번지 일원"
+   },
+   "project_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "매산로2가 40-30번지 1,271.00 1,271.00"
+   },
+   "site_area": {
+    "before": 1271.0,
+    "after": 1271.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "매산로2가 40-30번지 1,271.00 1,271.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 58,
+    "after": 58,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 58,
+      "after": 58
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": null,
+    "lines": [
+     20
+    ],
+    "quote": "•행복주택 58호(5∼12층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업규모 기타": "근린생활시설(1층), 공공청사(행정복지센터2∼3층), 지역특화시설(4∼5층)",
+    "사업시행자 대표자": {
+     "before": "LH 장충모 / 수원시 염태영",
+     "after": "LH 이한준 / 수원시 이재준"
+    },
+    "사업시행기간": {
+     "before": "'2020.12.∼'2023. 7.",
+     "after": "'2020.12∼'2024.10."
+    }
+   }
+  }
+ ],
+ "notes": "2개 사업 각각 한 대상. 지구명 '수원매산'은 고시 제목 표기, 사업명칭은 원문 그대로. 면적·사업규모는 기정/변경 열이 없고 변경내역이 대표자명·사업기간이라 before=after. 사업면적은 복합시설 포함 사업 전체 값. 동수는 본문에 아파트 동수가 없어 비움."
+}

@@ -1,0 +1,76 @@
+{
+ "content_id": "00000000000000001514538711688000",
+ "notice_no": "국토교통부고시 제2017-947호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "장항성주",
+   "block": "1BL",
+   "project_name": "장항성주 마을정비형 공공주택사업",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "충청남도 서천군 장항읍 성주리 241-17번지 일원",
+    "unit": null,
+    "lines": [
+     21
+    ],
+    "quote": "대 지 위 치 : 충청남도 서천군 장항읍 성주리 241-17번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 9882.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "사 업 면 적 : 9,882.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 8920.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "대 지 면 적 : 8,920.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 4615.12,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "연 면 적 : 4,615.12m2"
+   },
+   "units": {
+    "before": null,
+    "after": 100,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": null,
+    "buildings_after": 2,
+    "lines": [
+     25
+    ],
+    "quote": "아파트 2개동(100세대, 5~8층)"
+   },
+   "housing_types": [
+    "마을정비형"
+   ],
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2020. 12.",
+    "사업비": "10,560,853천원"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "prior_notice_no": null,
+   "project_discriminator": null,
+   "resolution": null
+  }
+ ],
+ "notes": "최초승인이라 before 없음. 블록 1BL은 별첨 지구단위계획 표(줄 223 '1BL 8,920')에서 확인, 사업개요에는 블록 표기 없음. 유형은 마을정비형(주택유형 별도 미기재). 별첨은 키워드 확인."
+}

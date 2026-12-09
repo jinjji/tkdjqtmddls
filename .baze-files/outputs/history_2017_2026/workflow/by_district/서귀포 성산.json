@@ -1,0 +1,31 @@
+{
+ "district_label": "서귀포 성산",
+ "rows": [
+  {
+   "content_id": "00000000000000001484554098532000",
+   "notice_no": "국토교통부고시 제2017-43호",
+   "date": "2017-01-18",
+   "event_type": "변경승인",
+   "district_label": "서귀포 성산",
+   "block": "",
+   "project_name": "서귀포 성산 국민임대주택건설사업",
+   "project_discriminator": "",
+   "location": "제주특별자치도 서귀포시 성산읍 고성리 1141-1번지 일원",
+   "units_before": 346,
+   "units_after": 346,
+   "units_by_type": "국민임대 346",
+   "housing_types": "국민임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 27710.91,
+   "project_area_after": 27710.91,
+   "site_area_before": 25414.23,
+   "site_area_after": 25414.23,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "content_id": "00000000000000001576481870102000",
+ "notice_no": "국토교통부고시 제2019-750호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주금곡",
+   "block": null,
+   "project_name": "남양주 금곡.양정 행정복지센터 복합개발(행복주택)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "남양주시 금곡동 687-16 일원",
+    "lines": [
+     83
+    ],
+    "quote": "대 지 위 치 : 남양주시 금곡동 687-16 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 13520.7,
+    "unit": "㎡",
+    "lines": [
+     84
+    ],
+    "quote": "사 업 면 적 : 13,520.70m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 7859.0,
+    "unit": "㎡",
+    "lines": [
+     85
+    ],
+    "quote": "대 지 면 적 : 7,859.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 37510.11,
+    "unit": "㎡",
+    "lines": [
+     86
+    ],
+    "quote": "연 면 적 : 37,510.11m2"
+   },
+   "units": {
+    "before": null,
+    "after": 352,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 352
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 1,
+    "lines": [
+     87
+    ],
+    "quote": "아파트 1개동(행복352세대, 9층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2022. 06."
+    },
+    "사업비": "52,994,071천원(주택도시기금 16,786,880천원)"
+   }
+  }
+ ],
+ "notes": "자동 파서 units 4.0은 오류(동수 혼동 추정), 본문은 352세대. 원문 '행복352세대'로 표기. 토지 명세표 별첨은 키워드로 확인."
+}

@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001656391027057000",
+ "notice_no": "국토교통부고시 제2022-381호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "AA10-2BL",
+   "project_name": "인천검단 AA10-2BL 공공주택건설사업(국민임대, 영구임대)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "인천검단 택지개발지구 내 AA10-2BL",
+    "after": "인천검단 택지개발지구 내 AA10-2BL",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "quote": "인천검단 택지개발지구 내 AA10-2BL 좌 동"
+   },
+   "project_area": {
+    "before": 38625.0,
+    "after": 38625.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "나. 사업면적(m2) 38,625.00 좌 동"
+   },
+   "site_area": {
+    "before": 38625.0,
+    "after": 38625.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m2) 38,625.00 좌 동"
+   },
+   "floor_area": {
+    "before": 86476.74,
+    "after": 86567.69,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "라. 연 면 적(m2) 86,476.74 86,567.69 증 90.95"
+   },
+   "units": {
+    "before": 1152,
+    "after": 1152,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "854+298",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 854,
+      "after": 854
+     },
+     {
+      "type": "영구임대",
+      "before": 298,
+      "after": 298
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "아파트 6개동(국민임대 854세대, 영구임대 298세대, 24층 이하) 및 부대 복리시설"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1152,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "국민임대 854세대, 영구임대 298세대",
+    "old_csv_wrong_because": "기존 CSV 298은 영구임대만 적음. 자동값 1152가 국민임대 854+영구임대 298 합계로 맞음"
+   },
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 직무대행 장충모",
+     "after": "한국토지주택공사 사장 김현준"
+    },
+    "사업비·사업기간": "변경없음"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 854+298로 계산. 변경은 연면적(86,476.74 -> 86,567.69)과 시행자 대표자뿐, 세대수는 기정·변경 동일."
+}

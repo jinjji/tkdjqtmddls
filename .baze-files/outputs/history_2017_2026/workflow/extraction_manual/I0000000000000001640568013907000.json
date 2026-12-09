@@ -1,0 +1,92 @@
+{
+ "content_id": "I0000000000000001640568013907000",
+ "notice_no": "국토교통부고시 제2021-1443호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "합천핫들",
+   "block": null,
+   "project_name": "합천핫들 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 합천군 합천읍 합천리 428-1번지 일원",
+    "after": "경상남도 합천군 합천읍 합천리 428-1번지 일원",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "quote": "경상남도 합천군 합천읍 합천리 428-1번지 일원 좌 동"
+   },
+   "project_area": {
+    "before": 9901.0,
+    "after": 9900.9,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "사업면적(m2) 9,901.00 9,900.90 감 0.1m2"
+   },
+   "site_area": {
+    "before": 9901.0,
+    "after": 9900.9,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "대지면적(m2) 9,901.00 9,900.90 감 0.1m2"
+   },
+   "floor_area": {
+    "before": 9830.74,
+    "after": 9848.6,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "연 면 적(m2) 9,830.74 9,848.60 증 17.86m2"
+   },
+   "units": {
+    "before": 170,
+    "after": 170,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 130,
+      "after": 130
+     },
+     {
+      "type": "영구임대",
+      "before": 40,
+      "after": 40
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "아파트 3개동 (국민임대 130세대,영구임대 40세대, 4~8층)",
+    "computed": true,
+    "computed_from": "130+40"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "18,314,836천원",
+    "사업기간": "2016.12 ~ 2021.12"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 130+40으로 계산. 블록 없는 마을정비형 사업. 사업규모는 좌동."
+}

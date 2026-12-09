@@ -1,0 +1,31 @@
+{
+ "district_label": "용인김량장",
+ "rows": [
+  {
+   "content_id": "00000000000000001490774165172000",
+   "notice_no": "국토교통부고시 제2017-192호",
+   "date": "2017-03-31",
+   "event_type": "변경승인",
+   "district_label": "용인김량장",
+   "block": "",
+   "project_name": "용인김량장 공공주택(행복주택) 주택건설사업계획",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 76,
+   "units_after": 70,
+   "units_by_type": "행복주택 70",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 1147.9,
+   "project_area_after": 1147.9,
+   "site_area_before": 1147.9,
+   "site_area_after": 1147.9,
+   "floor_area_before": 4774.58,
+   "floor_area_after": 4529.43
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "content_id": "I0000000000000001620365867002000",
+ "notice_no": "국토교통부고시 제2021-693호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "공주금흥",
+   "project_name": "공주금흥 행복주택 건설사업",
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 공주시 금흥동 311-8번지 일원",
+    "after": "충청남도 공주시 금흥동 311-8번지 일원",
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "quote": "충청남도 공주시 금흥동 311-8번지 일원 좌 동"
+   },
+   "project_area": {
+    "before": 7795.4,
+    "after": 8706.56,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m2) 7,795.40 8,706.56 증 911.16"
+   },
+   "site_area": {
+    "before": 7795.4,
+    "after": 8405.75,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "다. 대지면적(m2) 7,795.40 8,405.75 증 610.35"
+   },
+   "floor_area": {
+    "before": 11716.83,
+    "after": 11716.83,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "라. 연 면 적(m2) 11,716.83 11,716.83"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "세대",
+    "lines": [
+     26
+    ],
+    "quote": "마. 사업규모 아파트 2개동(200호,11∼15층) 아파트 2개동(200호,12∼15층)",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2022.12",
+    "사업비": "28,571,439천원"
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null,
+   "block": null
+  }
+ ],
+ "notes": "사업개요 전체 읽음(기정 열은 '이미 정'으로 표기). 유형은 사업명 기준 행복주택. 붙임1·2는 키워드 확인."
+}

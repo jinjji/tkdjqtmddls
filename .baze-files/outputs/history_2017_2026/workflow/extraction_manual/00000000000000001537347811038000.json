@@ -1,0 +1,1600 @@
+{
+ "content_id": "00000000000000001537347811038000",
+ "notice_no": "국토교통부고시 제2018-263호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 24,
+ "targets": [
+  {
+   "district_label": "광주용산",
+   "block": "1-1BL",
+   "project_name": "광주용산 공공주택(행복주택, 국민임대) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주용산 도시개발사업지구 내 1-1BL",
+    "after": "광주용산 도시개발사업지구 내 1-1BL",
+    "lines": [
+     48
+    ],
+    "quote": "공공주택(행복주택, 광주용산 도시개발사업지구 내 1-1BL 16,911.00 16,911.00 264세대, 국민임대"
+   },
+   "project_area": {
+    "before": 16911.0,
+    "after": 16911.0,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "공공주택(행복주택, 광주용산 도시개발사업지구 내 1-1BL 16,911.00 16,911.00 264세대, 국민임대"
+   },
+   "site_area": {
+    "before": 16911.0,
+    "after": 16911.0,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "공공주택(행복주택, 광주용산 도시개발사업지구 내 1-1BL 16,911.00 16,911.00 264세대, 국민임대"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 528,
+    "after": 528,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 264,
+      "after": 264
+     },
+     {
+      "type": "국민임대",
+      "before": 264,
+      "after": 264
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     46,
+     48,
+     50
+    ],
+    "quote": "광주용산 아파트 3개동(행복주택 공공주택(행복주택, 광주용산 도시개발사업지구 내 1-1BL 16,911.00 16,911.00 264세대, 국민임대 국민임대) 건설사업 264세대) 및 부대복리시설",
+    "note": "합계 미기재, 유형별 합(264+264)으로 계산"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "광주우산",
+   "block": null,
+   "project_name": "광주하남(1)지구 광주우산 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 광산구 우산동 1599-1 일원",
+    "after": "광주광역시 광산구 우산동 1599-1 일원",
+    "lines": [
+     53
+    ],
+    "quote": "광주광역시 광산구 우산동 1599-1 일원 4,789.00 4,789.00"
+   },
+   "project_area": {
+    "before": 4789.0,
+    "after": 4789.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "광주광역시 광산구 우산동 1599-1 일원 4,789.00 4,789.00"
+   },
+   "site_area": {
+    "before": 4789.0,
+    "after": 4789.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "광주광역시 광산구 우산동 1599-1 일원 4,789.00 4,789.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 361,
+    "after": 361,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 361,
+      "after": 361
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     52,
+     54
+    ],
+    "quote": "광주우산 아파트 2개동(행복주택 '16.06. 공공주택(행복주택) 361세대) 및 부대복리시설 ∼‘19.08"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "대전목동(2)",
+   "block": null,
+   "project_name": "대전목동(2) 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대전광역시 중구 목동 363-3",
+    "after": "대전광역시 중구 목동 363-3",
+    "lines": [
+     58
+    ],
+    "quote": "공공주택(행복주택) 대전광역시 중구 목동 363-3 3,052.10 3,052.10"
+   },
+   "project_area": {
+    "before": 3052.1,
+    "after": 3052.1,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "공공주택(행복주택) 대전광역시 중구 목동 363-3 3,052.10 3,052.10"
+   },
+   "site_area": {
+    "before": 3052.1,
+    "after": 3052.1,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "공공주택(행복주택) 대전광역시 중구 목동 363-3 3,052.10 3,052.10"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 98,
+    "after": 98,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 98,
+      "after": 98
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     57,
+     59
+    ],
+    "quote": "아파트 1개동(행복주택 '16.05. 98세대) 및 부대복리시설 ∼'18.09."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "대전봉산",
+   "block": null,
+   "project_name": "대전봉산 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대전광역시 유성구 봉산동 302번지",
+    "after": "대전광역시 유성구 봉산동 302번지",
+    "lines": [
+     63
+    ],
+    "quote": "공공주택(행복주택) 대전광역시 유성구 봉산동 302번지 14,491.70 14,491.70"
+   },
+   "project_area": {
+    "before": 14491.7,
+    "after": 14491.7,
+    "unit": "㎡",
+    "lines": [
+     63
+    ],
+    "quote": "공공주택(행복주택) 대전광역시 유성구 봉산동 302번지 14,491.70 14,491.70"
+   },
+   "site_area": {
+    "before": 14491.7,
+    "after": 14491.7,
+    "unit": "㎡",
+    "lines": [
+     63
+    ],
+    "quote": "공공주택(행복주택) 대전광역시 유성구 봉산동 302번지 14,491.70 14,491.70"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 578,
+    "after": 578,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 578,
+      "after": 578
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     62,
+     64
+    ],
+    "quote": "아파트 3개동(행복주택 '16.05. 578세대) 및 부대복리시설 ∼'19.07."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "울산남구",
+   "block": null,
+   "project_name": "울산남구 H-1 공공주택(행복주택) 건설사업",
+   "project_discriminator": "H-1",
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산광역시 남구 야음동 370-6번지",
+    "after": "울산광역시 남구 야음동 370-6번지",
+    "lines": [
+     68
+    ],
+    "quote": "공공주택(행복주택) 울산광역시 남구 야음동 370-6번지 2,489.30 2,489.30"
+   },
+   "project_area": {
+    "before": 2489.3,
+    "after": 2489.3,
+    "unit": "㎡",
+    "lines": [
+     68
+    ],
+    "quote": "공공주택(행복주택) 울산광역시 남구 야음동 370-6번지 2,489.30 2,489.30"
+   },
+   "site_area": {
+    "before": 2489.3,
+    "after": 2489.3,
+    "unit": "㎡",
+    "lines": [
+     68
+    ],
+    "quote": "공공주택(행복주택) 울산광역시 남구 야음동 370-6번지 2,489.30 2,489.30"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 100,
+    "after": 100,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 100,
+      "after": 100
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     67,
+     69
+    ],
+    "quote": "아파트 1개동(행복주택 ‘15.12 100세대) 및 부대복리시설 ∼19.07"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "서울서초",
+   "block": null,
+   "project_name": "서울서초지구 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 서초구 서초동 1430-6번지",
+    "after": "서울특별시 서초구 서초동 1430-6번지",
+    "lines": [
+     73
+    ],
+    "quote": "공공주택(행복주택) 서울특별시 서초구 서초동 1430-6번지 604.30 604.30"
+   },
+   "project_area": {
+    "before": 604.3,
+    "after": 604.3,
+    "unit": "㎡",
+    "lines": [
+     73
+    ],
+    "quote": "공공주택(행복주택) 서울특별시 서초구 서초동 1430-6번지 604.30 604.30"
+   },
+   "site_area": {
+    "before": 604.3,
+    "after": 604.3,
+    "unit": "㎡",
+    "lines": [
+     73
+    ],
+    "quote": "공공주택(행복주택) 서울특별시 서초구 서초동 1430-6번지 604.30 604.30"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 32,
+    "after": 32,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 32,
+      "after": 32
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     72,
+     74
+    ],
+    "quote": "아파트 1개동(행복주택 ‘16.12 32세대) 및 부대복리시설 ∼21.06"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "세종서창",
+   "block": null,
+   "project_name": "세종서창 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 조치원읍 서창리 26-1번지 일원",
+    "after": "세종특별자치시 조치원읍 서창리 26-1번지 일원",
+    "lines": [
+     83
+    ],
+    "quote": "공공주택(행복주택) 세종특별자치시 조치원읍 서창리 26-1번지 일원 14,117.00 14,117.00"
+   },
+   "project_area": {
+    "before": 14117.0,
+    "after": 14117.0,
+    "unit": "㎡",
+    "lines": [
+     83
+    ],
+    "quote": "공공주택(행복주택) 세종특별자치시 조치원읍 서창리 26-1번지 일원 14,117.00 14,117.00"
+   },
+   "site_area": {
+    "before": 14117.0,
+    "after": 14117.0,
+    "unit": "㎡",
+    "lines": [
+     83
+    ],
+    "quote": "공공주택(행복주택) 세종특별자치시 조치원읍 서창리 26-1번지 일원 14,117.00 14,117.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 450,
+    "after": 450,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 450,
+      "after": 450
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     82,
+     84
+    ],
+    "quote": "아파트 4개동(행복주택 ‘15.09 450세대) 및 부대복리시설 ∼19.06"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "고양행신(2)",
+   "block": "A-4BL",
+   "project_name": "고양행신(2) 택지개발지구 내 A-4BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕양구 행신동 1064번지 고양행신2 택지개발지구 내 A-4BL",
+    "after": "경기도 고양시 덕양구 행신동 1064번지 고양행신2 택지개발지구 내 A-4BL",
+    "lines": [
+     88,
+     90
+    ],
+    "quote": "경기도 고양시 덕양구 행신동 1064번지 아파트 2개동(행복주택 '15.09 고양행신2 택지개발지구 내 A-4BL 276세대) 및 부대복리시설 ∼'19.03."
+   },
+   "project_area": {
+    "before": 6512.4,
+    "after": 6512.4,
+    "unit": "㎡",
+    "lines": [
+     89
+    ],
+    "quote": "A-4BL 6,512.40 6,512.40"
+   },
+   "site_area": {
+    "before": 6512.4,
+    "after": 6512.4,
+    "unit": "㎡",
+    "lines": [
+     89
+    ],
+    "quote": "A-4BL 6,512.40 6,512.40"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 276,
+    "after": 276,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 276,
+      "after": 276
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     88,
+     90
+    ],
+    "quote": "경기도 고양시 덕양구 행신동 1064번지 아파트 2개동(행복주택 '15.09 고양행신2 택지개발지구 내 A-4BL 276세대) 및 부대복리시설 ∼'19.03."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "부천옥길",
+   "block": "A4BL",
+   "project_name": "부천옥길 A4BL 공공주택(행복) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 부천시 소사구 범박동.옥길동.계수동 일원 부천옥길 공공주택지구 내 A4BL",
+    "after": "경기도 부천시 소사구 범박동.옥길동.계수동 일원 부천옥길 공공주택지구 내 A4BL",
+    "lines": [
+     93,
+     95,
+     97
+    ],
+    "quote": "부천옥길 A4BL 경기도 부천시 소사구 아파트 2개동(행복주택 공공주택(행복) 범박동.옥길동.계수동 일원 6,935.00 6,935.00 270세대) 및 건설사업 부천옥길 공공주택지구 내 A4BL 부대복리시설"
+   },
+   "project_area": {
+    "before": 6935.0,
+    "after": 6935.0,
+    "unit": "㎡",
+    "lines": [
+     95
+    ],
+    "quote": "공공주택(행복) 범박동.옥길동.계수동 일원 6,935.00 6,935.00 270세대) 및"
+   },
+   "site_area": {
+    "before": 6935.0,
+    "after": 6935.0,
+    "unit": "㎡",
+    "lines": [
+     95
+    ],
+    "quote": "공공주택(행복) 범박동.옥길동.계수동 일원 6,935.00 6,935.00 270세대) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 270,
+    "after": 270,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 270,
+      "after": 270
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     93,
+     95
+    ],
+    "quote": "부천옥길 A4BL 경기도 부천시 소사구 아파트 2개동(행복주택 공공주택(행복) 범박동.옥길동.계수동 일원 6,935.00 6,935.00 270세대) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "부천중동",
+   "block": null,
+   "project_name": "부천중동 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 부천시 원미구 중동 814번지",
+    "after": "경기도 부천시 원미구 중동 814번지",
+    "lines": [
+     100
+    ],
+    "quote": "공공주택(행복주택) 경기도 부천시 원미구 중동 814번지 790.50 790.50"
+   },
+   "project_area": {
+    "before": 790.5,
+    "after": 790.5,
+    "unit": "㎡",
+    "lines": [
+     100
+    ],
+    "quote": "공공주택(행복주택) 경기도 부천시 원미구 중동 814번지 790.50 790.50"
+   },
+   "site_area": {
+    "before": 790.5,
+    "after": 790.5,
+    "unit": "㎡",
+    "lines": [
+     100
+    ],
+    "quote": "공공주택(행복주택) 경기도 부천시 원미구 중동 814번지 790.50 790.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 26,
+    "after": 26,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 26,
+      "after": 26
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     99,
+     101
+    ],
+    "quote": "아파트 1개동(행복주택 ‘16.07 26세대) 및 부대복리시설 ∼‘19.02"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "영종하늘도시",
+   "block": "A-2BL",
+   "project_name": "영종하늘도시개발사업지구 내 A-2BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천시 중구 운서동,운남동,운북동 중산동 일원 영종하늘도시 개발사업지구 내 A-2BL",
+    "after": "인천시 중구 운서동,운남동,운북동 중산동 일원 영종하늘도시 개발사업지구 내 A-2BL",
+    "lines": [
+     105,
+     107
+    ],
+    "quote": "내 A-2BL 인천시 중구 운서동,운남동,운북동 중산동 일원 ‘16.08. 공공주택(행복주택) 영종하늘도시 개발사업지구 내 A-2BL ∼‘18.12."
+   },
+   "project_area": {
+    "before": 23581.0,
+    "after": 23581.0,
+    "unit": "㎡",
+    "lines": [
+     106
+    ],
+    "quote": "23,581.00 23,581.00 990세대) 및"
+   },
+   "site_area": {
+    "before": 23581.0,
+    "after": 23581.0,
+    "unit": "㎡",
+    "lines": [
+     106
+    ],
+    "quote": "23,581.00 23,581.00 990세대) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 990,
+    "after": 990,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 990,
+      "after": 990
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     104,
+     106
+    ],
+    "quote": "아파트5개동(행복주택 23,581.00 23,581.00 990세대) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S-12BL",
+   "project_name": "과천지식정보타운S-12BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구내 S12블록",
+    "after": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구내 S12블록",
+    "lines": [
+     110,
+     112,
+     114
+    ],
+    "quote": "과천지식정보타운S-12BL 경기도 과천시 갈현동, 문원동 일원 공공주택(행복주택) 과천지식정보타운 공공주택지구내 34,705.00 34,705.00 건설사업 S12블록"
+   },
+   "project_area": {
+    "before": 34705.0,
+    "after": 34705.0,
+    "unit": "㎡",
+    "lines": [
+     112
+    ],
+    "quote": "공공주택(행복주택) 과천지식정보타운 공공주택지구내 34,705.00 34,705.00"
+   },
+   "site_area": {
+    "before": 34705.0,
+    "after": 34705.0,
+    "unit": "㎡",
+    "lines": [
+     112
+    ],
+    "quote": "공공주택(행복주택) 과천지식정보타운 공공주택지구내 34,705.00 34,705.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1464,
+    "after": 1464,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1464,
+      "after": 1464
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     111,
+     113
+    ],
+    "quote": "아파트 6개동(행복주택 ‘14.12 1,464세대) 및 부대복리시설 ∼‘20.09"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "부산재송",
+   "block": null,
+   "project_name": "부산재송지구 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 해운대구 재송동 1160-13번지 일원",
+    "after": "부산광역시 해운대구 재송동 1160-13번지 일원",
+    "lines": [
+     116
+    ],
+    "quote": "공공주택(행복주택) 부산광역시 해운대구 재송동 1160-13번지 일원 828.70 796.10"
+   },
+   "project_area": {
+    "before": 828.7,
+    "after": 828.7,
+    "unit": "㎡",
+    "lines": [
+     116
+    ],
+    "quote": "공공주택(행복주택) 부산광역시 해운대구 재송동 1160-13번지 일원 828.70 796.10"
+   },
+   "site_area": {
+    "before": 796.1,
+    "after": 796.1,
+    "unit": "㎡",
+    "lines": [
+     116
+    ],
+    "quote": "공공주택(행복주택) 부산광역시 해운대구 재송동 1160-13번지 일원 828.70 796.10"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 35,
+    "after": 35,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 35,
+      "after": 35
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     115,
+     117
+    ],
+    "quote": "부산재송지구 아파트 1개동(행복주택 ‘16.07 35세대) 및 부대복리시설 ∼‘21.12"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "창원가포",
+   "block": "A-2BL",
+   "project_name": "창원가포 공공주택지구 내 A-2BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 창원시 마산합포구 가포동 일원 창원가포 공공주택지구 내 A-2BL",
+    "after": "경상남도 창원시 마산합포구 가포동 일원 창원가포 공공주택지구 내 A-2BL",
+    "lines": [
+     120,
+     122
+    ],
+    "quote": "공공주택지구 내 경상남도 창원시 마산합포구 가포동 일원 아파트 6개동 (공공분양 ‘15.12 A-2BL 창원가포 공공주택지구 내 A-2BL 420세대) 및 부대복리시설 ~‘22.06"
+   },
+   "project_area": {
+    "before": 18989.0,
+    "after": 18989.0,
+    "unit": "㎡",
+    "lines": [
+     121
+    ],
+    "quote": "18,989.00 18,782.00"
+   },
+   "site_area": {
+    "before": 18782.0,
+    "after": 18782.0,
+    "unit": "㎡",
+    "lines": [
+     121
+    ],
+    "quote": "18,989.00 18,782.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 420,
+    "after": 420,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 420,
+      "after": 420
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     120,
+     122
+    ],
+    "quote": "공공주택지구 내 경상남도 창원시 마산합포구 가포동 일원 아파트 6개동 (공공분양 ‘15.12 A-2BL 창원가포 공공주택지구 내 A-2BL 420세대) 및 부대복리시설 ~‘22.06"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "행정중심복합도시 4-1생활권",
+   "block": "M4BL",
+   "project_name": "행정중심복합도시 4-1생활권 M4BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 반곡동 소담 등 일원 행정중심복합도시 4-1생활권 내 M4BL",
+    "after": "세종특별자치시 반곡동 소담 등 일원 행정중심복합도시 4-1생활권 내 M4BL",
+    "lines": [
+     125,
+     127
+    ],
+    "quote": "세종특별자치시 반곡동 소담 등 일원 ‘13.12 행정중심복합도시 4-1생활권 내 M4BL ~‘22.12"
+   },
+   "project_area": {
+    "before": 37069.0,
+    "after": 37069.0,
+    "unit": "㎡",
+    "lines": [
+     126
+    ],
+    "quote": "4-1생활권 M4BL 37,069.00 36,699.57 292세대, 국민임대"
+   },
+   "site_area": {
+    "before": 36699.57,
+    "after": 36699.57,
+    "unit": "㎡",
+    "lines": [
+     126
+    ],
+    "quote": "4-1생활권 M4BL 37,069.00 36,699.57 292세대, 국민임대"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1032,
+    "after": 1032,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 292,
+      "after": 292
+     },
+     {
+      "type": "국민임대",
+      "before": 740,
+      "after": 740
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     124,
+     126,
+     128
+    ],
+    "quote": "행정중심복합도시 아파트 7개동(영구임대 4-1생활권 M4BL 37,069.00 36,699.57 292세대, 국민임대 공공주택건설사업 740세대) 및 부대복리시설",
+    "note": "합계 미기재, 유형별 합(292+740)으로 계산"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 반곡동, 금남면, 집현리 일원 행정중심복합도시 4-2생활권 내 M3BL",
+    "after": "세종특별자치시 반곡동, 금남면, 집현리 일원 행정중심복합도시 4-2생활권 내 M3BL",
+    "lines": [
+     129,
+     131,
+     133
+    ],
+    "quote": "행정중심복합도시 세종특별자치시 반곡동, 금남면, 집현리 아파트 5개동 (영구임대 4-2생활권 M3BL 일원 행정중심복합도시 4-2생활권 내 32,565.00 32,565.00 292세대, 국민임대 공공주택건설사업 M3BL 626세대) 및 부대복리시설"
+   },
+   "project_area": {
+    "before": 32565.0,
+    "after": 32565.0,
+    "unit": "㎡",
+    "lines": [
+     131
+    ],
+    "quote": "4-2생활권 M3BL 일원 행정중심복합도시 4-2생활권 내 32,565.00 32,565.00 292세대, 국민임대"
+   },
+   "site_area": {
+    "before": 32565.0,
+    "after": 32565.0,
+    "unit": "㎡",
+    "lines": [
+     131
+    ],
+    "quote": "4-2생활권 M3BL 일원 행정중심복합도시 4-2생활권 내 32,565.00 32,565.00 292세대, 국민임대"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 918,
+    "after": 918,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 292,
+      "after": 292
+     },
+     {
+      "type": "국민임대",
+      "before": 626,
+      "after": 626
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     129,
+     131,
+     133
+    ],
+    "quote": "행정중심복합도시 세종특별자치시 반곡동, 금남면, 집현리 아파트 5개동 (영구임대 4-2생활권 M3BL 일원 행정중심복합도시 4-2생활권 내 32,565.00 32,565.00 292세대, 국민임대 공공주택건설사업 M3BL 626세대) 및 부대복리시설",
+    "note": "합계 미기재, 유형별 합(292+626)으로 계산"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "시흥배곧",
+   "block": "B-1BL",
+   "project_name": "시흥배곧 도시개발 사업지구 B-1BL 공공주택건설사업(공공임대리츠)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 시흥시 정왕동 1772-6 일원 시흥배곧신도시 도시개발지구 내 B1BL",
+    "after": "경기도 시흥시 정왕동 1772-6 일원 시흥배곧신도시 도시개발지구 내 B1BL",
+    "lines": [
+     136,
+     138
+    ],
+    "quote": "사업지구 B-1BL 경기도 시흥시 정왕동 1772-6 일원 '16.06. 공공주택건설사업 시흥배곧신도시 도시개발지구 내 B1BL ∼'19.03."
+   },
+   "project_area": {
+    "before": 37529.0,
+    "after": 37529.0,
+    "unit": "㎡",
+    "lines": [
+     137
+    ],
+    "quote": "37,529.00 37,529.00 7개동(공공임대리츠"
+   },
+   "site_area": {
+    "before": 37529.0,
+    "after": 37529.0,
+    "unit": "㎡",
+    "lines": [
+     137
+    ],
+    "quote": "37,529.00 37,529.00 7개동(공공임대리츠"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 689,
+    "after": 689,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대리츠",
+      "before": 689,
+      "after": 689
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     135,
+     137,
+     139
+    ],
+    "quote": "아파트 37,529.00 37,529.00 7개동(공공임대리츠 689세대) 및 부대복리시설"
+   },
+   "housing_types": [
+    "공공임대리츠"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "시흥배곧",
+   "block": "B-5BL",
+   "project_name": "시흥배곧 도시개발 사업지구 B-5BL 공공주택건설사업(공공임대리츠)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 시흥시 정왕동 1772-1 일원 시흥배곧신도시 도시개발지구 내 B5BL",
+    "after": "경기도 시흥시 정왕동 1772-1 일원 시흥배곧신도시 도시개발지구 내 B5BL",
+    "lines": [
+     142,
+     144
+    ],
+    "quote": "사업지구 B-5BL 경기도 시흥시 정왕동 1772-1 일원 아파트 9개동(10년임대 '16.06. 공공주택건설사업 시흥배곧신도시 도시개발지구 내 B5BL 540세대) 및 부대복리시설 ∼'19.03."
+   },
+   "project_area": {
+    "before": 29843.0,
+    "after": 29843.0,
+    "unit": "㎡",
+    "lines": [
+     143
+    ],
+    "quote": "29,843.00 29,843.00"
+   },
+   "site_area": {
+    "before": 29843.0,
+    "after": 29843.0,
+    "unit": "㎡",
+    "lines": [
+     143
+    ],
+    "quote": "29,843.00 29,843.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 540,
+    "after": 540,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "10년임대",
+      "before": 540,
+      "after": 540
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     142,
+     144
+    ],
+    "quote": "사업지구 B-5BL 경기도 시흥시 정왕동 1772-1 일원 아파트 9개동(10년임대 '16.06. 공공주택건설사업 시흥배곧신도시 도시개발지구 내 B5BL 540세대) 및 부대복리시설 ∼'19.03."
+   },
+   "housing_types": [
+    "10년임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "화성비봉",
+   "block": "A-1BL",
+   "project_name": "화성비봉 A-1 공공주택",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 비봉면 심화리, 구포리 일원 화성비봉지구 A-1BL",
+    "after": "경기도 화성시 비봉면 심화리, 구포리 일원 화성비봉지구 A-1BL",
+    "lines": [
+     146,
+     148
+    ],
+    "quote": "화성비봉 A-1 경기도 화성시 비봉면 심화리, 구포리 일원 아파트 4개동 (국민임대 '14.12. 공공주택 화성비봉지구 A-1BL 714세대) 및 부대복리시설 ∼'22.12."
+   },
+   "project_area": {
+    "before": 27704.0,
+    "after": 27704.0,
+    "unit": "㎡",
+    "lines": [
+     147
+    ],
+    "quote": "27,704.00 27,704.00"
+   },
+   "site_area": {
+    "before": 27704.0,
+    "after": 27704.0,
+    "unit": "㎡",
+    "lines": [
+     147
+    ],
+    "quote": "27,704.00 27,704.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 714,
+    "after": 714,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 714,
+      "after": 714
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     146,
+     148
+    ],
+    "quote": "화성비봉 A-1 경기도 화성시 비봉면 심화리, 구포리 일원 아파트 4개동 (국민임대 '14.12. 공공주택 화성비봉지구 A-1BL 714세대) 및 부대복리시설 ∼'22.12."
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "화성비봉",
+   "block": "A-3BL",
+   "project_name": "화성비봉 A-3 공공주택",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 비봉면 삼화리,구포리 일원 화성비봉지구 A-3BL",
+    "after": "경기도 화성시 비봉면 삼화리,구포리 일원 화성비봉지구 A-3BL",
+    "lines": [
+     149,
+     151
+    ],
+    "quote": "화성비봉 A-3 경기도 화성시 비봉면 삼화리,구포리 일원 아파트 8개동(공공분양 '14.12 공공주택 화성비봉지구 A-3BL 984세대) 및 부대복리시설 ∼'22.12"
+   },
+   "project_area": {
+    "before": 46255.0,
+    "after": 46255.0,
+    "unit": "㎡",
+    "lines": [
+     150
+    ],
+    "quote": "46,255.00 46,255.00"
+   },
+   "site_area": {
+    "before": 46255.0,
+    "after": 46255.0,
+    "unit": "㎡",
+    "lines": [
+     150
+    ],
+    "quote": "46,255.00 46,255.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 984,
+    "after": 984,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 984,
+      "after": 984
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     149,
+     151
+    ],
+    "quote": "화성비봉 A-3 경기도 화성시 비봉면 삼화리,구포리 일원 아파트 8개동(공공분양 '14.12 공공주택 화성비봉지구 A-3BL 984세대) 및 부대복리시설 ∼'22.12"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "강릉유천",
+   "block": "A-2BL",
+   "project_name": "강릉유천 공공주택지구 내 A-2BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 A-2BL",
+    "after": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 A-2BL",
+    "lines": [
+     153,
+     155
+    ],
+    "quote": "공공주택지구 내 강원도 강릉시 유천동, 홍제동, 교동 일원 13개동(10년임대,공공분양 '13.06. A-2BL 강릉유천 공공주택지구 내 A-2BL 1,144세대) 및 ∼'19.01"
+   },
+   "project_area": {
+    "before": 58272.2,
+    "after": 58272.2,
+    "unit": "㎡",
+    "lines": [
+     154
+    ],
+    "quote": "58,272.20 58,047.20"
+   },
+   "site_area": {
+    "before": 58047.2,
+    "after": 58047.2,
+    "unit": "㎡",
+    "lines": [
+     154
+    ],
+    "quote": "58,272.20 58,047.20"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1144,
+    "after": 1144,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "10년임대,공공분양",
+      "before": 1144,
+      "after": 1144
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     152,
+     153,
+     155
+    ],
+    "quote": "강릉유천 아파트 공공주택지구 내 강원도 강릉시 유천동, 홍제동, 교동 일원 13개동(10년임대,공공분양 '13.06. A-2BL 강릉유천 공공주택지구 내 A-2BL 1,144세대) 및 ∼'19.01",
+    "note": "10년임대·공공분양 유형별 내역 미기재, 합계 1,144세대만 기재"
+   },
+   "housing_types": [
+    "10년임대",
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "대구금호",
+   "block": "B-1BL",
+   "project_name": "대구금호 택지개발사업지구 내 B-1BL 공공주택건설사업(공공임대리츠)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구광역시 북구 사수동 803번지 금호 택지개발사업지구 내 B-1BL",
+    "after": "대구광역시 북구 사수동 803번지 금호 택지개발사업지구 내 B-1BL",
+    "lines": [
+     159,
+     161
+    ],
+    "quote": "사업지구 내 B-1BL 대구광역시 북구 사수동 803번지 금호 ‘15.12 공공주택건설사업 택지개발사업지구 내 B-1BL ~’18.08"
+   },
+   "project_area": {
+    "before": 47461.3,
+    "after": 47461.3,
+    "unit": "㎡",
+    "lines": [
+     160
+    ],
+    "quote": "47,461.30 47,461.30 8개동(공공임대리츠"
+   },
+   "site_area": {
+    "before": 47461.3,
+    "after": 47461.3,
+    "unit": "㎡",
+    "lines": [
+     160
+    ],
+    "quote": "47,461.30 47,461.30 8개동(공공임대리츠"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 904,
+    "after": 904,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대리츠",
+      "before": 904,
+      "after": 904
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     158,
+     160,
+     162
+    ],
+    "quote": "아파트 47,461.30 47,461.30 8개동(공공임대리츠 904세대) 및 부대복리시설"
+   },
+   "housing_types": [
+    "공공임대리츠"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "청송각산",
+   "block": null,
+   "project_name": "청송각산 공공주택지구 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경북 청송군 진보면 각산리 622-21 일원",
+    "after": "경북 청송군 진보면 각산리 622-21 일원",
+    "lines": [
+     166
+    ],
+    "quote": "공공주택지구 경북 청송군 진보면 각산리 622-21 일원 8,604.00 8,604.00 2개동(국민·영구임대"
+   },
+   "project_area": {
+    "before": 8604.0,
+    "after": 8604.0,
+    "unit": "㎡",
+    "lines": [
+     166
+    ],
+    "quote": "공공주택지구 경북 청송군 진보면 각산리 622-21 일원 8,604.00 8,604.00 2개동(국민·영구임대"
+   },
+   "site_area": {
+    "before": 8604.0,
+    "after": 8604.0,
+    "unit": "㎡",
+    "lines": [
+     166
+    ],
+    "quote": "공공주택지구 경북 청송군 진보면 각산리 622-21 일원 8,604.00 8,604.00 2개동(국민·영구임대"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 100,
+    "after": 100,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민·영구임대",
+      "before": 100,
+      "after": 100
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     164,
+     166,
+     168
+    ],
+    "quote": "청송각산 아파트 공공주택지구 경북 청송군 진보면 각산리 622-21 일원 8,604.00 8,604.00 2개동(국민·영구임대 공공주택건설사업 100세대) 및 부대복리시설",
+    "note": "국민·영구임대 유형별 내역 미기재, 합계 100세대만 기재"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  },
+  {
+   "district_label": "제천강저",
+   "block": "B-2BL",
+   "project_name": "제천강저 국민임대주택단지 예정지구 B-2BL(공공임대리츠)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 제천시 강저동, 명지동, 영천동 일원 제천강저지구 내 B-2BL",
+    "after": "충청북도 제천시 강저동, 명지동, 영천동 일원 제천강저지구 내 B-2BL",
+    "lines": [
+     170,
+     173
+    ],
+    "quote": "충청북도 제천시 강저동, 명지동, 영천동 아파트 예정지구 B-2BL 일원 제천강저지구 내 B-2BL ~’18.11"
+   },
+   "project_area": {
+    "before": 35272.9,
+    "after": 35272.9,
+    "unit": "㎡",
+    "lines": [
+     172
+    ],
+    "quote": "35,272.90 35,272.90 5개동(공공임대리츠"
+   },
+   "site_area": {
+    "before": 35272.9,
+    "after": 35272.9,
+    "unit": "㎡",
+    "lines": [
+     172
+    ],
+    "quote": "35,272.90 35,272.90 5개동(공공임대리츠"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 565,
+    "after": 565,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대리츠",
+      "before": 565,
+      "after": 565
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     170,
+     172,
+     174
+    ],
+    "quote": "충청북도 제천시 강저동, 명지동, 영천동 아파트 35,272.90 35,272.90 5개동(공공임대리츠 565세대) 및 부대복리시설"
+   },
+   "housing_types": [
+    "공공임대리츠"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "변경승인(사업시행기간 조정). 표에는 한 값만 있고 '※ 변경내역 : 사업시행기간 조정.'(176행)이므로 면적·세대수·동수 before=after로 적음. 본문이 '24개 블록'이라 하고 표 행도 24개로 대상 24건. 광주용산·M4BL·M3BL 세대수 합계는 본문에 없어 유형별 합으로 계산함. 시흥배곧 B-1BL·B-5BL, 화성비봉 A-1·A-3BL은 같은 지구 다른 블록으로 분리. 시행자 한국토지주택공사(39행). 80행은 관보 쪽 머리글(본문 아님). 사업시행기간은 표 오른쪽 열(변경 후 기간만 기재).",
+ "common_facts": {
+  "implementer": "한국토지주택공사 사장 박상우",
+  "change": "사업시행기간 조정"
+ }
+}

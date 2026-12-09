@@ -1,0 +1,85 @@
+{
+ "content_id": "00000000000000001485411586219000",
+ "notice_no": "국토교통부고시 제2017-82호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고양지축",
+   "block": "A-3BL",
+   "project_name": "고양지축 공공주택지구 내 A-3BL(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕양구 지축동 일원",
+    "after": "경기도 고양시 덕양구 지축동 일원",
+    "lines": [
+     70
+    ],
+    "quote": "경기도 고양시 덕양구 지축동 일원 좌동"
+   },
+   "project_area": {
+    "before": 22256.0,
+    "after": 22256.0,
+    "unit": "㎡",
+    "lines": [
+     79
+    ],
+    "quote": "22,256.00 좌동"
+   },
+   "site_area": {
+    "before": 22256.0,
+    "after": 22256.0,
+    "unit": "㎡",
+    "lines": [
+     83
+    ],
+    "quote": "22,256.00 좌동"
+   },
+   "floor_area": {
+    "before": 51413.24,
+    "after": 51253.28,
+    "unit": "㎡",
+    "lines": [
+     87
+    ],
+    "quote": "51,413.24 감 51,253.28 159.96"
+   },
+   "units": {
+    "before": 890,
+    "after": 890,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 890,
+      "after": 890
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     92,
+     93
+    ],
+    "quote": "아파트 개동 행복주택 세대 아파트 개동 행복주택 세대 증 개층 4 ( 890 , 4 ( 890 ,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "2015. 01. ~ 2019. 06.",
+    "층수": {
+     "before": "16~19층",
+     "after": "16~20층"
+    }
+   }
+  }
+ ],
+ "notes": "표 글자가 깨져 있으나 890세대, 4개동 확인. 층수 16~19→16~20 증 1개층."
+}

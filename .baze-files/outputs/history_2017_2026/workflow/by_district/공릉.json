@@ -1,0 +1,31 @@
+{
+ "district_label": "공릉",
+ "rows": [
+  {
+   "content_id": "00000000000000001503037160731000",
+   "notice_no": "국토교통부고시 제2017-555호",
+   "date": "2017-08-22",
+   "event_type": "변경승인",
+   "district_label": "공릉",
+   "block": "",
+   "project_name": "공릉 공공주택지구 내 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 100,
+   "units_after": 100,
+   "units_by_type": "행복주택 100",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 2834.6,
+   "project_area_after": 2834.6,
+   "site_area_before": 2834.6,
+   "site_area_after": 2834.6,
+   "floor_area_before": 5825.03,
+   "floor_area_after": 6045.31
+  }
+ ]
+}

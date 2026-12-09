@@ -1,0 +1,244 @@
+{
+ "content_id": "I0000000000000001752651949881000",
+ "notice_no": "국토교통부고시 제2025-399호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "인천부평",
+   "block": null,
+   "project_name": "인천부평 도시재생뉴딜 복합개발사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 부평구 부평동 65-17번지 일원",
+    "after": "인천광역시 부평구 부평동 65-17번지 일원",
+    "lines": [
+     15,
+     17,
+     19
+    ],
+    "quote": "인천광역시 부평구 부평동 65-17번지 일원"
+   },
+   "project_area": {
+    "before": 8494.0,
+    "after": 8494.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "부평동 65-17번지 8,494.00 8,494.00"
+   },
+   "site_area": {
+    "before": 8494.0,
+    "after": 8494.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "부평동 65-17번지 8,494.00 8,494.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 350,
+    "after": 350,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 350,
+      "after": 350
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     15,
+     16,
+     18
+    ],
+    "quote": "아파트 2개동(행복주택 350세대, 3층~19층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 사장 김현준 / 부평구청장 차준택",
+     "after": "LH 사장 이한준 / 부평구청장 차준택(좌동)"
+    },
+    "사업기간": {
+     "before": "'21.12.~'25.06.",
+     "after": "'21.12.~'27.12."
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "부천괴안",
+   "block": "A-1BL",
+   "project_name": "부천괴안 A-1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 부천시 부천괴안 공공주택지구 내 A-1BL",
+    "after": "경기도 부천시 부천괴안 공공주택지구 내 A-1BL",
+    "lines": [
+     23,
+     25,
+     27,
+     29
+    ],
+    "quote": "경기도 부천시 부천괴안 공공주택지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 11744.0,
+    "after": 11744.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "공공주택 건설사업 11,744.00 11,744.00"
+   },
+   "site_area": {
+    "before": 11744.0,
+    "after": 11744.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "공공주택 건설사업 11,744.00 11,744.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 499,
+    "after": 499,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 499,
+      "after": 499
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     23,
+     25,
+     27
+    ],
+    "quote": "아파트 3개동(행복주택 499세대, 13~19층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 사장 김현준",
+     "after": "LH 사장 이한준"
+    },
+    "사업기간": {
+     "before": "'20.01.~'25.06.",
+     "after": "'20.01.~'27.12."
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "인천산곡",
+   "block": null,
+   "project_name": "인천산곡 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 부평구 산곡동 70-8번지 외 2필지",
+    "after": "인천광역시 부평구 산곡동 70-8번지 외 2필지",
+    "lines": [
+     32,
+     34,
+     36
+    ],
+    "quote": "인천광역시 부평구 산곡동 70-8번지 외 2필지"
+   },
+   "project_area": {
+    "before": 9887.3,
+    "after": 9887.3,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "산곡동 70-8번지 외 9,887.30 9,839.30"
+   },
+   "site_area": {
+    "before": 9839.3,
+    "after": 9839.3,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "산곡동 70-8번지 외 9,887.30 9,839.30"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 400,
+    "after": 400,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 400,
+      "after": 400
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "아파트 3개동 (행복주택 400세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 사장 김현준",
+     "after": "LH 사장 이한준"
+    },
+    "사업기간": {
+     "before": "'16.12.~'25.12.",
+     "after": "'16.12.~'26.11."
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "본문 3개 사업 각각 한 대상. 사업면적·대지면적·사업규모는 기정/변경 열이 없고 변경내역이 대표자 성명·사업기간뿐이므로 before=after로 적음."
+}

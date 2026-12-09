@@ -1,0 +1,1131 @@
+{
+ "content_id": "00000000000000001513822556971000",
+ "notice_no": "국토교통부고시 제2017-744호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 16,
+ "targets": [
+  {
+   "district_label": "인천영종하늘도시",
+   "block": "A10BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A10BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시내 A10BL",
+    "after": "인천광역시 중구 중산동 일원 영종하늘도시내 A10BL",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        43,963.00 43,963.00 (공공분양 602세대) 및    ‘12.12 A10BL       영종하늘도시내 A10BL                                부대복리시설        ~‘22.03"
+   },
+   "project_area": {
+    "before": 43963.0,
+    "after": 43963.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        43,963.00 43,963.00 (공공분양 602세대) 및    ‘12.12"
+   },
+   "site_area": {
+    "before": 43963.0,
+    "after": 43963.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        43,963.00 43,963.00 (공공분양 602세대) 및    ‘12.12"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 602,
+    "after": 602,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 602,
+      "after": 602
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "인천영종하늘도시                                                   아파트 7개동 공공주택지구 내     인천광역시 중구 중산동 일원        43,963.00 43,963.00 (공공분양 602세대) 및    ‘12.12"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": "‘12.12~‘22.03"
+   }
+  },
+  {
+   "district_label": "인천영종하늘도시",
+   "block": "A24BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A24BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시내 A24BL",
+    "after": "인천광역시 중구 중산동 일원 영종하늘도시내 A24BL",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        46,631.00 46,631.00 (공공분양 638세대) 및   ‘12.12 A24BL       영종하늘도시내 A24BL                                부대복리시설        ~‘22.03"
+   },
+   "project_area": {
+    "before": 46631.0,
+    "after": 46631.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        46,631.00 46,631.00 (공공분양 638세대) 및   ‘12.12"
+   },
+   "site_area": {
+    "before": 46631.0,
+    "after": 46631.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        46,631.00 46,631.00 (공공분양 638세대) 및   ‘12.12"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 638,
+    "after": 638,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 638,
+      "after": 638
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "인천영종하늘도시                                                   아파트 8개동 공공주택지구 내     인천광역시 중구 중산동 일원        46,631.00 46,631.00 (공공분양 638세대) 및   ‘12.12"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": "‘12.12~‘22.03"
+   }
+  },
+  {
+   "district_label": "인천영종하늘도시",
+   "block": "A40BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A40BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시내 A40BL",
+    "after": "인천광역시 중구 중산동 일원 영종하늘도시내 A40BL",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        63,271.00 63,271.00 (공공분양 860세대) 및   ‘12.12 A40BL       영종하늘도시내 A40BL                                부대복리시설        ~‘21.03"
+   },
+   "project_area": {
+    "before": 63271.0,
+    "after": 63271.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        63,271.00 63,271.00 (공공분양 860세대) 및   ‘12.12"
+   },
+   "site_area": {
+    "before": 63271.0,
+    "after": 63271.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        63,271.00 63,271.00 (공공분양 860세대) 및   ‘12.12"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 860,
+    "after": 860,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 860,
+      "after": 860
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "인천영종하늘도시                                                  아파트 11개동 공공주택지구 내     인천광역시 중구 중산동 일원        63,271.00 63,271.00 (공공분양 860세대) 및   ‘12.12"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": "‘12.12~‘21.03"
+   }
+  },
+  {
+   "district_label": "인천영종하늘도시",
+   "block": "A42BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A42BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시내 A42BL",
+    "after": "인천광역시 중구 중산동 일원 영종하늘도시내 A42BL",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        50,700.00 50,700.00 (공공분양 914세대) 및   ‘12.12 A42BL       영종하늘도시내 A42BL                                부대복리시설        ~‘21.03"
+   },
+   "project_area": {
+    "before": 50700.0,
+    "after": 50700.0,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        50,700.00 50,700.00 (공공분양 914세대) 및   ‘12.12"
+   },
+   "site_area": {
+    "before": 50700.0,
+    "after": 50700.0,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        50,700.00 50,700.00 (공공분양 914세대) 및   ‘12.12"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 914,
+    "after": 914,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 914,
+      "after": 914
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "인천영종하늘도시                                                   아파트 7개동 공공주택지구 내     인천광역시 중구 중산동 일원        50,700.00 50,700.00 (공공분양 914세대) 및   ‘12.12"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": "‘12.12~‘21.03"
+   }
+  },
+  {
+   "district_label": "인천영종하늘도시",
+   "block": "A62BL",
+   "project_name": "인천영종하늘도시 공공주택지구 내 A62BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 중산동 일원 영종하늘도시내 A62BL",
+    "after": "인천광역시 중구 중산동 일원 영종하늘도시내 A62BL",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        58,316.00 58,316.00 (공공분양 792세대) 및   ‘12.12 A62BL       영종하늘도시내 A62BL                                부대복리시설        ~‘22.03"
+   },
+   "project_area": {
+    "before": 58316.0,
+    "after": 58316.0,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        58,316.00 58,316.00 (공공분양 792세대) 및   ‘12.12"
+   },
+   "site_area": {
+    "before": 58316.0,
+    "after": 58316.0,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "공공주택지구 내     인천광역시 중구 중산동 일원        58,316.00 58,316.00 (공공분양 792세대) 및   ‘12.12"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 792,
+    "after": 792,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 792,
+      "after": 792
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "인천영종하늘도시                                                  아파트 11개동 공공주택지구 내     인천광역시 중구 중산동 일원        58,316.00 58,316.00 (공공분양 792세대) 및   ‘12.12"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": "‘12.12~‘22.03"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S2BL",
+   "project_name": "과천지식정보타운 공공주택지구 내 S2BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S2BL",
+    "after": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S2BL",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 33,004.00                     아파트 6개동 공공주택지구 내 S2BL 과천지식정보타운  공공주택지구 내 S2BL             33,004.00 (공공임대 766세대) 및 ~‘‘122.0.1027"
+   },
+   "project_area": {
+    "before": 33004.0,
+    "after": 33004.0,
+    "unit": "㎡",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 33,004.00                     아파트 6개동 공공주택지구 내 S2BL 과천지식정보타운  공공주택지구 내 S2BL             33,004.00 (공공임대 766세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 33004.0,
+    "after": 33004.0,
+    "unit": "㎡",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 33,004.00                     아파트 6개동 공공주택지구 내 S2BL 과천지식정보타운  공공주택지구 내 S2BL             33,004.00 (공공임대 766세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 766,
+    "after": 766,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": 766,
+      "after": 766
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 33,004.00                     아파트 6개동 공공주택지구 내 S2BL 과천지식정보타운  공공주택지구 내 S2BL             33,004.00 (공공임대 766세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S6BL",
+   "project_name": "과천지식정보타운 공공주택지구 내 S6BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S6BL",
+    "after": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S6BL",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 40,576.00                     아파트 6개동 공공주택지구 내 S6BL 과천지식정보타운  공공주택지구 내 S6BL             40,576.00 (공공분양 888세대) 및 ~‘‘122.0.1027"
+   },
+   "project_area": {
+    "before": 40576.0,
+    "after": 40576.0,
+    "unit": "㎡",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 40,576.00                     아파트 6개동 공공주택지구 내 S6BL 과천지식정보타운  공공주택지구 내 S6BL             40,576.00 (공공분양 888세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 40576.0,
+    "after": 40576.0,
+    "unit": "㎡",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 40,576.00                     아파트 6개동 공공주택지구 내 S6BL 과천지식정보타운  공공주택지구 내 S6BL             40,576.00 (공공분양 888세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 888,
+    "after": 888,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 888,
+      "after": 888
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 40,576.00                     아파트 6개동 공공주택지구 내 S6BL 과천지식정보타운  공공주택지구 내 S6BL             40,576.00 (공공분양 888세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S7BL",
+   "project_name": "과천지식정보타운 공공주택지구 내 S7BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S7BL",
+    "after": "경기도 과천시 갈현동, 문원동 일원 과천지식정보타운 공공주택지구 내 S7BL",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 30,618.00                     아파트 6개동 공공주택지구 내 S7BL 과천지식정보타운  공공주택지구 내 S7BL             30,618.00 (공공분양 674세대) 및 ~‘‘122.0.1027"
+   },
+   "project_area": {
+    "before": 30618.0,
+    "after": 30618.0,
+    "unit": "㎡",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 30,618.00                     아파트 6개동 공공주택지구 내 S7BL 과천지식정보타운  공공주택지구 내 S7BL             30,618.00 (공공분양 674세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 30618.0,
+    "after": 30618.0,
+    "unit": "㎡",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 30,618.00                     아파트 6개동 공공주택지구 내 S7BL 과천지식정보타운  공공주택지구 내 S7BL             30,618.00 (공공분양 674세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 674,
+    "after": 674,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 674,
+      "after": 674
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "과천지식정보타운      경기도 과천시 갈현동, 문원동 일원 30,618.00                     아파트 6개동 공공주택지구 내 S7BL 과천지식정보타운  공공주택지구 내 S7BL             30,618.00 (공공분양 674세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "안성아양",
+   "block": "B-1BL",
+   "project_name": "안성아양 택지개발지구 내 B-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 안성시 옥산동 아양동 석정동 일원 안성아양 택지개발지구 내 B-1BL",
+    "after": "경기도 안성시 옥산동 아양동 석정동 일원 안성아양 택지개발지구 내 B-1BL",
+    "lines": [
+     61,
+     62,
+     63
+    ],
+    "quote": "안성아양                                                          아파트 5개동 택지개발지구 내 경기도 안성시 옥산동 아양동 석정동 일원 38,621.00        38,621.00 (공공분양 638세대) 및 ~‘‘122.0.1027 B-1BL       안성아양 택지개발지구 내 B-1BL                              부대복리시설"
+   },
+   "project_area": {
+    "before": 38621.0,
+    "after": 38621.0,
+    "unit": "㎡",
+    "lines": [
+     62
+    ],
+    "quote": "택지개발지구 내 경기도 안성시 옥산동 아양동 석정동 일원 38,621.00        38,621.00 (공공분양 638세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 38621.0,
+    "after": 38621.0,
+    "unit": "㎡",
+    "lines": [
+     62
+    ],
+    "quote": "택지개발지구 내 경기도 안성시 옥산동 아양동 석정동 일원 38,621.00        38,621.00 (공공분양 638세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 638,
+    "after": 638,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 638,
+      "after": 638
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "안성아양                                                          아파트 5개동 택지개발지구 내 경기도 안성시 옥산동 아양동 석정동 일원 38,621.00        38,621.00 (공공분양 638세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "평택고덕국제화지구",
+   "block": "A-1BL",
+   "project_name": "평택고덕국제화지구 내 A-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 평택시 서정동, 장당동, 고덕면 일원 평택고덕국제화계획지구 내 A-1BL",
+    "after": "경기도 평택시 서정동, 장당동, 고덕면 일원 평택고덕국제화계획지구 내 A-1BL",
+    "lines": [
+     65,
+     66,
+     67
+    ],
+    "quote": "평택고덕국제화지구 경기도 평택시 서정동, 장당동, 고덕면                                  아파트 5개동 내 A-1BL                            23,932.00   23,932.00 (공공임대 384세대) 및 ~‘‘122.0.1027 공공주택건설사업 일원 평택고덕국제화계획지구 내 A-1BL                                 부대복리시설"
+   },
+   "project_area": {
+    "before": 23932.0,
+    "after": 23932.0,
+    "unit": "㎡",
+    "lines": [
+     66
+    ],
+    "quote": "내 A-1BL                            23,932.00   23,932.00 (공공임대 384세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 23932.0,
+    "after": 23932.0,
+    "unit": "㎡",
+    "lines": [
+     66
+    ],
+    "quote": "내 A-1BL                            23,932.00   23,932.00 (공공임대 384세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 384,
+    "after": 384,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": 384,
+      "after": 384
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     65,
+     66
+    ],
+    "quote": "평택고덕국제화지구 경기도 평택시 서정동, 장당동, 고덕면                                  아파트 5개동 내 A-1BL                            23,932.00   23,932.00 (공공임대 384세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "평택고덕국제화지구",
+   "block": "A-3BL",
+   "project_name": "평택고덕국제화지구 내 A-3BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 평택시 서정동, 장당동, 고덕면 일원 평택고덕국제화계획지구 내 A-3BL",
+    "after": "경기도 평택시 서정동, 장당동, 고덕면 일원 평택고덕국제화계획지구 내 A-3BL",
+    "lines": [
+     68,
+     69,
+     70
+    ],
+    "quote": "평택고덕국제화지구 경기도 평택시 서정동, 장당동, 고덕면                                  아파트 5개동 내 A-3BL                            24,952.00   24,952.00 (공공임대 351세대) 및 ~‘‘122.0.1027 공공주택건설사업 일원 평택고덕국제화계획지구 내 A-3BL                                 부대복리시설"
+   },
+   "project_area": {
+    "before": 24952.0,
+    "after": 24952.0,
+    "unit": "㎡",
+    "lines": [
+     69
+    ],
+    "quote": "내 A-3BL                            24,952.00   24,952.00 (공공임대 351세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 24952.0,
+    "after": 24952.0,
+    "unit": "㎡",
+    "lines": [
+     69
+    ],
+    "quote": "내 A-3BL                            24,952.00   24,952.00 (공공임대 351세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 351,
+    "after": 351,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": 351,
+      "after": 351
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     68,
+     69
+    ],
+    "quote": "평택고덕국제화지구 경기도 평택시 서정동, 장당동, 고덕면                                  아파트 5개동 내 A-3BL                            24,952.00   24,952.00 (공공임대 351세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "화성남양뉴타운지구",
+   "block": "B-10BL",
+   "project_name": "화성남양뉴타운지구 내 B-10BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 남양동, 북양동, 신남동 일원 화성남양뉴타운지구 내 B-10BL",
+    "after": "경기도 화성시 남양동, 북양동, 신남동 일원 화성남양뉴타운지구 내 B-10BL",
+    "lines": [
+     71,
+     72,
+     73
+    ],
+    "quote": "화성남양뉴타운지구 경기도 화성시 남양동, 북양동, 신남동                                  아파트 14개동 내 B-10BL                           79,861.00   79,861.00 (공공분양 1,207세대) 및 ~‘‘122.0.1027 공공주택건설사업 일원 화성남양뉴타운지구 내 B-10BL                                  부대복리시설"
+   },
+   "project_area": {
+    "before": 79861.0,
+    "after": 79861.0,
+    "unit": "㎡",
+    "lines": [
+     72
+    ],
+    "quote": "내 B-10BL                           79,861.00   79,861.00 (공공분양 1,207세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 79861.0,
+    "after": 79861.0,
+    "unit": "㎡",
+    "lines": [
+     72
+    ],
+    "quote": "내 B-10BL                           79,861.00   79,861.00 (공공분양 1,207세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1207,
+    "after": 1207,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 1207,
+      "after": 1207
+     }
+    ],
+    "buildings_before": 14,
+    "buildings_after": 14,
+    "lines": [
+     71,
+     72
+    ],
+    "quote": "화성남양뉴타운지구 경기도 화성시 남양동, 북양동, 신남동                                  아파트 14개동 내 B-10BL                           79,861.00   79,861.00 (공공분양 1,207세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "화성남양뉴타운지구",
+   "block": "B-11BL",
+   "project_name": "화성남양뉴타운지구 내 B-11BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 남양동, 북양동, 신남동 일원 화성남양뉴타운지구 내 B-11BL",
+    "after": "경기도 화성시 남양동, 북양동, 신남동 일원 화성남양뉴타운지구 내 B-11BL",
+    "lines": [
+     74,
+     75,
+     76
+    ],
+    "quote": "화성남양뉴타운지구 경기도 화성시 남양동, 북양동, 신남동                                  아파트 8개동 내 B-11BL                           37,765.00   37,765.00 (공공분양 654세대) 및 ~‘‘122.0.1027 공공주택건설사업 일원 화성남양뉴타운지구 내 B-11BL                                  부대복리시설"
+   },
+   "project_area": {
+    "before": 37765.0,
+    "after": 37765.0,
+    "unit": "㎡",
+    "lines": [
+     75
+    ],
+    "quote": "내 B-11BL                           37,765.00   37,765.00 (공공분양 654세대) 및 ~‘‘122.0.1027"
+   },
+   "site_area": {
+    "before": 37765.0,
+    "after": 37765.0,
+    "unit": "㎡",
+    "lines": [
+     75
+    ],
+    "quote": "내 B-11BL                           37,765.00   37,765.00 (공공분양 654세대) 및 ~‘‘122.0.1027"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 654,
+    "after": 654,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 654,
+      "after": 654
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     74,
+     75
+    ],
+    "quote": "화성남양뉴타운지구 경기도 화성시 남양동, 북양동, 신남동                                  아파트 8개동 내 B-11BL                           37,765.00   37,765.00 (공공분양 654세대) 및 ~‘‘122.0.1027"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘122.0.1027')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "강릉유천",
+   "block": "B-1BL",
+   "project_name": "강릉유천 공공택지지구 내 B-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 B-1BL",
+    "after": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 B-1BL",
+    "lines": [
+     77,
+     78
+    ],
+    "quote": "강릉유천 공공택지지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 5개동 내B-1BL       강릉유천 공공주택지구 내 B-1BL 22,860.40     22,648.30 (공공임대 363세대) 및 ~‘‘111.8.1102"
+   },
+   "project_area": {
+    "before": 22860.4,
+    "after": 22860.4,
+    "unit": "㎡",
+    "lines": [
+     78
+    ],
+    "quote": "내B-1BL       강릉유천 공공주택지구 내 B-1BL 22,860.40     22,648.30 (공공임대 363세대) 및 ~‘‘111.8.1102"
+   },
+   "site_area": {
+    "before": 22648.3,
+    "after": 22648.3,
+    "unit": "㎡",
+    "lines": [
+     78
+    ],
+    "quote": "내B-1BL       강릉유천 공공주택지구 내 B-1BL 22,860.40     22,648.30 (공공임대 363세대) 및 ~‘‘111.8.1102"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 363,
+    "after": 363,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": 363,
+      "after": 363
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     77,
+     78
+    ],
+    "quote": "강릉유천 공공택지지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 5개동 내B-1BL       강릉유천 공공주택지구 내 B-1BL 22,860.40     22,648.30 (공공임대 363세대) 및 ~‘‘111.8.1102"
+   },
+   "housing_types": [
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": null,
+    "사업시행기간_비고": "표의 사업시행기간 칸이 겹친 글자('~‘‘111.8.1102')로 깨져 읽을 수 없음"
+   }
+  },
+  {
+   "district_label": "강릉유천",
+   "block": "B-2BL",
+   "project_name": "강릉유천 공공택지지구 내 B-2BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 B-2BL",
+    "after": "강원도 강릉시 유천동, 홍제동, 교동 일원 강릉유천 공공주택지구 내 B-2BL",
+    "lines": [
+     80,
+     81,
+     82
+    ],
+    "quote": "강릉유천 공공택지지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 9개동 내B-2BL                                                      (공공분양  722세대,  ‘11.10 공공주택건설사업       강릉유천 공공주택지구 내 B-2BL 57,111.30     56,918.65 공공임대 200세대)    및 ~‘18.12"
+   },
+   "project_area": {
+    "before": 57111.3,
+    "after": 57111.3,
+    "unit": "㎡",
+    "lines": [
+     82
+    ],
+    "quote": "공공주택건설사업       강릉유천 공공주택지구 내 B-2BL 57,111.30     56,918.65 공공임대 200세대)    및 ~‘18.12"
+   },
+   "site_area": {
+    "before": 56918.65,
+    "after": 56918.65,
+    "unit": "㎡",
+    "lines": [
+     82
+    ],
+    "quote": "공공주택건설사업       강릉유천 공공주택지구 내 B-2BL 57,111.30     56,918.65 공공임대 200세대)    및 ~‘18.12"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 922,
+    "after": 922,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 722,
+      "after": 722
+     },
+     {
+      "type": "공공임대",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     80,
+     81,
+     82
+    ],
+    "quote": "강릉유천 공공택지지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 9개동 내B-2BL                                                      (공공분양  722세대,  ‘11.10 공공주택건설사업       강릉유천 공공주택지구 내 B-2BL 57,111.30     56,918.65 공공임대 200세대)    및 ~‘18.12",
+    "computed": true,
+    "computed_from": "722+200"
+   },
+   "housing_types": [
+    "공공분양",
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": "‘11.10~‘18.12"
+   }
+  },
+  {
+   "district_label": "김해진영2",
+   "block": "B-5BL",
+   "project_name": "김해진영2 택지개발지구 내 B-5BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 김해시 진영읍 진영리, 여래리, 본산리 일원 김해진영2 택지개발사업지구 내 B-5BL",
+    "after": "경상남도 김해시 진영읍 진영리, 여래리, 본산리 일원 김해진영2 택지개발사업지구 내 B-5BL",
+    "lines": [
+     84,
+     85,
+     87
+    ],
+    "quote": "김해진영2      경상남도 김해시 진영읍 진영리, 여래리, 택지개발지구 내 본산리     일원 김해진영2 택지개발사업지구 34,041.00                아파트 8개동(공공임대 ‘11.12 B-5BL             내 B-5BL                                      및 부대복리시설 ~‘18.01"
+   },
+   "project_area": {
+    "before": 34041.0,
+    "after": 34041.0,
+    "unit": "㎡",
+    "lines": [
+     85,
+     86
+    ],
+    "quote": "택지개발지구 내 본산리     일원 김해진영2 택지개발사업지구 34,041.00                아파트 8개동(공공임대 ‘11.12 34,041.00 595세대)"
+   },
+   "site_area": {
+    "before": 34041.0,
+    "after": 34041.0,
+    "unit": "㎡",
+    "lines": [
+     85,
+     86
+    ],
+    "quote": "택지개발지구 내 본산리     일원 김해진영2 택지개발사업지구 34,041.00                아파트 8개동(공공임대 ‘11.12 34,041.00 595세대)"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 595,
+    "after": 595,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": 595,
+      "after": 595
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     85,
+     86
+    ],
+    "quote": "택지개발지구 내 본산리     일원 김해진영2 택지개발사업지구 34,041.00                아파트 8개동(공공임대 ‘11.12 34,041.00 595세대)"
+   },
+   "housing_types": [
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(표 기재)": "‘11.12~‘18.01"
+   }
+  }
+ ],
+ "notes": "변경승인. 본문(16~18행)은 '인천영종하늘도시 공공주택지구 A10블록 등 16개 블록'의 변경승인이라고만 하고 변경내역 항목이 없음. 사업개요 표에는 면적·사업규모·사업시행기간이 한 값만 있어 before는 after와 같게 적음. 사업시행기간은 표 기재값을 other_facts에 적음(과천 S2·S6·S7, 안성아양, 평택고덕 A-1·A-3, 화성남양 B-10·B-11, 강릉유천 B-1의 기간 칸은 글자가 겹쳐 판독 불가). 본문 대상 수 16이 고시문의 16개 블록, 기존 CSV 16행과 일치. 강릉유천 B-2BL: 세대수 합계는 유형별 합 722+200로 계산"
+}

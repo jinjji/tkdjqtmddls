@@ -1,0 +1,107 @@
+{
+ "content_id": "00000000000000001608187535324000",
+ "notice_no": "국토교통부고시 제2020-983호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "평택고덕",
+   "block": "A-2BL",
+   "project_name": "평택고덕 A-2BL 공공주택건설사업(국민임대‧영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "평택고덕 국제화계획지구 및 택지개발지구 내 A-2BL",
+    "after": "평택고덕 국제화계획지구 및 택지개발지구 내 A-2BL",
+    "lines": [
+     35,
+     36,
+     37
+    ],
+    "quote": "평택고덕 국제화계획지구 및 택지개발지구 내 A-2BL 좌동"
+   },
+   "project_area": {
+    "before": 20481.0,
+    "after": 20600.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "나. 사업면적(m2) 20,481.00 20,600.00 증 119"
+   },
+   "site_area": {
+    "before": 20481.0,
+    "after": 20600.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "다. 대지면적(m2) 20,481.00 20,600.00 증 119"
+   },
+   "floor_area": {
+    "before": 37811.16,
+    "after": 37811.16,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "라. 연면적(m2) 37,811.16 좌동"
+   },
+   "units": {
+    "before": 549,
+    "after": 549,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "389+160",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 389,
+      "after": 389
+     },
+     {
+      "type": "영구임대",
+      "before": 160,
+      "after": 160
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "quote": "아파트 4개동(국민임대 389세대, 영구임대 160세대, 15∼22층) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 549,
+    "lines": [
+     41,
+     42,
+     43
+    ],
+    "quote": "국민임대 389세대, 영구임대 160세대",
+    "old_csv_wrong_because": "기존 CSV 160은 영구임대만 적음. 자동값 549가 합계로 맞음"
+   },
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 박상우",
+     "after": "한국토지주택공사 사장 직무대행 장충모"
+    },
+    "사업기간": "2018.12 ~ 2021. 06.",
+    "사업비": "81,252,371천원(주택도시기금 20,268,530천원)"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 389+160로 계산, 규모는 좌동. 변경은 사업면적·대지면적 증 119와 시행자 대표자. 기존 CSV 160은 영구임대만, 면적은 비어 있었음."
+}

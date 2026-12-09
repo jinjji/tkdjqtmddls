@@ -1,0 +1,31 @@
+{
+ "district_label": "화성향남(2)",
+ "rows": [
+  {
+   "content_id": "00000000000000001515399579707000",
+   "notice_no": "국토교통부고시 제2017-955호",
+   "date": "2018-01-04",
+   "event_type": "최초승인",
+   "district_label": "화성향남(2)",
+   "block": "B-19블록",
+   "project_name": "",
+   "project_discriminator": "",
+   "location": "경기도 화성시 화성향남(2) 택지개발사업지구 내 B19BL",
+   "units_before": "",
+   "units_after": 357,
+   "units_by_type": "공공임대리츠 357",
+   "housing_types": "공공임대리츠",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 22738,
+   "site_area_before": "",
+   "site_area_after": 22738,
+   "floor_area_before": "",
+   "floor_area_after": 52660.16
+  }
+ ]
+}

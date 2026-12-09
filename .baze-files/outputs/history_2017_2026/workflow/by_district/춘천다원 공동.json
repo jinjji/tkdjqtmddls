@@ -1,0 +1,31 @@
+{
+ "district_label": "춘천다원 공동",
+ "rows": [
+  {
+   "content_id": "I0000000000000001761023332234000",
+   "notice_no": "국토교통부고시 제2025-563호",
+   "date": "2025-10-24",
+   "event_type": "최초승인",
+   "district_label": "춘천다원 공동",
+   "block": "4BL",
+   "project_name": "춘천다원 공동4BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": "",
+   "location": "강원도 춘천시 동내면 거두리 산159 일원 (춘천 다원지구 도시개발구역 내 공동4BL)",
+   "units_before": "",
+   "units_after": 598,
+   "units_by_type": "통합공공임대 598",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 23885,
+   "site_area_before": "",
+   "site_area_after": 23885,
+   "floor_area_before": "",
+   "floor_area_after": 55900.74
+  }
+ ]
+}

@@ -1,0 +1,1890 @@
+{
+ "content_id": "00000000000000001603690752265000",
+ "notice_no": "국토교통부고시 제2020-756호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 24,
+ "targets": [
+  {
+   "district_label": "영양서부 마을정비형",
+   "block": null,
+   "project_name": "영양서부 마을정비형 공공주택건설사업(국민임대·행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 영양군 영양읍 서부리 180-4번지 일원",
+    "after": "경상북도 영양군 영양읍 서부리 180-4번지 일원",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "경상북도 영양군 영양읍                           아파트 1개동(국민임대 68호,           22,075,418    `18. 03. 서부리 180-4번지 일원                         행복주택 42호) 및 부대ᆞ복리시설         (5,918,594)   ∼`21. 12."
+   },
+   "project_area": {
+    "before": 4203.8,
+    "after": 4203.8,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "1     공공주택건설사업                  4,203.80    4,203.80"
+   },
+   "site_area": {
+    "before": 4203.8,
+    "after": 4203.8,
+    "unit": "㎡",
+    "lines": [
+     44
+    ],
+    "quote": "1     공공주택건설사업                  4,203.80    4,203.80"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 110,
+    "after": 110,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 68,
+      "after": 68
+     },
+     {
+      "type": "행복주택",
+      "before": 42,
+      "after": 42
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "경상북도 영양군 영양읍                           아파트 1개동(국민임대 68호,           22,075,418    `18. 03. 서부리 180-4번지 일원                         행복주택 42호) 및 부대ᆞ복리시설         (5,918,594)   ∼`21. 12.",
+    "computed": true,
+    "computed_from": "68+42"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.03~'21.12",
+    "사업비(천원)": "22,075,418",
+    "주택도시기금(천원)": {
+     "before": 5380540,
+     "after": 5918594,
+     "line": 197
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "정선신동 지역수요맞춤형",
+   "block": null,
+   "project_name": "정선신동 지역수요맞춤형 공공주택건설사업(영구임대·국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 정선군 신동읍 조동리 151-12번지",
+    "after": "강원도 정선군 신동읍 조동리 151-12번지",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "지역수요맞춤형   강원도 정선군 신동읍                            아파트 2개동(영구임대 28호,           11,579,029    `18.09. 공공주택건설사업 조동리 151-12번지                             국민임대 92호) 및 부대·복리시설         (4,984,870)   ∼‘21.07."
+   },
+   "project_area": {
+    "before": 5096.0,
+    "after": 5096.0,
+    "unit": "㎡",
+    "lines": [
+     49
+    ],
+    "quote": "2                               5,096.00    5,096.00"
+   },
+   "site_area": {
+    "before": 5096.0,
+    "after": 5096.0,
+    "unit": "㎡",
+    "lines": [
+     49
+    ],
+    "quote": "2                               5,096.00    5,096.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 28,
+      "after": 28
+     },
+     {
+      "type": "국민임대",
+      "before": 92,
+      "after": 92
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "지역수요맞춤형   강원도 정선군 신동읍                            아파트 2개동(영구임대 28호,           11,579,029    `18.09. 공공주택건설사업 조동리 151-12번지                             국민임대 92호) 및 부대·복리시설         (4,984,870)   ∼‘21.07.",
+    "computed": true,
+    "computed_from": "28+92"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.09~'21.07",
+    "사업비(천원)": "11,579,029",
+    "주택도시기금(천원)": {
+     "before": 4531700,
+     "after": 4984870,
+     "line": 198
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "경산하양",
+   "block": "A-4BL",
+   "project_name": "경산하양 A-4BL 공공주택건설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경산하양 택지개발지구 내 A-4BL (경산시 하양읍 양지리 131답 일원)",
+    "after": "경산하양 택지개발지구 내 A-4BL (경산시 하양읍 양지리 131답 일원)",
+    "lines": [
+     52,
+     54,
+     56
+    ],
+    "quote": "경산하양 A-4BL 경산하양 택지개발지구 내                          아파트 4개동(국민임대 603세대, 3     공공주택건설사업 A-4BL (경산시 하양읍 20,795.00     20,795.00   영구임대 120세대, 25층 이하) (국민임대·영구임대) 양지리 131답 일원)                           및 부대·복리시설"
+   },
+   "project_area": {
+    "before": 20795.0,
+    "after": 20795.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "3     공공주택건설사업 A-4BL (경산시 하양읍 20,795.00     20,795.00   영구임대 120세대, 25층 이하)"
+   },
+   "site_area": {
+    "before": 20795.0,
+    "after": 20795.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "3     공공주택건설사업 A-4BL (경산시 하양읍 20,795.00     20,795.00   영구임대 120세대, 25층 이하)"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 723,
+    "after": 723,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 603,
+      "after": 603
+     },
+     {
+      "type": "영구임대",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     52,
+     54
+    ],
+    "quote": "경산하양 A-4BL 경산하양 택지개발지구 내                          아파트 4개동(국민임대 603세대, 3     공공주택건설사업 A-4BL (경산시 하양읍 20,795.00     20,795.00   영구임대 120세대, 25층 이하)",
+    "computed": true,
+    "computed_from": "603+120"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.10~'21.12",
+    "사업비(천원)": "89,580,240",
+    "주택도시기금(천원)": {
+     "before": 30758350,
+     "after": 33834185,
+     "line": 199
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "화성태안3",
+   "block": "A2BL",
+   "project_name": "화성태안3 A2BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업지구 내 A2BL",
+    "after": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업지구 내 A2BL",
+    "lines": [
+     61,
+     62,
+     63,
+     65,
+     67
+    ],
+    "quote": "경기도 화성시 안녕동, 화성태안3 A2BL 송산동 일원 화성태안3                            아파트 7개동(국민임대 640세대) 131,762,200 `18.11. 택지개발사업지구  내                             및 부대·복리시설           (34,915,386) ∼‘21.10. A2BL"
+   },
+   "project_area": {
+    "before": 29684.0,
+    "after": 29684.0,
+    "unit": "㎡",
+    "lines": [
+     64
+    ],
+    "quote": "4      공공주택건설사업                   29,684.00      29,684.00"
+   },
+   "site_area": {
+    "before": 29684.0,
+    "after": 29684.0,
+    "unit": "㎡",
+    "lines": [
+     64
+    ],
+    "quote": "4      공공주택건설사업                   29,684.00      29,684.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 640,
+    "after": 640,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 640,
+      "after": 640
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     63
+    ],
+    "quote": "송산동 일원 화성태안3                            아파트 7개동(국민임대 640세대) 131,762,200 `18.11."
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.11~'21.10",
+    "사업비(천원)": "131,762,200",
+    "주택도시기금(천원)": {
+     "before": 31741260,
+     "after": 34915386,
+     "line": 200
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "부여동남 마을정비형",
+   "block": null,
+   "project_name": "부여동남 마을정비형 공공주택건설사업(국민임대·행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 부여군 부여읍 동남리 49-2번지 일원",
+    "after": "충청남도 부여군 부여읍 동남리 49-2번지 일원",
+    "lines": [
+     69,
+     71
+    ],
+    "quote": "충청남도 부여군 부여읍                               아파트 5개동(국민임대 100호,         21,359,589    `18. 12. 동남리 49-2번지 일원                              행복주택 50호) 및 부대ᆞ복리시설        (7,918,680)   ~ `21 .09."
+   },
+   "project_area": {
+    "before": 14218.0,
+    "after": 14218.0,
+    "unit": "㎡",
+    "lines": [
+     70
+    ],
+    "quote": "5      공공주택건설사업                 14,218.00        14,218.00"
+   },
+   "site_area": {
+    "before": 14218.0,
+    "after": 14218.0,
+    "unit": "㎡",
+    "lines": [
+     70
+    ],
+    "quote": "5      공공주택건설사업                 14,218.00        14,218.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 100,
+      "after": 100
+     },
+     {
+      "type": "행복주택",
+      "before": 50,
+      "after": 50
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     69,
+     71
+    ],
+    "quote": "충청남도 부여군 부여읍                               아파트 5개동(국민임대 100호,         21,359,589    `18. 12. 동남리 49-2번지 일원                              행복주택 50호) 및 부대ᆞ복리시설        (7,918,680)   ~ `21 .09.",
+    "computed": true,
+    "computed_from": "100+50"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.09",
+    "사업비(천원)": "21,359,589",
+    "주택도시기금(천원)": {
+     "before": 7198800,
+     "after": 7918680,
+     "line": 201
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "군산신역세권",
+   "block": "A-3BL",
+   "project_name": "군산신역세권 A-3BL 공공주택건설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라북도 군산시 성산면 성덕리 일원 군산신역세권 택지개발지구 내 A-3BL",
+    "after": "전라북도 군산시 성산면 성덕리 일원 군산신역세권 택지개발지구 내 A-3BL",
+    "lines": [
+     73,
+     74,
+     75,
+     77,
+     79
+    ],
+    "quote": "전라북도   군산시 군산신역세권 A-3BL 성산면 성덕리 일원                                아파트 6개동(국민,영구 1,108호)      132,822,238 `19.12. 군산신역세권 택지                                 및 부대복리시설, 복합문화센터           (49,794,184) ~’22.06. 개발지구 내 A-3BL"
+   },
+   "project_area": {
+    "before": 38961.0,
+    "after": 38961.0,
+    "unit": "㎡",
+    "lines": [
+     76
+    ],
+    "quote": "6      공공주택건설사업                 38,961.00        38,961.00"
+   },
+   "site_area": {
+    "before": 38961.0,
+    "after": 38961.0,
+    "unit": "㎡",
+    "lines": [
+     76
+    ],
+    "quote": "6      공공주택건설사업                 38,961.00        38,961.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1108,
+    "after": 1108,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대",
+      "before": 1108,
+      "after": 1108,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     75
+    ],
+    "quote": "성산면 성덕리 일원                                아파트 6개동(국민,영구 1,108호)      132,822,238 `19.12."
+   },
+   "housing_types": [
+    "국민임대·영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'22.06",
+    "사업비(천원)": "132,822,238",
+    "주택도시기금(천원)": {
+     "before": 45267440,
+     "after": 49794184,
+     "line": 202
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "부산장안",
+   "block": "A-1BL",
+   "project_name": "부산장안 A-1BL 공공주택 선설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산장안 택지개발지구 내 A-1BL",
+    "after": "부산장안 택지개발지구 내 A-1BL",
+    "lines": [
+     80,
+     81,
+     83
+    ],
+    "quote": "부산장안 A-1BL 부산장안 택지개발지구                                아파트 3개동(국민,영구 428호)         61,926,721 `18.10. 내 A-1BL                                    및 부대복리시설, 복합문화센터           (20,644,096) ~’21.12."
+   },
+   "project_area": {
+    "before": 15197.0,
+    "after": 15197.0,
+    "unit": "㎡",
+    "lines": [
+     82
+    ],
+    "quote": "7      공공주택 선설사업              15,197.00          15,197.00"
+   },
+   "site_area": {
+    "before": 15197.0,
+    "after": 15197.0,
+    "unit": "㎡",
+    "lines": [
+     82
+    ],
+    "quote": "7      공공주택 선설사업              15,197.00          15,197.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 428,
+    "after": 428,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대",
+      "before": 428,
+      "after": 428,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     81
+    ],
+    "quote": "부산장안 택지개발지구                                아파트 3개동(국민,영구 428호)         61,926,721 `18.10."
+   },
+   "housing_types": [
+    "국민임대·영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.10~'21.12",
+    "사업비(천원)": "61,926,721",
+    "주택도시기금(천원)": {
+     "before": 18767360,
+     "after": 20644096,
+     "line": 203
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "인천영종",
+   "block": "A67BL",
+   "project_name": "인천영종 A67BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 운서동, 운남동, 운복동, 중산동 일원 영종하늘도시 개발사업지구 내 A67BL",
+    "after": "인천광역시 중구 운서동, 운남동, 운복동, 중산동 일원 영종하늘도시 개발사업지구 내 A67BL",
+    "lines": [
+     85,
+     86,
+     88,
+     90,
+     91
+    ],
+    "quote": "인천광역시 중구 운서동, 인천영종 A67BL    운남동, 운복동, 중산동 8      공공주택건설사업      일원    영종하늘도시 22,888.00      22,888.00 (국민임대)      개발사업지구      내 A67BL"
+   },
+   "project_area": {
+    "before": 22888.0,
+    "after": 22888.0,
+    "unit": "㎡",
+    "lines": [
+     88
+    ],
+    "quote": "8      공공주택건설사업      일원    영종하늘도시 22,888.00      22,888.00"
+   },
+   "site_area": {
+    "before": 22888.0,
+    "after": 22888.0,
+    "unit": "㎡",
+    "lines": [
+     88
+    ],
+    "quote": "8      공공주택건설사업      일원    영종하늘도시 22,888.00      22,888.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 457,
+    "after": 457,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 457,
+      "after": 457
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     87
+    ],
+    "quote": "아파트 3개동(국민임대 457호) 89,260,686 `18. 12."
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.12",
+    "사업비(천원)": "89,260,686",
+    "주택도시기금(천원)": {
+     "before": 23743380,
+     "after": 26117718,
+     "line": 204
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "증평송산",
+   "block": "A-5BL",
+   "project_name": "증평송산 A-5BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 증평군 증평읍 송산리 722번지",
+    "after": "충청북도 증평군 증평읍 송산리 722번지",
+    "lines": [
+     93,
+     95
+    ],
+    "quote": "충청북도 증평군 증평읍                            아파트 4개동(국민임대 605세대, 86,812,810 `19.12 송산리 722번지                               10~24층) 및 부대·복리시설   (34,973,983) ∼‘21.12"
+   },
+   "project_area": {
+    "before": 15074.0,
+    "after": 15074.0,
+    "unit": "㎡",
+    "lines": [
+     94
+    ],
+    "quote": "9      공공주택건설사업                   15,074.0       15,074.0"
+   },
+   "site_area": {
+    "before": 15074.0,
+    "after": 15074.0,
+    "unit": "㎡",
+    "lines": [
+     94
+    ],
+    "quote": "9      공공주택건설사업                   15,074.0       15,074.0"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 605,
+    "after": 605,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 605,
+      "after": 605
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     93
+    ],
+    "quote": "충청북도 증평군 증평읍                            아파트 4개동(국민임대 605세대, 86,812,810 `19.12"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'21.12",
+    "사업비(천원)": "86,812,810",
+    "주택도시기금(천원)": {
+     "before": 31794530,
+     "after": 34973983,
+     "line": 205
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "공주월송",
+   "block": "A-4BL",
+   "project_name": "공주월송 A-4BL 공공주택건설사업(국민임대·영구임대·행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 공주시 공주월송지구 내 A-4BL",
+    "after": "충청남도 공주시 공주월송지구 내 A-4BL",
+    "lines": [
+     98,
+     100,
+     102
+    ],
+    "quote": "공주월송 A-4BL 충청남도          공주시 10     공공주택건설사업 공주월송지구            내 27,452.60    27,452.60 (국민임대·영구임대·행복주택) A-4BL"
+   },
+   "project_area": {
+    "before": 27452.6,
+    "after": 27452.6,
+    "unit": "㎡",
+    "lines": [
+     100
+    ],
+    "quote": "10     공공주택건설사업 공주월송지구            내 27,452.60    27,452.60"
+   },
+   "site_area": {
+    "before": 27452.6,
+    "after": 27452.6,
+    "unit": "㎡",
+    "lines": [
+     100
+    ],
+    "quote": "10     공공주택건설사업 공주월송지구            내 27,452.60    27,452.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 820,
+    "after": 820,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대·행복주택",
+      "before": 820,
+      "after": 820,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     99
+    ],
+    "quote": "아파트 8개동(국민,영구,행복 820호) 97,522,284 `19.12."
+   },
+   "housing_types": [
+    "국민임대·영구임대·행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'21.12",
+    "사업비(천원)": "97,522,284",
+    "주택도시기금(천원)": {
+     "before": 33772770,
+     "after": 37150047,
+     "line": 206
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "화성남양뉴타운",
+   "block": "B-9BL",
+   "project_name": "화성남양뉴타운 B-9BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 남양읍 남양리, 북양리, 신남리 일원",
+    "after": "경기도 화성시 남양읍 남양리, 북양리, 신남리 일원",
+    "lines": [
+     104,
+     106
+    ],
+    "quote": "화성남양뉴타운 B-9BL 경기도 화성시 남양읍 11    공공주택건설사업 남양리, 북양리, 신남리 24,728.20           24,728.20"
+   },
+   "project_area": {
+    "before": 24728.2,
+    "after": 24728.2,
+    "unit": "㎡",
+    "lines": [
+     106
+    ],
+    "quote": "11    공공주택건설사업 남양리, 북양리, 신남리 24,728.20           24,728.20"
+   },
+   "site_area": {
+    "before": 24728.2,
+    "after": 24728.2,
+    "unit": "㎡",
+    "lines": [
+     106
+    ],
+    "quote": "11    공공주택건설사업 남양리, 북양리, 신남리 24,728.20           24,728.20"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 880,
+    "after": 880,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 880,
+      "after": 880
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     105
+    ],
+    "quote": "아파트 5개동(880세대, 9~20층) 및 137,190,910 `19.12."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'21.12",
+    "사업비(천원)": "137,190,910",
+    "주택도시기금(천원)": {
+     "before": 41967200,
+     "after": 46163920,
+     "line": 207
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "사천선인",
+   "block": "A-2BL",
+   "project_name": "사천선인 A-2BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 사천시 사천읍 선인리 사천선인 공공주택지구 내 A-2BL",
+    "after": "경상남도 사천시 사천읍 선인리 사천선인 공공주택지구 내 A-2BL",
+    "lines": [
+     109,
+     110,
+     111,
+     113,
+     115
+    ],
+    "quote": "경상남도 사천시 사천읍 사천선인 A-2BL                                            아파트    4개동       (행복주택 선인리    사천선인                                                         65,388,717 `19.12 공공주택지구     내                                                       (23,186,878) ∼‘26.04 A-2BL"
+   },
+   "project_area": {
+    "before": 13563.0,
+    "after": 13563.0,
+    "unit": "㎡",
+    "lines": [
+     112
+    ],
+    "quote": "12     공공주택건설사업                   13,563.00      13,563.00   442세대, 14층      이하)  및"
+   },
+   "site_area": {
+    "before": 13563.0,
+    "after": 13563.0,
+    "unit": "㎡",
+    "lines": [
+     112
+    ],
+    "quote": "12     공공주택건설사업                   13,563.00      13,563.00   442세대, 14층      이하)  및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 442,
+    "after": 442,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 442,
+      "after": 442
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     110,
+     112
+    ],
+    "quote": "사천선인 A-2BL                                            아파트    4개동       (행복주택 12     공공주택건설사업                   13,563.00      13,563.00   442세대, 14층      이하)  및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'26.04",
+    "사업비(천원)": "65,388,717",
+    "주택도시기금(천원)": {
+     "before": 21078980,
+     "after": 23186878,
+     "line": 208
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "화성태안3",
+   "block": "A1BL",
+   "project_name": "화성태안3 A1BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업지구 내 A1BL",
+    "after": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업지구 내 A1BL",
+    "lines": [
+     116,
+     117,
+     118,
+     120,
+     122
+    ],
+    "quote": "경기도 화성시 안녕동, 화성태안3 A1BL 송산동 일원 화성태안3                            아파트        13개동(국민임대 167,194,217 `18.11. 택지개발사업지구  내                             790세대) 및 부대·복리시설     (47,183,510) ∼‘21.12. A1BL"
+   },
+   "project_area": {
+    "before": 37897.0,
+    "after": 37897.0,
+    "unit": "㎡",
+    "lines": [
+     119
+    ],
+    "quote": "13    공공주택 건설사업                   37,897.00      37,897.00"
+   },
+   "site_area": {
+    "before": 37897.0,
+    "after": 37897.0,
+    "unit": "㎡",
+    "lines": [
+     119
+    ],
+    "quote": "13    공공주택 건설사업                   37,897.00      37,897.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 790,
+    "after": 790,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 790,
+      "after": 790
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     118,
+     120
+    ],
+    "quote": "송산동 일원 화성태안3                            아파트        13개동(국민임대 167,194,217 `18.11. 택지개발사업지구  내                             790세대) 및 부대·복리시설     (47,183,510) ∼‘21.12."
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.11~'21.12",
+    "사업비(천원)": "167,194,217",
+    "주택도시기금(천원)": {
+     "before": 42894100,
+     "after": 47183510,
+     "line": 209
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "시흥장현",
+   "block": "A-5BL",
+   "project_name": "시흥장현 A-5BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 시흥시 장현동 일원 시흥장현 공공주택지구 내 A-5BL",
+    "after": "경기도 시흥시 장현동 일원 시흥장현 공공주택지구 내 A-5BL",
+    "lines": [
+     123,
+     124,
+     125,
+     127,
+     129
+    ],
+    "quote": "경기도 시흥시 장현동 시흥장현 A-5BL 일원     시흥장현                             아파트 4개동 (국민임대 528세대, 98,474,840 `18.12 공공주택지구    내                             20층 이하) 및 부대·복리시설    (31,190,962) ∼‘21.04 A-5BL"
+   },
+   "project_area": {
+    "before": 22044.0,
+    "after": 22044.0,
+    "unit": "㎡",
+    "lines": [
+     126
+    ],
+    "quote": "14     공공주택건설사업                  22,044.00       22,044.00"
+   },
+   "site_area": {
+    "before": 22044.0,
+    "after": 22044.0,
+    "unit": "㎡",
+    "lines": [
+     126
+    ],
+    "quote": "14     공공주택건설사업                  22,044.00       22,044.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 528,
+    "after": 528,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 528,
+      "after": 528
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     125
+    ],
+    "quote": "일원     시흥장현                             아파트 4개동 (국민임대 528세대, 98,474,840 `18.12"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.04",
+    "사업비(천원)": "98,474,840",
+    "주택도시기금(천원)": {
+     "before": 28355420,
+     "after": 31190962,
+     "line": 210
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "아산탕정",
+   "block": "2-A15BL",
+   "project_name": "아산탕정 2-A15BL 공공주택건설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "아산탕정 택지개발사업지구 내 2-A15BL",
+    "after": "아산탕정 택지개발사업지구 내 2-A15BL",
+    "lines": [
+     130,
+     132,
+     134
+    ],
+    "quote": "아산탕정 2-A15BL 아    산 탕        정 15     공공주택건설사업 택지개발사업지구           내 52,422.00   52,422.00 (국민임대·영구임대) 2-A15BL"
+   },
+   "project_area": {
+    "before": 52422.0,
+    "after": 52422.0,
+    "unit": "㎡",
+    "lines": [
+     132
+    ],
+    "quote": "15     공공주택건설사업 택지개발사업지구           내 52,422.00   52,422.00"
+   },
+   "site_area": {
+    "before": 52422.0,
+    "after": 52422.0,
+    "unit": "㎡",
+    "lines": [
+     132
+    ],
+    "quote": "15     공공주택건설사업 택지개발사업지구           내 52,422.00   52,422.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1442,
+    "after": 1442,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대",
+      "before": 1442,
+      "after": 1442,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 22,
+    "buildings_after": 22,
+    "lines": [
+     131
+    ],
+    "quote": "아파트 22개동(국민,영구 1,442호) 244,420,117 `18.12."
+   },
+   "housing_types": [
+    "국민임대·영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.12",
+    "사업비(천원)": "244,420,117",
+    "주택도시기금(천원)": {
+     "before": 58084510,
+     "after": 63892961,
+     "line": 211
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "석문국가산업단지",
+   "block": "A-4BL",
+   "project_name": "석문국가산업단지 A-4BL 공공주택건설사업(국민·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 당진시 고대면 성산리 일반 1623",
+    "after": "충청남도 당진시 고대면 성산리 일반 1623",
+    "lines": [
+     136,
+     138,
+     140
+    ],
+    "quote": "충청남도 당진시 16                   고대면 성산리 일반 53,696.80        53,696.80 1623"
+   },
+   "project_area": {
+    "before": 53696.8,
+    "after": 53696.8,
+    "unit": "㎡",
+    "lines": [
+     138
+    ],
+    "quote": "16                   고대면 성산리 일반 53,696.80        53,696.80"
+   },
+   "site_area": {
+    "before": 53696.8,
+    "after": 53696.8,
+    "unit": "㎡",
+    "lines": [
+     138
+    ],
+    "quote": "16                   고대면 성산리 일반 53,696.80        53,696.80"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1428,
+    "after": 1428,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대",
+      "before": 1428,
+      "after": 1428,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     137
+    ],
+    "quote": "A-4BL                                              아파트 8개동(국민,영구 1,428호)      163,754,266 `19.12."
+   },
+   "housing_types": [
+    "국민임대·영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'22.06",
+    "사업비(천원)": "163,754,266",
+    "주택도시기금(천원)": {
+     "before": 70643160,
+     "after": 77707476,
+     "line": 212
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "오산세교2",
+   "block": "A-15BL",
+   "project_name": "오산세교2 A-15BL 공공주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 오산시 궐동·금암동·가장동·서동·가수동",
+    "after": "경기도 오산시 궐동·금암동·가장동·서동·가수동",
+    "lines": [
+     142
+    ],
+    "quote": "오산세교2 A-15BL     경기도 오산시"
+   },
+   "project_area": {
+    "before": 20149.0,
+    "after": 20149.0,
+    "unit": "㎡",
+    "lines": [
+     144
+    ],
+    "quote": "17    공공주택건설사업       궐동·금암동·가장동·서 20,149         20,149"
+   },
+   "site_area": {
+    "before": 20149.0,
+    "after": 20149.0,
+    "unit": "㎡",
+    "lines": [
+     144
+    ],
+    "quote": "17    공공주택건설사업       궐동·금암동·가장동·서 20,149         20,149"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 694,
+    "after": 694,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 694,
+      "after": 694
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     143
+    ],
+    "quote": "아파트 3개동(국민임대 694호)        118,520,275 `19.06"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.06~'21.12",
+    "사업비(천원)": "118,520,275",
+    "주택도시기금(천원)": {
+     "before": 36377010,
+     "after": 40014711,
+     "line": 213
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "평택소사벌",
+   "block": "A-5BL",
+   "project_name": "평택소사벌 A-5BL 공공주택건설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 평택시 비전동·죽백동 일원",
+    "after": "경기도 평택시 비전동·죽백동 일원",
+    "lines": [
+     152,
+     154
+    ],
+    "quote": "경기도 평택시                                   아파트 5개동(국민임대 514호,       113,963,040 `18.12 비전동·죽백동 일원                                영구임대 104호) 및 부대복리시설       (28,871,029) ∼’21.06."
+   },
+   "project_area": {
+    "before": 31921.9,
+    "after": 31921.9,
+    "unit": "㎡",
+    "lines": [
+     153
+    ],
+    "quote": "18     공공주택건설사업                   31,921.90          31,921.90"
+   },
+   "site_area": {
+    "before": 31921.9,
+    "after": 31921.9,
+    "unit": "㎡",
+    "lines": [
+     153
+    ],
+    "quote": "18     공공주택건설사업                   31,921.90          31,921.90"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 618,
+    "after": 618,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 514,
+      "after": 514
+     },
+     {
+      "type": "영구임대",
+      "before": 104,
+      "after": 104
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     152,
+     154
+    ],
+    "quote": "경기도 평택시                                   아파트 5개동(국민임대 514호,       113,963,040 `18.12 비전동·죽백동 일원                                영구임대 104호) 및 부대복리시설       (28,871,029) ∼’21.06.",
+    "computed": true,
+    "computed_from": "514+104"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.06",
+    "사업비(천원)": "113,963,040",
+    "주택도시기금(천원)": {
+     "before": 26246390,
+     "after": 28871029,
+     "line": 214
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "고양덕은",
+   "block": "A-1BL",
+   "project_name": "고양덕은 A-1BL 공동주택건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕은동 일원 고양덕은 도시개발구역 내 A-1BL",
+    "after": "경기도 고양시 덕은동 일원 고양덕은 도시개발구역 내 A-1BL",
+    "lines": [
+     156,
+     157,
+     158,
+     160,
+     162
+    ],
+    "quote": "경기도 고양시 덕은동 고양덕은 A-1BL                                                 아파트 4개동 일원        고양덕은                                                   107,686,166 `19.12 도시개발구역       내                                                   (21,301,962) ∼‘21.12 A-1BL"
+   },
+   "project_area": {
+    "before": 16677.0,
+    "after": 16677.0,
+    "unit": "㎡",
+    "lines": [
+     159
+    ],
+    "quote": "19    공동주택건설사업                       16,677.00       16,677.00   (국민임대 364호, 14층 이하) 및"
+   },
+   "site_area": {
+    "before": 16677.0,
+    "after": 16677.0,
+    "unit": "㎡",
+    "lines": [
+     159
+    ],
+    "quote": "19    공동주택건설사업                       16,677.00       16,677.00   (국민임대 364호, 14층 이하) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 364,
+    "after": 364,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 364,
+      "after": 364
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     157,
+     159
+    ],
+    "quote": "고양덕은 A-1BL                                                 아파트 4개동 19    공동주택건설사업                       16,677.00       16,677.00   (국민임대 364호, 14층 이하) 및"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'21.12",
+    "사업비(천원)": "107,686,166",
+    "주택도시기금(천원)": {
+     "before": 19365420,
+     "after": 21301962,
+     "line": 215
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "시흥장현",
+   "block": "A-6BL",
+   "project_name": "시흥장현 A-6BL 공공주택건설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "시흥장현 공공주택지구 내 A-6BL (경기도 시흥시 장현동 일원)",
+    "after": "시흥장현 공공주택지구 내 A-6BL (경기도 시흥시 장현동 일원)",
+    "lines": [
+     163,
+     165,
+     167
+    ],
+    "quote": "시흥장현 A-6BL 시흥장현 공공주택지구                                    아파트 6개동 (국민임대 708세대, 20     공공주택건설사업 내 A-6BL (경기도 38,838.00               38,838.00   영구임대 350세대, 25층 이하) 및 (국민임대·영구임대) 시흥시 장현동 일원)                                    부대·복리시설"
+   },
+   "project_area": {
+    "before": 38838.0,
+    "after": 38838.0,
+    "unit": "㎡",
+    "lines": [
+     165
+    ],
+    "quote": "20     공공주택건설사업 내 A-6BL (경기도 38,838.00               38,838.00   영구임대 350세대, 25층 이하) 및"
+   },
+   "site_area": {
+    "before": 38838.0,
+    "after": 38838.0,
+    "unit": "㎡",
+    "lines": [
+     165
+    ],
+    "quote": "20     공공주택건설사업 내 A-6BL (경기도 38,838.00               38,838.00   영구임대 350세대, 25층 이하) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1058,
+    "after": 1058,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 708,
+      "after": 708
+     },
+     {
+      "type": "영구임대",
+      "before": 350,
+      "after": 350
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     163,
+     165
+    ],
+    "quote": "시흥장현 A-6BL 시흥장현 공공주택지구                                    아파트 6개동 (국민임대 708세대, 20     공공주택건설사업 내 A-6BL (경기도 38,838.00               38,838.00   영구임대 350세대, 25층 이하) 및",
+    "computed": true,
+    "computed_from": "708+350"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.09~'22.06",
+    "사업비(천원)": "175,651,352",
+    "주택도시기금(천원)": {
+     "before": 38312320,
+     "after": 42143552,
+     "line": 216
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "파주운정3",
+   "block": "A-6BL",
+   "project_name": "파주운정3 A-6BL 공공주택건설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "파주운정3 택지개발사업지구 내 A6BL",
+    "after": "파주운정3 택지개발사업지구 내 A6BL",
+    "lines": [
+     168,
+     170,
+     172
+    ],
+    "quote": "파주운정3 A-6BL 파 주 운 정 3                                     아파트 7개동 (국민임대 776세대, 21     공공주택건설사업 택지개발사업지구 내 40,039.00                 39,339.00   영구임대 290세대, 20층이하) 및 (국민임대·영구임대) A6BL                                           부대·복리시설"
+   },
+   "project_area": {
+    "before": 40039.0,
+    "after": 40039.0,
+    "unit": "㎡",
+    "lines": [
+     170
+    ],
+    "quote": "21     공공주택건설사업 택지개발사업지구 내 40,039.00                 39,339.00   영구임대 290세대, 20층이하) 및"
+   },
+   "site_area": {
+    "before": 39339.0,
+    "after": 39339.0,
+    "unit": "㎡",
+    "lines": [
+     170
+    ],
+    "quote": "21     공공주택건설사업 택지개발사업지구 내 40,039.00                 39,339.00   영구임대 290세대, 20층이하) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1066,
+    "after": 1066,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 776,
+      "after": 776
+     },
+     {
+      "type": "영구임대",
+      "before": 290,
+      "after": 290
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     168,
+     170
+    ],
+    "quote": "파주운정3 A-6BL 파 주 운 정 3                                     아파트 7개동 (국민임대 776세대, 21     공공주택건설사업 택지개발사업지구 내 40,039.00                 39,339.00   영구임대 290세대, 20층이하) 및",
+    "computed": true,
+    "computed_from": "776+290"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.01~'22.12",
+    "사업비(천원)": "162,822,870",
+    "주택도시기금(천원)": {
+     "before": 35366080,
+     "after": 38902688,
+     "line": 217
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "김포양곡지구",
+   "block": "E-1BL",
+   "project_name": "김포양곡지구 E-1BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "김포양곡 택지개발사업지구 내 E-1BL (경기도 김포시 양촌면 양촌리 일원)",
+    "after": "김포양곡 택지개발사업지구 내 E-1BL (경기도 김포시 양촌면 양촌리 일원)",
+    "lines": [
+     173,
+     174,
+     175,
+     177,
+     179
+    ],
+    "quote": "김    포   양   곡 김포양곡지구 E-1BL                                               아파트 5개동 택지개발사업지구 내                                                        118,108,966 `18.12 E-1BL (경기도 김포시                                                    (50,420,700) ∼’22.12 양촌면 양촌리 일원)"
+   },
+   "project_area": {
+    "before": 26003.0,
+    "after": 26003.0,
+    "unit": "㎡",
+    "lines": [
+     176
+    ],
+    "quote": "22     공공주택건설사업                      26,003.00       26,003.00   (행복주택 990세대, 12∼20층) 및"
+   },
+   "site_area": {
+    "before": 26003.0,
+    "after": 26003.0,
+    "unit": "㎡",
+    "lines": [
+     176
+    ],
+    "quote": "22     공공주택건설사업                      26,003.00       26,003.00   (행복주택 990세대, 12∼20층) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 990,
+    "after": 990,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 990,
+      "after": 990
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     174,
+     176
+    ],
+    "quote": "김포양곡지구 E-1BL                                               아파트 5개동 22     공공주택건설사업                      26,003.00       26,003.00   (행복주택 990세대, 12∼20층) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.12",
+    "사업비(천원)": "118,108,966",
+    "주택도시기금(천원)": {
+     "before": 45837000,
+     "after": 50420700,
+     "line": 223
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "화성남양뉴타운",
+   "block": "B-10BL",
+   "project_name": "화성남양뉴타운 B-10BL 공공주택 건설사업(국민임대·영구임대·행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 남양읍 남양리, 북양리, 신남리 일원",
+    "after": "경기도 화성시 남양읍 남양리, 북양리, 신남리 일원",
+    "lines": [
+     180,
+     182
+    ],
+    "quote": "화성남양뉴타운 B-10BL 경기도 화성시 남양읍 23     공공주택 건설사업 남양리, 북양리, 신남리 66,516.60             66,516.60"
+   },
+   "project_area": {
+    "before": 66516.6,
+    "after": 66516.6,
+    "unit": "㎡",
+    "lines": [
+     182
+    ],
+    "quote": "23     공공주택 건설사업 남양리, 북양리, 신남리 66,516.60             66,516.60"
+   },
+   "site_area": {
+    "before": 66516.6,
+    "after": 66516.6,
+    "unit": "㎡",
+    "lines": [
+     182
+    ],
+    "quote": "23     공공주택 건설사업 남양리, 북양리, 신남리 66,516.60             66,516.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1778,
+    "after": 1778,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대·영구임대·행복주택",
+      "before": 1778,
+      "after": 1778,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     181
+    ],
+    "quote": "아파트 10개동(1778세대, 20층) 321,798,324 `19.12."
+   },
+   "housing_types": [
+    "국민임대·영구임대·행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'21.12",
+    "사업비(천원)": "321,798,324",
+    "주택도시기금(천원)": {
+     "before": 75693360,
+     "after": 83262696,
+     "line": 224
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "아산탕정",
+   "block": "2-A14BL",
+   "project_name": "아산탕정 2-A14BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "아산탕정 택지개발사업지구 내 2-A14BL",
+    "after": "아산탕정 택지개발사업지구 내 2-A14BL",
+    "lines": [
+     185,
+     187,
+     189
+    ],
+    "quote": "아산탕정 2-A14BL    아     산 탕        정 24    공공주택 건설사업       택지개발사업지구         내 33,950.00   33,950.00 (행복주택)        2-A14BL"
+   },
+   "project_area": {
+    "before": 33950.0,
+    "after": 33950.0,
+    "unit": "㎡",
+    "lines": [
+     187
+    ],
+    "quote": "24    공공주택 건설사업       택지개발사업지구         내 33,950.00   33,950.00"
+   },
+   "site_area": {
+    "before": 33950.0,
+    "after": 33950.0,
+    "unit": "㎡",
+    "lines": [
+     187
+    ],
+    "quote": "24    공공주택 건설사업       택지개발사업지구         내 33,950.00   33,950.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1139,
+    "after": 1139,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1139,
+      "after": 1139
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     186
+    ],
+    "quote": "아파트 10개동(행복 1,139호)       160,382,855 `19.12."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'22.09",
+    "사업비(천원)": "160,382,855",
+    "주택도시기금(천원)": {
+     "before": null,
+     "after": null,
+     "missing": "변경내역 표의 해당 행이 본문 구간(224행) 밖"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  }
+ ],
+ "notes": "변경승인(사업비 중 주택도시기금 증액). 사업개요 표에는 면적·사업규모·사업기간이 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. 사업기간은 표의 한 값을 other_facts에 적음. 주택도시기금 기정/변경은 '※ 변경내역' 표(197~224행)에서 연번으로 대응해 other_facts에 적음. 세대수 단위는 블록마다 원문(세대/호)대로 적음. 국민·영구 등 유형이 묶여 합계만 있는 블록은 by_type에 grouped로 적음. 제목의 24개 블록과 본문 대상 수 24가 일치. 영양서부 마을정비형: 세대수 합계는 유형별 합 68+42로 계산 정선신동 지역수요맞춤형: 세대수 합계는 유형별 합 28+92로 계산 경산하양 A-4BL: 세대수 합계는 유형별 합 603+120로 계산 부여동남 마을정비형: 세대수 합계는 유형별 합 100+50로 계산 군산신역세권 A-3BL: 사업규모는 '국민,영구 1,108호'로 유형별로 나뉘지 않아 묶음으로 적음 부산장안 A-1BL: 사업규모는 '국민,영구 428호'로 유형별로 나뉘지 않아 묶음으로 적음. 사업명의 '선설사업'은 원문 표기 공주월송 A-4BL: 사업규모는 '국민,영구,행복 820호'로 유형별로 나뉘지 않아 묶음으로 적음 화성남양뉴타운 B-9BL: 사업규모에는 '880세대'만 있고 유형은 사업명칭의 (행복주택)에서 가져옴 아산탕정 2-A15BL: 사업규모는 '국민,영구 1,442호'로 유형별로 나뉘지 않아 묶음으로 적음 석문국가산업단지 A-4BL: 사업규모는 '국민,영구 1,428호'로 유형별로 나뉘지 않아 묶음으로 적음 오산세교2 A-15BL: 사업·대지면적이 '20,149'로 적힘 평택소사벌 A-5BL: 세대수 합계는 유형별 합 514+104로 계산 시흥장현 A-6BL: 세대수 합계는 유형별 합 708+350로 계산 파주운정3 A-6BL: 세대수 합계는 유형별 합 776+290로 계산 화성남양뉴타운 B-10BL: 사업규모에는 '1778세대'만 있어 유형은 사업명칭의 (국민임대·영구임대·행복주택)으로 묶음 처리 아산탕정 2-A14BL: 변경내역 표의 24번 행(주택도시기금 기정/변경)은 본문 구간(224행까지)에 없음. 사업개요 표의 사업비 칸에 변경 후 기금 (59,750,801)만 있음"
+}

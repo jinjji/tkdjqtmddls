@@ -1,0 +1,98 @@
+{
+ "content_id": "I0000000000000001623718557659000",
+ "notice_no": "국토교통부고시 제2021-871호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "block": null,
+   "project_discriminator": null,
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 294,
+    "lines": [
+     20,
+     21,
+     32
+    ],
+    "quote": "변경) 아파트 3개동(행복주택 294세대, 15층 이하)",
+    "old_csv_wrong_because": "기존 CSV 294는 맞음(변경 후 세대수). 자동값 594는 오류(기정 300과 변경 294를 합쳐 읽은 것으로 보임). 기정은 300."
+   },
+   "district_label": "음성맹동",
+   "project_name": "음성맹동 공공주택건설사업(행복주택)",
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 음성군 맹동면 쌍정리 244-3번지 일원",
+    "after": "충청북도 음성군 맹동면 쌍정리 244-3번지 일원",
+    "lines": [
+     16
+    ],
+    "quote": "대 지 위 치 : 충청북도 음성군 맹동면 쌍정리 244-3번지 일원"
+   },
+   "project_area": {
+    "before": 9395.0,
+    "after": 9394.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "사 업 면 적 : 기정) 9,395m2 → 변경) 9,394m2, 감) 1.00m2"
+   },
+   "site_area": {
+    "before": 9010.69,
+    "after": 9009.69,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 면 적 : 기정) 9,010.69m2 → 변경) 9,009.69m2, 감) 1.00m2"
+   },
+   "floor_area": {
+    "before": 23370.31,
+    "after": 22780.28,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "연 면 적 : 기정) 23,370.31m2 → 변경) 22,780.28m2, 감) 590.03m2"
+   },
+   "units": {
+    "before": 300,
+    "after": 294,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 300,
+      "after": 294
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "기정) 아파트 3개동(행복주택 300세대, 15층 이하) 및 부대‧복리시설 변경) 아파트 3개동(행복주택 294세대, 15층 이하) 및 부대‧복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2022. 12.",
+     "after": "사업승인 고시일 ~ 2023. 12."
+    },
+    "시행자 대표자": {
+     "before": "사장 변창흠",
+     "after": "사장 김현준"
+    }
+   }
+  }
+ ],
+ "notes": "본문 1-240줄 확인. 변경 후 294세대, 기정 300세대(표1 공동1 블록 줄32 기정300/변경294). 자동값 594는 오류."
+}

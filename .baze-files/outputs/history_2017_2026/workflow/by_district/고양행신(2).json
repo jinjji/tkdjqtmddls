@@ -1,0 +1,31 @@
+{
+ "district_label": "고양행신(2)",
+ "rows": [
+  {
+   "content_id": "00000000000000001537347811038000",
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "event_type": "변경승인",
+   "district_label": "고양행신(2)",
+   "block": "A-4BL",
+   "project_name": "고양행신(2) 택지개발지구 내 A-4BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "경기도 고양시 덕양구 행신동 1064번지 고양행신2 택지개발지구 내 A-4BL",
+   "units_before": 276,
+   "units_after": 276,
+   "units_by_type": "행복주택 276",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 6512.4,
+   "project_area_after": 6512.4,
+   "site_area_before": 6512.4,
+   "site_area_after": 6512.4,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

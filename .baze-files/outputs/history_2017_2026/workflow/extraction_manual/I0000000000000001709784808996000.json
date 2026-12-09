@@ -1,0 +1,163 @@
+{
+ "content_id": "I0000000000000001709784808996000",
+ "notice_no": "국토교통부고시 제2024-140호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "옥천삼양",
+   "block": "A-1BL",
+   "project_name": "옥천삼양 A-1BL 아파트 건설공사(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 옥천군 옥천읍 삼양리 232-2번지 일원",
+    "after": "충청북도 옥천군 옥천읍 삼양리 232-2번지 일원",
+    "lines": [
+     17,
+     19,
+     21
+    ],
+    "quote": "충청북도 옥천군 옥천읍 삼양리 232-2번지 일원"
+   },
+   "project_area": {
+    "before": 7095.0,
+    "after": 7095.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "7,095.00"
+   },
+   "site_area": {
+    "before": 7095.0,
+    "after": 7095.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "7,095.00 7,095.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "아파트 2개동 (행복 200호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일~'24.03.",
+     "after": "사업승인 고시일~'24.07."
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "대구대명",
+   "block": null,
+   "project_name": "대구대명 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구광역시 남구 대명동 930 일원",
+    "after": "대구광역시 남구 대명동 930 일원",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "대구광역시 남구 대명동 930 일원"
+   },
+   "project_area": {
+    "before": 2508.5,
+    "after": 2508.5,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "2,508.50"
+   },
+   "site_area": {
+    "before": 2508.5,
+    "after": 2508.5,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "2,508.50 2,508.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 90,
+    "after": 90,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 90,
+      "after": 90
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "아파트 1개동 (행복 90호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일~'24.12.",
+     "after": "사업승인 고시일~'26.12."
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역은 사업시행자 대표자 성명과 사업기간뿐이며 면적·규모는 기정/변경 열이 없는 단일 값이므로 before와 after를 같은 값으로 기재. 행복주택 세대수 단위는 원문 '호'. 대구대명은 블록 표기 없음(제목의 '2개블럭'은 개소 의미)."
+}

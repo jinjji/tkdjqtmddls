@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001553838014541000",
+ "notice_no": "국토교통부고시 제2019-148호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "AA-9BL",
+   "project_name": "인천검단 택지개발사업지구 내 AA-9BL 공공주택(행복주택) 건설사업",
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 서구 당하동, 불로동, 원당동, 마전동 일원 인천검단 택지개발사업지구 내 AA-9BL",
+    "after": "인천광역시 서구 당하동, 불로동, 원당동, 마전동 일원 인천검단 택지개발사업지구 내 AA-9BL",
+    "lines": [
+     17,
+     18,
+     20,
+     21
+    ],
+    "quote": "인천광역시 서구 당하동, 인천광역시 서구 당하동, 불로동, 원당동, 마전동 일원 불로동, 원당동, 마전동 일원 인천검단 택지개발사업지구 내 AA-9BL"
+   },
+   "project_area": {
+    "before": 47490.0,
+    "after": 47962.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "나. 사업면적(m) 47,490.00 47,962.00 증 472.00"
+   },
+   "site_area": {
+    "before": 47490.0,
+    "after": 47962.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m) 47,490.00 47,962.00 증 472.00"
+   },
+   "floor_area": {
+    "before": 108575.26,
+    "after": 112865.55,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "라. 연면적(m) 108,575.26 112,865.55 증 4,290.29"
+   },
+   "units": {
+    "before": 1952,
+    "after": 1942,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1952,
+      "after": 1942
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "아파트 7개동 (행복주택 아파트 7개동 (행복주택 1,942, 마. 사업규모 1,952세 대, 18~25층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "other_facts": {
+    "사업기간": "2015.12 ~ 2021.12",
+    "사업비": {
+     "before": "201,637,109천원",
+     "after": "226,943,130천원"
+    }
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null
+  }
+ ],
+ "notes": "기정/변경 표(정/변경/비고). 세대수 1,942와 1,952가 두 줄로 쪼개져 있으며 열 순서(정=1,952, 변경=1,942)로 판단. 사업기간은 변경 없음."
+}

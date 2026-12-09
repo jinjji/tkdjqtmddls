@@ -1,0 +1,94 @@
+{
+ "content_id": "I0000000000000001774342903620000",
+ "notice_no": "국토교통부고시 제2026-153호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "아산온양 주복",
+   "block": "1BL",
+   "project_name": "아산온양 주복1BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 아산시 온천동 3145",
+    "after": "충청남도 아산시 온천동 3145",
+    "lines": [
+     21
+    ],
+    "quote": "대지위치 충청남도 아산시 온천동 3145 좌 동"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 사업면적 없음(대지면적만 기재)"
+   },
+   "site_area": {
+    "before": 6721,
+    "after": 6721,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "대지면적 6,721.00m2 좌 동"
+   },
+   "floor_area": {
+    "before": 34532.02,
+    "after": 32993.24,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "연 면 적 34,532.02m2 32,993.24m2"
+   },
+   "units": {
+    "before": 318,
+    "after": 318,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대(아파트)",
+      "before": 270,
+      "after": 270
+     },
+     {
+      "type": "통합공공임대(오피스텔)",
+      "before": 48,
+      "after": 48
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "computed": true,
+    "computed_from": "270+48",
+    "lines": [
+     24,
+     25,
+     26,
+     27,
+     28
+    ],
+    "quote": "아파트 3개동(통합공공임대 270세대, 지하2층∼지상20층), 오피스텔 1개동(통합공공임대 48세대, 지하2층∼지상14층) 및 부대‧복리시설 좌 동"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2029.4 (착공예정 2025.12)",
+     "after": "사업승인 고시일 ~ 2029.4 (착공예정 2026.3)"
+    },
+    "사업비": {
+     "before": "100,064,097천원",
+     "after": "103,111,571천원"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 270+48=318로 계산(규모 좌동). 동수 4는 아파트 3+오피스텔 1. district_label은 기존 CSV 표기(아산온양 주복)에 맞추고 블록은 1BL로 분리(원문 '주복1BL')."
+}

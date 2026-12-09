@@ -1,0 +1,31 @@
+{
+ "district_label": "상주함창",
+ "rows": [
+  {
+   "content_id": "00000000000000001484726003299000",
+   "notice_no": "국토교통부고시 제2017-56호",
+   "date": "2017-01-20",
+   "event_type": "변경승인",
+   "district_label": "상주함창",
+   "block": "A-1BL",
+   "project_name": "상주함창 A-1BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "경상북도 상주시 - 구향리 일원",
+   "units_before": 316,
+   "units_after": 316,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 27506,
+   "project_area_after": "",
+   "site_area_before": 11626,
+   "site_area_after": "",
+   "floor_area_before": 24045.32,
+   "floor_area_after": ""
+  }
+ ]
+}

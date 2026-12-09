@@ -1,0 +1,78 @@
+{
+ "content_id": "I0000000000000001766129431528000",
+ "notice_no": "국토교통부고시 제2025-814호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "대전대흥",
+   "block": null,
+   "project_name": "대전대흥 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대전광역시 중구 대흥동 452-38, 452-131번지",
+    "after": "대전광역시 중구 대흥동 452-38, 452-131번지",
+    "lines": [
+     21
+    ],
+    "quote": "ᄋ 대 지 위 치 : 대전광역시 중구 대흥동 452-38, 452-131번지"
+   },
+   "project_area": {
+    "before": 1501.1,
+    "after": 1501.1,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "ᄋ 사 업 면 적 : 1,501.10m2"
+   },
+   "site_area": {
+    "before": 1501.1,
+    "after": 1501.1,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "ᄋ 대 지 면 적 : 1,501.10m2"
+   },
+   "floor_area": {
+    "before": 6902.32,
+    "after": 6902.32,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "ᄋ 연    면 적 : 6,902.32m2"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 세대수 기재 없음(아파트 1개동만)",
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     25
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 1개동 및 부대.복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2025.12",
+     "after": "사업승인 고시일 ~ 2026. 7"
+    },
+    "변경내역": "시행자 대표자 및 사업기간 변경",
+    "사업비": "35,786,185천원(변경없음)"
+   }
+  }
+ ],
+ "notes": "사업개요(변경없음)라 기정=변경. 세대수는 본문에 없음. 변경 내용은 대표자 및 사업기간."
+}

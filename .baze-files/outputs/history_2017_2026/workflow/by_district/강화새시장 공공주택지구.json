@@ -1,0 +1,31 @@
+{
+ "district_label": "강화새시장 공공주택지구",
+ "rows": [
+  {
+   "content_id": "I0000000000000001673339468221000",
+   "notice_no": "국토교통부고시 제2023-27호",
+   "date": "2023-01-13",
+   "event_type": "변경승인",
+   "district_label": "강화새시장 공공주택지구",
+   "block": "",
+   "project_name": "강화새시장 마을정비형 공공주택건설사업(행복주택)",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": 40,
+   "units_after": 40,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 3037,
+   "project_area_after": 2989,
+   "site_area_before": 3037,
+   "site_area_after": 2989,
+   "floor_area_before": 2743.94,
+   "floor_area_after": 2743.94
+  }
+ ]
+}

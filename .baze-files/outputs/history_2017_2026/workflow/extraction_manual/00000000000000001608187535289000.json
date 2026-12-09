@@ -1,0 +1,81 @@
+{
+ "content_id": "00000000000000001608187535289000",
+ "notice_no": "국토교통부고시 제2020-982호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "양주옥정",
+   "block": "A-25BL",
+   "project_name": "양주옥정지구 내 A-25BL 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": "경기도 양주시 옥정동 732-1번지 일원(양주옥정지구 내 A-25BL)",
+    "after": "경기도 양주시 옥정동 732-1번지 일원(양주옥정지구 내 A-25BL)",
+    "lines": [
+     34
+    ],
+    "quote": "ᄋ 대 지 위 치 : 경기도 양주시 옥정동 732-1번지 일원(양주옥정지구 내 A-25BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 51723.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "ᄋ 사 업 면 적 : 51,723.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 51723.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "ᄋ 대 지 면 적 : 51,723.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 78032.29,
+    "unit": "㎡",
+    "lines": [
+     37
+    ],
+    "quote": "ᄋ 연     면 적 : 78,032.29m2"
+   },
+   "units": {
+    "before": null,
+    "after": 1215,
+    "unit": "세대",
+    "lines": [
+     38
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 8개동(행복주택 1,215세대, 7∼25층 이하) 및 부대‧복리시설",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 1215
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 8
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "2020. 12. ~ 2023. 08.",
+    "사업비": "225,105,686천원"
+   }
+  }
+ ],
+ "notes": "최초승인. 붙임(지구단위계획 조서)은 키워드로만 확인, 사업개요는 모두 읽음."
+}

@@ -1,0 +1,88 @@
+{
+ "content_id": "00000000000000001553838014760000",
+ "notice_no": "국토교통부고시 제2019-150호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "김포마송",
+   "block": "A-3BL",
+   "project_name": "김포마송 택지개발사업지구 내 A-3BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 김포시 통진읍 마송리 김포마송택지개발지구 내 A-3BL",
+    "after": "경기도 김포시 통진읍 마송리 김포마송택지개발지구 내 A-3BL",
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "quote": "경기도 김포시 통진읍 마송리 가. 대지위치 좌동 - 김포마송택지개발지구 내 A-3BL"
+   },
+   "project_area": {
+    "before": 40015.0,
+    "after": 40015.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m) 40,015.00 좌동"
+   },
+   "site_area": {
+    "before": 40015.0,
+    "after": 40015.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "다. 대지면적(m) 40,015.00 좌동"
+   },
+   "floor_area": {
+    "before": 76502.26,
+    "after": 78483.73,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "라. 연면적(m) 76,502.26 78,483.73 증 1,981.47"
+   },
+   "units": {
+    "before": 1088,
+    "after": 1088,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 1088,
+      "after": 1088
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "quote": "아파트 8개동 (국민임대1,088세대) 마. 사업규모 좌동 및 부대 • 복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2017.12 ~ 2021.08",
+     "after": "2017.12 ~ 2021.08"
+    },
+    "사업비": "208,800,101천원"
+   }
+  }
+ ],
+ "notes": "제목은 '건설사업계획승인'이나 본문은 변경승인하고 기정/변경 표가 있어 변경승인으로 분류. 변경 내용은 연면적 증가. 사업규모는 '좌동'이라 기정=변경."
+}

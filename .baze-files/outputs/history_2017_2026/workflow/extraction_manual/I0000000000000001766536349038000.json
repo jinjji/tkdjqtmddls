@@ -1,0 +1,97 @@
+{
+ "content_id": "I0000000000000001766536349038000",
+ "notice_no": "국토교통부고시 제2025-897호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공동주택 건설사업 (공공분양·분양전환공공임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 강서구 명지동 일원 (부산 명지2지구 내 A-6BL)",
+    "after": "부산광역시 강서구 명지동 일원 (부산 명지2지구 내 A-6BL)",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "부산광역시 강서구 명지동 일원 (부산 명지2지구 내 A-6BL)"
+   },
+   "project_area": {
+    "before": 55696.0,
+    "after": 55696.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "사업면적             55,696.00m2                   좌동"
+   },
+   "site_area": {
+    "before": 55696.0,
+    "after": 55696.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "대지면적             55,696.00m2                   좌동"
+   },
+   "floor_area": {
+    "before": 160192.83,
+    "after": 149521.3,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "연 면 적            160,192.83m2        149,521.30m2            감 10,671.53m2"
+   },
+   "units": {
+    "before": 1130,
+    "after": 1048,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양·분양전환공공임대",
+      "before": 1130,
+      "after": 1048,
+      "grouped": true
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 17,
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "quote": "아파트 13개동 (공공분양·분양 아파트 17개동 (공공분양·분양 전환공공임대 1,130세대, 25층 전환공공임대 1,048세대, 25층 감 82세대"
+   },
+   "housing_types": [
+    "공공분양",
+    "분양전환공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1048,
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "1,130세대 1,048세대 감 82세대",
+    "old_csv_wrong_because": "기존 CSV 82는 세대수 감소분(비고 '감 82세대')이며 변경 후 총세대수는 1,048"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2029.06.",
+     "after": "사업승인 고시일 ~ 2029.10."
+    }
+   }
+  }
+ ],
+ "notes": "유형별 구분 없이 공공분양·분양전환공공임대 합계만 기재. 세대수 1,130→1,048(감 82)."
+}

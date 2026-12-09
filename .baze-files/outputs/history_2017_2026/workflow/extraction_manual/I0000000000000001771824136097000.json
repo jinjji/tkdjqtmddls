@@ -1,0 +1,109 @@
+{
+ "content_id": "I0000000000000001771824136097000",
+ "notice_no": "국토교통부고시 제2026-95호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "공릉 군관사",
+   "block": null,
+   "project_name": "공릉 군관사 위탁개발사업 공동주택 건설사업 (신혼희망, 군관사)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 노원구 공릉동 240-1 일원",
+    "after": "서울특별시 노원구 공릉동 240-1 일원",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "서울특별시 노원구 공릉동 240-1 일원"
+   },
+   "project_area": {
+    "before": 14468.7,
+    "after": 14468.7,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "나. 사업면적            14,468.70m2                좌 동"
+   },
+   "site_area": {
+    "before": 14468.7,
+    "after": 14468.7,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "다. 대지면적               14,468.70m2             좌 동"
+   },
+   "floor_area": {
+    "before": 47791.52,
+    "after": 47791.52,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "라. 연 면 적              47,791.52m2             좌 동"
+   },
+   "units": {
+    "before": 294,
+    "after": 294,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망타운 공공분양",
+      "before": 142,
+      "after": 142
+     },
+     {
+      "type": "신혼희망타운 행복주택",
+      "before": 60,
+      "after": 60
+     },
+     {
+      "type": "이주자용 공공분양",
+      "before": 12,
+      "after": 12
+     },
+     {
+      "type": "군관사",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     28,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "quote": "아파트5개동 총세대수 294세대 신혼희망 공공분양 142세대 타 운 행복주택 60세대 이주자용 공공분양 12세대 군 관 사 80세대"
+   },
+   "housing_types": [
+    "신혼희망타운",
+    "공공분양",
+    "행복주택",
+    "군관사"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2026. 02.",
+     "after": "사업승인고시일 ~ 2027. 10."
+    },
+    "변경내역": "사업시행 대표자 및 사용검사 예정일 변경"
+   }
+  }
+ ],
+ "notes": "총세대수 294세대는 본문 기재(142+60+12+80=294). 기존 자동값 588은 합계와 유형 합을 중복 합산한 오류로 보이며 본문 기재 294 채택. 사업규모 좌동으로 기정=변경."
+}

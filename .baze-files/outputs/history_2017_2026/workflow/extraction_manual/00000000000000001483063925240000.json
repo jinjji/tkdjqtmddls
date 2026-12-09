@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001483063925240000",
+ "notice_no": "국토교통부고시 제2016-1070호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "청원오창",
+   "block": "2BL",
+   "project_name": "청원오창(2BL) 공공주택(공공임대,공공분양) 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": "충청북도 청주시 청원구 오창읍 장대리 381번지 일원 청원오창 2BL",
+    "after": "충청북도 청주시 청원구 오창읍 장대리 381번지 일원 청원오창 2BL",
+    "lines": [
+     48
+    ],
+    "quote": "가. 대 지 위 치 : 충청북도 청주시 청원구 오창읍 장대리 381번지 일원 청원오창 2BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 39339.5,
+    "unit": "㎡",
+    "lines": [
+     49
+    ],
+    "quote": "나. 사 업 면 적 : 39,339.50m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 34686.6,
+    "unit": "㎡",
+    "lines": [
+     50
+    ],
+    "quote": "다. 대 지 면 적 : 34,686.60m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 96901.31,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "라. 연 면 적 : 96,901.31m2"
+   },
+   "units": {
+    "before": null,
+    "after": 827,
+    "unit": "세대",
+    "lines": [
+     52
+    ],
+    "quote": "마. 사 업 규 모 : 아파트 8개동(공공임대 679세대, 공공분양 148세대, 19~27층) 및 부대.복리시설",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": null,
+      "after": 679
+     },
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 148
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 8,
+    "computed": true,
+    "computed_from": "679+148"
+   },
+   "housing_types": [
+    "공공임대",
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "2016. 12. ~ 2020. 03.",
+    "사업비": "167,642,995천원"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 679+148로 계산. 최초승인이라 before 없음. 붙임(토지명세 등)은 키워드로만 확인, 사업개요는 모두 읽음."
+}

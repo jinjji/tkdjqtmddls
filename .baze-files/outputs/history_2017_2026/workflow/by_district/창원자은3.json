@@ -1,0 +1,31 @@
+{
+ "district_label": "창원자은3",
+ "rows": [
+  {
+   "content_id": "00000000000000001490312376620000",
+   "notice_no": "국토교통부고시 제2017-176호",
+   "date": "2017-03-27",
+   "event_type": "변경승인",
+   "district_label": "창원자은3",
+   "block": "A-1BL",
+   "project_name": "창원자은3 공공주택지구 내 A-1BL 공공주택건설사업 176",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": 840,
+   "units_after": 840,
+   "units_by_type": "공공주택 840",
+   "housing_types": "공공주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 42552,
+   "project_area_after": 42552,
+   "site_area_before": 42552,
+   "site_area_after": 42552,
+   "floor_area_before": 53302.05,
+   "floor_area_after": 53330.73
+  }
+ ]
+}

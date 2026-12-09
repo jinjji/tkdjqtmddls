@@ -1,0 +1,81 @@
+{
+ "content_id": "I0000000000000001666153664749000",
+ "notice_no": "국토교통부고시 제2022-603호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "행정중심복합도시 6-3",
+   "block": "L2BL",
+   "project_name": "행정중심복합도시 6-3 L2BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "세종특별자치시 연기면 산울리 산32 일원 (행정중심복합도시 6-3 내 L2BL)",
+    "lines": [
+     22
+    ],
+    "quote": "세종특별자치시 연기면 산울리 산32 일원 (행정중심복합도시 6-3 내 L2BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 28256.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "사업면적        28,256.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 28256.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "대지면적        28,256.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 43033.22,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "연 면 적       43,033.22m2"
+   },
+   "units": {
+    "before": null,
+    "after": 500,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": null,
+      "after": 500
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 10,
+    "lines": [
+     26
+    ],
+    "quote": "아파트 10개동 (통합임대 500세대, 2~19층 이하)"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2025. 10.",
+    "사업비": "98,400,141천원(주택도시기금 33,503,520천원)"
+   }
+  }
+ ],
+ "notes": "최초승인이므로 기정 없음."
+}

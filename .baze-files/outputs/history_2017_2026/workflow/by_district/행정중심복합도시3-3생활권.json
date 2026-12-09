@@ -1,0 +1,31 @@
+{
+ "district_label": "행정중심복합도시3-3생활권",
+ "rows": [
+  {
+   "content_id": "00000000000000001562114065809000",
+   "notice_no": "국토교통부고시 제2019-342호",
+   "date": "2019-07-04",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시3-3생활권",
+   "block": "M2BL",
+   "project_name": "행정중심복합도시 3-3생활권 내 M2BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 1100,
+   "units_after": 1100,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 51904,
+   "project_area_after": 43161,
+   "site_area_before": 51550,
+   "site_area_after": 42749.85,
+   "floor_area_before": 87103.01,
+   "floor_area_after": 83920.47
+  }
+ ]
+}

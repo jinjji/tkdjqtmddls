@@ -1,0 +1,82 @@
+{
+ "content_id": "00000000000000001514538711956000",
+ "notice_no": "국토교통부고시 제2017-969호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S3BL",
+   "project_name": "과천지식정보타운 공공주택지구 내 S3BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동, 문원동 일원",
+    "after": "경기도 과천시 갈현동, 문원동 일원",
+    "unit": null,
+    "lines": [
+     41
+    ],
+    "quote": "경기도 과천시 갈현동, 문원동 일원"
+   },
+   "project_area": {
+    "before": 20650.0,
+    "after": 20650.0,
+    "unit": "㎡",
+    "lines": [
+     41
+    ],
+    "quote": "20,650.00 20,650.00"
+   },
+   "site_area": {
+    "before": 20650.0,
+    "after": 20650.0,
+    "unit": "㎡",
+    "lines": [
+     41
+    ],
+    "quote": "20,650.00 20,650.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 423,
+    "after": 423,
+    "unit": "세대",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "아파트 4개동 (공공임대 423세대)",
+    "by_type": [
+     {
+      "type": "공공임대",
+      "before": 423,
+      "after": 423
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4
+   },
+   "housing_types": [
+    "공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2012.12 ~ 2017.11 [착공 2016.12]",
+     "after": "2012.12 ~ 2020.07 [착공 2018.07]"
+    },
+    "변경내역": "사업기간 32개월 증"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업기간뿐이라 면적·세대수는 before=after."
+}

@@ -1,0 +1,235 @@
+{
+ "content_id": "00000000000000001495091642728000",
+ "notice_no": "국토교통부고시 제2017-305호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "의정부호원",
+   "block": null,
+   "project_name": "의정부호원 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 의정부시 호원동 414번지",
+    "after": "경기도 의정부시 호원동 414번지",
+    "lines": [
+     28
+    ],
+    "quote": "경기도 의정부시 호원동 414번지"
+   },
+   "project_area": {
+    "before": 3948.0,
+    "after": 3948.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "3,948.00 3,948.00"
+   },
+   "site_area": {
+    "before": 3948.0,
+    "after": 3948.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "3,948.00 3,948.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 166,
+    "after": 166,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 166,
+      "after": 166
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "166세대) 아파트 2개동(행복주택"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간_원문": "'04. ∼'17.112.2. (추출 텍스트 깨짐, 판독 불확실)",
+    "변경내역": "사업시행기간 조정"
+   }
+  },
+  {
+   "district_label": "대전도안",
+   "block": "20BL",
+   "project_name": "대전도안 20BL 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대전시 서구 가수원동 842번지 대전도안 택지개발지구 내 20BL",
+    "after": "대전시 서구 가수원동 842번지 대전도안 택지개발지구 내 20BL",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "대전시 서구 가수원동 842번지 대전도안 택지개발지구 내 20BL"
+   },
+   "project_area": {
+    "before": 4346.3,
+    "after": 4346.3,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "4,346.30 4,346.30"
+   },
+   "site_area": {
+    "before": 4346.3,
+    "after": 4346.3,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "4,346.30 4,346.30"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 182,
+    "after": 182,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 182,
+      "after": 182
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "아파트 2개동(행복주택 182세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "after": "'14.12.∼'18.02."
+    },
+    "변경내역": "사업시행기간 조정"
+   }
+  },
+  {
+   "district_label": "경남혁신",
+   "block": "A-3BL",
+   "project_name": "경남혁신 A-3BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 진주시 충무공동 일원 경남진주 혁신도시개발사업지구 내 A-3BL",
+    "after": "경상남도 진주시 충무공동 일원 경남진주 혁신도시개발사업지구 내 A-3BL",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "경상남도 진주시 충무공동 일원 경남진주 혁신도시개발사업지구 내 A-3BL"
+   },
+   "project_area": {
+    "before": 37009.0,
+    "after": 37009.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "37,009.00 37,009.00"
+   },
+   "site_area": {
+    "before": 37009.0,
+    "after": 37009.0,
+    "unit": "㎡",
+    "lines": [
+     36
+    ],
+    "quote": "37,009.00 37,009.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1256,
+    "after": 1256,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 966,
+      "after": 966
+     },
+     {
+      "type": "국민임대",
+      "before": 210,
+      "after": 210
+     },
+     {
+      "type": "영구임대",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "quote": "아파트 11개동(행복주택 966세대, 국민임대 210세대, 영구임대 80세대)",
+    "computed": true,
+    "computed_from": "966+210+80"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "after": "'15.06.∼'18.09."
+    },
+    "변경내역": "사업시행기간 조정"
+   }
+  }
+ ],
+ "notes": "표에 기정·변경 열이 없고 변경내역이 사업시행기간 조정뿐이므로 before와 after를 같은 값으로 적음. 경남혁신 A-3BL 세대수 합계는 유형별 합 966+210+80으로 계산. 의정부호원 사업시행기간은 추출 텍스트가 깨져 판독 불확실."
+}

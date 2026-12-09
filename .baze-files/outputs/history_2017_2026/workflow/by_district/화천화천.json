@@ -1,0 +1,31 @@
+{
+ "district_label": "화천화천",
+ "rows": [
+  {
+   "content_id": "I0000000000000001730770439108000",
+   "notice_no": "국토교통부고시 제2024-586호",
+   "date": "2024-11-08",
+   "event_type": "최초승인",
+   "district_label": "화천화천",
+   "block": "",
+   "project_name": "화천화천 공공주택건설사업(통합공공임대)",
+   "project_discriminator": "",
+   "location": "강원도 화천군 화천읍 하리 59-6",
+   "units_before": "",
+   "units_after": 72,
+   "units_by_type": "통합공공임대 72",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 2099,
+   "site_area_before": "",
+   "site_area_after": 2099,
+   "floor_area_before": "",
+   "floor_area_after": 8952.29
+  }
+ ]
+}

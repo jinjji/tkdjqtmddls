@@ -1,0 +1,83 @@
+{
+ "content_id": "00000000000000001553838014696000",
+ "notice_no": "국토교통부고시 제2019-149호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "하남감일",
+   "block": "A2BL",
+   "project_name": "하남감일 지구 내 A2BL 공공주택(행복주택) 건설사업",
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 하남시 감일동, 감이동 일원 하남감일지구 내 A2BL",
+    "after": "경기도 하남시 감일동, 감이동 일원 하남감일지구 내 A2BL",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "경기도 하남시 감일동, 감이동 좌동 일원 하남감일지구 내 A2BL"
+   },
+   "project_area": {
+    "before": 11749.0,
+    "after": 11749.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(mi) 11,749.00 좌동"
+   },
+   "site_area": {
+    "before": 11749.0,
+    "after": 11749.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "다. 대지면적(m) 11,749.00 좌동"
+   },
+   "floor_area": {
+    "before": 25384.42,
+    "after": 27113.48,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "라. 연면적(m) 25,384.42 27,113.48 증 1,729.06"
+   },
+   "units": {
+    "before": 425,
+    "after": 425,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 425,
+      "after": 425
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "아파트 3개동 (행복주택 425세대, 11~20층) (행복주택 425세대, 11~18층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "other_facts": {
+    "사업기간": "2016.12 ~ 2021.05",
+    "변경내역": "연면적 증가, 층수 2개층 감소"
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null
+  }
+ ],
+ "notes": "기정/변경 표. 기정 열 머리글이 '기'로 표기됨. 사업규모는 층수만 변경(11~20층→11~18층), 세대수 425 동일."
+}

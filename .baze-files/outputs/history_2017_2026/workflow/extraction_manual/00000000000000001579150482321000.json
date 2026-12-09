@@ -1,0 +1,54 @@
+{
+ "content_id": "00000000000000001579150482321000",
+ "notice_no": "국토교통부고시 제2020-16호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "하남감일",
+   "block": "A-4BL",
+   "project_name": "하남감일 A-4BL 공공주택(공공분양) 건설사업계획",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2019-575호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "구조": {
+     "before": "철근콘크리트 벽식구조",
+     "after": "철근콘크리트 무량판구조"
+    },
+    "변경내역": "구조 오류 정정"
+   }
+  }
+ ],
+ "notes": "정정 대상이 구조 항목뿐이며 위치·면적·세대수는 본문에 없음(정상). 본문 구간 전체 확인."
+}

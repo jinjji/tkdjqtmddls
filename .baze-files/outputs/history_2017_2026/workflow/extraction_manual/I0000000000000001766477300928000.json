@@ -1,0 +1,86 @@
+{
+ "content_id": "I0000000000000001766477300928000",
+ "notice_no": "국토교통부고시 제2025-864호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부천종합운동장역세권",
+   "block": "A1BL",
+   "project_name": "부천종합운동장역세권 A1BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 부천시 오정구 여월동 98-5번지 일원 (부천종합운동장 일원 역세권 융·복합개발사업 도시개발구역 내 A1BL)",
+    "lines": [
+     20,
+     21,
+     22
+    ],
+    "quote": "경기도 부천시 오정구 여월동 98-5번지 일원 가. 대지위치 (부천종합운동장 일원 역세권 융·복합개발사업 도시개발구역 내 A1BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 12894.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "나. 사업면적(m2)                                12,894.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 12894.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "다. 대지면적(m2)                                12,894.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 29295.54,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "라. 연 면 적(m2)                               29,295.54"
+   },
+   "units": {
+    "before": null,
+    "after": 293,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": null,
+      "after": 293
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 7,
+    "lines": [
+     26
+    ],
+    "quote": "아파트 7개동(통합공공임대 293세대, 지하2층∼지상9층)"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인고시일 ~ 2028. 03."
+    },
+    "사업비": "141,561,687천원"
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음."
+}

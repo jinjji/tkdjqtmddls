@@ -1,0 +1,160 @@
+{
+ "content_id": "I0000000000000001685518064029000",
+ "notice_no": "국토교통부고시 제2023-282호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "화성향남2",
+   "block": "A-21BL",
+   "project_name": "화성향남2 A-21BL 공공주택 건설사업 (행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 향남읍 하길리 일원",
+    "after": "경기도 화성시 향남읍 하길리 일원",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "경기도 화성시 향남읍 하길리 일원"
+   },
+   "project_area": {
+    "before": 26912.0,
+    "after": 26912.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "26,912.00 26,912.00"
+   },
+   "site_area": {
+    "before": 26912.0,
+    "after": 26912.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "26,912.00 26,912.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 605,
+    "after": 605,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 605,
+      "after": 605
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "아파트 5개동 (행복주택 605호) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일∼2023.05.",
+     "after": "사업승인 고시일∼2025.04."
+    }
+   }
+  },
+  {
+   "district_label": "화성향남2",
+   "block": "A-22BL",
+   "project_name": "화성향남2 A-22BL 공공주택 건설사업 (행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 향남읍 하길리 일원",
+    "after": "경기도 화성시 향남읍 하길리 일원",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "경기도 화성시 향남읍 하길리 일원"
+   },
+   "project_area": {
+    "before": 19797.5,
+    "after": 19797.5,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "19,797.50 19,797.50"
+   },
+   "site_area": {
+    "before": 19797.5,
+    "after": 19797.5,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "19,797.50 19,797.50"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 445,
+    "after": 445,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 445,
+      "after": 445
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "아파트 6개동 (행복주택 445호) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일∼2023.05.",
+     "after": "사업승인 고시일∼2025.04."
+    }
+   }
+  }
+ ],
+ "notes": "2개 블록 각각 한 대상. 면적·사업규모는 기정/변경 열이 없고 변경내역이 대표자명·사업시행기간이라 before=after."
+}

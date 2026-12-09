@@ -1,0 +1,85 @@
+{
+ "content_id": "I0000000000000001704251964158000",
+ "notice_no": "국토교통부고시 제2024-10호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고양창릉",
+   "block": "S-4BL",
+   "project_name": "고양창릉 S-4BL 공공주택건설 사업계획",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "경기도 고양시 덕양구 원흥동, 동산동 일원 (고양창릉 공공주택지구 내 S-4BL)",
+    "after": "경기도 고양시 덕양구 원흥동, 동산동 일원 (고양창릉 공공주택지구 내 S-4BL)",
+    "lines": [
+     11,
+     12,
+     13
+    ],
+    "quote": "경기도 고양시 덕양구 원흥동, 동산동 일원 (고양창릉 공공주택지구 내 S-4BL)"
+   },
+   "project_area": {
+    "before": 58343.0,
+    "after": 58343.0,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "ᄋ 사 업 면 적(m2) 58,343 해당없음"
+   },
+   "site_area": {
+    "before": 58343.0,
+    "after": 58343.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "ᄋ 대 지 면 적(m2) 58,343 해당없음"
+   },
+   "floor_area": {
+    "before": 141585.43,
+    "after": 141585.43,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "ᄋ연 면 적(m2) 141,585.43 해당없음"
+   },
+   "units": {
+    "before": 1024,
+    "after": 1024,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 1024,
+      "after": 1024
+     }
+    ],
+    "buildings_before": 16,
+    "buildings_after": 16,
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "quote": "아부분 16개동(공공분양 1,024호, 지하1층∼지상29층) 및 부대·복리시설 아파트 16개동(공공분양 1,024호, 지하1층∼지상29층) 및 부대·복리시설",
+    "unit_note": "호"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": "국토교통부고시 제2023-899호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "사업규모의 '아부분 16개동'을 '아파트 16개동'으로 정정"
+   }
+  }
+ ],
+ "notes": "정정고시: 관보내용의 사업규모 '아부분'을 '아파트'로 정정(오탈자). 나머지는 해당없음이라 같은 값. 단위는 원문 '호'를 세대로 적음. 선행고시 2023-899호."
+}

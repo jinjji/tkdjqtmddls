@@ -1,0 +1,31 @@
+{
+ "district_label": "행정중심복합도시4-1생활권",
+ "rows": [
+  {
+   "content_id": "00000000000000001590122754004000",
+   "notice_no": "국토교통부고시 제2020-396호",
+   "date": "2020-05-26",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시4-1생활권",
+   "block": "M-4BL",
+   "project_name": "행정중심복합도시4-1생활권 M-4BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": "",
+   "units_after": 1032,
+   "units_by_type": "영구 292 / 국민 740",
+   "housing_types": "영구 / 국민",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 37069,
+   "project_area_after": 37070,
+   "site_area_before": 36699.57,
+   "site_area_after": 37070,
+   "floor_area_before": 78018.77,
+   "floor_area_after": 90241.92
+  }
+ ]
+}

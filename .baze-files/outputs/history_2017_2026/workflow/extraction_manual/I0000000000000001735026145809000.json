@@ -1,0 +1,104 @@
+{
+ "content_id": "I0000000000000001735026145809000",
+ "notice_no": "국토교통부고시 제2024-920호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강원양구",
+   "block": null,
+   "project_name": "강원양구 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 양구군 양구읍 상리 124-1번지 일원",
+    "after": "강원도 양구군 양구읍 상리 124-1번지 일원",
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "quote": "강원도 양구군 양구읍 상리 124-1번지 일원 좌동"
+   },
+   "project_area": {
+    "before": 8000,
+    "after": 8000,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "사업면적 8,000.00m2 좌동"
+   },
+   "site_area": {
+    "before": 8000,
+    "after": 8000,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "대지면적 8,000.00m2 좌동"
+   },
+   "floor_area": {
+    "before": 5603.64,
+    "after": 5668.4,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "연 면 적 5,603.64m2 5,668.40m2"
+   },
+   "units": {
+    "before": 100,
+    "after": 100,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 20,
+      "after": 20
+     },
+     {
+      "type": "국민임대",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "computed": true,
+    "computed_from": "20+80",
+    "lines": [
+     23,
+     24,
+     25
+    ],
+    "quote": "아파트 3개동(영구임대20세대, 국민임대 80세대, 지하1층~지상 8층) 및 부대.복리시설 좌동"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 100,
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "영구임대20세대, 국민임대 80세대",
+    "old_csv_wrong_because": "기존 CSV 100이 맞음(20+80). 자동값 80은 국민임대만 읽음."
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2024.12",
+     "after": "사업승인고시일 ~ 2025.03"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 20+80=100으로 계산(규모 좌동)."
+}

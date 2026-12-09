@@ -1,0 +1,50 @@
+{
+ "content_id": "00000000000000001612158307224000",
+ "notice_no": "국토교통부고시 제2021-72호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "광명너부대",
+   "block": null,
+   "project_name": "광명너부대 공공주택건설 사업계획",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "도시관리계획 결정사항 추가 정정으로 사업개요 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "사업개요 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2020-966호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "도시계획시설(전기공급설비) 결정(변경) 누락분 추가: 면적 540→523㎡, 연장 0.324→0.312km (광명동 776-12 ~ 159-12)"
+   }
+  }
+ ],
+ "notes": "도시ㆍ군관리계획 결정사항 누락분 추가 정정 고시. 사업면적/세대수 등 사업개요 기재 없음이 정상. 별첨1 조서(전기공급설비) 전체 확인."
+}

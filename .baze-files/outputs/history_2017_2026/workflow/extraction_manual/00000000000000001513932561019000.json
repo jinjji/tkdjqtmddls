@@ -1,0 +1,83 @@
+{
+ "content_id": "00000000000000001513932561019000",
+ "notice_no": "국토교통부고시 제2017-849호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "광주효천1지구",
+   "block": "A-3BL",
+   "project_name": "광주효천1지구 A-3BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 남구 송하동, 임암동 및 서구 매월동 일원",
+    "after": "광주광역시 남구 송하동, 임암동 및 서구 매월동 일원",
+    "unit": null,
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "광주광역시 남구 송하동, 임암동 및 서구 매월동 일원 좌 동"
+   },
+   "project_area": {
+    "before": 7000.0,
+    "after": 7000.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "사 업 면 적(m2) 7,000.00 좌 동"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 대지면적 없음"
+   },
+   "floor_area": {
+    "before": 15581.97,
+    "after": 16162.65,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "연 면 적(m2) 15,581.97 16,162.65 증 580.68"
+   },
+   "units": {
+    "before": 400,
+    "after": 400,
+    "unit": "세대",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "아파트 2개동 (행복주택 400세대, 17,18층) 및 좌 동",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 400,
+      "after": 400
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "변경내역": "연면적 580.68㎡ 증가",
+    "사업기간": {
+     "before": "2016.12 ~ 2020.03",
+     "after": "2016.12 ~ 2020.03"
+    }
+   }
+  }
+ ],
+ "notes": "연면적만 변경(15,581.97 -> 16,162.65). 사업기간 열은 당초/변경 구분 없이 한 값."
+}

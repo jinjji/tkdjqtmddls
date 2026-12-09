@@ -1,0 +1,156 @@
+{
+ "content_id": "I0000000000000001711613077277000",
+ "notice_no": "국토교통부고시 제2024-177호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "서귀포중앙",
+   "block": null,
+   "project_name": "서귀포중앙 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 서귀포시 서귀동 269-4번지 일원",
+    "after": "제주특별자치도 서귀포시 서귀동 269-4번지 일원",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "제주특별자치도 서귀포시 서귀동 269-4번지 일원"
+   },
+   "project_area": {
+    "before": 1706.3,
+    "after": 1706.3,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "1,706.30"
+   },
+   "site_area": {
+    "before": 1706.3,
+    "after": 1706.3,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "1,706.30 1,706.30"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "아파트 1개동 (행복주택 80세대, 9층 이하)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~2024. 03.",
+     "after": "사업승인 고시일~2024. 06."
+    },
+    "부대시설": "공공업무시설",
+    "변경내역": "사업기간 변경"
+   }
+  },
+  {
+   "district_label": "제주일도이동",
+   "block": null,
+   "project_name": "제주일도이동 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 제주시 일도이동 161번지 일원",
+    "after": "제주특별자치도 제주시 일도이동 161번지 일원",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "제주특별자치도 제주시 일도이동 161번지 일원"
+   },
+   "project_area": {
+    "before": 2917.4,
+    "after": 2917.4,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "2,917.40"
+   },
+   "site_area": {
+    "before": 2917.4,
+    "after": 2917.4,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "2,917.40 2,917.40"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "아파트1개동(행복주택 120세대, 9~10층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~2024. 03.",
+     "after": "사업승인 고시일~2024. 06."
+    },
+    "부대시설": "부대복리시설, 공공청사",
+    "변경내역": "사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역은 사업기간뿐이며 면적·규모는 기정/변경 열이 없는 단일 값이므로 before와 after를 같은 값으로 기재."
+}

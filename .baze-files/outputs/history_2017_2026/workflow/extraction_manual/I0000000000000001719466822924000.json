@@ -1,0 +1,292 @@
+{
+ "content_id": "I0000000000000001719466822924000",
+ "notice_no": "국토교통부고시 제2024-354호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "창원명곡",
+   "block": "A-1BL",
+   "project_name": "창원명곡 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 창원시 의창구 명곡동 34번지 일원",
+    "after": "경상남도 창원시 의창구 명곡동 34번지 일원",
+    "lines": [
+     16,
+     18,
+     19,
+     21,
+     23,
+     25
+    ],
+    "quote": "경상남도 창원시 의창구 명곡동 34번지 일원"
+   },
+   "project_area": {
+    "before": 15837.0,
+    "after": 15837.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "15,837"
+   },
+   "site_area": {
+    "before": 15837.0,
+    "after": 15837.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "15,837 15,837"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 395,
+    "after": 395,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 395,
+      "after": 395
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     17,
+     19,
+     20,
+     22
+    ],
+    "quote": "아파트 5개동 (신혼희망타운 395호, 25층 이하)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼2024. 07.",
+     "after": "사업승인 고시일∼2024. 12."
+    },
+    "주택도시기금(천원)": 21389588
+   }
+  },
+  {
+   "district_label": "양산사송",
+   "block": "A-8BL",
+   "project_name": "양산사송 A-8BL 공공주택 건설사업(국민·영구·행복 808호)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 양산시 동면 사송리, 내송리 일원",
+    "after": "경상남도 양산시 동면 사송리, 내송리 일원",
+    "lines": [
+     27,
+     30,
+     32,
+     34,
+     35,
+     37
+    ],
+    "quote": "경상남도 양산시 동면 사송리, 내송리 일원"
+   },
+   "project_area": {
+    "before": 26666.0,
+    "after": 26666.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "26,666"
+   },
+   "site_area": {
+    "before": 26666.0,
+    "after": 26666.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "26,666 26,666"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 808,
+    "after": 808,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 403,
+      "after": 403
+     },
+     {
+      "type": "영구임대",
+      "before": 255,
+      "after": 255
+     },
+     {
+      "type": "행복주택",
+      "before": 150,
+      "after": 150
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     26,
+     29,
+     30,
+     32,
+     34,
+     35,
+     37
+    ],
+    "quote": "아파트 4개동 (국민임대 403호,영구임 대 255호, 행복주택 150호, 15층 이하) 행복 808호"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 이한준",
+     "after": "LH 이한준"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼2024. 07.",
+     "after": "사업승인 고시일∼2025. 05"
+    },
+    "주택도시기금(천원)": 30618258
+   }
+  },
+  {
+   "district_label": "산청신안",
+   "block": null,
+   "project_name": "산청신안 공공주택(행복주택, 국민임대) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "after": "경상남도 산청군 신안면 하정리 754-1번지 일원",
+    "lines": [
+     41,
+     43,
+     45,
+     47,
+     48,
+     50
+    ],
+    "quote": "경상남도 산청군 신안면 하정리 754-1번지 일원"
+   },
+   "project_area": {
+    "before": 3498.0,
+    "after": 3498.0,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "3,498.00"
+   },
+   "site_area": {
+    "before": 3498.0,
+    "after": 3498.0,
+    "unit": "㎡",
+    "lines": [
+     42,
+     49,
+     50
+    ],
+    "quote": "2,580.00 공공청사 918.00",
+    "computed": true,
+    "computed_from": "2580.00+918.00",
+    "by_part": [
+     {
+      "part": "공공주택",
+      "value": 2580.0
+     },
+     {
+      "part": "공공청사(면사무소)",
+      "value": 918.0
+     }
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 82,
+    "after": 82,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 52,
+      "after": 52
+     },
+     {
+      "type": "국민임대",
+      "before": 30,
+      "after": 30
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     39,
+     41,
+     42
+    ],
+    "quote": "아파트 1개동 (행복52호+국 민 30호, 12층",
+    "computed": true,
+    "computed_from": "52+30"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 이한준, 산청군 이승화",
+     "after": "LH 이한준, 산청군 이승화"
+    },
+    "사업기간": {
+     "before": "사업승인 고시일∼2024. 06.",
+     "after": "사업승인 고시일∼2024. 12."
+    },
+    "주택도시기금(천원)": 5191186
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 산청신안 세대수 합계는 유형별 합 52+30으로 계산. 산청신안 대지면적은 공공주택 2,580.00과 공공청사(면사무소) 918.00으로 나뉘어 by_part에 적고 전체는 2,580.00+918.00=3,498.00으로 계산(사업면적과 일치). 양산사송 세대수 808은 사업명 '(국민·영구·행복 808호)'에 있으며 403+255+150과 일치."
+}

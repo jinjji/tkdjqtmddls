@@ -1,0 +1,152 @@
+{
+ "content_id": "00000000000000001484726002398000",
+ "notice_no": "국토교통부고시 제2017-36호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "창원노산",
+   "block": null,
+   "project_name": "창원노산 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 창원시 마산합포구 상남동 64-2번지 일원",
+    "after": "경상남도 창원시 마산합포구 상남동 64-2번지 일원",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "경상남도 창원시 마산합포구 상남동 64-2번지 일원"
+   },
+   "project_area": {
+    "before": 878.0,
+    "after": 878.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "878.00 878.00"
+   },
+   "site_area": {
+    "before": 878.0,
+    "after": 878.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "878.00 878.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 20,
+    "after": 20,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 20,
+      "after": 20
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     21
+    ],
+    "quote": "택 1개동(행복주택 20세대,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "after": "'15.12.∼'18.06."
+    },
+    "사업규모_원문": "연립주택 1개동(행복주택 20세대, 5층) 및 부대.복리시설 (추출 텍스트 글자 순서 깨짐)",
+    "변경내역": "사업시행기간 조정"
+   }
+  },
+  {
+   "district_label": "화성동탄(2)지구",
+   "block": "C26BL",
+   "project_name": "화성동탄(2)지구 택지개발사업 내 C26BL 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 동탄면 일원 화성동탄(2) 택지개발사업지구 내 C26BL",
+    "after": "경기도 화성시 동탄면 일원 화성동탄(2) 택지개발사업지구 내 C26BL",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "경기도 화성시 동탄면 일원 화성동탄(2) 택지개발사업지구 내 C26BL"
+   },
+   "project_area": {
+    "before": 21925.0,
+    "after": 21925.0,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "21,925.00 21,925.00"
+   },
+   "site_area": {
+    "before": 21925.0,
+    "after": 21925.0,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "21,925.00 21,925.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 608,
+    "after": 608,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 608,
+      "after": 608
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     24
+    ],
+    "quote": "아파트 6개동(행복주택 608세대,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "after": "'14.10.∼'17.06."
+    },
+    "기타시설": "업무시설(오피스텔) 2개동(140실, 10층), 판매시설 및 부대.복리시설",
+    "변경내역": "사업시행기간 조정"
+   }
+  }
+ ],
+ "notes": "표에 기정·변경 열이 없고 변경내역이 사업시행기간 조정뿐이므로 before와 after를 같은 값으로 적음. 화성동탄(2) C26BL 사업·대지면적은 오피스텔·판매시설 포함 사업 전체 값. 창원노산 사업규모 칸은 추출 텍스트 글자 순서가 깨졌으나 1개동·행복주택 20세대는 판독 가능."
+}

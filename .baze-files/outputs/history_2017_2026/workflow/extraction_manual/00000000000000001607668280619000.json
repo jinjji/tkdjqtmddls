@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001607668280619000",
+ "notice_no": "국토교통부고시 제2020-936호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주진접2",
+   "block": "A-9BL",
+   "project_name": "남양주진접2 A-9BL 공공주택 건설사업(국민임대+행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 남양주시 진접읍 일원",
+    "after": "경기도 남양주시 진접읍 일원",
+    "lines": [
+     17
+    ],
+    "quote": "가. 대지위치 경기도 남양주시 진접읍 일원 좌동"
+   },
+   "project_area": {
+    "before": 16330.0,
+    "after": 16330.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "나. 사업면적(m) 16,330.00 좌동"
+   },
+   "site_area": {
+    "before": 16330.0,
+    "after": 16330.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "다. 대지면적(m) 16,330.00 좌동"
+   },
+   "floor_area": {
+    "before": 48736.74,
+    "after": 47981.1,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "라. 연면적(m) 48,736.74 47,981.10 감 755.64"
+   },
+   "units": {
+    "before": 566,
+    "after": 566,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 314,
+      "after": 314
+     },
+     {
+      "type": "행복주택",
+      "before": 252,
+      "after": 252
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 4,
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "아파트 5개동(국민임대 314세대, 아파트 4개동(국민임대 314세대, 행복주택 252세대, 11층 ~ 28층) 행복주택 252세대, 15층~ 25층)",
+    "computed": true,
+    "computed_from": "314+252"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2019.12 ~ 2022.12",
+     "after": "2019.12 ~ 2024.06"
+    },
+    "사업비": {
+     "before": "97,532,173천원",
+     "after": "103,612,027천원"
+    }
+   }
+  }
+ ],
+ "notes": "제목은 '승인'이나 본문은 변경승인하고 기정/변경 표가 있어 변경승인으로 분류. 세대수 합계는 유형별 합 314+252로 계산. 동수 기정 5 -> 변경 4."
+}

@@ -1,0 +1,107 @@
+{
+ "content_id": "I0000000000000001640738375641000",
+ "notice_no": "국토교통부고시 제2021-1490호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "파주운정3",
+   "block": "A24BL",
+   "project_name": "파주운정3 A24BL 공공주택건설사업(국민임대/영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "파주운정3 택지개발지구 내 A24BL",
+    "after": "파주운정3 택지개발지구 내 A24BL",
+    "lines": [
+     18
+    ],
+    "quote": "가. 대지위치 파주운정3 택지개발지구 내 A24BL 좌동"
+   },
+   "project_area": {
+    "before": 37457.0,
+    "after": 37340.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m2) 37,457.00 37,340.00 감 117.00"
+   },
+   "site_area": {
+    "before": 37457.0,
+    "after": 37340.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "다. 대지면적(m2) 37,457.00 37,340.00 감 117.00"
+   },
+   "floor_area": {
+    "before": 81117.26,
+    "after": 79643.18,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "라. 연 면 적(m2) 81,117.26 79,643.18 감 1,474.08"
+   },
+   "units": {
+    "before": 1078,
+    "after": 1078,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "808+270 (기정), 806+272 (변경)",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 808,
+      "after": 806
+     },
+     {
+      "type": "영구임대",
+      "before": 270,
+      "after": 272
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     23,
+     24,
+     25,
+     26
+    ],
+    "quote": "국민임대 808세대, 영구임대 270세 대 국민임대 806세대, 영구임대 272세 대"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1078,
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "국민임대 808세대, 영구임대 270세 국민임대 806세대, 영구임대 272세",
+    "old_csv_wrong_because": "기존 CSV 1078이 합계로 맞음. 자동값 806은 변경 후 국민임대만"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2022. 7.",
+     "after": "사업승인 고시일 ~ 2024. 9."
+    },
+    "사업비": {
+     "before": "175,688,083천원(주택도시기금 44,666,360천원)",
+     "after": "204,418,839천원(주택도시기금 48,565,913천원)"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 기정 808+270=1078, 변경 806+272=1078로 계산(유형별 배분만 바뀜). 층수 20층 이하 -> 18층 이하."
+}

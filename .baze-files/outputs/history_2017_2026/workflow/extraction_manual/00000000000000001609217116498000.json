@@ -1,0 +1,99 @@
+{
+ "content_id": "00000000000000001609217116498000",
+ "notice_no": "국토교통부고시 제2020-1114호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "평택고덕",
+   "block": "A-58BL",
+   "project_name": "평택고덕 A-58BL 공공주택건설사업(국민임대‧영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL",
+    "after": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL",
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "평택고덕 국제화계획지구 및 가. 대지위치 좌동 택지개발지구 내 A-58BL"
+   },
+   "project_area": {
+    "before": 35531.0,
+    "after": 35531.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "사업면적(m2) 35,531.00 좌동"
+   },
+   "site_area": {
+    "before": 35531.0,
+    "after": 35531.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "대지면적(m2) 35,531.00 좌동"
+   },
+   "floor_area": {
+    "before": 78058.9,
+    "after": 79291.7,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "연 면 적(m2) 78,058.90 79,291.70 증 1,232.80"
+   },
+   "units": {
+    "before": 1292,
+    "after": 1292,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 383,
+      "after": 383
+     },
+     {
+      "type": "영구임대",
+      "before": 909,
+      "after": 909
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     33,
+     34,
+     36
+    ],
+    "quote": "(국민임대 383세대, 영구임대 909세대, 25층 이하)",
+    "computed": true,
+    "computed_from": "383+909"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": {
+     "before": "149,719,376천원",
+     "after": "186,888,636천원"
+    },
+    "사업기간": {
+     "before": "2018.12 ~ 2022.12",
+     "after": "2018.12 ~ 2024.02"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 383+909로 계산. 영구임대 중 고령자복지주택 104호(26Bm2) 포함. 기정·변경 세대수 동일."
+}

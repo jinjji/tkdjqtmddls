@@ -1,0 +1,98 @@
+{
+ "content_id": "00000000000000001606365739878000",
+ "notice_no": "국토교통부고시 제2020-804호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "밀양부북",
+   "block": "A-2BL",
+   "project_name": "밀양부북 공공주택지구 내 A-2BL 공공주택(국민·영구임대) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 밀양시 부북면 전사포리 일원 밀양부북 공공주택지구 내 A2BL",
+    "after": "경상남도 밀양시 부북면 전사포리 일원 밀양부북 공공주택지구 내 A2BL",
+    "lines": [
+     56,
+     57,
+     58
+    ],
+    "quote": "경상남도 밀양시 부북면 전사포리 일원 밀양부북 공공주택지구 내 좌 동 A2BL"
+   },
+   "project_area": {
+    "before": 13105.0,
+    "after": 13105.0,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "사업면적(m2) 13,105.00 좌 동"
+   },
+   "site_area": {
+    "before": 13105.0,
+    "after": 13105.0,
+    "unit": "㎡",
+    "lines": [
+     60
+    ],
+    "quote": "대지면적(m2) 13,105.00 좌 동"
+   },
+   "floor_area": {
+    "before": 22628.51,
+    "after": 22875.29,
+    "unit": "㎡",
+    "lines": [
+     61
+    ],
+    "quote": "연 면 적(m2) 22,628.51 22,875.29 증 246.78"
+   },
+   "units": {
+    "before": 307,
+    "after": 307,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 217,
+      "after": 217
+     },
+     {
+      "type": "영구임대",
+      "before": 90,
+      "after": 90
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "아파트 3개동(국민임대 217세대, 영구 임대 90세대",
+    "computed": true,
+    "computed_from": "217+90"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": {
+     "before": "40,612,898천원",
+     "after": "48,733,535천원"
+    },
+    "사업기간": {
+     "before": "2019.12 ~ 2022.12",
+     "after": "2019.12 ~ 2023.06"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 217+90으로 계산. 원문 블록 표기 A2BL(제목은 A-2BL). 층수만 4~15층에서 6~15층으로 변경."
+}

@@ -1,0 +1,80 @@
+{
+ "content_id": "00000000000000001538701661938000",
+ "notice_no": "국토교통부고시 제2018-67호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "포항일월",
+   "block": "1BL",
+   "project_name": "포할일월 1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경상북도 포항시 남구 일월동 679-3번지 일원",
+    "lines": [
+     18
+    ],
+    "quote": "경상북도 포항시 남구 일월동 679-3번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 10184.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "나. 사 업 면 적(m2) 10,184.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 9830.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "다. 대 지 면 적(m2) 9,830.00 (가감속차로 354.00 제외)"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 10841.05,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "라. 연 면 적(m2) 10,841.05"
+   },
+   "units": {
+    "before": null,
+    "after": 270,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 270
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 2,
+    "lines": [
+     23
+    ],
+    "quote": "아파트 2개동(행복주택 270세대, 1~20층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "other_facts": {
+    "사업기간": "2017.12 ~ 2021.07."
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "최초승인이라 기정 없음. 사업명 원문 표기 '포할일월'(오기 그대로). 별첨1 토지명세는 키워드로 확인."
+}

@@ -1,0 +1,31 @@
+{
+ "district_label": "강릉회산2",
+ "rows": [
+  {
+   "content_id": "00000000000000001486428755187000",
+   "notice_no": "국토교통부고시 제2017-61호",
+   "date": "2017-02-08",
+   "event_type": "변경승인",
+   "district_label": "강릉회산2",
+   "block": "",
+   "project_name": "강릉회산2지구 국민임대주택건설사업",
+   "project_discriminator": "",
+   "location": "일원 좌 동",
+   "units_before": 624,
+   "units_after": 624,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 38866,
+   "project_area_after": 38840.9,
+   "site_area_before": 34689,
+   "site_area_after": 34672.1,
+   "floor_area_before": 40206.26,
+   "floor_area_after": 40206.26
+  }
+ ]
+}

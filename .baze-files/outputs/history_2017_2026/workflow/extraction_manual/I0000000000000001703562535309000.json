@@ -1,0 +1,81 @@
+{
+ "content_id": "I0000000000000001703562535309000",
+ "notice_no": "국토교통부고시 제2023-938호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부천대장",
+   "block": "A-11BL",
+   "project_name": "부천대장 A-11BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 부천시 원종동 일원 (부천대장 공공주택지구 내 A-11BL)",
+    "lines": [
+     22
+    ],
+    "quote": "가 대 지 위 치 경기도 부천시 원종동 일원 부천대장 공공주택지구 내      . : ( A-11BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 20457.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "나 사 업 면 적 . :  20,457.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 20457.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "다 대 지 면 적 . :  20,457.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 53702.99,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "라 연 . 면  적  :  53,702.99m2"
+   },
+   "units": {
+    "before": null,
+    "after": 573,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": null,
+      "after": 573
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 8,
+    "lines": [
+     26
+    ],
+    "quote": "마 사 업 규 모 아파트 개동 세대 지하 층 지상 층 및 부대복리시설. : 8 (573 , 1 15 ) ∼ ."
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "166,946,503천원(주택도시기금 41,740,140천원)",
+    "사업기간": "사업승인고시일 ~ 2029. 06."
+   }
+  }
+ ],
+ "notes": "2023-12-29 관보 글자층에서 문장 속 숫자 일부가 빠져 있으나 사업개요 값은 온전함. 최초승인이라 before는 null."
+}

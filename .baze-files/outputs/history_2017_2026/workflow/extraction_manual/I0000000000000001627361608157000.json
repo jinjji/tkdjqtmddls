@@ -1,0 +1,106 @@
+{
+ "content_id": "I0000000000000001627361608157000",
+ "notice_no": "국토교통부고시 제2021-985호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "옹진대청",
+   "block": null,
+   "project_name": "옹진대청 마을정비형 공공주택사업(국민임대 / 영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 옹진군 대청면 대청리 1094-1번지 일원",
+    "after": "인천광역시 옹진군 대청면 대청리 1094-1번지 일원",
+    "lines": [
+     19,
+     20,
+     21
+    ],
+    "quote": "인천광역시 옹진군 대청면 대청리 1094-1번지 일원"
+   },
+   "project_area": {
+    "before": 4850,
+    "after": 4815,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "나. 사업면적(m2) 4,850.00 4,815.00"
+   },
+   "site_area": {
+    "before": 4850,
+    "after": 4815,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m2) 4,850.00 4,815.00"
+   },
+   "floor_area": {
+    "before": 2821.31,
+    "after": 2821.31,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "라. 연 면 적(m2) 2,821.31 좌 동"
+   },
+   "units": {
+    "before": 50,
+    "after": 50,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "20+30",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 20,
+      "after": 20
+     },
+     {
+      "type": "국민임대",
+      "before": 30,
+      "after": 30
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "연립주택 2개동 (영구임대 20세대, 국민임대 30세대, 4층)"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 50,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "영구임대 20세대, 국민임대 30세대",
+    "old_csv_wrong_because": "기존 CSV 50이 맞음. 자동 파서 값 20은 영구임대 일부만 읽은 것(합계는 20+30=50)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2021.12",
+     "after": "사업승인고시일 ~ 2023.12"
+    },
+    "사업비": "9,423,897천원"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 20+30으로 계산(본문에 합계 없음). 자동 파서 20은 오류, 기존 CSV 50 채택. 변경 세대수 '좌동'."
+}

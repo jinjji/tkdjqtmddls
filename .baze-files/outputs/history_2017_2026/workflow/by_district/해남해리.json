@@ -1,0 +1,31 @@
+{
+ "district_label": "해남해리",
+ "rows": [
+  {
+   "content_id": "I0000000000000001682051865124000",
+   "notice_no": "국토교통부고시 제2023-213호",
+   "date": "2023-04-26",
+   "event_type": "변경승인",
+   "district_label": "해남해리",
+   "block": "2BL",
+   "project_name": "해남해리 2BL 공공주택건설사업(국민임대)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 400,
+   "units_after": 400,
+   "units_by_type": "국민임대 400",
+   "housing_types": "국민임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 12441,
+   "project_area_after": 12441,
+   "site_area_before": 12441,
+   "site_area_after": 12441,
+   "floor_area_before": 31802.27,
+   "floor_area_after": 31821.28
+  }
+ ]
+}

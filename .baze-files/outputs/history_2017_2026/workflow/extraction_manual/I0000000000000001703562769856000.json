@@ -1,0 +1,81 @@
+{
+ "content_id": "I0000000000000001703562769856000",
+ "notice_no": "국토교통부고시 제2023-928호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고양창릉",
+   "block": "S-3BL",
+   "project_name": "고양창릉 공공주택 건설사업 S-3BL(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 고양시 덕양구 원흥동 일원 (고양창릉 공공주택지구 내 S-3BL)",
+    "lines": [
+     22
+    ],
+    "quote": "ᄋ 대 지 위  치  : 경기도 고양시 덕양구 원흥동 일원 고양창릉 공공주택지구 내 ( S-3BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 81994.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "ᄋ 사 업 면 적   : 81,994.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 81994.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "ᄋ 대 지 면 적   : 81,994.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 190078.74,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "ᄋ   연  면  적 : 190,078.74m2"
+   },
+   "units": {
+    "before": null,
+    "after": 1306,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 1306
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 25,
+    "lines": [
+     26
+    ],
+    "quote": "ᄋ 사 업 규 모 아파트 개동 공공분양 호 지하 층 지상 층 및 부대 복리시설  : 25 ( 1,306 , 2 28 ) ·∼"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "808,578,731천원(주택도시기금 78,870,000천원)",
+    "사업기간": "사업승인고시일 ~ 2028. 12."
+   }
+  }
+ ],
+ "notes": "2023-12-29 관보 글자층에서 문장 속 숫자 일부가 빠져 있으나 사업개요 값은 온전함. 최초승인이라 before는 null."
+}

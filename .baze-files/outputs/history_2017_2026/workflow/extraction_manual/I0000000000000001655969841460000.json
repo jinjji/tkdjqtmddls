@@ -1,0 +1,405 @@
+{
+ "content_id": "I0000000000000001655969841460000",
+ "notice_no": "국토교통부고시 제2022-371호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 5,
+ "targets": [
+  {
+   "district_label": "부산대창",
+   "block": null,
+   "project_name": "부산대창 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 중구 대창동1가 40",
+    "after": "부산광역시 중구 대창동1가 40",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "부산광역시 중구 대창동1가 40"
+   },
+   "project_area": {
+    "before": 1778.5,
+    "after": 1778.5,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "공공주택 건설사업 1,778.50 1,778.50 (행복주택 180호) LH 변창흠 김현준 고시일∼ 고시일∼"
+   },
+   "site_area": {
+    "before": 1778.5,
+    "after": 1778.5,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "공공주택 건설사업 1,778.50 1,778.50 (행복주택 180호) LH 변창흠 김현준 고시일∼ 고시일∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 180,
+    "after": 180,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 180,
+      "before": 180
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "부산대창 오피스텔 1개동 사업승인 사업승인 공공주택 건설사업 1,778.50 1,778.50 (행복주택 180호) LH 변창흠 김현준 고시일∼ 고시일∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2022.12.",
+     "after": "사업승인 고시일∼2025.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "변창흠",
+      "after": "김현준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경",
+    "건물유형": "오피스텔 1개동"
+   }
+  },
+  {
+   "district_label": "부천도당",
+   "block": "A1BL",
+   "project_name": "부천도당 A1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 부천시 도당동 127번지",
+    "after": "경기도 부천시 도당동 127번지",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "경기도 부천시 2016.12.∼ 2016.12.∼ 도당동 127번지 2023. 03. 2025. 12."
+   },
+   "project_area": {
+    "before": 3720.0,
+    "after": 3720.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "공공주택 건설사업 3,720.00 3,720.00 (행복주택 136호) LH 변창흠 김현준"
+   },
+   "site_area": {
+    "before": 3720.0,
+    "after": 3720.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "공공주택 건설사업 3,720.00 3,720.00 (행복주택 136호) LH 변창흠 김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 136,
+    "after": 136,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 136,
+      "before": 136
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "부천도당 A1BL 아파트 1개동 공공주택 건설사업 3,720.00 3,720.00 (행복주택 136호) LH 변창흠 김현준"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2016.12.∼2023.03.",
+     "after": "2016.12.∼2025.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "변창흠",
+      "after": "김현준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "인천산곡",
+   "block": null,
+   "project_name": "인천산곡 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 부평구 산곡동 70-8번지 외 2필지",
+    "after": "인천광역시 부평구 산곡동 70-8번지 외 2필지",
+    "lines": [
+     27,
+     29,
+     31
+    ],
+    "quote": "인천산곡 인천광역시 부평구 아파트 3개동 공공주택 건설사업 산곡동 70-8번지 외 9,887.30 9,839.30 (행복주택 400호) LH 김현준 좌동 (행복주택) 2필지 및 부대·복리시설"
+   },
+   "project_area": {
+    "before": 9887.3,
+    "after": 9887.3,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "공공주택 건설사업 산곡동 70-8번지 외 9,887.30 9,839.30 (행복주택 400호) LH 김현준 좌동"
+   },
+   "site_area": {
+    "before": 9839.3,
+    "after": 9839.3,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "공공주택 건설사업 산곡동 70-8번지 외 9,887.30 9,839.30 (행복주택 400호) LH 김현준 좌동"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 400,
+    "after": 400,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 400,
+      "before": 400
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "인천산곡 인천광역시 부평구 아파트 3개동 공공주택 건설사업 산곡동 70-8번지 외 9,887.30 9,839.30 (행복주택 400호) LH 김현준 좌동"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2016.12.∼2023.11.",
+     "after": "2016.12.∼2025.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "좌동"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "제주삼도이동",
+   "block": "H-1BL",
+   "project_name": "제주삼도이동 H-1BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 제주시 삼도이동 1172-3번지 등 4필지",
+    "after": "제주특별자치도 제주시 삼도이동 1172-3번지 등 4필지",
+    "lines": [
+     32,
+     34,
+     36,
+     38
+    ],
+    "quote": "제주삼도이동 제주특별자치도 H-1BL 제주시 삼도이동 2019.12.∼ 2019.12.∼ 공공주택 건설사업 1172-3번지 등 2022. 12. 2023. 12. (행복주택) 4필지"
+   },
+   "project_area": {
+    "before": 1582.0,
+    "after": 1582.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "1,582.00 1,582.00 (행복주택 54호, 지상8층) LH 장충모 김현준"
+   },
+   "site_area": {
+    "before": 1582.0,
+    "after": 1582.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "1,582.00 1,582.00 (행복주택 54호, 지상8층) LH 장충모 김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 54,
+    "after": 54,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 54,
+      "before": 54
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "아파트 1개동 1,582.00 1,582.00 (행복주택 54호, 지상8층) LH 장충모 김현준"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2019.12.∼2022.12.",
+     "after": "2019.12.∼2023.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "장충모",
+      "after": "김현준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "제주삼도이동",
+   "block": "H-2BL",
+   "project_name": "제주삼도이동 H-2BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 제주시 삼도이동 1179-4",
+    "after": "제주특별자치도 제주시 삼도이동 1179-4",
+    "lines": [
+     40,
+     42,
+     44
+    ],
+    "quote": "제주특별자치도 아파트 1개동 제주시 삼도이동 844.00 844.00 (행복주택 34호, 지상8층) LH 장충모 김현준 1179-4 및 부대시설"
+   },
+   "project_area": {
+    "before": 844.0,
+    "after": 844.0,
+    "unit": "㎡",
+    "lines": [
+     42
+    ],
+    "quote": "제주시 삼도이동 844.00 844.00 (행복주택 34호, 지상8층) LH 장충모 김현준"
+   },
+   "site_area": {
+    "before": 844.0,
+    "after": 844.0,
+    "unit": "㎡",
+    "lines": [
+     42
+    ],
+    "quote": "제주시 삼도이동 844.00 844.00 (행복주택 34호, 지상8층) LH 장충모 김현준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 34,
+    "after": 34,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 34,
+      "before": 34
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "제주특별자치도 아파트 1개동 제주시 삼도이동 844.00 844.00 (행복주택 34호, 지상8층) LH 장충모 김현준"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2019.12.∼2022.12.",
+     "after": "2019.12.∼2023.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "장충모",
+      "after": "김현준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음."
+}

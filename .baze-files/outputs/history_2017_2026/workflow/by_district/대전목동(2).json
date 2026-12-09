@@ -1,0 +1,31 @@
+{
+ "district_label": "대전목동(2)",
+ "rows": [
+  {
+   "content_id": "00000000000000001537347811038000",
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "event_type": "변경승인",
+   "district_label": "대전목동(2)",
+   "block": "",
+   "project_name": "대전목동(2) 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "대전광역시 중구 목동 363-3",
+   "units_before": 98,
+   "units_after": 98,
+   "units_by_type": "행복주택 98",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 3052.1,
+   "project_area_after": 3052.1,
+   "site_area_before": 3052.1,
+   "site_area_after": 3052.1,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

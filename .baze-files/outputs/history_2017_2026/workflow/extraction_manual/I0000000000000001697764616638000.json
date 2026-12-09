@@ -1,0 +1,81 @@
+{
+ "content_id": "I0000000000000001697764616638000",
+ "notice_no": "공공주택본부고시 제2023-594호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강원삼척",
+   "block": null,
+   "project_name": "강원삼척 마을정비형 공공주택건설사업(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "강원도 삼척시 도계읍 도계리 283-2번지 일원",
+    "lines": [
+     14
+    ],
+    "quote": "대 지 위 치 : 강원도 삼척시 도계읍 도계리 283-2번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 7946,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "사 업 면 적 : 7,946.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 7946,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "대 지 면 적 : 7,946.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 7699.45,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "연   면 적 : 7,699.45m2"
+   },
+   "units": {
+    "before": null,
+    "after": 120,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": null,
+      "after": 120
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 4,
+    "lines": [
+     18
+    ],
+    "quote": "아파트 4개동(통합공공임대 120세대, 7∼8층이하)"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "사업승인고시일 ~ 2027.03.",
+    "사업비": "30,527,326천원"
+   }
+  }
+ ],
+ "notes": "최초승인. 별첨1 토지명세표는 합계(공부 11,698 / 편입 7,946)만 확인."
+}

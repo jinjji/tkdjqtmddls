@@ -1,0 +1,31 @@
+{
+ "district_label": "목포용해5",
+ "rows": [
+  {
+   "content_id": "I0000000000000001640148386818000",
+   "notice_no": "국토교통부고시 제2021-1404호",
+   "date": "2021-12-27",
+   "event_type": "경미한 변경",
+   "district_label": "목포용해5",
+   "block": "",
+   "project_name": "(변경없음) : 목포용해5 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "전라남도 목포시 용해동 1062번지 일원",
+   "units_before": 400,
+   "units_after": "",
+   "units_by_type": "",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 10852,
+   "project_area_after": 10581.8,
+   "site_area_before": 10604,
+   "site_area_after": 10325.4,
+   "floor_area_before": 23593.01,
+   "floor_area_after": 23556.13
+  }
+ ]
+}

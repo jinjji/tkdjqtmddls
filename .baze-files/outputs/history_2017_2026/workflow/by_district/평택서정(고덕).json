@@ -1,0 +1,31 @@
+{
+ "district_label": "평택서정(고덕)",
+ "rows": [
+  {
+   "content_id": "00000000000000001575351834770000",
+   "notice_no": "국토교통부고시 제2019-696호",
+   "date": "2019-12-05",
+   "event_type": "변경승인",
+   "district_label": "평택서정(고덕)",
+   "block": "Aa-6BL",
+   "project_name": "평택서정[고덕] Aa-6BL 공공주택건설사업(행복주택)",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": 1600,
+   "units_after": 1600,
+   "units_by_type": "행복주택 1600",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 39150,
+   "project_area_after": 39006.5,
+   "site_area_before": 39150,
+   "site_area_after": 39006.5,
+   "floor_area_before": 90422.6,
+   "floor_area_after": 90054
+  }
+ ]
+}

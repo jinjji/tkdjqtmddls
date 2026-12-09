@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001657864809550000",
+ "notice_no": "국토교통부고시 제2022-427호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "화성비봉",
+   "block": "A-3BL",
+   "project_name": "화성비봉 A-3BL 공공주택건설사업 (공공분양, 행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 비봉면 삼화리, 구포리 일원 화성비봉 공공주택지구 내 A-3BL",
+    "after": "경기도 화성시 비봉면 삼화리, 구포리 일원 화성비봉 공공주택지구 내 A-3BL",
+    "lines": [
+     19,
+     20,
+     21
+    ],
+    "quote": "경기도 화성시 비봉면 삼화리, 구포리 일원 대지위치                                           좌 동 화성비봉 공공주택지구 내 A-3BL"
+   },
+   "project_area": {
+    "before": 47427.0,
+    "after": 47427.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "사업면적                      47,427.00m2           좌 동"
+   },
+   "site_area": {
+    "before": 47427.0,
+    "after": 47427.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "대지면적                      47,427.00m2           좌 동"
+   },
+   "floor_area": {
+    "before": 137336.47,
+    "after": 136461.88,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "연 면 적                    137,336.47m2        136,461.88m2       감 874.59m2"
+   },
+   "units": {
+    "before": 988,
+    "after": 988,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 659,
+      "after": 659
+     },
+     {
+      "type": "행복주택",
+      "before": 329,
+      "after": 329
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "아파트 11개동 (공공분양 659세대, 행복주택 329 세대, 16~25층) 및 부대ᆞ복리시설",
+    "computed": true,
+    "computed_from": "659+329"
+   },
+   "housing_types": [
+    "공공분양",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 988,
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "공공분양 659세대, 행복주택 329",
+    "old_csv_wrong_because": "기존 CSV 988이 맞음. 자동추출 659는 공공분양 유형 값만"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2025. 05.",
+     "after": "사업승인고시일 ~ 2025. 05."
+    },
+    "사업비": {
+     "before": "288,346,215천원",
+     "after": "283,417,954천원"
+    },
+    "변경내역": "주동 및 부대시설 평면, 연면적, 사업비 등"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 659+329로 계산(기존 CSV 988 일치; 자동추출 659는 공공분양만 읽은 값). 사업규모 변경 칸 좌 동이라 기정=변경."
+}

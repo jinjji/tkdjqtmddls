@@ -1,0 +1,560 @@
+{
+ "content_id": "00000000000000001490917226322000",
+ "notice_no": "국토교통부고시 제2017-196호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 7,
+ "targets": [
+  {
+   "district_label": "성남여수",
+   "block": "A-1BL",
+   "project_name": "성남여수 공공주택지구 내 A-1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 성남시 중원구 성남동, 여수동, 하대원동 일원 성남여수 공공주택지구 내 A-1BL",
+    "after": "경기도 성남시 중원구 성남동, 여수동, 하대원동 일원 성남여수 공공주택지구 내 A-1BL",
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "quote": "성남여수 경기도 성남시 중원구 성남동, 여수동, 아파트 7개동(국민임대 '06.12. 공공주택지구 내 하대원동 일원 성남여수 공공주택지구 내 26,968.70 26,968.70 534세대, 영구임대 ∼'17. A-1BL A-1BL 124세대) 및 부대복리시설 12."
+   },
+   "project_area": {
+    "before": 26968.7,
+    "after": 26968.7,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "공공주택지구 내 하대원동 일원 성남여수 공공주택지구 내 26,968.70 26,968.70 534세대, 영구임대 ∼'17."
+   },
+   "site_area": {
+    "before": 26968.7,
+    "after": 26968.7,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "공공주택지구 내 하대원동 일원 성남여수 공공주택지구 내 26,968.70 26,968.70 534세대, 영구임대 ∼'17."
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 658,
+    "after": 658,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "after": 534,
+      "before": 534
+     },
+     {
+      "type": "영구임대",
+      "after": 124,
+      "before": 124
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "quote": "성남여수 경기도 성남시 중원구 성남동, 여수동, 아파트 7개동(국민임대 '06.12. 공공주택지구 내 하대원동 일원 성남여수 공공주택지구 내 26,968.70 26,968.70 534세대, 영구임대 ∼'17. A-1BL A-1BL 124세대) 및 부대복리시설 12.",
+    "computed": true,
+    "computed_from": "534+124"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'06.12.∼'17.12.",
+     "after": "'06.12.∼'17.12."
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": "사장 박상우"
+    },
+    "변경내역": "본문에 변경내역 기재 없음"
+   }
+  },
+  {
+   "district_label": "화성봉담2",
+   "block": "A-3BL",
+   "project_name": "화성봉담2 공공주택지구 내 A-3BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 봉담읍 상리, 수영리, 동화리 일원 화성봉담2 공공주택지구 내 A-3BL",
+    "after": "경기도 화성시 봉담읍 상리, 수영리, 동화리 일원 화성봉담2 공공주택지구 내 A-3BL",
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "quote": "화성봉담2 경기도 화성시 봉담읍 상리, 수영리, 아파트 8개동(국민임대 '08.12. 공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 55,970.00 55,970.00 972세대, 영구임대 ∼'18. A-3BL A-3BL 416세대) 및 부대복리시설 03."
+   },
+   "project_area": {
+    "before": 55970.0,
+    "after": 55970.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 55,970.00 55,970.00 972세대, 영구임대 ∼'18."
+   },
+   "site_area": {
+    "before": 55970.0,
+    "after": 55970.0,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 55,970.00 55,970.00 972세대, 영구임대 ∼'18."
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1388,
+    "after": 1388,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "after": 972,
+      "before": 972
+     },
+     {
+      "type": "영구임대",
+      "after": 416,
+      "before": 416
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "quote": "화성봉담2 경기도 화성시 봉담읍 상리, 수영리, 아파트 8개동(국민임대 '08.12. 공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 55,970.00 55,970.00 972세대, 영구임대 ∼'18. A-3BL A-3BL 416세대) 및 부대복리시설 03.",
+    "computed": true,
+    "computed_from": "972+416"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'08.12.∼'18.03.",
+     "after": "'08.12.∼'18.03."
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": "사장 박상우"
+    },
+    "변경내역": "본문에 변경내역 기재 없음"
+   }
+  },
+  {
+   "district_label": "화성봉담2",
+   "block": "A-4BL",
+   "project_name": "화성봉담2 공공주택지구 내 A-4BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 봉담읍 상리, 수영리, 동화리 일원 화성봉담2 공공주택지구 내 A-4BL",
+    "after": "경기도 화성시 봉담읍 상리, 수영리, 동화리 일원 화성봉담2 공공주택지구 내 A-4BL",
+    "lines": [
+     38,
+     39,
+     40
+    ],
+    "quote": "화성봉담2 경기도 화성시 봉담읍 상리, 수영리, 아파트 6개동(국민임대 '09.06. 공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 37,380.00 37,380.00 1,028세대) 및 A-4BL A-4BL 부대복리시설 ∼'18.03"
+   },
+   "project_area": {
+    "before": 37380.0,
+    "after": 37380.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 37,380.00 37,380.00 1,028세대) 및"
+   },
+   "site_area": {
+    "before": 37380.0,
+    "after": 37380.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 37,380.00 37,380.00 1,028세대) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1028,
+    "after": 1028,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "after": 1028,
+      "before": 1028
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "화성봉담2 경기도 화성시 봉담읍 상리, 수영리, 아파트 6개동(국민임대 '09.06. 공공주택지구 내 동화리 일원 화성봉담2 공공주택지구 내 37,380.00 37,380.00 1,028세대) 및"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'09.06.∼'18.03",
+     "after": "'09.06.∼'18.03"
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": "사장 박상우"
+    },
+    "변경내역": "본문에 변경내역 기재 없음"
+   }
+  },
+  {
+   "district_label": "석문국가산업단지",
+   "block": "A-4BL",
+   "project_name": "석문국가산업단지 내 A-4BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 당진시 석문면 삼봉리, 고대면 성산리 석문국가산업단지 내 A-4BL",
+    "after": "충청남도 당진시 석문면 삼봉리, 고대면 성산리 석문국가산업단지 내 A-4BL",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "석문국가산업단지 충청남도 당진시 석문면 삼봉리, 고대면 아파트 7개동(국민임대 '13.12. 내 A-4BL 성산리 석문국가산업단지 내 A-4BL 54,091.00 54,091.00 1,473세대) 및 ∼'21.12"
+   },
+   "project_area": {
+    "before": 54091.0,
+    "after": 54091.0,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "내 A-4BL 성산리 석문국가산업단지 내 A-4BL 54,091.00 54,091.00 1,473세대) 및 ∼'21.12"
+   },
+   "site_area": {
+    "before": 54091.0,
+    "after": 54091.0,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "내 A-4BL 성산리 석문국가산업단지 내 A-4BL 54,091.00 54,091.00 1,473세대) 및 ∼'21.12"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1473,
+    "after": 1473,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "after": 1473,
+      "before": 1473
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "석문국가산업단지 충청남도 당진시 석문면 삼봉리, 고대면 아파트 7개동(국민임대 '13.12. 내 A-4BL 성산리 석문국가산업단지 내 A-4BL 54,091.00 54,091.00 1,473세대) 및 ∼'21.12"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'13.12.∼'21.12",
+     "after": "'13.12.∼'21.12"
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": "사장 박상우"
+    },
+    "변경내역": "본문에 변경내역 기재 없음"
+   }
+  },
+  {
+   "district_label": "아산탕정",
+   "block": "2-A2BL",
+   "project_name": "아산탕정 택지개발사업지구 내 2-A2BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 아산시 천안시 불당 백석 신방동 및 배방압 탕정면 일원 아산탕정 택지개발사업지구 내 2-A2BL",
+    "after": "충청남도 아산시 천안시 불당 백석 신방동 및 배방압 탕정면 일원 아산탕정 택지개발사업지구 내 2-A2BL",
+    "lines": [
+     51,
+     52,
+     53,
+     54,
+     57
+    ],
+    "quote": "택지개발사업지구 충청남도 아산시 천안시 불당 백석 신방동 및 배방압 탕정면 일원 아산탕정 49,518.00 49,518.00 내 2-A2BL 택지개발사업지구 내 2-A2BL 부대복리시설 ∼'20.12"
+   },
+   "project_area": {
+    "before": 49518.0,
+    "after": 49518.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "배방압 탕정면 일원 아산탕정 49,518.00 49,518.00"
+   },
+   "site_area": {
+    "before": 49518.0,
+    "after": 49518.0,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "배방압 탕정면 일원 아산탕정 49,518.00 49,518.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1053,
+    "after": 1053,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "after": 1053,
+      "before": 1053
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "아파트 10개동(공공분양 '15.12. 1,053세대) 및"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'15.12.∼'20.12",
+     "after": "'15.12.∼'20.12"
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": "사장 박상우"
+    },
+    "변경내역": "본문에 변경내역 기재 없음"
+   }
+  },
+  {
+   "district_label": "김해진영2",
+   "block": "B-6BL",
+   "project_name": "김해진영2 택지개발 사업지구 내 B-6BL 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 김해시 진영읍 진영리, 여래리, 본산리 일원 김해진영2 택지개발지구 내 B-6BL",
+    "after": "경상남도 김해시 진영읍 진영리, 여래리, 본산리 일원 김해진영2 택지개발지구 내 B-6BL",
+    "lines": [
+     59,
+     60,
+     61
+    ],
+    "quote": "김해진영2 경상남도 김해시 진영읍 진영리, 여래리, 아파트 9개동(국민임대 '08.05. 택지개발 사업지구 내 본산리 일원 김해진영2 택지개발지구 내 69,218.00 69,218.00 1,696세대) 및 B-6BL B-6BL 부대복리시설 ∼'17.09."
+   },
+   "project_area": {
+    "before": 69218.0,
+    "after": 69218.0,
+    "unit": "㎡",
+    "lines": [
+     60
+    ],
+    "quote": "택지개발 사업지구 내 본산리 일원 김해진영2 택지개발지구 내 69,218.00 69,218.00 1,696세대) 및"
+   },
+   "site_area": {
+    "before": 69218.0,
+    "after": 69218.0,
+    "unit": "㎡",
+    "lines": [
+     60
+    ],
+    "quote": "택지개발 사업지구 내 본산리 일원 김해진영2 택지개발지구 내 69,218.00 69,218.00 1,696세대) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1696,
+    "after": 1696,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "after": 1696,
+      "before": 1696
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "김해진영2 경상남도 김해시 진영읍 진영리, 여래리, 아파트 9개동(국민임대 '08.05. 택지개발 사업지구 내 본산리 일원 김해진영2 택지개발지구 내 69,218.00 69,218.00 1,696세대) 및"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'08.05.∼'17.09.",
+     "after": "'08.05.∼'17.09."
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": "사장 박상우"
+    },
+    "변경내역": "본문에 변경내역 기재 없음"
+   }
+  },
+  {
+   "district_label": "하동 읍내지구",
+   "block": null,
+   "project_name": "하동 읍내지구 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 하동군 하동읍 읍내리 184-1번지 일원",
+    "after": "경상남도 하동군 하동읍 읍내리 184-1번지 일원",
+    "lines": [
+     63,
+     65
+    ],
+    "quote": "하동 읍내지구 경상남도 하동군 하동읍 읍내리 184-1번지 14,555.12 아파트 3개동(국민임대 '08.12. 국민임대주택건설사업 일원 및 부대복리시설 ∼'18.09."
+   },
+   "project_area": {
+    "before": 14555.12,
+    "after": 14555.12,
+    "unit": "㎡",
+    "lines": [
+     63
+    ],
+    "quote": "하동 읍내지구 경상남도 하동군 하동읍 읍내리 184-1번지 14,555.12 아파트 3개동(국민임대 '08.12."
+   },
+   "site_area": {
+    "before": 14555.12,
+    "after": 14555.12,
+    "unit": "㎡",
+    "lines": [
+     64
+    ],
+    "quote": "14,555.12 306세대)"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 306,
+    "after": 306,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "after": 306,
+      "before": 306
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "하동 읍내지구 경상남도 하동군 하동읍 읍내리 184-1번지 14,555.12 아파트 3개동(국민임대 '08.12. 14,555.12 306세대)"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'08.12.∼'18.09.",
+     "after": "'08.12.∼'18.09."
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": "사장 박상우"
+    },
+    "변경내역": "본문에 변경내역 기재 없음"
+   }
+  }
+ ],
+ "notes": "사업개요 표에 기정/변경 구분 열이 없고 변경내역 기재도 없어 모든 값은 기정과 변경을 같은 값(고시 표의 값)으로 적음. 세대수 합계는 유형별 합으로 계산(성남여수 A-1BL 534+124, 화성봉담2 A-3BL 972+416). 아산탕정 소재지는 표 칸이 뒤섞여 원문 조각 순서대로 적음('배방압'은 원문 표기). 하동은 원문 표기 '하동 읍내지구'(기존 CSV '하동읍내지구'). 시행자: 한국토지주택공사 사장 박상우(25행)."
+}

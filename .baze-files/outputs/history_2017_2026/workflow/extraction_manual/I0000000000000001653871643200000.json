@@ -1,0 +1,110 @@
+{
+ "content_id": "I0000000000000001653871643200000",
+ "notice_no": "국토교통부고시 제2022-293호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "공릉 군관사",
+   "block": null,
+   "project_name": "공릉 군관사 공동주택 건설사업 (신혼희망, 군관사)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "서울특별시 노원구 공릉동 240-1 일원",
+    "after": "서울특별시 노원구 공릉동 240-1 일원",
+    "lines": [
+     32
+    ],
+    "quote": "가. 대지 위치 서울특별시 노원구 공릉동 240-1 일원 좌동"
+   },
+   "project_area": {
+    "before": 13589.0,
+    "after": 14236.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "나. 사업면적(m2) 13,589.00 14,236.00"
+   },
+   "site_area": {
+    "before": 13030.72,
+    "after": 13663.04,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "다. 대지면적(m2) 13,030.72 13,663.04"
+   },
+   "floor_area": {
+    "before": 42312.5,
+    "after": 48098.1,
+    "unit": "㎡",
+    "lines": [
+     35
+    ],
+    "quote": "라. 연면적(m2) 42,312.50 48,098.10"
+   },
+   "units": {
+    "before": 280,
+    "after": 294,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망",
+      "before": 180,
+      "after": 214
+     },
+     {
+      "type": "군관사",
+      "before": 100,
+      "after": 80
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "computed": true,
+    "computed_from": "214+80",
+    "lines": [
+     36,
+     37,
+     38,
+     39
+    ],
+    "quote": "아파트 4개동 아파트 4개동 (신혼희망 180호+군관사 100호, (신혼희망 214호+군관사 80호, 마. 사업 규모 증 14세대"
+   },
+   "housing_types": [
+    "신혼희망",
+    "군관사"
+   ],
+   "prior_notice_no": "국토교통부고시 제2021-1493호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 294,
+    "lines": [
+     36,
+     37,
+     38,
+     39
+    ],
+    "quote": "(신혼희망 180호+군관사 100호, (신혼희망 214호+군관사 80호, 증 14세대",
+    "old_csv_wrong_because": "기존 CSV 294(변경 후)는 정정사항 표와 일치. 자동값 180은 신혼희망만 읽은 부분값. 합계는 유형별 합으로 계산(기정 180+100=280, 변경 214+80=294, 증 14세대와 일치)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2023.12.",
+     "after": "사업승인고시일 ~ 2025.12."
+    },
+    "사업비": {
+     "before": "86,711,998천원",
+     "after": "99,423,285천원"
+    },
+    "변경내역": "정정사유: 사업규모의 기정과 변경 내역 정정"
+   }
+  }
+ ],
+ "notes": "【관보내용】 표는 기정/변경 세대수가 뒤바뀐 오류본이고 【정정사항】 표(31~41줄)를 채택. 세대수 합계는 유형별 합 180+100, 214+80으로 계산. 붙임(토지명세 등)은 키워드로 확인."
+}

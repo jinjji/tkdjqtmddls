@@ -1,0 +1,31 @@
+{
+ "district_label": "군포송정",
+ "rows": [
+  {
+   "content_id": "00000000000000001488885965329000",
+   "notice_no": "국토교통부고시 제2017-120호",
+   "date": "2017-03-09",
+   "event_type": "변경승인",
+   "district_label": "군포송정",
+   "block": "A-1BL",
+   "project_name": "군포송정 A-1BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "A-1BL일원 좌동",
+   "units_before": 600,
+   "units_after": 120,
+   "units_by_type": "행복주택 480 / 세대, 영구임대 120",
+   "housing_types": "행복주택 / 세대, 영구임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 20219.8,
+   "project_area_after": 20219.8,
+   "site_area_before": 20219.8,
+   "site_area_after": 20219.8,
+   "floor_area_before": 40610.89,
+   "floor_area_after": 41123.78
+  }
+ ]
+}

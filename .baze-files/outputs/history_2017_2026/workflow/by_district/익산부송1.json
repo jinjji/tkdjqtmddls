@@ -1,0 +1,31 @@
+{
+ "district_label": "익산부송1",
+ "rows": [
+  {
+   "content_id": "00000000000000001489388197182000",
+   "notice_no": "국토교통부고시 제2017-146호",
+   "date": "2017-03-15",
+   "event_type": "변경승인",
+   "district_label": "익산부송1",
+   "block": "",
+   "project_name": "익산부송1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 1612,
+   "units_after": 1724,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 31657.8,
+   "project_area_after": 31657.8,
+   "site_area_before": 31657.8,
+   "site_area_after": 31657.8,
+   "floor_area_before": 70014.22,
+   "floor_area_after": 77118.77
+  }
+ ]
+}

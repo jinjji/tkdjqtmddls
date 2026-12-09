@@ -1,0 +1,31 @@
+{
+ "district_label": "괴산동부",
+ "rows": [
+  {
+   "content_id": "00000000000000001522301952536000",
+   "notice_no": "국토교통부고시 제2018-190호",
+   "date": "2018-03-30",
+   "event_type": "변경승인",
+   "district_label": "괴산동부",
+   "block": "",
+   "project_name": "괴산동부 공공주택지구 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 150,
+   "units_after": 150,
+   "units_by_type": "임대,행복주택, 국민임대 150",
+   "housing_types": "임대,행복주택, 국민임대 / 영구임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 9738,
+   "project_area_after": 9738,
+   "site_area_before": 9738,
+   "site_area_after": 9738,
+   "floor_area_before": 7916.09,
+   "floor_area_after": 7904.19
+  }
+ ]
+}

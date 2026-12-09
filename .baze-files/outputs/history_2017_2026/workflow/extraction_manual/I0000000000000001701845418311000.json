@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001701845418311000",
+ "notice_no": "국토교통부고시 제2023-752호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "고성서외 행복주택",
+   "block": null,
+   "project_name": "고성서외 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 고성군 고성읍 서외리 228번지 일원",
+    "after": "경상남도 고성군 고성읍 서외리 228번지 일원",
+    "unit": null,
+    "lines": [
+     14,
+     16,
+     17
+    ],
+    "quote": "경상남도 고성군 고성읍 서외리 228번지 일원"
+   },
+   "project_area": {
+    "before": 5133.2,
+    "after": 5133.2,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "5,133.20   5,133.20"
+   },
+   "site_area": {
+    "before": 5133.2,
+    "after": 5133.2,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "5,133.20   5,133.20"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "호",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "아파트 1개동 (200호,",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "사장직무대행 이정관",
+     "after": "이한준"
+    },
+    "사업기간": {
+     "before": "최초승인 고시일 ~ 2023.12",
+     "after": "최초승인 고시일 ~ 2024.12"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 대표자·사업기간뿐이라 면적·세대수는 before=after로 적음. 표 값 열 분리가 깨져 있으나 단일 사업. 면적 5,133.20이 사업·대지 두 열에 같은 값. 세대수 단위는 원문 '호'."
+}

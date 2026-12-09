@@ -1,0 +1,31 @@
+{
+ "district_label": "함평향교",
+ "rows": [
+  {
+   "content_id": "00000000000000001483063924609000",
+   "notice_no": "국토교통부고시 제2016-1065호",
+   "date": "2017-01-02",
+   "event_type": "변경승인",
+   "district_label": "함평향교",
+   "block": "",
+   "project_name": "함평향교 공공주택지구 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "전라남도 함평군 대동면 향교리 828-2번지 일원",
+   "units_before": 150,
+   "units_after": 150,
+   "units_by_type": "영구임대 150",
+   "housing_types": "영구임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 9859,
+   "project_area_after": 9859,
+   "site_area_before": 9859,
+   "site_area_after": 9859,
+   "floor_area_before": 7617.44,
+   "floor_area_after": 7490.37
+  }
+ ]
+}

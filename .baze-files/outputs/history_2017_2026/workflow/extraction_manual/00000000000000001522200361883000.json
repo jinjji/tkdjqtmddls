@@ -1,0 +1,54 @@
+{
+ "content_id": "00000000000000001522200361883000",
+ "notice_no": "국토교통부고시 제2018-185호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "진천광혜원2지구",
+   "block": "1BL",
+   "project_name": "진천광혜원2지구 1BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "충북 진천군 광혜원면 광혜원리",
+    "after": "충북 진천군 광혜원면 광혜원리",
+    "unit": null,
+    "lines": [
+     32
+    ],
+    "quote": "토지세목조서 정정사항(충북 진천군 광혜원면 광혜원리)"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "정정 고시(토지세목조서 일부 정정)로 사업개요 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "정정 고시로 사업개요 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "정정 고시로 사업개요 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "정정 고시로 사업개요 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2017-34호(2017.1.17.)",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "연번 11 토지 지번 50(전, 공부상 536㎡, 편입 421.4㎡, 소유자 서현석) -> 50-1(전, 422㎡, 소유자 서동원), 분할측량 결과 반영"
+   }
+  }
+ ],
+ "notes": "토지세목조서 정정만 있는 고시. 사업개요 표 없음이 정상이며 값은 비움."
+}

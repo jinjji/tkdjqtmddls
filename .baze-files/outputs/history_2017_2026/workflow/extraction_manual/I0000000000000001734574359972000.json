@@ -1,0 +1,79 @@
+{
+ "content_id": "I0000000000000001734574359972000",
+ "notice_no": "공공주택본부고시 제2024-845호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "화성어천",
+   "block": "A-5BL",
+   "project_name": "화성어천 A-5BL 공공주택 건설사업(공공분양(뉴홈나눔))",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 매송면 어천리, 숙곡리 일원",
+    "unit": null,
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "대 지 위 치 : 경기도 화성시 매송면 어천리, 숙곡리 일원 (화성어천 공공주택지구 내 A-5BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 15421.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "사 업 면 적 : 15,421.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 15421.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "대 지 면 적 : 15,421.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 48307.96,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "연   면   적 : 48,307.96m2"
+   },
+   "units": {
+    "before": null,
+    "after": 323,
+    "unit": "세대",
+    "lines": [
+     19
+    ],
+    "quote": "아파트 5개동(공공분양(뉴홈나눔) 323세대)",
+    "by_type": [
+     {
+      "type": "공공분양(뉴홈나눔)",
+      "before": null,
+      "after": 323
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 5
+   },
+   "housing_types": [
+    "공공분양(뉴홈나눔)"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "최초승인이라 before 없음."
+}

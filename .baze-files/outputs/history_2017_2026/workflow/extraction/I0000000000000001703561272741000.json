@@ -4,10 +4,10 @@
  "date": "2023-12-29",
  "type": "최초승인",
  "title": "국토교통부고시제2023-941호(공공주택건설 사업계획 승인(하남교산지구 B-3BL))",
- "text_source": "data/pdf_text/I0000000000000001703561272741000.txt",
- "status": "overview_not_parsed",
+ "text_source": "data/pdf_text_supplement/I0000000000000001703561272741000.txt",
+ "status": "partial",
  "reasons": [
-  "3. 사업개요 표/항목을 읽지 못함"
+  "읽지 못한 항목: scale"
  ],
  "targets": [
   {
@@ -15,13 +15,48 @@
    "blocks": [
     "B-3"
    ],
-   "name_line": null
+   "name_line": null,
+   "location": null,
+   "project_area": {
+    "before": null,
+    "after": 42621.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,621.00m2",
+    "note": null,
+    "lines": [
+     23
+    ]
+   },
+   "site_area": {
+    "before": null,
+    "after": 42621.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "42,621.00m2",
+    "note": null,
+    "lines": [
+     24
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 141540.44,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "141,540.44m2",
+    "note": null,
+    "lines": [
+     25
+    ]
+   },
+   "table_columns": null
   }
  ],
  "section": "header",
  "section_lines": [
-  2,
-  14
+  5,
+  30
  ],
- "mode": null
+ "mode": "single"
 }

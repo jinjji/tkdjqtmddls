@@ -1,0 +1,88 @@
+{
+ "content_id": "I0000000000000001641041610197000",
+ "notice_no": "국토교통부고시 제2021-1553호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "성남금토",
+   "block": "A-2BL",
+   "project_name": "성남금토 A-2BL 공공주택 건설사업(국민+영구임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 성남시 수정구 금토동 성남금토 공공주택지구 내 A-2BL",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "경기도 성남시 수정구 금토동 성남금토 공공주택지구 내 A-2BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 19508.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "사업면적(m2) 19,508.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 19508.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "대지면적(m2) 19,508.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 47383.47,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "연 면 적(m2) 47,383.47"
+   },
+   "units": {
+    "before": null,
+    "after": 633,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민",
+      "before": null,
+      "after": 438
+     },
+     {
+      "type": "영구",
+      "before": null,
+      "after": 195
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 6,
+    "lines": [
+     29
+    ],
+    "quote": "아파트 6개동 633호(국민 438, 영구 195세대)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "230,175,823천원",
+    "사업기간": "사업승인 고시일 ~ 2025.12"
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음. 633호는 본문 합계."
+}

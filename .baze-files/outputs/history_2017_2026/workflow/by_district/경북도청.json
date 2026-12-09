@@ -1,0 +1,31 @@
+{
+ "district_label": "경북도청",
+ "rows": [
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "경북도청",
+   "block": "B-1BL 획지4",
+   "project_name": "경북도청 B-1BL 획지4 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "경상북도 예천군 호명면 일원 경북도청 이전신도시 B-1BL 획지4",
+   "units_before": 500,
+   "units_after": 500,
+   "units_by_type": "행복주택 500",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 12000,
+   "project_area_after": 12000,
+   "site_area_before": 12000,
+   "site_area_after": 12000,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

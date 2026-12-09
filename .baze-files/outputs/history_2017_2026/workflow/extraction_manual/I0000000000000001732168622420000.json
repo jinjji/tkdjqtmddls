@@ -1,0 +1,94 @@
+{
+ "content_id": "I0000000000000001732168622420000",
+ "notice_no": "국토교통부고시 제2024-642호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "대전둔곡",
+   "block": "A4BL",
+   "project_name": "대전둔곡 A4BL 공공주택 건설사업(공공분양, 공공임대(6년))",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": "대전광역시 유성구 신동, 둔곡동 일원",
+    "after": "대전광역시 유성구 신동, 둔곡동 일원",
+    "unit": null,
+    "lines": [
+     15
+    ],
+    "quote": "대 지 위 치 : 대전광역시 유성구 신동, 둔곡동 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 29510.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "사 업 면 적 : 29,510.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 28928.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 면 적 : 28,928.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 94140.44,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "연   면   적 : 94,140.44m2"
+   },
+   "units": {
+    "before": null,
+    "after": 673,
+    "unit": "세대",
+    "lines": [
+     20
+    ],
+    "quote": "아파트 8개동(공공분양 575세대, 공공임대(6년) 98세대, 8~28층)",
+    "computed": true,
+    "computed_from": "575+98",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 575
+     },
+     {
+      "type": "공공임대(6년)",
+      "before": null,
+      "after": 98
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 8
+   },
+   "housing_types": [
+    "공공분양",
+    "공공임대(6년)"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 673,
+    "lines": [
+     20
+    ],
+    "quote": "공공분양 575세대, 공공임대(6년) 98세대",
+    "old_csv_wrong_because": "자동값 98은 공공임대(6년) 일부 유형만 읽은 값이며 기존 CSV 673(575+98)이 사업 전체 합계로 맞음"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 575+98로 계산(본문에 합계 없음). 최초승인이라 before 없음."
+}

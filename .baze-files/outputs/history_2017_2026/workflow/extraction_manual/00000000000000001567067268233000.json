@@ -1,0 +1,81 @@
+{
+ "content_id": "00000000000000001567067268233000",
+ "notice_no": "국토교통부고시 제2019-458호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "광주우산",
+   "block": null,
+   "project_name": "광주우산 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 광산구 우산동 1599-1 일원",
+    "after": "광주광역시 광산구 우산동 1599-1 일원",
+    "lines": [
+     58
+    ],
+    "quote": "광주광역시 광산구 우산동 1599-1 일원"
+   },
+   "project_area": {
+    "before": 4789.0,
+    "after": 4789.0,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "광주광역시 광산구 우산동 1599-1 일원 4,789 4,789"
+   },
+   "site_area": {
+    "before": 4789.0,
+    "after": 4789.0,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "광주광역시 광산구 우산동 1599-1 일원 4,789 4,789"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 361,
+    "after": 361,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 361,
+      "after": 361
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     57,
+     59
+    ],
+    "quote": "아파트 2개동(행복주택 361세대) 및 부대복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'16.12.∼'19.08.",
+     "after": "'16.12.∼'19.12."
+    },
+    "변경내역": "사업기간 증) 4개월"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업기간뿐이라 면적·세대수는 개요표 값을 before/after 동일하게 기재. 같은 구간 뒤쪽 해양수산부 고시는 무관."
+}

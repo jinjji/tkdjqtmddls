@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001703560663298000",
+ "notice_no": "국토교통부고시 제2023-932호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주왕숙",
+   "block": "A-12BL",
+   "project_name": "남양주왕숙 공공주택 건설사업 A12BL(통합공공임대)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 남양주시 진전읍 일원 (남양주왕숙 공공주택지구 내 A-18BL)",
+    "lines": [
+     22
+    ],
+    "quote": "ᄋ 대 지 위 치 경기도 남양주시 진전읍   : 일원 남양주왕숙 공공주택지구 내 ( A-18BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 24977.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "ᄋ 사 업 면 적   : 24,977.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 24977.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "ᄋ 대 지 면 적   : 24,977.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 72637.47,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "ᄋ 연    면  적 : 72,637.47m2"
+   },
+   "units": {
+    "before": null,
+    "after": 836,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": null,
+      "after": 836
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 11,
+    "lines": [
+     26
+    ],
+    "quote": "ᄋ 사 업 규 모 아파트 개동  : 11 통합공공임대 세대 층 이하( 836 , 20 ) 및 부대복리시설 ‧"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "254,952,996천원(주택도시기금 61,677,324천원)",
+    "사업기간": "사업승인 고시일 ~ 2028.11.",
+    "비고": "대지위치 괄호 안 블록 표기가 A-18BL로 제목·사업명(A-12BL)과 다름, 원문 그대로 기록"
+   }
+  }
+ ],
+ "notes": "2023-12-29 관보 글자층에서 문장 속 숫자 일부가 빠져 있으나 사업개요 값은 온전함. 최초승인이라 before는 null."
+}

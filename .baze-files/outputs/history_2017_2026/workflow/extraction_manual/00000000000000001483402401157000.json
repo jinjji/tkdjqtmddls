@@ -1,0 +1,78 @@
+{
+ "content_id": "00000000000000001483402401157000",
+ "notice_no": "국토교통부고시 제2016-1075호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "광주우산",
+   "block": null,
+   "project_name": "광주우산 공공주택(행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광구광역시 광산구 우산동 1599-1 일원",
+    "after": "광구광역시 광산구 우산동 1599-1 일원",
+    "lines": [
+     46
+    ],
+    "quote": "가. 대 지 위 치 : 광구광역시 광산구 우산동 1599-1 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요에 사업면적 항목 없음(대지면적만 기재)"
+   },
+   "site_area": {
+    "before": 4789,
+    "after": 4789,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "나. 대 지 면 적 : 4,789.00m2"
+   },
+   "floor_area": {
+    "before": 26042.24,
+    "after": 26042.24,
+    "unit": "㎡",
+    "lines": [
+     48
+    ],
+    "quote": "다. 연 면 적 : 26,042.24m2"
+   },
+   "units": {
+    "before": 361,
+    "after": 361,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 361,
+      "after": 361
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     49
+    ],
+    "quote": "라. 사 업 규 모 : 아파트 2개동(361세대, 2개동, 13층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "2016. 06 ~ 2018. 10",
+    "사업비": "45,055,538천원",
+    "변경내역": "기정 열 없음; 소공원(우산공원 1,156.4㎡) 실시계획 인가 병행"
+   }
+  }
+ ],
+ "notes": "기정 열이 없어 before=after로 기재. 위치는 원문 표기('광구광역시') 그대로. 소공원 조성계획은 부속 인가사항이라 별도 대상으로 세지 않음."
+}

@@ -1,0 +1,31 @@
+{
+ "district_label": "전북완주3",
+ "rows": [
+  {
+   "content_id": "I0000000000000001678087955301000",
+   "notice_no": "국토교통부고시 제2023-134호",
+   "date": "2023-03-09",
+   "event_type": "경미한 변경",
+   "district_label": "전북완주3",
+   "block": "",
+   "project_name": "전북완주3 마을정비형 공공주택사업",
+   "project_discriminator": "",
+   "location": "전라북도 완주군 상관면 신리 616번지",
+   "units_before": 135,
+   "units_after": 135,
+   "units_by_type": "국민임대 135",
+   "housing_types": "국민임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 8737,
+   "project_area_after": 8889,
+   "site_area_before": 8737,
+   "site_area_after": 8889,
+   "floor_area_before": 8475.06,
+   "floor_area_after": 8475.06
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "district_label": "서울서계",
+ "rows": [
+  {
+   "content_id": "I0000000000000001766491898488000",
+   "notice_no": "국토교통부고시 제2025-863호",
+   "date": "2025-12-30",
+   "event_type": "최초승인",
+   "district_label": "서울서계",
+   "block": "",
+   "project_name": "서울서계 복합문화주거단지 건설사업",
+   "project_discriminator": "",
+   "location": "서울특별시 용산구 서계동1 외 33개 필지",
+   "units_before": "",
+   "units_after": 200,
+   "units_by_type": "통합공공임대 200",
+   "housing_types": "통합공공임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "project_area",
+    "adopted": 9344.14,
+    "lines": [
+     23
+    ],
+    "quote": "사업면적(m2) 9,344.14",
+    "old_csv_wrong_because": "기존 CSV 9344.14가 맞음; 자동값 47은 오파싱"
+   },
+   "project_area_before": "",
+   "project_area_after": 9344.14,
+   "site_area_before": "",
+   "site_area_after": 7750.84,
+   "floor_area_before": "",
+   "floor_area_after": 50363.07
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "content_id": "I0000000000000001761110944701000",
+ "notice_no": "국토교통부고시 제2025-568호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "평택고덕",
+   "block": "A-65BL",
+   "project_name": "평택고덕 A-65BL 민간참여 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 평택시 고덕동 일원 (고덕국제화계획지구 내 A-65BL)",
+    "lines": [
+     26
+    ],
+    "quote": "대지위치 경기도 평택시 고덕동 일원 (고덕국제화계획지구 내 A-65BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 58769,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "사업면적(m2) 58,769.00"
+   },
+   "site_area": {
+    "before": null,
+    "after": 58769,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "대지면적(m2) 58,769.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 134613.39,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "연 면 적(m2) 134,613.39"
+   },
+   "units": {
+    "before": null,
+    "after": 837,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": null,
+    "buildings_after": 7,
+    "lines": [
+     31
+    ],
+    "quote": "아파트 7개동(총 837세대, 지하1층, 지상 22~27층) 및 부대·복리시설"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "after": "사업승인고시일 ~ 2028.12"
+    },
+    "사업비": {
+     "after": "479,908,000천원"
+    }
+   }
+  }
+ ],
+ "notes": "민간참여 공공분양. 최초승인이라 기정 없음."
+}

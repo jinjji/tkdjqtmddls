@@ -1,0 +1,85 @@
+{
+ "content_id": "I0000000000000001780966858007000",
+ "notice_no": "국토교통부고시 제2026-267호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남 B-1BL 민간참여 공공주택 건설사업(신혼희망)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구도남 공공택지지구 내 B-1BL",
+    "after": "대구도남 공공택지지구 내 B-1BL",
+    "lines": [
+     27,
+     29,
+     31
+    ],
+    "quote": "대구도남 공공택지지구 내 B-1BL"
+   },
+   "project_area": {
+    "before": 41659,
+    "after": 41659,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "41,659.00"
+   },
+   "site_area": {
+    "before": 41659,
+    "after": 41659,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "41,659.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 825,
+    "after": 825,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 825,
+      "after": 825
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     26,
+     28,
+     30,
+     32
+    ],
+    "quote": "아파트 5개동 (신혼희망타운 825호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경",
+    "사업기간": {
+     "before": "사업승인고시일 ~ 2026.08",
+     "after": "사업승인고시일 ~ 2030.12"
+    }
+   }
+  }
+ ],
+ "notes": "면적·규모는 당초/변경 구분 없이 한 값(변경내역이 대표자·사업기간뿐이므로 before=after로 기재). 사업명은 표 조각을 이어 적음. 시행자 표는 열이 섞여 있어 대표자 변경 세부는 기재하지 않음."
+}

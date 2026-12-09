@@ -1,0 +1,85 @@
+{
+ "content_id": "I0000000000000001704252071417000",
+ "notice_no": "국토교통부고시 제2024-11호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "하남교산지구",
+   "block": "B-3BL",
+   "project_name": "하남교산지구 B-3BL 공공주택건설 사업계획",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "경기도 하남시 교산동 일원 (하남교산 공공주택지구 내 B-3BL)",
+    "after": "경기도 하남시 교산동 일원 (하남교산 공공주택지구 내 B-3BL)",
+    "lines": [
+     12,
+     13,
+     14
+    ],
+    "quote": "경기도 하남시 교산동 일원 (하남교산 공공주택지구 내 B-3BL)"
+   },
+   "project_area": {
+    "before": 42621.0,
+    "after": 42621.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "ᄋ 사 업 면 적(m2) 42,621.00 해당없음"
+   },
+   "site_area": {
+    "before": 42621.0,
+    "after": 42621.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "ᄋ 대 지 면 적(m2) 42,621.00 해당없음"
+   },
+   "floor_area": {
+    "before": 141540.44,
+    "after": 141540.44,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "ᄋ연 면 적(m2) 141,540.44 해당없음"
+   },
+   "units": {
+    "before": 837,
+    "after": 837,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "통합공공임대→공공분양",
+      "before": 837,
+      "after": 837
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "quote": "아파트 13개동(통합공공임대 837세대, 아파트 13개동(공공분양 837세대,"
+   },
+   "housing_types": [
+    "통합공공임대",
+    "공공분양"
+   ],
+   "prior_notice_no": "국토교통부고시 제2023-941호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "사업규모의 주택유형 통합공공임대를 공공분양으로 정정"
+   }
+  }
+ ],
+ "notes": "정정고시: 사업규모의 주택유형만 정정(관보내용 통합공공임대 837세대 -> 정정사항 공공분양 837세대). 나머지는 해당없음이라 같은 값으로 적음. by_type은 유형이 바뀐 것이라 한 항목에 병기. 선행고시 2023-941호."
+}

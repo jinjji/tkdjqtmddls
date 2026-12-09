@@ -1,0 +1,94 @@
+{
+ "content_id": "I0000000000000001765502073153000",
+ "notice_no": "국토교통부고시 제2025-748호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강원정선2",
+   "block": null,
+   "project_name": "공공주택건설 사업계획 변경승인(강원정선2 마을정비형)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+    "after": "강원특별자치도 정선군 북평면 북평리 694-22번지 일원",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "대지위치:강원특별자치도 정선군 북평면 북평리 694-22번지 일원"
+   },
+   "project_area": {
+    "before": 6517,
+    "after": 6517,
+    "unit": "㎡",
+    "lines": [
+     12
+    ],
+    "quote": "사업면적 : 6,517.00m2"
+   },
+   "site_area": {
+    "before": 6517,
+    "after": 6517,
+    "unit": "㎡",
+    "lines": [
+     13
+    ],
+    "quote": "대지면적 : 6,517.00m2"
+   },
+   "floor_area": {
+    "before": 5414.48,
+    "after": 5435.27,
+    "unit": "㎡",
+    "lines": [
+     13,
+     14,
+     15
+    ],
+    "quote": "연면적 오기 정정(5,414.48m2 → 5,435.27m2)"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "통합공공임대",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "아파트 3개동(통합공공 임대 80호"
+   },
+   "housing_types": [
+    "통합공공임대"
+   ],
+   "prior_notice_no": "국토교통부고시 제2025-713호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 5435.27,
+    "lines": [
+     13,
+     14,
+     15
+    ],
+    "quote": "정정(5,414.48m2 → 5,435.27m2)",
+    "old_csv_wrong_because": "없음(기존 CSV 5435.27 정확). 자동값 5408.76 은 기정 연면적을 읽은 것"
+   },
+   "other_facts": {
+    "연면적(변경) 기정": 5408.76
+   }
+  }
+ ],
+ "notes": "정정고시. 연면적(변경) 5,414.48 → 5,435.27 정정(기정 연면적은 5,408.76). before=관보내용 변경값 5414.48, after=정정값 5435.27. 세대수: 본문에 80호만 있고 자동값 160 은 관보내용/정정사항 두 열이 겹쳐 중복 읽힌 것이므로 80 채택(units 불일치 해소: 기존 CSV 80 정확)."
+}

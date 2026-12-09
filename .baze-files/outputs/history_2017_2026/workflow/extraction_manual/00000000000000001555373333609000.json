@@ -1,0 +1,102 @@
+{
+ "content_id": "00000000000000001555373333609000",
+ "notice_no": "국토교통부고시 제2019-169호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "하남감일",
+   "block": "A3BL",
+   "project_name": "하남감일 공공주택지구 내 A3BL 공공주택건설사업(국민임대·영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 하남시 하남감일 공공주택지구 내 A3BL (경기도 하남시 감일동 감이동 일원)",
+    "after": "경기도 하남시 하남감일 공공주택지구 내 A3BL (경기도 하남시 감일동 감이동 일원)",
+    "lines": [
+     15,
+     16,
+     17
+    ],
+    "quote": "경기도 하남시 하남감일 공공주택지구 내 A3BL (경기도 하남시 감일동 감이동 일원) 좌 동"
+   },
+   "project_area": {
+    "before": 30519.0,
+    "after": 30519.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "30,519.00 좌 동"
+   },
+   "site_area": {
+    "before": 30519.0,
+    "after": 30519.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "30,519.00 좌 동"
+   },
+   "floor_area": {
+    "before": 72338.22,
+    "after": 72319.01,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "72,338.22 72,319.01"
+   },
+   "units": {
+    "before": 1094,
+    "after": 1088,
+    "unit": "세대",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "(영구임대 475세대, 국민임대 619세대 613세대)",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 475,
+      "after": 475
+     },
+     {
+      "type": "국민임대",
+      "before": 619,
+      "after": 613
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "computed": true,
+    "computed_from": "기정 475+619, 변경 475+613"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1088,
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "영구임대 475세대, 국민임대 619세대 613세대",
+    "old_csv_wrong_because": "기존 CSV 475는 영구임대만 적은 값. 변경 합계는 475+613=1088(자동값 일치)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "after": "2017. 12. ~ 2020. 07."
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합으로 계산(기정 475+619, 변경 475+613)"
+}

@@ -1,0 +1,143 @@
+{
+ "content_id": "00000000000000001579761496987000",
+ "notice_no": "국토교통부고시 제2020-38호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "울산송정",
+   "block": "B1BL",
+   "project_name": "울산송정 B1블록 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "울산송정 택지개발사업지구 내 B1블록",
+    "lines": [
+     52
+    ],
+    "quote": "울산송정 택지개발사업지구 내 B1블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": "건설교통부고시 제2007-671호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경으로 일반분양용지 전환)"
+   }
+  },
+  {
+   "district_label": "울산송정",
+   "block": "B2BL",
+   "project_name": "울산송정 B2블록 국민임대주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "울산송정 택지개발사업지구 내 B2블록",
+    "lines": [
+     53
+    ],
+    "quote": "울산송정 택지개발사업지구 내 B2블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": "건설교통부고시 제2007-672호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경으로 일반분양용지 전환)"
+   }
+  },
+  {
+   "district_label": "울산송정",
+   "block": "B-1BL",
+   "project_name": "울산송정 B-1블록 보금자리주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "울산송정 택지개발사업지구 내 B-1블록",
+    "lines": [
+     54
+    ],
+    "quote": "울산송정 택지개발사업지구 내 B-1블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2010-846호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경으로 일반분양용지 전환)"
+   }
+  }
+ ],
+ "notes": "승인취소 고시. 블록별 한 대상. 면적·세대수 미기재는 정상. location.after는 '사업시행 지역' 열 값. B1BL(국민임대)과 B-1BL(보금자리)은 서로 다른 블록이므로 따로 유지. 블록 표기는 전문의 '舊 B1BL' 등 BL 표기 사용."
+}

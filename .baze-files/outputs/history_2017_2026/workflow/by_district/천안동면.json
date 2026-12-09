@@ -1,0 +1,31 @@
+{
+ "district_label": "천안동면",
+ "rows": [
+  {
+   "content_id": "I0000000000000001672130825933000",
+   "notice_no": "국토교통부고시 제2022-866호",
+   "date": "2022-12-30",
+   "event_type": "최초승인",
+   "district_label": "천안동면",
+   "block": "A-1BL",
+   "project_name": "천안동면지구 A-1BL 마을정비형 공공주택사업",
+   "project_discriminator": "",
+   "location": "충청남도 천안시 동남구 동면 동산리 562-8번지 일원",
+   "units_before": "",
+   "units_after": 172,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 9854,
+   "site_area_before": "",
+   "site_area_after": 9854,
+   "floor_area_before": "",
+   "floor_area_after": 9393.8
+  }
+ ]
+}

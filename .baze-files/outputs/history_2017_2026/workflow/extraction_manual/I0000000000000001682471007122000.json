@@ -1,0 +1,113 @@
+{
+ "content_id": "I0000000000000001682471007122000",
+ "notice_no": "국토교통부고시 제2023-223호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강원횡성",
+   "block": null,
+   "project_name": "강원횡성 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 횡성군 우천면 양적리 55-1번지 일원",
+    "after": "강원도 횡성군 우천면 양적리 55-1번지 일원",
+    "lines": [
+     18
+    ],
+    "quote": "가. 대지위치 강원도 횡성군 우천면 양적리 55-1번지 일원"
+   },
+   "project_area": {
+    "before": 4823.5,
+    "after": 4823.5,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m2) 4,823.50m2"
+   },
+   "site_area": {
+    "before": 4823.5,
+    "after": 4823.5,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "다. 대지면적(m2) 4,823.50m2"
+   },
+   "floor_area": {
+    "before": 3292.07,
+    "after": 3292.07,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "라. 연 면 적(m2) 3,292.07m2"
+   },
+   "units": {
+    "before": 60,
+    "after": 60,
+    "unit": "세대",
+    "computed": true,
+    "computed_from": "10+30+20",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 10,
+      "after": 10
+     },
+     {
+      "type": "국민임대",
+      "before": 30,
+      "after": 30
+     },
+     {
+      "type": "행복주택",
+      "before": 20,
+      "after": 20
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     25,
+     26,
+     27
+    ],
+    "quote": "아파트 3개동(영구임대 10세대, 국민임대 30세대, 행복주택 20세대) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 60,
+    "lines": [
+     25,
+     26,
+     27
+    ],
+    "quote": "영구임대 10세대, 국민임대 30세대, 행복주택 20세대",
+    "old_csv_wrong_because": "기존 CSV 60이 맞음. 자동값 30은 국민임대 일부만 읽음"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2023. 05.",
+     "after": "사업승인 고시일 ~ 2026. 06."
+    },
+    "사업시행자 대표자": {
+     "before": "한국토지주택공사 사장 변창흠",
+     "after": "한국토지주택공사 사장 이한준"
+    }
+   }
+  }
+ ],
+ "notes": "사업개요는 '변경없음'이라 before와 after를 같은 값으로 적음. 세대수 합계는 유형별 합 10+30+20으로 계산. 변경 내용은 대표자와 사업기간."
+}

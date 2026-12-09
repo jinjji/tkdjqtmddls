@@ -1,0 +1,340 @@
+{
+ "content_id": "I0000000000000001733130665568000",
+ "notice_no": "국토교통부고시 제2024-701호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 4,
+ "targets": [
+  {
+   "district_label": "서울노원",
+   "block": null,
+   "project_name": "서울노원 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 노원구 공릉동 172-19",
+    "after": "서울특별시 노원구 공릉동 172-19",
+    "lines": [
+     20,
+     22,
+     24
+    ],
+    "quote": "서울특별시 노원구 공릉동 172-19"
+   },
+   "project_area": {
+    "before": 4918.0,
+    "after": 4918.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "4,918.00"
+   },
+   "site_area": {
+    "before": 4918.0,
+    "after": 4918.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "4,918.00 4,918.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 138,
+    "after": 138,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 138,
+      "after": 138
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     19,
+     21,
+     23
+    ],
+    "quote": "기숙사 1개동(행복주택 138세대, 5층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.12.",
+     "after": "사업승인 고시일~`25.12."
+    },
+    "건물유형": "기숙사"
+   }
+  },
+  {
+   "district_label": "송파방이",
+   "block": null,
+   "project_name": "송파방이 일자리연계형 창업지원주택 복합개발사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 송파구 방이동 52-2번지 일원",
+    "after": "서울특별시 송파구 방이동 52-2번지 일원",
+    "lines": [
+     32,
+     34,
+     36
+    ],
+    "quote": "서울특별시 송파구 방이동 52-2번지 일원"
+   },
+   "project_area": {
+    "before": 11276.8,
+    "after": 11276.8,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "11,276.80"
+   },
+   "site_area": {
+    "before": 11276.8,
+    "after": 11276.8,
+    "unit": "㎡",
+    "lines": [
+     30,
+     32,
+     36,
+     38
+    ],
+    "quote": "복합시설 4,346.70 근린공원 6,930.10",
+    "computed": true,
+    "computed_from": "4346.70+6930.10",
+    "by_part": [
+     {
+      "part": "복합시설",
+      "value": 4346.7
+     },
+     {
+      "part": "근린공원",
+      "value": 6930.1
+     }
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 160,
+    "after": 160,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 160,
+      "after": 160
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "quote": "복합시설(아파트 2개동(행복주택 160세대, 17층)"
+   },
+   "housing_types": [
+    "행복주택",
+    "창업지원주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준, 송파구청장 박성수",
+     "after": "LH 이한준, 송파구청장 서강석"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일~`25.04.",
+     "after": "사업승인 고시일~`28.04."
+    },
+    "부대시설": "부대복리시설, 공공시설, 창업지원시설, 근린생활시설 및 공영주차장, 근린공원"
+   }
+  },
+  {
+   "district_label": "용인구성",
+   "block": "A10BL",
+   "project_name": "용인구성 A10BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 용인시 기흥구 청덕동 일원 (용인구성 택지개발지구 내 A10BL)",
+    "after": "경기도 용인시 기흥구 청덕동 일원 (용인구성 택지개발지구 내 A10BL)",
+    "lines": [
+     42,
+     43,
+     45,
+     47,
+     49,
+     50
+    ],
+    "quote": "경기도 용인시 기흥구 청덕동 일원 (용인구성 택지개발지구 내 A10BL)"
+   },
+   "project_area": {
+    "before": 12037.4,
+    "after": 12037.4,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "12,037.40"
+   },
+   "site_area": {
+    "before": 12037.4,
+    "after": 12037.4,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "12,037.40 12,037.40"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 542,
+    "after": 542,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 542,
+      "after": 542
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     43,
+     45,
+     47
+    ],
+    "quote": "아파트 3개동(행복주택 542호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "‘14.11~`24.12.",
+     "after": "‘14.11~`27.12."
+    }
+   }
+  },
+  {
+   "district_label": "서귀포중앙",
+   "block": null,
+   "project_name": "서귀포중앙 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 서귀포시 서귀동 269-4번지",
+    "after": "제주특별자치도 서귀포시 서귀동 269-4번지",
+    "lines": [
+     54,
+     56,
+     58
+    ],
+    "quote": "제주특별자치도 서귀포시 서귀동 269-4번지"
+   },
+   "project_area": {
+    "before": 1706.3,
+    "after": 1706.3,
+    "unit": "㎡",
+    "lines": [
+     56
+    ],
+    "quote": "1,706.30"
+   },
+   "site_area": {
+    "before": 1706.3,
+    "after": 1706.3,
+    "unit": "㎡",
+    "lines": [
+     56
+    ],
+    "quote": "1,706.30 1,706.30"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 80,
+      "after": 80
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     53,
+     54,
+     56
+    ],
+    "quote": "아파트 1개동(행복주택 80세대, 9층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 이한준, 제주특별자치도지사 오영훈",
+     "after": "좌동"
+    },
+    "사업시행기간": {
+     "before": "사업승인 고시일~`24.12.",
+     "after": "사업승인 고시일~`25.06."
+    },
+    "부대시설": "부대복리시설, 공공청사"
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 송파방이 대지면적은 복합시설 4,346.70과 근린공원 6,930.10으로 나뉘어 있어 by_part에 적고, 대지면적 전체는 4,346.70+6,930.10=11,276.80으로 계산(사업면적 11,276.80과 일치)."
+}

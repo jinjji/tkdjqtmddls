@@ -1,0 +1,100 @@
+{
+ "content_id": "00000000000000001609824000907000",
+ "notice_no": "국토교통부고시 제2020-1188호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "군관사(대방)위탁개발사업",
+   "block": null,
+   "project_name": "군관사(대방)위탁개발사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "서울특별시 영등포구 신길동 1280 일원",
+    "lines": [
+     15
+    ],
+    "quote": "서울특별시 영등포구 신길동 1280 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 10706.6,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "나. 사업면적(m2) 10,706.60"
+   },
+   "site_area": {
+    "before": null,
+    "after": 10706.6,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "다. 대지면적(m2) 10,706.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 43602.53,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "라. 연면적(m2) 43,602.53"
+   },
+   "units": {
+    "before": null,
+    "after": 283,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "군관사",
+      "before": null,
+      "after": 100
+     },
+     {
+      "type": "신혼희망타운",
+      "before": null,
+      "after": 183
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 3,
+    "lines": [
+     20,
+     21,
+     22
+    ],
+    "quote": "아파트 3개동(군관사100세대, 신혼희망타운183세대 10~35층 이하) 및 부대‧복리시설",
+    "computed": true,
+    "computed_from": "100+183"
+   },
+   "housing_types": [
+    "군관사",
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 283,
+    "lines": [
+     20,
+     21,
+     22
+    ],
+    "quote": "군관사100세대, 신혼희망타운183세대",
+    "old_csv_wrong_because": "기존 CSV 283이 맞음. 자동값 100은 군관사 유형만 읽은 부분 값"
+   },
+   "other_facts": {
+    "사업기간": "사업승인고시일 ~ 2023. 12."
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 100+183로 계산(본문에 합계 없음). 최초승인."
+}

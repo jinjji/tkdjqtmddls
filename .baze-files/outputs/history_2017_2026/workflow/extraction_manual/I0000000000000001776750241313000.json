@@ -1,0 +1,96 @@
+{
+ "content_id": "I0000000000000001776750241313000",
+ "notice_no": "국토교통부고시 제2026-205호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천가정2",
+   "block": "A-2BL",
+   "project_name": "인천가정2 A-2BL 공동주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "경미한 변경",
+   "location": {
+    "before": "인천광역시 서구 가정동 58-2",
+    "after": "인천광역시 서구 가정동 58-2",
+    "lines": [
+     27
+    ],
+    "quote": "인천광역시 서구 가정동 58-2"
+   },
+   "project_area": {
+    "before": 35686.0,
+    "after": 35686.0,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "나. 사업면적(m2)                     35,686.00                   좌 동"
+   },
+   "site_area": {
+    "before": 35686.0,
+    "after": 35686.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "다. 대지면적(m2)                     35,686.00                   좌 동"
+   },
+   "floor_area": {
+    "before": 107580.36,
+    "after": 107611.59,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "마. 연 면 적(m2)                  107,580.36                  107,611.59   증 31.23m2"
+   },
+   "units": {
+    "before": 801,
+    "after": 801,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 801,
+      "after": 801
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     32,
+     33,
+     34
+    ],
+    "quote": "아파트 11개동 (신혼희망타운 801세대, 10~24층)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 107611.59,
+    "lines": [
+     31
+    ],
+    "quote": "107,580.36 107,611.59",
+    "old_csv_wrong_because": "자동값 6348.96은 건축면적(라. 건축면적) 변경 값. 연면적은 마. 연 면 적 107,611.59. 기존 CSV 107611.59가 맞음"
+   },
+   "other_facts": {
+    "건축면적": {
+     "before": 6317.73,
+     "after": 6348.96,
+     "unit": "㎡"
+    },
+    "사업기간": "사업승인 고시일 ~ 2026.12.",
+    "변경내역": "건축면적·연면적 증 31.23㎡, 대표자 변경"
+   }
+  }
+ ],
+ "notes": "자동값 6348.96은 건축면적이었음. 기존 CSV 연면적 107611.59 일치."
+}

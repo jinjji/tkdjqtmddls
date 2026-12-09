@@ -1,0 +1,91 @@
+{
+ "content_id": "00000000000000001538701661579000",
+ "notice_no": "국토교통부고시 제2018-59호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "진주옥봉",
+   "block": null,
+   "project_name": "진주옥봉 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경상남도 진주시 옥봉동 700-1외 7",
+    "lines": [
+     51
+    ],
+    "quote": "대 지 위 치 : 경상남도 진주시 옥봉동 700-1외 7"
+   },
+   "project_area": {
+    "before": null,
+    "after": 13448.0,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "사 업 면 적 : 13,448.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 13296.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "대 지 면 적 : 13,296.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 30882.51,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "연 면      적 : 30,882.51m2"
+   },
+   "units": {
+    "before": null,
+    "after": 500,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 500
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 3,
+    "lines": [
+     56
+    ],
+    "quote": "아파트 3개동(행복주택 500세대,지하2층~지상15층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 500,
+    "lines": [
+     56
+    ],
+    "quote": "행복주택 500세대",
+    "old_csv_wrong_because": "기존 CSV 500이 맞음; 자동값 8은 오파싱(토지명세표 숫자)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "2017. 12. ∼ 2020. 12."
+    }
+   }
+  }
+ ],
+ "notes": "최초승인이라 before는 null. 붙임1(토지명세)·붙임2(도시관리계획)는 키워드로 확인, 사업개요는 본문 46~58줄에서 모두 읽음."
+}

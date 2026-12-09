@@ -1,0 +1,102 @@
+{
+ "content_id": "I0000000000000001642663508343000",
+ "notice_no": "국토교통부고시 제2022-49호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "파주운정3",
+   "block": "A-37BL",
+   "project_name": "파주운정3 A-37BL 공공주택 건설사업(국민+영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "파주운정3 택지개발지구 내 A-37BL (파주시 다율동 일원)",
+    "after": "파주운정3 택지개발지구 내 A-37BL (파주시 다율동 일원)",
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "quote": "파주운정3 택지개발지구 내 가. 대지위치                  A-37BL                    좌 동              - (파주시 다율동 일원)"
+   },
+   "project_area": {
+    "before": 60683.2,
+    "after": 60683.2,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "나. 사업면적(m2)              60,683.20                  좌 동              -"
+   },
+   "site_area": {
+    "before": 60683.2,
+    "after": 60683.2,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m2)              60,683.20                  좌 동              -"
+   },
+   "floor_area": {
+    "before": 128096.69,
+    "after": 128143.09,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "라. 연 면 적(m2)             128,096.69               128,143.09       증 46.40"
+   },
+   "units": {
+    "before": 1810,
+    "after": 1810,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 1358,
+      "after": 1358
+     },
+     {
+      "type": "영구임대",
+      "before": 452,
+      "after": 452
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "아파트 8개동 1,810세대 마. 사업규모           (국민 1,358, 영구 452세대)             좌 동              -"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1810,
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "아파트 8개동 1,810세대 (국민 1,358, 영구 452세대)",
+    "old_csv_wrong_because": "기존 CSV 452는 영구임대만의 값(합계 아님)"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "2018.09. ~ 2022.12",
+     "after": "2018.09. ~ 2023.02"
+    },
+    "사업비": "269,217,724천원"
+   }
+  }
+ ],
+ "notes": "본문에 총 1,810세대 명시(국민 1,358 + 영구 452 = 1,810). 기존 CSV 452는 영구임대만 읽은 값이라 틀림. 사업규모 변경 칸 좌 동이라 기정=변경."
+}

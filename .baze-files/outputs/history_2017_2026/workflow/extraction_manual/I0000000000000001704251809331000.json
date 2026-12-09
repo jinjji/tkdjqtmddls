@@ -1,0 +1,83 @@
+{
+ "content_id": "I0000000000000001704251809331000",
+ "notice_no": "국토교통부고시 제2024-9호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "남양주왕숙",
+   "block": "A-19BL",
+   "project_name": "남양주왕숙 A-19BL 공공주택건설 사업계획 승인",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "경기도 남양주시 진건읍 신월리 일원",
+    "after": "경기도 남양주시 진건읍 신월리 일원",
+    "unit": null,
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "경기도 남양주시 진건읍 신월리 일원 (남양주왕숙 공공주택지구 내 A-19BL)"
+   },
+   "project_area": {
+    "before": 41459.0,
+    "after": 41459.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "사 업 면 적(m2) 41,459.00 해당없음"
+   },
+   "site_area": {
+    "before": 41459.0,
+    "after": 41459.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 면 적(m2) 41,459.00 해당없음"
+   },
+   "floor_area": {
+    "before": 132498.85,
+    "after": 132498.85,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "연   면     적(m2) 132,498.85 해당없음"
+   },
+   "units": {
+    "before": 1015,
+    "after": 1015,
+    "unit": "세대",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "아파트 11개동(공공분양 1,015세대, 15~29층 이하)",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 1015,
+      "after": 1015
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": "국토교통부고시 제935호(관보 제20656호, 2023.12.29.)",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정사항": "고시번호 '국토교통부고시 제935호'를 '국토교통부고시 제2023-935호'로 정정"
+   }
+  }
+ ],
+ "notes": "정정 고시: 정정사항은 고시번호뿐이고 나머지는 해당없음이므로 관보내용 값을 before=after로 적음."
+}

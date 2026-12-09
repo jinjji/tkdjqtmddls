@@ -1,0 +1,120 @@
+{
+ "content_id": "I0000000000000001761697627621000",
+ "notice_no": "국토교통부고시 제2025-623호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "포항흥해",
+   "block": null,
+   "project_name": "포항흥해 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 포항시 북구 흥해읍 학성리 229번지 일원",
+    "after": "경상북도 포항시 북구 흥해읍 학성리 229번지 일원",
+    "lines": [
+     16,
+     17,
+     18
+    ],
+    "quote": "경상북도 포항시 북구 흥해읍 가. 대지위치 좌동 학성리 229번지 일원"
+   },
+   "project_area": {
+    "before": 14826.0,
+    "after": 14826.0,
+    "unit": "㎡",
+    "lines": [
+     19,
+     21,
+     23
+    ],
+    "quote": "14,826.00m2 14,826.00m2 (공동주택 12,910m2, 도로 (공동주택 12,879m2, 도로 1,916m2) 1,916m2, 하수도 31m2)",
+    "by_part_before": [
+     {
+      "part": "공동주택",
+      "value": 12910
+     },
+     {
+      "part": "도로",
+      "value": 1916
+     }
+    ],
+    "by_part_after": [
+     {
+      "part": "공동주택",
+      "value": 12879
+     },
+     {
+      "part": "도로",
+      "value": 1916
+     },
+     {
+      "part": "하수도",
+      "value": 31
+     }
+    ]
+   },
+   "site_area": {
+    "before": 12910.0,
+    "after": 12879.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "다. 대지면적 12,910.00m2 12,879.00m2 감 31m2"
+   },
+   "floor_area": {
+    "before": 13094.19,
+    "after": 13094.19,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "라. 연 면 적 13,094.19m2 좌동"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     27,
+     28,
+     29
+    ],
+    "quote": "아파트 3개동(200세대, 지상8~9층) 및 부대시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "other_facts": {
+    "사업기간": "사업승인고시일 ~ 2026년 5월 (변경없음)",
+    "변경내역": "공동주택 부지 일부가 하수도 용지로 변경(대지면적 감 31m2)"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "project_area/site_area",
+    "adopted": "사업면적 14826, 대지면적 12879(기정 12910)",
+    "lines": [
+     19,
+     24
+    ],
+    "quote": "14,826.00m2 12,879.00m2",
+    "old_csv_wrong_because": "기존 CSV의 사업면적 14826은 맞고 자동 파서의 12879는 대지면적 값, 대지면적 12879는 맞음(파서가 공동주택 부분 값을 사업면적으로, 도로 1,916을 대지면적으로 잘못 읽음)"
+   }
+  }
+ ],
+ "notes": "사업면적 14,826는 변경 전후 동일(공동주택+도로 등 합계). 지구단위 붙임은 변경 대상 값 아님."
+}

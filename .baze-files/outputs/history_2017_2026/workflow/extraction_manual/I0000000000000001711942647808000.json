@@ -1,0 +1,265 @@
+{
+ "content_id": "I0000000000000001711942647808000",
+ "notice_no": "국토교통부고시 제2024-180호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "광주선운2",
+   "block": "A-2BL",
+   "project_name": "광주선운2 A-2BL 공공주택 건설사업(국민.영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 광산구 광주선운2 공공주택지구 내 A-2BL",
+    "after": "광주광역시 광산구 광주선운2 공공주택지구 내 A-2BL",
+    "lines": [
+     19,
+     21,
+     23,
+     25
+    ],
+    "quote": "광주광역시 광산구 (영구임대 광주선운2 159세대, 국민임대 LH LH 공공주택지구 내 447세대, 21층 김현준 이한준 A-2BL 이하) 및"
+   },
+   "project_area": {
+    "before": 18887.0,
+    "after": 18887.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "공공주택 건설사업 18,887.00 18,887.00 고시일~ 고시일~"
+   },
+   "site_area": {
+    "before": 18887.0,
+    "after": 18887.0,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "공공주택 건설사업 18,887.00 18,887.00 고시일~ 고시일~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 606,
+    "after": 606,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "after": 159,
+      "before": 159
+     },
+     {
+      "type": "국민임대",
+      "after": 447,
+      "before": 447
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     18,
+     19,
+     21,
+     23
+    ],
+    "quote": "아파트 6개동 광주광역시 광산구 (영구임대 광주선운2 159세대, 국민임대 LH LH 공공주택지구 내 447세대, 21층 김현준 이한준",
+    "computed": true,
+    "computed_from": "159+447"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~'24.03.",
+     "after": "사업승인 고시일~'24.05."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "순천도시첨단",
+   "block": null,
+   "project_name": "순천도시첨단 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 순천시 야흥동 12번지 일원",
+    "after": "전라남도 순천시 야흥동 12번지 일원",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "전라남도 순천시 (행복주택 LH LH ‘17.12∼ ‘17.12∼ 야흥동 12번지 일원 300세대) 및 변창흠 이한준 `24.03 `27.03."
+   },
+   "project_area": {
+    "before": 8000.0,
+    "after": 8000.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "공공주택(행복주택) 8,000.00 8,000.00"
+   },
+   "site_area": {
+    "before": 8000.0,
+    "after": 8000.0,
+    "unit": "㎡",
+    "lines": [
+     30
+    ],
+    "quote": "공공주택(행복주택) 8,000.00 8,000.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 300,
+    "after": 300,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 300,
+      "before": 300
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     27,
+     29,
+     31
+    ],
+    "quote": "아파트 2개동 전라남도 순천시 (행복주택 LH LH ‘17.12∼ ‘17.12∼ 야흥동 12번지 일원 300세대) 및 변창흠 이한준 `24.03 `27.03."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'17.12∼'24.03",
+     "after": "'17.12∼'27.03."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "변창흠",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "울산다운2",
+   "block": "A-7BL",
+   "project_name": "울산다운2 A-7BL 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-7BL",
+    "after": "울산광역시 중구 다운동, 울주군 범서읍 서사리, 척과리 일원 울산다운2 공공주택지구 내 A-7BL",
+    "lines": [
+     34,
+     35,
+     36,
+     38,
+     40,
+     41,
+     42
+    ],
+    "quote": "울산광역시 중구 다운동, 울주군 아파트 4개동 범서읍 서사리, (행복주택, 척과리 일원 20,600.00 20,600.00 영구임대 700세대, 울산다운2 12∼20층) 및 공공주택지구 내 부대복리시설 A-7BL"
+   },
+   "project_area": {
+    "before": 20600.0,
+    "after": 20600.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "척과리 일원 20,600.00 20,600.00 영구임대 700세대,"
+   },
+   "site_area": {
+    "before": 20600.0,
+    "after": 20600.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "척과리 일원 20,600.00 20,600.00 영구임대 700세대,"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 700,
+    "after": 700,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택·영구임대",
+      "after": 700,
+      "grouped": true,
+      "before": 700
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     35,
+     36,
+     38
+    ],
+    "quote": "다운동, 울주군 아파트 4개동 범서읍 서사리, (행복주택, 척과리 일원 20,600.00 20,600.00 영구임대 700세대,"
+   },
+   "housing_types": [
+    "행복주택",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'17.11∼'24.03.",
+     "after": "'17.11∼'26.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 광주선운2 A-2BL 세대수 합계는 유형별 합 159+447로 계산. 울산다운2 A-7BL은 '(행복주택, 영구임대 700세대'로 유형별 구분 없이 합계만 기재."
+}

@@ -1,0 +1,95 @@
+{
+ "content_id": "I0000000000000001695347520434000",
+ "notice_no": "국토교통부고시 제2023-552호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "수서역세권",
+   "block": "A2BL",
+   "project_name": "수서역세권 공공주택지구 내 A2BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 강남구 수서동, 자곡동 일원",
+    "after": "서울특별시 강남구 수서동, 자곡동 일원",
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "quote": "서울특별시 강남구 수서동, 자곡동 일원 좌 동"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 사업면적 없음(대지면적·건축면적만 기재)"
+   },
+   "site_area": {
+    "before": 25519,
+    "after": 25504,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "대지면적(m2) 25,519.00m2 25,504.00m2"
+   },
+   "floor_area": {
+    "before": 73422.52,
+    "after": 73422.52,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "연 면 적(m2) 73,422.52m2 좌 동"
+   },
+   "units": {
+    "before": 1080,
+    "after": 1080,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1080,
+      "after": 1080
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     31,
+     32,
+     33
+    ],
+    "quote": "아파트 10개동(행복주택 1,080호) 좌 동 및 부대.복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "floor_area",
+    "adopted": 73422.52,
+    "lines": [
+     26
+    ],
+    "quote": "연 면 적(m2) 73,422.52m2 좌 동",
+    "old_csv_wrong_because": "기존 CSV 73422.52가 맞음. 자동값 7140.36은 건축면적(다.)을 연면적으로 잘못 읽음."
+   },
+   "other_facts": {
+    "건축면적": {
+     "before": 7145.24,
+     "after": 7140.36
+    },
+    "사업기간": {
+     "before": "2017.12 ~ 2023.12",
+     "after": "2017.12 ~ 2024.06"
+    }
+   }
+  }
+ ],
+ "notes": "연면적 좌동. 별첨 없음."
+}

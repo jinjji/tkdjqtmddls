@@ -1,0 +1,50 @@
+{
+ "content_id": "00000000000000001584339856461000",
+ "notice_no": "국토교통부고시 제2020-275호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "통영안정지구",
+   "block": null,
+   "project_name": "통영안정지구 공공주택건설사업계획(승인고시 정정)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "정정고시로 사업개요 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 사업면적 없음(공공시설 귀속 토지표만 있음)"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 대지면적 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 세대수 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2017-654호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정사항": "별첨3 공공시설 등의 귀속 및 양도 고시 중 무상귀속 기존 공공시설 17필지 면적·누락 필지 추가(합계 2,414㎡)"
+   }
+  }
+ ],
+ "notes": "정정고시: 국토교통부고시 제2017-654호(2017.10.12.) 승인고시 중 무상귀속 공공시설 일부 정정. 사업개요 표가 없어 사업 값은 모두 비움(정상). 토지 지번 표 전체를 읽음."
+}

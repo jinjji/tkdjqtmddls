@@ -1,0 +1,1397 @@
+{
+ "content_id": "00000000000000001597912437628000",
+ "notice_no": "국토교통부고시 제2020-581호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 18,
+ "targets": [
+  {
+   "district_label": "[구]예산군청",
+   "block": null,
+   "project_name": "[구]예산군청 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 예산군 예산읍 예산리 600번지 일원",
+    "after": "충청남도 예산군 예산읍 예산리 600번지 일원",
+    "lines": [
+     27,
+     29,
+     31
+    ],
+    "quote": "[구]예산군청       충청남도 예산군 1    공공주택건설사업       예산읍 예산리       5,119.00    5,119.00 (행복주택)        600번지 일원"
+   },
+   "project_area": {
+    "before": 5119.0,
+    "after": 5119.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "1    공공주택건설사업       예산읍 예산리       5,119.00    5,119.00"
+   },
+   "site_area": {
+    "before": 5119.0,
+    "after": 5119.0,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "1    공공주택건설사업       예산읍 예산리       5,119.00    5,119.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 150,
+      "after": 150
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     28
+    ],
+    "quote": "아파트 2개동(행복주택 150호,    13,892,843    '18.12."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.07",
+    "사업비(천원)": "13,892,843",
+    "주택도시기금(천원)": {
+     "before": 6945000,
+     "after": 7639500,
+     "line": 138,
+     "사업개요표_기재값": "7,639,500"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "울산신정",
+   "block": null,
+   "project_name": "울산신정공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "울산광역시 남구 신정동 599-1",
+    "after": "울산광역시 남구 신정동 599-1",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "울산신정공공주택       울산광역시 남구                                                    15,933,286     ‘18.12. 건설사업(행복주택)      신정동 599-1                                                  (5,093,000)   ~ 22.06."
+   },
+   "project_area": {
+    "before": 1696.2,
+    "after": 1696.2,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "2                                 1,696.20    1,696.20  및 부대복리시설, 어린이집,"
+   },
+   "site_area": {
+    "before": 1696.2,
+    "after": 1696.2,
+    "unit": "㎡",
+    "lines": [
+     34
+    ],
+    "quote": "2                                 1,696.20    1,696.20  및 부대복리시설, 어린이집,"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 101,
+    "after": 101,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 101,
+      "after": 101
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     32
+    ],
+    "quote": "아파트 1개동(행복주택 101호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.06",
+    "사업비(천원)": "15,933,286",
+    "주택도시기금(천원)": {
+     "before": 4630000,
+     "after": 5093000,
+     "line": 139,
+     "사업개요표_기재값": "5,093,000"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "김천평화",
+   "block": null,
+   "project_name": "김천평화 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 김천시 평화동 320-16",
+    "after": "경상북도 김천시 평화동 320-16",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "경상북도 김천시                                                    19,016,054    '18.12. 평화동 320-16                                                  (5,042,070)   ∼‘22.12."
+   },
+   "project_area": {
+    "before": 2309.4,
+    "after": 2309.4,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "3    공공주택건설사업                     2,309.40    2,280.30       및 부대복리시설,"
+   },
+   "site_area": {
+    "before": 2280.3,
+    "after": 2280.3,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "3    공공주택건설사업                     2,309.40    2,280.30       및 부대복리시설,"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 99,
+    "after": 99,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 99,
+      "after": 99
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     38
+    ],
+    "quote": "김천평화                                              아파트 1개동(행복주택 99호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.12",
+    "사업비(천원)": "19,016,054",
+    "주택도시기금(천원)": {
+     "before": 4583700,
+     "after": 5042070,
+     "line": 140,
+     "사업개요표_기재값": "5,042,070"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "목포법원",
+   "block": null,
+   "project_name": "목포법원 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 목포시 용해동 824번지 일원",
+    "after": "전라남도 목포시 용해동 824번지 일원",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "전라남도 목포시                              아파트 2개동(행복주택 400호)    39,668,038     ‘18.07 용해동 824번지 일원                              및 부대복리시설          (18,546,000)   ∼’21.12."
+   },
+   "project_area": {
+    "before": 10852.0,
+    "after": 10852.0,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "4    공공주택(행복주택)                   10,852.00   10,604.00"
+   },
+   "site_area": {
+    "before": 10604.0,
+    "after": 10604.0,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "4    공공주택(행복주택)                   10,852.00   10,604.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 400,
+    "after": 400,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 400,
+      "after": 400
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     45
+    ],
+    "quote": "전라남도 목포시                              아파트 2개동(행복주택 400호)    39,668,038     ‘18.07"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.07~'21.12",
+    "사업비(천원)": "39,668,038",
+    "주택도시기금(천원)": {
+     "before": 18520000,
+     "after": 20372000,
+     "line": 141,
+     "사업개요표_기재값": "18,546,000"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "부산기장",
+   "block": "A3BL",
+   "project_name": "부산기장 A3BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 기장군 부산기장 공공지원민간임대주택 공급촉진지구 A3BL",
+    "after": "부산광역시 기장군 부산기장 공공지원민간임대주택 공급촉진지구 A3BL",
+    "lines": [
+     50,
+     51,
+     52,
+     54,
+     56
+    ],
+    "quote": "부산광역시 기장군 부산기장 A3BL                                              아파트 1개동(행복주택 부산기장                                                      19,932,027    '18.10. 공공지원민간임대주택                                                   (6,620,900)   ∼‘22.07. 공급촉진지구 A3BL"
+   },
+   "project_area": {
+    "before": 3320.0,
+    "after": 3320.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "5    공공주택(행복주택)                   3,320.00    3,320.00    130세대, 지하2층∼지상14층)"
+   },
+   "site_area": {
+    "before": 3320.0,
+    "after": 3320.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "5    공공주택(행복주택)                   3,320.00    3,320.00    130세대, 지하2층∼지상14층)"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 130,
+    "after": 130,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 130,
+      "after": 130
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     51,
+     53
+    ],
+    "quote": "부산기장 A3BL                                              아파트 1개동(행복주택 5    공공주택(행복주택)                   3,320.00    3,320.00    130세대, 지하2층∼지상14층)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.10~'22.07",
+    "사업비(천원)": "19,932,027",
+    "주택도시기금(천원)": {
+     "before": 6019000,
+     "after": 6620900,
+     "line": 147,
+     "사업개요표_기재값": "6,620,900"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "부산연산2",
+   "block": null,
+   "project_name": "부산연산2 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 연제구 연산동 856-3",
+    "after": "부산광역시 연제구 연산동 856-3",
+    "lines": [
+     58,
+     60
+    ],
+    "quote": "부산연산2 공공주택    부산광역시 연제구                                                    35,492,036    '18.12. 건설사업(행복주택)     연산동 856-3                                                   (7,639,500)   ∼‘21.12."
+   },
+   "project_area": {
+    "before": 3086.5,
+    "after": 3086.5,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "6                                 3,086.50    3,086.50      150세대, 9∼15층) 및"
+   },
+   "site_area": {
+    "before": 3086.5,
+    "after": 3086.5,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "6                                 3,086.50    3,086.50      150세대, 9∼15층) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 150,
+      "after": 150
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     57,
+     59
+    ],
+    "quote": "아파트 1개동(행복주택 6                                 3,086.50    3,086.50      150세대, 9∼15층) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.12",
+    "사업비(천원)": "35,492,036",
+    "주택도시기금(천원)": {
+     "before": 6945000,
+     "after": 7639500,
+     "line": 148,
+     "사업개요표_기재값": "7,639,500"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "영광단주",
+   "block": null,
+   "project_name": "영광단주 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 영광군 영광읍 단주리 392-1번지 일원",
+    "after": "전라남도 영광군 영광읍 단주리 392-1번지 일원",
+    "lines": [
+     66,
+     68,
+     70
+    ],
+    "quote": "영광단주         전라남도 영광군                                     아파트 2개동(행복주택 7     공공주택건설사업         영광읍 단주리           8,528.00    8,201.00      300세대, 15층 이하) 및 (행복주택)        392-1번지 일원                                       부대·복리시설"
+   },
+   "project_area": {
+    "before": 8528.0,
+    "after": 8528.0,
+    "unit": "㎡",
+    "lines": [
+     68
+    ],
+    "quote": "7     공공주택건설사업         영광읍 단주리           8,528.00    8,201.00      300세대, 15층 이하) 및"
+   },
+   "site_area": {
+    "before": 8201.0,
+    "after": 8201.0,
+    "unit": "㎡",
+    "lines": [
+     68
+    ],
+    "quote": "7     공공주택건설사업         영광읍 단주리           8,528.00    8,201.00      300세대, 15층 이하) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 300,
+    "after": 300,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 300,
+      "after": 300
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     66,
+     68
+    ],
+    "quote": "영광단주         전라남도 영광군                                     아파트 2개동(행복주택 7     공공주택건설사업         영광읍 단주리           8,528.00    8,201.00      300세대, 15층 이하) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.12",
+    "사업비(천원)": "32,582,771",
+    "주택도시기금(천원)": {
+     "before": 13890000,
+     "after": 15279000,
+     "line": 149,
+     "사업개요표_기재값": "15,279,000"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "완주삼례",
+   "block": "A-1BL",
+   "project_name": "완주삼례 A-1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라북도 완주군 삼례읍 삼례리 1688-5번지 일원",
+    "after": "전라북도 완주군 삼례읍 삼례리 1688-5번지 일원",
+    "lines": [
+     71,
+     73,
+     75
+    ],
+    "quote": "완주삼례 A-1BL     전라북도 완주군 8     공공주택(행복주택)       삼례읍 삼례리           13,099.60   12,952.51 건설사업         1688-5번지 일원"
+   },
+   "project_area": {
+    "before": 13099.6,
+    "after": 13099.6,
+    "unit": "㎡",
+    "lines": [
+     73
+    ],
+    "quote": "8     공공주택(행복주택)       삼례읍 삼례리           13,099.60   12,952.51"
+   },
+   "site_area": {
+    "before": 12952.51,
+    "after": 12952.51,
+    "unit": "㎡",
+    "lines": [
+     73
+    ],
+    "quote": "8     공공주택(행복주택)       삼례읍 삼례리           13,099.60   12,952.51"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 300,
+    "after": 300,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 300,
+      "after": 300
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     72
+    ],
+    "quote": "아파트 2개동(행복주택 300호,    27,216,682     ‘18.12"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'23.06",
+    "사업비(천원)": "27,216,682",
+    "주택도시기금(천원)": {
+     "before": 13890000,
+     "after": 15279000,
+     "line": 150,
+     "사업개요표_기재값": "15,279,000"
+    },
+    "사업기간": {
+     "before": "'18.12~'22.12.",
+     "after": "'18.12~'23.06.",
+     "line": 168
+    },
+    "변경내역": "사업비(주택도시기금) 증액, 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "전주1산단",
+   "block": null,
+   "project_name": "전주1산단 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라북도 전주시 덕진구 팔복동1가 333-35",
+    "after": "전라북도 전주시 덕진구 팔복동1가 333-35",
+    "lines": [
+     76,
+     78,
+     80
+    ],
+    "quote": "전주1산단        전라북도 전주시 9     공공주택건설사업       덕진구 팔복동1가           13,000.00   13,000.00 (행복주택)         333-35"
+   },
+   "project_area": {
+    "before": 13000.0,
+    "after": 13000.0,
+    "unit": "㎡",
+    "lines": [
+     78
+    ],
+    "quote": "9     공공주택건설사업       덕진구 팔복동1가           13,000.00   13,000.00"
+   },
+   "site_area": {
+    "before": 13000.0,
+    "after": 13000.0,
+    "unit": "㎡",
+    "lines": [
+     78
+    ],
+    "quote": "9     공공주택건설사업       덕진구 팔복동1가           13,000.00   13,000.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 601,
+    "after": 601,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 601,
+      "after": 601
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     77
+    ],
+    "quote": "아파트 3개동(행복주택 601호,    58,417,449    '18.12."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.06",
+    "사업비(천원)": "58,417,449",
+    "주택도시기금(천원)": {
+     "before": 27826300,
+     "after": 30608930,
+     "line": 151,
+     "사업개요표_기재값": "30,608,930"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "포항중앙",
+   "block": null,
+   "project_name": "포항중앙 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 포항시 북구 동빈1가 90일원",
+    "after": "경상북도 포항시 북구 동빈1가 90일원",
+    "lines": [
+     82,
+     84
+    ],
+    "quote": "경상북도 포항시                                                         13,371,308     '18.12. 북구 동빈1가 90일원                                                      (6,111,600)    ∼‘21.12."
+   },
+   "project_area": {
+    "before": 2780.0,
+    "after": 2780.0,
+    "unit": "㎡",
+    "lines": [
+     83
+    ],
+    "quote": "10    공공주택건설사업                           2,780.00    2,780.00    및 부대복리시설,"
+   },
+   "site_area": {
+    "before": 2780.0,
+    "after": 2780.0,
+    "unit": "㎡",
+    "lines": [
+     83
+    ],
+    "quote": "10    공공주택건설사업                           2,780.00    2,780.00    및 부대복리시설,"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     81
+    ],
+    "quote": "포항중앙                                                 아파트 1개동(행복주택 120호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.12",
+    "사업비(천원)": "13,371,308",
+    "주택도시기금(천원)": {
+     "before": 5556000,
+     "after": 6111600,
+     "line": 152,
+     "사업개요표_기재값": "6,111,600"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "완주삼봉",
+   "block": "A-3BL",
+   "project_name": "완주삼봉 A-3BL 아파트 건설공사(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라북도 완주군 완주삼봉 택지개발지구 내 A-3BL",
+    "after": "전라북도 완주군 완주삼봉 택지개발지구 내 A-3BL",
+    "lines": [
+     86,
+     88,
+     90
+    ],
+    "quote": "완주삼봉 A-3BL     전라북도 완주군                                     아파트 3개동(행복주택 11     아파트 건설공사     완주삼봉 택지개발지구 12,316.00            12,316.00     450세대, 20층이하) 및 (행복주택)         내 A-3BL                                        부대.복리시설"
+   },
+   "project_area": {
+    "before": 12316.0,
+    "after": 12316.0,
+    "unit": "㎡",
+    "lines": [
+     88
+    ],
+    "quote": "11     아파트 건설공사     완주삼봉 택지개발지구 12,316.00            12,316.00     450세대, 20층이하) 및"
+   },
+   "site_area": {
+    "before": 12316.0,
+    "after": 12316.0,
+    "unit": "㎡",
+    "lines": [
+     88
+    ],
+    "quote": "11     아파트 건설공사     완주삼봉 택지개발지구 12,316.00            12,316.00     450세대, 20층이하) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 450,
+    "after": 450,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 450,
+      "after": 450
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     86,
+     88
+    ],
+    "quote": "완주삼봉 A-3BL     전라북도 완주군                                     아파트 3개동(행복주택 11     아파트 건설공사     완주삼봉 택지개발지구 12,316.00            12,316.00     450세대, 20층이하) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.11~'21.12",
+    "사업비(천원)": "56,252,538",
+    "주택도시기금(천원)": {
+     "before": 21460500,
+     "after": 23606550,
+     "line": 153,
+     "사업개요표_기재값": "23,606,550"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "안양명학",
+   "block": null,
+   "project_name": "안양명학 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 안양시 만안구 안양동 1287-2 외 1필지",
+    "after": "경기도 안양시 만안구 안양동 1287-2 외 1필지",
+    "lines": [
+     91,
+     93,
+     95
+    ],
+    "quote": "경기도 안양시 만안구                                   행복주택 1개동(연립주택 12                   안양동 1287-2 외        2,652.13    2,652.13    24세대, 4층), 지역자치센터, 1필지                                            공영주차장"
+   },
+   "project_area": {
+    "before": 2652.13,
+    "after": 2652.13,
+    "unit": "㎡",
+    "lines": [
+     93
+    ],
+    "quote": "12                   안양동 1287-2 외        2,652.13    2,652.13    24세대, 4층), 지역자치센터,"
+   },
+   "site_area": {
+    "before": 2652.13,
+    "after": 2652.13,
+    "unit": "㎡",
+    "lines": [
+     93
+    ],
+    "quote": "12                   안양동 1287-2 외        2,652.13    2,652.13    24세대, 4층), 지역자치센터,"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 24,
+    "after": 24,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 24,
+      "after": 24
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     91,
+     93
+    ],
+    "quote": "경기도 안양시 만안구                                   행복주택 1개동(연립주택 12                   안양동 1287-2 외        2,652.13    2,652.13    24세대, 4층), 지역자치센터,"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'22.02",
+    "사업비(천원)": "15,283,508",
+    "주택도시기금(천원)": {
+     "before": 1144560,
+     "after": 1259016,
+     "line": 154,
+     "사업개요표_기재값": "1,259,016"
+    },
+    "사업기간": {
+     "before": "'19.12~'21.09.",
+     "after": "'19.12~'22.02.",
+     "line": 169
+    },
+    "변경내역": "사업비(주택도시기금) 증액, 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "남양주 금곡.양정",
+   "block": null,
+   "project_name": "남양주 금곡.양정 행정복지센터 복합개발(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 남양주시 금곡동 687-16 일원",
+    "after": "경기도 남양주시 금곡동 687-16 일원",
+    "lines": [
+     97,
+     99
+    ],
+    "quote": "경기도 남양주시                                                          52,994,071    '19.12. 금곡동 687-16 일원                                                     (18,465,568)   ∼‘22.06."
+   },
+   "project_area": {
+    "before": 13520.7,
+    "after": 13520.7,
+    "unit": "㎡",
+    "lines": [
+     98
+    ],
+    "quote": "13     행정복지센터                            13,520.70   7,859.00       352세대, 9층) 및"
+   },
+   "site_area": {
+    "before": 7859.0,
+    "after": 7859.0,
+    "unit": "㎡",
+    "lines": [
+     98
+    ],
+    "quote": "13     행정복지센터                            13,520.70   7,859.00       352세대, 9층) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 352,
+    "after": 352,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 352,
+      "after": 352
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     96,
+     98
+    ],
+    "quote": "남양주 금곡.양정                                                    아파트 1개동(행복주택 13     행정복지센터                            13,520.70   7,859.00       352세대, 9층) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'22.06",
+    "사업비(천원)": "52,994,071",
+    "주택도시기금(천원)": {
+     "before": 16786880,
+     "after": 18465568,
+     "line": 155,
+     "사업개요표_기재값": "18,465,568"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "제주일도2",
+   "block": null,
+   "project_name": "제주일도2 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "제주특별자치도 제주시 일도이동 161번지 외 3필지",
+    "after": "제주특별자치도 제주시 일도이동 161번지 외 3필지",
+    "lines": [
+     101,
+     103,
+     105
+    ],
+    "quote": "제주특별자치도 제주시                                    아파트 1개동(행복주택 14                  일도이동 161번지 외 2,917.40            2,917.40      120세대, 5~10층) 및 3필지                                       부대・복리시설, 공공청사"
+   },
+   "project_area": {
+    "before": 2917.4,
+    "after": 2917.4,
+    "unit": "㎡",
+    "lines": [
+     103
+    ],
+    "quote": "14                  일도이동 161번지 외 2,917.40            2,917.40      120세대, 5~10층) 및"
+   },
+   "site_area": {
+    "before": 2917.4,
+    "after": 2917.4,
+    "unit": "㎡",
+    "lines": [
+     103
+    ],
+    "quote": "14                  일도이동 161번지 외 2,917.40            2,917.40      120세대, 5~10층) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     101,
+     103
+    ],
+    "quote": "제주특별자치도 제주시                                    아파트 1개동(행복주택 14                  일도이동 161번지 외 2,917.40            2,917.40      120세대, 5~10층) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.01",
+    "사업비(천원)": "28,166,026",
+    "주택도시기금(천원)": {
+     "before": 5556000,
+     "after": 6111600,
+     "line": 156,
+     "사업개요표_기재값": "6,111,600"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "동탄첨단",
+   "block": "지원6-2BL",
+   "project_name": "동탄첨단 지원6-2BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
+    "after": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
+    "lines": [
+     106,
+     108,
+     110,
+     112
+    ],
+    "quote": "경기도 화성시                                     오피스텔 1개동(행복주택 화성동탄(2)                                    280세대, 18층 이하) 및    103,530,977    '18.12. 택지개발사업 지구내                                    부대‧복리시설, 문화 및       (14,260,400)   ∼‘22.06. 지원6-2BL                                      집회시설, 산업시설"
+   },
+   "project_area": {
+    "before": 10753.0,
+    "after": 10753.0,
+    "unit": "㎡",
+    "lines": [
+     109
+    ],
+    "quote": "15    공공주택건설사업                           10,753.00   10,753.00"
+   },
+   "site_area": {
+    "before": 10753.0,
+    "after": 10753.0,
+    "unit": "㎡",
+    "lines": [
+     109
+    ],
+    "quote": "15    공공주택건설사업                           10,753.00   10,753.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 280,
+    "after": 280,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 280,
+      "after": 280
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     106,
+     108
+    ],
+    "quote": "경기도 화성시                                     오피스텔 1개동(행복주택 화성동탄(2)                                    280세대, 18층 이하) 및    103,530,977    '18.12."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'22.06",
+    "사업비(천원)": "103,530,977",
+    "주택도시기금(천원)": {
+     "before": 12964000,
+     "after": 14260400,
+     "line": 157,
+     "사업개요표_기재값": "14,260,400"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "인천논현4",
+   "block": "16BL",
+   "project_name": "인천논현4 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천시 남동구 논현동 588-2번지 논현2 택지개발사업지구 내 16BL",
+    "after": "인천시 남동구 논현동 588-2번지 논현2 택지개발사업지구 내 16BL",
+    "lines": [
+     113,
+     115,
+     117,
+     119
+    ],
+    "quote": "인천시 남동구 논현동 인천논현4 행복주택     588-2번지 논현2                                                       43,547,932    ‘18.12 건설사업        택지개발사업지구 내                                                        (12,121,340)   ∼‘21.12 16BL"
+   },
+   "project_area": {
+    "before": 11118.8,
+    "after": 11118.8,
+    "unit": "㎡",
+    "lines": [
+     116
+    ],
+    "quote": "16                               11,118.80           11,118.80      238세대, 6층) 및"
+   },
+   "site_area": {
+    "before": 11118.8,
+    "after": 11118.8,
+    "unit": "㎡",
+    "lines": [
+     116
+    ],
+    "quote": "16                               11,118.80           11,118.80      238세대, 6층) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 238,
+    "after": 238,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 238,
+      "after": 238
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     114,
+     116
+    ],
+    "quote": "아파트 2개동(행복주택 16                               11,118.80           11,118.80      238세대, 6층) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.12~'21.12",
+    "사업비(천원)": "43,547,932",
+    "주택도시기금(천원)": {
+     "before": 11019400,
+     "after": 12121340,
+     "line": 158,
+     "사업개요표_기재값": "12,121,340"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "대전도안3",
+   "block": null,
+   "project_name": "대전도안3 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대전광역시 유성구 용계동 673-4~7",
+    "after": "대전광역시 유성구 용계동 673-4~7",
+    "lines": [
+     121,
+     123
+    ],
+    "quote": "대전광역시 유성구                                   아파트 3개동(행복주택 360호,    72,784,408    '18.11. 용계동 673-4~7                                 12~18층) 및 부대·복리시설   (18,334,800)   ∼‘21.12."
+   },
+   "project_area": {
+    "before": 11910.6,
+    "after": 11910.6,
+    "unit": "㎡",
+    "lines": [
+     122
+    ],
+    "quote": "17    공공주택건설사업                           11,910.60   11,910.60"
+   },
+   "site_area": {
+    "before": 11910.6,
+    "after": 11910.6,
+    "unit": "㎡",
+    "lines": [
+     122
+    ],
+    "quote": "17    공공주택건설사업                           11,910.60   11,910.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 360,
+    "after": 360,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 360,
+      "after": 360
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     121
+    ],
+    "quote": "대전광역시 유성구                                   아파트 3개동(행복주택 360호,    72,784,408    '18.11."
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'18.11~'21.12",
+    "사업비(천원)": "72,784,408",
+    "주택도시기금(천원)": {
+     "before": 16668000,
+     "after": 18334800,
+     "line": 159,
+     "사업개요표_기재값": "18,334,800"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  },
+  {
+   "district_label": "강릉유천",
+   "block": "C-6BL",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 강릉시 강릉유천 택지개발사업지구 내 C-6BL",
+    "after": "강원도 강릉시 강릉유천 택지개발사업지구 내 C-6BL",
+    "lines": [
+     125,
+     126,
+     127,
+     129,
+     131
+    ],
+    "quote": "강원도 강릉시 강릉유천 C-6BL                                                     아파트 1개동(행복주택 강릉유천                                                                 26,986,269    '19.12. 택지개발사업지구 내                                                             (11,803,275)   ∼‘21.12. C-6BL"
+   },
+   "project_area": {
+    "before": 3714.0,
+    "after": 3714.0,
+    "unit": "㎡",
+    "lines": [
+     128
+    ],
+    "quote": "18 공공주택건설사업(행복                           3,714.00    3,714.00      225세대, 7층 이하) 및"
+   },
+   "site_area": {
+    "before": 3714.0,
+    "after": 3714.0,
+    "unit": "㎡",
+    "lines": [
+     128
+    ],
+    "quote": "18 공공주택건설사업(행복                           3,714.00    3,714.00      225세대, 7층 이하) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 225,
+    "after": 225,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 225,
+      "after": 225
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     126,
+     128
+    ],
+    "quote": "강릉유천 C-6BL                                                     아파트 1개동(행복주택 18 공공주택건설사업(행복                           3,714.00    3,714.00      225세대, 7층 이하) 및"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간(변경 후 표기)": "'19.12~'21.12",
+    "사업비(천원)": "26,986,269",
+    "주택도시기금(천원)": {
+     "before": 10730250,
+     "after": 11803275,
+     "line": 160,
+     "사업개요표_기재값": "11,803,275"
+    },
+    "변경내역": "사업비(주택도시기금) 증액"
+   }
+  }
+ ],
+ "notes": "변경승인(사업비 중 주택도시기금 증액 18개 블록, 사업기간 변경 2개 블록). 사업개요 표에는 면적·사업규모·사업기간이 변경 후 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. 사업개요 표의 사업기간은 변경 후 값이며, 완주삼례 A-1BL과 안양명학은 '2. 사업기간 변경' 표(168~169행)의 기정/변경을 other_facts에 적음. 주택도시기금 기정/변경은 '1. 사업비(주택도시기금) 변경' 표(138~160행)에서 연번으로 대응. 세대수 단위는 블록마다 원문(세대/호)대로 적음. 제목의 18개 블록과 본문 대상 수 18이 일치. 울산신정: 사업규모는 아파트 1개동(행복주택 101호) 및 부대복리시설, 어린이집, 공용주차장, 공공도서관 목포법원: 사업개요 표의 기금 칸은 (18,546,000)이나 변경내역 표(141행)의 변경 기금은 20,372,000으로 서로 다름. other_facts에는 변경내역 표 값을 적고 표 기재값을 함께 둠 안양명학: 사업규모는 행복주택 1개동(연립주택 24세대, 4층), 지역자치센터, 공영주차장 남양주 금곡.양정: 사업규모는 아파트 1개동(행복주택 352세대) 및 부대복리시설, 공공청사 동탄첨단 지원6-2BL: 사업규모는 오피스텔 1개동(행복주택 280세대) 및 부대복리시설, 문화 및 집회시설, 산업시설"
+}

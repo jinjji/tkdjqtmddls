@@ -1,0 +1,31 @@
+{
+ "district_label": "오산청호",
+ "rows": [
+  {
+   "content_id": "00000000000000001488260177888000",
+   "notice_no": "국토교통부고시 제2017-118호",
+   "date": "2017-03-03",
+   "event_type": "변경승인",
+   "district_label": "오산청호",
+   "block": "2BL",
+   "project_name": "산청호 2BL 공공주택(행 주택)건설사업 오                               복",
+   "project_discriminator": "",
+   "location": "좌동",
+   "units_before": "",
+   "units_after": "",
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 11939.3,
+   "project_area_after": 11939.3,
+   "site_area_before": 11939.3,
+   "site_area_after": 11939.3,
+   "floor_area_before": 25088.65,
+   "floor_area_after": 25233.67
+  }
+ ]
+}

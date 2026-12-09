@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001731396420719000",
+ "notice_no": "국토교통부고시 제2024-617호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "충북혁신 클러스터",
+   "block": "클러스터용지 14-5",
+   "project_name": "공공주택건설 사업계획 변경승인 (충북혁신 클러스터)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "충북 음성군 맹동면 동성리 535번지 일원 (클러스터용지 14-5)",
+    "after": "충북 음성군 맹동면 동성리 535번지 일원 (클러스터용지 14-5)",
+    "lines": [
+     11,
+     12,
+     13
+    ],
+    "quote": "충북 음성군 맹동면 동성리 535번지 일원 (클러스터용지 14-5)"
+   },
+   "project_area": {
+    "before": 10000000,
+    "after": 10000,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "사업면적(m2) 10,000,000 10,000.00"
+   },
+   "site_area": {
+    "before": 10000000,
+    "after": 10000,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "대지면적(m2) 10,000,000 10,000.00"
+   },
+   "floor_area": {
+    "before": 24677.28,
+    "after": 24677.28,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "연 면 적(m2) 24,677.28 해당없음"
+   },
+   "units": {
+    "before": 300,
+    "after": 300,
+    "unit": "세대",
+    "by_type": [],
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "아파트 2개동 (300세대, 지하2~지상10층) 해당없음",
+    "buildings_before": 2,
+    "buildings_after": 2
+   },
+   "housing_types": [
+    "아파트"
+   ],
+   "prior_notice_no": "국토교통부고시 제2024-604호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "project_area",
+    "adopted": 10000,
+    "lines": [
+     14
+    ],
+    "quote": "사업면적(m2) 10,000,000 10,000.00",
+    "old_csv_wrong_because": "기존 CSV 10000은 정정사항 값과 일치. 자동값 10000000은 관보내용(오류) 열 값을 읽은 것. 대지면적도 동일(10000 채택)"
+   }
+  }
+ ],
+ "notes": "정정고시: 관보내용(오류) 10,000,000 을 정정사항 10,000.00 으로 정정. before=관보내용, after=정정사항. 해당없음 항목은 before=after로 기재. 연면적·세대수는 정정 대상 아님. 대지면적도 같은 이유로 정정값 10000 채택(project_area 해결과 동일)."
+}

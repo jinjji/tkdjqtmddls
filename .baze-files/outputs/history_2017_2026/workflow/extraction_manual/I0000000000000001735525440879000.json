@@ -1,0 +1,93 @@
+{
+ "content_id": "I0000000000000001735525440879000",
+ "notice_no": "국토교통부고시 제2024-1043호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "청원오창",
+   "block": "2BL",
+   "project_name": "청원오창(2BL) 공공주택(분양전환공공임대, 공공분양주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "충청북도 청주시 청원구 오창읍 장대리 357-4번지 일원 청원오창 2BL",
+    "lines": [
+     16
+    ],
+    "quote": "대 지 위 치 : 충청북도 청주시 청원구 오창읍 장대리 357-4번지 일원 청원오창 2BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 39305.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "사 업 면 적 : 39,305.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 34761.9,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 면 적 : 34,761.90m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 111539.26,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "연   면   적 : 111,539.26m2"
+   },
+   "units": {
+    "before": null,
+    "after": 760,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "분양전환공공임대, 공공분양",
+      "before": null,
+      "after": 760,
+      "grouped": true
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 9,
+    "lines": [
+     20
+    ],
+    "quote": "아파트 9개동(분양전환공공임대, 공공분양 760세대, 지하3층~지상29층)"
+   },
+   "housing_types": [
+    "분양전환공공임대",
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "project_area",
+    "adopted": 39305.0,
+    "lines": [
+     17
+    ],
+    "quote": "사 업 면 적 : 39,305.00m2",
+    "old_csv_wrong_because": "기존 CSV 값이 본문과 일치. 자동값 1.0이 오파싱"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2028. 12."
+    }
+   }
+  }
+ ],
+ "notes": "사업개요 전부 확인. 붙임 토지명세표·도시관리계획은 키워드로만 확인. 사업기간: 사업승인 고시일 ~ 2028. 12."
+}

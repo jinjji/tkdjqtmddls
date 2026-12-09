@@ -1,0 +1,31 @@
+{
+ "district_label": "대구금호",
+ "rows": [
+  {
+   "content_id": "00000000000000001537347811038000",
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "event_type": "변경승인",
+   "district_label": "대구금호",
+   "block": "B-1BL",
+   "project_name": "대구금호 택지개발사업지구 내 B-1BL 공공주택건설사업(공공임대리츠)",
+   "project_discriminator": "",
+   "location": "대구광역시 북구 사수동 803번지 금호 택지개발사업지구 내 B-1BL",
+   "units_before": 904,
+   "units_after": 904,
+   "units_by_type": "공공임대리츠 904",
+   "housing_types": "공공임대리츠",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 47461.3,
+   "project_area_after": 47461.3,
+   "site_area_before": 47461.3,
+   "site_area_after": 47461.3,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

@@ -4,24 +4,99 @@
  "date": "2017-05-22",
  "type": "변경승인",
  "title": "국토교통부고시제2017-307호(화성봉담2 A-1블럭 공공주택건설사업계획 변경 승인)",
- "text_source": "data/pdf_text/00000000000000001495091642954000.txt",
- "status": "overview_not_parsed",
- "reasons": [
-  "3. 사업개요 표/항목을 읽지 못함"
- ],
+ "text_source": "data/pdf_text_supplement/00000000000000001495091642954000.txt",
+ "status": "ok",
+ "reasons": [],
  "targets": [
   {
-   "project_name": null,
+   "project_name": "화성봉담2 A-1블럭 공공주택건설사업",
    "blocks": [
     "A-1"
    ],
-   "name_line": null
+   "name_line": 11,
+   "location": {
+    "before": "대지위치",
+    "after": null,
+    "lines": [
+     21
+    ]
+   },
+   "project_area": {
+    "before": 2.0,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "사업면적(m2)",
+    "after_raw": null,
+    "note": "57,477.00 41,745.00 감 15,732.00",
+    "lines": [
+     22
+    ]
+   },
+   "site_area": {
+    "before": 2.0,
+    "after": null,
+    "after_kind": "empty",
+    "before_raw": "대지면적(m2)",
+    "after_raw": null,
+    "note": "57,477.00 41,745.00 감 15,732.00",
+    "lines": [
+     23
+    ]
+   },
+   "floor_area": {
+    "before": null,
+    "after": 2.0,
+    "after_kind": "value",
+    "before_raw": null,
+    "after_raw": "면 적(m2)",
+    "note": "115,285.05 102,712.85 감 12,572.20",
+    "lines": [
+     24
+    ]
+   },
+   "scale": {
+    "lines": [
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "note": "및부대.복리시설 및부대.복리시설 -",
+    "after": null,
+    "before": {
+     "units_total": 809,
+     "units_total_method": "bare",
+     "unit_pairs": [],
+     "unit_bare": [
+      {
+       "count": 809,
+       "unit": "세대",
+       "raw": "809세대"
+      },
+      {
+       "count": 898,
+       "unit": "세대",
+       "raw": "898세대"
+      }
+     ],
+     "housing_types": [],
+     "buildings": 13,
+     "raw": "아파트13개동(809세대, 아파트7개동(898세대,"
+    }
+   },
+   "table_columns": [
+    "label",
+    "before",
+    "after",
+    "note"
+   ]
   }
  ],
  "section": "header",
  "section_lines": [
-  39,
-  46
+  5,
+  35
  ],
- "mode": null
+ "mode": "table"
 }

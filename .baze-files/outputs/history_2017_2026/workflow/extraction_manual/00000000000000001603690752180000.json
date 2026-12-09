@@ -1,0 +1,106 @@
+{
+ "content_id": "00000000000000001603690752180000",
+ "notice_no": "국토교통부고시 제2020-754호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강화온수",
+   "block": "1BL",
+   "project_name": "강화온수 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 강화군 길상면 온수리 30-1번지 일원",
+    "after": "인천광역시 강화군 길상면 온수리 30-1번지 일원",
+    "lines": [
+     13
+    ],
+    "quote": "ᄋ 대 지 위 치 : 인천광역시 강화군 길상면 온수리 30-1번지 일원"
+   },
+   "project_area": {
+    "before": 9900,
+    "after": 9851,
+    "unit": "㎡",
+    "lines": [
+     14
+    ],
+    "quote": "ᄋ 사 업 면 적 : 기정 – 9,900m2 / 변경 - 9,851m2"
+   },
+   "site_area": {
+    "before": 9900,
+    "after": 9851,
+    "unit": "㎡",
+    "lines": [
+     15
+    ],
+    "quote": "ᄋ 대 지 면 적 : 기정 – 9,900m2 / 변경 - 9,851m2"
+   },
+   "floor_area": {
+    "before": 7286.85,
+    "after": 7547.59,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "ᄋ 연      면     적 : 기정 - 7,286.85m2 / 변경 - 7,547.59m2"
+   },
+   "units": {
+    "before": 140,
+    "after": 140,
+    "unit": "세대",
+    "lines": [
+     17
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 3개동(140세대, 3~8층) 및 부대.복리시설",
+    "by_type": [],
+    "buildings_before": 3,
+    "buildings_after": 3
+   },
+   "housing_types": [
+    "마을정비형 공공주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": [
+    {
+     "field": "project_area",
+     "adopted": 9851,
+     "lines": [
+      14
+     ],
+     "quote": "ᄋ 사 업 면 적 : 기정 – 9,900m2 / 변경 - 9,851m2",
+     "old_csv_wrong_because": "자동값 9900은 기정 값을 읽은 것; 변경 값 9851이 맞아 기존 CSV 정상"
+    },
+    {
+     "field": "site_area",
+     "adopted": 9851,
+     "lines": [
+      15
+     ],
+     "quote": "ᄋ 대 지 면 적 : 기정 – 9,900m2 / 변경 - 9,851m2",
+     "old_csv_wrong_because": "자동값 9900은 기정 값; 기존 CSV 정상"
+    },
+    {
+     "field": "floor_area",
+     "adopted": 7547.59,
+     "lines": [
+      16
+     ],
+     "quote": "ᄋ 연      면     적 : 기정 - 7,286.85m2 / 변경 - 7,547.59m2",
+     "old_csv_wrong_because": "자동값 7286.85는 기정 값; 기존 CSV 정상"
+    }
+   ],
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2021. 09.",
+     "after": "사업승인 고시일 ~ 2023. 12."
+    },
+    "사업비": "18,157,237천원"
+   }
+  }
+ ],
+ "notes": "제목은 사업계획 승인이나 본문에 기정/변경 값이 있어 변경승인으로 분류(메타 type은 최초승인). 블록 1BL은 별첨 지구단위계획 표(줄 374)에 기재. 세대수는 변경 후 140만 기재, 기정 세대수 별도 기재 없어 동일값. 별첨(토지명세) 키워드로만 확인, 사업개요는 모두 읽음."
+}

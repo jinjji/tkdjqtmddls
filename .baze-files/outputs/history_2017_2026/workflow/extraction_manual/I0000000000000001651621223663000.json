@@ -1,0 +1,619 @@
+{
+ "content_id": "I0000000000000001651621223663000",
+ "notice_no": "국토교통부고시 제2022-245호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 8,
+ "targets": [
+  {
+   "district_label": "고양지축",
+   "block": "A-1BL",
+   "project_name": "고양지축 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 A-1BL",
+    "after": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 A-1BL",
+    "lines": [
+     16,
+     17,
+     18
+    ],
+    "quote": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 32389.0,
+    "after": 32389.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "32,389.00"
+   },
+   "site_area": {
+    "before": 32389.0,
+    "after": 32389.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "32,389.00 32,389.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 750,
+    "after": 750,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 750,
+      "after": 750
+     }
+    ],
+    "buildings_before": 9,
+    "buildings_after": 9,
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "아파트 9개동 (신혼희망타운 750호)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "2018.11.∼2022.08.",
+     "after": "2018.11.∼2023.01."
+    }
+   }
+  },
+  {
+   "district_label": "고양지축",
+   "block": "A-2BL",
+   "project_name": "고양지축 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 A-2BL",
+    "after": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 A-2BL",
+    "lines": [
+     20,
+     21,
+     22
+    ],
+    "quote": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 A-2BL"
+   },
+   "project_area": {
+    "before": 25585.0,
+    "after": 25585.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "25,585.00"
+   },
+   "site_area": {
+    "before": 25585.0,
+    "after": 25585.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "25,585.00 25,585.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 583,
+    "after": 583,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 583,
+      "after": 583
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "아파트 10개동 (신혼희망타운 583호)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "2018.12.∼2023.05.",
+     "after": "2018.12.∼2023.10."
+    }
+   }
+  },
+  {
+   "district_label": "고양지축",
+   "block": "B-1BL",
+   "project_name": "고양지축 B-1BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 B-1BL",
+    "after": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 B-1BL",
+    "lines": [
+     24,
+     26,
+     28
+    ],
+    "quote": "경기도 고양시 덕양구 지축동 일원 고양지축 공공주택지구 내 B-1BL"
+   },
+   "project_area": {
+    "before": 37891.0,
+    "after": 37891.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "37,891.00"
+   },
+   "site_area": {
+    "before": 37891.0,
+    "after": 37891.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "37,891.00 37,891.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 612,
+    "after": 612,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 612,
+      "after": 612
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "아파트 6개동 (공공분양 612호)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 장충모",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "사업승인고시일∼2023.11.",
+     "after": "사업승인고시일∼2024.06."
+    }
+   }
+  },
+  {
+   "district_label": "시흥장현",
+   "block": "A-9BL",
+   "project_name": "시흥장현 A-9BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 시흥시 장곡동, 장현동 일원 시흥장현공공주택지구 내 A-9BL",
+    "after": "경기도 시흥시 장곡동, 장현동 일원 시흥장현공공주택지구 내 A-9BL",
+    "lines": [
+     30,
+     32,
+     34,
+     36
+    ],
+    "quote": "경기도 시흥시 장곡동, 장현동 일원 시흥장현공공주택지구 내 A-9BL"
+   },
+   "project_area": {
+    "before": 64268.0,
+    "after": 64268.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "64,268.00"
+   },
+   "site_area": {
+    "before": 64268.0,
+    "after": 64268.0,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "64,268.00 64,268.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1232,
+    "after": 1232,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 1232,
+      "after": 1232
+     }
+    ],
+    "buildings_before": 15,
+    "buildings_after": 15,
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "아파트 15개동 (신혼희망타운 1,232호)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "사업승인고시일∼2023.04.",
+     "after": "사업승인고시일∼2023.09."
+    }
+   }
+  },
+  {
+   "district_label": "시흥장현",
+   "block": "A-12BL",
+   "project_name": "시흥장현 A-12BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 시흥시 장곡동, 장현동 일원 시흥장현 공공주택지구 내 A-12BL",
+    "after": "경기도 시흥시 장곡동, 장현동 일원 시흥장현 공공주택지구 내 A-12BL",
+    "lines": [
+     37,
+     39,
+     41,
+     43
+    ],
+    "quote": "경기도 시흥시 장곡동, 장현동 일원 시흥장현 공공주택지구 내 A-12BL"
+   },
+   "project_area": {
+    "before": 19475.0,
+    "after": 19475.0,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "19,475.00"
+   },
+   "site_area": {
+    "before": 19475.0,
+    "after": 19475.0,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "19,475.00 19,475.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 413,
+    "after": 413,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 413,
+      "after": 413
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "아파트 7개동 (신혼희망타운 413호)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "2019.11.∼2022.08.",
+     "after": "2019.11.∼2023.03."
+    }
+   }
+  },
+  {
+   "district_label": "파주와동",
+   "block": "A-1BL",
+   "project_name": "파주와동 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "파주와동 공공지원 민간임대주택 공급촉진지구 내 A-1BL",
+    "after": "파주와동 공공지원 민간임대주택 공급촉진지구 내 A-1BL",
+    "lines": [
+     45,
+     47,
+     49
+    ],
+    "quote": "파주와동 공공지원 민간임대주택 공급촉진지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 13657.2,
+    "after": 13657.2,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "13,657.20"
+   },
+   "site_area": {
+    "before": 13415.86,
+    "after": 13415.86,
+    "unit": "㎡",
+    "lines": [
+     47
+    ],
+    "quote": "13,657.20 13,415.86"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 434,
+    "after": 434,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 434,
+      "after": 434
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "아파트 5개동 (신혼희망타운 434호)"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "사업승인고시일∼2022.10.",
+     "after": "사업승인고시일∼2023.10."
+    }
+   }
+  },
+  {
+   "district_label": "파주운정3",
+   "block": "A-16BL",
+   "project_name": "파주운정3 A-16BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 파주시 목동동 일원 파주운정3 공공주택지구 내 A-16BL",
+    "after": "경기도 파주시 목동동 일원 파주운정3 공공주택지구 내 A-16BL",
+    "lines": [
+     52,
+     53,
+     54
+    ],
+    "quote": "경기도 파주시 목동동 일원 파주운정3 공공주택지구 내 A-16BL"
+   },
+   "project_area": {
+    "before": 75397.0,
+    "after": 75397.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "75,397.00"
+   },
+   "site_area": {
+    "before": 75397.0,
+    "after": 75397.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "75,397.00 75,397.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1498,
+    "after": 1498,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": 1498,
+      "after": 1498
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "아파트 13개동 (공공분양 1,498호)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "좌동"
+    },
+    "사업시행기간": {
+     "before": "2020.12.∼2023.08.",
+     "after": "2020.12.∼2024.03."
+    }
+   }
+  },
+  {
+   "district_label": "충남도청(내포)",
+   "block": "RH10-1BL",
+   "project_name": "충남도청(내포) RH10-1BL (행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충남도청이전신도시 개발사업지구 내 RH10-1BL",
+    "after": "충남도청이전신도시 개발사업지구 내 RH10-1BL",
+    "lines": [
+     57,
+     59
+    ],
+    "quote": "충남도청이전신도시 개발사업지구 내 RH10-1BL"
+   },
+   "project_area": {
+    "before": 52128.0,
+    "after": 52128.0,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "52,128.00"
+   },
+   "site_area": {
+    "before": 52128.0,
+    "after": 52128.0,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "52,128.00 52,128.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1400,
+    "after": 1400,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1400,
+      "after": 1400
+     }
+    ],
+    "buildings_before": 14,
+    "buildings_after": 14,
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "아파트 14개동 (행복주택 1,400호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "2019.02.∼2022.05.",
+     "after": "2019.02.∼2022.11."
+    }
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 대상 8개(제목 '8개 블록'과 일치). 충남도청(내포) RH10-1BL은 사업명칭 칸에 '공공주택 건설사업' 표기가 없어 원문 표기대로 적음."
+}

@@ -1,0 +1,349 @@
+{
+ "content_id": "00000000000000001506501337633000",
+ "notice_no": "국토교통부고시 제2017-584호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 5,
+ "targets": [
+  {
+   "district_label": "부산과학1",
+   "block": null,
+   "project_name": "부산과학1 공공주택 (행복주택)건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산광역시 강서구 지사동 1216번지",
+    "after": "부산광역시 강서구 지사동 1216번지",
+    "lines": [
+     62
+    ],
+    "quote": "부산광역시 강서구 지사동 1216번지"
+   },
+   "project_area": {
+    "before": 6561.6,
+    "after": 6561.6,
+    "unit": "㎡",
+    "lines": [
+     62
+    ],
+    "quote": "부산광역시 강서구 지사동 1216번지 6,561.60 6,561.60"
+   },
+   "site_area": {
+    "before": 6561.6,
+    "after": 6561.6,
+    "unit": "㎡",
+    "lines": [
+     62
+    ],
+    "quote": "부산광역시 강서구 지사동 1216번지 6,561.60 6,561.60"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 540,
+    "after": 540,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 540,
+      "after": 540
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "아파트 2개동(행복주택 540세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(변경 후)": "원문 텍스트 깨짐('∼'21.015.2.' / ''15.'): '15.2.∼'21.01.로 추정되나 미확정"
+   }
+  },
+  {
+   "district_label": "춘천거두2",
+   "block": "B5BL",
+   "project_name": "춘천거두2 택지개발 사업지구 내 B5BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 춘천시 동내면 거두리 1135번지 (춘천거두2 택지개발사업지구 내 B5BL)",
+    "after": "강원도 춘천시 동내면 거두리 1135번지 (춘천거두2 택지개발사업지구 내 B5BL)",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "강원도 춘천시 동내면 거두리 1135번지 (춘천거두2 택지개발사업지구 내 B5BL)"
+   },
+   "project_area": {
+    "before": 11780.9,
+    "after": 11780.9,
+    "unit": "㎡",
+    "lines": [
+     67
+    ],
+    "quote": "(춘천거두2 택지개발사업지구 내 B5BL) 11,780.90 11,780.90"
+   },
+   "site_area": {
+    "before": 11780.9,
+    "after": 11780.9,
+    "unit": "㎡",
+    "lines": [
+     67
+    ],
+    "quote": "(춘천거두2 택지개발사업지구 내 B5BL) 11,780.90 11,780.90"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 480,
+    "after": 480,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 480,
+      "after": 480
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "아파트 3개동(행복주택 480세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(변경 후)": "'15.10.∼'18.02."
+   }
+  },
+  {
+   "district_label": "여수수정지구",
+   "block": null,
+   "project_name": "여수수정지구 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 여수시 수정동 167-1번지 일원",
+    "after": "전라남도 여수시 수정동 167-1번지 일원",
+    "lines": [
+     75
+    ],
+    "quote": "전라남도 여수시 수정동 167-1번지 일원"
+   },
+   "project_area": {
+    "before": 5278.0,
+    "after": 5278.0,
+    "unit": "㎡",
+    "lines": [
+     75
+    ],
+    "quote": "전라남도 여수시 수정동 167-1번지 일원 5,278.00 5,278.00"
+   },
+   "site_area": {
+    "before": 5278.0,
+    "after": 5278.0,
+    "unit": "㎡",
+    "lines": [
+     75
+    ],
+    "quote": "전라남도 여수시 수정동 167-1번지 일원 5,278.00 5,278.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 200,
+    "after": 200,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 200,
+      "after": 200
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     74,
+     75
+    ],
+    "quote": "아파트 1개동(행복주택 200세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(변경 후)": "'15.12.∼'18.12"
+   }
+  },
+  {
+   "district_label": "양산물금2",
+   "block": "H-1BL",
+   "project_name": "양산물금2 택지개발사업내H-1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 양산시 물금읍 물금리 896-1번지",
+    "after": "경상남도 양산시 물금읍 물금리 896-1번지",
+    "lines": [
+     78
+    ],
+    "quote": "경상남도 양산시 물금읍 물금리 896-1번지"
+   },
+   "project_area": {
+    "before": 18879.0,
+    "after": 18879.0,
+    "unit": "㎡",
+    "lines": [
+     78,
+     79
+    ],
+    "quote": "18,879.00 18,879.00"
+   },
+   "site_area": {
+    "before": 18879.0,
+    "after": 18879.0,
+    "unit": "㎡",
+    "lines": [
+     78,
+     79
+    ],
+    "quote": "18,879.00 18,879.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 900,
+    "after": 900,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 900,
+      "after": 900
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     78,
+     79
+    ],
+    "quote": "아파트 5개동(행복주택 900세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(변경 후)": "'15.06.∼'18.06."
+   }
+  },
+  {
+   "district_label": "진주 남문산역",
+   "block": null,
+   "project_name": "진주 남문산역 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 진주시 문산읍 삼곡리 1139-1번지 일원",
+    "after": "경상남도 진주시 문산읍 삼곡리 1139-1번지 일원",
+    "lines": [
+     82,
+     83
+    ],
+    "quote": "경상남도 진주시 문산읍 삼곡리 1139-1번지 일원"
+   },
+   "project_area": {
+    "before": 5489.81,
+    "after": 5489.81,
+    "unit": "㎡",
+    "lines": [
+     83
+    ],
+    "quote": "1139-1번지 일원 5,489.81 5,189.81"
+   },
+   "site_area": {
+    "before": 5189.81,
+    "after": 5189.81,
+    "unit": "㎡",
+    "lines": [
+     83
+    ],
+    "quote": "1139-1번지 일원 5,489.81 5,189.81"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 210,
+    "after": 210,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 210,
+      "after": 210
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     82,
+     83
+    ],
+    "quote": "아파트 2개동(행복주택 210세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간(변경 후)": "'15.11.∼'18.12"
+   }
+  }
+ ],
+ "notes": "5개 사업 각각 한 대상. 기정/변경 열이 없는 표(사업시행기간 단일 열)라 면적·세대수 before=after. 원본 텍스트에서 본문 구간 바로 뒤에 '※ 변경내역 : 사업시행기간 조정.'이 있음(구간 밖이라 인용하지 않음). 지구명은 원문 표기 그대로('여수수정지구', '진주 남문산역')."
+}

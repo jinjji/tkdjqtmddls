@@ -1,0 +1,84 @@
+{
+ "content_id": "I0000000000000001641193078548000",
+ "notice_no": "국토교통부고시 제2021-1585호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부산명지2",
+   "block": "A-6BL",
+   "project_name": "부산명지2 A-6BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "부산광역시 강서구 명지동 일원 부산·진해경제자유구역 명지지구 내 A-6BL",
+    "lines": [
+     15
+    ],
+    "quote": "ᄋ 대 지 위 치 : 부산광역시 강서구 명지동 일원 부산·진해경제자유구역 명지지구 내 A-6BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 57027.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "ᄋ 사 업 면 적 : 57,027.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 57027.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "ᄋ 대 지 면 적 : 57,027.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 183380.77,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "ᄋ 연 : 183,380.77m2"
+   },
+   "units": {
+    "before": null,
+    "after": 1358,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망",
+      "before": null,
+      "after": 1358
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 12,
+    "lines": [
+     19
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 12개동(신혼희망 1,358세대, 15~25층) 및 부대복리시설"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인고시일 ~ 2026. 12"
+    },
+    "사업비": "418,743,507천원"
+   }
+  }
+ ],
+ "notes": "최초승인이므로 기정 없음(before=null). 연면적 항목명이 '연 적'(글자 누락)으로 되어 있으나 연면적으로 판단."
+}

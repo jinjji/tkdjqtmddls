@@ -1,0 +1,2327 @@
+{
+ "content_id": "I0000000000000001623396604496000",
+ "notice_no": "국토교통부고시 제2021-866호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 30,
+ "targets": [
+  {
+   "district_label": "오산세교2",
+   "block": "A-15BL",
+   "project_name": "오산세교2 A-15BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 오산시 탑동 산 15-9번지 일원",
+    "after": "경기도 오산시 탑동 산 15-9번지 일원",
+    "lines": [
+     22
+    ],
+    "quote": "A-15BL 공공주    경기도 오산시 탑동 산 15-9번지                           아파트 3개동(국민임대"
+   },
+   "project_area": {
+    "before": 20149.0,
+    "after": 20149.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "20,149.00 20,149.00                         ∼       ∼"
+   },
+   "site_area": {
+    "before": 20149.0,
+    "after": 20149.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "20,149.00 20,149.00                         ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 694,
+    "after": 694,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 694,
+      "after": 694
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "A-15BL 공공주    경기도 오산시 탑동 산 15-9번지                           아파트 3개동(국민임대 택 건설사업                 일원                                  694호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'19.06~'21.12",
+     "after": "'19.06~'22.07"
+    }
+   }
+  },
+  {
+   "district_label": "화성남양뉴타운",
+   "block": "B-10BL",
+   "project_name": "화성남양뉴타운 B-10BL 공공주택 건설사업(국민임대,영구임대,행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 남양읍 남양리, 북양리, 신남리 일원",
+    "after": "경기도 화성시 남양읍 남양리, 북양리, 신남리 일원",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "건설사업(국민임 경기도 화성시 남양읍 남양리, 북양                                796호, 영구임대 286호, 대,             리, 신남리 일원                                행복주택 696호) 및 부대"
+   },
+   "project_area": {
+    "before": 66516.6,
+    "after": 66516.6,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "66,516.60 66,516.60                         ∼       ∼"
+   },
+   "site_area": {
+    "before": 66516.6,
+    "after": 66516.6,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "66,516.60 66,516.60                         ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1778,
+    "after": 1778,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 796,
+      "after": 796
+     },
+     {
+      "type": "영구임대",
+      "before": 286,
+      "after": 286
+     },
+     {
+      "type": "행복주택",
+      "before": 696,
+      "after": 696
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     28,
+     30,
+     32
+    ],
+    "quote": "B-10BL 공공주택                                                 아파트 10개동(국민임대 건설사업(국민임 경기도 화성시 남양읍 남양리, 북양                                796호, 영구임대 286호, 대,             리, 신남리 일원                                행복주택 696호) 및 부대",
+    "computed": true,
+    "computed_from": "796+286+696"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'19.12~'21.12",
+     "after": "'19.12~'22.09"
+    }
+   }
+  },
+  {
+   "district_label": "화성태안3",
+   "block": "A-1BL",
+   "project_name": "화성태안3 A-1BL 공동주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업 지구 내 A1BL",
+    "after": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업 지구 내 A1BL",
+    "lines": [
+     36,
+     37,
+     39,
+     41
+    ],
+    "quote": "화성태안3 A-1BL 경기도 화성시 안녕동, 송산동 일원                                               '18.11. '18.11. 화성태안3 택지개발사업 지구 내 37,897.00 37,897.00                               ∼       ∼ A1BL                                                     '21.12. '22.03."
+   },
+   "project_area": {
+    "before": 37897.0,
+    "after": 37897.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "화성태안3 택지개발사업 지구 내 37,897.00 37,897.00                               ∼       ∼"
+   },
+   "site_area": {
+    "before": 37897.0,
+    "after": 37897.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "화성태안3 택지개발사업 지구 내 37,897.00 37,897.00                               ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 810,
+    "after": 810,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 810,
+      "after": 810
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "공동주택 건설사                                                    아파트 13개동(국민임대 업                                                       810호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.11~'21.12",
+     "after": "'18.11~'22.03"
+    }
+   }
+  },
+  {
+   "district_label": "화성태안3",
+   "block": "A-2BL",
+   "project_name": "화성태안3 A-2BL 공동주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업 지구 내 A2BL",
+    "after": "경기도 화성시 안녕동, 송산동 일원 화성태안3 택지개발사업 지구 내 A2BL",
+    "lines": [
+     43,
+     44,
+     46,
+     48
+    ],
+    "quote": "화성태안3 A-2BL 경기도 화성시 안녕동, 송산동 일원                                               '18.11. '18.11. 화성태안3 택지개발사업 지구 내 29,684.00 29,684.00                               ∼       ∼ A2BL                                                     '21.08. '22.03."
+   },
+   "project_area": {
+    "before": 29684.0,
+    "after": 29684.0,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "화성태안3 택지개발사업 지구 내 29,684.00 29,684.00                               ∼       ∼"
+   },
+   "site_area": {
+    "before": 29684.0,
+    "after": 29684.0,
+    "unit": "㎡",
+    "lines": [
+     46
+    ],
+    "quote": "화성태안3 택지개발사업 지구 내 29,684.00 29,684.00                               ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 640,
+    "after": 640,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 640,
+      "after": 640
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "공동주택 건설사                                                    아파트 7개동(국민임대 업                                                       640호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.11~'21.08",
+     "after": "'18.11~'22.03"
+    }
+   }
+  },
+  {
+   "district_label": "광주효천1",
+   "block": "A-1BL",
+   "project_name": "광주효천1 A-1BL 공동주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 남구 임암동 421-1번지 일원",
+    "after": "광주광역시 남구 임암동 421-1번지 일원",
+    "lines": [
+     52
+    ],
+    "quote": "공동주택 건설사 광주광역시 남구 임암동 421-1번지                               아파트 3개동(국민임대"
+   },
+   "project_area": {
+    "before": 29757.0,
+    "after": 29757.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "29,757 29,757.00                           ∼       ∼"
+   },
+   "site_area": {
+    "before": 29757.0,
+    "after": 29757.0,
+    "unit": "㎡",
+    "lines": [
+     53
+    ],
+    "quote": "29,757 29,757.00                           ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 710,
+    "after": 710,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 710,
+      "after": 710
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     52,
+     54
+    ],
+    "quote": "공동주택 건설사 광주광역시 남구 임암동 421-1번지                               아파트 3개동(국민임대 업                   일원                                  710호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.12~'21.04",
+     "after": "'18.12~'21.08"
+    }
+   }
+  },
+  {
+   "district_label": "경산하양",
+   "block": "A-4BL",
+   "project_name": "경산하양 A-4BL 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경산하양 택지개발지구 내 A-4BL (경산시 하양읍 양지리 131답 일원)",
+    "after": "경산하양 택지개발지구 내 A-4BL (경산시 하양읍 양지리 131답 일원)",
+    "lines": [
+     57,
+     58,
+     59
+    ],
+    "quote": "경산하양 A-4BL 공공주택 건설사 경산하양 택지개발지구 내 A-4BL                                아파트 4개동(국민임대        '18.10. '18.10. 업         (경산시 하양읍 양지리 131답 일 20,795.00 20,795.00 603호, 영구임대 120호)            ∼       ∼"
+   },
+   "project_area": {
+    "before": 20795.0,
+    "after": 20795.0,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "업         (경산시 하양읍 양지리 131답 일 20,795.00 20,795.00 603호, 영구임대 120호)            ∼       ∼"
+   },
+   "site_area": {
+    "before": 20795.0,
+    "after": 20795.0,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "업         (경산시 하양읍 양지리 131답 일 20,795.00 20,795.00 603호, 영구임대 120호)            ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 723,
+    "after": 723,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 603,
+      "after": 603
+     },
+     {
+      "type": "영구임대",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "공공주택 건설사 경산하양 택지개발지구 내 A-4BL                                아파트 4개동(국민임대        '18.10. '18.10. 업         (경산시 하양읍 양지리 131답 일 20,795.00 20,795.00 603호, 영구임대 120호)            ∼       ∼",
+    "computed": true,
+    "computed_from": "603+120"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.10~'21.12",
+     "after": "'18.10~'22.02"
+    }
+   }
+  },
+  {
+   "district_label": "공주월송",
+   "block": "A-4BL",
+   "project_name": "공주월송 A-4BL 공공주택 건설사업(국민임대,영구임대,행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 공주시 공주월송지구 내 A-4BL",
+    "after": "충청남도 공주시 공주월송지구 내 A-4BL",
+    "lines": [
+     62,
+     63,
+     65
+    ],
+    "quote": "공주월송 A-4BL                                                  아파트 8개동(국민임대 '19.12.. '19.12.. 충청남도 공주시 공주월송지구 내 A-4BL"
+   },
+   "project_area": {
+    "before": 27452.6,
+    "after": 27452.6,
+    "unit": "㎡",
+    "lines": [
+     64
+    ],
+    "quote": "공공주택 건설사                              27,452.60 27,452.60 374호, 행복주택 296호,        ∼       ∼"
+   },
+   "site_area": {
+    "before": 27452.6,
+    "after": 27452.6,
+    "unit": "㎡",
+    "lines": [
+     64
+    ],
+    "quote": "공공주택 건설사                              27,452.60 27,452.60 374호, 행복주택 296호,        ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 820,
+    "after": 820,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 374,
+      "after": 374
+     },
+     {
+      "type": "행복주택",
+      "before": 296,
+      "after": 296
+     },
+     {
+      "type": "영구임대",
+      "before": 150,
+      "after": 150
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     62,
+     64,
+     66
+    ],
+    "quote": "공주월송 A-4BL                                                  아파트 8개동(국민임대 '19.12.. '19.12.. 공공주택 건설사                              27,452.60 27,452.60 374호, 행복주택 296호,        ∼       ∼ 업                                                       영구임대 150호) 및 부대 '21.12. '22.06.",
+    "computed": true,
+    "computed_from": "374+296+150"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'19.12~'21.12",
+     "after": "'19.12~'22.06"
+    }
+   }
+  },
+  {
+   "district_label": "부산장안",
+   "block": "A-1BL",
+   "project_name": "부산장안 A-1BL 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "부산장안 택지개발지구 내 A-1BL (부산시 기장군 장안읍 일원)",
+    "after": "부산장안 택지개발지구 내 A-1BL (부산시 기장군 장안읍 일원)",
+    "lines": [
+     71,
+     73,
+     75
+    ],
+    "quote": "부산장안 A-1BL 공공주택 건설사 부산장안 택지개발지구 내 A-1BL 업 (국민임대,영구    (부산시 기장군 장안읍 일원)"
+   },
+   "project_area": {
+    "before": 15197.0,
+    "after": 15197.0,
+    "unit": "㎡",
+    "lines": [
+     74
+    ],
+    "quote": "15,197.00 15,197.00 332호, 영구임대 96호) 및      ∼       ∼"
+   },
+   "site_area": {
+    "before": 15197.0,
+    "after": 15197.0,
+    "unit": "㎡",
+    "lines": [
+     74
+    ],
+    "quote": "15,197.00 15,197.00 332호, 영구임대 96호) 및      ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 428,
+    "after": 428,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 332,
+      "after": 332
+     },
+     {
+      "type": "영구임대",
+      "before": 96,
+      "after": 96
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     72,
+     74
+    ],
+    "quote": "아파트 3개동(국민임대       ‘18.10. ‘18.10. 15,197.00 15,197.00 332호, 영구임대 96호) 및      ∼       ∼",
+    "computed": true,
+    "computed_from": "332+96"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.10~'21.12",
+     "after": "'18.10~'22.10"
+    }
+   }
+  },
+  {
+   "district_label": "행복도시",
+   "block": "3-3M2BL",
+   "project_name": "행복도시 3-3M2BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 소담동 일원 행정중심복합도시 3-3생활권 내 M2BL",
+    "after": "세종특별자치시 소담동 일원 행정중심복합도시 3-3생활권 내 M2BL",
+    "lines": [
+     79,
+     81,
+     83
+    ],
+    "quote": "3-3M2BL      세종특별자치시 소담동 일원                                                  ‘13.01. ‘13.01. 공공주택 건설사     행정중심복합도시 3-3생활권 내        43,161.00 42,749.85                        ∼       ∼ 업                  M2BL                                                    ‘21.07   ‘22.03"
+   },
+   "project_area": {
+    "before": 43161.0,
+    "after": 43161.0,
+    "unit": "㎡",
+    "lines": [
+     81
+    ],
+    "quote": "공공주택 건설사     행정중심복합도시 3-3생활권 내        43,161.00 42,749.85                        ∼       ∼"
+   },
+   "site_area": {
+    "before": 42749.85,
+    "after": 42749.85,
+    "unit": "㎡",
+    "lines": [
+     81
+    ],
+    "quote": "공공주택 건설사     행정중심복합도시 3-3생활권 내        43,161.00 42,749.85                        ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1100,
+    "after": 1100,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 1100,
+      "after": 1100
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     80,
+     82
+    ],
+    "quote": "아파트 7개동(국민임대 1,100호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'13.01~'21.07",
+     "after": "'13.01~'22.03"
+    }
+   }
+  },
+  {
+   "district_label": "고양덕은",
+   "block": "A-1BL",
+   "project_name": "고양덕은 A-1BL 공동주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕은동 일원 고양덕은 도시개발구역 내 A-1BL",
+    "after": "경기도 고양시 덕은동 일원 고양덕은 도시개발구역 내 A-1BL",
+    "lines": [
+     85,
+     87,
+     89
+    ],
+    "quote": "고양덕은 A-1BL 공동주택 건설사 경기도 고양시 덕은동 일원 고양덕                                 아파트 4개동(국민임대 업          은 도시개발구역 내 A-1BL                             364호) 및 부대복리시설"
+   },
+   "project_area": {
+    "before": 16677.0,
+    "after": 16677.0,
+    "unit": "㎡",
+    "lines": [
+     88
+    ],
+    "quote": "16,677.00 16,677.00                        ∼       ∼"
+   },
+   "site_area": {
+    "before": 16677.0,
+    "after": 16677.0,
+    "unit": "㎡",
+    "lines": [
+     88
+    ],
+    "quote": "16,677.00 16,677.00                        ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 364,
+    "after": 364,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 364,
+      "after": 364
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     87,
+     89
+    ],
+    "quote": "공동주택 건설사 경기도 고양시 덕은동 일원 고양덕                                 아파트 4개동(국민임대 업          은 도시개발구역 내 A-1BL                             364호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.12~'21.12",
+     "after": "'18.12~'22.03"
+    }
+   }
+  },
+  {
+   "district_label": "고양지축",
+   "block": "S-1BL",
+   "project_name": "고양지축 S-1BL 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 덕양구 지축동 443-2 내 지축 S-1BL",
+    "after": "경기도 고양시 덕양구 지축동 443-2 내 지축 S-1BL",
+    "lines": [
+     92,
+     94,
+     96
+    ],
+    "quote": "고양지축 S-1BL                                                     아파트 4개동 공공주택 건설사      경기도 고양시 덕양구 지축동                               (국민임대 750호, 영구임 업 (국민임대,영구       443-2 내 지축 S-1BL                           대 632호) 및 부대복리시"
+   },
+   "project_area": {
+    "before": 37774.0,
+    "after": 37774.0,
+    "unit": "㎡",
+    "lines": [
+     95
+    ],
+    "quote": "37,774.00 37,774.00                        ∼       ∼"
+   },
+   "site_area": {
+    "before": 37774.0,
+    "after": 37774.0,
+    "unit": "㎡",
+    "lines": [
+     95
+    ],
+    "quote": "37,774.00 37,774.00                        ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1382,
+    "after": 1382,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 750,
+      "after": 750
+     },
+     {
+      "type": "영구임대",
+      "before": 632,
+      "after": 632
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     92,
+     94,
+     96
+    ],
+    "quote": "고양지축 S-1BL                                                     아파트 4개동 공공주택 건설사      경기도 고양시 덕양구 지축동                               (국민임대 750호, 영구임 업 (국민임대,영구       443-2 내 지축 S-1BL                           대 632호) 및 부대복리시",
+    "computed": true,
+    "computed_from": "750+632"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'15.07~'21.08",
+     "after": "'15.07~'21.11"
+    }
+   }
+  },
+  {
+   "district_label": "인천영종",
+   "block": "A67BL",
+   "project_name": "인천영종 A67BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 중구 운서동, 운남동, 운복동, 중산동 일원 영종하늘도시 개발사업지구 내 A67BL",
+    "after": "인천광역시 중구 운서동, 운남동, 운복동, 중산동 일원 영종하늘도시 개발사업지구 내 A67BL",
+    "lines": [
+     99,
+     101,
+     103,
+     105
+    ],
+    "quote": "인천영종 A67BL   인천광역시 중구 운서동, 운남동, 공공주택 건설사          운복동, 중산동 일원                               아파트 3개동 (국민임대 업         영종하늘도시 개발사업지구 내                               457호) 및 부대복리시설 (국민임대)               A67BL"
+   },
+   "project_area": {
+    "before": 22888.0,
+    "after": 22888.0,
+    "unit": "㎡",
+    "lines": [
+     102
+    ],
+    "quote": "22,888.00 22,888.00                        ∼       ∼"
+   },
+   "site_area": {
+    "before": 22888.0,
+    "after": 22888.0,
+    "unit": "㎡",
+    "lines": [
+     102
+    ],
+    "quote": "22,888.00 22,888.00                        ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 457,
+    "after": 457,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 457,
+      "after": 457
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     101,
+     103
+    ],
+    "quote": "공공주택 건설사          운복동, 중산동 일원                               아파트 3개동 (국민임대 업         영종하늘도시 개발사업지구 내                               457호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.12~'21.12",
+     "after": "'18.12~'22.03"
+    }
+   }
+  },
+  {
+   "district_label": "김포마송",
+   "block": "B-7BL",
+   "project_name": "김포마송 B-7BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "김포마송 택지개발지구 내 B-7BL",
+    "after": "김포마송 택지개발지구 내 B-7BL",
+    "lines": [
+     106,
+     109
+    ],
+    "quote": "김포마송 B-7BL 김포마송 택지개발지구 내 B-7BL 22,241.70 22,241.70                             ∼       ∼"
+   },
+   "project_area": {
+    "before": 22241.7,
+    "after": 22241.7,
+    "unit": "㎡",
+    "lines": [
+     109
+    ],
+    "quote": "김포마송 택지개발지구 내 B-7BL 22,241.70 22,241.70                             ∼       ∼"
+   },
+   "site_area": {
+    "before": 22241.7,
+    "after": 22241.7,
+    "unit": "㎡",
+    "lines": [
+     109
+    ],
+    "quote": "김포마송 택지개발지구 내 B-7BL 22,241.70 22,241.70                             ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 712,
+    "after": 712,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 712,
+      "after": 712
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     108,
+     110
+    ],
+    "quote": "공공주택 건설사                                                    아파트 5개동(국민임대 업                                                       712호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'19.11~'22.06",
+     "after": "'19.11~'22.12"
+    }
+   }
+  },
+  {
+   "district_label": "문산선유5지구",
+   "block": "2BL",
+   "project_name": "문산선유5지구 2BL 공공주택 건설사업(국민임대,행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 파주시 문산 선유5지구 국민임대 주택단지 5지구 내 2BL",
+    "after": "경기도 파주시 문산 선유5지구 국민임대 주택단지 5지구 내 2BL",
+    "lines": [
+     113,
+     115,
+     117
+    ],
+    "quote": "문산선유5지구                                                       아파트 5개동 2BL 공공주택 건 경기도 파주시 문산 선유5지구 국                               (국민임대 420호, 행복주 설사업 (국민임대,    민임대 주택단지 5지구 내 2BL                            택 300호) 및 부대복리시"
+   },
+   "project_area": {
+    "before": 24231.1,
+    "after": 24231.1,
+    "unit": "㎡",
+    "lines": [
+     116
+    ],
+    "quote": "24,231.10 24,231.10                        ∼       ∼"
+   },
+   "site_area": {
+    "before": 24231.1,
+    "after": 24231.1,
+    "unit": "㎡",
+    "lines": [
+     116
+    ],
+    "quote": "24,231.10 24,231.10                        ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 720,
+    "after": 720,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 420,
+      "after": 420
+     },
+     {
+      "type": "행복주택",
+      "before": 300,
+      "after": 300
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     113,
+     115,
+     117
+    ],
+    "quote": "문산선유5지구                                                       아파트 5개동 2BL 공공주택 건 경기도 파주시 문산 선유5지구 국                               (국민임대 420호, 행복주 설사업 (국민임대,    민임대 주택단지 5지구 내 2BL                            택 300호) 및 부대복리시",
+    "computed": true,
+    "computed_from": "420+300"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'17.12~'21.10",
+     "after": "'17.12~'23.06"
+    }
+   }
+  },
+  {
+   "district_label": "진천광혜원2지구",
+   "block": "1BL",
+   "project_name": "진천광혜원2지구 1BL 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 진천군 광혜원면 광혜원리 73번지 일원",
+    "after": "충청북도 진천군 광혜원면 광혜원리 73번지 일원",
+    "lines": [
+     122,
+     124
+    ],
+    "quote": "1BL 공공주택 건 충청북도 진천군 광혜원면 광혜원 설사업 (국민임대,         리 73번지 일원"
+   },
+   "project_area": {
+    "before": 25664.0,
+    "after": 25664.0,
+    "unit": "㎡",
+    "lines": [
+     123
+    ],
+    "quote": "25,664.00 22,999.00 678호, 영구임대 198호)       ∼       ∼"
+   },
+   "site_area": {
+    "before": 22999.0,
+    "after": 22999.0,
+    "unit": "㎡",
+    "lines": [
+     123
+    ],
+    "quote": "25,664.00 22,999.00 678호, 영구임대 198호)       ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 876,
+    "after": 876,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 678,
+      "after": 678
+     },
+     {
+      "type": "영구임대",
+      "before": 198,
+      "after": 198
+     }
+    ],
+    "buildings_before": 4,
+    "buildings_after": 4,
+    "lines": [
+     121,
+     123
+    ],
+    "quote": "아파트 4개동(국민임대       '16.12. '16.12. 25,664.00 22,999.00 678호, 영구임대 198호)       ∼       ∼",
+    "computed": true,
+    "computed_from": "678+198"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'16.12~'21.06",
+     "after": "'16.12~'21.12"
+    }
+   }
+  },
+  {
+   "district_label": "남양주별내",
+   "block": "A-13BL",
+   "project_name": "남양주별내 A-13BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 남양주시 별내3로 64-16",
+    "after": "경기도 남양주시 별내3로 64-16",
+    "lines": [
+     130
+    ],
+    "quote": "경기도 남양주시 별내3로 64-16      27,195.00 27,195.00 787호) 및 부대복리시설,        ∼       ∼"
+   },
+   "project_area": {
+    "before": 27195.0,
+    "after": 27195.0,
+    "unit": "㎡",
+    "lines": [
+     130
+    ],
+    "quote": "경기도 남양주시 별내3로 64-16      27,195.00 27,195.00 787호) 및 부대복리시설,        ∼       ∼"
+   },
+   "site_area": {
+    "before": 27195.0,
+    "after": 27195.0,
+    "unit": "㎡",
+    "lines": [
+     130
+    ],
+    "quote": "경기도 남양주시 별내3로 64-16      27,195.00 27,195.00 787호) 및 부대복리시설,        ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 787,
+    "after": 787,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 787,
+      "after": 787
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     128,
+     130
+    ],
+    "quote": "아파트 6개동(국민임대       `06.12. `06.12. 경기도 남양주시 별내3로 64-16      27,195.00 27,195.00 787호) 및 부대복리시설,        ∼       ∼"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'06.12~'21.04",
+     "after": "'06.12~'21.11"
+    }
+   }
+  },
+  {
+   "district_label": "양주회천",
+   "block": "A-14BL",
+   "project_name": "양주회천 A-14BL 공공주택 건설사업(국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 고암동, 덕계동, 덕정동, 산북동, 회정동 일원 양주신도시(옥정ᆞ회천) 택지개발사업(회천)지구 내 A-14BL",
+    "after": "경기도 양주시 고암동, 덕계동, 덕정동, 산북동, 회정동 일원 양주신도시(옥정ᆞ회천) 택지개발사업(회천)지구 내 A-14BL",
+    "lines": [
+     134,
+     136,
+     138,
+     140
+    ],
+    "quote": "양주회천 A-14BL 경기도 양주시 고암동, 덕계동, 덕 공공주택 건설사       정동, 산북동, 회정동 일원 업        양주신도시(옥정ᆞ회천) 택지개발사 (국민임대)        업(회천)지구 내 A-14BL"
+   },
+   "project_area": {
+    "before": 37664.0,
+    "after": 37664.0,
+    "unit": "㎡",
+    "lines": [
+     137
+    ],
+    "quote": "37,664.00 37,664.00 957호) 및 부대ᆞ복리시         ∼       ∼"
+   },
+   "site_area": {
+    "before": 37664.0,
+    "after": 37664.0,
+    "unit": "㎡",
+    "lines": [
+     137
+    ],
+    "quote": "37,664.00 37,664.00 957호) 및 부대ᆞ복리시         ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 957,
+    "after": 957,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 957,
+      "after": 957
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     135,
+     137
+    ],
+    "quote": "아파트 7개동(국민임대       '19.12. '19.12. 37,664.00 37,664.00 957호) 및 부대ᆞ복리시         ∼       ∼"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'19.12~'21.12",
+     "after": "'19.12~'22.12"
+    }
+   }
+  },
+  {
+   "district_label": "양산사송",
+   "block": "A-5BL",
+   "project_name": "양산사송 A-5BL 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "양산사송 택지개발지구 내 A-5BL (양산시 동면 일원)",
+    "after": "양산사송 택지개발지구 내 A-5BL (양산시 동면 일원)",
+    "lines": [
+     141,
+     143,
+     145
+    ],
+    "quote": "양산사송 A-5BL 공공주택 건설사 양산사송 택지개발지구 내 A-5BL 업 (국민임대,영구        (양산시 동면 일원)"
+   },
+   "project_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     144
+    ],
+    "quote": "36,590.00 36,590.00 521호, 영구임대 499호)       ∼       ∼"
+   },
+   "site_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     144
+    ],
+    "quote": "36,590.00 36,590.00 521호, 영구임대 499호)       ∼       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1020,
+    "after": 1020,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 521,
+      "after": 521
+     },
+     {
+      "type": "영구임대",
+      "before": 499,
+      "after": 499
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     142,
+     144
+    ],
+    "quote": "아파트 5개동(국민임대       '17.12. '17.12. 36,590.00 36,590.00 521호, 영구임대 499호)       ∼       ∼",
+    "computed": true,
+    "computed_from": "521+499"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'17.12~'22.05",
+     "after": "'17.12~'23.01"
+    }
+   }
+  },
+  {
+   "district_label": "청원오창",
+   "block": "1BL",
+   "project_name": "청원오창 1BL 공공주택 건설사업(국민임대,행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 청원읍 오창읍 장대리 381번지 일원 청원오창 1BL",
+    "after": "충청북도 청주시 청원읍 오창읍 장대리 381번지 일원 청원오창 1BL",
+    "lines": [
+     148,
+     152
+    ],
+    "quote": "청원오창 1BL    충청북도 청주시 청원읍 오창읍 장 19,564.00 19,564.00 아파트 5개동(국민임대               '16.12. '16.12. 업 (국민임대,행복 대리 381번지 일원 청원오창 1BL"
+   },
+   "project_area": {
+    "before": 19564.0,
+    "after": 19564.0,
+    "unit": "㎡",
+    "lines": [
+     148
+    ],
+    "quote": "청원오창 1BL    충청북도 청주시 청원읍 오창읍 장 19,564.00 19,564.00 아파트 5개동(국민임대               '16.12. '16.12."
+   },
+   "site_area": {
+    "before": 19564.0,
+    "after": 19564.0,
+    "unit": "㎡",
+    "lines": [
+     148
+    ],
+    "quote": "청원오창 1BL    충청북도 청주시 청원읍 오창읍 장 19,564.00 19,564.00 아파트 5개동(국민임대               '16.12. '16.12."
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 794,
+    "after": 794,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 468,
+      "after": 468
+     },
+     {
+      "type": "행복주택",
+      "before": 326,
+      "after": 326
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     148,
+     151
+    ],
+    "quote": "청원오창 1BL    충청북도 청주시 청원읍 오창읍 장 19,564.00 19,564.00 아파트 5개동(국민임대               '16.12. '16.12. 468호, 행복주택 326호)      ∼        ∼",
+    "computed": true,
+    "computed_from": "468+326"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'16.12~'20.09",
+     "after": "'16.12~'25.03"
+    }
+   }
+  },
+  {
+   "district_label": "철원동송 마을정비형",
+   "block": null,
+   "project_name": "철원동송 마을정비형 공공주택 건설사업(국민임대,영구임대,행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 철원군 동송읍 이평리 839-2 일원",
+    "after": "강원도 철원군 동송읍 이평리 839-2 일원",
+    "lines": [
+     158,
+     160
+    ],
+    "quote": "강원도 철원군 동송읍 이평리                           60호, 영구임대 20호, 행 839-2 일원                             복주택 20호) 및 부대복"
+   },
+   "project_area": {
+    "before": 7754.0,
+    "after": 7754.0,
+    "unit": "㎡",
+    "lines": [
+     159
+    ],
+    "quote": "설사업 (국민임대,                        7,754.00 7,754.00                           ∼        ∼"
+   },
+   "site_area": {
+    "before": 7754.0,
+    "after": 7754.0,
+    "unit": "㎡",
+    "lines": [
+     159
+    ],
+    "quote": "설사업 (국민임대,                        7,754.00 7,754.00                           ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 100,
+    "after": 100,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 60,
+      "after": 60
+     },
+     {
+      "type": "영구임대",
+      "before": 20,
+      "after": 20
+     },
+     {
+      "type": "행복주택",
+      "before": 20,
+      "after": 20
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     156,
+     158,
+     160
+    ],
+    "quote": "아파트 2개동(국민임대 강원도 철원군 동송읍 이평리                           60호, 영구임대 20호, 행 839-2 일원                             복주택 20호) 및 부대복",
+    "computed": true,
+    "computed_from": "60+20+20"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'17.12~'22.05",
+     "after": "'17.12~'22.12"
+    }
+   }
+  },
+  {
+   "district_label": "장성수산 마을정비형",
+   "block": null,
+   "project_name": "장성수산 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라남도 장성군 장성읍 수산리 191번지 일원",
+    "after": "전라남도 장성군 장성읍 수산리 191번지 일원",
+    "lines": [
+     166,
+     168
+    ],
+    "quote": "비형 공공주택 건    전라남도 장성군 장성읍 수산리                           (국민임대 110호, 영구임 설사업 (국민임대,        191번지 일원                              대 40호) 및 부대복리시"
+   },
+   "project_area": {
+    "before": 11623.0,
+    "after": 11623.0,
+    "unit": "㎡",
+    "lines": [
+     167
+    ],
+    "quote": "11,623.00 11,623.00                         ∼        ∼"
+   },
+   "site_area": {
+    "before": 11623.0,
+    "after": 11623.0,
+    "unit": "㎡",
+    "lines": [
+     167
+    ],
+    "quote": "11,623.00 11,623.00                         ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 110,
+      "after": 110
+     },
+     {
+      "type": "영구임대",
+      "before": 40,
+      "after": 40
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     164,
+     166,
+     168
+    ],
+    "quote": "장성수산 마을정                                                    아파트 3개동 비형 공공주택 건    전라남도 장성군 장성읍 수산리                           (국민임대 110호, 영구임 설사업 (국민임대,        191번지 일원                              대 40호) 및 부대복리시",
+    "computed": true,
+    "computed_from": "110+40"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'17.06~'21.11",
+     "after": "'17.06~'22.12"
+    }
+   }
+  },
+  {
+   "district_label": "봉화춘양 마을정비형",
+   "block": null,
+   "project_name": "봉화춘양 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 봉화군 춘양면 소로리 886-52번지 일원",
+    "after": "경상북도 봉화군 춘양면 소로리 886-52번지 일원",
+    "lines": [
+     173,
+     175
+    ],
+    "quote": "경상북도 봉화군 춘양면 소로리 886-52번지 일원"
+   },
+   "project_area": {
+    "before": 6617.0,
+    "after": 6617.0,
+    "unit": "㎡",
+    "lines": [
+     174
+    ],
+    "quote": "공공주택 건설사                          6,617.00 6,617.00 80호, 영구임대 20호) 및          ∼        ∼"
+   },
+   "site_area": {
+    "before": 6617.0,
+    "after": 6617.0,
+    "unit": "㎡",
+    "lines": [
+     174
+    ],
+    "quote": "공공주택 건설사                          6,617.00 6,617.00 80호, 영구임대 20호) 및          ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 100,
+    "after": 100,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 80,
+      "after": 80
+     },
+     {
+      "type": "영구임대",
+      "before": 20,
+      "after": 20
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     172,
+     174
+    ],
+    "quote": "비형                                                   아파트 3개동(국민임대        '16.12. '16.12. 공공주택 건설사                          6,617.00 6,617.00 80호, 영구임대 20호) 및          ∼        ∼",
+    "computed": true,
+    "computed_from": "80+20"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'16.12~'21.10",
+     "after": "'16.12~'21.11"
+    }
+   }
+  },
+  {
+   "district_label": "봉화해저 마을정비형",
+   "block": null,
+   "project_name": "봉화해저 마을정비형 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 봉화군 봉화읍 해저리 104-2번지 일원",
+    "after": "경상북도 봉화군 봉화읍 해저리 104-2번지 일원",
+    "lines": [
+     180,
+     182
+    ],
+    "quote": "비형        경상북도 봉화군 봉화읍 해저리                           아파트 2개동(행복주택 공공주택 건설사          104-2번지 일원                            90호) 및 부대복리시설"
+   },
+   "project_area": {
+    "before": 6663.0,
+    "after": 6663.0,
+    "unit": "㎡",
+    "lines": [
+     181
+    ],
+    "quote": "6,663.00 6,663.00                           ∼        ∼"
+   },
+   "site_area": {
+    "before": 6663.0,
+    "after": 6663.0,
+    "unit": "㎡",
+    "lines": [
+     181
+    ],
+    "quote": "6,663.00 6,663.00                           ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 90,
+    "after": 90,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 90,
+      "after": 90
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     180,
+     182
+    ],
+    "quote": "비형        경상북도 봉화군 봉화읍 해저리                           아파트 2개동(행복주택 공공주택 건설사          104-2번지 일원                            90호) 및 부대복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'16.12~'21.10",
+     "after": "'16.12~'21.11"
+    }
+   }
+  },
+  {
+   "district_label": "영양서부 마을정비형",
+   "block": null,
+   "project_name": "영양서부 마을정비형 공공주택 건설사업(국민임대,행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 영양군 영양읍 서부리 180-4번지 일원",
+    "after": "경상북도 영양군 영양읍 서부리 180-4번지 일원",
+    "lines": [
+     187,
+     189
+    ],
+    "quote": "경상북도 영양군 영양읍 서부리 180-4번지 일원"
+   },
+   "project_area": {
+    "before": 4203.8,
+    "after": 4203.8,
+    "unit": "㎡",
+    "lines": [
+     188
+    ],
+    "quote": "공공주택 건설사                          4,203.80 4,203.80 68호, 행복주택 42호) 및          ∼        ∼"
+   },
+   "site_area": {
+    "before": 4203.8,
+    "after": 4203.8,
+    "unit": "㎡",
+    "lines": [
+     188
+    ],
+    "quote": "공공주택 건설사                          4,203.80 4,203.80 68호, 행복주택 42호) 및          ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 110,
+    "after": 110,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 68,
+      "after": 68
+     },
+     {
+      "type": "행복주택",
+      "before": 42,
+      "after": 42
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     186,
+     188
+    ],
+    "quote": "비형                                                   아파트 1개동(국민임대        '18.03. '18.03. 공공주택 건설사                          4,203.80 4,203.80 68호, 행복주택 42호) 및          ∼        ∼",
+    "computed": true,
+    "computed_from": "68+42"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.03~'21.12",
+     "after": "'18.03~'22.07"
+    }
+   }
+  },
+  {
+   "district_label": "옹진연평 마을정비형",
+   "block": null,
+   "project_name": "옹진연평 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 옹진군 연평면 연평리 325-160 일원",
+    "after": "인천광역시 옹진군 연평면 연평리 325-160 일원",
+    "lines": [
+     194,
+     196
+    ],
+    "quote": "비형 공공주택 건 인천광역시 옹진군 연평면 연평리 설사업 (국민임대,        325-160 일원"
+   },
+   "project_area": {
+    "before": 4053.0,
+    "after": 4053.0,
+    "unit": "㎡",
+    "lines": [
+     195
+    ],
+    "quote": "4,053.00 4,053.00 10호, 국민임대 40호) 및          ∼        ∼"
+   },
+   "site_area": {
+    "before": 4053.0,
+    "after": 4053.0,
+    "unit": "㎡",
+    "lines": [
+     195
+    ],
+    "quote": "4,053.00 4,053.00 10호, 국민임대 40호) 및          ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 50,
+    "after": 50,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 10,
+      "after": 10
+     },
+     {
+      "type": "국민임대",
+      "before": 40,
+      "after": 40
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     193,
+     195
+    ],
+    "quote": "아파트 2개동(영구임대        ‘17.12. ‘17.12. 4,053.00 4,053.00 10호, 국민임대 40호) 및          ∼        ∼",
+    "computed": true,
+    "computed_from": "10+40"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'17.12~'22.05",
+     "after": "'17.12~'22.12"
+    }
+   }
+  },
+  {
+   "district_label": "고창황산 마을정비형",
+   "block": null,
+   "project_name": "고창황산 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전라북도 고창군 고수면 일원",
+    "after": "전라북도 고창군 고수면 일원",
+    "lines": [
+     202
+    ],
+    "quote": "전라북도 고창군 고수면 일원     18,450.00 18,450.00 30호, 국민임대 120호) 및       ∼        ∼"
+   },
+   "project_area": {
+    "before": 18450.0,
+    "after": 18450.0,
+    "unit": "㎡",
+    "lines": [
+     202
+    ],
+    "quote": "전라북도 고창군 고수면 일원     18,450.00 18,450.00 30호, 국민임대 120호) 및       ∼        ∼"
+   },
+   "site_area": {
+    "before": 18450.0,
+    "after": 18450.0,
+    "unit": "㎡",
+    "lines": [
+     202
+    ],
+    "quote": "전라북도 고창군 고수면 일원     18,450.00 18,450.00 30호, 국민임대 120호) 및       ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 30,
+      "after": 30
+     },
+     {
+      "type": "국민임대",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     200,
+     202
+    ],
+    "quote": "아파트 3개동(영구임대        '16.12. '16.12. 전라북도 고창군 고수면 일원     18,450.00 18,450.00 30호, 국민임대 120호) 및       ∼        ∼",
+    "computed": true,
+    "computed_from": "30+120"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'16.12~'22.06",
+     "after": "'16.12~'23.08"
+    }
+   }
+  },
+  {
+   "district_label": "산청옥산 마을정비형",
+   "block": null,
+   "project_name": "산청옥산 마을정비형 공공주택 건설사업(국민임대,영구임대,행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 산청군 산청읍 옥산리 525번지 일원",
+    "after": "경상남도 산청군 산청읍 옥산리 525번지 일원",
+    "lines": [
+     209,
+     211
+    ],
+    "quote": "경상남도 산청군 산청읍 옥산리                           100호, 행복주택 30호, 영 525번지 일원                              구임대 20호) 및 부대복"
+   },
+   "project_area": {
+    "before": 10228.8,
+    "after": 10228.8,
+    "unit": "㎡",
+    "lines": [
+     210
+    ],
+    "quote": "설사업 (국민임대,                        10,228.80 10,228.80                         ∼        ∼"
+   },
+   "site_area": {
+    "before": 10228.8,
+    "after": 10228.8,
+    "unit": "㎡",
+    "lines": [
+     210
+    ],
+    "quote": "설사업 (국민임대,                        10,228.80 10,228.80                         ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 100,
+      "after": 100
+     },
+     {
+      "type": "행복주택",
+      "before": 30,
+      "after": 30
+     },
+     {
+      "type": "영구임대",
+      "before": 20,
+      "after": 20
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     207,
+     209,
+     211
+    ],
+    "quote": "아파트 3개동(국민임대 경상남도 산청군 산청읍 옥산리                           100호, 행복주택 30호, 영 525번지 일원                              구임대 20호) 및 부대복",
+    "computed": true,
+    "computed_from": "100+30+20"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'17.12~'22.06",
+     "after": "'17.12~'22.12"
+    }
+   }
+  },
+  {
+   "district_label": "합천핫들 마을정비형",
+   "block": null,
+   "project_name": "합천핫들 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 합천군 합천읍 합천리 428-1번지 일원",
+    "after": "경상남도 합천군 합천읍 합천리 428-1번지 일원",
+    "lines": [
+     217,
+     219
+    ],
+    "quote": "비형 공공주택 건    경상남도 합천군 합천읍 합천리 설사업 (국민임대,        428-1번지 일원"
+   },
+   "project_area": {
+    "before": 9901.0,
+    "after": 9901.0,
+    "unit": "㎡",
+    "lines": [
+     218
+    ],
+    "quote": "9,901.00 9,901.00 130호, 영구임대 40호) 및         ∼        ∼"
+   },
+   "site_area": {
+    "before": 9901.0,
+    "after": 9901.0,
+    "unit": "㎡",
+    "lines": [
+     218
+    ],
+    "quote": "9,901.00 9,901.00 130호, 영구임대 40호) 및         ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 170,
+    "after": 170,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 130,
+      "after": 130
+     },
+     {
+      "type": "영구임대",
+      "before": 40,
+      "after": 40
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     216,
+     218
+    ],
+    "quote": "아파트 3개동(국민임대        ‘16.12. '16.12. 9,901.00 9,901.00 130호, 영구임대 40호) 및         ∼        ∼",
+    "computed": true,
+    "computed_from": "130+40"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'16.12~'21.10",
+     "after": "'16.12~'21.12"
+    }
+   }
+  },
+  {
+   "district_label": "영덕영해지구",
+   "block": null,
+   "project_name": "영덕영해지구 공공실버주택 건설사업(영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상북도 영덕군 영해면 성내리 산 41-5번지 외 2필지",
+    "after": "경상북도 영덕군 영해면 성내리 산 41-5번지 외 2필지",
+    "lines": [
+     223,
+     225
+    ],
+    "quote": "경상북도 영덕군 영해면 성내리 산                         아파트 3개동(영구임대 41-5번지 외 2필지                            124호) 및 실버복지관"
+   },
+   "project_area": {
+    "before": 6109.9,
+    "after": 6109.9,
+    "unit": "㎡",
+    "lines": [
+     224
+    ],
+    "quote": "공실버주택 건설                          6,109.90 6,109.90                           ∼        ∼"
+   },
+   "site_area": {
+    "before": 6109.9,
+    "after": 6109.9,
+    "unit": "㎡",
+    "lines": [
+     224
+    ],
+    "quote": "공실버주택 건설                          6,109.90 6,109.90                           ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 124,
+    "after": 124,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 124,
+      "after": 124
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     223,
+     225
+    ],
+    "quote": "경상북도 영덕군 영해면 성내리 산                         아파트 3개동(영구임대 41-5번지 외 2필지                            124호) 및 실버복지관"
+   },
+   "housing_types": [
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'17.12~'21.07",
+     "after": "'17.12~'21.11"
+    }
+   }
+  },
+  {
+   "district_label": "화천신읍 마을정비형",
+   "block": null,
+   "project_name": "화천신읍 마을정비형 공공주택 건설사업(국민임대,영구임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 화천군 화천읍 신읍리 659-3 일원",
+    "after": "강원도 화천군 화천읍 신읍리 659-3 일원",
+    "lines": [
+     228,
+     230
+    ],
+    "quote": "강원도 화천군 화천읍 신읍리 659-3 일원"
+   },
+   "project_area": {
+    "before": 8580.0,
+    "after": 8580.0,
+    "unit": "㎡",
+    "lines": [
+     229
+    ],
+    "quote": "비형 공공주택 건                         8,580.00 8,580.00 100호, 영구임대 20호) 및         ∼        ∼"
+   },
+   "site_area": {
+    "before": 8580.0,
+    "after": 8580.0,
+    "unit": "㎡",
+    "lines": [
+     229
+    ],
+    "quote": "비형 공공주택 건                         8,580.00 8,580.00 100호, 영구임대 20호) 및         ∼        ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 100,
+      "after": 100
+     },
+     {
+      "type": "영구임대",
+      "before": 20,
+      "after": 20
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     227,
+     229
+    ],
+    "quote": "화천신읍 마을정                                                아파트 2개동(국민임대 '18.12.. '18.12.. 비형 공공주택 건                         8,580.00 8,580.00 100호, 영구임대 20호) 및         ∼        ∼",
+    "computed": true,
+    "computed_from": "100+20"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "'18.12~'22.04",
+     "after": "'18.12~'23.09"
+    }
+   }
+  }
+ ],
+ "notes": "변경승인(사업기간). '※ 변경내역 : 사업시행기간 조정'(236행). 표에는 면적·사업규모가 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. 사업시행기간 당초/변경은 other_facts에 적음. 세대수 단위는 원문대로 '호'. 사업명은 표의 사업명칭 칸(여러 줄로 쪼개짐)을 이어 정리함. 제목의 30개 블록과 본문 대상 수 30이 일치. 화성남양뉴타운 B-10BL: 세대수 합계는 유형별 합 796+286+696로 계산 광주효천1 A-1BL: 사업면적은 '29,757', 대지면적은 '29,757.00'으로 적혀 있음 경산하양 A-4BL: 세대수 합계는 유형별 합 603+120로 계산 공주월송 A-4BL: 세대수 합계는 유형별 합 374+296+150로 계산 부산장안 A-1BL: 세대수 합계는 유형별 합 332+96로 계산 고양지축 S-1BL: 세대수 합계는 유형별 합 750+632로 계산 문산선유5지구 2BL: 세대수 합계는 유형별 합 420+300로 계산 진천광혜원2지구 1BL: 세대수 합계는 유형별 합 678+198로 계산 양산사송 A-5BL: 세대수 합계는 유형별 합 521+499로 계산 청원오창 1BL: 세대수 합계는 유형별 합 468+326로 계산 철원동송 마을정비형: 세대수 합계는 유형별 합 60+20+20로 계산 장성수산 마을정비형: 세대수 합계는 유형별 합 110+40로 계산 봉화춘양 마을정비형: 세대수 합계는 유형별 합 80+20로 계산 봉화춘양 마을정비형: 소재지 지번이 이 고시에서는 886-52번지(2020-410호에서는 866-52번지)로 적혀 있어 원문대로 적음 영양서부 마을정비형: 세대수 합계는 유형별 합 68+42로 계산 옹진연평 마을정비형: 세대수 합계는 유형별 합 10+40로 계산 고창황산 마을정비형: 세대수 합계는 유형별 합 30+120로 계산 산청옥산 마을정비형: 세대수 합계는 유형별 합 100+30+20로 계산 합천핫들 마을정비형: 세대수 합계는 유형별 합 130+40로 계산 영덕영해지구: 사업규모는 아파트 3개동(영구임대 124호) 및 실버복지관 화천신읍 마을정비형: 세대수 합계는 유형별 합 100+20로 계산"
+}

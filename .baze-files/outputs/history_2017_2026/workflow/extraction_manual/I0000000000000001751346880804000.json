@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001751346880804000",
+ "notice_no": "국토교통부고시 제2025-379호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "화성동탄2",
+   "block": "C-27BL",
+   "project_name": "화성동탄2 C-27BL 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 화성시 동탄면 일원(화성동탄2 공공주택지구 내 C-27BL)",
+    "lines": [
+     18
+    ],
+    "quote": "대 지 위 치 : 경기도 화성시 동탄면 일원(화성동탄2 공공주택지구 내 C-27BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 45583.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "사 업 면 적 : 45,583.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 45583.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "대 지 면 적 : 45,583.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 87184.62,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "연   면   적 : 87,184.62m2"
+   },
+   "units": {
+    "before": null,
+    "after": 473,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 473
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 7,
+    "lines": [
+     22
+    ],
+    "quote": "아파트 7개동(공공분양 473세대, 1~20층), 오피스텔 1개동(90호, 18층)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 473,
+    "lines": [
+     22
+    ],
+    "quote": "아파트 7개동(공공분양 473세대, 1~20층), 오피스텔 1개동(90호, 18층)",
+    "old_csv_wrong_because": "기존 CSV 473이 맞음. 자동값 90은 오피스텔 호수"
+   },
+   "other_facts": {
+    "오피스텔": "1개동 90호 18층",
+    "사업기간": "사업승인 고시일 ~ 2028.11."
+   }
+  }
+ ],
+ "notes": "최초승인이라 기정 없음. 세대수는 아파트 473세대(공공분양)이며 오피스텔 90호는 별도(other_facts)로 세대수에 합산하지 않음. 자동값 90은 오피스텔 호수로 오인한 것이고 기존 CSV 473이 맞음."
+}

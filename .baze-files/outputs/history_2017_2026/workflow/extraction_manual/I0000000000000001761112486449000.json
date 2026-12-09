@@ -1,0 +1,83 @@
+{
+ "content_id": "I0000000000000001761112486449000",
+ "notice_no": "국토교통부고시 제2025-569호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "밀양부북",
+   "block": "S-2BL",
+   "project_name": "밀양부북 S-2BL 민간참여 공공주택 건설사업 (공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": "경상남도 밀양시 부북면 전사포리 일원 (밀양부북 공공주택지구 내 S-2BL)",
+    "after": null,
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "quote": "경상남도 밀양시 부북면 전사포리 일원 (밀양부북 공공주택지구 내 S-2BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 21483.8,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "사업면적 21,483.80m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 21483.8,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "대지면적 21,483.80m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 46634.52,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "연 면 적 46,634.52m2"
+   },
+   "units": {
+    "before": null,
+    "after": 322,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 322
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 4,
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "아파트 4개동 (공공분양 322세대, 지하1~20층)"
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2028.06"
+   }
+  }
+ ],
+ "notes": "최초승인."
+}

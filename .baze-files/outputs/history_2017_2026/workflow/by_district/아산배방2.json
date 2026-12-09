@@ -1,0 +1,31 @@
+{
+ "district_label": "아산배방2",
+ "rows": [
+  {
+   "content_id": "00000000000000001532413745706000",
+   "notice_no": "국토교통부고시 제2018-461호",
+   "date": "2018-07-26",
+   "event_type": "변경승인",
+   "district_label": "아산배방2",
+   "block": "A-12BL",
+   "project_name": "아산배방2 A-12BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 250,
+   "units_after": 250,
+   "units_by_type": "행복주택 250",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 7102.1,
+   "project_area_after": 7102.1,
+   "site_area_before": 7102.1,
+   "site_area_after": 7102.1,
+   "floor_area_before": 10783.75,
+   "floor_area_after": 10853.73
+  }
+ ]
+}

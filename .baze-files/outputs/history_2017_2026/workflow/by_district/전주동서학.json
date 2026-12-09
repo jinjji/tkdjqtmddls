@@ -1,0 +1,31 @@
+{
+ "district_label": "전주동서학",
+ "rows": [
+  {
+   "content_id": "I0000000000000001730944954021000",
+   "notice_no": "국토교통부고시 제2024-605호",
+   "date": "2024-11-12",
+   "event_type": "최초승인",
+   "district_label": "전주동서학",
+   "block": "",
+   "project_name": "전주동서학 공공주택(통합공공임대) 및 복합문화시설 건설사업",
+   "project_discriminator": "",
+   "location": "전북특별자치도 전주시 완산구 동서학동 875-1번지 일원",
+   "units_before": "",
+   "units_after": 88,
+   "units_by_type": "통합공공임대주택 88",
+   "housing_types": "통합공공임대주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 8232,
+   "site_area_before": "",
+   "site_area_after": 8232,
+   "floor_area_before": "",
+   "floor_area_after": 14926.76
+  }
+ ]
+}

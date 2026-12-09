@@ -1,0 +1,31 @@
+{
+ "district_label": "창녕말흘지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001612413970153000",
+   "notice_no": "국토교통부고시 제2021-79호",
+   "date": "2021-02-08",
+   "event_type": "변경승인",
+   "district_label": "창녕말흘지구",
+   "block": "",
+   "project_name": "창녕말흘지구 마을정비형 공공주택 건설사업(국민+영구임대)",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 150,
+   "units_after": 150,
+   "units_by_type": "국민 120, 영구 30",
+   "housing_types": "국민 120, 영구",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 9531,
+   "project_area_after": 9509,
+   "site_area_before": 9531,
+   "site_area_after": 8481,
+   "floor_area_before": 8730.32,
+   "floor_area_after": 9137.83
+  }
+ ]
+}

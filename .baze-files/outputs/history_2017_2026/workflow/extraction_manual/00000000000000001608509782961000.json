@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001608509782961000",
+ "notice_no": "국토교통부고시 제2020-996호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "파주운정3",
+   "block": "A17BL",
+   "project_name": "파주운정3 택지개발사업지구 내 A17BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "파주운정3 택지개발사업지구 내 A17블록",
+    "lines": [
+     37
+    ],
+    "quote": "파주운정3 택지개발사업지구 내 A17블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2016-335호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  },
+  {
+   "district_label": "파주운정3",
+   "block": "A22BL",
+   "project_name": "파주운정3 택지개발사업지구 내 A22BL 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "파주운정3 택지개발사업지구 내 A22블록",
+    "lines": [
+     40
+    ],
+    "quote": "파주운정3 택지개발사업지구 내 A22블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2016-335호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  }
+ ],
+ "notes": "승인취소 고시. 블록별 한 대상. 면적·세대수 미기재는 정상. location.after는 '사업시행 지역' 열 값. 두 블록 모두 선행 승인은 국토교통부고시 제2016-335호."
+}

@@ -1,0 +1,53 @@
+{
+ "content_id": "I0000000000000001740634485453000",
+ "notice_no": "국토교통부고시 제2025-98호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "정선임계 마을정비형",
+   "block": "1BL",
+   "project_name": "정선임계 마을정비형 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "면적·세대수 등 사업개요 값 없음"
+   },
+   "housing_types": [
+    "마을정비형"
+   ],
+   "prior_notice_no": "국토교통부고시 제2024-644호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "변경내역": "지구단위계획구역 면적 표기 오류 정정 4.675 → 4,675 (㎡, 구역 면적이며 사업면적 항목 아님)",
+    "정정대상": "국토교통부고시 제2024-644호"
+   }
+  }
+ ],
+ "notes": "정정고시는 지구단위계획 결정조서 면적 표기 오류만 정정. 사업개요(사업면적 등) 항목 없음. 4,675는 지구단위계획구역/획지 면적."
+}

@@ -1,0 +1,31 @@
+{
+ "district_label": "울산다운",
+ "rows": [
+  {
+   "content_id": "I0000000000000001656392143367000",
+   "notice_no": "국토교통부고시 제2022-385호",
+   "date": "2022-07-01",
+   "event_type": "변경승인",
+   "district_label": "울산다운",
+   "block": "A-5BL",
+   "project_name": "울산다운 A-5BL 공공주택건설사업(국민임대)",
+   "project_discriminator": "",
+   "location": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-5BL",
+   "units_before": 701,
+   "units_after": 701,
+   "units_by_type": "국민임대 701",
+   "housing_types": "국민임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 28043,
+   "project_area_after": 28043,
+   "site_area_before": 28043,
+   "site_area_after": 28043,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

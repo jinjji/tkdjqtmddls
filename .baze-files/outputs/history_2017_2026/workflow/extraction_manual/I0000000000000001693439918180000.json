@@ -1,0 +1,857 @@
+{
+ "content_id": "I0000000000000001693439918180000",
+ "notice_no": "국토교통부고시 제2023-502호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 11,
+ "targets": [
+  {
+   "district_label": "성남판교대장",
+   "block": "A-10BL",
+   "project_name": "성남판교대장 A-10BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 성남시 분당구 대장동 176 일원",
+    "after": "경기도 성남시 분당구 대장동 176 일원",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "A-10BL 공공주택 경기도 성남시 분당구                                                                    고시일 고시일 건설사업     대장동 176 일원                                                                      ∼         ∼"
+   },
+   "project_area": {
+    "before": 47783.0,
+    "after": 47783.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "47,783.00 47,783.00 (신혼희망타운 1,123호) 및           LH    장충모   이한준"
+   },
+   "site_area": {
+    "before": 47783.0,
+    "after": 47783.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "47,783.00 47,783.00 (신혼희망타운 1,123호) 및           LH    장충모   이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1123,
+    "after": 1123,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 1123,
+      "after": 1123
+     }
+    ],
+    "buildings_before": 14,
+    "buildings_after": 14,
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "아파트 14개동 47,783.00 47,783.00 (신혼희망타운 1,123호) 및           LH    장충모   이한준"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.12.",
+     "after": "사업승인 고시일~2024.09."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 장충모",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "고양장항",
+   "block": "A-4BL",
+   "project_name": "고양장항 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 일산동구 장항동 657-71 일원",
+    "after": "경기도 고양시 일산동구 장항동 657-71 일원",
+    "lines": [
+     22,
+     24,
+     25
+    ],
+    "quote": "고양장항 A-4BL      경기도 고양시                               아파트 11개동 공공주택 건설사업       일산동구 장항동       51,876.00 51,876.00 (신혼희망타운 1,566호) 및    LH    변창흠   이한준 657-71 일원                                                                   ∼         ∼"
+   },
+   "project_area": {
+    "before": 51876.0,
+    "after": 51876.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "공공주택 건설사업       일산동구 장항동       51,876.00 51,876.00 (신혼희망타운 1,566호) 및    LH    변창흠   이한준"
+   },
+   "site_area": {
+    "before": 51876.0,
+    "after": 51876.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "공공주택 건설사업       일산동구 장항동       51,876.00 51,876.00 (신혼희망타운 1,566호) 및    LH    변창흠   이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1566,
+    "after": 1566,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 1566,
+      "after": 1566
+     }
+    ],
+    "buildings_before": 11,
+    "buildings_after": 11,
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "고양장항 A-4BL      경기도 고양시                               아파트 11개동 공공주택 건설사업       일산동구 장항동       51,876.00 51,876.00 (신혼희망타운 1,566호) 및    LH    변창흠   이한준"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.12.",
+     "after": "사업승인 고시일~2024.03."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "고양장항",
+   "block": "A-5BL",
+   "project_name": "고양장항 A-5BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 고양시 일산동구 장항동 634-76 일원",
+    "after": "경기도 고양시 일산동구 장항동 634-76 일원",
+    "lines": [
+     29,
+     31,
+     32
+    ],
+    "quote": "고양장항 A-5BL      경기도 고양시                               아파트 8개동 공공주택 건설사업       일산동구 장항동       25,868.00 25,868.00 (신혼희망타운 759호) 및      LH    변창흠   이한준 634-76 일원                                                                   ∼         ∼"
+   },
+   "project_area": {
+    "before": 25868.0,
+    "after": 25868.0,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "공공주택 건설사업       일산동구 장항동       25,868.00 25,868.00 (신혼희망타운 759호) 및      LH    변창흠   이한준"
+   },
+   "site_area": {
+    "before": 25868.0,
+    "after": 25868.0,
+    "unit": "㎡",
+    "lines": [
+     31
+    ],
+    "quote": "공공주택 건설사업       일산동구 장항동       25,868.00 25,868.00 (신혼희망타운 759호) 및      LH    변창흠   이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 759,
+    "after": 759,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 759,
+      "after": 759
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "고양장항 A-5BL      경기도 고양시                               아파트 8개동 공공주택 건설사업       일산동구 장항동       25,868.00 25,868.00 (신혼희망타운 759호) 및      LH    변창흠   이한준"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.12.",
+     "after": "사업승인 고시일~2024.03."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "양산사송",
+   "block": "A-2BL",
+   "project_name": "양산사송 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 양산시 동면 사송리, 내송리 일원",
+    "after": "경상남도 양산시 동면 사송리, 내송리 일원",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "경상남도 양산시 동면                                                                               고시일 사송리, 내송리 일원                                                                                 ∼"
+   },
+   "project_area": {
+    "before": 19159.0,
+    "after": 19159.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "공공주택 건설사업              19,159.00 19,159.00 (신혼희망타운 479호) 및              LH    변창흠   이한준      ∼"
+   },
+   "site_area": {
+    "before": 19159.0,
+    "after": 19159.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "공공주택 건설사업              19,159.00 19,159.00 (신혼희망타운 479호) 및              LH    변창흠   이한준      ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 479,
+    "after": 479,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 479,
+      "after": 479
+     }
+    ],
+    "buildings_before": 7,
+    "buildings_after": 7,
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "양산사송 A-2BL                                    아파트 7개동                                      2019.12 공공주택 건설사업              19,159.00 19,159.00 (신혼희망타운 479호) 및              LH    변창흠   이한준      ∼"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2019.12~2023.08.",
+     "after": "사업승인 고시일~2023.12."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "구리갈매역세권",
+   "block": "A-1BL",
+   "project_name": "구리갈매역세권 A-1BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 구리시 갈매동 일원",
+    "after": "경기도 구리시 갈매동 일원",
+    "lines": [
+     44
+    ],
+    "quote": "A-1BL 공공주택 경기도 구리시 갈매동                                                                    고시일. 고시일"
+   },
+   "project_area": {
+    "before": 65279.0,
+    "after": 65279.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "65,279.00 65,279.00 (신혼희망타운 1,794호) 및           LH    변창흠   이한준"
+   },
+   "site_area": {
+    "before": 65279.0,
+    "after": 65279.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "65,279.00 65,279.00 (신혼희망타운 1,794호) 및           LH    변창흠   이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1794,
+    "after": 1794,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 1794,
+      "after": 1794
+     }
+    ],
+    "buildings_before": 19,
+    "buildings_after": 19,
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "아파트 19개동 65,279.00 65,279.00 (신혼희망타운 1,794호) 및           LH    변창흠   이한준"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.12.",
+     "after": "사업승인 고시일~2027.10."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "남양주진접2",
+   "block": "A-4BL",
+   "project_name": "남양주진접2 A-4BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 남양주시 진접읍 내각리, 연평리 일원",
+    "after": "경기도 남양주시 진접읍 내각리, 연평리 일원",
+    "lines": [
+     50,
+     52,
+     54
+    ],
+    "quote": "남양주진접2 A-4BL    경기도 남양주시                              아파트 5개동 공공주택 건설사업       진접읍 내각리,       16,293.00 16,293.00 (신혼희망타운 448호) 및      LH    변창흠   이한준 (신혼희망타운)        연평리 일원                               부대복리시설"
+   },
+   "project_area": {
+    "before": 16293.0,
+    "after": 16293.0,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "공공주택 건설사업       진접읍 내각리,       16,293.00 16,293.00 (신혼희망타운 448호) 및      LH    변창흠   이한준"
+   },
+   "site_area": {
+    "before": 16293.0,
+    "after": 16293.0,
+    "unit": "㎡",
+    "lines": [
+     52
+    ],
+    "quote": "공공주택 건설사업       진접읍 내각리,       16,293.00 16,293.00 (신혼희망타운 448호) 및      LH    변창흠   이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 448,
+    "after": 448,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 448,
+      "after": 448
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "남양주진접2 A-4BL    경기도 남양주시                              아파트 5개동 공공주택 건설사업       진접읍 내각리,       16,293.00 16,293.00 (신혼희망타운 448호) 및      LH    변창흠   이한준"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.12.",
+     "after": "사업승인 고시일~2028.04."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "화성동탄2",
+   "block": "A-54BL",
+   "project_name": "화성동탄2 A-54BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 화성시 신동 111-1 일원",
+    "after": "경기도 화성시 신동 111-1 일원",
+    "lines": [
+     58,
+     60
+    ],
+    "quote": "경기도 화성시 신동                                                                    고시일. 고시일. 111-1 일원                                                                      ∼         ∼"
+   },
+   "project_area": {
+    "before": 48406.0,
+    "after": 48406.0,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "공공주택 건설사업                      48,406.00 48,406.00    (행복주택 1,350호) 및   LH    이한준   좌동"
+   },
+   "site_area": {
+    "before": 48406.0,
+    "after": 48406.0,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "공공주택 건설사업                      48,406.00 48,406.00    (행복주택 1,350호) 및   LH    이한준   좌동"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1350,
+    "after": 1350,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1350,
+      "after": 1350
+     }
+    ],
+    "buildings_before": 13,
+    "buildings_after": 13,
+    "lines": [
+     57,
+     59
+    ],
+    "quote": "화성동탄2 A-54BL                                            아파트 13개동 공공주택 건설사업                      48,406.00 48,406.00    (행복주택 1,350호) 및   LH    이한준   좌동"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023.08.",
+     "after": "사업승인 고시일~2023.11."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 이한준",
+     "after": "좌동"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "양주옥정",
+   "block": "A-25BL",
+   "project_name": "양주옥정 A-25BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 옥정동 732-1번지 일원",
+    "after": "경기도 양주시 옥정동 732-1번지 일원",
+    "lines": [
+     65,
+     67
+    ],
+    "quote": "경기도 양주시 옥정동                      아파트 8개동(행복주택                                 고시일 고시일 732-1번지 일원                     1,215호) 및 부대복리시설                                 ∼         ∼"
+   },
+   "project_area": {
+    "before": 51723.0,
+    "after": 51723.0,
+    "unit": "㎡",
+    "lines": [
+     66
+    ],
+    "quote": "공공주택 건설사업               51,723.00 51,723.00                             LH    김현준   이한준"
+   },
+   "site_area": {
+    "before": 51723.0,
+    "after": 51723.0,
+    "unit": "㎡",
+    "lines": [
+     66
+    ],
+    "quote": "공공주택 건설사업               51,723.00 51,723.00                             LH    김현준   이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1215,
+    "after": 1215,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1215,
+      "after": 1215
+     }
+    ],
+    "buildings_before": 8,
+    "buildings_after": 8,
+    "lines": [
+     65,
+     67
+    ],
+    "quote": "경기도 양주시 옥정동                      아파트 8개동(행복주택                                 고시일 고시일 732-1번지 일원                     1,215호) 및 부대복리시설                                 ∼         ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "사업승인 고시일~2023. 08.",
+     "after": "사업승인 고시일~2024. 0.2"
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "양주회천",
+   "block": "A–10(2)BL",
+   "project_name": "양주회천 A–10(2)BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 회정동 773번지 일원",
+    "after": "경기도 양주시 회정동 773번지 일원",
+    "lines": [
+     72,
+     74
+    ],
+    "quote": "경기도 양주시 회정동                           아파트 3개동(행복주택             직무대행                  고시일 773번지 일원                            680호) 및 부대복리시설            장충모                     ∼"
+   },
+   "project_area": {
+    "before": 15980.0,
+    "after": 15980.0,
+    "unit": "㎡",
+    "lines": [
+     73
+    ],
+    "quote": "공공주택 건설사업                  15,980.00 15,980.00                          LH         이한준       ∼"
+   },
+   "site_area": {
+    "before": 15980.0,
+    "after": 15980.0,
+    "unit": "㎡",
+    "lines": [
+     73
+    ],
+    "quote": "공공주택 건설사업                  15,980.00 15,980.00                          LH         이한준       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 680,
+    "after": 680,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 680,
+      "after": 680
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     72,
+     74
+    ],
+    "quote": "경기도 양주시 회정동                           아파트 3개동(행복주택             직무대행                  고시일 773번지 일원                            680호) 및 부대복리시설            장충모                     ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2018. 12~2023. 12.",
+     "after": "사업승인 고시일~2024. 04."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "양주회천",
+   "block": "A-15BL",
+   "project_name": "양주회천 A-15BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 양주시 덕계동 770번지 일원",
+    "after": "경기도 양주시 덕계동 770번지 일원",
+    "lines": [
+     79,
+     81
+    ],
+    "quote": "경기도 양주시 덕계동                              아파트 5개동 (행복주택            직무대행                  고시일 770번지 일원                               880호) 및 부대복리시설            장충모                     ∼"
+   },
+   "project_area": {
+    "before": 22243.0,
+    "after": 22243.0,
+    "unit": "㎡",
+    "lines": [
+     80
+    ],
+    "quote": "공공주택 건설사업               22,243.00 22,243.00                             LH         이한준       ∼"
+   },
+   "site_area": {
+    "before": 22243.0,
+    "after": 22243.0,
+    "unit": "㎡",
+    "lines": [
+     80
+    ],
+    "quote": "공공주택 건설사업               22,243.00 22,243.00                             LH         이한준       ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 880,
+    "after": 880,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 880,
+      "after": 880
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     79,
+     81
+    ],
+    "quote": "경기도 양주시 덕계동                              아파트 5개동 (행복주택            직무대행                  고시일 770번지 일원                               880호) 및 부대복리시설            장충모                     ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2018. 12~2023. 12.",
+     "after": "사업승인 고시일~2024. 05."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  },
+  {
+   "district_label": "문산선유5",
+   "block": "2BL",
+   "project_name": "문산선유5 2BL 공공주택 건설사업(국민임대, 행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 파주시 문산읍 선유리 398-2번지 일원",
+    "after": "경기도 파주시 문산읍 선유리 398-2번지 일원",
+    "lines": [
+     86,
+     88
+    ],
+    "quote": "공공주택 건설사업 경기도 파주시 문산읍                                  (국민임대 420호,                                  고시일 (국민임대,   선유리 398-2번지 일원                              행복주택 300호)                                      ∼"
+   },
+   "project_area": {
+    "before": 24231.0,
+    "after": 24231.0,
+    "unit": "㎡",
+    "lines": [
+     87
+    ],
+    "quote": "24,231.00 24,231.00                           LH    김현준   이한준      ∼"
+   },
+   "site_area": {
+    "before": 24231.0,
+    "after": 24231.0,
+    "unit": "㎡",
+    "lines": [
+     87
+    ],
+    "quote": "24,231.00 24,231.00                           LH    김현준   이한준      ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 720,
+    "after": 720,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 420,
+      "after": 420
+     },
+     {
+      "type": "행복주택",
+      "before": 300,
+      "after": 300
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     84,
+     86,
+     88
+    ],
+    "quote": "문산선유5 2BL                                               아파트5개동                                     사업승인 공공주택 건설사업 경기도 파주시 문산읍                                  (국민임대 420호,                                  고시일 (국민임대,   선유리 398-2번지 일원                              행복주택 300호)                                      ∼",
+    "computed": true,
+    "computed_from": "420+300"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행기간": {
+     "before": "2017. 12~2023. 06.",
+     "after": "사업승인 고시일~2025. 01."
+    },
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업시행기간 변경"
+   }
+  }
+ ],
+ "notes": "변경승인(사업시행자 대표자명, 사업기간). '※ 변경내역 : 사업시행자 대표자 성명 및 사업시행기간 변경'(92행). 표에는 면적·사업규모가 한 값만 있어 면적·세대수·동수의 before는 after와 같게 적음. 대표자와 사업시행기간 당초/변경은 other_facts에 적음. 세대수 단위는 원문대로 '호'. 제목의 11개 블록과 본문 대상 수 11이 일치. 양산사송 A-2BL: 사업시행기간 칸이 줄로 쪼개져 있어 열 위치로 당초 2019.12~2023.08., 변경 사업승인 고시일~2023.12.로 읽음 양주옥정 A-25BL: 사업시행기간 변경 종료가 원문에 '2024. 0.2'로 적혀 있음(2024.02.로 보임) 양주회천 A–10(2)BL: 블록 표기 'A–10(2)BL'은 원문(대시 문자 포함) 그대로. 사업시행기간은 열 위치로 당초 2018.12~2023.12., 변경 사업승인 고시일~2024.04.로 읽음 양주회천 A-15BL: 사업시행기간은 열 위치로 당초 2018.12~2023.12., 변경 사업승인 고시일~2024.05.로 읽음 문산선유5 2BL: 세대수 합계는 유형별 합 420+300로 계산 문산선유5 2BL: 사업·대지면적이 이 고시에서는 24,231.00(2021-866호에서는 24,231.10). 사업시행기간은 열 위치로 당초 2017.12~2023.06., 변경 사업승인 고시일~2025.01.로 읽음"
+}

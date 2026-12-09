@@ -1,0 +1,147 @@
+{
+ "district_label": "강화온수",
+ "rows": [
+  {
+   "content_id": "00000000000000001546402928043000",
+   "notice_no": "국토교통부고시 제2018-958호",
+   "date": "2019-01-03",
+   "event_type": "최초승인",
+   "district_label": "강화온수",
+   "block": "1BL",
+   "project_name": "강화온수 마을정비형 공공주택사업",
+   "project_discriminator": "",
+   "location": "인천광역시 강화군 길상면 온수리 30번지 일원",
+   "units_before": "",
+   "units_after": 140,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 9900,
+   "site_area_before": "",
+   "site_area_after": 9900,
+   "floor_area_before": "",
+   "floor_area_after": 7286.85
+  },
+  {
+   "content_id": "00000000000000001603690752180000",
+   "notice_no": "국토교통부고시 제2020-754호",
+   "date": "2020-10-28",
+   "event_type": "변경승인",
+   "district_label": "강화온수",
+   "block": "1BL",
+   "project_name": "강화온수 마을정비형 공공주택사업",
+   "project_discriminator": "",
+   "location": "인천광역시 강화군 길상면 온수리 30-1번지 일원",
+   "units_before": 140,
+   "units_after": 140,
+   "units_by_type": "",
+   "housing_types": "마을정비형 공공주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": [
+    {
+     "field": "project_area",
+     "adopted": 9851,
+     "lines": [
+      14
+     ],
+     "quote": "ᄋ 사 업 면 적 : 기정 – 9,900m2 / 변경 - 9,851m2",
+     "old_csv_wrong_because": "자동값 9900은 기정 값을 읽은 것; 변경 값 9851이 맞아 기존 CSV 정상"
+    },
+    {
+     "field": "site_area",
+     "adopted": 9851,
+     "lines": [
+      15
+     ],
+     "quote": "ᄋ 대 지 면 적 : 기정 – 9,900m2 / 변경 - 9,851m2",
+     "old_csv_wrong_because": "자동값 9900은 기정 값; 기존 CSV 정상"
+    },
+    {
+     "field": "floor_area",
+     "adopted": 7547.59,
+     "lines": [
+      16
+     ],
+     "quote": "ᄋ 연      면     적 : 기정 - 7,286.85m2 / 변경 - 7,547.59m2",
+     "old_csv_wrong_because": "자동값 7286.85는 기정 값; 기존 CSV 정상"
+    }
+   ],
+   "project_area_before": 9900,
+   "project_area_after": 9851,
+   "site_area_before": 9900,
+   "site_area_after": 9851,
+   "floor_area_before": 7286.85,
+   "floor_area_after": 7547.59
+  },
+  {
+   "content_id": "I0000000000000001679449115536000",
+   "notice_no": "국토교통부고시 제2023-157호",
+   "date": "2023-03-27",
+   "event_type": "변경승인",
+   "district_label": "강화온수",
+   "block": "",
+   "project_name": "강화온수 마을정비형 공공주택사업 (영구 • 국민 ·행복)",
+   "project_discriminator": "",
+   "location": "인천광역시 강화군 길상면 온수리 30-1번지 일원",
+   "units_before": 140,
+   "units_after": 140,
+   "units_by_type": "영구임대 20 / 국민임대 50 / 행복주택 70",
+   "housing_types": "영구임대 / 국민임대 / 행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "units",
+    "adopted": 140,
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "quote": "영구임대 20세대, 국민임대 50세대, 행복주택 70세대",
+    "old_csv_wrong_because": "기존 CSV 140이 맞음(20+50+70). 자동값 20은 영구임대만 읽음."
+   },
+   "project_area_before": 9851,
+   "project_area_after": 9851,
+   "site_area_before": 9851,
+   "site_area_after": 9851,
+   "floor_area_before": 7547.59,
+   "floor_area_after": 7551.07
+  },
+  {
+   "content_id": "I0000000000000001766989476540000",
+   "notice_no": "국토교통부고시 제2025-950호",
+   "date": "2026-01-02",
+   "event_type": "변경승인",
+   "district_label": "강화온수",
+   "block": "",
+   "project_name": "강화온수 마을정비형 공공주택사업(영구·국민·행복)",
+   "project_discriminator": "",
+   "location": "인천광역시 강화군 길상면 온수리30-1번지 일원",
+   "units_before": 140,
+   "units_after": 140,
+   "units_by_type": "영구임대 20 / 국민임대 50 / 행복주택 70",
+   "housing_types": "영구임대 / 국민임대 / 행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 9851,
+   "project_area_after": 9851,
+   "site_area_before": 9851,
+   "site_area_after": 9851,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

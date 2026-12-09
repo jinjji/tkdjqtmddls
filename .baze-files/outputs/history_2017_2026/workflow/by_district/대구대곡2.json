@@ -1,0 +1,31 @@
+{
+ "district_label": "대구대곡2",
+ "rows": [
+  {
+   "content_id": "00000000000000001491982365114000",
+   "notice_no": "국토교통부고시 제2017-220호",
+   "date": "2017-04-14",
+   "event_type": "최초승인",
+   "district_label": "대구대곡2",
+   "block": "B-BL",
+   "project_name": "대구대 2 지개발사업지구 내 곡       택             공공주 (공공임대리츠) 건설사업 B-BL              택",
+   "project_discriminator": "",
+   "location": "대구광 시 서구 대구대 2지구 지개발사업지구 내 역           달               곡           택                         B-BL",
+   "units_before": "",
+   "units_after": 395,
+   "units_by_type": "공공임대리츠 395",
+   "housing_types": "공공임대리츠",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 18467,
+   "site_area_before": "",
+   "site_area_after": 18467,
+   "floor_area_before": "",
+   "floor_area_after": 43770.74
+  }
+ ]
+}

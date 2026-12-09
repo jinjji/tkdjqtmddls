@@ -1,0 +1,559 @@
+{
+ "content_id": "I0000000000000001681199017356000",
+ "notice_no": "국토교통부고시 제2023-198호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 7,
+ "targets": [
+  {
+   "district_label": "구미송정",
+   "block": null,
+   "project_name": "구미송정 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경북 구미시 송정동 62 일원",
+    "after": "경북 구미시 송정동 62 일원",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "구미송정 공공주택 경북 구미시 송정동 직무대행 건설사업(행복주택) 62 일원 및 부대.복리시설 장충모 '23. 3. '24.12."
+   },
+   "project_area": {
+    "before": 6841.0,
+    "after": 6841.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "1 6,841.00 6,841.00 (250호, 14층 이하) LH 이한준 ∼ ∼"
+   },
+   "site_area": {
+    "before": 6841.0,
+    "after": 6841.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "1 6,841.00 6,841.00 (250호, 14층 이하) LH 이한준 ∼ ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 250,
+    "after": 250,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 250,
+      "before": 250
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "아파트 2개동 사장 '19.12. '19.12. 1 6,841.00 6,841.00 (250호, 14층 이하) LH 이한준 ∼ ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'19.12.∼'23. 3.",
+     "after": "'19.12.∼'24.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "대구침산",
+   "block": null,
+   "project_name": "대구침산 공공주택 건설공사(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "대구시 북구 침산동 1663-344 일원",
+    "after": "대구시 북구 침산동 1663-344 일원",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "대구침산 공공주택 대구시 북구 침산동 직무대행 건설공사(행복주택) 1663-344 일원 및 부대.복리시설 이정관 ∼'23. 6. ∼ '24. 6."
+   },
+   "project_area": {
+    "before": 1328.0,
+    "after": 1328.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "2 1,328.00 1,328.00 (28호, 6층 이하) LH 이한준 고 시 일 고 시 일"
+   },
+   "site_area": {
+    "before": 1328.0,
+    "after": 1328.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "2 1,328.00 1,328.00 (28호, 6층 이하) LH 이한준 고 시 일 고 시 일"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 28,
+    "after": 28,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 28,
+      "before": 28
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "아파트 1개동 사장 사업승인 사업승인 2 1,328.00 1,328.00 (28호, 6층 이하) LH 이한준 고 시 일 고 시 일"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼'23. 6.",
+     "after": "사업승인 고시일∼'24. 6."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 이정관",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "영광단주",
+   "block": null,
+   "project_name": "영광단주 공동주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전남 영광군 영광읍 단주리 392-1 일원",
+    "after": "전남 영광군 영광읍 단주리 392-1 일원",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "영광단주 공동주택 전남 영광군 영광읍 직무대행 건설사업(행복주택) 단주리 392-1 일원 및 부대.복리시설 장충모 ∼'23. 6. ∼'24. 9."
+   },
+   "project_area": {
+    "before": 8018.0,
+    "after": 8018.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "3 8,018.00 8,018.00 (300호, 15층 이하) LH 이한준 고 시 일 고 시 일"
+   },
+   "site_area": {
+    "before": 8018.0,
+    "after": 8018.0,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "3 8,018.00 8,018.00 (300호, 15층 이하) LH 이한준 고 시 일 고 시 일"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 300,
+    "after": 300,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 300,
+      "before": 300
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "아파트 2개동 사장 사업승인 사업승인 3 8,018.00 8,018.00 (300호, 15층 이하) LH 이한준 고 시 일 고 시 일"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼'23. 6.",
+     "after": "사업승인 고시일∼'24. 9."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "완주삼례",
+   "block": "A-1BL",
+   "project_name": "완주삼례 A-1BL 공공주택(행복주택) 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전북 완주군 삼례읍 삼레리 1688-5번지 일원",
+    "after": "전북 완주군 삼례읍 삼레리 1688-5번지 일원",
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "quote": "완주삼례 A-1BL 전북 완주군 삼례읍 아파트 2개동 '18.12 '18.12 4 공공주택(행복주택) 삼레리 1688-5번지 13,099.60 12,952.51 (300호, 15층 이하) LH 변창흠 이한준 ∼ ∼ 건설사업 일원 및 부대.복리시설 '23. 6. '24. 6."
+   },
+   "project_area": {
+    "before": 13099.6,
+    "after": 13099.6,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "4 공공주택(행복주택) 삼레리 1688-5번지 13,099.60 12,952.51 (300호, 15층 이하) LH 변창흠 이한준 ∼ ∼"
+   },
+   "site_area": {
+    "before": 12952.51,
+    "after": 12952.51,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "4 공공주택(행복주택) 삼레리 1688-5번지 13,099.60 12,952.51 (300호, 15층 이하) LH 변창흠 이한준 ∼ ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 300,
+    "after": 300,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 300,
+      "before": 300
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "완주삼례 A-1BL 전북 완주군 삼례읍 아파트 2개동 '18.12 '18.12 4 공공주택(행복주택) 삼레리 1688-5번지 13,099.60 12,952.51 (300호, 15층 이하) LH 변창흠 이한준 ∼ ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'18.12∼'23. 6.",
+     "after": "'18.12∼'24. 6."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "변창흠",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "청주수곡",
+   "block": null,
+   "project_name": "청주수곡 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충북 청주시 서원구 수곡1동 77-2번지 일원",
+    "after": "충북 청주시 서원구 수곡1동 77-2번지 일원",
+    "lines": [
+     31,
+     33,
+     35
+    ],
+    "quote": "충북 청주시 서원구 아파트 1개동, 사장 사업승인 사업승인 5 수곡1동 77-2번지 2,541.83 2,541.83 (80호, 11층 이하) LH 일원 ∼ '23. 6.∼ '24. 2."
+   },
+   "project_area": {
+    "before": 2541.83,
+    "after": 2541.83,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "5 수곡1동 77-2번지 2,541.83 2,541.83 (80호, 11층 이하) LH"
+   },
+   "site_area": {
+    "before": 2541.83,
+    "after": 2541.83,
+    "unit": "㎡",
+    "lines": [
+     33
+    ],
+    "quote": "5 수곡1동 77-2번지 2,541.83 2,541.83 (80호, 11층 이하) LH"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 80,
+    "after": 80,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 80,
+      "before": 80
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "충북 청주시 서원구 아파트 1개동, 사장 사업승인 사업승인 5 수곡1동 77-2번지 2,541.83 2,541.83 (80호, 11층 이하) LH"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼'23. 6.",
+     "after": "사업승인 고시일∼'24. 2."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S-12BL",
+   "project_name": "과천지식 S-12BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 과천시 갈현동 과천지식정보타운 내 S-12BL",
+    "after": "경기도 과천시 갈현동 과천지식정보타운 내 S-12BL",
+    "lines": [
+     37,
+     38,
+     39
+    ],
+    "quote": "과천지식 S-12BL 경기도 과천시 갈현동 아파트 6개동 '14.11. '14.11. 6 공공주택 건설사업 과천지식정보타운 내 34,705.00 34,705.00 (행복주택 1,464호) 및 LH 변창흠 이한준 ∼ ∼ (행복주택) S-12BL 부대복리시설 '23.03. '24.10."
+   },
+   "project_area": {
+    "before": 34705.0,
+    "after": 34705.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "6 공공주택 건설사업 과천지식정보타운 내 34,705.00 34,705.00 (행복주택 1,464호) 및 LH 변창흠 이한준 ∼ ∼"
+   },
+   "site_area": {
+    "before": 34705.0,
+    "after": 34705.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "6 공공주택 건설사업 과천지식정보타운 내 34,705.00 34,705.00 (행복주택 1,464호) 및 LH 변창흠 이한준 ∼ ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1464,
+    "after": 1464,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 1464,
+      "before": 1464
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "과천지식 S-12BL 경기도 과천시 갈현동 아파트 6개동 '14.11. '14.11. 6 공공주택 건설사업 과천지식정보타운 내 34,705.00 34,705.00 (행복주택 1,464호) 및 LH 변창흠 이한준 ∼ ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'14.11.∼'23.03.",
+     "after": "'14.11.∼'24.10."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "변창흠",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "청주산단1",
+   "block": null,
+   "project_name": "청주산단1 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 흥덕구 송정동 140-41",
+    "after": "충청북도 청주시 흥덕구 송정동 140-41",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "청주산단1 행복주택 충청북도 청주시 직무대행 7 건설사업 흥덕구 송정동 140-41 10,623.00 10,623.00 (행복주택 552호) 및 LH 이한준 ∼ ∼"
+   },
+   "project_area": {
+    "before": 10623.0,
+    "after": 10623.0,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "7 건설사업 흥덕구 송정동 140-41 10,623.00 10,623.00 (행복주택 552호) 및 LH 이한준 ∼ ∼"
+   },
+   "site_area": {
+    "before": 10623.0,
+    "after": 10623.0,
+    "unit": "㎡",
+    "lines": [
+     43
+    ],
+    "quote": "7 건설사업 흥덕구 송정동 140-41 10,623.00 10,623.00 (행복주택 552호) 및 LH 이한준 ∼ ∼"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 552,
+    "after": 552,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 552,
+      "before": 552
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "아파트 3개동 사장 '19.12. '19.12. 7 건설사업 흥덕구 송정동 140-41 10,623.00 10,623.00 (행복주택 552호) 및 LH 이한준 ∼ ∼"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "'19.12.∼'23.07.",
+     "after": "'19.12.∼'24.12."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "사장 직무대행 장충모",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 1~5번 사업규모에는 유형 표기 없이 호수만 있어 유형(행복주택)은 사업명칭과 고시 전문(2행)에서 가져옴. 6번 사업명칭 원문 표기는 '과천지식 S-12BL', 소재지 표기는 '과천지식정보타운 내 S-12BL'. 완주삼례 소재지 '삼레리'는 원문 표기."
+}

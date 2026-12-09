@@ -1,0 +1,103 @@
+{
+ "content_id": "I0000000000000001682471924767000",
+ "notice_no": "국토교통부고시 제2023-224호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "부여동남2",
+   "block": null,
+   "project_name": "부여동남2 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 부여군 부여읍 동남리 62번지 일원",
+    "after": "충청남도 부여군 부여읍 동남리 62번지 일원",
+    "lines": [
+     22
+    ],
+    "quote": "대지위치 충청남도 부여군 부여읍 동남리 62번지 일원"
+   },
+   "project_area": {
+    "before": 15094,
+    "after": 15094,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "사업면적(m2) 15,094"
+   },
+   "site_area": {
+    "before": 15094,
+    "after": 15094,
+    "unit": "㎡",
+    "lines": [
+     26
+    ],
+    "quote": "대지면적(m2) 15,094"
+   },
+   "floor_area": {
+    "before": 9222.91,
+    "after": 9222.91,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "연 면 적(m2) 9,222.91"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 50,
+      "after": 50
+     },
+     {
+      "type": "국민임대",
+      "before": 100,
+      "after": 100
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "computed": true,
+    "computed_from": "50+100",
+    "lines": [
+     29,
+     30,
+     31
+    ],
+    "quote": "아파트 6개동(행복주택 50세대, 국민임대 100세대, 3층이하) 및 부대.복리시설"
+   },
+   "housing_types": [
+    "행복주택",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 150,
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "행복주택 50세대, 국민임대 100세대",
+    "old_csv_wrong_because": "기존 CSV 150이 맞음(50+100). 자동값 50은 행복주택만 읽음."
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2023.12",
+     "after": "사업승인 고시일 ~ 2026.12"
+    },
+    "변경내역": "사업시행자 대표자, 사업기간 변경(사업개요 변경없음)"
+   }
+  }
+ ],
+ "notes": "사업개요 변경없음이므로 before=after. 세대수 합계는 유형별 합 50+100=150으로 계산."
+}

@@ -1,0 +1,92 @@
+{
+ "content_id": "00000000000000001609288020601000",
+ "notice_no": "국토교통부고시 제2020-1128호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "수원화서",
+   "block": null,
+   "project_name": "수원화서 공공주택 건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 수원시 팔달구 화서동 643번지",
+    "lines": [
+     56
+    ],
+    "quote": "대 지 위 치 : 경기도 수원시 팔달구 화서동 643번지"
+   },
+   "project_area": {
+    "before": null,
+    "after": 7864.0,
+    "unit": "㎡",
+    "lines": [
+     57
+    ],
+    "quote": "사 업 면 적 : 7,864.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 7864.0,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "대 지 면 적 : 7,864.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 48165.74,
+    "unit": "㎡",
+    "lines": [
+     59
+    ],
+    "quote": "연 면 적 : 48,165.74m2"
+   },
+   "units": {
+    "before": null,
+    "after": 500,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 500
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 3,
+    "lines": [
+     60
+    ],
+    "quote": "사 업 규 모 : 아파트 3개동(행복주택 500세대, 29층 이하) 및 부대‧복리시설"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 500,
+    "lines": [
+     60
+    ],
+    "quote": "행복주택 500세대",
+    "old_csv_wrong_because": "기존 CSV 500이 맞음. 자동추출값 1312는 사업개요 값이 아님"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": null,
+     "after": "사업승인 고시일 ~ 2023. 11."
+    },
+    "사업비": "92,553,133천원"
+   }
+  }
+ ],
+ "notes": "블록 없음. 자동추출 세대수 1312는 별첨(주차장 등) 값으로 보이며 본문 3. 사업개요의 500세대가 사업 규모. 별첨은 키워드로 확인."
+}

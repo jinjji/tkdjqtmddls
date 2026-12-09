@@ -1,0 +1,629 @@
+{
+ "content_id": "I0000000000000001669868226935000",
+ "notice_no": "국토교통부고시 제2022-708호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 8,
+ "targets": [
+  {
+   "district_label": "창원명곡",
+   "block": "A-2BL",
+   "project_name": "창원명곡 A-2BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "창원명곡 공공주택지구 내 A-2BL (경남 창원시 의창구 명곡동 34번지 일원 )",
+    "after": "창원명곡 공공주택지구 내 A-2BL (경남 창원시 의창구 명곡동 34번지 일원 )",
+    "lines": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "quote": "창원명곡 공공주택지구 내 A-2BL (경남 창원시 의창구 명곡동 34번지 일원 )"
+   },
+   "project_area": {
+    "before": 8024.0,
+    "after": 8024.0,
+    "unit": "㎡",
+    "lines": [
+     13
+    ],
+    "quote": "8,024.00"
+   },
+   "site_area": {
+    "before": 8024.0,
+    "after": 8024.0,
+    "unit": "㎡",
+    "lines": [
+     13
+    ],
+    "quote": "8,024.00 8,024.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 308,
+    "after": 308,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 308,
+      "after": 308
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "아파트 2개동 (행복주택 308세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "‘2020.12.∼‘2022.12.",
+     "after": "사업승인고시일∼‘2024.12."
+    }
+   }
+  },
+  {
+   "district_label": "남원노암",
+   "block": null,
+   "project_name": "남원노암 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전북 남원시 노암동 872-2번지",
+    "after": "전북 남원시 노암동 872-2번지",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "전북 남원시 노암동 872-2번지"
+   },
+   "project_area": {
+    "before": 3752.0,
+    "after": 3752.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "3,752.00"
+   },
+   "site_area": {
+    "before": 3752.0,
+    "after": 3752.0,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "3,752.00 3,752.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "아파트 1개동 (행복주택 120세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "’2020.12.~’2022.12.",
+     "after": "사업승인고시일~'2023.03."
+    }
+   }
+  },
+  {
+   "district_label": "과천주암",
+   "block": "A-1BL",
+   "project_name": "과천주암 A-1BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "과천주암 기업형 임대주택 공급촉진지구 내 A-1BL",
+    "after": "과천주암 기업형 임대주택 공급촉진지구 내 A-1BL",
+    "lines": [
+     22,
+     23,
+     24
+    ],
+    "quote": "과천주암 기업형 임대주택 공급촉진지구 내 A-1BL"
+   },
+   "project_area": {
+    "before": 10089.0,
+    "after": 10089.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "10,089.00"
+   },
+   "site_area": {
+    "before": 10089.0,
+    "after": 10089.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "10,089.00 10,089.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 386,
+    "after": 386,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 386,
+      "after": 386
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "아파트 2개동 (행복주택 386세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 박상우",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "‘2018.12.∼‘2022.12.",
+     "after": "사업승인고시일∼‘2027.06."
+    }
+   }
+  },
+  {
+   "district_label": "남양주 진접2",
+   "block": "A-8BL",
+   "project_name": "남양주 진접2 A-8BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "남양주진접2 공공주택지구 내 A-8BL",
+    "after": "남양주진접2 공공주택지구 내 A-8BL",
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "남양주진접2 공공주택지구 내 A-8BL"
+   },
+   "project_area": {
+    "before": 18636.0,
+    "after": 18636.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "18,636.00"
+   },
+   "site_area": {
+    "before": 18636.0,
+    "after": 18636.0,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "18,636.00 18,636.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 796,
+    "after": 796,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 796,
+      "after": 796
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "아파트 6개동 (행복주택 796세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "‘2019.12.~‘2022.12.",
+     "after": "사업승인고시일~‘2028.06."
+    }
+   }
+  },
+  {
+   "district_label": "전주덕진",
+   "block": null,
+   "project_name": "전주덕진 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "전북 전주시 덕진구 덕진동1가 1547-89번지",
+    "after": "전북 전주시 덕진구 덕진동1가 1547-89번지",
+    "lines": [
+     30,
+     32,
+     34
+    ],
+    "quote": "전북 전주시 덕진구 덕진동1가 1547-89번지"
+   },
+   "project_area": {
+    "before": 3578.0,
+    "after": 3578.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "3,578.00"
+   },
+   "site_area": {
+    "before": 3548.0,
+    "after": 3548.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "3,578.00 3,548.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 120,
+    "after": 120,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 120,
+      "after": 120
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "아파트 1개동 (행복주택 120세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 사장 직무대행 장충모",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "‘2019.12.∼‘2023.01.",
+     "after": "사업승인고시일∼‘2023.05."
+    }
+   }
+  },
+  {
+   "district_label": "원주태장2",
+   "block": "A-1BL",
+   "project_name": "원주태장2 A-1BL 공공주택건설사업(영구임대, 행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "원주태장2 도시개발사업지구 내 A-1BL (강원도 원주시 태장동 206번지 일원)",
+    "after": "원주태장2 도시개발사업지구 내 A-1BL (강원도 원주시 태장동 206번지 일원)",
+    "lines": [
+     36,
+     38,
+     40,
+     42
+    ],
+    "quote": "원주태장2 도시개발사업지구 내 A-1BL (강원도 원주시 태장동 206번지 일원)"
+   },
+   "project_area": {
+    "before": 16619.0,
+    "after": 16619.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "16,619.00"
+   },
+   "site_area": {
+    "before": 16619.0,
+    "after": 16619.0,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "16,619.00 16,619.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 690,
+    "after": 690,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 160,
+      "after": 160
+     },
+     {
+      "type": "행복주택",
+      "before": 530,
+      "after": 530
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     36,
+     38,
+     40
+    ],
+    "quote": "아파트 5개동 (영구임대 160세대 행복주택 530세대)",
+    "computed": true,
+    "computed_from": "160+530"
+   },
+   "housing_types": [
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "‘2019.12.~‘2023.02.",
+     "after": "사업승인고시일∼‘2023.12."
+    }
+   }
+  },
+  {
+   "district_label": "창원용원",
+   "block": null,
+   "project_name": "창원용원 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경남 창원시 진해구 용원동 1346, 1346-1번지",
+    "after": "경남 창원시 진해구 용원동 1346, 1346-1번지",
+    "lines": [
+     44,
+     45,
+     46
+    ],
+    "quote": "경남 창원시 진해구 용원동 1346, 1346-1번지"
+   },
+   "project_area": {
+    "before": 6585.0,
+    "after": 6585.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "6,585.00"
+   },
+   "site_area": {
+    "before": 6585.0,
+    "after": 6585.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "6,585.00 6,585.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 401,
+    "after": 401,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 401,
+      "after": 401
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "아파트 3개동 (행복주택 401세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 김현준",
+     "after": "LH 이한준"
+    },
+    "사업시행기간": {
+     "before": "‘2016.12.∼‘2023.05.",
+     "after": "사업승인고시일∼‘2026.05."
+    }
+   }
+  },
+  {
+   "district_label": "부천영상",
+   "block": null,
+   "project_name": "부천영상 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 부천시 상동 529-28번지",
+    "after": "경기도 부천시 상동 529-28번지",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "경기도 부천시 상동 529-28번지"
+   },
+   "project_area": {
+    "before": 9612.9,
+    "after": 9612.9,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "9,612.90"
+   },
+   "site_area": {
+    "before": 9612.9,
+    "after": 9612.9,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "9,612.90 9,612.90"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 850,
+    "after": 850,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 850,
+      "after": 850
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "아파트 2개동 (행복주택 850세대)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자": {
+     "before": "LH 변창흠, 부천시 김만수",
+     "after": "LH 이한준, 부천시 조용익"
+    },
+    "사업시행기간": {
+     "before": "사업승인고시일∼2022.10.",
+     "after": "사업승인고시일∼2023.11."
+    },
+    "부대시설": "업무시설 1동(12층), 부대복리시설"
+   }
+  }
+ ],
+ "notes": "사업면적·대지면적·사업규모는 기정/변경 구분 없이 한 값만 기재(변경내역은 사업시행자 대표자 성명 및 사업기간)이므로 before와 after를 같은 값으로 적음. 원주태장2 A-1BL 세대수 합계는 유형별 합 160+530으로 계산. 대상 8개(제목 '8개 블록'과 일치). 부천영상 사업시행기간 당초/변경 칸은 줄 배치상 '사업승인고시일∼2022.10.'과 '고시일∼2023.11.'로 읽음."
+}

@@ -1,0 +1,163 @@
+{
+ "content_id": "I0000000000000001748237890151000",
+ "notice_no": "국토교통부고시 제2025-261호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "천안입장지구",
+   "block": null,
+   "project_name": "천안입장지구 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 천안시 서북구 입장면 하장리 105-4번지 일원",
+    "after": "충청남도 천안시 서북구 입장면 하장리 105-4번지 일원",
+    "lines": [
+     17,
+     18,
+     19,
+     21,
+     22,
+     24,
+     25
+    ],
+    "quote": "충청남도 천안시 사업승인 사업승인 천안입장지구 서북구 아파트 2개동 마을정비형 입장면 7,743.00 7,743.00 (142세대. 12층) 및 공공주택사업 하장리 김현준 이한준 ∼ ∼ 105-4번지 2025.07. 2029.03. 일원"
+   },
+   "project_area": {
+    "before": 7743.0,
+    "after": 7743.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "마을정비형 입장면 7,743.00 7,743.00 (142세대. 12층) 및"
+   },
+   "site_area": {
+    "before": 7743.0,
+    "after": 7743.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "마을정비형 입장면 7,743.00 7,743.00 (142세대. 12층) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 142,
+    "after": 142,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "천안입장지구 서북구 아파트 2개동 마을정비형 입장면 7,743.00 7,743.00 (142세대. 12층) 및"
+   },
+   "housing_types": [
+    "마을정비형"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2025.07.",
+     "after": "사업승인 고시일∼2029.03."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "천안동면지구",
+   "block": "A-1BL",
+   "project_name": "천안동면지구 A-1BL 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 천안시 동남구 동면 동산리 562-8번지 일원",
+    "after": "충청남도 천안시 동남구 동면 동산리 562-8번지 일원",
+    "lines": [
+     28,
+     29,
+     31,
+     33,
+     35,
+     36
+    ],
+    "quote": "충청남도 사업승인 사업승인 천안동면지구 천안시 A-1BL 동남구 동면 마을정비형 동산리 김현준 이한준 ∼ ∼ 공공주택사업 562-8번지 일원 2025.06. 2029.03."
+   },
+   "project_area": {
+    "before": 9854.0,
+    "after": 9854.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "9,854.00 9,854.00 (172세대, 12층) 및"
+   },
+   "site_area": {
+    "before": 9854.0,
+    "after": 9854.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "9,854.00 9,854.00 (172세대, 12층) 및"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 172,
+    "after": 172,
+    "unit": "세대",
+    "by_type": [],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "아파트 2개동 LH LH 고시일 고시일 9,854.00 9,854.00 (172세대, 12층) 및"
+   },
+   "housing_types": [
+    "마을정비형"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일∼2025.06.",
+     "after": "사업승인 고시일∼2029.03."
+    },
+    "사업시행자 대표자": {
+     "LH": {
+      "before": "김현준",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업시행자 대표자 성명 및 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 사업규모에 임대·분양 유형 표기가 없어 by_type은 비우고 housing_types에는 사업명의 '마을정비형'만 적음."
+}

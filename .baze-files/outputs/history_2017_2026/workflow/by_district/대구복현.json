@@ -1,0 +1,31 @@
+{
+ "district_label": "대구복현",
+ "rows": [
+  {
+   "content_id": "00000000000000001541983234984000",
+   "notice_no": "국토교통부고시 제2018-666호",
+   "date": "2018-11-13",
+   "event_type": "변경승인",
+   "district_label": "대구복현",
+   "block": "",
+   "project_name": "대구복현 행복주택 건설사업",
+   "project_discriminator": "",
+   "location": "대구광역시 북구 복현동 37번지 외 4개 필지 (지번 : 복현동 37, 33-1, 625-2, 625-3, 37-7)",
+   "units_before": 180,
+   "units_after": 197,
+   "units_by_type": "행복주택 197",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 4491,
+   "project_area_after": 4347.85,
+   "site_area_before": 4491,
+   "site_area_after": 4347.85,
+   "floor_area_before": 8934.9,
+   "floor_area_after": 9352.91
+  }
+ ]
+}

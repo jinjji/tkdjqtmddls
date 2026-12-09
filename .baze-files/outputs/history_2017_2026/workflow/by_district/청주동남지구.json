@@ -1,0 +1,39 @@
+{
+ "district_label": "청주동남지구",
+ "rows": [
+  {
+   "content_id": "00000000000000001568766604370000",
+   "notice_no": "국토교통부고시 제2019-497호",
+   "date": "2019-09-19",
+   "event_type": "변경승인",
+   "district_label": "청주동남지구",
+   "block": "A-3BL",
+   "project_name": "청주동남지구 택지개발사업 내 A-3BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "충북 청주시 상당구 용정, 용암, 운동동 일원 청주동남지구 내 A-3BL",
+   "units_before": 1310,
+   "units_after": 1299,
+   "units_by_type": "국민임대 1299",
+   "housing_types": "국민임대",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": {
+    "field": "units",
+    "adopted": 1299,
+    "lines": [
+     22
+    ],
+    "quote": "(국민임대 1,310세대, 20~25층) (국민임대 1,299세대, 20~25층) 감 11세대",
+    "old_csv_wrong_because": "기존 CSV 11은 비고의 증감(감 11세대)을 세대수로 적은 오류. 변경 세대수는 1,299"
+   },
+   "project_area_before": 44407,
+   "project_area_after": 44034,
+   "site_area_before": 44407,
+   "site_area_after": 44034,
+   "floor_area_before": 110953.7,
+   "floor_area_after": 111540.88
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "content_id": "I0000000000000001657873527155000",
+ "notice_no": "국토교통부고시 제2022-426호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 4,
+ "targets": [
+  {
+   "district_label": "양산사송",
+   "block": "A-5블록",
+   "project_name": "양산사송 A-5블록 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경상남도 양산시 동면 사송리, 내송리 양산사송 공공택지지구 내 A-5BL",
+    "after": "경상남도 양산시 동면 사송리, 내송리 양산사송 공공택지지구 내 A-5BL",
+    "lines": [
+     15,
+     17,
+     19
+    ],
+    "quote": "경상남도 양산시 동면 사송리, 내송리 양산사송 공공택지지구 내 A-5BL"
+   },
+   "project_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "36,590 36,590 .00 .00"
+   },
+   "site_area": {
+    "before": 36590.0,
+    "after": 36590.0,
+    "unit": "㎡",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "36,590 36,590 .00 .00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 985,
+    "after": 985,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 521,
+      "after": 521
+     },
+     {
+      "type": "영구임대",
+      "before": 464,
+      "after": 464
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "아파트 5개동(국민 521호, 영구 464호)",
+    "computed": true,
+    "computed_from": "521+464"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 김현준",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "'17.12.∼'22.05.",
+     "after": "'17.12.∼'23.01."
+    }
+   }
+  },
+  {
+   "district_label": "수서역세권",
+   "block": "A-2블록",
+   "project_name": "수서역세권 A-2블록 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "서울특별시 강남구 수서동, 자곡동 일원",
+    "after": "서울특별시 강남구 수서동, 자곡동 일원",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "서울특별시 강남구 수서동, 자곡동 일원"
+   },
+   "project_area": {
+    "before": 25519.0,
+    "after": 25519.0,
+    "unit": "㎡",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "25,519 25,519 .00 .00"
+   },
+   "site_area": {
+    "before": 25519.0,
+    "after": 25519.0,
+    "unit": "㎡",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "25,519 25,519 .00 .00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 1080,
+    "after": 1080,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 1080,
+      "after": 1080
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "아파트 10개동(행복 1,080호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 변창흠",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "'17.12.∼'21.12.",
+     "after": "'17.12.∼'23.12."
+    }
+   }
+  },
+  {
+   "district_label": "부여동남",
+   "block": null,
+   "project_name": "부여동남 마을정비형 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청남도 부여군 부여읍 동남리 49-2번지 일원",
+    "after": "충청남도 부여군 부여읍 동남리 49-2번지 일원",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "충청남도 부여군 부여읍 동남리 49-2번지 일원"
+   },
+   "project_area": {
+    "before": 14218.0,
+    "after": 14218.0,
+    "unit": "㎡",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "14,218 14,218 .00 .00"
+   },
+   "site_area": {
+    "before": 14218.0,
+    "after": 14218.0,
+    "unit": "㎡",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "14,218 14,218 .00 .00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 150,
+    "after": 150,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 100,
+      "after": 100
+     },
+     {
+      "type": "행복주택",
+      "before": 50,
+      "after": 50
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "아파트 5개동(국민 100호, 행복 50호)",
+    "computed": true,
+    "computed_from": "100+50"
+   },
+   "housing_types": [
+    "국민임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 박상우",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "'19.12.∼'21.09.",
+     "after": "'19.12.∼'27.12."
+    }
+   }
+  },
+  {
+   "district_label": "광주장덕",
+   "block": "C20블록",
+   "project_name": "광주장덕 C20블록 공공주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 광산구 장덕동 1293번지 일원",
+    "after": "광주광역시 광산구 장덕동 1293번지 일원",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "광주광역시 광산구 장덕동 1293번지 일원"
+   },
+   "project_area": {
+    "before": 5515.2,
+    "after": 5515.2,
+    "unit": "㎡",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "5,515.20"
+   },
+   "site_area": {
+    "before": 5515.2,
+    "after": 5515.2,
+    "unit": "㎡",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "5,515.20"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 209,
+    "after": 209,
+    "unit": "호",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 209,
+      "after": 209
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     31
+    ],
+    "quote": "아파트 2개동(행복 209호)"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업시행자 대표자": {
+     "before": "LH 박상우",
+     "after": "LH 김현준"
+    },
+    "사업시행기간": {
+     "before": "'16.12.∼'21.05.",
+     "after": "'16.12.∼'26.12."
+    }
+   }
+  }
+ ],
+ "notes": "4개 블록 각각 한 대상. 면적·사업규모는 기정/변경 열이 없고 변경내역이 대표자·시행기간이라 before=after. 면적 값은 표 칸이 두 줄로 쪼개져 있어(예 '36,590' + '.00', '5,515.' + '20') 이어 붙여 읽음. 세대수 합계는 유형별 합 521+464, 100+50으로 계산. 블록 표기는 사업명칭 열 원문('A-5블록' 등) 그대로."
+}

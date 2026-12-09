@@ -1,0 +1,105 @@
+{
+ "content_id": "I0000000000000001668758312486000",
+ "notice_no": "국토교통부고시 제2022-666호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "AA5BL",
+   "project_name": "인천검단 AA5BL 공동주택 건설사업(영구임대, 국민임대)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천검단 택지개발사업지구 내 AA5BL",
+    "after": "인천검단 택지개발사업지구 내 AA5BL",
+    "lines": [
+     18,
+     19,
+     20
+    ],
+    "quote": "인천검단 택지개발사업지구 내 가. 대지위치                                        좌 동 AA5BL"
+   },
+   "project_area": {
+    "before": 32871.0,
+    "after": 32871.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "나. 사업면적(m2)             32,871.00               좌 동"
+   },
+   "site_area": {
+    "before": 32871.0,
+    "after": 32871.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "다. 대지면적(m2)             32,871.00               좌 동"
+   },
+   "floor_area": {
+    "before": 71920.9,
+    "after": 71893.39,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "라. 연 면 적(m2)             71,920.90             71,893.39   감 27.51"
+   },
+   "units": {
+    "before": 1000,
+    "after": 1000,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대",
+      "before": 250,
+      "after": 250
+     },
+     {
+      "type": "국민임대",
+      "before": 750,
+      "after": 750
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     26,
+     27,
+     28
+    ],
+    "quote": "아파트 6개동 마. 사업규모            (영구임대 250세대, 국민임대            좌동 750세대) 및 부대 복리시설",
+    "computed": true,
+    "computed_from": "250+750"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1000,
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "영구임대 250세대, 국민임대 750세대",
+    "old_csv_wrong_because": "기존 CSV 250은 영구임대만 읽은 값(합계 아님). 자동추출 1000이 맞음"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2022. 12.",
+     "after": "사업승인 고시일 ~ 2022. 12."
+    },
+    "사업비": "166,116,025천원(변경없음)"
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 250+750으로 계산. 기존 CSV 250은 영구임대 일부 값이라 틀림. 사업규모 변경 칸 좌동이라 기정=변경."
+}

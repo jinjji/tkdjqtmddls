@@ -1,0 +1,31 @@
+{
+ "district_label": "충주안림",
+ "rows": [
+  {
+   "content_id": "I0000000000000001732169800280000",
+   "notice_no": "국토교통부고시 제2024-649호",
+   "date": "2024-11-26",
+   "event_type": "최초승인",
+   "district_label": "충주안림",
+   "block": "A1BL",
+   "project_name": "충주안림 A1BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": "",
+   "location": "충청북도 충주시 안림동 일원 (충주안림지구 내 A1BL)",
+   "units_before": "",
+   "units_after": 507,
+   "units_by_type": "통합공공임대 507",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 17011,
+   "site_area_before": "",
+   "site_area_after": 17011,
+   "floor_area_before": "",
+   "floor_area_after": 44044.43
+  }
+ ]
+}

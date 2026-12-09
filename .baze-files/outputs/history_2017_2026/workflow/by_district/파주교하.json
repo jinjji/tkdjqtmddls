@@ -1,0 +1,31 @@
+{
+ "district_label": "파주교하",
+ "rows": [
+  {
+   "content_id": "00000000000000001609466312574000",
+   "notice_no": "국토교통부고시 제2020-1160호",
+   "date": "2021-01-04",
+   "event_type": "최초승인",
+   "district_label": "파주교하",
+   "block": "A-16BL",
+   "project_name": "파주교하지구 A-16BL 공공주택 건설사업(행복주택)",
+   "project_discriminator": "",
+   "location": "경기도 파주시 교하읍 파주교하택지개발지구내 A-16BL(파주시 문발동 558번지)",
+   "units_before": "",
+   "units_after": 320,
+   "units_by_type": "행복주택 320",
+   "housing_types": "행복주택",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 12907.7,
+   "site_area_before": "",
+   "site_area_after": 12907.7,
+   "floor_area_before": "",
+   "floor_area_after": 22657.87
+  }
+ ]
+}

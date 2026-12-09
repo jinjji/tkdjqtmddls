@@ -1,0 +1,31 @@
+{
+ "district_label": "밀양나노융합국가산단",
+ "rows": [
+  {
+   "content_id": "I0000000000000001766550327760000",
+   "notice_no": "국토교통부고시 제2025-832호",
+   "date": "2025-12-31",
+   "event_type": "최초승인",
+   "district_label": "밀양나노융합국가산단",
+   "block": "C2BL",
+   "project_name": "밀양나노융합국가산단 C2BL 공공주택 건설사업(통합공공임대)",
+   "project_discriminator": "",
+   "location": "경상남도 밀양시 부북면 감천리 260-1번지 일원(밀양 나노융합 국가산단 내 C2BL)",
+   "units_before": "",
+   "units_after": 250,
+   "units_by_type": "통합공공임대 250",
+   "housing_types": "통합공공임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 7006.8,
+   "site_area_before": "",
+   "site_area_after": 7006.8,
+   "floor_area_before": "",
+   "floor_area_after": 23443.2
+  }
+ ]
+}

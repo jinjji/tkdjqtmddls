@@ -1,0 +1,89 @@
+{
+ "content_id": "00000000000000001538024781795000",
+ "notice_no": "국토교통부고시 제2018-569호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "강화새시장",
+   "block": "1BL",
+   "project_name": "강화새시장 마을정비형 공공주택사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "인천광역시 강화군 강화읍 신문리 226번지 일원",
+    "after": "인천광역시 강화군 강화읍 신문리 226번지 일원",
+    "lines": [
+     34
+    ],
+    "quote": "ᄋ 대 지 위 치 : 인천광역시 강화군 강화읍 신문리 226번지 일원"
+   },
+   "project_area": {
+    "before": 3032.0,
+    "after": 3003.0,
+    "unit": "㎡",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ᄋ 사 업 면 적 : (기정) 3,032.00m2 (변경) 3,003.00m2"
+   },
+   "site_area": {
+    "before": 3032.0,
+    "after": 3003.0,
+    "unit": "㎡",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ᄋ 대 지 면 적 : (기정) 3,032.00m2 (변경) 3,003.00m2"
+   },
+   "floor_area": {
+    "before": 2600.83,
+    "after": 2614.47,
+    "unit": "㎡",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ᄋ 연 면      적 : (기정) 2,600.83m2 (변경) 2,614.47m2"
+   },
+   "units": {
+    "before": 40,
+    "after": 40,
+    "unit": "세대",
+    "lines": [
+     41
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 1개동(40세대, 6층) 및 부대.복리시설",
+    "by_type": [],
+    "buildings_before": 1,
+    "buildings_after": 1
+   },
+   "housing_types": [
+    "마을정비형 공공주택"
+   ],
+   "prior_notice_no": "국토교통부고시 제2017-864호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": [
+    {
+     "field": "project_area",
+     "adopted": 3003.0,
+     "lines": [
+      35,
+      36
+     ],
+     "quote": "ᄋ 사 업 면 적 : (기정) 3,032.00m2 (변경) 3,003.00m2",
+     "old_csv_wrong_because": "자동값 3032는 기정 값; 변경 값 3003이 맞아 기존 CSV 정상"
+    }
+   ],
+   "other_facts": {
+    "사업기간": "2017.12.26. ~ 2020. 12. (변경없음)",
+    "사업비": "8,458,610천원 (변경없음)"
+   }
+  }
+ ],
+ "notes": "세대수 변경 표기 없음(40세대, 기정·변경 동일로 기재). 블록 1BL은 별첨 표(줄 271·274)에 기재. 별첨은 키워드로만 확인, 사업개요는 모두 읽음."
+}

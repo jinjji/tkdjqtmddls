@@ -1,0 +1,83 @@
+{
+ "content_id": "00000000000000001506413295732000",
+ "notice_no": "국토교통부고시 제2017-639호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "원주태장5지구",
+   "block": null,
+   "project_name": "원주태장5지구 공공주택건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "강원도 원주시 태장동 131번지 일원",
+    "after": "강원도 원주시 태장동 131번지 일원",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "강원도 원주시 34,187.00 28,074.00 영구임대 태장동 131번지 일원"
+   },
+   "project_area": {
+    "before": 34187,
+    "after": 34187,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "34,187.00 28,074.00"
+   },
+   "site_area": {
+    "before": 28074,
+    "after": 28074,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "34,187.00 28,074.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 연면적 없음"
+   },
+   "units": {
+    "before": 514,
+    "after": 514,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대(국민임대)",
+      "before": 514,
+      "after": 514
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "영구임대 아파트 3개동(국민임대 514세대, 13~15층)"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2013.12 ~2017.09",
+     "after": "2013.12 ~2017.12"
+    },
+    "변경내역": "사업기간 3개월 증"
+   }
+  }
+ ],
+ "notes": "변경내역이 사업기간뿐이어서 면적·세대수 before=after 로 적음(기정 열 없음). 본문 구간 전체 확인."
+}

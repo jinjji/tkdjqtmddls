@@ -1,0 +1,31 @@
+{
+ "district_label": "순천선평3",
+ "rows": [
+  {
+   "content_id": "00000000000000001517224252070000",
+   "notice_no": "국토교통부고시 제2018-75호",
+   "date": "2018-01-31",
+   "event_type": "변경승인",
+   "district_label": "순천선평3",
+   "block": "",
+   "project_name": "순천선평3지구 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "좌 동",
+   "units_before": 820,
+   "units_after": 820,
+   "units_by_type": "",
+   "housing_types": "영구임대",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 30179.7,
+   "project_area_after": 30179.8,
+   "site_area_before": 27373,
+   "site_area_after": 27373.1,
+   "floor_area_before": 47663.05,
+   "floor_area_after": 47663.05
+  }
+ ]
+}

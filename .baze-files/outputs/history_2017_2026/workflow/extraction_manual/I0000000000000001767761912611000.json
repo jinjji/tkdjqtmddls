@@ -1,0 +1,50 @@
+{
+ "content_id": "I0000000000000001767761912611000",
+ "notice_no": "국토교통부고시 제2026-24호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "의왕군포안산",
+   "block": "S1-3BL",
+   "project_name": "공공주택건설 사업계획 승인(의왕군포안산 S1-3BL)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2024-175호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "정정내용": "고시번호 오류: 제2024-175호 → 제2025-930호"
+   }
+  }
+ ],
+ "notes": "정정고시. 고시번호 오류 정정(제2024-175호 → 제2025-930호). 사업개요 값 없음(정상)."
+}

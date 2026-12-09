@@ -1,0 +1,78 @@
+{
+ "content_id": "I0000000000000001641182284105000",
+ "notice_no": "국토교통부고시 제2021-1570호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "안산장상",
+   "block": "A-1BL",
+   "project_name": "안산장상 A-1BL 공공주택 건설사업 (신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 안산시 상록구 장상동, 수암동, 보곡동, 양산동 일원 내 안산장상 A-1BL",
+    "unit": null,
+    "lines": [
+     15
+    ],
+    "quote": "대 지 위 치 : 경기도 안산시 상록구 장상동, 수암동, 보곡동, 양산동 일원 내 안산장상 A-1BL"
+   },
+   "project_area": {
+    "before": null,
+    "after": 21427.0,
+    "unit": "㎡",
+    "lines": [
+     16
+    ],
+    "quote": "사 업 면 적 : 21,427.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 21427.0,
+    "unit": "㎡",
+    "lines": [
+     17
+    ],
+    "quote": "대 지 면 적 : 21,427.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 59991.45,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "연 : 59,991.45m2"
+   },
+   "units": {
+    "before": null,
+    "after": 449,
+    "unit": "세대",
+    "lines": [
+     19
+    ],
+    "quote": "아파트 8개동(신혼희망 449세대, 10~20층)",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": null,
+      "after": 449
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 8
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "연면적 항목명이 '연'으로만 표기(본문 추출 누락), 값 59,991.45m2 채택. 최초승인이라 before 없음."
+}

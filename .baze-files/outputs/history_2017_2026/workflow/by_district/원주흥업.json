@@ -1,0 +1,31 @@
+{
+ "district_label": "원주흥업",
+ "rows": [
+  {
+   "content_id": "00000000000000001546932583013000",
+   "notice_no": "국토교통부고시 제2019-4호",
+   "date": "2019-01-10",
+   "event_type": "최초승인",
+   "district_label": "원주흥업",
+   "block": "B-1BL",
+   "project_name": "원주흥업 B-1BL 공공주택 건설공사 (공공임대리츠)",
+   "project_discriminator": "",
+   "location": "강원도 원주시 원주흥업지구 내 B-1BL",
+   "units_before": "",
+   "units_after": 287,
+   "units_by_type": "공임리츠 287",
+   "housing_types": "공임리츠",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 16589.5,
+   "site_area_before": "",
+   "site_area_after": 16859.5,
+   "floor_area_before": "",
+   "floor_area_after": 39433.33
+  }
+ ]
+}

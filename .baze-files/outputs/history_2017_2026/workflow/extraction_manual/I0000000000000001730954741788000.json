@@ -1,0 +1,175 @@
+{
+ "content_id": "I0000000000000001730954741788000",
+ "notice_no": "국토교통부고시 제2024-606호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 2,
+ "targets": [
+  {
+   "district_label": "구리갈매역세권",
+   "block": "A-5BL",
+   "project_name": "구리갈매역세권 A-5BL 공공주택건설사업(행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 구리시 갈매동 일원 구리갈매역세권 공공주택지구 내 A-5BL",
+    "after": "경기도 구리시 갈매동 일원 구리갈매역세권 공공주택지구 내 A-5BL",
+    "lines": [
+     15,
+     17,
+     19,
+     21,
+     23
+    ],
+    "quote": "경기도 구리시 갈매동 일원 구 사업승인 사업승인 리갈매역세권 공 14,024.00m2 14,024.00m2 변창흠 이한준 ~ ~ 공주택지구 내 . A-5BL"
+   },
+   "project_area": {
+    "before": 14024.0,
+    "after": 14024.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "리갈매역세권 공 14,024.00m2 14,024.00m2 변창흠 이한준 ~ ~"
+   },
+   "site_area": {
+    "before": 14024.0,
+    "after": 14024.0,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "리갈매역세권 공 14,024.00m2 14,024.00m2 변창흠 이한준 ~ ~"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 566,
+    "after": 566,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "after": 566,
+      "before": 566
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     16,
+     18,
+     22
+    ],
+    "quote": "구리갈매역세권 아파트 5개동 한국 A-5BL (566세대, 지하1 토지 고시일 고시일 (행복주택) 부대·복리시설 공사"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일~2024.06.",
+     "after": "사업승인 고시일~2027.02."
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": {
+      "before": "변창흠",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  },
+  {
+   "district_label": "남양주진접2",
+   "block": "A-5BL",
+   "project_name": "남양주진접2 A-5BL 공공주택건설사업(영구임대, 행복주택)",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "남양주진접2 공공주택지구 내 A-5BL",
+    "after": "남양주진접2 공공주택지구 내 A-5BL",
+    "lines": [
+     30,
+     32,
+     34
+    ],
+    "quote": "A-5BL 남양주진접2 공 2020.07 2020.07 공공주택건설사업 공주택지구 내 16,633.00m2 16,633.00m2 변창흠 이한준 (영구임대, 행복 A-5BL ."
+   },
+   "project_area": {
+    "before": 16633.0,
+    "after": 16633.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "공공주택건설사업 공주택지구 내 16,633.00m2 16,633.00m2 변창흠 이한준"
+   },
+   "site_area": {
+    "before": 16633.0,
+    "after": 16633.0,
+    "unit": "㎡",
+    "lines": [
+     32
+    ],
+    "quote": "공공주택건설사업 공주택지구 내 16,633.00m2 16,633.00m2 변창흠 이한준"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문 사업개요 표에 연면적 항목 없음"
+   },
+   "units": {
+    "before": 738,
+    "after": 738,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구임대·행복주택",
+      "after": 738,
+      "grouped": true,
+      "before": 738
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     29,
+     31,
+     34,
+     36
+    ],
+    "quote": "아파트 5개동 한국 (738세대, 지하2 토지 ~ ~ (영구임대, 행복 A-5BL . 주택)"
+   },
+   "housing_types": [
+    "영구임대",
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "before": "2020.07~2022.12.",
+     "after": "2020.07~2027.06."
+    },
+    "사업시행자 대표자": {
+     "한국토지주택공사": {
+      "before": "변창흠",
+      "after": "이한준"
+     }
+    },
+    "변경내역": "사업시행자 대표자 성명 및 사업기간 변경"
+   }
+  }
+ ],
+ "notes": "변경내역(고시 전문 3행)이 사업시행자 대표자명과 사업기간뿐이라 위치·면적·세대수는 기정과 변경을 같은 값으로 적음. 면적 원문 단위 표기는 m2(㎡). 구리갈매역세권 A-5BL은 사업규모에 '(566세대'만 있어 유형(행복주택)은 사업명에서 가져옴. 남양주진접2 A-5BL은 유형별 구분 없이 738세대 합계만 기재(사업명에 영구임대, 행복주택). 지구명 원문 '남 양 주 진 접 2'(28행)는 공백을 빼고 적음."
+}

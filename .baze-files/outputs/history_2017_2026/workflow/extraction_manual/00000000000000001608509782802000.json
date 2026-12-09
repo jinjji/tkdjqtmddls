@@ -1,0 +1,139 @@
+{
+ "content_id": "00000000000000001608509782802000",
+ "notice_no": "국토교통부고시 제2020-992호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "인천검단",
+   "block": "1-A45-1BL",
+   "project_name": "인천검단 택지개발사업지구 내 1-A45-1BL 보금자리주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "인천검단 택지개발사업지구 내 1-A45-1블록",
+    "lines": [
+     19
+    ],
+    "quote": "인천검단 택지개발사업지구 내 1-A45-1블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2009-1393호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  },
+  {
+   "district_label": "인천검단",
+   "block": "1-A46-1BL",
+   "project_name": "인천검단 택지개발사업지구 내 1-A46-1BL 보금자리주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "인천검단 택지개발사업지구 내 1-A46-1블록",
+    "lines": [
+     22
+    ],
+    "quote": "인천검단 택지개발사업지구 내 1-A46-1블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토해양부고시 제2009-1396호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  },
+  {
+   "district_label": "인천검단",
+   "block": "1-A13-2BL",
+   "project_name": "인천검단지구 1-A13-2BL 보금자리주택건설사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "인천검단 택지개발사업지구 내 1-A13-2블록",
+    "lines": [
+     25
+    ],
+    "quote": "인천검단 택지개발사업지구 내 1-A13-2블록"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2013-911호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  }
+ ],
+ "notes": "승인취소 고시. 블록별 한 대상. 면적·세대수 미기재는 정상. location.after는 '사업시행 지역' 열 값. 제목·전문은 '舊' 블록으로 표기."
+}

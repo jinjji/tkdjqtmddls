@@ -1,0 +1,86 @@
+{
+ "content_id": "00000000000000001501638226707000",
+ "notice_no": "국토교통부고시 제2017-526호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "청주산남2-1단지",
+   "block": null,
+   "project_name": "청주산남2-1단지 공공주택건설사업(장기공공임대 증축(주거복지동))",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "충청북도 청주시 서원구 구룡산로 290(주공아파트)",
+    "after": "충청북도 청주시 서원구 구룡산로 290(주공아파트)",
+    "lines": [
+     47,
+     48,
+     49
+    ],
+    "quote": "충청북도 청주시 서원구 구룡산로 290(주공아파트)"
+   },
+   "project_area": {
+    "before": 32015.9,
+    "after": 32015.9,
+    "unit": "㎡",
+    "lines": [
+     50
+    ],
+    "quote": "32,015.90m2 좌 동 좌 동"
+   },
+   "site_area": {
+    "before": 32015.9,
+    "after": 32015.9,
+    "unit": "㎡",
+    "lines": [
+     51
+    ],
+    "quote": "32,015.90m2 좌 동 좌 동"
+   },
+   "floor_area": {
+    "before": 60653.35,
+    "after": 62107.36,
+    "unit": "㎡",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "60,653.35m2 62,107.36m2 증 1,454.01m2"
+   },
+   "units": {
+    "before": 1331,
+    "after": 1339,
+    "unit": "세대",
+    "lines": [
+     55
+    ],
+    "quote": "6개동(13+15층)1,331세대 6개동(15층)1,339세대 및 증 8세대",
+    "by_type": [
+     {
+      "type": "장기공공임대",
+      "before": 1331,
+      "after": 1339
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6
+   },
+   "housing_types": [
+    "장기공공임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "after": "2015. 12. ~ 2019. 12."
+    },
+    "사업비": "17,147,602천원"
+   }
+  }
+ ],
+ "notes": "표에 사업시행 전(1,209세대, 54,113.83㎡), 사업승인 기정, 변경 3열이 있어 기정=사업승인 기정 열을 before로 사용. 사업시행 전 값은 제외"
+}

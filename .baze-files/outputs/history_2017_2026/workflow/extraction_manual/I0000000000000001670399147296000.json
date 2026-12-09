@@ -1,0 +1,108 @@
+{
+ "content_id": "I0000000000000001670399147296000",
+ "notice_no": "국토교통부고시 제2022-737호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "평택고덕",
+   "block": "A-58BL",
+   "project_name": "평택고덕 A-58BL 공공주택건설(국민+영구)사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL",
+    "after": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL",
+    "lines": [
+     24,
+     25,
+     26
+    ],
+    "quote": "평택고덕 국제화계획지구 및 택지개발지구 내 A-58BL 좌 동"
+   },
+   "project_area": {
+    "before": 35531,
+    "after": 35582,
+    "unit": "㎡",
+    "lines": [
+     27
+    ],
+    "quote": "사업면적 35,531.00m2 35,582.00m2"
+   },
+   "site_area": {
+    "before": 35531,
+    "after": 35582,
+    "unit": "㎡",
+    "lines": [
+     28
+    ],
+    "quote": "대지면적 35,531.00m2 35,582.00m2"
+   },
+   "floor_area": {
+    "before": 79291.7,
+    "after": 79188.89,
+    "unit": "㎡",
+    "lines": [
+     29
+    ],
+    "quote": "연 면 적 79,291.70m2 79,188.89m2"
+   },
+   "units": {
+    "before": 1292,
+    "after": 1295,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 383,
+      "after": 383
+     },
+     {
+      "type": "영구임대",
+      "before": 909,
+      "after": 912
+     }
+    ],
+    "buildings_before": 10,
+    "buildings_after": 10,
+    "computed": true,
+    "computed_from": "383+912 (변경), 383+909 (기정)",
+    "lines": [
+     30,
+     31,
+     32
+    ],
+    "quote": "아파트 10개동 (국민임대 383세대, 영구임대 909세대, 25층 이하) 912세대, 25층 이하)"
+   },
+   "housing_types": [
+    "국민임대",
+    "영구임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 1295,
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "(국민임대 383세대, 영구임대 912세대, 25층 이하)",
+    "old_csv_wrong_because": "기존 CSV 1295가 맞음. 자동값 383은 국민임대만 읽은 것(영구임대 912 누락)."
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인 고시일 ~ 2024.02",
+     "after": "사업승인 고시일 ~ 2025.09"
+    },
+    "사업비": {
+     "before": "186,888,636천원",
+     "after": "202,694,555천원"
+    }
+   }
+  }
+ ],
+ "notes": "세대수 합계는 유형별 합 383+912=1295(변경), 383+909=1292(기정)로 계산. 영구임대 중 고령자복지주택 104호->114호 포함. 별첨 없음."
+}

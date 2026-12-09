@@ -1,0 +1,84 @@
+{
+ "content_id": "00000000000000001487545984030000",
+ "notice_no": "국토교통부고시 제2017-96호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "광주진월",
+   "block": "A-5BL",
+   "project_name": "광주진월 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "광주광역시 남구 노대동 광주진월지구 내A-5BL",
+    "after": "광주광역시 남구 노대동 광주진월지구 내A-5BL",
+    "lines": [
+     17
+    ],
+    "quote": "가.대지위치 광주광역시 남구 노대동 광주진월지구 내A-5BL 좌동 -"
+   },
+   "project_area": {
+    "before": 14843.6,
+    "after": 14843.6,
+    "unit": "㎡",
+    "lines": [
+     18
+    ],
+    "quote": "나.사업면적 14,843.60 좌동 -"
+   },
+   "site_area": {
+    "before": 14843.6,
+    "after": 14843.6,
+    "unit": "㎡",
+    "lines": [
+     19
+    ],
+    "quote": "다.대지면적 14,843.60 좌동 -"
+   },
+   "floor_area": {
+    "before": 30416.44,
+    "after": 30903.53,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "라.연 면 적 30,416.44 30,903.53 증487.09"
+   },
+   "units": {
+    "before": 530,
+    "after": 530,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 530,
+      "after": 530
+     }
+    ],
+    "buildings_before": 3,
+    "buildings_after": 3,
+    "lines": [
+     22,
+     23,
+     25
+    ],
+    "quote": "아파트3개동 (행복주택530세대,10∼15층) 좌동"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업비": "55,132,272천원(국민주택기금 21,056,900천원)",
+    "사업기간": "2016. 06. ~ 2018. 12.",
+    "변경내역": "연면적 30,416.44 -> 30,903.53(증 487.09)"
+   }
+  }
+ ],
+ "notes": "사업규모 변경 칸 '좌동'이므로 after는 당초와 동일(530세대, 3개동)."
+}

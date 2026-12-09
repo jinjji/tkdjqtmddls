@@ -1,0 +1,31 @@
+{
+ "district_label": "안산신길2 A-1",
+ "rows": [
+  {
+   "content_id": "I0000000000000001641045431889000",
+   "notice_no": "국토교통부고시 제2021-1559호",
+   "date": "2022-01-06",
+   "event_type": "최초승인",
+   "district_label": "안산신길2 A-1",
+   "block": "3BL",
+   "project_name": "안산신길2 A-1,3BL 공공주택건설사업",
+   "project_discriminator": "",
+   "location": "안산신길2 공공주택지구내 A-1,3BL",
+   "units_before": "",
+   "units_after": 503,
+   "units_by_type": "",
+   "housing_types": "",
+   "value_source": "auto",
+   "label_source": "old_csv(제목)",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": "",
+   "project_area_after": 22978,
+   "site_area_before": "",
+   "site_area_after": 22978,
+   "floor_area_before": "",
+   "floor_area_after": 68623.15
+  }
+ ]
+}

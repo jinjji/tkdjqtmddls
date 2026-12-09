@@ -1,0 +1,82 @@
+{
+ "content_id": "I0000000000000001766559323819000",
+ "notice_no": "공공주택본부고시 제2025-909호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "광명시흥",
+   "block": "S2-6BL",
+   "project_name": "광명시흥 S2-6BL 민간참여 공공주택 건설사업(공공분양)",
+   "project_discriminator": null,
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "경기도 시흥시 무지내동 122-4 일원(광명시흥 공공주택지구 내 S2-6BL)",
+    "lines": [
+     22
+    ],
+    "quote": "경기도 시흥시 무지내동 122-4 일원(광명시흥 공공주택지구 내 S2-6BL)"
+   },
+   "project_area": {
+    "before": null,
+    "after": 50391.0,
+    "unit": "㎡",
+    "lines": [
+     23
+    ],
+    "quote": "사 업 면 적 : 50,391.00m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 50391.0,
+    "unit": "㎡",
+    "lines": [
+     24
+    ],
+    "quote": "대 지 면 적 : 50,391.00m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 188703.7,
+    "unit": "㎡",
+    "lines": [
+     25
+    ],
+    "quote": "연 면 적 : 188,703.70m2"
+   },
+   "units": {
+    "before": null,
+    "after": 1231,
+    "unit": "호",
+    "lines": [
+     26
+    ],
+    "quote": "아파트 11동(총 1,231호 지하 2층~지상 29층)",
+    "by_type": [
+     {
+      "type": "공공분양",
+      "before": null,
+      "after": 1231
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 11
+   },
+   "housing_types": [
+    "공공분양"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "사업기간": {
+     "after": "사업승인일 ~ 2033.09."
+    }
+   }
+  }
+ ],
+ "notes": "세대수는 '호'로 기재. 공공분양 유형은 제목·사업명 기준"
+}

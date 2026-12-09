@@ -1,0 +1,89 @@
+{
+ "content_id": "I0000000000000001776063117498000",
+ "notice_no": "국토교통부고시 제2026-198호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "block": null,
+   "project_discriminator": null,
+   "prior_notice_no": "국토교통부고시 제2026-122호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "district_label": "진주평거",
+   "project_name": "진주평거 고령자복지주택 건설사업",
+   "event_type": "정정고시",
+   "location": {
+    "before": "경상남도 진주시 평거동 359번지",
+    "after": "경상남도 진주시 평거동 359번지",
+    "lines": [
+     75
+    ],
+    "quote": "가. 대지위치 경상남도 진주시 평거동 359번지 좌 동"
+   },
+   "project_area": {
+    "before": 4692.0,
+    "after": 4665.0,
+    "unit": "㎡",
+    "lines": [
+     77
+    ],
+    "quote": "나. 사업면적 4,692.00m2 4,665.00m2 감 27.00m2"
+   },
+   "site_area": {
+    "before": 4692.0,
+    "after": 4665.0,
+    "unit": "㎡",
+    "lines": [
+     79
+    ],
+    "quote": "다. 대지면적 4,692.00m2 4,665.00m2 감 27.00m2"
+   },
+   "floor_area": {
+    "before": 9138.08,
+    "after": 9138.08,
+    "unit": "㎡",
+    "lines": [
+     81
+    ],
+    "quote": "라. 연 면 적 9,138.08m2 좌 동"
+   },
+   "units": {
+    "before": 140,
+    "after": 140,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "영구",
+      "before": 104,
+      "after": 104
+     },
+     {
+      "type": "국민",
+      "before": 36,
+      "after": 36
+     }
+    ],
+    "buildings_before": 2,
+    "buildings_after": 2,
+    "lines": [
+     86,
+     87,
+     88
+    ],
+    "quote": "아파트 2개동, 140세대 사. 사업규모 좌 동 (영구 104세대, 국민 36세대)"
+   },
+   "housing_types": [
+    "영구임대",
+    "국민임대"
+   ],
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2026. 06 (좌 동)",
+    "정정사유": "토지세목조서, 의제사항, 도시관리계획 결정(변경) 조서 누락 오류 정정"
+   }
+  }
+ ],
+ "notes": "정정고시. 관보 제21195호(2026.3.12) 고시 제2026-122호(변경) 중 토지세목조서·의제사항·도시관리계획 조서 누락 오류 정정. 기정/변경 표는 정정사항에 재게재됨. 본문 전체(1-263) 확인, 붙임은 키워드로 확인."
+}

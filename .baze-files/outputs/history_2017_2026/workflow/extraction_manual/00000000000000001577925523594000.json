@@ -1,0 +1,139 @@
+{
+ "content_id": "00000000000000001577925523594000",
+ "notice_no": "국토교통부고시 제2019-994호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 3,
+ "targets": [
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S-1블럭",
+   "project_name": "과천지식정보타운 S-1블럭 공공주택건설 사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "과천지식정보타운 보금자리주택지구 내 S-1블럭",
+    "lines": [
+     55
+    ],
+    "quote": "과천지식정보타운 보금자리주택지구 내 S-1블럭"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2017-604호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S-2블럭",
+   "project_name": "과천지식정보타운 S-2블럭 공공주택건설 사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "과천지식정보타운 보금자리주택지구 내 S-2블럭",
+    "lines": [
+     56
+    ],
+    "quote": "과천지식정보타운 보금자리주택지구 내 S-2블럭"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": "국토교통부고시 제2017-744호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  },
+  {
+   "district_label": "과천지식정보타운",
+   "block": "S-6블럭",
+   "project_name": "과천지식정보타운 S-6블럭 공공주택건설 사업",
+   "project_discriminator": null,
+   "event_type": "승인취소",
+   "location": {
+    "before": null,
+    "after": "과천지식정보타운 보금자리주택지구 내 S-6블럭",
+    "lines": [
+     57
+    ],
+    "quote": "과천지식정보타운 보금자리주택지구 내 S-6블럭"
+   },
+   "project_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 사업면적 기재 없음"
+   },
+   "site_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 대지면적 기재 없음"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 연면적 기재 없음"
+   },
+   "units": {
+    "before": null,
+    "after": null,
+    "missing": "승인취소 고시에 세대수 기재 없음"
+   },
+   "housing_types": [],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "other_facts": {
+    "취소사유": "공공주택 특별법 제55조제1항제4호 사정변경(토지이용계획 변경)"
+   }
+  }
+ ],
+ "notes": "승인취소 고시. 블록별 한 대상. 면적·세대수 미기재는 정상. location.after는 '사업시행 지역' 열 값. 블록은 원문 표기 'S-1블럭' 그대로. S-6블럭은 본문에 선행 승인 고시번호 없음. 고시 게재일은 2020.1.3."
+}

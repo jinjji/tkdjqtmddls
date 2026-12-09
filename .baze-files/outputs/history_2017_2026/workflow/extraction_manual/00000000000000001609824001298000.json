@@ -1,0 +1,96 @@
+{
+ "content_id": "00000000000000001609824001298000",
+ "notice_no": "국토교통부고시 제2020-1199호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "안양박달",
+   "block": null,
+   "project_name": "안양박달 행복주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 안양시 만안구 박달동 46-4 일원",
+    "after": "경기도 안양시 만안구 박달동 46-4 일원",
+    "lines": [
+     51,
+     52,
+     53
+    ],
+    "quote": "경기도 안양시 만안구 가. 대지위치 좌 동 박달동 46-4 일원"
+   },
+   "project_area": {
+    "before": 1962.7,
+    "after": 2009.8,
+    "unit": "㎡",
+    "lines": [
+     54
+    ],
+    "quote": "나. 사업면적(m2) 1,962.70 2,009.80 증 47.10"
+   },
+   "site_area": {
+    "before": 1739.7,
+    "after": 1170.8,
+    "unit": "㎡",
+    "lines": [
+     56
+    ],
+    "quote": "다. 대지면적(m2) 1,739.70 1,170.80 감 568.90"
+   },
+   "floor_area": {
+    "before": 5517.03,
+    "after": 5975.11,
+    "unit": "㎡",
+    "lines": [
+     58
+    ],
+    "quote": "라. 연 면 적(m2) 5,517.03 5,975.11 증 458.08"
+   },
+   "units": {
+    "before": 22,
+    "after": 22,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": 22,
+      "after": 22
+     }
+    ],
+    "buildings_before": 1,
+    "buildings_after": 1,
+    "lines": [
+     59,
+     60,
+     61
+    ],
+    "quote": "아파트 1개동 (행복주택 22호, 아파트 1개동(행복주택 22세대, 5층), 다목적복지회관(2층), 5층), 다목적복지회관(4층), 다목적복지"
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "prior_notice_no": null,
+   "other_facts": {
+    "사업기간": "2019. 12. ~ 2023. 01.",
+    "변경내역": "사업면적·대지면적·연면적 및 다목적복지회관 층수 변경, 행복주택·다목적복지회관 통합"
+   },
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "site_area",
+    "adopted": {
+     "before": 1739.7,
+     "after": 1170.8
+    },
+    "lines": [
+     56
+    ],
+    "quote": "다. 대지면적(m2) 1,739.70 1,170.80 감 568.90",
+    "old_csv_wrong_because": "기존 CSV의 2009.8은 사업면적 변경 값(대지면적 아님). 대지면적 변경 값은 1,170.80"
+   }
+  }
+ ],
+ "notes": "기정 세대수 표기는 '22호', 변경은 '22세대'(동일 22). 붙임 도시관리계획·토지명세는 키워드로 확인."
+}

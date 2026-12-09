@@ -1,0 +1,75 @@
+{
+ "content_id": "00000000000000001496132391546000",
+ "notice_no": "국토교통부고시 제2017-333호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "행정중심복합도시 2-2생활권",
+   "block": "M8BL",
+   "project_name": "행정중심복합도시 2-2생활권 M8BL 공동주택 건설사업",
+   "project_discriminator": null,
+   "event_type": "변경승인",
+   "location": {
+    "before": "세종특별자치시 새롬동 행정중심복합도시 2-2생활권 M8BL",
+    "after": "세종특별자치시 새롬동 행정중심복합도시 2-2생활권 M8BL",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "행정중심복합도시 세종특별자치시 새롬동 행정중심복합도시 2-2생활권 M8BL"
+   },
+   "project_area": {
+    "before": 34302.0,
+    "after": 34302.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "34,302.00 33,892.00"
+   },
+   "site_area": {
+    "before": 33892.0,
+    "after": 33892.0,
+    "unit": "㎡",
+    "lines": [
+     45
+    ],
+    "quote": "34,302.00 33,892.00"
+   },
+   "floor_area": {
+    "before": null,
+    "after": null,
+    "missing": "본문에 없음"
+   },
+   "units": {
+    "before": 906,
+    "after": 906,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 906,
+      "after": 906
+     }
+    ],
+    "buildings_before": 5,
+    "buildings_after": 5,
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "아파트5개동(국민임대906 세대) 및부대복리시설"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null
+  }
+ ],
+ "notes": "변경내역은 사업기간(2012.12~2017.05 -> 2012.12~2018.02)뿐이라 나머지 값은 변경 없음으로 보아 before=after로 적음(본문에는 사업개요 표 값만 있음). 연면적 본문에 없음. 표 열 순서(사업명칭/소재지/사업면적/대지면적/사업규모)로 면적 귀속 판단."
+}

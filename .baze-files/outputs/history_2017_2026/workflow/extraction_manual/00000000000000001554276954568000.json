@@ -1,0 +1,83 @@
+{
+ "content_id": "00000000000000001554276954568000",
+ "notice_no": "국토교통부고시 제2019-156호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "파주운정3지구",
+   "block": "A1BL",
+   "project_name": "파주운정3지구 A1BL 공공주택건설사업(국민임대)",
+   "event_type": "변경승인",
+   "location": {
+    "before": "경기도 파주시 파중운정3지구 내 A1BL",
+    "after": "경기도 파주시 파중운정3지구 내 A1BL",
+    "lines": [
+     17,
+     18,
+     19
+    ],
+    "quote": "경기도 파주시 파중운정3지구 내 가. 대지위치 좌 동 A1BL"
+   },
+   "project_area": {
+    "before": 50529.0,
+    "after": 50015.0,
+    "unit": "㎡",
+    "lines": [
+     20
+    ],
+    "quote": "나. 사업면적(m) 50,529.00 50,015.00 감 514.00"
+   },
+   "site_area": {
+    "before": 50529.0,
+    "after": 50015.0,
+    "unit": "㎡",
+    "lines": [
+     21
+    ],
+    "quote": "다. 대지면적(m) 50,529.00 50,015.00 감 514.00"
+   },
+   "floor_area": {
+    "before": 84359.61,
+    "after": 85953.43,
+    "unit": "㎡",
+    "lines": [
+     22
+    ],
+    "quote": "라. 연면적(m) 84,359.61 85,953.43 증 1,593.82"
+   },
+   "units": {
+    "before": 1282,
+    "after": 1282,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "국민임대",
+      "before": 1282,
+      "after": 1282
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "아파트 6개동 (국민임대 1,282세대) 마. 사업규모 좌동"
+   },
+   "housing_types": [
+    "국민임대"
+   ],
+   "other_facts": {
+    "사업기간": "2014.12 ~ 2021.10"
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null
+  }
+ ],
+ "notes": "기정/변경 표. 세대수 좌동(1,282)."
+}

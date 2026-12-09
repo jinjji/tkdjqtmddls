@@ -1,0 +1,97 @@
+{
+ "content_id": "I0000000000000001661750346537000",
+ "notice_no": "국토교통부고시 제2022-494호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "성남복정1공공주택지구",
+   "block": "A-3BL",
+   "project_name": "성남복정1공공주택지구 A-3BL 공공주택 건설사업(신혼희망타운)",
+   "project_discriminator": null,
+   "event_type": "정정고시",
+   "location": {
+    "before": "경기도 성남시 수정구 복정동, 창곡동 일원 (성남복정1공공주택지구 내 A-3BL)",
+    "after": "경기도 성남시 수정구 복정동, 창곡동 일원 (성남복정1공공주택지구 내 A-3BL)",
+    "lines": [
+     34,
+     35,
+     36
+    ],
+    "quote": "경기도 성남시 수정구 복정동, 창곡동 일 원 (성남복정1공공주택지구 내 A-3BL) 좌동"
+   },
+   "project_area": {
+    "before": 13073.0,
+    "after": 13073.0,
+    "unit": "㎡",
+    "lines": [
+     37
+    ],
+    "quote": "사업면적(m2) 13,073.00 좌동",
+    "correction_from": 13790.0
+   },
+   "site_area": {
+    "before": 13073.0,
+    "after": 13073.0,
+    "unit": "㎡",
+    "lines": [
+     38
+    ],
+    "quote": "대지면적(m2) 13,073.00 좌동",
+    "correction_from": 13790.0
+   },
+   "floor_area": {
+    "before": 40845.14,
+    "after": 41511.78,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "연 면 적(m2) 40,845.14 41,511.78"
+   },
+   "units": {
+    "before": 315,
+    "after": 315,
+    "unit": "세대",
+    "by_type": [
+     {
+      "type": "신혼희망타운",
+      "before": 315,
+      "after": 315
+     }
+    ],
+    "buildings_before": 6,
+    "buildings_after": 6,
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "아파트 6개동(신혼희망타운 315세대, 15 아파트 6개동(신혼희망타운 315세대,"
+   },
+   "housing_types": [
+    "신혼희망타운"
+   ],
+   "prior_notice_no": "국토교통부고시 제2021-1563호",
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": {
+    "field": "units",
+    "adopted": 315,
+    "lines": [
+     40
+    ],
+    "quote": "아파트 6개동(신혼희망타운 315세대, 15",
+    "old_csv_wrong_because": "자동값 630은 기정·변경 두 칸의 315를 합산한 오류, 세대수는 315"
+   },
+   "other_facts": {
+    "사업기간": {
+     "before": "사업승인고시일 ∼ 2024. 07.",
+     "after": "사업승인고시일 ∼ 2024. 12."
+    },
+    "정정사유": "기정의 사업면적 및 대지면적 오기입 (13,790.00 → 13,073.00)"
+   }
+  }
+ ],
+ "notes": "정정사항 표 기준: 사업·대지면적 13,073.00, 관보내용 표는 13,790.00(오기)."
+}

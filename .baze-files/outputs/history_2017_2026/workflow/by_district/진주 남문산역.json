@@ -1,0 +1,31 @@
+{
+ "district_label": "진주 남문산역",
+ "rows": [
+  {
+   "content_id": "00000000000000001506501337633000",
+   "notice_no": "국토교통부고시 제2017-584호",
+   "date": "2017-09-04",
+   "event_type": "변경승인",
+   "district_label": "진주 남문산역",
+   "block": "",
+   "project_name": "진주 남문산역 공공주택(행복주택) 건설사업",
+   "project_discriminator": "",
+   "location": "경상남도 진주시 문산읍 삼곡리 1139-1번지 일원",
+   "units_before": 210,
+   "units_after": 210,
+   "units_by_type": "행복주택 210",
+   "housing_types": "행복주택",
+   "value_source": "manual",
+   "label_source": "manual",
+   "needs_followup": "",
+   "followup_reason": "",
+   "note": "",
+   "project_area_before": 5489.81,
+   "project_area_after": 5489.81,
+   "site_area_before": 5189.81,
+   "site_area_after": 5189.81,
+   "floor_area_before": "",
+   "floor_area_after": ""
+  }
+ ]
+}

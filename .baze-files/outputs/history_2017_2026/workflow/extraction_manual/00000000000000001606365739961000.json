@@ -1,0 +1,80 @@
+{
+ "content_id": "00000000000000001606365739961000",
+ "notice_no": "국토교통부고시 제2020-806호",
+ "status": "done",
+ "scope_checked": true,
+ "target_count": 1,
+ "targets": [
+  {
+   "district_label": "성남중원",
+   "project_name": "성남중원 공공주택건설사업(행복주택)",
+   "event_type": "최초승인",
+   "location": {
+    "before": null,
+    "after": "성남시 중원구 성남동 2811번지 일원",
+    "lines": [
+     38
+    ],
+    "quote": "ᄋ 대 지 위 치 : 성남시 중원구 성남동 2811번지 일원"
+   },
+   "project_area": {
+    "before": null,
+    "after": 19865.5,
+    "unit": "㎡",
+    "lines": [
+     39
+    ],
+    "quote": "ᄋ 사 업 면 적 : 19,865.50m2"
+   },
+   "site_area": {
+    "before": null,
+    "after": 13356.9,
+    "unit": "㎡",
+    "lines": [
+     40
+    ],
+    "quote": "ᄋ 대 지 면 적 : 13,356.90m2"
+   },
+   "floor_area": {
+    "before": null,
+    "after": 31417.51,
+    "unit": "㎡",
+    "lines": [
+     41
+    ],
+    "quote": "ᄋ 연 면 적 : 31,417.51m2"
+   },
+   "units": {
+    "before": null,
+    "after": 440,
+    "unit": "세대",
+    "lines": [
+     42
+    ],
+    "quote": "ᄋ 사 업 규 모 : 아파트 3개동(행복주택 440세대, 지하2층~13층) 및 부대‧복리시설",
+    "by_type": [
+     {
+      "type": "행복주택",
+      "before": null,
+      "after": 440
+     }
+    ],
+    "buildings_before": null,
+    "buildings_after": 3
+   },
+   "housing_types": [
+    "행복주택"
+   ],
+   "other_facts": {
+    "사업기간": "사업승인 고시일 ~ 2024.12"
+   },
+   "prior_notice_no": null,
+   "needs_followup": false,
+   "followup_reason": null,
+   "resolution": null,
+   "project_discriminator": null,
+   "block": null
+  }
+ ],
+ "notes": "최초승인이라 before는 null. 사업개요 전체 읽음, 별첨1~4는 키워드 확인."
+}
