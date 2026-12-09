@@ -43,19 +43,13 @@
    "content_id": "00000000000000001604471245001000",
    "target_index": 0,
    "district": "이천중리",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": 1,
-   "order": null,
-   "reason": "기정 연면적 43,800.01㎡와 세대 658은 2017-928과 일치하나, 본문 제목은 '승인'이고 사업기간 종료가 2021.12에서 2023.02로 바뀌는데 본문에 변경 표시나 사유가 없음. 신규 승인인지 변경인지 판정할 수 없어 보류.",
-   "basis": "본문 텍스트 대조(선행 2017-928과 기정·기간 비교, 제목과 표 구조 확인)",
-   "followup": "제목('승인')과 본문 당초/변경 표 구조 불일치 확인. 2017-928 사업기간 종료 2021.12와 본 고시 2023.02 차이의 근거를 원문에서 확인.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2017-928호",
-     "date": "2018-01-02",
-     "relation": "최초승인(세대 658·사업면적 24,702㎡·연면적 43,800.01㎡ 일치, 사업기간 종료 2021.12)"
-    }
-   ],
+   "order": 0,
+   "reason": "직전 후보 국토교통부고시 제2017-928호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001604471245001000",
@@ -87,30 +81,33 @@
    ],
    "notice_no": "국토교통부고시 제2020-779호",
    "date": "2020-11-06",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001604471244327000&tocId=00000000000000001604471245001000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-779%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B4%EC%B2%9C%EC%A4%91%EB%A6%AC+A-1BL%29",
    "event_type": "최초승인",
+   "prior_hold_reason": "기정 연면적 43,800.01㎡와 세대 658은 2017-928과 일치하나, 본문 제목은 '승인'이고 사업기간 종료가 2021.12에서 2023.02로 바뀌는데 본문에 변경 표시나 사유가 없음. 신규 승인인지 변경인지 판정할 수 없어 보류.",
+   "prior_hold_followup": "제목('승인')과 본문 당초/변경 표 구조 불일치 확인. 2017-928 사업기간 종료 2021.12와 본 고시 2023.02 차이의 근거를 원문에서 확인.",
+   "predecessor": {
+    "content_id": "00000000000000001514538710932000",
+    "notice_no": "국토교통부고시 제2017-928호",
+    "date": "2018-01-02",
+    "district": "이천중리",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001604471244327000&tocId=00000000000000001604471245001000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-779%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B4%EC%B2%9C%EC%A4%91%EB%A6%AC+A-1BL%29",
    "district_label": "이천중리",
    "block": "A-1BL",
    "project_name": "이천중리 A-1BL 공공주택건설사업(국민임대, 행복주택)",
-   "project_id": "이천중리|A-1BL"
+   "project_id": "이천중리|A1"
   },
   {
    "content_id": "I0000000000000001676341886308000",
    "target_index": 0,
    "district": "이천중리",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": 1,
-   "order": null,
-   "reason": "기정 연면적 50,807.04㎡, 사업면적 24,702㎡, 사업기간 2017.11~2023.02가 2020-779 변경 후 값과 일치하나, 선행 2020-779의 이벤트 분류와 사업기간 근거가 미확정이라 선행 차수를 확정할 수 없어 보류.",
-   "basis": "본문 텍스트 대조(선행 2020-779 변경 후 값과 기정 비교)",
-   "followup": "2020-779 보류 해소 후 선행과 차수 확정. 본 고시 사업면적 24,702 → 24,696(감 6.00㎡) 변경 근거 확인.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2020-779호",
-     "date": "2020-11-06",
-     "relation": "2020-779 변경 후 값(연면적 50,807.04·사업기간 2023.02)과 기정 일치, 이벤트 분류 보류 상태"
-    }
-   ],
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2020-779호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001676341886308000",
@@ -143,12 +140,21 @@
    ],
    "notice_no": "국토교통부고시 제2023-93호",
    "date": "2023-02-17",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001676444696480000&tocId=I0000000000000001676341886308000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-93%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B4%EC%B2%9C%EC%A4%91%EB%A6%AC+A-1BL%29%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "기정 연면적 50,807.04㎡, 사업면적 24,702㎡, 사업기간 2017.11~2023.02가 2020-779 변경 후 값과 일치하나, 선행 2020-779의 이벤트 분류와 사업기간 근거가 미확정이라 선행 차수를 확정할 수 없어 보류.",
+   "prior_hold_followup": "2020-779 보류 해소 후 선행과 차수 확정. 본 고시 사업면적 24,702 → 24,696(감 6.00㎡) 변경 근거 확인.",
+   "predecessor": {
+    "content_id": "00000000000000001604471245001000",
+    "notice_no": "국토교통부고시 제2020-779호",
+    "date": "2020-11-06",
+    "district": "이천중리",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001676444696480000&tocId=I0000000000000001676341886308000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-93%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9D%B4%EC%B2%9C%EC%A4%91%EB%A6%AC+A-1BL%29%29",
    "district_label": "이천중리",
    "block": "A-1BL",
    "project_name": "(변경없음) : 이천중리 A-1BL 공공주택건설사업(국민임대, 행복주택)",
-   "project_id": "이천중리|A-1BL"
+   "project_id": "이천중리|A1"
   }
  ]
 }

@@ -90,8 +90,8 @@
     "district": "광주월산",
     "target_index": 0
    },
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001522301942795000&tocId=00000000000000001522301952261000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-186%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9B%94%EC%82%B0%E3%80%89%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001522301942795000&tocId=00000000000000001522301952261000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-186%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9B%94%EC%82%B0%E3%80%89%29",
    "district_label": "광주월산",
    "block": "",
    "project_name": "광주월산 공공주택지구 공공주택건설사업",
@@ -103,11 +103,11 @@
    "district": "광주월산",
    "notice_no": "국토교통부고시 제2019-218호",
    "date": "2019-05-10",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "기정 사업·대지면적 1,330㎡와 연면적 1,418.19㎡는 2018-186과 일치하지만, 사업기간이 2017.06~2021.09로 2018-186의 2017.07~2019.10과 시작·종료월 모두 설명 없이 달라 연결을 보류합니다.",
-   "basis": "사업기간 행에는 기정·변경 구분이 없고, 연면적 1,418.19→1,360.44㎡(감 57.75㎡)만 변경으로 표시돼 있습니다. 사업명이 '광주월산지구 마을정비형 공공주택(행복주택)'으로 바뀌고 사업규모에 행복주택 30호와 2개동이 나오지만 같은 필지(월산동 350-6)입니다.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "직전 후보 국토교통부고시 제2018-186호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
    "evidence": [
     {
      "content_id": "00000000000000001557305115563000",
@@ -140,21 +140,23 @@
      ]
     }
    ],
-   "followup": "2018-186 이후 2019-05-10 이전의 광주월산 중간 정정·변경 고시가 있는지, 2019-218 원문의 사업기간 칸이 기정인지 변경인지 확인합니다. 2017.06~2021.09가 중간 고시로 설명되지 않으면 보류를 유지합니다. 행복주택 전환에 따른 사업 동일성도 원문 사업규모 칸으로 함께 확인합니다.",
-   "candidates": [
-    {
-     "content_id": "00000000000000001522301952261000",
-     "notice_no": "국토교통부고시 제2018-186호",
-     "date": "2018-03-30",
-     "relation": "직전 변경(차수 1, 연결). 세대·면적 일치, 사업기간 불일치"
-    }
-   ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557305114674000&tocId=00000000000000001557305115563000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-218%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9B%94%EC%82%B0%EC%A7%80%EA%B5%AC%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%E3%80%89%29",
+   "followup": null,
+   "candidates": [],
    "event_type": "변경승인",
+   "prior_hold_reason": "기정 사업·대지면적 1,330㎡와 연면적 1,418.19㎡는 2018-186과 일치하지만, 사업기간이 2017.06~2021.09로 2018-186의 2017.07~2019.10과 시작·종료월 모두 설명 없이 달라 연결을 보류합니다.",
+   "prior_hold_followup": "2018-186 이후 2019-05-10 이전의 광주월산 중간 정정·변경 고시가 있는지, 2019-218 원문의 사업기간 칸이 기정인지 변경인지 확인합니다. 2017.06~2021.09가 중간 고시로 설명되지 않으면 보류를 유지합니다. 행복주택 전환에 따른 사업 동일성도 원문 사업규모 칸으로 함께 확인합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001522301952261000",
+    "notice_no": "국토교통부고시 제2018-186호",
+    "date": "2018-03-30",
+    "district": "광주월산",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557305114674000&tocId=00000000000000001557305115563000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-218%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9B%94%EC%82%B0%EC%A7%80%EA%B5%AC%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%E3%80%89%29",
    "district_label": "광주월산지구",
    "block": "",
    "project_name": "광주월산지구 마을정비형 공공주택(행복주택) 건설사업",
-   "project_id": "광주월산|15563000"
+   "project_id": "광주월산|c0"
   },
   {
    "content_id": "I0000000000000001631609942922000",
@@ -163,8 +165,8 @@
    "notice_no": "국토교통부고시 제2021-1095호",
    "date": "2021-09-17",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "경미한 변경신고의 기정값(사업·대지면적 1,330㎡, 연면적 1,360.44㎡, 사업기간 2017.06~2021.09)이 2019-218 적용값과 일치해 직전 관계로 연결합니다. 선행 2019-218이 보류라 차수는 null로 두며, 경미한 변경이므로 확정 시 차수는 유지됩니다.",
    "basis": "사업면적·대지면적 증 21.70㎡는 이 고시에서 증으로 표시된 경미한 변경입니다. 사업명·소재지·시행자 표기는 달라도 같은 월산동 350-6번지 사업입니다.",
    "evidence": [
@@ -206,12 +208,12 @@
     "district": "광주월산",
     "target_index": 0
    },
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001631695175324000&tocId=I0000000000000001631609942922000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C+%28%EA%B4%91%EC%A3%BC%EC%9B%94%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%29",
    "event_type": "경미한 변경",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001631695175324000&tocId=I0000000000000001631609942922000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C+%28%EA%B4%91%EC%A3%BC%EC%9B%94%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%29",
    "district_label": "광주월산",
    "block": "",
    "project_name": "광주월산 마을정비형 공공주택 건설사업",
-   "project_id": "광주월산|15563000"
+   "project_id": "광주월산|c0"
   }
  ]
 }

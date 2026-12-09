@@ -94,8 +94,8 @@
     "district": "대구죽전",
     "target_index": 0
    },
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673930890233000&tocId=I0000000000000001673833667895000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-38%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EA%B5%AC%EC%A3%BD%EC%A0%84%29%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001673930890233000&tocId=I0000000000000001673833667895000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-38%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EB%8C%80%EA%B5%AC%EC%A3%BD%EC%A0%84%29%29",
    "district_label": "대구죽전",
    "block": "",
    "project_name": "대구죽전 행복주택 건설사업 (변경없음)",
@@ -152,8 +152,8 @@
     "district": "대구죽전",
     "target_index": 0
    },
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001736922486195000&tocId=I0000000000000001736756001866000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-14%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001736922486195000&tocId=I0000000000000001736756001866000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-14%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "대구죽전",
    "block": "",
    "project_name": "대구죽전 행복주택 건설사업",
@@ -165,11 +165,11 @@
    "district": "대구죽전",
    "notice_no": "국토교통부고시 제2025-254호",
    "date": "2025-05-26",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "사업면적·대지면적·연면적·사업비·사업기간은 2025-14와 2023-38 적용값과 일치하지만, 기정 기반도로 486.80㎡가 2020-1060의 470.93㎡와 달라 이 변동을 설명하는 고시 기재가 없어 연결을 보류합니다.",
-   "basis": "2023-38은 기반도로 행을 싣지 않았고 2025-14는 기반도로 변경을 표시하지 않습니다. 이 고시의 증감(사업면적 증 2.80㎡, 대지 증 4.60㎡, 기반도로 감 1.80㎡, 건폐율·용적률 등)은 표에 표시돼 있으나 사유 문구는 없습니다.",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "직전 후보 국토교통부고시 제2025-14호와 세대수가 일치하고 면적 차이는 오기로 판단한다(세대수·주택 유형 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 A)",
    "evidence": [
     {
      "content_id": "I0000000000000001747813618166000",
@@ -218,21 +218,23 @@
      ]
     }
    ],
-   "followup": "2020-1060의 기반도로 470.93㎡가 486.80㎡로 바뀐 고시(2023-38, 2025-14 또는 그 사이 정정 고시)가 있는지 대구죽전 원문에서 확인합니다. 2025-14 표의 '486.80 도로' 값이 대구죽전 행의 기반도로인지 원문 표의 칸 위치로 확인합니다. 확인되면 2025-14를 직전으로 연결 재판정합니다.",
-   "candidates": [
-    {
-     "content_id": "I0000000000000001736756001866000",
-     "notice_no": "국토교통부고시 제2025-14호",
-     "date": "2025-01-16",
-     "relation": "직전 변경(차수 2, 연결). 면적·기간 일치, 기반도로 486.80 귀속 확인 필요"
-    }
-   ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001747903417723000&tocId=I0000000000000001747813618166000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-254%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "followup": null,
+   "candidates": [],
    "event_type": "변경승인",
+   "prior_hold_reason": "사업면적·대지면적·연면적·사업비·사업기간은 2025-14와 2023-38 적용값과 일치하지만, 기정 기반도로 486.80㎡가 2020-1060의 470.93㎡와 달라 이 변동을 설명하는 고시 기재가 없어 연결을 보류합니다.",
+   "prior_hold_followup": "2020-1060의 기반도로 470.93㎡가 486.80㎡로 바뀐 고시(2023-38, 2025-14 또는 그 사이 정정 고시)가 있는지 대구죽전 원문에서 확인합니다. 2025-14 표의 '486.80 도로' 값이 대구죽전 행의 기반도로인지 원문 표의 칸 위치로 확인합니다. 확인되면 2025-14를 직전으로 연결 재판정합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001736756001866000",
+    "notice_no": "국토교통부고시 제2025-14호",
+    "date": "2025-01-16",
+    "district": "대구죽전",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001747903417723000&tocId=I0000000000000001747813618166000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-254%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "대구죽전",
    "block": "",
    "project_name": "대구죽전 행복주택 건설사업",
-   "project_id": "대구죽전|18166000"
+   "project_id": "대구죽전|c0"
   }
  ]
 }

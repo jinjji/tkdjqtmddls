@@ -91,7 +91,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-936호",
+   "date": "2020-12-15",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001670379661501000",
@@ -188,7 +191,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-730호",
+   "date": "2022-12-12",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001713852174980000",
@@ -282,7 +288,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-214호",
+   "date": "2024-04-29",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001713852427268000",
@@ -374,7 +383,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-215호",
+   "date": "2024-04-29",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001716509893461000",
@@ -467,7 +479,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-281호",
+   "date": "2024-05-29",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001734913114186000",
@@ -570,14 +585,17 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-874호",
+   "date": "2024-12-27",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001735029704077000",
    "target_index": 0,
    "district": "남양주진접2",
-   "status": "연결 보류",
-   "reason": "A-7BL 710세대·27,438㎡·연면적은 일치하나 제2023-968호 적용 종료월 2028.11과 이 고시 기정 2028.05가 다르다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2023-968호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "I0000000000000001735029704077000",
@@ -658,19 +676,23 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "종료월을 바꾼 중간 고시 또는 정정을 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "I0000000000000001703806505807000",
-     "target_index": 0,
-     "date": "2024-01-04",
-     "notice_no": "국토교통부고시 제2023-968호"
-    }
-   ]
+   "cycle": 2,
+   "order": 1,
+   "predecessor": {
+    "content_id": "I0000000000000001703806505807000",
+    "notice_no": "국토교통부고시 제2023-968호",
+    "date": "2024-01-04",
+    "district": "남양주진접2",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-953호",
+   "date": "2024-12-30",
+   "event_type": "변경승인",
+   "prior_hold_reason": "A-7BL 710세대·27,438㎡·연면적은 일치하나 제2023-968호 적용 종료월 2028.11과 이 고시 기정 2028.05가 다르다.",
+   "prior_hold_followup": "종료월을 바꾼 중간 고시 또는 정정을 확인한다."
   },
   {
    "content_id": "I0000000000000001735267664412000",
@@ -757,7 +779,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-1051호",
+   "date": "2025-01-02",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001735524216127000",
@@ -858,7 +883,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-1056호",
+   "date": "2025-01-03",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001755591383004000",
@@ -954,8 +982,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 2,
+   "order": 2,
    "predecessor": {
     "content_id": "I0000000000000001735029704077000",
     "target_index": 0,
@@ -965,7 +993,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-454호",
+   "date": "2025-08-22",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001763617817151000",
@@ -1076,7 +1107,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-673호",
+   "date": "2025-11-25",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001766552564156000",
@@ -1174,7 +1208,10 @@
    "followup": null,
    "basis": "텍스트 대조",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2022-708호"
+   "cited_notice_no": "국토교통부고시 제2022-708호",
+   "notice_no": "국토교통부고시 제2025-926호",
+   "date": "2025-12-30",
+   "event_type": "승인취소"
   },
   {
    "content_id": "I0000000000000001766716623264000",
@@ -1240,7 +1277,10 @@
    "predecessor": null,
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2025-928호",
+   "date": "2025-12-31",
+   "event_type": "최초승인"
   }
  ]
 }

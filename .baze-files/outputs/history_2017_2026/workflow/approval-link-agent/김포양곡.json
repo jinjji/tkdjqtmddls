@@ -93,34 +93,24 @@
    ],
    "notice_no": "국토교통부고시 제2019-757호",
    "date": "2019-12-18",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576481869442000&tocId=00000000000000001576481870308000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-757%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B9%80%ED%8F%AC%EC%96%91%EA%B3%A1+E-1BL%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576481869442000&tocId=00000000000000001576481870308000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-757%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B9%80%ED%8F%AC%EC%96%91%EA%B3%A1+E-1BL%3E%29",
    "district_label": "김포양곡",
    "block": "E-1BL",
-   "project_name": "김포양곡지구 E-1BL 공공주택건설사업(행복주택)"
+   "project_name": "김포양곡지구 E-1BL 공공주택건설사업(행복주택)",
+   "project_id": "김포양곡|E-1BL"
   },
   {
    "content_id": "00000000000000001603690752265000",
    "target_index": 0,
    "district": "김포양곡",
-   "status": "연결 보류",
+   "status": "연결",
    "cycle": null,
    "order": null,
-   "reason": "2020-756은 24개 블록 표의 김포양곡 E-1BL(22번) 행입니다. 본문에 선행 고시번호 인용은 없고, 사업면적·대지면적 26,003.00㎡와 990세대는 2019-757 변경 후 값과 일치하며 충돌은 없습니다. 다만 선행 후보 2019-757의 차수가 연면적 충돌(보류) 때문에 확정되지 않아 이 고시의 차수도 확정할 수 없습니다.",
-   "basis": "표의 김포양곡 E-1BL 행과 변경내역(주택도시기금 45,837,000 → 50,420,700천원)으로 귀속은 명확합니다. 선행 차수 미확정으로 보류합니다.",
-   "followup": "2019-757의 선행 관계(2018-916 연면적 표기)가 해소되면 2019-757을 cycle 1 order 1로 확정하고, 이 고시를 cycle 1 order 2 변경승인으로 연결합니다. 2020-756 본문에는 연면적 값이 없으므로 면적 비교는 사업면적·대지면적·세대로 합니다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2019-757호",
-     "date": "2019-12-18",
-     "relation": "직전 변경 후보: 세대·사업면적·대지면적 일치"
-    },
-    {
-     "notice_no": "국토교통부고시 제2018-916호",
-     "date": "2018-12-31",
-     "relation": "간접 선행 후보(2019-757 경유)"
-    }
-   ],
+   "reason": "직전 후보 국토교통부고시 제2019-757호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001603690752265000",
@@ -163,15 +153,37 @@
       " 22     김포양곡 E-1BL                   45,837,000                     50,420,700                증) 4,583,700",
       "                      E-1BL (경기도 김포시                                                    (50,420,700) ∼’22.12"
      ]
+    },
+    {
+     "content_id": "00000000000000001576481870308000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001576481870308000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(김포양곡 E-1BL)"
+     ]
     }
    ],
    "notice_no": "국토교통부고시 제2020-756호",
    "date": "2020-10-28",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2020-756은 24개 블록 표의 김포양곡 E-1BL(22번) 행입니다. 본문에 선행 고시번호 인용은 없고, 사업면적·대지면적 26,003.00㎡와 990세대는 2019-757 변경 후 값과 일치하며 충돌은 없습니다. 다만 선행 후보 2019-757의 차수가 연면적 충돌(보류) 때문에 확정되지 않아 이 고시의 차수도 확정할 수 없습니다.",
+   "prior_hold_followup": "2019-757의 선행 관계(2018-916 연면적 표기)가 해소되면 2019-757을 cycle 1 order 1로 확정하고, 이 고시를 cycle 1 order 2 변경승인으로 연결합니다. 2020-756 본문에는 연면적 값이 없으므로 면적 비교는 사업면적·대지면적·세대로 합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001576481870308000",
+    "notice_no": "국토교통부고시 제2019-757호",
+    "date": "2019-12-18",
+    "district": "김포양곡",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "김포양곡지구",
    "block": "E-1BL",
-   "project_name": "김포양곡지구 E-1BL 공공주택건설사업(행복주택)"
+   "project_name": "김포양곡지구 E-1BL 공공주택건설사업(행복주택)",
+   "project_id": "김포양곡|E-1BL"
   },
   {
    "content_id": "00000000000000001609466312405000",

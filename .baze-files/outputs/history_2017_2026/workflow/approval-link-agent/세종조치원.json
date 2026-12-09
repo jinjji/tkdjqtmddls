@@ -43,19 +43,13 @@
    "content_id": "00000000000000001606696961347000",
    "target_index": 0,
    "district": "세종조치원",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2020-860 변경승인의 당초 값(사업면적 4,494㎡, 대지 4,494㎡, 연면적 13,232.71㎡, 사업비 23,518,207천원)은 2019-903과 일치한다. 그러나 본문은 2019-903을 인용하지 않고, 사업기간 2019.10~2023.02가 2019-903의 '사업승인 고시일~2022.03'과 시작·종료월이 모두 달라 기정 기간도 없이 설명되지 않는다. 머리글은 '승인', 본문은 '변경승인', 2022-581은 '(2차)'라서 1차 변경으로 보이는 점은 참고.",
-   "basis": "당초 값 일치 + 본문 인용 없음 + 사업기간 시작·종료월 차이 미설명.",
-   "followup": "2020-860 원문에서 사업기간 기정 표시 또는 기간 변경 사유를 확인하고, 2019-903 승인 기간과의 차이를 설명하는 근거를 찾기. 확인되면 2019-903 → 2020-860 연결(차수 1).",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2019-903호",
-     "date": "2020-01-02",
-     "relation": "후보: 최초승인(세종조치원 행복주택). 당초 면적·연면적·사업비 일치, 기간 차이 미설명"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 0,
+   "reason": "직전 후보 국토교통부고시 제2019-903호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001606696961347000",
@@ -91,20 +85,29 @@
    ],
    "notice_no": "국토교통부고시 제2020-860호",
    "date": "2020-12-01",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001606696959504000&tocId=00000000000000001606696961347000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-860%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%28%EC%84%B8%EC%A2%85%EC%A1%B0%EC%B9%98%EC%9B%90%29",
    "event_type": "최초승인",
+   "prior_hold_reason": "2020-860 변경승인의 당초 값(사업면적 4,494㎡, 대지 4,494㎡, 연면적 13,232.71㎡, 사업비 23,518,207천원)은 2019-903과 일치한다. 그러나 본문은 2019-903을 인용하지 않고, 사업기간 2019.10~2023.02가 2019-903의 '사업승인 고시일~2022.03'과 시작·종료월이 모두 달라 기정 기간도 없이 설명되지 않는다. 머리글은 '승인', 본문은 '변경승인', 2022-581은 '(2차)'라서 1차 변경으로 보이는 점은 참고.",
+   "prior_hold_followup": "2020-860 원문에서 사업기간 기정 표시 또는 기간 변경 사유를 확인하고, 2019-903 승인 기간과의 차이를 설명하는 근거를 찾기. 확인되면 2019-903 → 2020-860 연결(차수 1).",
+   "predecessor": {
+    "content_id": "00000000000000001577753806541000",
+    "notice_no": "국토교통부고시 제2019-903호",
+    "date": "2020-01-02",
+    "district": "세종조치원",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001606696959504000&tocId=00000000000000001606696961347000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-860%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%28%EC%84%B8%EC%A2%85%EC%A1%B0%EC%B9%98%EC%9B%90%29",
    "district_label": "세종조치원",
    "block": "",
    "project_name": "세종조치원 공공주택 건설사업(행복주택)",
-   "project_id": "세종조치원|61347000"
+   "project_id": "세종조치원|①"
   },
   {
    "content_id": "I0000000000000001665554052869000",
    "target_index": 0,
    "district": "세종조치원",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 1,
    "reason": "2022-581 (2차)변경승인의 기정 값(연면적 13,417.98㎡, 세대 152, 사업기간 종료 2023.02)이 선행 2020-860의 변경 후 값과 일치한다. 세대 152→151과 연면적 감소, 기간 연장은 변경 열과 비고에 명시되어 있다. 선행 2020-860이 보류라 차수는 null로 둔다.",
    "basis": "본문 머리글 '(2차)변경승인' + 기정 열이 2020-860 변경 후 값과 일치.",
    "predecessor": {
@@ -166,20 +169,20 @@
    ],
    "notice_no": "국토교통부고시 제2022-581호",
    "date": "2022-10-17",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001665628530490000&tocId=I0000000000000001665554052869000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%28%EB%B3%80%EA%B2%BD%29%EA%B3%A0%EC%8B%9C+%28%EC%84%B8%EC%A2%85%EC%A1%B0%EC%B9%98%EC%9B%90%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001665628530490000&tocId=I0000000000000001665554052869000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%282%EC%B0%A8%29%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4+%28%EB%B3%80%EA%B2%BD%29%EA%B3%A0%EC%8B%9C+%28%EC%84%B8%EC%A2%85%EC%A1%B0%EC%B9%98%EC%9B%90%29",
    "district_label": "세종조치원",
    "block": "",
    "project_name": "세종조치원 공공주택 건설사업(행복주택) (변경없음)",
-   "project_id": "세종조치원|61347000"
+   "project_id": "세종조치원|①"
   },
   {
    "content_id": "I0000000000000001719553787502000",
    "target_index": 0,
    "district": "세종조치원",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "reason": "2024-360 변경승인의 세종조치원 행 기정 값(세대 151, 사업면적·대지면적 4,494㎡, 사업기간 종료 '24.12)이 선행 2022-581의 변경 후 값과 일치한다. 사업기간 변경(종료 '25.06)은 변경내역에 명시되어 있다. 선행 2022-581이 보류라 차수는 null로 둔다.",
    "basis": "기정 값 일치 + 변경내역에 사업기간 변경 명시.",
    "predecessor": {
@@ -263,12 +266,12 @@
    ],
    "notice_no": "국토교통부고시 제2024-360호",
    "date": "2024-07-04",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001719909877913000&tocId=I0000000000000001719553787502000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-360%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001719909877913000&tocId=I0000000000000001719553787502000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-360%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "세종조치원",
    "block": "",
    "project_name": "세종조치원 공공주택 건설사업(행복주택)",
-   "project_id": "세종조치원|61347000"
+   "project_id": "세종조치원|①"
   }
  ]
 }

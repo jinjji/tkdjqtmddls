@@ -87,34 +87,24 @@
    ],
    "notice_no": "국토교통부고시 제2022-188호",
    "date": "2022-04-14",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649745637965000&tocId=I0000000000000001649635319224000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B2%9C%EC%95%88%EB%B6%80%EC%84%B1+A-1BL+%EB%93%B1+6%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649745637965000&tocId=I0000000000000001649635319224000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B2%9C%EC%95%88%EB%B6%80%EC%84%B1+A-1BL+%EB%93%B1+6%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "district_label": "부산송정",
    "block": "",
-   "project_name": "부산송정 공공주택 건설사업(행복주택)"
+   "project_name": "부산송정 공공주택 건설사업(행복주택)",
+   "project_id": "부산송정|19224000"
   },
   {
    "content_id": "I0000000000000001732767622723000",
    "target_index": 0,
    "district": "부산송정",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2024-682의 세대(23)와 면적(1,172.50㎡)은 2020-538 값과 일치하지만, 직전 변경인 2022-188이 같은 사업을 90세대로 적어 체인이 끊긴다. 본문은 선행 고시번호를 인용하지 않으므로 보류한다.",
-   "basis": "본문 값 대조 + 직전 변경 값 충돌",
-   "followup": "2022-188 표의 부산송정 세대 귀속(90 또는 23)을 원문으로 확정한 뒤, 선행을 2020-538 또는 2022-188로 정한다. 2022-188 판정이 확정되면 이 행도 함께 재판정한다.",
-   "candidates": [
-    {
-     "notice_no": "국토교통부고시 제2020-538호",
-     "date": "2020-07-31",
-     "relation": "최초승인, 23세대·1,172.50㎡ — 값 일치"
-    },
-    {
-     "notice_no": "국토교통부고시 제2022-188호",
-     "date": "2022-04-14",
-     "relation": "직전 변경, 표의 부산송정 세대 90 — 값 충돌"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2020-538호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001732767622723000",
@@ -147,11 +137,21 @@
    ],
    "notice_no": "국토교통부고시 제2024-682호",
    "date": "2024-12-04",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733126610344000&tocId=I0000000000000001732767622723000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-682%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2024-682의 세대(23)와 면적(1,172.50㎡)은 2020-538 값과 일치하지만, 직전 변경인 2022-188이 같은 사업을 90세대로 적어 체인이 끊긴다. 본문은 선행 고시번호를 인용하지 않으므로 보류한다.",
+   "prior_hold_followup": "2022-188 표의 부산송정 세대 귀속(90 또는 23)을 원문으로 확정한 뒤, 선행을 2020-538 또는 2022-188로 정한다. 2022-188 판정이 확정되면 이 행도 함께 재판정한다.",
+   "predecessor": {
+    "content_id": "00000000000000001596069571325000",
+    "notice_no": "국토교통부고시 제2020-538호",
+    "date": "2020-07-31",
+    "district": "부산송정",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001733126610344000&tocId=I0000000000000001732767622723000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-682%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "부산송정",
    "block": "",
-   "project_name": "부산송정 행복주택 건설사업"
+   "project_name": "부산송정 행복주택 건설사업",
+   "project_id": "부산송정|c0"
   }
  ]
 }

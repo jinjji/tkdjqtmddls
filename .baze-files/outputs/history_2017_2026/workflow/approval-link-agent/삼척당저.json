@@ -267,8 +267,8 @@
    ],
    "notice_no": "국토교통부고시 제2023-587호",
    "date": "2023-10-24",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697779174648000&tocId=I0000000000000001697682551329000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-587%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EC%82%BC%EC%B2%99%EB%8B%B9%EC%A0%80+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697779174648000&tocId=I0000000000000001697682551329000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-587%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%EC%82%BC%EC%B2%99%EB%8B%B9%EC%A0%80+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
    "district_label": "삼척당저",
    "block": "A-1BL",
    "project_name": "(변경없음) : 삼척당저 A-1BL 공공주택 건설사업(행복주택)",
@@ -329,8 +329,8 @@
    ],
    "notice_no": "국토교통부고시 제2024-212호",
    "date": "2024-04-26",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001713943616970000&tocId=I0000000000000001713767965258000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-212%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001713943616970000&tocId=I0000000000000001713767965258000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-212%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "삼척당저",
    "block": "A-1BL",
    "project_name": "삼척당저 A-1BL 공공주택 건설사업(행복주택)",
@@ -340,20 +340,13 @@
    "content_id": "I0000000000000001716872153698000",
    "target_index": 0,
    "district": "삼척당저",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "기정 면적 3,005㎡는 2024-212 변경 후 값과 맞지만, 사업면적·대지면적 3,005→2,986㎡(감 19㎡)의 사유나 토지명세가 본문에 없어 설명되지 않는 면적 차이이므로 보류합니다.",
-   "basis": "본문에 선행 고시번호 인용은 없습니다. 사업기간(2024.06)과 세대·사업비는 변경없음으로 2024-212와 일치합니다. 면적 감소 근거는 본문에서 확인되지 않습니다.",
-   "followup": "전자관보 원문 2024-288 고시의 별첨(수용·사용 토지명세, 사유)을 확인해 19㎡ 감소가 지적확정·분할 등 근거로 설명되는지 확인합니다. 근거가 확인되면 2024-212 다음 차수(order 5)로 연결하고, 없으면 보류를 유지합니다.",
-   "candidates": [
-    {
-     "content_id": "I0000000000000001713767965258000",
-     "notice_no": "국토교통부고시 제2024-212호",
-     "date": "2024-04-26",
-     "relation": "직전 변경 후 면적 3,005 일치, 사업기간 종료 2024.06 일치"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 5,
+   "reason": "직전 후보 국토교통부고시 제2024-212호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "I0000000000000001716872153698000",
@@ -389,12 +382,21 @@
    ],
    "notice_no": "국토교통부고시 제2024-288호",
    "date": "2024-05-31",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001716972785343000&tocId=I0000000000000001716872153698000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-288%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "기정 면적 3,005㎡는 2024-212 변경 후 값과 맞지만, 사업면적·대지면적 3,005→2,986㎡(감 19㎡)의 사유나 토지명세가 본문에 없어 설명되지 않는 면적 차이이므로 보류합니다.",
+   "prior_hold_followup": "전자관보 원문 2024-288 고시의 별첨(수용·사용 토지명세, 사유)을 확인해 19㎡ 감소가 지적확정·분할 등 근거로 설명되는지 확인합니다. 근거가 확인되면 2024-212 다음 차수(order 5)로 연결하고, 없으면 보류를 유지합니다.",
+   "predecessor": {
+    "content_id": "I0000000000000001713767965258000",
+    "notice_no": "국토교통부고시 제2024-212호",
+    "date": "2024-04-26",
+    "district": "삼척당저",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001716972785343000&tocId=I0000000000000001716872153698000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-288%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "district_label": "삼척당저",
    "block": "A-1BL",
    "project_name": "(변경없음) : 삼척당저 A-1BL 공공주택 건설사업(행복주택)",
-   "project_id": "삼척당저|A-1BL"
+   "project_id": "삼척당저|A1"
   }
  ]
 }

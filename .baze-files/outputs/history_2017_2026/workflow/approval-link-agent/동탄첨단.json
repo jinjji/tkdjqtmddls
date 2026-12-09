@@ -33,8 +33,8 @@
    ],
    "notice_no": "국토교통부고시 제2018-1017호",
    "date": "2019-01-07",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843343000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1017%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8F%99%ED%83%84+%EC%B2%A8%EB%8B%A8%E3%80%89%29",
    "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843343000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1017%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8F%99%ED%83%84+%EC%B2%A8%EB%8B%A8%E3%80%89%29",
    "district_label": "동탄첨단",
    "block": "",
    "project_name": "동탄첨단 공공주택 건설공사(행복주택)",
@@ -44,22 +44,13 @@
    "content_id": "00000000000000001577064613836000",
    "target_index": 0,
    "district": "동탄첨단",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
-   "reason": "2019-12-24 변경승인(고시 제2019-810호, 지원6-2BL, 본문 대지위치로 확인). 인용 번호는 없습니다. 사업면적·대지면적 10,753㎡, 280세대, 기정 연 면적 46,706㎡는 2018-1017 승인 값과 일치하고, 연 면적 증가 843.20㎡는 기정/변경 표로 설명됩니다. 그러나 사업기간이 2018-1017의 '2018. 12 ～ 2021. 12.'에서 '2018. 12. ～ 2022. 06.'으로 바뀌었는데 본문에 변경 표나 변경내역이 없어 설명되지 않는 종료월 차이(6개월)가 있어 보류합니다.",
-   "basis": "2019-810 본문 3. 사업개요(기정/변경)와 5. 사업기간을 2018-1017 본문 3. 사업개요·5. 사업기간과 대조했습니다.",
-   "followup": "2019-12-24 관보 원문(제19655호)에서 2019-810 사업기간 종료 2022.06의 변경 근거(변경내역 또는 정정 고시)를 확인합니다. 근거가 확인되면 1차 연결(차수 1, 순서 1)로 재판정하고, 확인되지 않으면 기간 불일치를 기록한 채 보류를 유지합니다.",
-   "candidates": [
-    {
-     "content_id": "00000000000000001546560843343000",
-     "notice_no": "국토교통부고시 제2018-1017호",
-     "date": "2019-01-07",
-     "district": "동탄첨단",
-     "target_index": 0,
-     "relation": "사업면적·대지·세대·기정 연 면적 일치, 사업기간 종료 불일치"
-    }
-   ],
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "직전 후보 국토교통부고시 제2018-1017호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
    "evidence": [
     {
      "content_id": "00000000000000001577064613836000",
@@ -95,20 +86,29 @@
    ],
    "notice_no": "국토교통부고시 제2019-810호",
    "date": "2019-12-24",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613836000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-810%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8F%99%ED%83%84%EC%B2%A8%EB%8B%A8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "2019-12-24 변경승인(고시 제2019-810호, 지원6-2BL, 본문 대지위치로 확인). 인용 번호는 없습니다. 사업면적·대지면적 10,753㎡, 280세대, 기정 연 면적 46,706㎡는 2018-1017 승인 값과 일치하고, 연 면적 증가 843.20㎡는 기정/변경 표로 설명됩니다. 그러나 사업기간이 2018-1017의 '2018. 12 ～ 2021. 12.'에서 '2018. 12. ～ 2022. 06.'으로 바뀌었는데 본문에 변경 표나 변경내역이 없어 설명되지 않는 종료월 차이(6개월)가 있어 보류합니다.",
+   "prior_hold_followup": "2019-12-24 관보 원문(제19655호)에서 2019-810 사업기간 종료 2022.06의 변경 근거(변경내역 또는 정정 고시)를 확인합니다. 근거가 확인되면 1차 연결(차수 1, 순서 1)로 재판정하고, 확인되지 않으면 기간 불일치를 기록한 채 보류를 유지합니다.",
+   "predecessor": {
+    "content_id": "00000000000000001546560843343000",
+    "notice_no": "국토교통부고시 제2018-1017호",
+    "date": "2019-01-07",
+    "district": "동탄첨단",
+    "target_index": 0
+   },
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613836000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-810%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8F%99%ED%83%84%EC%B2%A8%EB%8B%A8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
    "district_label": "동탄첨단",
    "block": "",
    "project_name": "동탄첨단 공공주택 건설사업(행복주택)",
-   "project_id": "동탄첨단|13836000"
+   "project_id": "동탄첨단|43343000"
   },
   {
    "content_id": "00000000000000001597912437628000",
    "target_index": 0,
    "district": "동탄첨단",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001577064613836000",
     "notice_no": "국토교통부고시 제2019-810호",
@@ -169,12 +169,12 @@
    ],
    "notice_no": "국토교통부고시 제2020-581호",
    "date": "2020-08-24",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "동탄첨단",
    "block": "지원6-2BL",
    "project_name": "동탄첨단 지원6-2BL 공공주택건설사업(행복주택)",
-   "project_id": "동탄첨단|13836000"
+   "project_id": "동탄첨단|43343000"
   }
  ]
 }

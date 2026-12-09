@@ -1,0 +1,476 @@
+{
+ "district": "행정중심복합도시 5-1생활권",
+ "notice_count": 8,
+ "target_count": 8,
+ "records": [
+  {
+   "content_id": "I0000000000000001688455885723000",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001688455885723000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001688455885723000.txt",
+     "lines": [
+      1,
+      44
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-399호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 행정중심복합도시 5-1생활권 택지개발지구 내",
+      "              공공주택건설 (1차)변경 승인(행정중심복합도시 5-1 L13BL)",
+      "1. 사 업 명 : 행정중심복합도시 5-1 L13BL 공공주택(행복주택) 건설사업 (변경없음)",
+      " 3. 사업개요",
+      "   대지위치          (행정중심복합도시 5-1생활권                   좌   동",
+      "   사업면적                 8,976.00㎡                   좌   동",
+      "   대지면적                 8,976.00㎡                   좌   동",
+      "   연면적                  17,612.21㎡                19,348.56㎡         증1,736.35㎡",
+      "   사업규모                                             좌   동",
+      "   사업기간           2021. 12. ～ 2023. 04.     2021. 12. ～ 2025. 04."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "L13BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "L13BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2023-399호",
+   "date": "2023-07-07",
+   "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001688547172247000&tocId=I0000000000000001688455885723000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-399%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%281%EC%B0%A8%29%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+5-1+L13BL%29%29",
+   "district_label": "행정중심복합도시 5-1",
+   "block": "L13BL",
+   "project_name": "행정중심복합도시 5-1 L13BL 공공주택(행복주택) 건설사업 (변경없음)",
+   "project_id": "행정중심복합도시 5-1생활권|L13BL"
+  },
+  {
+   "content_id": "I0000000000000001703821068619000",
+   "notice_no": "국토교통부고시 제2023-1018호",
+   "date": "2024-01-04",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시 5-1",
+   "block": "L1BL",
+   "project_name": "행정중심복합도시 5-1 L1BL 공공주택 건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001704177813849000&tocId=I0000000000000001703821068619000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-1018%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+5-1+L1BL%29%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "project_id": "행정중심복합도시 5-1생활권|L1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703821068619000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703821068619000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 5-1생활권 내 L1BL 공공주택건설 사",
+      "ㅇ 사업규모 : 아파트 22개동(공공분양 656세대 지하2층~지상15층) 및 부대·복리시설,",
+      "ㅇ 사업면적 : 54,886.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735027451860000",
+   "notice_no": "국토교통부고시 제2024-923호",
+   "date": "2024-12-30",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시 5-1생활권",
+   "block": "L-3BL",
+   "project_name": "행정중심복합도시 5-1생활권 L-3BL 공공주택 건설사업(통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735027451860000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-923%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "project_id": "행정중심복합도시 5-1생활권|L3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735027451860000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735027451860000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 행정중심복합도시 5-1생활권 L-3BL 공공주택",
+      "ㅇ 사 업 규 모 : 아파트 8개동(통합공공임대 340세대, 지하1층∼지상15층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 19,110.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001735542547397000",
+   "notice_no": "국토교통부고시 제2024-1064호",
+   "date": "2025-01-03",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시 5-1생활권",
+   "block": "L5BL",
+   "project_name": "행정중심복합도시 5-1생활권 L5BL 공공주택 건설사업 (통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735629199095000&tocId=I0000000000000001735542547397000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1064%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "project_id": "행정중심복합도시 5-1생활권|L5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001735542547397000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001735542547397000.txt",
+     "lines": [
+      2,
+      33
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 5-1생활권 L5BL 공공주택건설(통합",
+      "ㅇ 사 업 규 모 : 아파트 19개동(총 1,327세대, 지하1층~지상12층) 및 부대복리시설",
+      "ㅇ 사 업 면 적 : 81,824.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001746063080977000",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001746063080977000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001746063080977000.txt",
+     "lines": [
+      1,
+      20
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-224호",
+      " 『공공주택특별법』제35조제1항에 따라 행정중심 5-1 L13BL 공공주택 건설사업(행복주택) 사업",
+      "        공공주택건설 사업계획 변경승인 (행정중심복합도시 5-1 L13BL)",
+      "1. 사 업 명 : 행정중심복합도시 5-1 L13BL 공공주택 건설공사(행복주택)",
+      "3. 사업개요(변경없음)",
+      " ㅇ 대 지 위 치 : 세종특별자치시 합강동 263",
+      "              (행정중심복합도시 5-1 생활권 택지개발지구 내 L13BL)",
+      " ㅇ 사 업 면 적 : 8,976.00㎡",
+      " ㅇ 대 지 면 적 : 8,976.00㎡",
+      " ㅇ 연   면 적 : 19,348.56㎡",
+      " ㅇ 사 업 규 모 : 아파트 4개동(행복주택 200세대, 4층 이하) 및 부대복리시설",
+      "5. 사업기간(변경) : (당초) 사업승인고시일～2025. 04. → (변경) 사업승인고시일～2027. 06.(증 26개월)"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001688455885723000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001688455885723000.txt",
+     "lines": [
+      1,
+      44
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-399호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 행정중심복합도시 5-1생활권 택지개발지구 내",
+      "              공공주택건설 (1차)변경 승인(행정중심복합도시 5-1 L13BL)",
+      "1. 사 업 명 : 행정중심복합도시 5-1 L13BL 공공주택(행복주택) 건설사업 (변경없음)",
+      " 3. 사업개요",
+      "   대지위치          (행정중심복합도시 5-1생활권                   좌   동",
+      "   사업면적                 8,976.00㎡                   좌   동",
+      "   대지면적                 8,976.00㎡                   좌   동",
+      "   연면적                  17,612.21㎡                19,348.56㎡         증1,736.35㎡",
+      "   사업규모                                             좌   동",
+      "   사업기간           2021. 12. ～ 2023. 04.     2021. 12. ～ 2025. 04."
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2023-399호",
+     "date": "2023-07-07",
+     "content_id": "I0000000000000001688455885723000",
+     "target_index": 0
+    }
+   ],
+   "reason": "L13BL의 직전 후보 국토교통부고시 제2023-399호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
+   "followup": "L13BL의 현행 고시와 직전 후보 국토교통부고시 제2023-399호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "notice_no": "국토교통부고시 제2025-224호",
+   "date": "2025-05-08",
+   "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001746166526194000&tocId=I0000000000000001746063080977000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-224%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "district_label": "행정중심복합도시 5-1",
+   "block": "L13BL",
+   "project_name": "행정중심복합도시 5-1 L13BL 공공주택 건설공사(행복주택)",
+   "project_id": "행정중심복합도시 5-1생활권|L13BL"
+  },
+  {
+   "content_id": "I0000000000000001752048532237000",
+   "notice_no": "국토교통부고시 제2025-389호",
+   "date": "2025-07-14",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시 5-1생활권",
+   "block": "L1BL",
+   "project_name": "행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001752133745126000&tocId=I0000000000000001752048532237000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-389%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "project_id": "행정중심복합도시 5-1생활권|L1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 656.0,
+     "current_before": null,
+     "current_after": 641.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54886.0,
+     "current_before": 54886.0,
+     "current_after": 54886.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54886.0,
+     "current_before": 54886.0,
+     "current_after": 54886.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 122933.72,
+     "current_before": 122933.72,
+     "current_after": 122756.43
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703821068619000",
+    "notice_no": "국토교통부고시 제2023-1018호",
+    "date": "2024-01-04",
+    "target_index": 0,
+    "district": "행정중심복합도시 5-1생활권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001752048532237000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001752048532237000.txt",
+     "lines": [
+      2,
+      18
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업",
+      "나. 사업면적(㎡)                  54,886.00               좌동                -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703821068619000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703821068619000.txt",
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 5-1생활권 내 L1BL 공공주택건설 사",
+      "ㅇ 사업규모 : 아파트 22개동(공공분양 656세대 지하2층~지상15층) 및 부대·복리시설,",
+      "ㅇ 사업면적 : 54,886.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001756975011819000",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001746063080977000",
+    "notice_no": "국토교통부고시 제2025-224호",
+    "date": "2025-05-08",
+    "district": "행정중심복합도시 5-1생활권",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001756975011819000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001756975011819000.txt",
+     "lines": [
+      1,
+      40
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-489호",
+      " 『공공주택 특별법』제35조제1항의 규정에 따라 행정중심복합도시 5-1생활권 택지개발지구 내",
+      "            공공주택건설 사업계획 변경승인(행정중심복합도시 5-1 L13BL)",
+      "1. 사 업 명 : 행정중심복합도시 5-1 L13BL 공공주택 건설사업(행복주택)",
+      "3. 사업개요",
+      "       가. 대지위치           (행정중심복합도시 5-1생활권           좌동                  -",
+      "   나. 사업면적(㎡)                     8,976.00         8,962.00     감 14.00",
+      "   다. 대지면적(㎡)                     8,976.00         8,962.00     감 14.00",
+      "   라. 연 면 적(㎡)                    19,348.56      19,354.18         증 5.62",
+      "       마. 사업규모                                       좌동                 -",
+      "5. 사업기간(변경없음)",
+      "       사업기간             사업승인 고시일 ∼ 2027.06.        좌동                -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001746063080977000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001746063080977000.txt",
+     "lines": [
+      1,
+      20
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2025-224호",
+      " 『공공주택특별법』제35조제1항에 따라 행정중심 5-1 L13BL 공공주택 건설사업(행복주택) 사업",
+      "        공공주택건설 사업계획 변경승인 (행정중심복합도시 5-1 L13BL)",
+      "1. 사 업 명 : 행정중심복합도시 5-1 L13BL 공공주택 건설공사(행복주택)",
+      "3. 사업개요(변경없음)",
+      " ㅇ 대 지 위 치 : 세종특별자치시 합강동 263",
+      "              (행정중심복합도시 5-1 생활권 택지개발지구 내 L13BL)",
+      " ㅇ 사 업 면 적 : 8,976.00㎡",
+      " ㅇ 대 지 면 적 : 8,976.00㎡",
+      " ㅇ 연   면 적 : 19,348.56㎡",
+      " ㅇ 사 업 규 모 : 아파트 4개동(행복주택 200세대, 4층 이하) 및 부대복리시설",
+      "5. 사업기간(변경) : (당초) 사업승인고시일～2025. 04. → (변경) 사업승인고시일～2027. 06.(증 26개월)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "직전 후보 국토교통부고시 제2025-224호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
+   "notice_no": "국토교통부고시 제2025-489호",
+   "date": "2025-09-09",
+   "event_type": "변경승인",
+   "prior_hold_reason": "L13BL의 직전 후보 국토교통부고시 제2025-224호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
+   "prior_hold_followup": "L13BL의 현행 고시와 직전 후보 국토교통부고시 제2025-224호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001757058638219000&tocId=I0000000000000001756975011819000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-489%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "district_label": "행정중심복합도시 5-1",
+   "block": "L13BL",
+   "project_name": "행정중심복합도시 5-1 L13BL 공공주택 건설사업(행복주택)",
+   "project_id": "행정중심복합도시 5-1생활권|L13BL"
+  },
+  {
+   "content_id": "I0000000000000001760920357659000",
+   "notice_no": "국토교통부고시 제2025-585호",
+   "date": "2025-10-23",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시 5-1생활권",
+   "block": "L1BL",
+   "project_name": "행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761029696634000&tocId=I0000000000000001760920357659000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-585%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 5-1생활권",
+   "project_id": "행정중심복합도시 5-1생활권|L1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 641.0,
+     "current_before": null,
+     "current_after": 643.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54886.0,
+     "current_before": 54886.0,
+     "current_after": 54886.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54886.0,
+     "current_before": 54886.0,
+     "current_after": 54886.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 122756.43,
+     "current_before": 122756.43,
+     "current_after": 122912.76
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001752048532237000",
+    "notice_no": "국토교통부고시 제2025-389호",
+    "date": "2025-07-14",
+    "target_index": 0,
+    "district": "행정중심복합도시 5-1생활권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001760920357659000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001760920357659000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업",
+      "나. 사업면적(㎡)                54,886.00              좌동                -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001752048532237000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001752048532237000.txt",
+     "lines": [
+      2,
+      24
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업",
+      "마. 사업규모             (656세대, 지하2～지상15층)     (641세대, 지하2～지상15층)    감 15세대",
+      "나. 사업면적(㎡)                  54,886.00               좌동                -"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,964 @@
+{
+ "district": "행정중심복합도시 4-2생활권",
+ "notice_count": 19,
+ "target_count": 19,
+ "records": [
+  {
+   "content_id": "00000000000000001537347811038000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001537347811038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
+     "lines": [
+      32,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-263호",
+      "                        공공주택건설 사업계획 변경승인(광주용산 등 24개 블록)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "저장 텍스트에서 M3BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "M3BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 공공주택건설사업",
+   "project_id": "행정중심복합도시 4-2생활권|M3BL"
+  },
+  {
+   "content_id": "00000000000000001550734671624000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001550734671624000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001550734671624000.txt",
+     "lines": [
+      24,
+      74
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-83호",
+      "                    공공주택건설사업계획 변경승인(행정중심복합도시 4-2생활권 M2BL)",
+      "  『공공주택           특별법』제35조제1항에              따라         행정중심복합도시                4-2생활권           공공주택사업지구                내",
+      "1. 사 업 명: 행정중심복합도시 4-2생활권 M2BL 공공주택건설사업",
+      "3. 사업개요",
+      " 가. 대 지 위 치                                                               좌       동                        -",
+      " 나. 사업면적(㎡)                44,826.93             44,709.00            감 117.93",
+      " 다. 대지면적(㎡)                44,826.93             44,709.00            감 117.93",
+      " 라. 연 면 적(㎡)               92,781.22             95,559.91            증 2,778.69",
+      " 마. 사업규모             1,500세대, 12~18층) 및    1,500세대, 10~18층) 및",
+      "5. 사업기간: 2015. 06. ~ 2021. 02."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "M2BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "M2BL의 원문 사업 행과 최초승인 번호를 조회하고, 기준 기간 이전 고시를 포함해 직전 적용 세대수·면적·종료월을 확인한다.",
+   "notice_no": "국토교통부고시 제2019-83호",
+   "date": "2019-02-25",
+   "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001550734670687000&tocId=00000000000000001550734671624000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-83%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M2BL%E3%80%89%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M2BL",
+   "project_name": "행정중심복합도시 4-2생활권 M2BL 공공주택건설사업",
+   "project_id": "행정중심복합도시 4-2생활권|M2BL"
+  },
+  {
+   "content_id": "00000000000000001551830843611000",
+   "notice_no": "국토교통부고시 제2019-103호",
+   "date": "2019-03-07",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "L1블록",
+   "project_name": "행정중심복합도시 4-2생활권 L1블록 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001551830843076000&tocId=00000000000000001551830843611000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-103%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+L1%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|L1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001551830843611000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830843611000.txt",
+     "lines": [
+      3,
+      23
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 L1블록)",
+      "ㅇ 사 업 규 모 : 아파트 6개동(338세대, 20층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,259.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001551830843661000",
+   "notice_no": "국토교통부고시 제2019-104호",
+   "date": "2019-03-07",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "L2블록",
+   "project_name": "행정중심복합도시 4-2생활권 L2블록 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001551830843076000&tocId=00000000000000001551830843661000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-104%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+L2%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|L2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001551830843661000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830843661000.txt",
+     "lines": [
+      3,
+      55
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 L1블록)",
+      "ㅇ 사 업 규 모 : 아파트 9개동(508세대, 20층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 35,766.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001551830843749000",
+   "notice_no": "국토교통부고시 제2019-105호",
+   "date": "2019-03-07",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "L3블록",
+   "project_name": "행정중심복합도시 4-2생활권 L3블록 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001551830843076000&tocId=00000000000000001551830843749000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-105%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+L3%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|L3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001551830843749000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830843749000.txt",
+     "lines": [
+      6,
+      37
+     ],
+     "excerpts": [
+      "ㅇ 대 지 위 치 : 세종특별자치시 금남면 집현리 행정중심복합도시 4-2생활권 L2블록",
+      "ㅇ 사 업 규 모 : 아파트 6개동(318세대, 20층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 19,097.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001551830843807000",
+   "notice_no": "국토교통부고시 제2019-106호",
+   "date": "2019-03-07",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "L4블록",
+   "project_name": "행정중심복합도시 4-2생활권 L4블록 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001551830843076000&tocId=00000000000000001551830843807000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-106%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+L4%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|L4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001551830843807000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830843807000.txt",
+     "lines": [
+      9,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 L4블록)",
+      "ㅇ 사 업 규 모 : 아파트 18개동(1,200세대, 25층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 101,219.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001551830843884000",
+   "notice_no": "국토교통부고시 제2019-107호",
+   "date": "2019-03-07",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "M1블록",
+   "project_name": "행정중심복합도시 4-2생활권 M1블록 공공주택건설사업(민간참여) 10",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001551830843076000&tocId=00000000000000001551830843884000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-107%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M1%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|M1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001551830843884000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830843884000.txt",
+     "lines": [
+      9,
+      55
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 L4블록)",
+      "ㅇ 사 업 규 모 : 아파트 9개동(612세대, 29층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 32,026.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001551830843968000",
+   "notice_no": "국토교통부고시 제2019-108호",
+   "date": "2019-03-07",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "M4블록",
+   "project_name": "행정중심복합도시 4-2생활권 M4블록 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001551830843076000&tocId=00000000000000001551830843968000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-108%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M4%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|M4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001551830843968000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830843968000.txt",
+     "lines": [
+      9,
+      39
+     ],
+     "excerpts": [
+      "ㅇ 대 지 위 치 : 세종특별자치시 금남면 집현리 행정중심복합도시 4-2생활권 M1블록",
+      "ㅇ 사 업 규 모 : 아파트 8개동(598세대, 29층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 35,422.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001551830844039000",
+   "notice_no": "국토교통부고시 제2019-109호",
+   "date": "2019-03-07",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "M5블록",
+   "project_name": "행정중심복합도시 4-2생활권 M5블록 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001551830843076000&tocId=00000000000000001551830844039000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-109%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M5%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|M5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001551830844039000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830844039000.txt",
+     "lines": [
+      7,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 M5블록)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(499세대, 29층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 29,055.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001562114065718000",
+   "notice_no": "국토교통부고시 제2019-340호",
+   "date": "2019-07-04",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "L3BL",
+   "project_name": "행정중심복합도시 4-2생활권 L3BL 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001562114064070000&tocId=00000000000000001562114065718000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-340%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+L3BL%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|L3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 318.0,
+     "current_before": 318.0,
+     "current_after": 318.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19097.0,
+     "current_before": 19097.0,
+     "current_after": 19097.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19097.0,
+     "current_before": 19097.0,
+     "current_after": 19097.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 41698.93,
+     "current_before": 41698.93,
+     "current_after": 41715.43
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001551830843749000",
+    "notice_no": "국토교통부고시 제2019-105호",
+    "date": "2019-03-07",
+    "target_index": 0,
+    "district": "행정중심복합도시 4-2생활권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001562114065718000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001562114065718000.txt",
+     "lines": [
+      26,
+      51
+     ],
+     "excerpts": [
+      "공공주택 건설사업계획변경승인(행정중심복합도시 4-2생활권 L3BL)",
+      "아파트 6개동 (318세대,",
+      "나. 사 업 면 적(㎡)               19,097.00                  좌   동                      -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001551830843749000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830843749000.txt",
+     "lines": [
+      6,
+      37
+     ],
+     "excerpts": [
+      "ㅇ 대 지 위 치 : 세종특별자치시 금남면 집현리 행정중심복합도시 4-2생활권 L2블록",
+      "ㅇ 사 업 규 모 : 아파트 6개동(318세대, 20층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 19,097.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001562114065763000",
+   "notice_no": "국토교통부고시 제2019-341호",
+   "date": "2019-07-04",
+   "event_type": "변경승인",
+   "district_label": "행정중심복합도시4-2생활권",
+   "block": "M5블록",
+   "project_name": "행정중심복합도시 4-2생활권 M5블록 공공주택건설사업(민간참여)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001562114064070000&tocId=00000000000000001562114065763000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-341%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M5%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|M5",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 499.0,
+     "current_before": 499.0,
+     "current_after": 499.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29055.0,
+     "current_before": 29055.0,
+     "current_after": 29055.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 29055.0,
+     "current_before": 29055.0,
+     "current_after": 29055.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 74787.71,
+     "current_before": 74787.71,
+     "current_after": 74258.39
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001551830844039000",
+    "notice_no": "국토교통부고시 제2019-109호",
+    "date": "2019-03-07",
+    "target_index": 0,
+    "district": "행정중심복합도시 4-2생활권"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001562114065763000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001562114065763000.txt",
+     "lines": [
+      7,
+      44
+     ],
+     "excerpts": [
+      "행정중심복합도시 4-2생활권 L3블록",
+      "아파트 7개동 (499세대, 29층 이하)",
+      "나. 사업면적(㎡)                29,055.00                  좌 동                   -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001551830844039000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001551830844039000.txt",
+     "lines": [
+      7,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 M5블록)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(499세대, 29층 이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 29,055.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001575880212832000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001575880212832000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575880212832000.txt",
+     "lines": [
+      11,
+      18
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-720호",
+      "           보금자리주택건설사업계획 승인취소(행정중심복합도시 4-2생활권 M3BL)",
+      "국토교통부고시 제2013-949호(2014.01.02)로 승인 고시한 행정중심복합도시 4-2생활권 내 M3BL",
+      "1. 사 업 명 : 행정중심복합도시 4-2생활권 M3BL 보금자리주택건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001537347811038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
+     "lines": [
+      32,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-263호",
+      "                        공공주택건설 사업계획 변경승인(광주용산 등 24개 블록)"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2018-263호",
+     "date": "2018-05-11",
+     "content_id": "00000000000000001537347811038000",
+     "target_index": 0
+    }
+   ],
+   "reason": "M3BL의 직전 후보 국토교통부고시 제2018-263호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
+   "followup": "M3BL의 현행 고시와 직전 후보 국토교통부고시 제2018-263호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "notice_no": "국토교통부고시 제2019-720호",
+   "date": "2019-12-11",
+   "event_type": "승인취소",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575880212301000&tocId=00000000000000001575880212832000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-720%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M3BL%3E%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 보금자리주택건설사업",
+   "project_id": "행정중심복합도시 4-2생활권|M3BL"
+  },
+  {
+   "content_id": "00000000000000001575880212873000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001575880212873000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575880212873000.txt",
+     "lines": [
+      30,
+      57
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-721호",
+      "             공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 M3BL)",
+      "『공공주택특별법』제35조제1항에 따라 행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업(신혼",
+      "1. 사 업 명 : 행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업(신혼희망타운)",
+      "3. 사업개요",
+      " ㅇ 대 지 위 치 : 세종특별자치시 금남면 집현리 785-20답 일원",
+      " ㅇ 사 업 면 적 : 28,256.00㎡",
+      " ㅇ 대 지 면 적 : 28,256.00㎡",
+      " ㅇ 연   면 적 : 77,045.64㎡",
+      " ㅇ 사 업 규 모 : 아파트 7개동(신혼희망타운 597세대, 12∼20층) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인고시일 ～ 2022. 06."
+     ]
+    },
+    {
+     "content_id": "00000000000000001537347811038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
+     "lines": [
+      32,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-263호",
+      "                        공공주택건설 사업계획 변경승인(광주용산 등 24개 블록)"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2018-263호",
+     "date": "2018-05-11",
+     "content_id": "00000000000000001537347811038000",
+     "target_index": 0
+    }
+   ],
+   "reason": "M3BL의 직전 후보 국토교통부고시 제2018-263호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
+   "followup": "M3BL의 현행 고시와 직전 후보 국토교통부고시 제2018-263호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "notice_no": "국토교통부고시 제2019-721호",
+   "date": "2019-12-11",
+   "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575880212301000&tocId=00000000000000001575880212873000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-721%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M3BL%3E%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업(신혼희망타운)",
+   "project_id": "행정중심복합도시 4-2생활권|M3BL"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "notice_no": "국토교통부고시 제2019-83호",
+    "date": "2019-02-25",
+    "content_id": "00000000000000001550734671624000",
+    "target_index": 0,
+    "district": "행정중심복합도시 4-2생활권"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      2,
+      68
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-410호",
+      " 4-2생활권 M2BL   세종특별자치시 금남면 집현리 일원                                   아파트 7개동(행복주택 '15.06.∼ '15.06.∼",
+      "                                         44,709.00   44,709.00",
+      " 공공주택(행복주택)    행정중심복합도시 4-2생활권 M2BL                              1,500세대) 및 부대복리시설 '21.02. '21.04.",
+      "                공공주택건설 사업계획 변경승인(순천도시첨단 등 61개 블록)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001550734671624000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001550734671624000.txt",
+     "lines": [
+      24,
+      74
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-83호",
+      "                    공공주택건설사업계획 변경승인(행정중심복합도시 4-2생활권 M2BL)",
+      "  『공공주택           특별법』제35조제1항에              따라         행정중심복합도시                4-2생활권           공공주택사업지구                내",
+      "1. 사 업 명: 행정중심복합도시 4-2생활권 M2BL 공공주택건설사업",
+      "3. 사업개요",
+      " 가. 대 지 위 치                                                               좌       동                        -",
+      " 나. 사업면적(㎡)                44,826.93             44,709.00            감 117.93",
+      " 다. 대지면적(㎡)                44,826.93             44,709.00            감 117.93",
+      " 라. 연 면 적(㎡)               92,781.22             95,559.91            증 2,778.69",
+      " 마. 사업규모             1,500세대, 12~18층) 및    1,500세대, 10~18층) 및",
+      "5. 사업기간: 2015. 06. ~ 2021. 02."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "해당 사업 행의 기정 1500세대·대지면적 44709㎡ 및 종료월 2021-02가 직전 고시 적용값과 일치한다.",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M2BL",
+   "project_name": "행정중심복합도시 4-2생활권 M2BL 공공주택(행복주택) 건설사업",
+   "project_id": "행정중심복합도시 4-2생활권|M2BL"
+  },
+  {
+   "content_id": "00000000000000001598515743111000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "00000000000000001590553197199000",
+    "notice_no": "국토교통부고시 제2020-410호",
+    "date": "2020-05-29",
+    "district": "행정중심복합도시 4-2생활권",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001598515743111000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001598515743111000.txt",
+     "lines": [
+      2,
+      29
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-600호",
+      "             공공주택건설 사업계획 변경승인(행정중심복합도시 4-2생활권 M2BL)",
+      " 『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 4-2생활권 공공주택건설 사업계획을 변",
+      "1. 사 업 명 : 행정중심복합도시 4-2생활권 M2BL 공공주택 건설사업(행복주택)",
+      "3. 사업개요",
+      "가. 대지위치                                          좌동",
+      "나. 사업면적(㎡)             44,709.00                 좌동",
+      "다. 대지면적(㎡)             44,709.00                 좌동",
+      "라. 연 면 적(㎡)            95,559.91                 좌동",
+      "마. 사업규모         (행복주택 1,500세대 18층 이하)            좌동",
+      "5. 사업기간 : 2015. 06. ～ 2021. 02"
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      1,
+      68
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-410호",
+      " 4-2생활권 M2BL   세종특별자치시 금남면 집현리 일원                                   아파트 7개동(행복주택 '15.06.∼ '15.06.∼",
+      "                                         44,709.00   44,709.00",
+      " 공공주택(행복주택)    행정중심복합도시 4-2생활권 M2BL                              1,500세대) 및 부대복리시설 '21.02. '21.04.",
+      "                공공주택건설 사업계획 변경승인(순천도시첨단 등 61개 블록)",
+      "              화성동탄2 택지개발사업지구 내 A4-1BL                            1,640세대) 및 부대복리시설 '20.05. '20.08.",
+      "  제19761호                           관                보                    2020. 5. 29.(금요일)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "직전 후보 국토교통부고시 제2020-410호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
+   "notice_no": "국토교통부고시 제2020-600호",
+   "date": "2020-08-31",
+   "event_type": "변경승인",
+   "prior_hold_reason": "M2BL의 직전 후보 국토교통부고시 제2020-410호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
+   "prior_hold_followup": "M2BL의 현행 고시와 직전 후보 국토교통부고시 제2020-410호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001598515742285000&tocId=00000000000000001598515743111000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-600%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M2BL%3E%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M2BL",
+   "project_name": "행정중심복합도시 4-2생활권 M2BL 공공주택 건설사업(행복주택)",
+   "project_id": "행정중심복합도시 4-2생활권|M2BL"
+  },
+  {
+   "content_id": "I0000000000000001654667442663000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001654667442663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001654667442663000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-320호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001575880212873000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575880212873000.txt",
+     "lines": [
+      30,
+      57
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2019-721호",
+      "             공공주택건설 사업계획 승인(행정중심복합도시 4-2생활권 M3BL)",
+      "『공공주택특별법』제35조제1항에 따라 행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업(신혼",
+      "1. 사 업 명 : 행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업(신혼희망타운)",
+      "3. 사업개요",
+      " ㅇ 대 지 위 치 : 세종특별자치시 금남면 집현리 785-20답 일원",
+      " ㅇ 사 업 면 적 : 28,256.00㎡",
+      " ㅇ 대 지 면 적 : 28,256.00㎡",
+      " ㅇ 연   면 적 : 77,045.64㎡",
+      " ㅇ 사 업 규 모 : 아파트 7개동(신혼희망타운 597세대, 12∼20층) 및 부대․복리시설",
+      "5. 사업기간 : 사업승인고시일 ～ 2022. 06."
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "notice_no": "국토교통부고시 제2019-721호",
+     "date": "2019-12-11",
+     "content_id": "00000000000000001575880212873000",
+     "target_index": 0
+    }
+   ],
+   "reason": "저장 텍스트에서 M3BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "M3BL의 현행 고시와 직전 후보 국토교통부고시 제2019-721호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "notice_no": "국토교통부고시 제2022-320호",
+   "date": "2022-06-13",
+   "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001654753565985000&tocId=I0000000000000001654667442663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EB%B6%80%EC%82%B0%EA%B8%B0%EC%9E%A5+A2BL+%EB%93%B1+13%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 공공주택건설사업(신혼희망타운)",
+   "project_id": "행정중심복합도시 4-2생활권|M3BL"
+  },
+  {
+   "content_id": "I0000000000000001660721998233000",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "content_id": "I0000000000000001654667442663000",
+    "notice_no": "국토교통부고시 제2022-320호",
+    "date": "2022-06-13",
+    "district": "행정중심복합도시 4-2생활권",
+    "target_index": 0
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001660721998233000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001660721998233000.txt",
+     "lines": [
+      1,
+      31
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-481호",
+      "    공공주택건설 사업계획 경미한 변경 (행정중심복합도시 4-2생활권 M3BL)",
+      " 『공공주택 특별법』 제35조에 따라 행정중심복합도시 4-2생활권 M3BL 공공주택건설(신혼희망타운) 사업계획에",
+      "1. 사 업 명 : 행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업 (신혼희망타운) (변경없음)",
+      "3. 사업개요",
+      " 대지위치       세종특별자치시 금남면 집현리 785-20 일원         좌 동",
+      " 사업면적                  28,256.00㎡             좌 동        도로면적 257.00㎡ 포함",
+      " 대지면적                  28,256.00㎡           27,999.00㎡       감257.00㎡",
+      "  연 면 적                77,045.64㎡           77,044.92㎡        감0.72㎡",
+      " 사업규모                                         좌 동",
+      " 사업기간             2019. 12 ～ 2022. 08.        좌 동",
+      "※ 경미한 변경사유 : 감속차선 설치에 따른 대지면적 감소 등."
+     ]
+    },
+    {
+     "content_id": "I0000000000000001654667442663000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001654667442663000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-320호"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "직전 후보 국토교통부고시 제2022-320호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "followup": null,
+   "notice_no": "국토교통부고시 제2022-481호",
+   "date": "2022-08-22",
+   "event_type": "경미한 변경",
+   "prior_hold_reason": "M3BL의 직전 후보 국토교통부고시 제2022-320호와 기정 세대수·면적 및 종료월을 모두 확인할 근거가 충분하지 않다.",
+   "prior_hold_followup": "M3BL의 현행 고시와 직전 후보 국토교통부고시 제2022-320호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001660796914438000&tocId=I0000000000000001660721998233000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+4-2%EC%83%9D%ED%99%9C%EA%B6%8C+M3BL%29",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "M3BL",
+   "project_name": "행정중심복합도시 4-2생활권 M3BL 공공주택 건설사업 (신혼희망타운) (변경없음)",
+   "project_id": "행정중심복합도시 4-2생활권|M3BL"
+  },
+  {
+   "content_id": "I0000000000000001767060078673000",
+   "notice_no": "국토교통부고시 제2025-961호",
+   "date": "2026-01-05",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "UR1BL",
+   "project_name": "행정중심복합도시 4-2생활권 UR1BL (통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767162110759000&tocId=I0000000000000001767060078673000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-961%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+4-2%EC%83%9D%ED%99%9C%EA%B6%8C+UR1BL%29%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|UR1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767060078673000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767060078673000.txt",
+     "lines": [
+      2,
+      23
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 4-2생활권 내 UR1BL 공공주택건설",
+      "ㅇ 사 업 규 모 : 공동주택 1개동(297세대, 지하 4층∼지상 8층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 5,536.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001767060173360000",
+   "notice_no": "국토교통부고시 제2025-962호",
+   "date": "2026-01-05",
+   "event_type": "최초승인",
+   "district_label": "행정중심복합도시 4-2생활권",
+   "block": "UR2-1BL",
+   "project_name": "행정중심복합도시 4-2생활권 UR2-1BL (통합공공임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001767162110759000&tocId=I0000000000000001767060173360000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-962%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+4-2%EC%83%9D%ED%99%9C%EA%B6%8C+UR2-1BL%29%29",
+   "target_index": 0,
+   "district": "행정중심복합도시 4-2생활권",
+   "project_id": "행정중심복합도시 4-2생활권|UR21",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001767060173360000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001767060173360000.txt",
+     "lines": [
+      2,
+      23
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 행정중심복합도시 4-2생활권 내 UR2-1BL 공공주택건설",
+      "ㅇ 사 업 규 모 : 공동주택 1개동(총 218세대, 지하 4층∼지상 8층) 및 부대·복리시설",
+      "ㅇ 사 업 면 적 : 4,004.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ]
+}

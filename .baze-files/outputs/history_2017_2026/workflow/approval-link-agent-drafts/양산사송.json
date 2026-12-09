@@ -70,7 +70,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2019-664호",
+   "date": "2019-11-27",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001606957228728000",
@@ -138,7 +141,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2020-874호",
+   "date": "2020-12-04",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001623396604496000",
@@ -201,7 +207,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001638937349568000",
@@ -280,7 +289,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2021-1337호",
+   "date": "2021-12-13",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001657873527155000",
@@ -344,7 +356,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-426호",
+   "date": "2022-07-20",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001672292278880000",
@@ -418,7 +433,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-891호",
+   "date": "2023-01-03",
+   "event_type": "경미한 변경"
   },
   {
    "content_id": "I0000000000000001672292278880000",
@@ -494,7 +512,10 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2022-891호",
+   "date": "2023-01-03",
+   "event_type": "경미한 변경"
   },
   {
    "content_id": "I0000000000000001688106549844000",
@@ -564,14 +585,17 @@
    },
    "followup": null,
    "basis": "텍스트 대조",
-   "candidates": []
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2023-381호",
+   "date": "2023-07-05",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001719466822924000",
    "target_index": 0,
    "district": "양산사송",
-   "status": "연결 보류",
-   "reason": "A-8BL 808호와 26,666㎡는 맞지만 직전 적용 종료월 2024.12와 현행 당초 종료월 2024.07이 다르다.",
+   "status": "연결",
+   "reason": "직전 후보 국토교통부고시 제2023-381호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
    "evidence": [
     {
      "content_id": "I0000000000000001719466822924000",
@@ -620,19 +644,23 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
-   "followup": "A-8BL의 2024.07 종료월을 설정한 중간 고시나 정정 여부를 확인한다.",
-   "basis": "텍스트 대조",
-   "candidates": [
-    {
-     "content_id": "I0000000000000001688106549844000",
-     "target_index": 0,
-     "date": "2023-07-05",
-     "notice_no": "국토교통부고시 제2023-381호"
-    }
-   ]
+   "cycle": 1,
+   "order": 3,
+   "predecessor": {
+    "content_id": "I0000000000000001688106549844000",
+    "notice_no": "국토교통부고시 제2023-381호",
+    "date": "2023-07-05",
+    "district": "양산사송",
+    "target_index": 0
+   },
+   "followup": null,
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "candidates": [],
+   "notice_no": "국토교통부고시 제2024-354호",
+   "date": "2024-07-03",
+   "event_type": "변경승인",
+   "prior_hold_reason": "A-8BL 808호와 26,666㎡는 맞지만 직전 적용 종료월 2024.12와 현행 당초 종료월 2024.07이 다르다.",
+   "prior_hold_followup": "A-8BL의 2024.07 종료월을 설정한 중간 고시나 정정 여부를 확인한다."
   }
  ]
 }

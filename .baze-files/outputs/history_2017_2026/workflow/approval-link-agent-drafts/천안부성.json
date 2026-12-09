@@ -1,383 +1,393 @@
 {
-  "district": "천안부성",
-  "records": [
+ "district": "천안부성",
+ "records": [
+  {
+   "content_id": "00000000000000001536815127201000",
+   "target_index": 0,
+   "district": "천안부성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 1,
+   "reason": "본문에 기정 표가 없으나 본 고시의 세대(650), 사업면적·대지면적(16,500㎡), 연면적(40,998.79㎡)과 기간(2017.12~2021.12)이 선행 2018-405 승인값과 모두 일치한다. 사업비 기금 변경만 명시되어 있고 설명되지 않는 충돌은 없다.",
+   "basis": "인용 없음. 현행 값이 선행 적용값과 일치하고 같은 블록(A-1BL) 사업계획의 변경승인. 변경승인이므로 차수 +1.",
+   "predecessor": {
+    "content_id": "00000000000000001530779502776000",
+    "notice_no": "국토교통부고시 제2018-405호",
+    "date": "2018-07-09",
+    "district": "천안부성",
+    "target_index": 0
+   },
+   "comparisons": [
     {
-      "content_id": "00000000000000001536815127201000",
-      "target_index": 0,
-      "district": "천안부성",
-      "status": "연결",
-      "cycle": 1,
-      "order": 1,
-      "reason": "본문에 기정 표가 없으나 본 고시의 세대(650), 사업면적·대지면적(16,500㎡), 연면적(40,998.79㎡)과 기간(2017.12~2021.12)이 선행 2018-405 승인값과 모두 일치한다. 사업비 기금 변경만 명시되어 있고 설명되지 않는 충돌은 없다.",
-      "basis": "인용 없음. 현행 값이 선행 적용값과 일치하고 같은 블록(A-1BL) 사업계획의 변경승인. 변경승인이므로 차수 +1.",
-      "predecessor": {
-        "content_id": "00000000000000001530779502776000",
-        "notice_no": "국토교통부고시 제2018-405호",
-        "date": "2018-07-09",
-        "district": "천안부성",
-        "target_index": 0
-      },
-      "comparisons": [
-        {
-          "field": "units",
-          "predecessor_post": 650,
-          "current_pre": 650,
-          "match": true
-        },
-        {
-          "field": "project_area",
-          "predecessor_post": 16500,
-          "current_pre": 16500,
-          "match": true
-        },
-        {
-          "field": "site_area",
-          "predecessor_post": 16500,
-          "current_pre": 16500,
-          "match": true
-        },
-        {
-          "field": "floor_area",
-          "predecessor_post": 40998.79,
-          "current_pre": 40998.79,
-          "match": true
-        },
-        {
-          "field": "period",
-          "predecessor_post": "2017.12~2021.12",
-          "current_pre": "2017.12~2021.12",
-          "match": true
-        }
-      ],
-      "evidence": [
-        {
-          "content_id": "00000000000000001536815127201000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
-          "lines": [
-            2,
-            2
-          ],
-          "excerpts": [
-            "◉국토교통부고시제2018-555호"
-          ]
-        },
-        {
-          "content_id": "00000000000000001536815127201000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
-          "lines": [
-            8,
-            8
-          ],
-          "excerpts": [
-            "천안부성 A-1BL 공공주택(행복주택) 건설사업"
-          ]
-        },
-        {
-          "content_id": "00000000000000001536815127201000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
-          "lines": [
-            16,
-            16
-          ],
-          "excerpts": [
-            "16,500.00㎡"
-          ]
-        },
-        {
-          "content_id": "00000000000000001536815127201000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
-          "lines": [
-            18,
-            18
-          ],
-          "excerpts": [
-            "40,998.79㎡"
-          ]
-        },
-        {
-          "content_id": "00000000000000001536815127201000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
-          "lines": [
-            19,
-            19
-          ],
-          "excerpts": [
-            "650호"
-          ]
-        },
-        {
-          "content_id": "00000000000000001536815127201000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
-          "lines": [
-            23,
-            23
-          ],
-          "excerpts": [
-            "2017. 12.",
-            "2021. 12."
-          ]
-        },
-        {
-          "content_id": "00000000000000001530779502776000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
-          "lines": [
-            2,
-            2
-          ],
-          "excerpts": [
-            "◉국토교통부고시제2018-405호"
-          ]
-        },
-        {
-          "content_id": "00000000000000001530779502776000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
-          "lines": [
-            15,
-            15
-          ],
-          "excerpts": [
-            "천안시 서북구 부대동 240-4번지 일원 도시개발사업지 내 A-1BL"
-          ]
-        },
-        {
-          "content_id": "00000000000000001530779502776000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
-          "lines": [
-            16,
-            16
-          ],
-          "excerpts": [
-            "16,500.00㎡"
-          ]
-        },
-        {
-          "content_id": "00000000000000001530779502776000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
-          "lines": [
-            18,
-            18
-          ],
-          "excerpts": [
-            "40,998.79㎡"
-          ]
-        },
-        {
-          "content_id": "00000000000000001530779502776000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
-          "lines": [
-            19,
-            19
-          ],
-          "excerpts": [
-            "650호"
-          ]
-        },
-        {
-          "content_id": "00000000000000001530779502776000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
-          "lines": [
-            23,
-            23
-          ],
-          "excerpts": [
-            "2017. 12.",
-            "2021. 12."
-          ]
-        }
-      ]
+     "field": "units",
+     "predecessor_post": 650,
+     "current_pre": 650,
+     "match": true
     },
     {
-      "content_id": "00000000000000001606365739835000",
-      "target_index": 0,
-      "district": "천안부성",
-      "status": "연결 보류",
-      "cycle": null,
-      "order": null,
-      "reason": "선행 2018-555의 사업기간(2017.12~2021.12)과 본 고시 사업기간(2015.12~2022.10)이 다르고, 본문에 기간 변경 표시가 없어 설명되지 않는다. 기정 대지위치도 246번지로 2018 본문(240-4번지)과 달라 선행 연결을 확정할 수 없다.",
-      "basis": "사업기간 시작·종료월 불일치가 설명되지 않아 연결 보류. 세대·면적(650→730, 연면적 40,998.79→48,528.63)은 선행 값과 일치하나 기간이 불일치.",
-      "followup": "사업기간 2017.12~2021.12(2018-405, 2018-555)과 2015.12~2022.10(본 고시)의 차이 원인을 확인. 2019~2020년 사이 기간 정정·변경 고시 여부와 기정 대지위치(246번지 일원) 근거를 전자관보 원문에서 확인. 확인되면 2018-555를 선행으로 연결하고 변경 승인 차수 2로 확정.",
-      "candidates": [
-        {
-          "notice_no": "국토교통부고시 제2018-555호",
-          "date": "2018-09-14",
-          "relation": "선행 후보(세대·면적 일치, 사업기간 불일치)"
-        },
-        {
-          "notice_no": "국토교통부고시 제2018-405호",
-          "date": "2018-07-09",
-          "relation": "최초 승인(간접 후보)"
-        }
-      ],
-      "evidence": [
-        {
-          "content_id": "00000000000000001606365739835000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
-          "lines": [
-            2,
-            2
-          ],
-          "excerpts": [
-            "◉국토교통부고시제2020-802호"
-          ]
-        },
-        {
-          "content_id": "00000000000000001606365739835000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
-          "lines": [
-            18,
-            18
-          ],
-          "excerpts": [
-            "246번지 일원"
-          ]
-        },
-        {
-          "content_id": "00000000000000001606365739835000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
-          "lines": [
-            20,
-            20
-          ],
-          "excerpts": [
-            "16,500.00"
-          ]
-        },
-        {
-          "content_id": "00000000000000001606365739835000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
-          "lines": [
-            22,
-            22
-          ],
-          "excerpts": [
-            "40,998.79",
-            "48,528.63"
-          ]
-        },
-        {
-          "content_id": "00000000000000001606365739835000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
-          "lines": [
-            23,
-            23
-          ],
-          "excerpts": [
-            "730호"
-          ]
-        },
-        {
-          "content_id": "00000000000000001606365739835000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
-          "lines": [
-            33,
-            33
-          ],
-          "excerpts": [
-            "2015. 12.",
-            "2022. 10."
-          ]
-        },
-        {
-          "content_id": "00000000000000001536815127201000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
-          "lines": [
-            23,
-            23
-          ],
-          "excerpts": [
-            "2017. 12.",
-            "2021. 12."
-          ]
-        }
-      ]
+     "field": "project_area",
+     "predecessor_post": 16500,
+     "current_pre": 16500,
+     "match": true
     },
     {
-      "content_id": "I0000000000000001649635319224000",
-      "target_index": 0,
-      "district": "천안부성",
-      "status": "연결 보류",
-      "cycle": null,
-      "order": null,
-      "reason": "선행 2020-802가 사업기간 불일치로 보류라 차수를 확정할 수 없다. 본 고시의 당초 사업시행기간('15.12~'22.10)은 2020-802의 본문 기간과 일치한다.",
-      "basis": "선행 행 보류에 따라 차수·순서는 null. 본문 당초 기간과 2020-802 본문 기간 일치는 확인.",
-      "followup": "2020-802 보류 해소 후 선행을 2020-802로 연결하고 본 고시의 변경(사업시행기간 '22.10→'23.01, 대표자 변경)을 차수 3으로 확정. 2020-802 기간 차이 원인 확인이 선행.",
-      "candidates": [
-        {
-          "notice_no": "국토교통부고시 제2020-802호",
-          "date": "2020-11-13",
-          "relation": "선행 후보(세대 730·면적 일치, 기간 당초 일치)"
-        }
-      ],
-      "evidence": [
-        {
-          "content_id": "I0000000000000001649635319224000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
-          "lines": [
-            1,
-            1
-          ],
-          "excerpts": [
-            "◉국토교통부고시 제2022-188호"
-          ]
-        },
-        {
-          "content_id": "I0000000000000001649635319224000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
-          "lines": [
-            14,
-            14
-          ],
-          "excerpts": [
-            "A-1블록 천안시 서북구 부대동"
-          ]
-        },
-        {
-          "content_id": "I0000000000000001649635319224000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
-          "lines": [
-            16,
-            16
-          ],
-          "excerpts": [
-            "730호"
-          ]
-        },
-        {
-          "content_id": "I0000000000000001649635319224000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
-          "lines": [
-            17,
-            17
-          ],
-          "excerpts": [
-            "'22.10.",
-            "'23.01."
-          ]
-        }
-      ]
+     "field": "site_area",
+     "predecessor_post": 16500,
+     "current_pre": 16500,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 40998.79,
+     "current_pre": 40998.79,
+     "match": true
+    },
+    {
+     "field": "period",
+     "predecessor_post": "2017.12~2021.12",
+     "current_pre": "2017.12~2021.12",
+     "match": true
     }
-  ]
+   ],
+   "evidence": [
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-555호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      8,
+      8
+     ],
+     "excerpts": [
+      "천안부성 A-1BL 공공주택(행복주택) 건설사업"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      16,
+      16
+     ],
+     "excerpts": [
+      "16,500.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      "40,998.79㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      "650호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "2017. 12.",
+      "2021. 12."
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-405호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      15,
+      15
+     ],
+     "excerpts": [
+      "천안시 서북구 부대동 240-4번지 일원 도시개발사업지 내 A-1BL"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      16,
+      16
+     ],
+     "excerpts": [
+      "16,500.00㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      "40,998.79㎡"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      "650호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001530779502776000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001530779502776000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "2017. 12.",
+      "2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2018-555호",
+   "date": "2018-09-14",
+   "event_type": "변경승인"
+  },
+  {
+   "content_id": "00000000000000001606365739835000",
+   "target_index": 0,
+   "district": "천안부성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "reason": "직전 후보 국토교통부고시 제2018-555호와 세대수가 일치하고 사업기간 종료월 차이는 오기로 판단한다(세대수·면적 일치). 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
+   "followup": null,
+   "candidates": [],
+   "evidence": [
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-802호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      18,
+      18
+     ],
+     "excerpts": [
+      "246번지 일원"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      20,
+      20
+     ],
+     "excerpts": [
+      "16,500.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      22,
+      22
+     ],
+     "excerpts": [
+      "40,998.79",
+      "48,528.63"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "730호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001606365739835000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001606365739835000.txt",
+     "lines": [
+      33,
+      33
+     ],
+     "excerpts": [
+      "2015. 12.",
+      "2022. 10."
+     ]
+    },
+    {
+     "content_id": "00000000000000001536815127201000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001536815127201000.txt",
+     "lines": [
+      23,
+      23
+     ],
+     "excerpts": [
+      "2017. 12.",
+      "2021. 12."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2020-802호",
+   "date": "2020-11-13",
+   "event_type": "변경승인",
+   "prior_hold_reason": "선행 2018-555의 사업기간(2017.12~2021.12)과 본 고시 사업기간(2015.12~2022.10)이 다르고, 본문에 기간 변경 표시가 없어 설명되지 않는다. 기정 대지위치도 246번지로 2018 본문(240-4번지)과 달라 선행 연결을 확정할 수 없다.",
+   "prior_hold_followup": "사업기간 2017.12~2021.12(2018-405, 2018-555)과 2015.12~2022.10(본 고시)의 차이 원인을 확인. 2019~2020년 사이 기간 정정·변경 고시 여부와 기정 대지위치(246번지 일원) 근거를 전자관보 원문에서 확인. 확인되면 2018-555를 선행으로 연결하고 변경 승인 차수 2로 확정.",
+   "predecessor": {
+    "content_id": "00000000000000001536815127201000",
+    "notice_no": "국토교통부고시 제2018-555호",
+    "date": "2018-09-14",
+    "district": "천안부성",
+    "target_index": 0
+   }
+  },
+  {
+   "content_id": "I0000000000000001649635319224000",
+   "target_index": 0,
+   "district": "천안부성",
+   "status": "연결",
+   "cycle": 1,
+   "order": 3,
+   "reason": "직전 후보 국토교통부고시 제2020-802호와 세대수가 일치하고 선행 고시가 확정되어 연쇄 보류를 해소한다. 사업기간 시작월 차이는 사업승인 고시일 표기로 본다.",
+   "basis": "연쇄 보류 해소(선행 확정)",
+   "followup": null,
+   "candidates": [],
+   "evidence": [
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-188호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      14,
+      14
+     ],
+     "excerpts": [
+      "A-1블록 천안시 서북구 부대동"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      16,
+      16
+     ],
+     "excerpts": [
+      "730호"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001649635319224000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649635319224000.txt",
+     "lines": [
+      17,
+      17
+     ],
+     "excerpts": [
+      "'22.10.",
+      "'23.01."
+     ]
+    }
+   ],
+   "notice_no": "국토교통부고시 제2022-188호",
+   "date": "2022-04-14",
+   "event_type": "변경승인",
+   "prior_hold_reason": "선행 2020-802가 사업기간 불일치로 보류라 차수를 확정할 수 없다. 본 고시의 당초 사업시행기간('15.12~'22.10)은 2020-802의 본문 기간과 일치한다.",
+   "prior_hold_followup": "2020-802 보류 해소 후 선행을 2020-802로 연결하고 본 고시의 변경(사업시행기간 '22.10→'23.01, 대표자 변경)을 차수 3으로 확정. 2020-802 기간 차이 원인 확인이 선행.",
+   "predecessor": {
+    "content_id": "00000000000000001606365739835000",
+    "notice_no": "국토교통부고시 제2020-802호",
+    "date": "2020-11-13",
+    "district": "천안부성",
+    "target_index": 0
+   }
+  }
+ ]
 }
