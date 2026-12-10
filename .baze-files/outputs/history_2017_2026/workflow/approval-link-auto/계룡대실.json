@@ -1,7 +1,41 @@
 {
  "district": "계룡대실",
- "target_count": 6,
+ "target_count": 7,
  "records": [
+  {
+   "content_id": "00000000000000001357180973861000",
+   "notice_no": "국토해양부고시 제2012-1039호",
+   "date": "2013-01-04",
+   "event_type": "최초승인",
+   "district_label": "계룡대실",
+   "block": "8BL",
+   "project_name": "계룡대실지구8BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001357180919349000&tocId=00000000000000001357180973861000&isTocOrder=N",
+   "target_index": 0,
+   "district": "계룡대실",
+   "project_id": "계룡대실|8",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001357180973861000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001357180973861000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17923호관보2013.1.4.(금요일)1821.사업명:계룡대실택지개발지구내7BL보금자리주택건설사업2.사업시행자가.시행자의명칭및대표자성명:한국토지주택공사사장이지송나.주소:경기도성남시분당구돌마로17"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001515399580029000",
    "notice_no": "국토교통부고시 제2017-968호",
@@ -14,15 +48,20 @@
    "target_index": 0,
    "district": "계룡대실",
    "project_id": "계룡대실|8",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2012-1039",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2012-1039호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토해양부고시 제2012-1039호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001357180973861000",
+    "notice_no": "국토해양부고시 제2012-1039호",
+    "date": "2013-01-04",
+    "target_index": 0,
+    "district": "계룡대실"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001515399580029000",
@@ -30,11 +69,22 @@
      "source_path": "data/pdf_text/00000000000000001515399580029000.txt",
      "lines": [
       8,
-      9
+      8
      ],
      "excerpts": [
-      "공공주택건설사업계획 승인취소(계룡대실 8BL)",
-      "국토해양부고시제2012-1039호(2013.01.04.)로 승인 고시한 계룡대실 도시개발지구 내 8BL 공공주택건"
+      "공공주택건설사업계획 승인취소(계룡대실 8BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001357180973861000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001357180973861000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17923호관보2013.1.4.(금요일)1821.사업명:계룡대실택지개발지구내7BL보금자리주택건설사업2.사업시행자가.시행자의명칭및대표자성명:한국토지주택공사사장이지송나.주소:경기도성남시분당구돌마로17"
      ]
     }
    ]

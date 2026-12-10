@@ -1,8 +1,46 @@
 {
  "district": "창원자은3",
- "notice_count": 1,
- "target_count": 1,
+ "notice_count": 2,
+ "target_count": 2,
  "records": [
+  {
+   "content_id": "00000000000000001444702546674000",
+   "notice_no": "국토교통부고시 제2015-743호",
+   "date": "2015-10-14",
+   "event_type": "변경승인",
+   "district_label": "창원자은3",
+   "block": "A-1BL",
+   "project_name": "창원자은3공공주택지구내A-1BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001444702499492000&tocId=00000000000000001444702546674000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-743%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%B0%BD%EC%9B%90%EC%9E%90%EC%9D%803+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "창원자은3",
+   "project_id": "창원자은3|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001444702546674000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001444702546674000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-743호(공공주택건설사업계획 변경승인<창원자은3 A-1BL>) | 2015-10-14 (2017년 이전 선행 고시, 목록 추가)",
+      "[보충 본문] 국토교통부고시제2015-743호(공공주택건설사업계획 변경승인<창원자은3 A-1BL>) | 2015-10-14 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  },
   {
    "content_id": "00000000000000001490312376620000",
    "notice_no": "국토교통부고시 제2017-176호",
@@ -15,15 +53,21 @@
    "target_index": 0,
    "district": "창원자은3",
    "project_id": "창원자은3|A1",
-   "status": "범위 밖 선행 고시",
-   "basis": "규칙 기반 자동 연결",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2015-743",
-   "predecessor": null,
+   "order": 2,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001444702546674000",
+    "notice_no": "국토교통부고시 제2015-743호",
+    "date": "2015-10-14",
+    "district": "창원자은3",
+    "target_index": 0
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-743호(2015.10.14)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-743호를 목록에 추가해 연결한다.",
    "evidence": [
     {
      "content_id": "00000000000000001490312376620000",
@@ -34,7 +78,7 @@
       55
      ],
      "excerpts": [
-      "공공주택건설 사업계획 변경(창원자은3 A-1BL)"
+      "                   공공주택건설 사업계획 변경(창원자은3 A-1BL)"
      ]
     },
     {
@@ -43,14 +87,15 @@
      "source_path": "data/pdf_text_supplement/00000000000000001444702546674000.txt",
      "lines": [
       1,
-      5
+      1
      ],
      "excerpts": [
-      "[보충 본문] 국토교통부고시제2015-743호(공공주택건설사업계획 변경승인<창원자은3 A-1BL>) | 2015.10.14",
-      "제18615호관보2015.10.14.(수요일)9일련번호소재지지번(원지번)지목원면적편입면적토지소유자관계인성명(명칭)주소성명(명칭)주소권리관계4원주시문막읍포진리917-2(917)답2,349163유승관서"
+      "[보충 본문] 국토교통부고시제2015-743호(공공주택건설사업계획 변경승인<창원자은3 A-1BL>) | 2015-10-14 (2017년 이전 선행 고시, 목록 추가)"
      ]
     }
-   ]
+   ],
+   "prior_cited": "2015-743",
+   "review_flag": null
   }
  ]
 }

@@ -1,0 +1,190 @@
+{
+ "district": "경산하양",
+ "records": [
+  {
+   "content_id": "00000000000000001573433110453000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-619호",
+   "date": "2019-11-12",
+   "event_type": "변경승인",
+   "block": "A-4BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001573433110453000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001573433110453000.txt",
+     "lines": [
+      44,
+      44
+     ],
+     "excerpts": [
+      "                  공공주택건설 사업계획 변경승인(경산하양 A-4BL)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "경산하양|A-4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "경산하양",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001573433108320000&tocId=00000000000000001573433110453000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-619%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EC%82%B0%ED%95%98%EC%96%91+A-4BL%3E%29",
+   "district_label": "경산하양",
+   "project_name": "경산하양 A-4BL 공공주택건설사업(국민임대‧영구임대)"
+  },
+  {
+   "content_id": "00000000000000001603690752265000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "event_type": "변경승인",
+   "block": "A-4BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001603690752265000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
+     "lines": [
+      52,
+      52
+     ],
+     "excerpts": [
+      "       경산하양 A-4BL 경산하양 택지개발지구 내                          아파트 4개동(국민임대 603세대,"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "경산하양|A-4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "경산하양",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "district_label": "경산하양",
+   "project_name": "경산하양 A-4BL 공공주택건설사업(국민임대·영구임대)"
+  },
+  {
+   "content_id": "I0000000000000001623396604496000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2021-866호",
+   "date": "2021-06-16",
+   "event_type": "변경승인",
+   "block": "A-4BL",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623396604496000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623396604496000.txt",
+     "lines": [
+      57,
+      57
+     ],
+     "excerpts": [
+      "경산하양 A-4BL"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "경산하양|A-4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "경산하양",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "district_label": "경산하양",
+   "project_name": "경산하양 A-4BL 공공주택 건설사업(국민임대,영구임대)"
+  },
+  {
+   "content_id": "I0000000000000001646282224414000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2022-120호",
+   "date": "2022-03-08",
+   "event_type": "경미한 변경",
+   "block": "A-4BL",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001646282224414000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001646282224414000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "           공공주택건설 사업계획 경미한 변경 신고 고시(경산하양 A-4BL)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "경산하양|A-4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 3,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "경산하양",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001646375307951000&tocId=I0000000000000001646282224414000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%EC%8B%A0%EA%B3%A0+%EA%B3%A0%EC%8B%9C%28%EA%B2%BD%EC%82%B0%ED%95%98%EC%96%91+A-4BL%29",
+   "district_label": "경산하양",
+   "project_name": "경산하양 A-4BL 공공주택건설사업 (국민임대, 영구임대)"
+  },
+  {
+   "content_id": "I0000000000000001646727258228000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2022-127호",
+   "date": "2022-03-16",
+   "event_type": "경미한 변경",
+   "block": "A-3BL",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001646727258228000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001646727258228000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "         공공주택건설 사업계획 경미한 변경 (경산하양 A-3BL, 행복주택)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "경산하양|A3",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "경산하양",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001647241287586000&tocId=I0000000000000001646727258228000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%28%EA%B2%BD%EC%82%B0%ED%95%98%EC%96%91+A-3BL%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "district_label": "경산하양",
+   "project_name": "경산하양 A-3BL 공공주택건설사업 (행복주택) (변경없음)"
+  }
+ ]
+}

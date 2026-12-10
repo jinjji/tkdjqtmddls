@@ -1,7 +1,43 @@
 {
  "district": "김포마송",
- "target_count": 9,
+ "target_count": 10,
  "records": [
+  {
+   "content_id": "00000000000000001515142947897000",
+   "notice_no": "국토교통부고시 제2016-977호",
+   "date": "2016-12-28",
+   "event_type": "최초승인",
+   "district_label": "김포마송",
+   "block": "B-5BL",
+   "project_name": "김포마송B-5BL공동주택(행복주택)건설공사",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001489815648020000&tocId=00000000000000001515142947897000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-977%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B9%80%ED%8F%AC%EB%A7%88%EC%86%A1+B-5BL%3E+%EB%B0%8F%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
+   "target_index": 0,
+   "district": "김포마송",
+   "project_id": "김포마송|B5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515142947897000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515142947897000.txt",
+     "lines": [
+      18,
+      33
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(김포마송 B-5BL) 및 지형도면",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 500세대, 18층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 11,997.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001515399580727000",
    "notice_no": "국토교통부고시 제2017-1020호",
@@ -50,15 +86,47 @@
    "target_index": 0,
    "district": "김포마송",
    "project_id": "김포마송|B5",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-977",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 500.0,
+     "current_before": 500.0,
+     "current_after": 500.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11997.0,
+     "current_before": 11997.0,
+     "current_after": 11997.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11997.0,
+     "current_before": 11997.0,
+     "current_after": 11958.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 26771.79,
+     "current_before": 26771.79,
+     "current_after": 31404.82
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-977호(2016.12.28)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001515142947897000",
+    "notice_no": "국토교통부고시 제2016-977호",
+    "date": "2016-12-28",
+    "target_index": 0,
+    "district": "김포마송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001541983234879000",
@@ -66,10 +134,12 @@
      "source_path": "data/pdf_text/00000000000000001541983234879000.txt",
      "lines": [
       23,
-      23
+      41
      ],
      "excerpts": [
-      "공공주택건설 사업계획 변경승인(김포마송 B-5BL)"
+      "공공주택건설 사업계획 변경승인(김포마송 B-5BL)",
+      "아파트 2개동 (행복주택 500세대)",
+      "나. 사업면적(㎡)                    11,997.00                    좌 동                      -"
      ]
     },
     {

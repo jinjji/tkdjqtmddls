@@ -1,7 +1,43 @@
 {
  "district": "대구복현",
- "target_count": 1,
+ "target_count": 2,
  "records": [
+  {
+   "content_id": "00000000000000001482843893627000",
+   "notice_no": "국토교통부고시 제2016-992호",
+   "date": "2016-12-29",
+   "event_type": "최초승인",
+   "district_label": "대구복현",
+   "block": "",
+   "project_name": "대구복현행복주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001482843847472000&tocId=00000000000000001482843893627000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-992%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EB%B3%B5%ED%98%84%3E%29",
+   "target_index": 0,
+   "district": "대구복현",
+   "project_id": "대구복현|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001482843893627000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482843893627000.txt",
+     "lines": [
+      3,
+      18
+     ],
+     "excerpts": [
+      "공공주택(행복) 건설사업계획 승인(대구복현)",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 180세대, 8～12층)",
+      "나. 사 업 면 적 : 4,491.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001541983234984000",
    "notice_no": "국토교통부고시 제2018-666호",
@@ -14,15 +50,47 @@
    "target_index": 0,
    "district": "대구복현",
    "project_id": "대구복현|c0",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-992",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 180.0,
+     "current_before": 180.0,
+     "current_after": 197.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4491.0,
+     "current_before": 4491.0,
+     "current_after": 4347.85
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 4491.0,
+     "current_before": 4491.0,
+     "current_after": 4347.85
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8934.9,
+     "current_before": 8934.9,
+     "current_after": 9352.91
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-992호(2016.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001482843893627000",
+    "notice_no": "국토교통부고시 제2016-992호",
+    "date": "2016-12-29",
+    "target_index": 0,
+    "district": "대구복현"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001541983234984000",
@@ -30,10 +98,12 @@
      "source_path": "data/pdf_text/00000000000000001541983234984000.txt",
      "lines": [
       3,
-      3
+      24
      ],
      "excerpts": [
-      "공공주택건설 사업계획 변경승인(대구복현 행복주택)"
+      "공공주택건설 사업계획 변경승인(대구복현 행복주택)",
+      "마. 사업규모               180세대,8∼12층) 및               197세대,9∼12층) 및",
+      "나. 사업면적(㎡)                  4,491.00                     4,347.85         감 143.15"
      ]
     },
     {

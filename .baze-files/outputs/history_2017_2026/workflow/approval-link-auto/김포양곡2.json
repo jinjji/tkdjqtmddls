@@ -1,7 +1,41 @@
 {
  "district": "김포양곡2",
- "target_count": 1,
+ "target_count": 2,
  "records": [
+  {
+   "content_id": "00000000000000001388618181893000",
+   "notice_no": "국토교통부고시 제2013-928호",
+   "date": "2014-01-02",
+   "event_type": "최초승인",
+   "district_label": "김포양곡2",
+   "block": "2BL",
+   "project_name": "김포양곡2지구국민임대주택단지예정지구내2BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001388618116255000&tocId=00000000000000001388618181893000&isTocOrder=N",
+   "target_index": 0,
+   "district": "김포양곡2",
+   "project_id": "김포양곡2|2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001388618181893000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001388618181893000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제18174호관보2014.1.2.(목요일)53◉국토교통부고시제2013-928호보금자리주택건설사업계획승인및지형도면『보금자리주택건설등에관한특별법』제35조제1항의규정에의거김포양곡2지구국민임대주택단지예정지"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001490692052062000",
    "notice_no": "국토교통부고시 제2017-184호",
@@ -14,15 +48,20 @@
    "target_index": 0,
    "district": "김포양곡2",
    "project_id": "김포양곡2|2",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2013-928",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-928호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토교통부고시 제2013-928호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001388618181893000",
+    "notice_no": "국토교통부고시 제2013-928호",
+    "date": "2014-01-02",
+    "target_index": 0,
+    "district": "김포양곡2"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001490692052062000",
@@ -30,11 +69,22 @@
      "source_path": "data/pdf_text/00000000000000001490692052062000.txt",
      "lines": [
       29,
-      30
+      29
      ],
      "excerpts": [
-      "공공주택건설사업계획 승인취소(김포양곡2 2BL)",
-      "국토교통부고시 제2013-928호(2014.1.2.)로 승인 고시한 김포양곡2지구 국민임대주택단지예정지구내"
+      "공공주택건설사업계획 승인취소(김포양곡2 2BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001388618181893000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001388618181893000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제18174호관보2014.1.2.(목요일)53◉국토교통부고시제2013-928호보금자리주택건설사업계획승인및지형도면『보금자리주택건설등에관한특별법』제35조제1항의규정에의거김포양곡2지구국민임대주택단지예정지"
      ]
     }
    ]

@@ -2,6 +2,62 @@
  "district": "성남고등",
  "records": [
   {
+   "content_id": "00000000000000001488767592321000",
+   "notice_no": "국토교통부고시 제2017-127호",
+   "date": "2017-03-07",
+   "event_type": "변경승인",
+   "district_label": "성남고등",
+   "block": "A-1BL",
+   "project_name": "성남고등 A-1BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001488767558060000&tocId=00000000000000001488767592321000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-127%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%2C+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%B1%EB%82%A8%EA%B3%A0%EB%93%B1%3E%29",
+   "target_index": 0,
+   "district": "성남고등",
+   "project_id": "성남고등|A1",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001482981092875000",
+    "notice_no": "국토교통부고시 제2016-1021호",
+    "date": "2016-12-30",
+    "district": "성남고등",
+    "target_index": 0
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-1021호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001488767592321000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001488767592321000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "                공공주택(행복주택, 국민임대)건설사업계획 변경승인(성남고등)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001482981092875000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482981092875000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "               공공주택(행복주택 등) 건설사업계획 변경승인(성남고등 A-1BL)"
+     ]
+    }
+   ],
+   "review_flag": "후보 2개 중 최근 고시 선택(2015-967, 2016-1021)",
+   "prior_cited": "2016-1021"
+  },
+  {
    "content_id": "00000000000000001556868443005000",
    "target_index": 0,
    "district": "성남고등",
@@ -18,12 +74,12 @@
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001556868443005000.txt",
      "lines": [
-      1,
-      24
+      2,
+      20
      ],
      "excerpts": [
       "◉국토교통부고시제2019-208호",
-      "공공주택건설 사업계획 변경승인(성남고등 S-3BL)",
+      "                     공공주택건설 사업계획 변경승인(성남고등 S-3BL)",
       "ㅇ 사 업 면 적 : 29,320.00㎡",
       "ㅇ 연     면 적 : 79,756.94㎡",
       "ㅇ 사 업 규 모 : 아파트 12개동(603세대, 15층이하) 및 부대․복리시설",
@@ -36,11 +92,11 @@
      "source_path": "data/pdf_text/00000000000000001515399579827000.txt",
      "lines": [
       24,
-      47
+      45
      ],
      "excerpts": [
       "◉국토교통부고시제2017-965호",
-      "라. 연 면 적 : 73,265.52㎡",
+      "  라. 연 면 적 : 73,265.52㎡",
       "5. 사업기간 : 2017. 12. ∼ 2020. 06."
      ]
     }
@@ -57,7 +113,12 @@
     "district": "성남고등",
     "target_index": 0
    },
-   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)"
+   "review_flag": "기정 값 없음: 변경 후 값 비교(세대수,사업면적,대지면적 일치)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001556868441868000&tocId=00000000000000001556868443005000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-208%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%B1%EB%82%A8%EA%B3%A0%EB%93%B1+S-3BL%E3%80%89%29",
+   "district_label": "성남고등",
+   "block": "S-3BL",
+   "project_name": "성남고등 S-3BL 공공주택건설사업",
+   "project_id": "성남고등|S3"
   },
   {
    "content_id": "00000000000000001577925523632000",
@@ -108,12 +169,12 @@
      "source_path": "data/pdf_text/00000000000000001577925523632000.txt",
      "lines": [
       15,
-      47
+      43
      ],
      "excerpts": [
       "◉국토교통부고시제2019-995호",
-      "공공주택건설 사업계획 변경승인(성남고등 S-3BL)",
-      "총 603세대(공공분양 346세대,            총 603세대(공공분양 498세대,",
+      "                      공공주택건설 사업계획 변경승인(성남고등 S-3BL)",
+      "               총 603세대(공공분양 346세대,            총 603세대(공공분양 498세대,",
       "라. 연 면 적(㎡)              79,756.94                    좌동",
       "5. 사업기간 : 2017. 12. ～ 2021. 06"
      ]
@@ -123,8 +184,8 @@
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001556868443005000.txt",
      "lines": [
-      1,
-      24
+      2,
+      16
      ],
      "excerpts": [
       "◉국토교통부고시제2019-208호",
@@ -134,7 +195,12 @@
    ],
    "notice_no": "국토교통부고시 제2019-995호",
    "date": "2020-01-03",
-   "event_type": "변경승인"
+   "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577925521772000&tocId=00000000000000001577925523632000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-995%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%B1%EB%82%A8%EA%B3%A0%EB%93%B1+S-3BL%3E%29",
+   "district_label": "성남고등",
+   "block": "S-3BL",
+   "project_name": "성남고등 S-3BL 공공주택건설사업",
+   "project_id": "성남고등|S3"
   }
  ]
 }

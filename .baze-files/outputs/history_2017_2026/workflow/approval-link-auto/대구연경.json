@@ -1,42 +1,43 @@
 {
  "district": "대구연경",
- "target_count": 4,
+ "target_count": 5,
  "records": [
   {
-   "content_id": "00000000000000001513932562105000",
-   "notice_no": "국토교통부고시 제2017-860호",
-   "date": "2017-12-22",
-   "event_type": "최초승인",
+   "content_id": "00000000000000001325470132640000",
+   "notice_no": "국토해양부고시 제2011-899호",
+   "date": "2012-01-03",
+   "event_type": "변경승인",
    "district_label": "대구연경",
    "block": "A-1BL",
-   "project_name": "대구연경 A-1BL 공공주택 건설사업(공공임대리츠)",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513932558650000&tocId=00000000000000001513932562105000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-860%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EC%97%B0%EA%B2%BD+A-1BL%3E%29",
+   "project_name": "대구연경보금자리주택지구내A-1BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001325470091352000&tocId=00000000000000001325470132640000&isTocOrder=N",
    "target_index": 0,
    "district": "대구연경",
    "project_id": "대구연경|A1",
-   "status": "이력 시작",
+   "status": "범위 밖 선행 고시",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
-   "order": 0,
-   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "order": 1,
+   "cited_notice_no": "2011-900",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-900호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
-     "content_id": "00000000000000001513932562105000",
+     "content_id": "00000000000000001325470132640000",
      "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001513932562105000.txt",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132640000.txt",
      "lines": [
-      13,
-      29
+      4,
+      4
      ],
      "excerpts": [
-      "공공주택건설사업계획승인(대구연경 A-1BL)",
-      "마. 사 업 규 모 : 아파트 10개동(공공임대리츠 823세대, 15∼18층) 및 부대․복리시설",
-      "나. 사 업 면 적 : 43,759.00㎡"
+      "제17671호관보2012.1.3.(화요일)15215수원시 장안구 연무동193-682  도11   손창호수원시 장안구 연무동 193-271김순자수원시 장안구 북수동 141근저당권16수원시 장안구 연무",
+      "제17671호관보2012.1.3.(화요일)15215수원시 장안구 연무동193-682  도11   손창호수원시 장안구 연무동 193-271김순자수원시 장안구 북수동 141근저당권16수원시 장안구 연무"
      ]
     }
-   ],
-   "predecessor": null
+   ]
   },
   {
    "content_id": "00000000000000001514274040973000",
@@ -121,14 +122,20 @@
       "제18400호관보2014.12.2.(화요일)113도면번호가구번호면적(㎡)획지비고기정변경기정변경기정변경위치면적(㎡)위치면적(㎡)기정변경계-399,831392,252-399,831-392,252---B"
      ]
     }
-   ]
+   ],
+   "review_flag": null
   }
  ],
  "unresolved": [
   {
+   "content_id": "00000000000000001513932562105000",
+   "target_index": 0,
+   "reason": "최초승인 앞에 열린 회차 존재"
+  },
+  {
    "content_id": "00000000000000001514274040868000",
    "target_index": 0,
-   "reason": "취소 고시가 선행 승인번호를 인용하지 않음"
+   "reason": "앞선 행 미해결: 최초승인 앞에 열린 회차 존재"
   }
  ]
 }

@@ -1,8 +1,45 @@
 {
  "district": "경남혁신",
- "notice_count": 1,
- "target_count": 1,
+ "notice_count": 2,
+ "target_count": 2,
  "records": [
+  {
+   "content_id": "00000000000000001451871007475000",
+   "notice_no": "국토교통부고시 제2015-1107호",
+   "date": "2016-01-05",
+   "event_type": "변경승인",
+   "district_label": "경남혁신",
+   "block": "A-3BL",
+   "project_name": "경남진주혁신도시개발사업내A-3BL공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001451870955488000&tocId=00000000000000001451871007475000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-1107%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EB%82%A8%ED%98%81%EC%8B%A0%3E%29",
+   "target_index": 0,
+   "district": "경남혁신",
+   "project_id": "경남혁신|A3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-214",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-214호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001451871007475000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001451871007475000.txt",
+     "lines": [
+      8,
+      32
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획변경승인(경남혁신)",
+      "◉해양수산부고시제2015-214호"
+     ]
+    }
+   ]
+  },
   {
    "content_id": "00000000000000001495091642728000",
    "notice_no": "국토교통부고시 제2017-305호",
@@ -15,15 +52,21 @@
    "target_index": 0,
    "district": "경남혁신",
    "project_id": "경남혁신|A3",
-   "status": "범위 밖 선행 고시",
-   "basis": "규칙 기반 자동 연결",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2015-1107",
-   "predecessor": null,
+   "order": 2,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001451871007475000",
+    "notice_no": "국토교통부고시 제2015-1107호",
+    "date": "2016-01-05",
+    "district": "경남혁신",
+    "target_index": 0
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-1107호(2016.01.05)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-1107호를 목록에 추가해 연결한다.",
    "evidence": [
     {
      "content_id": "00000000000000001495091642728000",
@@ -34,7 +77,7 @@
       35
      ],
      "excerpts": [
-      "경남혁신 A-3BL  경상남도 진주시 충무공동 일원                               966세대, 국민임대     '15.06."
+      "  경남혁신 A-3BL  경상남도 진주시 충무공동 일원                               966세대, 국민임대     '15.06."
      ]
     },
     {
@@ -43,14 +86,15 @@
      "source_path": "data/pdf_text/00000000000000001451871007475000.txt",
      "lines": [
       8,
-      21
+      8
      ],
      "excerpts": [
-      "공공주택(행복주택)건설사업계획변경승인(경남혁신)",
-      "나. 사업면적(㎡)            37,009.00             좌동                    -"
+      "                   공공주택(행복주택)건설사업계획변경승인(경남혁신)"
      ]
     }
-   ]
+   ],
+   "prior_cited": "2015-1107",
+   "review_flag": null
   }
  ]
 }

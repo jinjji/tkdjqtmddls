@@ -18,9 +18,24 @@
     "target_index": 0
    },
    "comparisons": [
-    {"field": "units", "predecessor_post": 618, "current_pre": 618, "match": true},
-    {"field": "site_area", "predecessor_post": 31921.9, "current_pre": 31921.9, "match": true},
-    {"field": "period", "predecessor_post": "2018.12~2021.06", "current_pre": "2018.12~2021.06", "match": true}
+    {
+     "field": "units",
+     "predecessor_post": 618,
+     "current_pre": 618,
+     "match": true
+    },
+    {
+     "field": "site_area",
+     "predecessor_post": 31921.9,
+     "current_pre": 31921.9,
+     "match": true
+    },
+    {
+     "field": "period",
+     "predecessor_post": "2018.12~2021.06",
+     "current_pre": "2018.12~2021.06",
+     "match": true
+    }
    ],
    "cited_notice_no": null,
    "evidence": [
@@ -28,24 +43,56 @@
      "content_id": "00000000000000001603690752265000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
-     "lines": [149, 152],
-     "excerpts": ["평택소사벌 A-5BL", "31,921.90", "514호", "영구임대 104호", "21.06."]
+     "lines": [
+      151,
+      154
+     ],
+     "excerpts": [
+      "      평택소사벌 A-5BL",
+      "18     공공주택건설사업                   31,921.90          31,921.90",
+      "                        경기도 평택시                                   아파트 5개동(국민임대 514호,       113,963,040 `18.12",
+      "                       비전동·죽백동 일원                                영구임대 104호) 및 부대복리시설       (28,871,029) ∼’21.06.",
+      "                       비전동·죽백동 일원                                영구임대 104호) 및 부대복리시설       (28,871,029) ∼’21.06."
+     ]
     },
     {
      "content_id": "00000000000000001603690752265000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001603690752265000.txt",
-     "lines": [212, 212],
-     "excerpts": ["평택소사벌 A-5BL", "26,246,390", "28,871,029"]
+     "lines": [
+      151,
+      214
+     ],
+     "excerpts": [
+      "      평택소사벌 A-5BL",
+      "18    평택소사벌 A-5BL              26,246,390                        28,871,029               증) 2,624,639",
+      "                       비전동·죽백동 일원                                영구임대 104호) 및 부대복리시설       (28,871,029) ∼’21.06."
+     ]
     },
     {
      "content_id": "00000000000000001544077824456000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001544077824456000.txt",
-     "lines": [27, 46],
-     "excerpts": ["◉국토교통부고시제2018-737호", "31,921.90㎡", "국민임대 514세대, 영구임대 104세대", "2021. 06."]
+     "lines": [
+      27,
+      46
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-737호",
+      " ㅇ 사 업 면 적 : 31,921.90㎡",
+      " ㅇ 사 업 규 모 : 아파트 5개동(국민임대 514세대, 영구임대 104세대, 22층 이하) 및 부대‧복리시설",
+      "5. 사업기간 : 사업승인 고시일 ∼ 2021. 06."
+     ]
     }
-   ]
+   ],
+   "notice_no": "국토교통부고시 제2020-756호",
+   "date": "2020-10-28",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603690751241000&tocId=00000000000000001603690752265000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-756%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%81%EC%96%91%EC%84%9C%EB%B6%80+1BL+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "event_type": "변경승인",
+   "district_label": "평택소사벌",
+   "block": "A-5BL",
+   "project_name": "평택소사벌 A-5BL 공공주택건설사업(국민임대·영구임대)",
+   "project_id": "평택소사벌|A5"
   },
   {
    "content_id": "I0000000000000001681696608576000",
@@ -53,7 +100,7 @@
    "district": "평택소사벌",
    "status": "연결",
    "cycle": 1,
-   "order": 2,
+   "order": 3,
    "reason": "2023-207은 평택소사벌 A-7BL 승인사항에 대한 경미한 사항 변경 고시입니다. 기정 사업면적·대지면적 12,710㎡, 세대 350, 사업기간 종료 2023.06.은 2022-871의 변경 후 값과 같고, 기정 연면적 24,373.90㎡는 2020-670의 적용값(24,373.9㎡)과 같습니다. 연면적 24,373.90 -> 24,369.89(감 4.01)는 본문 변경표에 명시되어 있습니다. 본문이 '경미한 사항 변경'이라고 밝혀 차수를 유지하므로 order 2를 유지합니다.",
    "basis": "본문 인용 없음. 같은 A-7BL 행복주택 사업으로 세대·면적·사업기간 종료월이 2022-871 적용값과 일치. 경미 변경이므로 차수 유지.",
    "predecessor": {
@@ -64,10 +111,31 @@
     "target_index": 0
    },
    "comparisons": [
-    {"field": "project_area", "predecessor_post": 12710, "current_pre": 12710, "match": true},
-    {"field": "units", "predecessor_post": 350, "current_pre": 350, "match": true},
-    {"field": "floor_area", "predecessor_post": 24373.9, "current_pre": 24373.9, "match": true, "note": "연면적 값은 2020-670 적용값으로 대조"},
-    {"field": "period_end", "predecessor_post": "2023.06", "current_pre": "2023.06", "match": true}
+    {
+     "field": "project_area",
+     "predecessor_post": 12710,
+     "current_pre": 12710,
+     "match": true
+    },
+    {
+     "field": "units",
+     "predecessor_post": 350,
+     "current_pre": 350,
+     "match": true
+    },
+    {
+     "field": "floor_area",
+     "predecessor_post": 24373.9,
+     "current_pre": 24373.9,
+     "match": true,
+     "note": "연면적 값은 2020-670 적용값으로 대조"
+    },
+    {
+     "field": "period_end",
+     "predecessor_post": "2023.06",
+     "current_pre": "2023.06",
+     "match": true
+    }
    ],
    "cited_notice_no": null,
    "evidence": [
@@ -75,31 +143,66 @@
      "content_id": "I0000000000000001681696608576000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/I0000000000000001681696608576000.txt",
-     "lines": [1, 3],
-     "excerpts": ["◉국토교통부고시 제2023-207호", "경미한 사항 변경"]
+     "lines": [
+      1,
+      3
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2023-207호",
+      "주택건설 사업계획에 대하여 경미한 사항 변경이 있어 다음과 같이 고시합니다."
+     ]
     },
     {
      "content_id": "I0000000000000001681696608576000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/I0000000000000001681696608576000.txt",
-     "lines": [14, 23],
-     "excerpts": ["12,710.00", "24,373.90", "24,369.89", "2023.06."]
+     "lines": [
+      15,
+      23
+     ],
+     "excerpts": [
+      "   나. 사업면적(㎡)                 12,710.00               좌 동         -",
+      "   라. 연 면 적(㎡)                24,373.90               24,369.89   감 4.01",
+      "   라. 연 면 적(㎡)                24,373.90               24,369.89   감 4.01",
+      "   아. 사업기간               사업승인고시일 ∼ 2023.06.           좌 동         -"
+     ]
     },
     {
      "content_id": "I0000000000000001672186532488000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/I0000000000000001672186532488000.txt",
-     "lines": [13, 17],
-     "excerpts": ["A-7BL", "350세대", "2023. 6."]
+     "lines": [
+      2,
+      17
+     ],
+     "excerpts": [
+      " 『공공주택 특별법』제35조제1항에 따라 평택소사벌 A-7BL 등 2개 블록에 대하여 공공주택건설",
+      "   A-7BL 비전동   1030번지                            (행복주택 350세대,                 고시일 고시일",
+      "  (행복주택)     A-7BL)                                부대·복리시설                    2022.12. 2023. 6."
+     ]
     },
     {
      "content_id": "00000000000000001606367033885000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001606367033885000.txt",
-     "lines": [37, 55],
-     "excerpts": ["◉국토교통부고시제2020-670호", "24,373.90"]
+     "lines": [
+      37,
+      55
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-670호",
+      "   라. 연 면 적(㎡)                       23,518.65                       24,373.90                  증 855.25"
+     ]
     }
-   ]
+   ],
+   "notice_no": "국토교통부고시 제2023-207호",
+   "date": "2023-04-20",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001681794607268000&tocId=I0000000000000001681696608576000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-207%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%8F%89%ED%83%9D%EC%86%8C%EC%82%AC%EB%B2%8C+A-7BL%29%29",
+   "event_type": "변경승인",
+   "district_label": "평택소사벌",
+   "block": "A-7BL",
+   "project_name": "평택소사벌 A-7BL 공동주택 건설사업(행복주택)",
+   "project_id": "평택소사벌|A7"
   }
  ]
 }

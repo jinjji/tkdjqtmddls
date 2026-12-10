@@ -1,6 +1,6 @@
 {
  "district": "이천장호원",
- "target_count": 4,
+ "target_count": 5,
  "records": [
   {
    "content_id": "I0000000000000001652681972499000",
@@ -40,6 +40,11 @@
   }
  ],
  "unresolved": [
+  {
+   "content_id": "00000000000000001448264616128000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
   {
    "content_id": "I0000000000000001652681657713000",
    "target_index": 0,

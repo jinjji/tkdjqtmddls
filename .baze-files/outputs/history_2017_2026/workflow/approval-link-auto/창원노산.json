@@ -1,7 +1,42 @@
 {
  "district": "창원노산",
- "target_count": 3,
+ "target_count": 4,
  "records": [
+  {
+   "content_id": "00000000000000001451458526487000",
+   "notice_no": "국토교통부고시 제2015-1058호",
+   "date": "2015-12-31",
+   "event_type": "최초승인",
+   "district_label": "창원노산",
+   "block": "",
+   "project_name": "창원노산공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001451458463898000&tocId=00000000000000001451458526487000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-1058%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%B0%BD%EC%9B%90%EB%85%B8%EC%82%B0%3E%29",
+   "target_index": 0,
+   "district": "창원노산",
+   "project_id": "창원노산|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001451458526487000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451458526487000.txt",
+     "lines": [
+      1,
+      6
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1058호(공공주택<행복주택>건설사업계획승인<창원노산>) | 2015-12-31 (2017년 이전 선행 고시, 목록 추가)",
+      "제18670호(그2)관보2015.12.31.(목요일)180「공공주택건설등에관한특별법」제35조제1항의규정에따라창원노산공공주택(행복주택)건설사업계획을승인하였기에다음과같이고시합니다.2015년12월31일국"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001484726002398000",
    "notice_no": "국토교통부고시 제2017-36호",
@@ -14,26 +49,60 @@
    "target_index": 0,
    "district": "창원노산",
    "project_id": "창원노산|c0",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2015-1058",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 20.0,
+     "current_before": 20.0,
+     "current_after": 20.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 878.0,
+     "current_before": 878.0,
+     "current_after": 878.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 878.0,
+     "current_before": 878.0,
+     "current_after": 878.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 874.57,
+     "current_before": null,
+     "current_after": null
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-1058호(2015.12.31)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001451458526487000",
+    "notice_no": "국토교통부고시 제2015-1058호",
+    "date": "2015-12-31",
+    "target_index": 0,
+    "district": "창원노산"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001484726002398000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001484726002398000.txt",
      "lines": [
-      11,
-      11
+      1,
+      21
      ],
      "excerpts": [
-      "『공공주택 특별법』제35조에 따라 창원노산 등 2개 블록에 대하여 주택건설사업계획을 변경승인하"
+      "『공공주택 특별법』제35조에 따라 창원노산 등 2개 블록에 대하여 주택건설사업계획을 변경승인하",
+      "제18933호                            관             보               2017. 1. 20.(금요일)",
+      "창원노산 공공주택       경상남도 창원시 마산합포구 상남동   878.00 878.00 연5층립주      택 1개동(행복주택 20세대, '15.12.∼"
      ]
     },
     {
@@ -42,10 +111,10 @@
      "source_path": "data/pdf_text_supplement/00000000000000001451458526487000.txt",
      "lines": [
       1,
-      7
+      6
      ],
      "excerpts": [
-      "[보충 본문] 국토교통부고시제2015-1058호(공공주택<행복주택>건설사업계획승인<창원노산>) | 2015.12.31",
+      "[보충 본문] 국토교통부고시제2015-1058호(공공주택<행복주택>건설사업계획승인<창원노산>) | 2015-12-31 (2017년 이전 선행 고시, 목록 추가)",
       "제18670호(그2)관보2015.12.31.(목요일)180「공공주택건설등에관한특별법」제35조제1항의규정에따라창원노산공공주택(행복주택)건설사업계획을승인하였기에다음과같이고시합니다.2015년12월31일국"
      ]
     }

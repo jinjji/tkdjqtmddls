@@ -1,0 +1,516 @@
+{
+ "district": "강릉유천",
+ "notice_count": 10,
+ "target_count": 11,
+ "records": [
+  {
+   "content_id": "00000000000000001449538493814000",
+   "notice_no": "국토교통부고시 제2015-694호",
+   "date": "2015-09-24",
+   "event_type": "변경승인",
+   "district_label": "강릉유천",
+   "block": "B-2BL",
+   "project_name": "강릉유천공공주택지구내B-2BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001449538452827000&tocId=00000000000000001449538493814000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-694%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+B-2BL%3E%29",
+   "target_index": 0,
+   "district": "강릉유천",
+   "project_id": "강릉유천|B2",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001449538493814000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001449538493814000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-694호(공공주택건설사업계획 변경승인<강릉유천 B-2BL>) | 2015-09-24 (2017년 이전 선행 고시, 목록 추가)",
+      "[보충 본문] 국토교통부고시제2015-694호(공공주택건설사업계획 변경승인<강릉유천 B-2BL>) | 2015-09-24 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  },
+  {
+   "content_id": "00000000000000001449538494017000",
+   "notice_no": "국토교통부고시 제2015-695호",
+   "date": "2015-09-24",
+   "event_type": "변경승인",
+   "district_label": "강릉유천",
+   "block": "A-1BL",
+   "project_name": "강릉유천공공주택지구내A-1BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001449538452827000&tocId=00000000000000001449538494017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-695%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "강릉유천",
+   "project_id": "강릉유천|A1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-696",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-696호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001449538494017000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001449538494017000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-695호(공공주택건설사업계획 변경승인<강릉유천 A-1BL>) | 2015-09-24 (2017년 이전 선행 고시, 목록 추가)",
+      "제18604호관보2015.9.24.(목요일)84◉국토교통부고시제2015-695호공공주택건설사업계획변경승인(강릉유천A-1BL)『공공주택건설등에관한특별법』제35조제1항에따라강릉유천공공주택지구내A-1BL"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001443655968694000",
+   "notice_no": "국토교통부고시 제2015-713호",
+   "date": "2015-10-02",
+   "event_type": "변경승인",
+   "district_label": "강릉유천",
+   "block": "A-2BL",
+   "project_name": "강릉유천공공주택지구내A-2BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001443655929209000&tocId=00000000000000001443655968694000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-713%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "강릉유천",
+   "project_id": "강릉유천|A2",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001443655968694000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001443655968694000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-713호(공공주택건설사업계획 변경승인<강릉유천 A-2BL>) | 2015-10-02 (2017년 이전 선행 고시, 목록 추가)",
+      "[보충 본문] 국토교통부고시제2015-713호(공공주택건설사업계획 변경승인<강릉유천 A-2BL>) | 2015-10-02 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  },
+  {
+   "content_id": "00000000000000001504774044048000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2017-604호",
+   "date": "2017-09-11",
+   "event_type": "변경승인",
+   "block": "A-1BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001504774044048000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001504774044048000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      "강릉유천 공공주택지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 5개동(영구임대"
+     ]
+    },
+    {
+     "content_id": "00000000000000001449538494017000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001449538494017000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-695호(공공주택건설사업계획 변경승인<강릉유천 A-1BL>) | 2015-09-24 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001449538494017000",
+    "notice_no": "국토교통부고시 제2015-695호",
+    "date": "2015-09-24",
+    "district": "강릉유천",
+    "target_index": 0
+   },
+   "followup": null,
+   "project_id": "강릉유천|A1",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-695호를 목록에 추가해 연결한다.",
+   "district": "강릉유천",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001504774008016000&tocId=00000000000000001504774044048000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-604%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "district_label": "강릉유천",
+   "project_name": "강릉유천 공공주택지구 내 A-1BL 공공주택건설사업",
+   "prior_cited": "2015-695"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "event_type": "변경승인",
+   "block": "B-1BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "lines": [
+      77,
+      77
+     ],
+     "excerpts": [
+      "강릉유천 공공택지지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 5개동"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "강릉유천|B-1BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": null,
+   "order": null,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "강릉유천",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "district_label": "강릉유천",
+   "project_name": "강릉유천 공공택지지구 내 B-1BL 공공주택건설사업"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 1,
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "event_type": "변경승인",
+   "block": "B-2BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "lines": [
+      77,
+      77
+     ],
+     "excerpts": [
+      "강릉유천 공공택지지구 강원도 강릉시 유천동, 홍제동, 교동 일원                              아파트 5개동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001449538493814000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001449538493814000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-694호(공공주택건설사업계획 변경승인<강릉유천 B-2BL>) | 2015-09-24 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001449538493814000",
+    "notice_no": "국토교통부고시 제2015-694호",
+    "date": "2015-09-24",
+    "district": "강릉유천",
+    "target_index": 0
+   },
+   "followup": null,
+   "project_id": "강릉유천|B2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-694호를 목록에 추가해 연결한다.",
+   "district": "강릉유천",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "district_label": "강릉유천",
+   "project_name": "강릉유천 공공택지지구 내 B-2BL 공공주택건설사업",
+   "prior_cited": "2015-694"
+  },
+  {
+   "content_id": "00000000000000001537347811038000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "event_type": "변경승인",
+   "block": "A-2BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001537347811038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
+     "lines": [
+      152,
+      152
+     ],
+     "excerpts": [
+      "     강릉유천                                                                      아파트"
+     ]
+    },
+    {
+     "content_id": "00000000000000001443655968694000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001443655968694000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-713호(공공주택건설사업계획 변경승인<강릉유천 A-2BL>) | 2015-10-02 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001443655968694000",
+    "notice_no": "국토교통부고시 제2015-713호",
+    "date": "2015-10-02",
+    "district": "강릉유천",
+    "target_index": 0
+   },
+   "followup": null,
+   "project_id": "강릉유천|A2",
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-713호를 목록에 추가해 연결한다.",
+   "district": "강릉유천",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
+   "district_label": "강릉유천",
+   "project_name": "강릉유천 공공주택지구 내 A-2BL 공공주택건설사업",
+   "prior_cited": "2015-713"
+  },
+  {
+   "content_id": "00000000000000001577753805603000",
+   "notice_no": "국토교통부고시 제2019-872호",
+   "date": "2020-01-02",
+   "event_type": "최초승인",
+   "district_label": "강릉유천",
+   "block": "C-6BL",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805603000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%3E%29",
+   "target_index": 0,
+   "district": "강릉유천",
+   "project_id": "강릉유천|C6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001577753805603000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805603000.txt",
+     "lines": [
+      25,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(강릉유천 C-6BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 225세대, 7층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 3,714.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001597912437628000",
+   "notice_no": "국토교통부고시 제2020-581호",
+   "date": "2020-08-24",
+   "event_type": "변경승인",
+   "district_label": "강릉유천",
+   "block": "C-6BL",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "강릉유천",
+   "project_id": "강릉유천|C6",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 225.0,
+     "current_before": 225.0,
+     "current_after": 225.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714.0,
+     "current_before": 3714.0,
+     "current_after": 3714.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 3714.0,
+     "current_before": 3714.0,
+     "current_after": 3714.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 12641.21,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001577753805603000",
+    "notice_no": "국토교통부고시 제2019-872호",
+    "date": "2020-01-02",
+    "target_index": 0,
+    "district": "강릉유천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001597912437628000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001597912437628000.txt",
+     "lines": [
+      126,
+      128
+     ],
+     "excerpts": [
+      "강릉유천 C-6BL                                                     아파트 1개동(행복주택",
+      "18 공공주택건설사업(행복                           3,714.00    3,714.00      225세대, 7층 이하) 및"
+     ]
+    },
+    {
+     "content_id": "00000000000000001577753805603000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001577753805603000.txt",
+     "lines": [
+      25,
+      39
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(강릉유천 C-6BL)",
+      "ㅇ 사 업 규 모 : 아파트 1개동(행복주택 225세대, 7층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 3,714.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001608531664754000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-1007호",
+   "date": "2020-12-23",
+   "event_type": "최초승인",
+   "block": "C-6BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608531664754000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531664754000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "                     공공주택건설 사업계획 승인(강릉유천 C-6BL)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "강릉유천|C-6BL",
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 1,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "reason": "최초승인 고시로 사업 이력의 시작이다.",
+   "district": "강릉유천",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531664754000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1007%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29",
+   "district_label": "강릉유천",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)"
+  },
+  {
+   "content_id": "I0000000000000001701845221825000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2023-751호",
+   "date": "2023-12-11",
+   "event_type": "변경승인",
+   "block": "C-6BL",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001701845221825000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001701845221825000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "  『공공주택 특별법』제35조제1항의 규정에 따라 강릉유천 택지개발사업지구 내 C-6BL 공공주"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "강릉유천|C-6BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "강릉유천",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001701937268374000&tocId=I0000000000000001701845221825000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-751%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%29%29",
+   "district_label": "강릉유천",
+   "project_name": "강릉유천 C-6BL 공공주택건설사업(행복주택)"
+  }
+ ]
+}

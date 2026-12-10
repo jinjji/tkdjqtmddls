@@ -1,16 +1,59 @@
 {
  "district": "서울공릉",
- "notice_count": 3,
- "target_count": 3,
+ "notice_count": 4,
+ "target_count": 4,
  "records": [
+  {
+   "content_id": "00000000000000001454373274364000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2016-33호",
+   "date": "2016-02-03",
+   "event_type": "변경승인",
+   "block": "",
+   "evidence": [
+    {
+     "content_id": "00000000000000001454373274364000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001454373274364000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      " 8    노원구 공릉동   425   - 5     임    582     112     국(국토교통부)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "서울공릉|74364000",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "서울공릉",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001454373217358000&tocId=00000000000000001454373274364000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-33%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%3C%EB%B3%80%EA%B2%BD%3E+%EC%8A%B9%EC%9D%B8%3C%EA%B3%B5%EB%A6%89%EC%A7%80%EA%B5%AC%3E%29",
+   "district_label": "공릉",
+   "project_name": "공릉공공주택지구내공공주택(행복주택)건설사업=====PAGE2제18693호관보2016.2.3.(수요일)305"
+  },
   {
    "content_id": "00000000000000001503037160731000",
    "target_index": 0,
    "district": "서울공릉",
-   "status": "범위 밖 선행 고시",
-   "cycle": null,
-   "order": null,
-   "predecessor": null,
+   "status": "연결",
+   "cycle": 1,
+   "order": 2,
+   "predecessor": {
+    "content_id": "00000000000000001454373274364000",
+    "notice_no": "국토교통부고시 제2016-33호",
+    "date": "2016-02-03",
+    "district": "서울공릉",
+    "target_index": 0
+   },
    "evidence": [
     {
      "content_id": "00000000000000001503037160731000",
@@ -32,27 +75,42 @@
       "    가. 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 박상우",
       "    나. 주 소 : 경상남도 진주시 충의로 19"
      ]
+    },
+    {
+     "content_id": "00000000000000001454373274364000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001454373274364000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      " 8    노원구 공릉동   425   - 5     임    582     112     국(국토교통부)"
+     ]
     }
    ],
    "candidates": [],
-   "reason": "대상 사업의 본문이 기준 기간보다 앞선 제2016-33호 승인을 직접 인용하며 작업 목록에서 해당 사업의 더 앞선 행을 찾을 수 없다.",
-   "cited_notice_no": "2016-33",
-   "project_id": "서울공릉|00000000000000001503037160731000",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-33호를 목록에 추가해 연결한다.",
+   "cited_notice_no": null,
+   "project_id": "서울공릉|74364000",
    "notice_no": "국토교통부고시 제2017-555호",
    "date": "2017-08-22",
    "event_type": "변경승인",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001503037119923000&tocId=00000000000000001503037160731000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-555%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%29",
    "district_label": "공릉",
    "block": "",
-   "project_name": "공릉 공공주택지구 내 공공주택(행복주택) 건설사업"
+   "project_name": "공릉 공공주택지구 내 공공주택(행복주택) 건설사업",
+   "prior_cited": "2016-33",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "review_flag": null
   },
   {
    "content_id": "00000000000000001542609322743000",
    "target_index": 0,
    "district": "서울공릉",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "00000000000000001503037160731000",
     "notice_no": "국토교통부고시 제2017-555호",
@@ -111,15 +169,15 @@
    "district_label": "서울공릉",
    "block": "",
    "project_name": "서울공릉지구 공공주택(행복주택) 건설사업",
-   "project_id": "서울공릉|00000000000000001503037160731000"
+   "project_id": "서울공릉|74364000"
   },
   {
    "content_id": "00000000000000001546841964192000",
    "target_index": 0,
    "district": "서울공릉",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "00000000000000001503037160731000",
     "notice_no": "국토교통부고시 제2017-555호",
@@ -189,7 +247,7 @@
    "district_label": "서울공릉",
    "block": "",
    "project_name": "공릉 공공주택지구 내 공공주택(행복주택) 건설사업",
-   "project_id": "서울공릉|00000000000000001503037160731000"
+   "project_id": "서울공릉|74364000"
   }
  ]
 }

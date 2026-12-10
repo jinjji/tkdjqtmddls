@@ -1,16 +1,16 @@
 {
  "district": "대구읍내",
- "target_count": 2,
+ "target_count": 3,
  "records": [
   {
-   "content_id": "00000000000000001553142737221000",
-   "notice_no": "국토교통부고시 제2019-135호",
-   "date": "2019-03-22",
+   "content_id": "00000000000000001481530122491000",
+   "notice_no": "국토교통부고시 제2016-852호",
+   "date": "2016-12-14",
    "event_type": "변경승인",
    "district_label": "대구읍내",
    "block": "",
-   "project_name": "대구읍내 공공주택(행복주택) 건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001553142736062000&tocId=00000000000000001553142737221000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-135%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8C%80%EA%B5%AC%EC%9D%8D%EB%82%B4%E3%80%89%29",
+   "project_name": "대구읍내공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001481530088125000&tocId=00000000000000001481530122491000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-852%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EC%9D%8D%EB%82%B4%3E%29",
    "target_index": 0,
    "district": "대구읍내",
    "project_id": "대구읍내|c0",
@@ -19,124 +19,38 @@
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-852",
+   "cited_notice_no": null,
    "predecessor": null,
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-852호(2016.12.14)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
    "evidence": [
-    {
-     "content_id": "00000000000000001553142737221000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001553142737221000.txt",
-     "lines": [
-      33,
-      33
-     ],
-     "excerpts": [
-      "공공주택(행복주택) 건설사업계획 변경승인(대구읍내)"
-     ]
-    },
     {
      "content_id": "00000000000000001481530122491000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001481530122491000.txt",
      "lines": [
-      3,
-      17
+      2,
+      3
      ],
      "excerpts": [
       "공공주택(행복주택) 건설사업계획 변경승인 (대구읍내)",
-      "마. 사 업 규 모 : 아파트 3개동(행복주택 400세대, 18층) / 판매, 업무시설",
-      "나. 사 업 면 적 : 4,250.2㎡"
+      "◉국토교통부고시제2016-852호"
      ]
     }
    ],
-   "review_flag": "후보 2개 중 최근 고시 선택(2016-462, 2016-852)"
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  }
+ ],
+ "unresolved": [
+  {
+   "content_id": "00000000000000001553142737221000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "00000000000000001590553197199000",
-   "notice_no": "국토교통부고시 제2020-410호",
-   "date": "2020-05-29",
-   "event_type": "변경승인",
-   "district_label": "대구읍내",
-   "block": "",
-   "project_name": "대구읍내 공공주택(행복주택) 건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "target_index": 0,
-   "district": "대구읍내",
-   "project_id": "대구읍내|c0",
-   "status": "연결",
-   "basis": "규칙 기반 자동 연결",
-   "followup": null,
-   "cycle": 1,
-   "order": 2,
-   "cited_notice_no": null,
-   "comparisons": {
-    "세대수": {
-     "unit": "세대",
-     "predecessor_applied": 252.0,
-     "current_before": 252.0,
-     "current_after": 252.0
-    },
-    "사업면적": {
-     "unit": "㎡",
-     "predecessor_applied": 4250.2,
-     "current_before": 4250.2,
-     "current_after": 4250.2
-    },
-    "대지면적": {
-     "unit": "㎡",
-     "predecessor_applied": 4250.2,
-     "current_before": 4250.2,
-     "current_after": 4250.2
-    },
-    "연면적": {
-     "unit": "㎡",
-     "predecessor_applied": 23870.19,
-     "current_before": null,
-     "current_after": null
-    }
-   },
-   "candidates": [],
-   "predecessor": {
-    "content_id": "00000000000000001553142737221000",
-    "notice_no": "국토교통부고시 제2019-135호",
-    "date": "2019-03-22",
-    "target_index": 0,
-    "district": "대구읍내"
-   },
-   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
-   "evidence": [
-    {
-     "content_id": "00000000000000001590553197199000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
-     "lines": [
-      181,
-      184
-     ],
-     "excerpts": [
-      "대구읍내",
-      "252세대) 및 부대복리시설 21.03. 21.10.",
-      "공공주택(행복주택)     대구광역시 북구 읍내동 1343번지   4,250.20      4,250.20"
-     ]
-    },
-    {
-     "content_id": "00000000000000001553142737221000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001553142737221000.txt",
-     "lines": [
-      33,
-      56
-     ],
-     "excerpts": [
-      "공공주택(행복주택) 건설사업계획 변경승인(대구읍내)",
-      "400세대, 18층) 및        252세대, 10층) 및",
-      "나. 사업면적(㎡)               4,250.20              좌동"
-     ]
-    }
-   ]
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
   }
- ],
- "unresolved": []
+ ]
 }

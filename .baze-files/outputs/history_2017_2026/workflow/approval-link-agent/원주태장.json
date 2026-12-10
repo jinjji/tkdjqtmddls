@@ -1,8 +1,43 @@
 {
  "district": "원주태장",
- "notice_count": 5,
- "target_count": 5,
+ "notice_count": 6,
+ "target_count": 6,
  "records": [
+  {
+   "content_id": "00000000000000001449448709017000",
+   "notice_no": "국토교통부고시 제2015-893호",
+   "date": "2015-12-08",
+   "event_type": "최초승인",
+   "district_label": "원주태장",
+   "block": "A-1BL",
+   "project_name": "원주태장국민임대주택단지내A-1BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001449448637320000&tocId=00000000000000001449448709017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-893%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9B%90%EC%A3%BC%ED%83%9C%EC%9E%A5+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "원주태장",
+   "project_id": "원주태장|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001449448709017000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001449448709017000.txt",
+     "lines": [
+      1,
+      6
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-893호(공공주택건설사업계획 승인<원주태장 A-1BL>) | 2015-12-08 (2017년 이전 선행 고시, 목록 추가)",
+      "제18654호관보2015.12.8.(화요일)8연번구분지번지목면적(㎡)소유자관계인비고지적면적편입면적주소성명주소성명1기정128-11임야123123　한국토지주택공사　2기정128-12임야756756　한국토"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001517798085754000",
    "notice_no": "국토교통부고시 제2018-78호",
@@ -15,15 +50,47 @@
    "target_index": 0,
    "district": "원주태장",
    "project_id": "원주태장|A1",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2015-893",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 464.0,
+     "current_before": 464.0,
+     "current_after": 464.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15965.0,
+     "current_before": 15965.0,
+     "current_after": 16217.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15965.0,
+     "current_before": 15965.0,
+     "current_after": 16217.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 28085.75,
+     "current_before": 28085.75,
+     "current_after": 28606.98
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-893호(2015.12.08)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001449448709017000",
+    "notice_no": "국토교통부고시 제2015-893호",
+    "date": "2015-12-08",
+    "target_index": 0,
+    "district": "원주태장"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001517798085754000",
@@ -31,10 +98,12 @@
      "source_path": "data/pdf_text/00000000000000001517798085754000.txt",
      "lines": [
       15,
-      15
+      33
      ],
      "excerpts": [
-      "공공주택건설사업계획 변경 승인(원주태장 A-1BL)"
+      "공공주택건설사업계획 변경 승인(원주태장 A-1BL)",
+      "아파트 4개동(국민임대 464세대,   아파트 4개동(국민임대 464세대,",
+      "나. 사 업 면 적(㎡)                 15,965.00             16,217.00         증 252.00"
      ]
     },
     {
@@ -43,10 +112,10 @@
      "source_path": "data/pdf_text_supplement/00000000000000001449448709017000.txt",
      "lines": [
       1,
-      7
+      6
      ],
      "excerpts": [
-      "[보충 본문] 국토교통부고시제2015-893호(공공주택건설사업계획 승인<원주태장 A-1BL>) | 2015.12.08",
+      "[보충 본문] 국토교통부고시제2015-893호(공공주택건설사업계획 승인<원주태장 A-1BL>) | 2015-12-08 (2017년 이전 선행 고시, 목록 추가)",
       "제18654호관보2015.12.8.(화요일)8연번구분지번지목면적(㎡)소유자관계인비고지적면적편입면적주소성명주소성명1기정128-11임야123123　한국토지주택공사　2기정128-12임야756756　한국토"
      ]
     }

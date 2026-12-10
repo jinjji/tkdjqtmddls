@@ -1,0 +1,371 @@
+{
+ "district": "계룡대실",
+ "notice_count": 7,
+ "target_count": 7,
+ "records": [
+  {
+   "content_id": "00000000000000001357180973861000",
+   "notice_no": "국토해양부고시 제2012-1039호",
+   "date": "2013-01-04",
+   "event_type": "최초승인",
+   "district_label": "계룡대실",
+   "block": "8BL",
+   "project_name": "계룡대실지구8BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001357180919349000&tocId=00000000000000001357180973861000&isTocOrder=N",
+   "target_index": 0,
+   "district": "계룡대실",
+   "project_id": "계룡대실|8",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001357180973861000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001357180973861000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17923호관보2013.1.4.(금요일)1821.사업명:계룡대실택지개발지구내7BL보금자리주택건설사업2.사업시행자가.시행자의명칭및대표자성명:한국토지주택공사사장이지송나.주소:경기도성남시분당구돌마로17"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001513825831359000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2017-792호",
+   "date": "2017-12-05",
+   "event_type": "변경승인",
+   "block": "4BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513825831359000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513825831359000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      "                    공공주택 건설사업계획 변경 승인(계룡대실 4BL)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "계룡대실|4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "계룡대실",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825828789000&tocId=00000000000000001513825831359000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-792%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EA%B3%84%EB%A3%A1%EB%8C%80%EC%8B%A4+4BL%3E%29",
+   "district_label": "계룡대실도시개발지구",
+   "project_name": "계룡대실도시개발지구 4BL 공공주택건설사업"
+  },
+  {
+   "content_id": "00000000000000001515399580029000",
+   "notice_no": "국토교통부고시 제2017-968호",
+   "date": "2018-01-04",
+   "event_type": "승인취소",
+   "district_label": "계룡대실",
+   "block": "8BL",
+   "project_name": "계룡대실지구 8BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399580029000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-968%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%E3%80%88%EA%B3%84%EB%A3%A1%EB%8C%80%EC%8B%A4+8BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "계룡대실",
+   "project_id": "계룡대실|8",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토해양부고시 제2012-1039호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001357180973861000",
+    "notice_no": "국토해양부고시 제2012-1039호",
+    "date": "2013-01-04",
+    "target_index": 0,
+    "district": "계룡대실"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001515399580029000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399580029000.txt",
+     "lines": [
+      8,
+      8
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인취소(계룡대실 8BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001357180973861000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001357180973861000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17923호관보2013.1.4.(금요일)1821.사업명:계룡대실택지개발지구내7BL보금자리주택건설사업2.사업시행자가.시행자의명칭및대표자성명:한국토지주택공사사장이지송나.주소:경기도성남시분당구돌마로17"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001546932581244000",
+   "notice_no": "국토교통부고시 제2018-939호",
+   "date": "2019-01-10",
+   "event_type": "최초승인",
+   "district_label": "계룡대실",
+   "block": "2블록",
+   "project_name": "계룡대실 2블록 공공주택건설사업 (공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932581244000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-939%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B3%84%EB%A3%A1%EB%8C%80%EC%8B%A4+2%EB%B8%94%EB%A1%9D%E3%80%89%29",
+   "target_index": 0,
+   "district": "계룡대실",
+   "project_id": "계룡대실|2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546932581244000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932581244000.txt",
+     "lines": [
+      31,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(계룡대실 2블록)",
+      "ㅇ 사 업 규 모 : 아파트 10개동(615세대, 25층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 24,706.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001571617848794000",
+   "notice_no": "국토교통부고시 제2019-583호",
+   "date": "2019-10-22",
+   "event_type": "변경승인",
+   "district_label": "계룡대실",
+   "block": "2블록",
+   "project_name": "충청남도 계룡시 두마면 농소리 972번지",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001571617844222000&tocId=00000000000000001571617848794000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-583%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%84%EB%A3%A1%EB%8C%80%EC%8B%A4+2%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "계룡대실",
+   "project_id": "계룡대실|2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 615.0,
+     "current_before": 615.0,
+     "current_after": 600.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 24706.0,
+     "current_before": 24706.0,
+     "current_after": 24711.9
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 24706.0,
+     "current_before": 24706.0,
+     "current_after": 24711.9
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 74549.33,
+     "current_before": 74549.33,
+     "current_after": 74552.52
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546932581244000",
+    "notice_no": "국토교통부고시 제2018-939호",
+    "date": "2019-01-10",
+    "target_index": 0,
+    "district": "계룡대실"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001571617848794000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001571617848794000.txt",
+     "lines": [
+      23,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(계룡대실 2블록)",
+      "아파트 10개동(공공분양 615세대,        아파트 10개동(공공분양 600세대,",
+      "나. 사업면적(㎡)               24,706.00                   24,711.90             증 5.9"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546932581244000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546932581244000.txt",
+     "lines": [
+      31,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(계룡대실 2블록)",
+      "ㅇ 사 업 규 모 : 아파트 10개동(615세대, 25층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 24,706.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "block": "4BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      222,
+      222
+     ],
+     "excerpts": [
+      " 계룡대실 4BL                                                        아파트 8개동(국민임대"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "계룡대실|4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "계룡대실",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "district_label": "계룡대실",
+   "project_name": "계룡대실 4BL 공공주택(국민임대, 영구임대) 건설사업"
+  },
+  {
+   "content_id": "I0000000000000001624954479477000",
+   "notice_no": "국토교통부고시 제2021-931호",
+   "date": "2021-07-02",
+   "event_type": "변경승인",
+   "district_label": "계룡대실",
+   "block": "2BL",
+   "project_name": "계룡대실 2BL 공공주택 건설사업(공공분양)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
+   "target_index": 0,
+   "district": "계룡대실",
+   "project_id": "계룡대실|2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 600.0,
+     "current_before": 600.0,
+     "current_after": 600.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 24711.9,
+     "current_before": 24711.9,
+     "current_after": 24711.9
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 24711.9,
+     "current_before": 24711.9,
+     "current_after": 24711.9
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 74552.52,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001571617848794000",
+    "notice_no": "국토교통부고시 제2019-583호",
+    "date": "2019-10-22",
+    "target_index": 0,
+    "district": "계룡대실"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001624954479477000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
+     "lines": [
+      28,
+      29
+     ],
+     "excerpts": [
+      "계룡대실 2BL 공공주                                                      아파트 10개동(공공분양 600호) '18.12.∼ '18.12.∼",
+      "지               24,711.90 24,711.90"
+     ]
+    },
+    {
+     "content_id": "00000000000000001571617848794000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001571617848794000.txt",
+     "lines": [
+      23,
+      41
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(계룡대실 2블록)",
+      "아파트 10개동(공공분양 615세대,        아파트 10개동(공공분양 600세대,",
+      "나. 사업면적(㎡)               24,706.00                   24,711.90             증 5.9"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "district": "남양주장현5",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001445218205340000",
+   "notice_no": "국토교통부고시 제2015-721호",
+   "date": "2015-10-20",
+   "event_type": "최초승인",
+   "district_label": "남양주장현5",
+   "block": "2BL",
+   "project_name": "남양주장현5지구(2BL)공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001445218171155000&tocId=00000000000000001445218205340000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-721%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "남양주장현5",
+   "project_id": "남양주장현5|2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001445218205340000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001445218205340000.txt",
+     "lines": [
+      4,
+      6
+     ],
+     "excerpts": [
+      "제18619호관보2015.10.20.(화요일)105연번산학융합지구연구개발기관및기업연구소유치계획3경북산학융합지구ᄋ모바일융합기술센터,IT의료융합기술센터,3D프린팅제조혁신허브센터,경북창조경제혁신센터등연계",
+      "제18619호관보2015.10.20.(화요일)106일련번호소재지지번(당초지번)지목면적토지소유자관계인비고공부상면적편입면적성명또는명칭주소성명또는명칭주소권리의종류및내용계131,898131,8981-1제주"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001485411585935000",
+   "notice_no": "국토교통부고시 제2017-75호",
+   "date": "2017-02-01",
+   "event_type": "변경승인",
+   "district_label": "남양주장현5",
+   "block": "2BL",
+   "project_name": "남양주장현5지구(2BL) 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001485411523546000&tocId=00000000000000001485411585935000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-75%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%82%A8%EC%96%91%EC%A3%BC%EC%9E%A5%ED%98%845%EC%A7%80%EA%B5%AC+%EB%82%B4+2BL%3E%29",
+   "target_index": 0,
+   "district": "남양주장현5",
+   "project_id": "남양주장현5|2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 870.0,
+     "current_before": 870.0,
+     "current_after": 870.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17920.3,
+     "current_before": 17920.3,
+     "current_after": 17841.8
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 17920.3,
+     "current_before": 17920.3,
+     "current_after": 17841.8
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 49798.56,
+     "current_before": 49798.56,
+     "current_after": 48983.22
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001445218205340000",
+    "notice_no": "국토교통부고시 제2015-721호",
+    "date": "2015-10-20",
+    "target_index": 0,
+    "district": "남양주장현5"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001485411585935000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001485411585935000.txt",
+     "lines": [
+      3,
+      21
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인 (남양주장현5지구 내 2BL)",
+      "마. 사 업 규 모       아파트 4개동(행복주택 870세대,       아파트 4개동(행복주택 870세대,      -",
+      "나. 사 업 면 적(㎡)             17,920.30                 17,841.80    감 78.50"
+     ]
+    },
+    {
+     "content_id": "00000000000000001445218205340000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001445218205340000.txt",
+     "lines": [
+      4,
+      6
+     ],
+     "excerpts": [
+      "제18619호관보2015.10.20.(화요일)105연번산학융합지구연구개발기관및기업연구소유치계획3경북산학융합지구ᄋ모바일융합기술센터,IT의료융합기술센터,3D프린팅제조혁신허브센터,경북창조경제혁신센터등연계",
+      "제18619호관보2015.10.20.(화요일)106일련번호소재지지번(당초지번)지목면적토지소유자관계인비고공부상면적편입면적성명또는명칭주소성명또는명칭주소권리의종류및내용계131,898131,8981-1제주"
+     ]
+    }
+   ]
+  }
+ ]
+}

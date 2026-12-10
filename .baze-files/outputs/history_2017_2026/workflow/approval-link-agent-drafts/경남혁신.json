@@ -1,4 +1,61 @@
 {
  "district": "경남혁신",
- "records": []
+ "records": [
+  {
+   "content_id": "00000000000000001495091642728000",
+   "notice_no": "국토교통부고시 제2017-305호",
+   "date": "2017-05-22",
+   "event_type": "변경승인",
+   "district_label": "경남혁신",
+   "block": "A-3BL",
+   "project_name": "경남혁신 A-3BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001495091597490000&tocId=00000000000000001495091642728000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-305%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EC%A0%95%EB%B6%80%ED%98%B8%EC%9B%90+%EB%93%B1+3%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "경남혁신",
+   "project_id": "경남혁신|A3",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001451871007475000",
+    "notice_no": "국토교통부고시 제2015-1107호",
+    "date": "2016-01-05",
+    "district": "경남혁신",
+    "target_index": 0
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-1107호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001495091642728000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001495091642728000.txt",
+     "lines": [
+      35,
+      35
+     ],
+     "excerpts": [
+      "  경남혁신 A-3BL  경상남도 진주시 충무공동 일원                               966세대, 국민임대     '15.06."
+     ]
+    },
+    {
+     "content_id": "00000000000000001451871007475000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001451871007475000.txt",
+     "lines": [
+      8,
+      8
+     ],
+     "excerpts": [
+      "                   공공주택(행복주택)건설사업계획변경승인(경남혁신)"
+     ]
+    }
+   ],
+   "prior_cited": "2015-1107",
+   "review_flag": null
+  }
+ ]
 }

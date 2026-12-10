@@ -1,8 +1,44 @@
 {
  "district": "대전중촌2",
- "notice_count": 1,
- "target_count": 1,
+ "notice_count": 2,
+ "target_count": 2,
  "records": [
+  {
+   "content_id": "00000000000000001467686037986000",
+   "notice_no": "국토교통부고시 제2016-446호",
+   "date": "2016-07-06",
+   "event_type": "최초승인",
+   "district_label": "대전중촌2",
+   "block": "",
+   "project_name": "대전중촌2영구임대주택증축(주거복지동)공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001467685975377000&tocId=00000000000000001467686037986000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-446%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EC%A0%84%EC%A4%91%EC%B4%8C2%3E%29",
+   "target_index": 0,
+   "district": "대전중촌2",
+   "project_id": "대전중촌2|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001467686037986000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001467686037986000.txt",
+     "lines": [
+      19,
+      40
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(대전중촌2)",
+      "1,060세대 및 부대·복리시설 증112세대          1개동 증축",
+      "나. 사 업 면 적      26,671.00㎡               좌 동            -           -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001489388197098000",
    "notice_no": "국토교통부고시 제2017-145호",
@@ -15,15 +51,21 @@
    "target_index": 0,
    "district": "대전중촌2",
    "project_id": "대전중촌2|c0",
-   "status": "범위 밖 선행 고시",
-   "basis": "규칙 기반 자동 연결",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-446",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001467686037986000",
+    "notice_no": "국토교통부고시 제2016-446호",
+    "date": "2016-07-06",
+    "district": "대전중촌2",
+    "target_index": 0
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-446호(2016.07.06)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-446호를 목록에 추가해 연결한다.",
    "evidence": [
     {
      "content_id": "00000000000000001489388197098000",
@@ -43,15 +85,15 @@
      "source_path": "data/pdf_text/00000000000000001467686037986000.txt",
      "lines": [
       19,
-      39
+      19
      ],
      "excerpts": [
-      "공공주택건설 사업계획 승인(대전중촌2)",
-      "948세대 아파트 5개동(15층)",
-      "나. 사 업 면 적      26,671.00㎡               좌 동            -           -"
+      "공공주택건설 사업계획 승인(대전중촌2)"
      ]
     }
-   ]
+   ],
+   "review_flag": null,
+   "prior_cited": "2016-446"
   }
  ]
 }

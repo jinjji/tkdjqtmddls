@@ -1,8 +1,42 @@
 {
  "district": "충주호암",
- "notice_count": 8,
- "target_count": 9,
+ "notice_count": 9,
+ "target_count": 10,
  "records": [
+  {
+   "content_id": "00000000000000001324857104549000",
+   "notice_no": "국토해양부고시 제2011-815호",
+   "date": "2011-12-27",
+   "event_type": "최초승인",
+   "district_label": "충주호암",
+   "block": "A-6BL",
+   "project_name": "충주호암택지개발사업지구내A6BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001324857064299000&tocId=00000000000000001324857104549000&isTocOrder=N",
+   "target_index": 0,
+   "district": "충주호암",
+   "project_id": "충주호암|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001324857104549000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001324857104549000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17664호관보2011.12.27.(화요일)255◉국토해양부고시제2011-814호보금자리주택건설사업계획 승인『보금자리주택건설 등에 관한 특별법』제35조 제1항에 따라 충주호암 택지개발사업지구 내 "
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001484554098532000",
    "target_index": 0,
@@ -240,15 +274,20 @@
    "target_index": 0,
    "district": "충주호암",
    "project_id": "충주호암|A6",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2011-815",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-815호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토해양부고시 제2011-815호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001324857104549000",
+    "notice_no": "국토해양부고시 제2011-815호",
+    "date": "2011-12-27",
+    "target_index": 0,
+    "district": "충주호암"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001559181921244000",
@@ -256,11 +295,22 @@
      "source_path": "data/pdf_text/00000000000000001559181921244000.txt",
      "lines": [
       48,
-      49
+      48
      ],
      "excerpts": [
-      "공공주택(보금자리주택) 건설사업계획 승인 취소(충주호암 A-6BL)",
-      "국토해양부고시 제2011-815호(2011.12.27.)로 승인 고시된 충주호암 택지개발사업지구 내 A-6BL 공"
+      "공공주택(보금자리주택) 건설사업계획 승인 취소(충주호암 A-6BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001324857104549000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001324857104549000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17664호관보2011.12.27.(화요일)255◉국토해양부고시제2011-814호보금자리주택건설사업계획 승인『보금자리주택건설 등에 관한 특별법』제35조 제1항에 따라 충주호암 택지개발사업지구 내 "
      ]
     }
    ]

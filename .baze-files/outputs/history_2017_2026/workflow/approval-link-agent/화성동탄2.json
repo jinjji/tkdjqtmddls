@@ -1,8 +1,115 @@
 {
  "district": "화성동탄2",
- "notice_count": 41,
- "target_count": 43,
+ "notice_count": 44,
+ "target_count": 46,
  "records": [
+  {
+   "content_id": "00000000000000001319093949638000",
+   "target_index": 0,
+   "notice_no": "국토해양부고시 제2010-303호",
+   "date": "2010-05-18",
+   "event_type": "변경승인",
+   "block": "A-81블록",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319093949638000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319093949638000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토해양부고시제2010-303호(국민임대주택건설사업계획변경승인) | 2010-05-18 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "화성동탄2|A-81블록",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "화성동탄2",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319093945926000&tocId=00000000000000001319093949638000&isTocOrder=N",
+   "district_label": "화성동탄2",
+   "project_name": "국토해양부고시제2010-303호(국민임대주택건설사업계획변경승인)"
+  },
+  {
+   "content_id": "00000000000000001325558241858000",
+   "notice_no": "국토해양부고시 제2011-929호",
+   "date": "2012-01-04",
+   "event_type": "최초승인",
+   "district_label": "화성동탄2",
+   "block": "A-89BL",
+   "project_name": "화성동탄(2)택지개발사업지구내A89BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001325558191969000&tocId=00000000000000001325558241858000&isTocOrder=N",
+   "target_index": 0,
+   "district": "화성동탄2",
+   "project_id": "화성동탄2|A89",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001325558241858000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325558241858000.txt",
+     "lines": [
+      4,
+      6
+     ],
+     "excerpts": [
+      "제17672호관보2012.1.4.(수요일)49다.대지면적 :67,157.00㎡라.연 면 적 :149,502.23㎡마.사 업 규 모 :아파트 12개동(1,016세대,13～20층)및 부대.복리시설바.구",
+      "제17672호관보2012.1.4.(수요일)503.사업개요가.대 지 위 치 :경기도 화성시 석우동,반송동,동탄면 금곡리,목리,방교리,산척리,송리,신리,영천리,오산리,장지리,중리,청계리 일원나.사 업 "
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001451273866036000",
+   "notice_no": "국토교통부고시 제2015-1017호",
+   "date": "2015-12-29",
+   "event_type": "최초승인",
+   "district_label": "화성동탄2",
+   "block": "A82BL",
+   "project_name": "화성동탄(2)지구택지개발사업내A82BL공공주택(행복주택)건설사업=====PAGE2제18668호관보2015.12.29.(화요일)474",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001451273812511000&tocId=00000000000000001451273866036000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-1017%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%8F%99%ED%83%842+A82BL%3E%29",
+   "target_index": 0,
+   "district": "화성동탄2",
+   "project_id": "화성동탄2|A82",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001451273866036000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273866036000.txt",
+     "lines": [
+      1,
+      6
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1017호(공공주택<행복주택>건설사업계획승인<화성동탄2 A82BL>) | 2015-12-29 (2017년 이전 선행 고시, 목록 추가)",
+      "제18668호관보2015.12.29.(화요일)4742.사업시행자가.시행자의명칭및대표자성명:한국토지주택공사사장이재영나.주소:경상남도진주시충의로19(충무공동227-2)3.사업개요가.대지위치:경기도화성시"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001483063921701000",
    "notice_no": "국토교통부고시 제2016-1037호",
@@ -95,7 +202,7 @@
    "cited_notice_no": null,
    "predecessor": null,
    "candidates": [],
-   "reason": "이 고시는 2016년 번호로 2017년 1월에 게재된 첫 고시이며, 변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
    "evidence": [
     {
      "content_id": "00000000000000001483063923500000",
@@ -111,7 +218,7 @@
      ]
     }
    ],
-   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호(2016년 번호, 2017-01 게재)여서 선행 고시가 아님"
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
   },
   {
    "content_id": "00000000000000001483063923910000",
@@ -133,7 +240,7 @@
    "cited_notice_no": null,
    "predecessor": null,
    "candidates": [],
-   "reason": "이 고시는 2016년 번호로 2017년 1월에 게재된 첫 고시이며, 변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
    "evidence": [
     {
      "content_id": "00000000000000001483063923910000",
@@ -149,7 +256,7 @@
      ]
     }
    ],
-   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호(2016년 번호, 2017-01 게재)여서 선행 고시가 아님"
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
   },
   {
    "content_id": "00000000000000001483063924158000",
@@ -171,7 +278,7 @@
    "cited_notice_no": null,
    "predecessor": null,
    "candidates": [],
-   "reason": "이 고시는 2016년 번호로 2017년 1월에 게재된 첫 고시이며, 변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
    "evidence": [
     {
      "content_id": "00000000000000001483063924158000",
@@ -187,7 +294,7 @@
      ]
     }
    ],
-   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호(2016년 번호, 2017-01 게재)여서 선행 고시가 아님"
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
   },
   {
    "content_id": "00000000000000001483063924293000",
@@ -287,15 +394,47 @@
    "target_index": 0,
    "district": "화성동탄2",
    "project_id": "화성동탄2|A82",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2015-1017",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 820.0,
+     "current_before": 820.0,
+     "current_after": 820.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21756.0,
+     "current_before": 21756.0,
+     "current_after": 21756.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 21756.0,
+     "current_before": 21756.0,
+     "current_after": 21756.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 46645.68,
+     "current_before": 46645.68,
+     "current_after": 48384.98
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-1017호(2015.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001451273866036000",
+    "notice_no": "국토교통부고시 제2015-1017호",
+    "date": "2015-12-29",
+    "target_index": 0,
+    "district": "화성동탄2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001484554098928000",
@@ -303,10 +442,12 @@
      "source_path": "data/pdf_text/00000000000000001484554098928000.txt",
      "lines": [
       3,
-      3
+      23
      ],
      "excerpts": [
-      "공공주택(행복주택) 건설사업계획 변경승인(화성동탄2지구 A82BL)"
+      "공공주택(행복주택) 건설사업계획 변경승인(화성동탄2지구 A82BL)",
+      "마. 규 모            아파트 4개동(행복주택 820세대, 아파트 3개동(행복주택 820세대,",
+      "나. 사 업 면 적(㎡)              21,756.00              좌 동          -"
      ]
     },
     {
@@ -315,15 +456,14 @@
      "source_path": "data/pdf_text_supplement/00000000000000001451273866036000.txt",
      "lines": [
       1,
-      7
+      6
      ],
      "excerpts": [
-      "[보충 본문] 국토교통부고시제2015-1017호(공공주택<행복주택>건설사업계획승인<화성동탄2 A82BL>) | 2015.12.29",
+      "[보충 본문] 국토교통부고시제2015-1017호(공공주택<행복주택>건설사업계획승인<화성동탄2 A82BL>) | 2015-12-29 (2017년 이전 선행 고시, 목록 추가)",
       "제18668호관보2015.12.29.(화요일)4742.사업시행자가.시행자의명칭및대표자성명:한국토지주택공사사장이재영나.주소:경상남도진주시충의로19(충무공동227-2)3.사업개요가.대지위치:경기도화성시"
      ]
     }
-   ],
-   "review_flag": null
+   ]
   },
   {
    "content_id": "00000000000000001484726002398000",
@@ -386,15 +526,20 @@
    "target_index": 0,
    "district": "화성동탄2",
    "project_id": "화성동탄2|A89",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2011-929",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-929호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토해양부고시 제2011-929호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001325558241858000",
+    "notice_no": "국토해양부고시 제2011-929호",
+    "date": "2012-01-04",
+    "target_index": 0,
+    "district": "화성동탄2"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001484726002959000",
@@ -402,11 +547,22 @@
      "source_path": "data/pdf_text/00000000000000001484726002959000.txt",
      "lines": [
       3,
+      3
+     ],
+     "excerpts": [
+      "보금자리주택건설사업계획 승인 취소(화성동탄2지구 A-89BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001325558241858000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325558241858000.txt",
+     "lines": [
+      4,
       4
      ],
      "excerpts": [
-      "보금자리주택건설사업계획 승인 취소(화성동탄2지구 A-89BL)",
-      "국토해양부 고시 제2011-929호(2012.01.04.)로 승인 고시된 화성동탄2지구 A-89BL 보금자리주택 건"
+      "제17672호관보2012.1.4.(수요일)49다.대지면적 :67,157.00㎡라.연 면 적 :149,502.23㎡마.사 업 규 모 :아파트 12개동(1,016세대,13～20층)및 부대.복리시설바.구"
      ]
     }
    ]
@@ -641,8 +797,8 @@
    "content_id": "00000000000000001513825830440000",
    "target_index": 0,
    "district": "화성동탄2",
-   "status": "범위 밖 선행 고시",
-   "reason": "A-81블럭의 취소 대상은 직접 인용된 제2010-303호 승인이다.",
+   "status": "연결",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토해양부고시 제2010-303호를 목록에 추가해 연결한다.",
    "evidence": [
     {
      "content_id": "00000000000000001513825830440000",
@@ -671,22 +827,43 @@
       "    지주택공사→(변경)(주)NHF제13호공공임대위탁관리부동산투자회사)으로 계속적인 주택건설사업",
       "    시행 불가능"
      ]
+    },
+    {
+     "content_id": "00000000000000001319093949638000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319093949638000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토해양부고시제2010-303호(국민임대주택건설사업계획변경승인) | 2010-05-18 (2017년 이전 선행 고시, 목록 추가)"
+     ]
     }
    ],
    "cycle": 1,
-   "order": 1,
-   "predecessor": null,
+   "order": 2,
+   "predecessor": {
+    "content_id": "00000000000000001319093949638000",
+    "notice_no": "국토해양부고시 제2010-303호",
+    "date": "2010-05-18",
+    "district": "화성동탄2",
+    "target_index": 0
+   },
    "followup": null,
-   "basis": "텍스트 대조",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
    "candidates": [],
-   "cited_notice_no": "국토교통부고시 제2010-303호",
+   "cited_notice_no": null,
    "notice_no": "국토교통부고시 제2017-780호",
    "date": "2017-12-05",
    "event_type": "승인취소",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825828789000&tocId=00000000000000001513825830440000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-780%ED%98%B8%28%ED%99%94%EC%84%B1%EB%8F%99%ED%83%842+A-81%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%29",
    "district_label": "화성동탄2",
    "block": "A-81블록",
-   "project_name": "화성동탄2 택지개발사업지구 내 A-81블럭 공공주택건설사업"
+   "project_name": "화성동탄2 택지개발사업지구 내 A-81블럭 공공주택건설사업",
+   "prior_cited": "국토교통부고시 제2010-303호",
+   "review_flag": null,
+   "project_id": "화성동탄2|A-81블록"
   },
   {
    "content_id": "00000000000000001513825830635000",

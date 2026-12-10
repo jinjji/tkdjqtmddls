@@ -1,8 +1,13 @@
 {
  "district": "서울공릉",
- "target_count": 3,
+ "target_count": 4,
  "records": [],
  "unresolved": [
+  {
+   "content_id": "00000000000000001454373274364000",
+   "target_index": 0,
+   "reason": "본문에서 지구명 또는 인용 줄을 찾지 못함"
+  },
   {
    "content_id": "00000000000000001503037160731000",
    "target_index": 0,

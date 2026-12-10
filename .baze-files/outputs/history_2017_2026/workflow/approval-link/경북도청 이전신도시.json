@@ -1,194 +1,181 @@
 {
-  "district": "경북도청 이전신도시",
-  "notice_count": 2,
-  "target_count": 2,
-  "records": [
+ "district": "경북도청 이전신도시",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001538701661746000",
+   "notice_no": "국토교통부고시 제2018-62호",
+   "date": "2018-01-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001517185904567000&tocId=00000000000000001538701661746000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-62%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B2%BD%EB%B6%81%EB%8F%84%EC%B2%AD+%EC%9D%B4%EC%A0%84%EC%8B%A0%EB%8F%84%EC%8B%9C+B-1BL+%ED%9A%8D%EC%A7%804%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "경북도청 이전신도시",
+   "block": "B-1BL 획지4",
+   "project_name": "경북도청 이전신도시 B-1BL 획지4 공공주택(행복주택) 건설사업",
+   "district": "경북도청 이전신도시",
+   "target_index": 0,
+   "predecessor": {
+    "content_id": "00000000000000001482843893421000",
+    "notice_no": "국토교통부고시 제2016-990호",
+    "date": "2016-12-29",
+    "district": "경북도청 이전신도시",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "cycle": 1,
+   "order": 1,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 500,
+     "current_before": 500,
+     "current_after": 500
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 12000,
+     "current_before": 12000,
+     "current_after": 12000
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 12000,
+     "current_before": 12000,
+     "current_after": 12000
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 32475.86,
+     "current_before": 32475.86,
+     "current_after": 31921.83
+    }
+   },
+   "candidates": [],
+   "status": "연결",
+   "project_id": "경북도청 이전신도시|B1획지4",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-990호를 목록에 추가해 연결한다.",
+   "followup": null,
+   "evidence": [
     {
-      "content_id": "00000000000000001538701661746000",
-      "notice_no": "국토교통부고시 제2018-62호",
-      "date": "2018-01-29",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001517185904567000&tocId=00000000000000001538701661746000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-62%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B2%BD%EB%B6%81%EB%8F%84%EC%B2%AD+%EC%9D%B4%EC%A0%84%EC%8B%A0%EB%8F%84%EC%8B%9C+B-1BL+%ED%9A%8D%EC%A7%804%E3%80%89%29",
-      "event_type": "변경승인",
-      "district_label": "경북도청 이전신도시",
-      "block": "B-1BL 획지4",
-      "project_name": "경북도청 이전신도시 B-1BL 획지4 공공주택(행복주택) 건설사업",
-      "district": "경북도청 이전신도시",
-      "target_index": 0,
-      "predecessor": null,
-      "cited_notice_no": "국토교통부고시 제2016-990호",
-      "basis": "동일 사업 및 최초승인 날짜 확인",
-      "cycle": 1,
-      "order": 1,
-      "comparisons": {
-        "세대수": {
-          "unit": "세대",
-          "predecessor_applied": 500,
-          "current_before": 500,
-          "current_after": 500
-        },
-        "사업면적": {
-          "unit": "㎡",
-          "predecessor_applied": 12000,
-          "current_before": 12000,
-          "current_after": 12000
-        },
-        "대지면적": {
-          "unit": "㎡",
-          "predecessor_applied": 12000,
-          "current_before": 12000,
-          "current_after": 12000
-        },
-        "연면적": {
-          "unit": "㎡",
-          "predecessor_applied": 32475.86,
-          "current_before": 32475.86,
-          "current_after": 31921.83
-        }
-      },
-      "candidates": [
-        {
-          "content_id": "00000000000000001482843893421000",
-          "notice_no": "국토교통부고시 제2016-990호",
-          "date": "2016-12-29",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001482843848873000&tocId=00000000000000001482843893421000&isTocOrder=N",
-          "block": "B-1BL 획지4",
-          "relation": "동일 사업의 기준기간 밖 최초승인",
-          "direct_predecessor_verified": true
-        }
-      ],
-      "status": "범위 밖 선행 고시",
-      "project_id": "경북도청 이전신도시|B-1BL 획지4|행복주택",
-      "reason": "제2018-62호 본문에서 B-1BL 획지4 행복주택 건설사업의 변경승인과 500세대, 면적·사업기간의 당초 및 변경값을 확인했습니다. 로컬 고시 텍스트에서 같은 사업의 최초승인 제2016-990호(2016-12-29)를 확인했습니다. 최초승인은 기준기간(2017-01-01 이후) 밖이므로 기간 밖 선행 고시로 분류합니다.",
-      "followup": null,
-      "evidence": [
-        {
-          "content_id": "00000000000000001538701661746000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001538701661746000.txt",
-          "lines": [
-            25,
-            51
-          ],
-          "excerpts": [
-            "국토교통부고시제2018-62호",
-            "경북도청 이전신도시 B-1BL 획지4 공공주택(행복주택) 건설사업",
-            "연 면       적(㎡)             32,475.86                31,921.83",
-            "행복주택 500세대",
-            "(당초) 2016. 12. ～ 2021. 12.",
-            "(변경) 2016. 12. ～ 2020. 12."
-          ]
-        },
-        {
-          "content_id": "00000000000000001482843893421000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001482843893421000.txt",
-          "lines": [
-            24,
-            45
-          ],
-          "excerpts": [
-            "국토교통부고시제2016-990호",
-            "2016년 12월 29일",
-            "경북도청 이전신도시 B-1BL 획지4 공공주택(행복주택) 건설사업",
-            "12,000.00㎡",
-            "32,475.86㎡",
-            "행복주택 500세대"
-          ]
-        }
-      ],
-      "confirmed_block": "B-1BL 획지4"
+     "content_id": "00000000000000001538701661746000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538701661746000.txt",
+     "lines": [
+      26,
+      26
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 변경승인(경북도청 이전신도시 B-1BL 획지4)"
+     ]
     },
     {
-      "content_id": "00000000000000001590553197199000",
-      "notice_no": "국토교통부고시 제2020-410호",
-      "date": "2020-05-29",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
-      "event_type": "변경승인",
-      "district_label": "경북도청",
-      "block": "B-1BL 획지4",
-      "project_name": "경북도청 B-1BL 획지4 공공주택(행복주택) 건설사업",
-      "district": "경북도청 이전신도시",
-      "target_index": 0,
-      "predecessor": {
-        "content_id": "00000000000000001538701661746000",
-        "notice_no": "국토교통부고시 제2018-62호",
-        "date": "2018-01-29",
-        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001517185904567000&tocId=00000000000000001538701661746000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-62%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B2%BD%EB%B6%81%EB%8F%84%EC%B2%AD+%EC%9D%B4%EC%A0%84%EC%8B%A0%EB%8F%84%EC%8B%9C+B-1BL+%ED%9A%8D%EC%A7%804%E3%80%89%29",
-        "district": "경북도청 이전신도시",
-        "target_index": 0
-      },
-      "cited_notice_no": null,
-      "basis": "사업 식별과 당초 기간 대조",
-      "cycle": 1,
-      "order": 2,
-      "comparisons": {
-        "세대수": {
-          "unit": "세대",
-          "predecessor_applied": 500,
-          "current_before": 500,
-          "current_after": 500
-        },
-        "사업면적": {
-          "unit": "㎡",
-          "predecessor_applied": 12000,
-          "current_before": 12000,
-          "current_after": 12000
-        },
-        "대지면적": {
-          "unit": "㎡",
-          "predecessor_applied": 12000,
-          "current_before": 12000,
-          "current_after": 12000
-        },
-        "사업기간": {
-          "unit": "년월",
-          "predecessor_applied": "2020.12 종료",
-          "current_before": "2020.12 종료",
-          "current_after": "2022.09 종료"
-        }
-      },
-      "candidates": [],
-      "status": "연결",
-      "project_id": "경북도청 이전신도시|B-1BL 획지4|행복주택",
-      "reason": "제2020-410호 표의 경북도청 B-1BL 획지4 행은 예천군 호명면, 500세대, 사업면적·대지면적 각 12,000㎡ 및 당초 사업기간 2020년 12월까지를 보입니다. 이는 제2018-62호의 B-1BL 획지4 행복주택, 동일 위치·세대수·면적과 변경 후 사업기간 2020년 12월에 부합합니다. 사업명·블록·위치와 기간이 일치하여 제2018-62호에 연결합니다. 제2016-990호는 최초승인으로 별도 기록된 범위 밖 시작점입니다.",
-      "followup": null,
-      "evidence": [
-        {
-          "content_id": "00000000000000001590553197199000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
-          "lines": [
-            85,
-            88
-          ],
-          "excerpts": [
-            "경북도청 B-1BL",
-            "획지4",
-            "경상북도 예천군 호명면 일원",
-            "12,000.00",
-            "'20.12.",
-            "'22.09.",
-            "500세대"
-          ]
-        },
-        {
-          "content_id": "00000000000000001538701661746000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001538701661746000.txt",
-          "lines": [
-            31,
-            51
-          ],
-          "excerpts": [
-            "경북도청 이전신도시 B-1BL 획지4 공공주택(행복주택) 건설사업",
-            "경상북도 예천군 호명면 일원",
-            "12,000.00",
-            "행복주택 500세대",
-            "(변경) 2016. 12. ～ 2020. 12."
-          ]
-        }
-      ],
-      "confirmed_block": "B-1BL 획지4"
+     "content_id": "00000000000000001482843893421000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482843893421000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획승인 등(경북도청 이전신도시 B-1BL 획지4)"
+     ]
     }
-  ]
+   ],
+   "confirmed_block": "B-1BL 획지4",
+   "prior_cited": "국토교통부고시 제2016-990호"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "event_type": "변경승인",
+   "district_label": "경북도청",
+   "block": "B-1BL 획지4",
+   "project_name": "경북도청 B-1BL 획지4 공공주택(행복주택) 건설사업",
+   "district": "경북도청 이전신도시",
+   "target_index": 0,
+   "predecessor": {
+    "content_id": "00000000000000001538701661746000",
+    "notice_no": "국토교통부고시 제2018-62호",
+    "date": "2018-01-29",
+    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001517185904567000&tocId=00000000000000001538701661746000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-62%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B2%BD%EB%B6%81%EB%8F%84%EC%B2%AD+%EC%9D%B4%EC%A0%84%EC%8B%A0%EB%8F%84%EC%8B%9C+B-1BL+%ED%9A%8D%EC%A7%804%E3%80%89%29",
+    "district": "경북도청 이전신도시",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "사업 식별과 당초 기간 대조",
+   "cycle": 1,
+   "order": 2,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 500,
+     "current_before": 500,
+     "current_after": 500
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 12000,
+     "current_before": 12000,
+     "current_after": 12000
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 12000,
+     "current_before": 12000,
+     "current_after": 12000
+    },
+    "사업기간": {
+     "unit": "년월",
+     "predecessor_applied": "2020.12 종료",
+     "current_before": "2020.12 종료",
+     "current_after": "2022.09 종료"
+    }
+   },
+   "candidates": [],
+   "status": "연결",
+   "project_id": "경북도청 이전신도시|B1획지4",
+   "reason": "제2020-410호 표의 경북도청 B-1BL 획지4 행은 예천군 호명면, 500세대, 사업면적·대지면적 각 12,000㎡ 및 당초 사업기간 2020년 12월까지를 보입니다. 이는 제2018-62호의 B-1BL 획지4 행복주택, 동일 위치·세대수·면적과 변경 후 사업기간 2020년 12월에 부합합니다. 사업명·블록·위치와 기간이 일치하여 제2018-62호에 연결합니다. 제2016-990호는 최초승인으로 별도 기록된 범위 밖 시작점입니다.",
+   "followup": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      85,
+      88
+     ],
+     "excerpts": [
+      "경북도청 B-1BL",
+      "획지4",
+      "경상북도 예천군 호명면 일원",
+      "12,000.00",
+      "'20.12.",
+      "'22.09.",
+      "500세대"
+     ]
+    },
+    {
+     "content_id": "00000000000000001538701661746000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001538701661746000.txt",
+     "lines": [
+      31,
+      51
+     ],
+     "excerpts": [
+      "경북도청 이전신도시 B-1BL 획지4 공공주택(행복주택) 건설사업",
+      "경상북도 예천군 호명면 일원",
+      "12,000.00",
+      "행복주택 500세대",
+      "(변경) 2016. 12. ～ 2020. 12."
+     ]
+    }
+   ],
+   "confirmed_block": "B-1BL 획지4"
+  }
+ ]
 }

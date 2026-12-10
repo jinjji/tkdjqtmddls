@@ -1,0 +1,82 @@
+{
+ "district": "인천용마루",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001465980479499000",
+   "notice_no": "국토교통부고시 제2016-354호",
+   "date": "2016-06-17",
+   "event_type": "변경승인",
+   "district_label": "인천용마루",
+   "block": "3BL",
+   "project_name": "인천용마루주거환경개선사업지구내3BL공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001465980448385000&tocId=00000000000000001465980479499000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-354%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EC%9A%A9%EB%A7%88%EB%A3%A8+3BL%3E%29",
+   "target_index": 0,
+   "district": "인천용마루",
+   "project_id": "인천용마루|3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001465980479499000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001465980479499000.txt",
+     "lines": [
+      2,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경 승인(인천용마루 3BL)",
+      "◉국토교통부고시제2016-354호"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  },
+  {
+   "content_id": "00000000000000001483948505404000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2017-24호",
+   "date": "2017-01-11",
+   "event_type": "변경승인",
+   "block": "3BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483948505404000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483948505404000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "                      공공주택건설사업계획 변경 승인(인천용마루 3BL)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "인천용마루|3BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "인천용마루",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483948463008000&tocId=00000000000000001483948505404000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-24%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EC%9D%B8%EC%B2%9C%EC%9A%A9%EB%A7%88%EB%A3%A8+3BL%3E%29",
+   "district_label": "인천용마루",
+   "project_name": "인천용마루 주거환경개선 사업지구 내 3BL 공공주택(행복주택) 건설사업"
+  }
+ ]
+}

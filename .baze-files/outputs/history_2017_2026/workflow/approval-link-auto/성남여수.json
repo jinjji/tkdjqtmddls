@@ -1,16 +1,16 @@
 {
  "district": "성남여수",
- "target_count": 1,
+ "target_count": 2,
  "records": [
   {
-   "content_id": "00000000000000001490917226322000",
-   "notice_no": "국토교통부고시 제2017-196호",
-   "date": "2017-04-03",
+   "content_id": "00000000000000001470287655604000",
+   "notice_no": "국토교통부고시 제2016-488호",
+   "date": "2016-07-22",
    "event_type": "변경승인",
    "district_label": "성남여수",
    "block": "A-1BL",
-   "project_name": "성남여수 공공주택지구 내 A-1BL 공공주택건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001490917194721000&tocId=00000000000000001490917226322000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-196%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "project_name": "성남여수공공주택지구내A-1BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001470287559790000&tocId=00000000000000001470287655604000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-488%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%84%B1%EB%82%A8%EC%97%AC%EC%88%98+A-1BL%3E%29",
    "target_index": 0,
    "district": "성남여수",
    "project_id": "성남여수|A1",
@@ -19,40 +19,33 @@
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-488",
+   "cited_notice_no": null,
    "predecessor": null,
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-488호(2016.07.22)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
    "evidence": [
-    {
-     "content_id": "00000000000000001490917226322000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001490917226322000.txt",
-     "lines": [
-      20,
-      20
-     ],
-     "excerpts": [
-      "제1항에 따라 성남여수지구 A-1블록 등 7개 블록에 대하여 주택건설사업계획을 변경 승인하였기에"
-     ]
-    },
     {
      "content_id": "00000000000000001470287655604000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001470287655604000.txt",
      "lines": [
-      3,
-      20
+      2,
+      3
      ],
      "excerpts": [
       "공공주택건설사업계획 변경승인(성남여수 A-1BL)",
-      "마. 사 업 규 모     아파트 8개동(영구/국임 658세대, 아파트 8개동(영구/국임 658세대, -",
-      "다. 대 지 면 적(㎡)           26,968.70             좌동         -"
+      "◉국토교통부고시제2016-488호"
      ]
     }
    ],
-   "review_flag": "후보 2개 중 최근 고시 선택(2015-163, 2016-488)"
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
   }
  ],
- "unresolved": []
+ "unresolved": [
+  {
+   "content_id": "00000000000000001490917226322000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 1, 충돌 1) 또는 선행 인용 없음"
+  }
+ ]
 }

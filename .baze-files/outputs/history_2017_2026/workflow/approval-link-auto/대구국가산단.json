@@ -1,7 +1,43 @@
 {
  "district": "대구국가산단",
- "target_count": 3,
+ "target_count": 4,
  "records": [
+  {
+   "content_id": "00000000000000001482843893323000",
+   "notice_no": "국토교통부고시 제2016-989호",
+   "date": "2016-12-29",
+   "event_type": "최초승인",
+   "district_label": "대구국가산단",
+   "block": "A7-1BL",
+   "project_name": "대구국가산단(A7-1BL)공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001482843847472000&tocId=00000000000000001482843893323000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-989%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EA%B5%AD%EA%B0%80%EC%82%B0%EB%8B%A8+A7-1BL%3E%29",
+   "target_index": 0,
+   "district": "대구국가산단",
+   "project_id": "대구국가산단|A71",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001482843893323000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482843893323000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(대구국가산단 A7-1BL)",
+      "마. 사 업 규 모 : 아파트 2개동(행복주택 500세대, 19～20층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 11,926.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "I0000000000000001624954479477000",
    "notice_no": "국토교통부고시 제2021-931호",
@@ -14,15 +50,47 @@
    "target_index": 0,
    "district": "대구국가산단",
    "project_id": "대구국가산단|A71",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-989",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 500.0,
+     "current_before": 500.0,
+     "current_after": 500.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11926.0,
+     "current_before": 11926.0,
+     "current_after": 11926.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 11926.0,
+     "current_before": 11926.0,
+     "current_after": 11926.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25023.15,
+     "current_before": null,
+     "current_after": null
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-989호(2016.12.29)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001482843893323000",
+    "notice_no": "국토교통부고시 제2016-989호",
+    "date": "2016-12-29",
+    "target_index": 0,
+    "district": "대구국가산단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "I0000000000000001624954479477000",
@@ -30,10 +98,12 @@
      "source_path": "data/pdf_text/I0000000000000001624954479477000.txt",
      "lines": [
       305,
-      305
+      307
      ],
      "excerpts": [
-      "대구국가산단 A7-1BL"
+      "대구국가산단 A7-1BL",
+      "대구광역시 달성군 구지면 일원                              아파트 2개동(행복주택 500호)     '16.12.∼ '16.12.∼",
+      "공공주택 건설사업                               11,926.00 11,926.00"
      ]
     },
     {

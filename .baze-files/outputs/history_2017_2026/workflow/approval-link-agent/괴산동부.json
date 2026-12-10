@@ -1,8 +1,46 @@
 {
  "district": "괴산동부",
- "notice_count": 1,
- "target_count": 1,
+ "notice_count": 2,
+ "target_count": 2,
  "records": [
+  {
+   "content_id": "00000000000000001466727196702000",
+   "notice_no": "국토교통부고시 제2016-366호",
+   "date": "2016-06-24",
+   "event_type": "변경승인",
+   "district_label": "괴산동부",
+   "block": "",
+   "project_name": "괴산동부공공주택지구공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001466727160564000&tocId=00000000000000001466727196702000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-366%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%B4%EC%82%B0%EB%8F%99%EB%B6%80%3E%29",
+   "target_index": 0,
+   "district": "괴산동부",
+   "project_id": "괴산동부|c0",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001466727196702000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001466727196702000.txt",
+     "lines": [
+      2,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인 (괴산동부)",
+      "◉국토교통부고시제2016-366호"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  },
   {
    "content_id": "00000000000000001522301952536000",
    "notice_no": "국토교통부고시 제2018-190호",
@@ -15,26 +53,60 @@
    "target_index": 0,
    "district": "괴산동부",
    "project_id": "괴산동부|c0",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2016-366",
-   "predecessor": null,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 150.0,
+     "current_before": 150.0,
+     "current_after": 150.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9738.0,
+     "current_before": 9738.0,
+     "current_after": 9738.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9738.0,
+     "current_before": 9738.0,
+     "current_after": 9738.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7916.09,
+     "current_before": 7916.09,
+     "current_after": 7904.19
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-366호(2016.06.24)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001466727196702000",
+    "notice_no": "국토교통부고시 제2016-366호",
+    "date": "2016-06-24",
+    "target_index": 0,
+    "district": "괴산동부"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001522301952536000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001522301952536000.txt",
      "lines": [
-      31,
-      31
+      6,
+      46
      ],
      "excerpts": [
-      "공공주택건설사업계획 변경승인(괴산동부)"
+      "공공주택건설사업계획 변경승인(괴산동부)",
+      "용적률    ∙ 150% 이하",
+      "나. 사 업 면 적(㎡)           9,738.00                  좌 동                  -"
      ]
     },
     {
@@ -51,8 +123,7 @@
       "나. 사 업 면 적 : 9,738.00㎡"
      ]
     }
-   ],
-   "review_flag": "후보 2개 중 최근 고시 선택(2016-300, 2016-366)"
+   ]
   }
  ]
 }

@@ -1,7 +1,44 @@
 {
  "district": "원주태장5",
- "target_count": 2,
+ "target_count": 3,
  "records": [
+  {
+   "content_id": "00000000000000001444177097031000",
+   "notice_no": "국토교통부고시 제2015-594호",
+   "date": "2015-10-08",
+   "event_type": "변경승인",
+   "district_label": "원주태장5지구",
+   "block": "",
+   "project_name": "원주태장5지구공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001444177050304000&tocId=00000000000000001444177097031000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-594%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%9B%90%EC%A3%BC%ED%83%9C%EC%9E%A55%EC%A7%80%EA%B5%AC%3E%29",
+   "target_index": 0,
+   "district": "원주태장5",
+   "project_id": "원주태장5|c0",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "2015-75",
+   "predecessor": null,
+   "candidates": [],
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-75호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001444177097031000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001444177097031000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-594호(공공주택건설사업계획 변경승인<원주태장5지구>) | 2015-10-08 (2017년 이전 선행 고시, 목록 추가)",
+      "제18612호관보2015.10.8.(목요일)7◉미래창조과학부고시제2015-74호「기간통신사업자허가신청요령및심사기준」(미래창조과학부고시제2015-30,2015.4.16.)을다음과같이개정하여고시합니다."
+     ]
+    }
+   ]
+  },
   {
    "content_id": "00000000000000001506413295732000",
    "notice_no": "국토교통부고시 제2017-639호",
@@ -14,15 +51,47 @@
    "target_index": 0,
    "district": "원주태장5",
    "project_id": "원주태장5|c0",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2015-594",
-   "predecessor": null,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 514.0,
+     "current_before": 514.0,
+     "current_after": 514.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 34187.0,
+     "current_before": 34187.0,
+     "current_after": 34187.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 28074.0,
+     "current_before": 28074.0,
+     "current_after": 28074.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 25475.34,
+     "current_before": null,
+     "current_after": null
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-594호(2015.10.08)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001444177097031000",
+    "notice_no": "국토교통부고시 제2015-594호",
+    "date": "2015-10-08",
+    "target_index": 0,
+    "district": "원주태장5"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001506413295732000",
@@ -30,10 +99,12 @@
      "source_path": "data/pdf_text/00000000000000001506413295732000.txt",
      "lines": [
       29,
-      29
+      41
      ],
      "excerpts": [
-      "원주태장5지구 공공주택건설사업계획 변경승인"
+      "원주태장5지구 공공주택건설사업계획 변경승인",
+      "공공주택건설사업 태장동 131번지 일원                                    514세대, 13~15층) ∼'17.12.",
+      "원주태장5지구        강원도 원주시 34,187.00 28,074.00 영구임대 아파트 3개동(국민임대 및 '13.12."
      ]
     },
     {
@@ -42,16 +113,15 @@
      "source_path": "data/pdf_text_supplement/00000000000000001444177097031000.txt",
      "lines": [
       1,
-      13
+      12
      ],
      "excerpts": [
-      "[보충 본문] 국토교통부고시제2015-594호(공공주택건설사업계획 변경승인<원주태장5지구>) | 2015.10.08",
+      "[보충 본문] 국토교통부고시제2015-594호(공공주택건설사업계획 변경승인<원주태장5지구>) | 2015-10-08 (2017년 이전 선행 고시, 목록 추가)",
       "제18612호관보2015.10.8.(목요일)8연번구분지번지목면적소유자관계인비고공부상면적편입면적주소성명권리구분주소성명1기정124답2,250734안동시옥동618-4삼성2아파트202-1006송**제천시남",
       "제18612호관보2015.10.8.(목요일)11[별첨2]지구단위계획의결정(변경)1.지구단위계획구역지정에대한도시관리계획결정(변경)조서■지구단위계획구역결정(변경)조서구분구역명위치면적(㎡)비고기정변경변경"
      ]
     }
-   ],
-   "review_flag": "후보 2개 중 최근 고시 선택(2015-142, 2015-594)"
+   ]
   }
  ],
  "unresolved": [

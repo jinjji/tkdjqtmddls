@@ -1,162 +1,160 @@
 {
-  "district": "경주용강1단지",
-  "notice_count": 2,
-  "target_count": 2,
-  "records": [
+ "district": "경주용강1단지",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "district": "경주용강1단지",
+   "content_id": "00000000000000001489388197309000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2017-147호",
+   "date": "2017-03-15",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001489388165846000&tocId=00000000000000001489388197309000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-147%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EC%A3%BC%EC%9A%A9%EA%B0%951%3E%29",
+   "original_district": "경주용강1",
+   "original_block": "미기재",
+   "project_name": "경주용강1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
+   "project_id": "경주용강1단지|c0",
+   "event_type": "변경승인",
+   "location": "경상북도 경주시 승삼1길 34(용강동)",
+   "status": "연결",
+   "review_stage": "텍스트 1차",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-264호를 목록에 추가해 연결한다.",
+   "evidence": [
     {
-      "district": "경주용강1단지",
-      "content_id": "00000000000000001489388197309000",
-      "target_index": 0,
-      "notice_no": "국토교통부고시 제2017-147호",
-      "date": "2017-03-15",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001489388165846000&tocId=00000000000000001489388197309000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-147%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EC%A3%BC%EC%9A%A9%EA%B0%951%3E%29",
-      "original_district": "경주용강1",
-      "original_block": "미기재",
-      "project_name": "경주용강1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
-      "project_id": "경주용강1단지|승삼1길34(용강동)|영구임대증축 및 주거복지동",
-      "event_type": "변경승인",
-      "location": "경상북도 경주시 승삼1길 34(용강동)",
-      "status": "범위 밖 선행 고시",
-      "review_stage": "텍스트 1차",
-      "reason": "제2017-147호와 제2016-264호의 사업명·위치·면적·세대 규모가 이어져 동일 사업입니다. 최초승인일 2016-05-13은 기준기간 이전입니다.",
-      "evidence": [
-        {
-          "content_id": "00000000000000001489388197309000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001489388197309000.txt",
-          "lines": [
-            30,
-            51
-          ],
-          "excerpts": [
-            "국토교통부고시제2017-147호",
-            "2017년 3월 15일",
-            "경주용강1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
-            "승삼1길 34(용강동)",
-            "34,803.60㎡",
-            "1,210세대"
-          ]
-        },
-        {
-          "content_id": "00000000000000001463013736450000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001463013736450000.txt",
-          "lines": [
-            28,
-            51
-          ],
-          "excerpts": [
-            "국토교통부고시제2016-264호",
-            "2016년 5월 13일",
-            "경주용강1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
-            "34,803.60㎡",
-            "978세대",
-            "1,210세대"
-          ]
-        }
-      ],
-      "predecessor": null,
-      "cited_notice_no": "국토교통부고시 제2016-264호",
-      "basis": "기준기간 밖 최초승인 확인",
-      "comparisons": {
-        "사업면적㎡": {
-          "prior": 34803.6,
-          "current_before": 34803.6,
-          "current_after": 34803.6
-        },
-        "세대수": {
-          "prior_applied": 1210,
-          "current_before": 978,
-          "current_after": 1210
-        }
-      },
-      "candidates": [],
-      "cycle": 1,
-      "order": 1
+     "content_id": "00000000000000001489388197309000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001489388197309000.txt",
+     "lines": [
+      31,
+      31
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 변경승인(경주용강1)"
+     ]
     },
     {
-      "district": "경주용강1단지",
-      "content_id": "00000000000000001566889457092000",
-      "target_index": 0,
-      "notice_no": "국토교통부고시 제2019-448호",
-      "date": "2019-08-29",
-      "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001566889455907000&tocId=00000000000000001566889457092000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-448%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%B2%AD%EC%A3%BC%EC%82%B0%EB%82%A82-1%2C+%EA%B2%BD%EC%A3%BC%EC%9A%A9%EA%B0%951+%EB%8B%A8%EC%A7%80%3E%29",
-      "original_district": "경주용강1단지",
-      "original_block": "미기재",
-      "project_name": "경주용강1단지 공공주택건설사업 (영구임대증축 및 주거복지동)",
-      "project_id": "경주용강1단지|승삼1길34(용강동)|영구임대증축 및 주거복지동",
-      "event_type": "변경승인",
-      "location": "경상북도 경주시 승삼1길 34(용강동)",
-      "status": "연결",
-      "review_stage": "텍스트 1차",
-      "reason": "제2019-448호의 경주용강1단지 행은 동일 위치·면적 34,803.60㎡·1,210세대와 기간 2019.08→2020.01을 기재합니다. 제2017-147호의 변경 후 규모와 종료월 2019.08이 일치하여 직전 고시로 연결합니다.",
-      "evidence": [
-        {
-          "content_id": "00000000000000001566889457092000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001566889457092000.txt",
-          "lines": [
-            29,
-            59
-          ],
-          "excerpts": [
-            "국토교통부고시제2019-448호",
-            "2019년 8월 29일",
-            "경주용강1단지",
-            "승삼1길 34(용강동)",
-            "34,803.60",
-            "1,210세대",
-            "'16.05.∼'19.08.",
-            "'16.05.∼'20.01."
-          ]
-        },
-        {
-          "content_id": "00000000000000001489388197309000",
-          "source_type": "compiled_text",
-          "source_path": "data/pdf_text/00000000000000001489388197309000.txt",
-          "lines": [
-            30,
-            57
-          ],
-          "excerpts": [
-            "국토교통부고시제2017-147호",
-            "경주용강1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
-            "승삼1길 34(용강동)",
-            "34,803.60㎡",
-            "1,210세대"
-          ]
-        }
-      ],
-      "predecessor": {
-        "content_id": "00000000000000001489388197309000",
-        "notice_no": "국토교통부고시 제2017-147호",
-        "date": "2017-03-15",
-        "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001489388165846000&tocId=00000000000000001489388197309000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-147%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EC%A3%BC%EC%9A%A9%EA%B0%951%3E%29",
-        "district": "경주용강1단지",
-        "target_index": 0
-      },
-      "cited_notice_no": null,
-      "basis": "사업행별 위치·면적·세대수·기간 대조",
-      "comparisons": {
-        "사업면적㎡": {
-          "predecessor_applied": 34803.6,
-          "current_before": 34803.6,
-          "current_after": 34803.6
-        },
-        "세대수": {
-          "predecessor_applied": 1210,
-          "current_before": 1210,
-          "current_after": 1210
-        },
-        "사업기간 종료": {
-          "predecessor_applied": "2019-08",
-          "current_before": "2019-08",
-          "current_after": "2020-01"
-        }
-      },
-      "candidates": [],
-      "cycle": 1,
-      "order": 2
+     "content_id": "00000000000000001463013736450000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001463013736450000.txt",
+     "lines": [
+      29,
+      29
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(경주용강1)"
+     ]
     }
-  ]
+   ],
+   "predecessor": {
+    "content_id": "00000000000000001463013736450000",
+    "notice_no": "국토교통부고시 제2016-264호",
+    "date": "2016-05-13",
+    "district": "경주용강1단지",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "comparisons": {
+    "사업면적㎡": {
+     "prior": 34803.6,
+     "current_before": 34803.6,
+     "current_after": 34803.6
+    },
+    "세대수": {
+     "prior_applied": 1210,
+     "current_before": 978,
+     "current_after": 1210
+    }
+   },
+   "candidates": [],
+   "cycle": 1,
+   "order": 1,
+   "prior_cited": "국토교통부고시 제2016-264호",
+   "followup": null
+  },
+  {
+   "district": "경주용강1단지",
+   "content_id": "00000000000000001566889457092000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2019-448호",
+   "date": "2019-08-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001566889455907000&tocId=00000000000000001566889457092000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-448%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%B2%AD%EC%A3%BC%EC%82%B0%EB%82%A82-1%2C+%EA%B2%BD%EC%A3%BC%EC%9A%A9%EA%B0%951+%EB%8B%A8%EC%A7%80%3E%29",
+   "original_district": "경주용강1단지",
+   "original_block": "미기재",
+   "project_name": "경주용강1단지 공공주택건설사업 (영구임대증축 및 주거복지동)",
+   "project_id": "경주용강1단지|c0",
+   "event_type": "변경승인",
+   "location": "경상북도 경주시 승삼1길 34(용강동)",
+   "status": "연결",
+   "review_stage": "텍스트 1차",
+   "reason": "제2019-448호의 경주용강1단지 행은 동일 위치·면적 34,803.60㎡·1,210세대와 기간 2019.08→2020.01을 기재합니다. 제2017-147호의 변경 후 규모와 종료월 2019.08이 일치하여 직전 고시로 연결합니다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001566889457092000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001566889457092000.txt",
+     "lines": [
+      29,
+      59
+     ],
+     "excerpts": [
+      "국토교통부고시제2019-448호",
+      "2019년 8월 29일",
+      "경주용강1단지",
+      "승삼1길 34(용강동)",
+      "34,803.60",
+      "1,210세대",
+      "'16.05.∼'19.08.",
+      "'16.05.∼'20.01."
+     ]
+    },
+    {
+     "content_id": "00000000000000001489388197309000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001489388197309000.txt",
+     "lines": [
+      30,
+      57
+     ],
+     "excerpts": [
+      "국토교통부고시제2017-147호",
+      "경주용강1단지 공공주택건설사업(영구임대증축 및 주거복지동)",
+      "승삼1길 34(용강동)",
+      "34,803.60㎡",
+      "1,210세대"
+     ]
+    }
+   ],
+   "predecessor": {
+    "content_id": "00000000000000001489388197309000",
+    "notice_no": "국토교통부고시 제2017-147호",
+    "date": "2017-03-15",
+    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001489388165846000&tocId=00000000000000001489388197309000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-147%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B2%BD%EC%A3%BC%EC%9A%A9%EA%B0%951%3E%29",
+    "district": "경주용강1단지",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "사업행별 위치·면적·세대수·기간 대조",
+   "comparisons": {
+    "사업면적㎡": {
+     "predecessor_applied": 34803.6,
+     "current_before": 34803.6,
+     "current_after": 34803.6
+    },
+    "세대수": {
+     "predecessor_applied": 1210,
+     "current_before": 1210,
+     "current_after": 1210
+    },
+    "사업기간 종료": {
+     "predecessor_applied": "2019-08",
+     "current_before": "2019-08",
+     "current_after": "2020-01"
+    }
+   },
+   "candidates": [],
+   "cycle": 1,
+   "order": 2
+  }
+ ]
 }

@@ -1,42 +1,27 @@
 {
  "district": "의령동동",
- "notice_count": 1,
- "target_count": 1,
+ "notice_count": 2,
+ "target_count": 2,
  "records": [
   {
-   "content_id": "00000000000000001498090369223000",
-   "notice_no": "국토교통부고시 제2017-415호",
-   "date": "2017-06-23",
-   "event_type": "변경승인",
+   "content_id": "00000000000000001475137393558000",
+   "notice_no": "국토교통부고시 제2016-637호",
+   "date": "2016-10-04",
+   "event_type": "최초승인",
    "district_label": "의령동동",
    "block": "A-5BL",
-   "project_name": "의령동동 A-5BL 공공주택(행복주택) 건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001498090307130000&tocId=00000000000000001498090369223000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-415%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EB%A0%B9%EB%8F%99%EB%8F%99+A-5BL%3E%29",
+   "project_name": "의령동동(A-5BL)공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001475137353851000&tocId=00000000000000001475137393558000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-637%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EB%A0%B9%EB%8F%99%EB%8F%99%3E%29",
    "target_index": 0,
    "district": "의령동동",
    "project_id": "의령동동|A5",
-   "status": "범위 밖 선행 고시",
+   "status": "이력 시작",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2016-637",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-637호(2016.10.04)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
    "evidence": [
-    {
-     "content_id": "00000000000000001498090369223000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001498090369223000.txt",
-     "lines": [
-      46,
-      46
-     ],
-     "excerpts": [
-      "공공주택(행복주택)건설사업계획 변경 승인(의령동동 A-5BL)"
-     ]
-    },
     {
      "content_id": "00000000000000001475137393558000",
      "source_type": "compiled_text",
@@ -51,7 +36,64 @@
       "나. 사 업 면 적 : 13,545.00㎡"
      ]
     }
-   ]
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001498090369223000",
+   "notice_no": "국토교통부고시 제2017-415호",
+   "date": "2017-06-23",
+   "event_type": "변경승인",
+   "district_label": "의령동동",
+   "block": "A-5BL",
+   "project_name": "의령동동 A-5BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001498090307130000&tocId=00000000000000001498090369223000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-415%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EC%9D%98%EB%A0%B9%EB%8F%99%EB%8F%99+A-5BL%3E%29",
+   "target_index": 0,
+   "district": "의령동동",
+   "project_id": "의령동동|A5",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001475137393558000",
+    "notice_no": "국토교통부고시 제2016-637호",
+    "date": "2016-10-04",
+    "district": "의령동동",
+    "target_index": 0
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-637호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001498090369223000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001498090369223000.txt",
+     "lines": [
+      46,
+      46
+     ],
+     "excerpts": [
+      "                공공주택(행복주택)건설사업계획 변경 승인(의령동동 A-5BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001475137393558000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001475137393558000.txt",
+     "lines": [
+      25,
+      25
+     ],
+     "excerpts": [
+      "                     공공주택(행복주택) 건설사업계획 승인(의령동동)"
+     ]
+    }
+   ],
+   "prior_cited": "2016-637",
+   "review_flag": null
   }
  ]
 }

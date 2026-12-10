@@ -41,7 +41,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "최초승인"
   },
   {
    "content_id": "00000000000000001573433110453000",
@@ -112,7 +113,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "변경승인"
   },
   {
    "content_id": "00000000000000001576481870267000",
@@ -125,17 +127,23 @@
    "block": "A-3BL",
    "confirmed_block": "A-3BL",
    "project_name": "경산하양 A-3BL 공공주택건설사업 (행복주택)",
-   "project_id": "경산하양|A-3BL|행복주택 765세대",
+   "project_id": "경산하양|A3",
    "location": "좌 동",
-   "predecessor": null,
-   "cited_notice_no": "2016-636",
-   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
+   "predecessor": {
+    "content_id": "00000000000000001475137393472000",
+    "notice_no": "국토교통부고시 제2016-636호",
+    "date": "2016-10-04",
+    "district": "경산하양",
+    "target_index": 0
+   },
+   "cited_notice_no": null,
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
    "cycle": 1,
    "order": 1,
    "comparisons": {},
    "candidates": [],
-   "status": "범위 밖 선행 고시",
-   "reason": "전자관보 API로 찾은 기준 기간 이전 최초승인 2016-636호와 세대수 797·사업면적 17,932㎡가 기정 값과 일치한다.",
+   "status": "연결",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-636호를 목록에 추가해 연결한다.",
    "evidence": [
     {
      "content_id": "00000000000000001576481870267000",
@@ -143,11 +151,10 @@
      "source_path": "data/pdf_text/00000000000000001576481870267000.txt",
      "lines": [
       19,
-      34
+      19
      ],
      "excerpts": [
-      "공공주택건설 사업계획 변경승인(경산하양 A-3BL)",
-      "나. 사업면적(㎡)               17,932.00            17,135.73       감 796.27"
+      "공공주택건설 사업계획 변경승인(경산하양 A-3BL)"
      ]
     },
     {
@@ -156,17 +163,18 @@
      "source_path": "data/pdf_text/00000000000000001475137393472000.txt",
      "lines": [
       3,
-      14
+      3
      ],
      "excerpts": [
-      "공공주택(행복주택) 건설사업계획승인(경산하양 A-3BL)",
-      "나. 사 업 면 적 : 17,932.00㎡"
+      "공공주택(행복주택) 건설사업계획승인(경산하양 A-3BL)"
      ]
     }
    ],
    "review_stage": "텍스트 1차",
    "followup": null,
-   "review_flag": "2016-636호(2016-10-04 최초승인)와 세대수·사업면적 일치"
+   "review_flag": "2016-636호(2016-10-04 최초승인)와 세대수·사업면적 일치",
+   "event_type": "변경승인",
+   "prior_cited": "2016-636"
   },
   {
    "content_id": "00000000000000001594102342376000",
@@ -206,7 +214,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "최초승인"
   },
   {
    "content_id": "00000000000000001603690752265000",
@@ -232,7 +241,7 @@
    "cited_notice_no": null,
    "basis": "정리 텍스트의 사업명·블록·해당 행 및 비교값 대조",
    "cycle": 1,
-   "order": 4,
+   "order": 2,
    "comparisons": {
     "사업": {
      "current_block": "A-4BL",
@@ -276,7 +285,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001623396604496000",
@@ -302,7 +312,7 @@
    "cited_notice_no": null,
    "basis": "정리 텍스트의 사업명·블록·해당 행 및 비교값 대조",
    "cycle": 1,
-   "order": 5,
+   "order": 3,
    "comparisons": {
     "사업": {
      "current_block": "A-4BL",
@@ -345,7 +355,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001624954479477000",
@@ -358,7 +369,7 @@
    "block": "A-3BL",
    "confirmed_block": "A-3BL",
    "project_name": "경산하양 A-3BL 공공주택 건설사업(행복주택)",
-   "project_id": "경산하양|A-3BL|행복주택 765세대",
+   "project_id": "경산하양|A3",
    "location": "경상북도 경산시 하양읍 일원 (경산하양 택지개발사업지구 내 A-3BL)",
    "predecessor": {
     "content_id": "00000000000000001576481870267000",
@@ -371,7 +382,7 @@
    "cited_notice_no": null,
    "basis": "정리 텍스트의 사업명·블록·해당 행 및 비교값 대조",
    "cycle": 1,
-   "order": 6,
+   "order": 2,
    "comparisons": {
     "사업": {
      "current_block": "A-3BL",
@@ -415,7 +426,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "변경승인"
   },
   {
    "content_id": "I0000000000000001646282224414000",
@@ -441,7 +453,7 @@
    "cited_notice_no": null,
    "basis": "정리 텍스트의 사업명·블록·해당 행 및 비교값 대조",
    "cycle": 1,
-   "order": 7,
+   "order": 3,
    "comparisons": {
     "사업": {
      "current_block": "A-4BL",
@@ -484,7 +496,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "경미한 변경"
   },
   {
    "content_id": "I0000000000000001646727258228000",
@@ -497,7 +510,7 @@
    "block": "A-3BL",
    "confirmed_block": "A-3BL",
    "project_name": "경산하양 A-3BL 공공주택건설사업 (행복주택) (변경없음)",
-   "project_id": "경산하양|A-3BL|행복주택 765세대",
+   "project_id": "경산하양|A3",
    "location": "좌 동",
    "predecessor": {
     "content_id": "I0000000000000001624954479477000",
@@ -510,7 +523,7 @@
    "cited_notice_no": null,
    "basis": "정리 텍스트의 사업명·블록·해당 행 및 비교값 대조",
    "cycle": 1,
-   "order": 8,
+   "order": 2,
    "comparisons": {
     "사업": {
      "current_block": "A-3BL",
@@ -553,7 +566,8 @@
      ]
     }
    ],
-   "review_stage": "텍스트 1차"
+   "review_stage": "텍스트 1차",
+   "event_type": "경미한 변경"
   }
  ]
 }

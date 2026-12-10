@@ -1,8 +1,44 @@
 {
  "district": "판교창조경제밸리",
- "notice_count": 2,
- "target_count": 2,
+ "notice_count": 3,
+ "target_count": 3,
  "records": [
+  {
+   "content_id": "00000000000000001515142947382000",
+   "notice_no": "국토교통부고시 제2016-958호",
+   "date": "2016-12-28",
+   "event_type": "최초승인",
+   "district_label": "판교창조경제밸리",
+   "block": "A1BL",
+   "project_name": "판교창조경제밸리A1BL공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001489815648020000&tocId=00000000000000001515142947382000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-958%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%ED%8C%90%EA%B5%90%EC%B0%BD%EC%A1%B0%EA%B2%BD%EC%A0%9C%EB%B0%B8%EB%A6%AC+A1BL%3E%29",
+   "target_index": 0,
+   "district": "판교창조경제밸리",
+   "project_id": "판교창조경제밸리|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515142947382000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515142947382000.txt",
+     "lines": [
+      8,
+      23
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획승인 (판교창조경제밸리 A1BL)",
+      "오피스텔 1개동(오피스텔 77호, 9층), 업무시설 및 판매시설",
+      "나. 사 업 면 적 : 6,402.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001516091720494000",
    "notice_no": "국토교통부고시 제2018-39호",
@@ -15,15 +51,21 @@
    "target_index": 0,
    "district": "판교창조경제밸리",
    "project_id": "판교창조경제밸리|A1",
-   "status": "범위 밖 선행 고시",
-   "basis": "규칙 기반 자동 연결",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-958",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001515142947382000",
+    "notice_no": "국토교통부고시 제2016-958호",
+    "date": "2016-12-28",
+    "district": "판교창조경제밸리",
+    "target_index": 0
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-958호(2016.12.28)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-958호를 목록에 추가해 연결한다.",
    "evidence": [
     {
      "content_id": "00000000000000001516091720494000",
@@ -34,7 +76,7 @@
       6
      ],
      "excerpts": [
-      "공공주택(행복주택) 건설사업계획 변경승인 (판교창조경제밸리 A1BL)"
+      "              공공주택(행복주택) 건설사업계획 변경승인 (판교창조경제밸리 A1BL)"
      ]
     },
     {
@@ -43,14 +85,15 @@
      "source_path": "data/pdf_text/00000000000000001515142947382000.txt",
      "lines": [
       8,
-      19
+      8
      ],
      "excerpts": [
-      "공공주택(행복주택)건설사업계획승인 (판교창조경제밸리 A1BL)",
-      "나. 사 업 면 적 : 6,402.00㎡"
+      "                공공주택(행복주택)건설사업계획승인 (판교창조경제밸리 A1BL)"
      ]
     }
-   ]
+   ],
+   "prior_cited": "2016-958",
+   "review_flag": null
   },
   {
    "content_id": "00000000000000001587015974078000",

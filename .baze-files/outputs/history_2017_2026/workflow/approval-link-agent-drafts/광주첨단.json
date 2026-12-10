@@ -1,4 +1,117 @@
 {
  "district": "광주첨단",
- "records": []
+ "records": [
+  {
+   "content_id": "00000000000000001516091720621000",
+   "notice_no": "국토교통부고시 제2018-40호",
+   "date": "2018-01-18",
+   "event_type": "변경승인",
+   "district_label": "광주첨단",
+   "block": "H-1BL",
+   "project_name": "광주첨단 H-1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001516091717807000&tocId=00000000000000001516091720621000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-40%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B4%91%EC%A3%BC%EC%B2%A8%EB%8B%A8+H-1BL%3E%29",
+   "target_index": 0,
+   "district": "광주첨단",
+   "project_id": "광주첨단|H1",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001451273865597000",
+    "notice_no": "국토교통부고시 제2015-1007호",
+    "date": "2015-12-29",
+    "district": "광주첨단",
+    "target_index": 0
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-1007호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001516091720621000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001516091720621000.txt",
+     "lines": [
+      33,
+      33
+     ],
+     "excerpts": [
+      "              공공주택(행복주택) 건설사업계획 변경승인(광주첨단 H-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001451273865597000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273865597000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1007호(공공주택건설사업계획승인<광주첨단 H-1BL>) | 2015-12-29 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "review_flag": null,
+   "prior_cited": "2015-1007"
+  },
+  {
+   "content_id": "00000000000000001516665184862000",
+   "notice_no": "국토교통부고시 제2018-50호",
+   "date": "2018-01-24",
+   "event_type": "변경승인",
+   "district_label": "광주첨단",
+   "block": "H-2BL",
+   "project_name": "광주첨단 H-2BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001516665183720000&tocId=00000000000000001516665184862000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-50%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%B2%A8%EB%8B%A8+H-2BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "광주첨단",
+   "project_id": "광주첨단|H2",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001451273865597000",
+    "notice_no": "국토교통부고시 제2015-1007호",
+    "date": "2015-12-29",
+    "district": "광주첨단",
+    "target_index": 1
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-1007호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001516665184862000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001516665184862000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "                    공공주택(행복주택) 건설사업계획 변경승인(광주첨단 H-2BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001451273865597000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273865597000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1007호(공공주택건설사업계획승인<광주첨단 H-1BL>) | 2015-12-29 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "review_flag": "후보 3개 중 최근 고시 선택(2015-1007, 2015-1008, 2015-1009)",
+   "prior_cited": "2015-1007"
+  }
+ ]
 }

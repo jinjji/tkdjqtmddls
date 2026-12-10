@@ -1,7 +1,41 @@
 {
  "district": "과천지식정보타운",
- "target_count": 36,
+ "target_count": 37,
  "records": [
+  {
+   "content_id": "00000000000000001420767055381000",
+   "notice_no": "국토교통부고시 제2014-923호",
+   "date": "2015-01-12",
+   "event_type": "최초승인",
+   "district_label": "과천지식정보타운",
+   "block": "S10BL",
+   "project_name": "과천지식정보타운공공주택지구내S10BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001420766854968000&tocId=00000000000000001420767055381000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2014-923%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%29",
+   "target_index": 0,
+   "district": "과천지식정보타운",
+   "project_id": "과천지식정보타운|S10",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001420767055381000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001420767055381000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제18427호관보2015.1.12.(월요일)75◉국토교통부고시제2014-923호공공주택건설사업계획승인『공공주택건설등에관한특별법』제35조제1항의규정에의거과천지식정보타운공공주택지구내S10BL공공주택건설"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001483402400903000",
    "notice_no": "국토교통부고시 제2016-1044호",
@@ -50,15 +84,20 @@
    "target_index": 0,
    "district": "과천지식정보타운",
    "project_id": "과천지식정보타운|S10",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2014-923",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2014-923호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토교통부고시 제2014-923호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001420767055381000",
+    "notice_no": "국토교통부고시 제2014-923호",
+    "date": "2015-01-12",
+    "target_index": 0,
+    "district": "과천지식정보타운"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001501228295465000",
@@ -66,11 +105,22 @@
      "source_path": "data/pdf_text/00000000000000001501228295465000.txt",
      "lines": [
       3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(과천지식정보타운 S10BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001420767055381000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001420767055381000.txt",
+     "lines": [
+      4,
       4
      ],
      "excerpts": [
-      "공공주택건설사업계획 승인 취소(과천지식정보타운 S10BL)",
-      "국토교통부고시 제2014-923호(2015.01.12.)로 승인 고시된 과천지식정보타운 공공주택지구 내"
+      "제18427호관보2015.1.12.(월요일)75◉국토교통부고시제2014-923호공공주택건설사업계획승인『공공주택건설등에관한특별법』제35조제1항의규정에의거과천지식정보타운공공주택지구내S10BL공공주택건설"
      ]
     }
    ]

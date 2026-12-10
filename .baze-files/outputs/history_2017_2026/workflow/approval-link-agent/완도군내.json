@@ -1,0 +1,79 @@
+{
+ "district": "완도군내",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001450339312214000",
+   "notice_no": "국토교통부고시 제2015-957호",
+   "date": "2015-12-21",
+   "event_type": "최초승인",
+   "district_label": "완도군내",
+   "block": "",
+   "project_name": "완도군내지구공공주택건설사업(영구임대/국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001450339272926000&tocId=00000000000000001450339312214000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-957%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%99%84%EB%8F%84%EA%B5%B0%EB%82%B4%EC%A7%80%EA%B5%AC%3E%29",
+   "target_index": 0,
+   "district": "완도군내",
+   "project_id": "완도군내|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001450339312214000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001450339312214000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-957호(공공주택건설사업계획승인<완도군내지구>) | 2015-12-21 (2017년 이전 선행 고시, 목록 추가)",
+      "제18663호관보2015.12.21.(월요일)20연번소재지지번지목면적(㎡)소유자관계인비고공부상면적편입면적주소성명지분권리구분주소성명1군내리163전621621전남장성군북하면성암리737(주)이에스엔지니"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001519805356738000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2018-130호",
+   "date": "2018-03-05",
+   "event_type": "변경승인",
+   "block": "",
+   "evidence": [
+    {
+     "content_id": "00000000000000001519805356738000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001519805356738000.txt",
+     "lines": [
+      37,
+      37
+     ],
+     "excerpts": [
+      "                    공공주택 건설사업계획 변경승인(완도군내지구)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "완도군내|56738000",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "완도군내",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001519805354690000&tocId=00000000000000001519805356738000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-130%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%99%84%EB%8F%84%EA%B5%B0%EB%82%B4%EC%A7%80%EA%B5%AC%3E%29",
+   "district_label": "완도군내",
+   "project_name": "완도군내지구 공공주택건설사업"
+  }
+ ]
+}

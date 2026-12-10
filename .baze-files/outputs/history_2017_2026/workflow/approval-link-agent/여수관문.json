@@ -1,42 +1,27 @@
 {
  "district": "여수관문",
- "notice_count": 2,
- "target_count": 2,
+ "notice_count": 3,
+ "target_count": 3,
  "records": [
   {
-   "content_id": "00000000000000001517224251760000",
-   "notice_no": "국토교통부고시 제2018-63호",
-   "date": "2018-01-31",
-   "event_type": "변경승인",
+   "content_id": "00000000000000001482193148865000",
+   "notice_no": "국토교통부고시 제2016-898호",
+   "date": "2016-12-21",
+   "event_type": "최초승인",
    "district_label": "여수관문",
    "block": "A-1BL",
-   "project_name": "여수관문 A-1BL 공공주택(행복주택) 건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001517224250792000&tocId=00000000000000001517224251760000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-63%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%97%AC%EC%88%98%EA%B4%80%EB%AC%B8+A-1BL%E3%80%89%29",
+   "project_name": "여수관문A-1블럭공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001482193106492000&tocId=00000000000000001482193148865000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-898%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%97%AC%EC%88%98%EA%B4%80%EB%AC%B8+A-1BL%3E%29",
    "target_index": 0,
    "district": "여수관문",
    "project_id": "여수관문|A1",
-   "status": "범위 밖 선행 고시",
+   "status": "이력 시작",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2016-898",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-898호(2016.12.21)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
    "evidence": [
-    {
-     "content_id": "00000000000000001517224251760000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001517224251760000.txt",
-     "lines": [
-      31,
-      31
-     ],
-     "excerpts": [
-      "공공주택(행복주택) 건설사업계획 변경승인(여수관문 A-1BL)"
-     ]
-    },
     {
      "content_id": "00000000000000001482193148865000",
      "source_type": "compiled_text",
@@ -51,7 +36,64 @@
       "나. 사 업 면 적 : 3,097.00㎡"
      ]
     }
-   ]
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001517224251760000",
+   "notice_no": "국토교통부고시 제2018-63호",
+   "date": "2018-01-31",
+   "event_type": "변경승인",
+   "district_label": "여수관문",
+   "block": "A-1BL",
+   "project_name": "여수관문 A-1BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001517224250792000&tocId=00000000000000001517224251760000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-63%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%97%AC%EC%88%98%EA%B4%80%EB%AC%B8+A-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "여수관문",
+   "project_id": "여수관문|A1",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001482193148865000",
+    "notice_no": "국토교통부고시 제2016-898호",
+    "date": "2016-12-21",
+    "district": "여수관문",
+    "target_index": 0
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-898호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001517224251760000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001517224251760000.txt",
+     "lines": [
+      31,
+      31
+     ],
+     "excerpts": [
+      "             공공주택(행복주택) 건설사업계획 변경승인(여수관문 A-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001482193148865000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001482193148865000.txt",
+     "lines": [
+      3,
+      3
+     ],
+     "excerpts": [
+      "                    공공주택(행복주택) 건설사업계획 승인(여수관문 A-1BL)"
+     ]
+    }
+   ],
+   "prior_cited": "2016-898",
+   "review_flag": null
   },
   {
    "content_id": "00000000000000001590553197199000",
@@ -116,8 +158,8 @@
       131
      ],
      "excerpts": [
-      "여수관문 A-1BL                                                          도시형생활주택",
-      "일원                                           200세대) 및 부대복리시설 '20.06. '21.02.",
+      " 여수관문 A-1BL                                                          도시형생활주택",
+      "                    일원                                           200세대) 및 부대복리시설 '20.06. '21.02.",
       "공공주택(행복주택) 전라남도 여수시 관문동 251-2번지 일원 3,047.00          3,047.00    1개동(행복주택 200세대) 및"
      ]
     },
@@ -130,9 +172,9 @@
       59
      ],
      "excerpts": [
-      "공공주택(행복주택) 건설사업계획 변경승인(여수관문 A-1BL)",
-      "아. 사업규모                  (행복주택 200세대, 15층) /                  (행복주택 200세대, 15층) /                   -",
-      "나. 사업면적(㎡)                        3,097.00                             3,047.00            감) 50.00"
+      "             공공주택(행복주택) 건설사업계획 변경승인(여수관문 A-1BL)",
+      "   아. 사업규모                  (행복주택 200세대, 15층) /                  (행복주택 200세대, 15층) /                   -",
+      "   나. 사업면적(㎡)                        3,097.00                             3,047.00            감) 50.00"
      ]
     }
    ]

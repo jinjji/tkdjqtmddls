@@ -1,8 +1,42 @@
 {
  "district": "보령명천",
- "notice_count": 3,
- "target_count": 3,
+ "notice_count": 4,
+ "target_count": 4,
  "records": [
+  {
+   "content_id": "00000000000000001388117062311000",
+   "notice_no": "국토교통부고시 제2013-877호",
+   "date": "2013-12-30",
+   "event_type": "최초승인",
+   "district_label": "보령명천",
+   "block": "A-1BL",
+   "project_name": "보령명천택지개발사업지구내A-1BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001388117003873000&tocId=00000000000000001388117062311000&isTocOrder=N",
+   "target_index": 0,
+   "district": "보령명천",
+   "project_id": "보령명천|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001388117062311000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001388117062311000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제18171호(그2)관보2013.12.30.(월요일)5933.사업개요가.대지위치:부산광역시기장군정관면일원부산정관택지개발사업지구내A-1BL나.사업면적:75,038.90㎡다.대지면적:75,038.90㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001514538712020000",
    "notice_no": "국토교통부고시 제2017-974호",
@@ -15,15 +49,20 @@
    "target_index": 0,
    "district": "보령명천",
    "project_id": "보령명천|A1",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2013-877",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2013-877호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토교통부고시 제2013-877호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001388117062311000",
+    "notice_no": "국토교통부고시 제2013-877호",
+    "date": "2013-12-30",
+    "target_index": 0,
+    "district": "보령명천"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001514538712020000",
@@ -31,11 +70,22 @@
      "source_path": "data/pdf_text/00000000000000001514538712020000.txt",
      "lines": [
       3,
+      3
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인 취소(보령명천 택지개발 사업지구 내 A-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001388117062311000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001388117062311000.txt",
+     "lines": [
+      4,
       4
      ],
      "excerpts": [
-      "공공주택건설사업계획 승인 취소(보령명천 택지개발 사업지구 내 A-1BL)",
-      "국토해양부 고시 제2013-877호(2013.12.30.)로 승인 고시된 보령명천 택지개발 사업지구 내 A-1BL"
+      "제18171호(그2)관보2013.12.30.(월요일)5933.사업개요가.대지위치:부산광역시기장군정관면일원부산정관택지개발사업지구내A-1BL나.사업면적:75,038.90㎡다.대지면적:75,038.90㎡"
      ]
     }
    ]

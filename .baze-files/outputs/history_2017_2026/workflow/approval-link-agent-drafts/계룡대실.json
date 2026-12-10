@@ -1,0 +1,79 @@
+{
+ "district": "계룡대실",
+ "records": [
+  {
+   "content_id": "00000000000000001513825831359000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2017-792호",
+   "date": "2017-12-05",
+   "event_type": "변경승인",
+   "block": "4BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001513825831359000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513825831359000.txt",
+     "lines": [
+      19,
+      19
+     ],
+     "excerpts": [
+      "                    공공주택 건설사업계획 변경 승인(계룡대실 4BL)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "계룡대실|4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "계룡대실",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825828789000&tocId=00000000000000001513825831359000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-792%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%EA%B3%84%EB%A3%A1%EB%8C%80%EC%8B%A4+4BL%3E%29",
+   "district_label": "계룡대실도시개발지구",
+   "project_name": "계룡대실도시개발지구 4BL 공공주택건설사업"
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "block": "4BL",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      222,
+      222
+     ],
+     "excerpts": [
+      " 계룡대실 4BL                                                        아파트 8개동(국민임대"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "계룡대실|4BL",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "계룡대실",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "district_label": "계룡대실",
+   "project_name": "계룡대실 4BL 공공주택(국민임대, 영구임대) 건설사업"
+  }
+ ]
+}

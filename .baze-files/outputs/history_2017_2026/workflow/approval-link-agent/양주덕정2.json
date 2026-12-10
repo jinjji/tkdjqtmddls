@@ -1,8 +1,43 @@
 {
  "district": "양주덕정2",
- "notice_count": 4,
- "target_count": 4,
+ "notice_count": 5,
+ "target_count": 5,
  "records": [
+  {
+   "content_id": "00000000000000001450311110454000",
+   "notice_no": "국토교통부고시 제2015-958호",
+   "date": "2015-12-18",
+   "event_type": "최초승인",
+   "district_label": "양주덕정2",
+   "block": "5BL",
+   "project_name": "양주덕정2지구공공주택(행복주택등)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001450311074795000&tocId=00000000000000001450311110454000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-958%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%3E%29",
+   "target_index": 0,
+   "district": "양주덕정2",
+   "project_id": "양주덕정2|5",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001450311110454000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001450311110454000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-958호(공공주택<행복주택 등>건설사업계획승인<양주덕정2>) | 2015-12-18 (2017년 이전 선행 고시, 목록 추가)",
+      "제18662호관보2015.12.18.(금요일)966.건축물의용도변경으로완료되는개발사업으로서포장공사등경미한토지개발비용의지출이있는경우에는제3조에따른단위면적당표준비용중해당지역산지외단위면적당표준비용단가의4"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001483063924728000",
    "notice_no": "국토교통부고시 제2016-1067호",
@@ -34,7 +69,7 @@
       30
      ],
      "excerpts": [
-      "공공주택(행복주택 등)건설사업계획(변경)승인 및 지형도면고시(양주덕정2)",
+      "           공공주택(행복주택 등)건설사업계획(변경)승인 및 지형도면고시(양주덕정2)",
       "◉국토교통부고시제2016-1067호"
      ]
     }
@@ -45,12 +80,12 @@
    "content_id": "00000000000000001500443010920000",
    "target_index": 0,
    "district": "양주덕정2",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "cycle": 1,
    "order": 0,
-   "reason": "본문이 기준 기간 이전 고시 2015-958호를 인용한다. 본문이 범위 밖 2015-958 승인을 인용하는 지형도면 고시",
-   "basis": "건별 판단(값이 대부분 비슷하면 연결·표시, 사용자 지시)",
-   "cited_notice_no": "2015-958",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2015-958호를 목록에 추가해 연결한다.",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "cited_notice_no": null,
    "followup": null,
    "candidates": [],
    "evidence": [
@@ -72,19 +107,15 @@
      ]
     },
     {
-     "content_id": "00000000000000001483063924728000",
+     "content_id": "00000000000000001450311110454000",
      "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001483063924728000.txt",
+     "source_path": "data/pdf_text_supplement/00000000000000001450311110454000.txt",
      "lines": [
-      29,
-      48
+      1,
+      1
      ],
      "excerpts": [
-      "◉국토교통부고시제2016-1067호",
-      "           공공주택(행복주택 등)건설사업계획(변경)승인 및 지형도면고시(양주덕정2)",
-      "     다. 대 지 면 적 : 13,871.00㎡ (도로기부채납면적: 155.70㎡)",
-      "     라. 연 면 적 : 32,047.72㎡",
-      "     마. 사 업 규 모 : 아파트 3개동(행복주택 214세대, 공공분양 149세대, 20층) 및 부대 복리시설"
+      "[보충 본문] 국토교통부고시제2015-958호(공공주택<행복주택 등>건설사업계획승인<양주덕정2>) | 2015-12-18 (2017년 이전 선행 고시, 목록 추가)"
      ]
     }
    ],
@@ -94,12 +125,19 @@
    "prior_hold_reason": "2017-489는 본문 최상단이 범위 밖 2015-958 승인(관보 2015.12.18.)을 인용하고, 이 고시는 그 승인 내용의 지형도면 고시다. 카드의 '최초승인'은 신규 승인이 아니다. 그러나 기준 기간 내 같은 지구·블록 승인 고시 2016-1067(2017.01.02)이 있고 세대·대지·연면적이 달라 선행 관계를 정할 수 없어 범위 밖 선행 고시로 단정하지 않는다.",
    "prior_hold_followup": "2015-958 원문과 2016-1067 원문을 대조해 371세대 값의 출처와 2016-1067과의 관계를 확인. 확인 전까지 회차는 열린 상태로 두고 2017-1025 연결 판단을 보류.",
    "review_flag": "본문이 범위 밖 2015-958 승인을 인용하는 지형도면 고시",
-   "project_id": "양주덕정2|5BL",
-   "predecessor": null,
+   "project_id": "양주덕정2|5",
+   "predecessor": {
+    "content_id": "00000000000000001450311110454000",
+    "notice_no": "국토교통부고시 제2015-958호",
+    "date": "2015-12-18",
+    "district": "양주덕정2",
+    "target_index": 0
+   },
    "block": "5BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001500442968570000&tocId=00000000000000001500443010920000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-489%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%3E%EC%97%90+%EB%94%B0%EB%A5%B8%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
    "district_label": "양주덕정2지구",
-   "project_name": "양주덕정2지구 공공주택(행복주택 등)건설사업"
+   "project_name": "양주덕정2지구 공공주택(행복주택 등)건설사업",
+   "prior_cited": "2015-958"
   },
   {
    "content_id": "00000000000000001515399581029000",
@@ -162,7 +200,7 @@
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399581029000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-1025%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%E3%80%88%EC%96%91%EC%A3%BC%EB%8D%95%EC%A0%952%E3%80%89%29",
    "district_label": "양주덕정2",
    "project_name": "양주덕정2지구 행복주택 건설사업",
-   "project_id": "양주덕정2|5BL"
+   "project_id": "양주덕정2|5"
   },
   {
    "content_id": "00000000000000001590553197199000",
@@ -255,7 +293,7 @@
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "양주덕정2",
    "project_name": "양주덕정2 5BL 공공주택(행복주택) 건설사업",
-   "project_id": "양주덕정2|5BL"
+   "project_id": "양주덕정2|5"
   }
  ]
 }

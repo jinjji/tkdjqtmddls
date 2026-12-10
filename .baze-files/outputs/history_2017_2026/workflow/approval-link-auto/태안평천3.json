@@ -1,7 +1,45 @@
 {
  "district": "태안평천3",
- "target_count": 4,
+ "target_count": 5,
  "records": [
+  {
+   "content_id": "00000000000000001396919349287000",
+   "notice_no": "국토교통부고시 제2014-178호",
+   "date": "2014-04-09",
+   "event_type": "변경승인",
+   "district_label": "태안 평천3",
+   "block": "",
+   "project_name": "국토교통부고시제2014-178호(주택건설사업계획 변경승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001396919244598000&tocId=00000000000000001396919349287000&isTocOrder=N",
+   "target_index": 0,
+   "district": "태안평천3",
+   "project_id": "태안평천3|c0",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001396919349287000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001396919349287000.txt",
+     "lines": [
+      1,
+      8
+     ],
+     "excerpts": [
+      "제18241호관보2014.4.9.(수요일)29사업명칭소재지사업면적(㎡)대지면적(㎡)사업규모사업시행기간화성봉담2지구내A-2BL공공주택건설사업경기도화성시봉담읍상리,수영리,동화리일원화성봉담2공공주택지구내",
+      "[보충 본문] 국토교통부고시제2014-178호(주택건설사업계획 변경승인) | 2014-04-09 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  },
   {
    "content_id": "00000000000000001498442854968000",
    "notice_no": "국토교통부고시 제2017-424호",
@@ -14,15 +52,21 @@
    "target_index": 0,
    "district": "태안평천3",
    "project_id": "태안평천3|c0",
-   "status": "범위 밖 선행 고시",
-   "basis": "규칙 기반 자동 연결",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2014-178",
-   "predecessor": null,
+   "order": 2,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001396919349287000",
+    "notice_no": "국토교통부고시 제2014-178호",
+    "date": "2014-04-09",
+    "district": "태안평천3",
+    "target_index": 0
+   },
    "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2014-178호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2014-178호를 목록에 추가해 연결한다.",
    "evidence": [
     {
      "content_id": "00000000000000001498442854968000",
@@ -30,14 +74,26 @@
      "source_path": "data/pdf_text/00000000000000001498442854968000.txt",
      "lines": [
       3,
-      5
+      3
      ],
      "excerpts": [
-      "국민임대주택건설사업계획 승인 취소(태안 평천3지구)",
-      "고시 제2014-178호(2014.4.9.)로 승인 고시한 태안 평천3지구 국민임대주택건설사업계획에 대해 승인"
+      "국민임대주택건설사업계획 승인 취소(태안 평천3지구)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001396919349287000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001396919349287000.txt",
+     "lines": [
+      8,
+      8
+     ],
+     "excerpts": [
+      "제18241호관보2014.4.9.(수요일)29사업명칭소재지사업면적(㎡)대지면적(㎡)사업규모사업시행기간화성봉담2지구내A-2BL공공주택건설사업경기도화성시봉담읍상리,수영리,동화리일원화성봉담2공공주택지구내"
      ]
     }
-   ]
+   ],
+   "prior_cited": "2014-178"
   },
   {
    "content_id": "00000000000000001498442855127000",
@@ -50,7 +106,7 @@
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001498442815484000&tocId=00000000000000001498442855127000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-425%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%3C%EC%B6%A9%EB%82%A8%EA%B6%8C+%ED%83%9C%EC%95%88%ED%8F%89%EC%B2%9C3%3E%29",
    "target_index": 0,
    "district": "태안평천3",
-   "project_id": "태안평천3|c0",
+   "project_id": "태안평천3|c1",
    "status": "이력 시작",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
@@ -86,7 +142,7 @@
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782634000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-988%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B6%A9%EB%82%A8%EA%B6%8C+%ED%83%9C%EC%95%88%ED%8F%89%EC%B2%9C3%29",
    "target_index": 0,
    "district": "태안평천3",
-   "project_id": "태안평천3|c0",
+   "project_id": "태안평천3|c1",
    "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
@@ -170,7 +226,7 @@
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001661834604031000&tocId=I0000000000000001661754944422000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%B6%A9%EB%82%A8%EA%B6%8C+%ED%83%9C%EC%95%88%ED%8F%89%EC%B2%9C3%29",
    "target_index": 0,
    "district": "태안평천3",
-   "project_id": "태안평천3|c0",
+   "project_id": "태안평천3|c1",
    "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,

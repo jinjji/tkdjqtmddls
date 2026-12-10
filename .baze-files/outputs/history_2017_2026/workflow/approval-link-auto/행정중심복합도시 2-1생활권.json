@@ -1,16 +1,16 @@
 {
  "district": "행정중심복합도시 2-1생활권",
- "target_count": 3,
+ "target_count": 4,
  "records": [
   {
-   "content_id": "00000000000000001557305115412000",
-   "notice_no": "국토교통부고시 제2019-216호",
-   "date": "2019-05-10",
+   "content_id": "00000000000000001480486686922000",
+   "notice_no": "국토교통부고시 제2016-791호",
+   "date": "2016-12-01",
    "event_type": "변경승인",
    "district_label": "행정중심복합도시 2-1생활권",
    "block": "M5BL",
-   "project_name": "행정중심복합도시 2-1생활권 M5BL 공공주택건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001557305114674000&tocId=00000000000000001557305115412000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-216%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+2-1%EC%83%9D%ED%99%9C%EA%B6%8C+M5BL%E3%80%89%29",
+   "project_name": "행정중심복합도시2-1생활권M5BL공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001480486626019000&tocId=00000000000000001480486686922000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-791%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C2-1%EC%83%9D%ED%99%9C%EA%B6%8C+M5BL%3E%29",
    "target_index": 0,
    "district": "행정중심복합도시 2-1생활권",
    "project_id": "행정중심복합도시 2-1생활권|M5",
@@ -19,39 +19,26 @@
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-791",
+   "cited_notice_no": null,
    "predecessor": null,
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-791호(2016.12.01)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
    "evidence": [
-    {
-     "content_id": "00000000000000001557305115412000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001557305115412000.txt",
-     "lines": [
-      25,
-      25
-     ],
-     "excerpts": [
-      "공공주택건설사업계획 변경 승인(행정중심복합도시 2-1생활권 M5BL)"
-     ]
-    },
     {
      "content_id": "00000000000000001480486686922000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text/00000000000000001480486686922000.txt",
      "lines": [
-      26,
-      50
+      25,
+      26
      ],
      "excerpts": [
       "공공주택 건설사업계획변경승인(행정중심복합도시 2-1생활권 M5BL)",
-      "마. 사 업 규 모          아파트 17개동 (1,652세대,      아파트 15개동 (1,258세대, 감 394세대",
-      "나. 사 업 면 적(㎡)             90,057.00                 73,557.00     감 16,500.00",
-      "다. 대 지 면 적(㎡) 89,345.94(기부체납 711.06)       72,616.43(기부체납 940.57) 감 16,729.51"
+      "◉국토교통부고시제2016-791호"
      ]
     }
-   ]
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
   }
  ],
  "unresolved": [
@@ -64,6 +51,11 @@
    "content_id": "00000000000000001515144558257000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001557305115412000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 3, 충돌 1) 또는 선행 인용 없음"
   }
  ]
 }

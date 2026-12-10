@@ -1,41 +1,63 @@
 {
  "district": "화성봉담2",
- "target_count": 10,
+ "target_count": 13,
  "records": [
   {
-   "content_id": "00000000000000001488885965153000",
-   "notice_no": "국토교통부고시 제2017-119호",
-   "date": "2017-03-09",
+   "content_id": "00000000000000001319095784750000",
+   "notice_no": "국토해양부고시 제2010-660호",
+   "date": "2010-09-27",
    "event_type": "변경승인",
    "district_label": "화성봉담2",
-   "block": "A-6BL",
-   "project_name": "화성봉담2 A-6BL 공공주택(행복주택)건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001488885927946000&tocId=00000000000000001488885965153000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-119%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+A-6BL%3E%29",
+   "block": "A-1BL",
+   "project_name": "국토해양부고시제2010-660호(국민임대주택건설사업계획 및 보금자리주택 건설사업계획 변경승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319095775114000&tocId=00000000000000001319095784750000&isTocOrder=N",
    "target_index": 0,
    "district": "화성봉담2",
-   "project_id": "화성봉담2|A6",
+   "project_id": "화성봉담2|A1",
    "status": "범위 밖 선행 고시",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-56",
+   "cited_notice_no": "2010-81",
    "predecessor": null,
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-56호(2016.02.18)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-81호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
-     "content_id": "00000000000000001488885965153000",
+     "content_id": "00000000000000001319095784750000",
      "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001488885965153000.txt",
+     "source_path": "data/pdf_text_supplement/00000000000000001319095784750000.txt",
      "lines": [
-      37,
-      37
+      4,
+      10
      ],
      "excerpts": [
-      "공공주택(행복주택)건설사업계획 변경승인(화성봉담2 A-6BL)"
+      "제17348호관보2010.9.27.(월요일)281사업명칭소재지사업면적(㎡)대지면적(㎡)사업규모사업시행기간공주월송A-2BL국민임대주택건설사업충청남도공주시금흥동,월송동일원공주월송국민임대주택단지내A-2B",
+      "제17348호관보2010.9.27.(월요일)2843.변경사항:가.사업기간조정.나.상위계획변경에따른사업명변경.끝.◉대전지방국토관리청고시제2010-358호하천점용허가하천법제33조제6항과같은법시행령제38"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001455669649010000",
+   "notice_no": "국토교통부고시 제2016-56호",
+   "date": "2016-02-18",
+   "event_type": "최초승인",
+   "district_label": "화성봉담2",
+   "block": "A-6BL",
+   "project_name": "화성봉담2공공주택지구내A-6BL공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001455669615982000&tocId=00000000000000001455669649010000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-56%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+A-6BL%3E%29",
+   "target_index": 0,
+   "district": "화성봉담2",
+   "project_id": "화성봉담2|A6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
     {
      "content_id": "00000000000000001455669649010000",
      "source_type": "compiled_text",
@@ -50,41 +72,89 @@
       "나. 사 업 면 적 : 15,939.00㎡"
      ]
     }
-   ]
+   ],
+   "predecessor": null
   },
   {
-   "content_id": "00000000000000001514855170696000",
-   "notice_no": "국토교통부고시 제2017-962호",
-   "date": "2018-01-03",
-   "event_type": "승인취소",
+   "content_id": "00000000000000001488885965153000",
+   "notice_no": "국토교통부고시 제2017-119호",
+   "date": "2017-03-09",
+   "event_type": "변경승인",
    "district_label": "화성봉담2",
-   "block": "C-3BL",
-   "project_name": "화성봉담2 보금자리주택지구 내 C-3BL 보금자리주택건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855170696000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-962%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%E3%80%88%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+C-3BL%E3%80%89%29",
+   "block": "A-6BL",
+   "project_name": "화성봉담2 A-6BL 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001488885927946000&tocId=00000000000000001488885965153000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-119%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B4%89%EB%8B%B42+A-6BL%3E%29",
    "target_index": 0,
    "district": "화성봉담2",
-   "project_id": "화성봉담2|C3",
-   "status": "범위 밖 선행 고시",
+   "project_id": "화성봉담2|A6",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2009-1378",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 602.0,
+     "current_before": 602.0,
+     "current_after": 602.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15939.0,
+     "current_before": 15939.0,
+     "current_after": 15939.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15939.0,
+     "current_before": 15939.0,
+     "current_after": 15939.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 34322.8,
+     "current_before": 34322.8,
+     "current_after": 35418.48
+    }
+   },
    "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2009-1378호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001455669649010000",
+    "notice_no": "국토교통부고시 제2016-56호",
+    "date": "2016-02-18",
+    "target_index": 0,
+    "district": "화성봉담2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
-     "content_id": "00000000000000001514855170696000",
+     "content_id": "00000000000000001488885965153000",
      "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001514855170696000.txt",
+     "source_path": "data/pdf_text/00000000000000001488885965153000.txt",
      "lines": [
-      17,
+      37,
+      57
+     ],
+     "excerpts": [
+      "공공주택(행복주택)건설사업계획 변경승인(화성봉담2 A-6BL)",
+      "마. 사 업 규 모   (행복주택 602세대, 17∼24층) 및 (행복주택 602세대, 18∼21층) 및",
+      "나. 사 업 면 적          15,939.00㎡                좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001455669649010000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001455669649010000.txt",
+     "lines": [
+      3,
       18
      ],
      "excerpts": [
-      "공공주택건설사업계획 승인취소(화성봉담2 C-3BL)",
-      "국토해양부 고시 제2009-1378호(‘10.01.05)호로 승인 고시한 화성봉담2 보금자리주택지구 내 C-3BL"
+      "공공주택(행복주택)건설사업계획승인(화성봉담2 A-6BL)",
+      "마. 사 업 규 모 : 아파트 3개동(행복주택 602세대, 17∼24층) 및 부대 복리시설",
+      "나. 사 업 면 적 : 15,939.00㎡"
      ]
     }
    ]
@@ -137,15 +207,20 @@
    "target_index": 0,
    "district": "화성봉담2",
    "project_id": "화성봉담2|A1",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2010-660",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-660호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "order": 2,
+   "cited_notice_no": "국토해양부고시 제2010-660호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319095784750000",
+    "notice_no": "국토해양부고시 제2010-660호",
+    "date": "2010-09-27",
+    "target_index": 0,
+    "district": "화성봉담2"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001573433109952000",
@@ -153,11 +228,22 @@
      "source_path": "data/pdf_text/00000000000000001573433109952000.txt",
      "lines": [
       30,
-      31
+      30
      ],
      "excerpts": [
-      "공공주택(보금자리)건설 사업계획 승인 취소(화성봉담2 A-1BL)",
-      "국토해양부고시 제2010-660호(2010.09.27)로 승인(변경) 고시된 화성봉담2 택지개발사업지구 내"
+      "공공주택(보금자리)건설 사업계획 승인 취소(화성봉담2 A-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319095784750000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319095784750000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17348호관보2010.9.27.(월요일)281사업명칭소재지사업면적(㎡)대지면적(㎡)사업규모사업시행기간공주월송A-2BL국민임대주택건설사업충청남도공주시금흥동,월송동일원공주월송국민임대주택단지내A-2B"
      ]
     }
    ]
@@ -369,6 +455,11 @@
  ],
  "unresolved": [
   {
+   "content_id": "00000000000000001319091638689000",
+   "target_index": 0,
+   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
+  },
+  {
    "content_id": "00000000000000001490917226322000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
@@ -382,6 +473,11 @@
    "content_id": "00000000000000001495091642954000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
+  },
+  {
+   "content_id": "00000000000000001514855170696000",
+   "target_index": 0,
+   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
   }
  ]
 }

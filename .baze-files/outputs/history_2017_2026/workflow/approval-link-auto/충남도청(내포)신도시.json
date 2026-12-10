@@ -1,7 +1,145 @@
 {
  "district": "충남도청(내포)신도시",
- "target_count": 22,
+ "target_count": 26,
  "records": [
+  {
+   "content_id": "00000000000000001325470132827000",
+   "notice_no": "국토해양부고시 제2011-918호",
+   "date": "2012-01-03",
+   "event_type": "최초승인",
+   "district_label": "충남도청(내포)신도시",
+   "block": "RH11BL",
+   "project_name": "충남도청(내포)신도시내RH-11BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001325470091352000&tocId=00000000000000001325470132827000&isTocOrder=N",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RH11",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001325470132827000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132827000.txt",
+     "lines": [
+      4,
+      6
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)162규격명칭규격번호구 분일자전기기관차 모니터장치Monitor Equipment for ElectricLocomotiveKRSOS0001-11(R)개정201",
+      "제17671호관보2012.1.3.(화요일)1631.사 업 명 :충남도청(내포)신도시 내 RH-11BL보금자리주택건설사업2.사업시행자가.시행자의 명칭 및 대표자 성명 :한국토지주택공사 사장 이지송나."
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001325470132839000",
+   "notice_no": "국토해양부고시 제2011-919호",
+   "date": "2012-01-03",
+   "event_type": "최초승인",
+   "district_label": "충남도청(내포)",
+   "block": "RH-12BL",
+   "project_name": "충남도청(내포)신도시내RH-12BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001325470091352000&tocId=00000000000000001325470132839000&isTocOrder=N",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RH12",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001325470132839000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132839000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)1631.사 업 명 :충남도청(내포)신도시 내 RH-11BL보금자리주택건설사업2.사업시행자가.시행자의 명칭 및 대표자 성명 :한국토지주택공사 사장 이지송나."
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001325470132851000",
+   "notice_no": "국토해양부고시 제2011-920호",
+   "date": "2012-01-03",
+   "event_type": "최초승인",
+   "district_label": "충남도청(내포)",
+   "block": "RM-13BL",
+   "project_name": "충남도청(내포)신도시내RM-13BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001325470091352000&tocId=00000000000000001325470132851000&isTocOrder=N",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RM13",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001325470132851000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132851000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)1646.기 타:관계 도서는 국토해양부 공공주택건설본부 공공주택개발과,충청남도 건축도시과 홍성군 도시건축과 및 한국토지주택공사 대전충남지역본부(Tel:042"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001451273865515000",
+   "notice_no": "국토교통부고시 제2015-1004호",
+   "date": "2015-12-29",
+   "event_type": "최초승인",
+   "district_label": "충남도청(내포)",
+   "block": "RH10BL",
+   "project_name": "충남도청(내포)신도시개발사업지구내RH10BL공공주택(행복주택,국민임대)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001451273812511000&tocId=00000000000000001451273865515000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-1004%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%2C+%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EC%B6%A9%EB%82%A8%EB%8F%84%EC%B2%AD%28%EB%82%B4%ED%8F%AC%29RH10BL%3E%29",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RH10",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001451273865515000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273865515000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1004호(공공주택<행복주택, 국민임대>건설사업계획승인<충남도청(내포)RH10BL>) | 2015-12-29 (2017년 이전 선행 고시, 목록 추가)",
+      "제18668호관보2015.12.29.(화요일)467◉국토교통부고시제2015-1004호공공주택(행복주택,국민임대)건설사업계획승인(충남도청(내포)RH10BL)『공공주택건설등에관한특별법』제35조제1항의규"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001546560841989000",
    "notice_no": "국토교통부고시 제2018-985호",
@@ -14,15 +152,20 @@
    "target_index": 0,
    "district": "충남도청(내포)신도시",
    "project_id": "충남도청(내포)신도시|RH10",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2015-1004",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-1004호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토교통부고시 제2015-1004호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001451273865515000",
+    "notice_no": "국토교통부고시 제2015-1004호",
+    "date": "2015-12-29",
+    "target_index": 0,
+    "district": "충남도청(내포)신도시"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001546560841989000",
@@ -30,11 +173,22 @@
      "source_path": "data/pdf_text/00000000000000001546560841989000.txt",
      "lines": [
       11,
-      17
+      11
      ],
      "excerpts": [
-      "6. 기    타 : 관계 도서는 충남도청 건축도시과, 아산시청 주택과 및 한국토지주택공사 대전충남지역본",
-      "국토교통부고시 제2015-1004호(2015.12.29.)로 승인 고시된 충남도청이전신도시 개발예정지구 내"
+      "6. 기    타 : 관계 도서는 충남도청 건축도시과, 아산시청 주택과 및 한국토지주택공사 대전충남지역본"
+     ]
+    },
+    {
+     "content_id": "00000000000000001451273865515000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001451273865515000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-1004호(공공주택<행복주택, 국민임대>건설사업계획승인<충남도청(내포)RH10BL>) | 2015-12-29 (2017년 이전 선행 고시, 목록 추가)"
      ]
     }
    ]
@@ -158,15 +312,20 @@
    "target_index": 0,
    "district": "충남도청(내포)신도시",
    "project_id": "충남도청(내포)신도시|RH11",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2011-918",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-918호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토해양부고시 제2011-918호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001325470132827000",
+    "notice_no": "국토해양부고시 제2011-918호",
+    "date": "2012-01-03",
+    "target_index": 0,
+    "district": "충남도청(내포)신도시"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001577753807334000",
@@ -174,11 +333,186 @@
      "source_path": "data/pdf_text/00000000000000001577753807334000.txt",
      "lines": [
       35,
-      36
+      35
      ],
      "excerpts": [
-      "보금자리 주택건설 사업계획 승인 취소(충남도청 RH11BL)",
-      "국토해양부고시 제2011-918호(2011.12.29)로 승인 고시된 충남도청(내포)신도시 지구 내 RH11BL(국"
+      "보금자리 주택건설 사업계획 승인 취소(충남도청 RH11BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001325470132827000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132827000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)162규격명칭규격번호구 분일자전기기관차 모니터장치Monitor Equipment for ElectricLocomotiveKRSOS0001-11(R)개정201"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "충남도청(내포)",
+   "block": "RH-12BL",
+   "project_name": "충남도청(내포) RH-12BL 공공주택(국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RH12",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 2148.0,
+     "current_before": 2148.0,
+     "current_after": 2148.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 93472.0,
+     "current_before": 93472.0,
+     "current_after": 93472.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 93472.0,
+     "current_before": 93472.0,
+     "current_after": 93472.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 168600.64,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001325470132839000",
+    "notice_no": "국토해양부고시 제2011-919호",
+    "date": "2012-01-03",
+    "target_index": 0,
+    "district": "충남도청(내포)신도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      186,
+      189
+     ],
+     "excerpts": [
+      "충남도청(내포)",
+      "공공주택(국민임대)    충남도청(내포)신도시 내 RH-12BL                            2,148세대) 및 부대복리시설 '20.08. '24.11.",
+      "93,472.00      93,472.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001325470132839000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132839000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)1631.사 업 명 :충남도청(내포)신도시 내 RH-11BL보금자리주택건설사업2.사업시행자가.시행자의 명칭 및 대표자 성명 :한국토지주택공사 사장 이지송나."
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "event_type": "변경승인",
+   "district_label": "충남도청(내포)",
+   "block": "RM-13BL",
+   "project_name": "충남도청(내포) RM-13BL 공공주택(국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 1,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RM13",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1224.0,
+     "current_before": 1224.0,
+     "current_after": 1224.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 66555.0,
+     "current_before": 66555.0,
+     "current_after": 66555.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 66555.0,
+     "current_before": 66555.0,
+     "current_after": 66555.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 96821.28,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001325470132851000",
+    "notice_no": "국토해양부고시 제2011-920호",
+    "date": "2012-01-03",
+    "target_index": 0,
+    "district": "충남도청(내포)신도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      186,
+      194
+     ],
+     "excerpts": [
+      "충남도청(내포)",
+      "공공주택(국민임대)    충남도청(내포)신도시 내 RM-13BL                            1,224세대) 및 부대복리시설 '20.05. '24.11.",
+      "66,555.00      66,555.00"
+     ]
+    },
+    {
+     "content_id": "00000000000000001325470132851000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132851000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)1646.기 타:관계 도서는 국토해양부 공공주택건설본부 공공주택개발과,충청남도 건축도시과 홍성군 도시건축과 및 한국토지주택공사 대전충남지역본부(Tel:042"
      ]
     }
    ]
@@ -384,22 +718,238 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001684716438591000",
+   "notice_no": "국토교통부고시 제2023-255호",
+   "date": "2023-05-25",
+   "event_type": "승인취소",
+   "district_label": "충남도청(내포)",
+   "block": "RM-13BL",
+   "project_name": "충남도청(내포) RM-13BL 공공주택(국민임대) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001684818235018000&tocId=I0000000000000001684716438591000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-255%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%B6%A9%EB%82%A8%EB%8F%84%EC%B2%AD%28%EB%82%B4%ED%8F%AC%29+RM-13BL%29%29",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RM13",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": "국토해양부고시 제2011-920호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001590553197199000",
+    "notice_no": "국토교통부고시 제2020-410호",
+    "date": "2020-05-29",
+    "target_index": 1,
+    "district": "충남도청(내포)신도시"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001684716438591000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001684716438591000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토해양부고시 제2011-920호(2012.1.3)로 승인 고시된          충남도청(내포) RM-13BL 공공주택"
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      186,
+      186
+     ],
+     "excerpts": [
+      "충남도청(내포)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703477706237000",
+   "notice_no": "국토교통부고시 제2023-896호",
+   "date": "2023-12-29",
+   "event_type": "승인취소",
+   "district_label": "충남도청(내포) 신도시",
+   "block": "RH12BL",
+   "project_name": "충남도청(내포) 신도시 내 RH-12BL 보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703477706237000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-896%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%B6%A9%EB%82%A8%EB%8F%84%EC%B2%AD%28%EB%82%B4%ED%8F%AC%29+%EC%8B%A0%EB%8F%84%EC%8B%9C+RH12BL%29%29",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RH12",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": "국토해양부고시 제2011-919호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001590553197199000",
+    "notice_no": "국토교통부고시 제2020-410호",
+    "date": "2020-05-29",
+    "target_index": 0,
+    "district": "충남도청(내포)신도시"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703477706237000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703477706237000.txt",
+     "lines": [
+      2,
+      2
+     ],
+     "excerpts": [
+      "국토해양부고시      제2011-919호(2012.01.02.)로   승인   고시된   충남도청(내포)   신도시   내"
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      186,
+      186
+     ],
+     "excerpts": [
+      "충남도청(내포)"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001703477913360000",
+   "notice_no": "국토교통부고시 제2023-897호",
+   "date": "2023-12-29",
+   "event_type": "최초승인",
+   "district_label": "충남도청(내포) 신도시",
+   "block": "RH12BL",
+   "project_name": "충남도청(내포) 신도시 RH12BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001703666284113000&tocId=I0000000000000001703477913360000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-897%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%B6%A9%EB%82%A8%EB%8F%84%EC%B2%AD%28%EB%82%B4%ED%8F%AC%29+%EC%8B%A0%EB%8F%84%EC%8B%9C+RH12BL%29%29",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RH12",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2023-896호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001703477913360000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703477913360000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 충남도청(내포) 신도시지구 내 RH12BL 공공",
+      "ㅇ 사 업 규 모 : 아파트 19개동(공공임대 1,706세대, 15∼26층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 93,472.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001732260598294000",
+   "notice_no": "국토교통부고시 제2024-662호",
+   "date": "2024-11-27",
+   "event_type": "변경승인",
+   "district_label": "충남도청(내포) 신도시",
+   "block": "RH12BL",
+   "project_name": "충남도청(내포) 신도시 RH12BL 공공주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732517891286000&tocId=I0000000000000001732260598294000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-662%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "충남도청(내포)신도시",
+   "project_id": "충남도청(내포)신도시|RH12",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1706.0,
+     "current_before": 1706.0,
+     "current_after": 1706.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 93472.0,
+     "current_before": 93472.0,
+     "current_after": 93472.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 93472.0,
+     "current_before": 93472.0,
+     "current_after": 93472.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 288789.84,
+     "current_before": 288789.84,
+     "current_after": 290119.17
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001703477913360000",
+    "notice_no": "국토교통부고시 제2023-897호",
+    "date": "2023-12-29",
+    "target_index": 0,
+    "district": "충남도청(내포)신도시"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001732260598294000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001732260598294000.txt",
+     "lines": [
+      2,
+      25
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 충남도청(내포) 신도시지구 내 RH12BL 공공주택",
+      "아파트 19개동 (공공임대 1,706세대,",
+      "사업면적             93,472.00㎡               좌동                  -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001703477913360000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001703477913360000.txt",
+     "lines": [
+      2,
+      16
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 충남도청(내포) 신도시지구 내 RH12BL 공공",
+      "ㅇ 사 업 규 모 : 아파트 19개동(공공임대 1,706세대, 15∼26층) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 93,472.00㎡"
+     ]
+    }
+   ]
   }
  ],
  "unresolved": [
   {
    "content_id": "00000000000000001519601813943000",
    "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001590553197199000",
-   "target_index": 0,
-   "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001590553197199000",
-   "target_index": 1,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
@@ -429,26 +979,6 @@
   },
   {
    "content_id": "I0000000000000001672212489514000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "I0000000000000001684716438591000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "I0000000000000001703477706237000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "I0000000000000001703477913360000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "I0000000000000001732260598294000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },

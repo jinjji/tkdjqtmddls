@@ -1,55 +1,41 @@
 {
  "district": "서울양원",
- "target_count": 6,
+ "target_count": 7,
  "records": [
   {
-   "content_id": "00000000000000001556180304862000",
-   "notice_no": "국토교통부고시 제2019-190호",
-   "date": "2019-04-29",
-   "event_type": "변경승인",
+   "content_id": "00000000000000001417669403721000",
+   "notice_no": "국토교통부고시 제2014-757호",
+   "date": "2014-12-05",
+   "event_type": "최초승인",
    "district_label": "서울양원",
    "block": "S1BL",
-   "project_name": "서울양원 S1BL 공공주택건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001556180303871000&tocId=00000000000000001556180304862000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-190%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%9C%EC%9A%B8%EC%96%91%EC%9B%90+S1BL%E3%80%89%29",
+   "project_name": "서울양원공공주택지구내S1BL공공주택(영구임대/국민임대/행복주택)건설사업=====PAGE2제18403호관보2014.12.5.(금요일)323",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001417669355523000&tocId=00000000000000001417669403721000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2014-757%ED%98%B8%28%EC%84%9C%EC%9A%B8%EC%96%91%EC%9B%90+S1+BL+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
    "target_index": 0,
    "district": "서울양원",
    "project_id": "서울양원|S1",
-   "status": "범위 밖 선행 고시",
+   "status": "이력 시작",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
-   "order": 1,
-   "cited_notice_no": "2014-757",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2014-757호(2014.12.05)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
    "evidence": [
-    {
-     "content_id": "00000000000000001556180304862000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001556180304862000.txt",
-     "lines": [
-      3,
-      3
-     ],
-     "excerpts": [
-      "공공주택건설 사업계획 변경승인(서울양원 S1BL)"
-     ]
-    },
     {
      "content_id": "00000000000000001417669403721000",
      "source_type": "compiled_text",
      "source_path": "data/pdf_text_supplement/00000000000000001417669403721000.txt",
      "lines": [
       1,
-      7
+      6
      ],
      "excerpts": [
-      "[보충 본문] 국토교통부고시제2014-757호(서울양원 S1 BL 공공주택건설사업계획 승인) | 2014.12.05",
+      "[보충 본문] 국토교통부고시제2014-757호(서울양원 S1 BL 공공주택건설사업계획 승인) | 2014-12-05 (2017년 이전 선행 고시, 목록 추가)",
       "제18403호관보2014.12.5.(금요일)3232.사업시행자가.시행자의명칭및대표자성명:한국토지주택공사사장이재영나.주소:경기도성남시분당구돌마로172(정자동217)3.사업개요가.대지위치:서울시중랑구망"
      ]
     }
-   ]
+   ],
+   "predecessor": null
   }
  ],
  "unresolved": [
@@ -64,6 +50,11 @@
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
   },
   {
+   "content_id": "00000000000000001556180304862000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 2, 충돌 1) 또는 선행 인용 없음"
+  },
+  {
    "content_id": "00000000000000001561359893497000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
@@ -71,7 +62,7 @@
   {
    "content_id": "I0000000000000001639548566723000",
    "target_index": 0,
-   "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
+   "reason": "앞선 행 미해결: 값 대조 불충분(일치 2, 충돌 1) 또는 선행 인용 없음"
   },
   {
    "content_id": "I0000000000000001642663700498000",

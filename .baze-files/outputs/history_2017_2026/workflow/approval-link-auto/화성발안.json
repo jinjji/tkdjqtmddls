@@ -1,7 +1,42 @@
 {
  "district": "화성발안",
- "target_count": 1,
+ "target_count": 2,
  "records": [
+  {
+   "content_id": "00000000000000001447308616689000",
+   "notice_no": "국토교통부고시 제2015-800호",
+   "date": "2015-11-13",
+   "event_type": "최초승인",
+   "district_label": "화성발안",
+   "block": "",
+   "project_name": "화성발안공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001447308579318000&tocId=00000000000000001447308616689000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2015-800%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B0%9C%EC%95%88%3E%29",
+   "target_index": 0,
+   "district": "화성발안",
+   "project_id": "화성발안|c0",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001447308616689000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001447308616689000.txt",
+     "lines": [
+      1,
+      4
+     ],
+     "excerpts": [
+      "[보충 본문] 국토교통부고시제2015-800호(공공주택<행복주택>건설사업계획승인<화성발안>) | 2015-11-13 (2017년 이전 선행 고시, 목록 추가)",
+      "제18637호관보2015.11.13.(금요일)56나.주소:경상남도진주시충의로193.사업개요구분당초변경비고가.대지위치서울특별시구로구오류동64-1번지일원좌동나.사업면적(㎡)84,139.0083,806."
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001490312376960000",
    "notice_no": "국토교통부고시 제2017-180호",
@@ -14,15 +49,47 @@
    "target_index": 0,
    "district": "화성발안",
    "project_id": "화성발안|c0",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2015-800",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 609.0,
+     "current_before": null,
+     "current_after": null
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8932.36,
+     "current_before": 8932.36,
+     "current_after": 8932.36
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 8932.36,
+     "current_before": 8932.36,
+     "current_after": 8932.36
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 34349.59,
+     "current_before": 34349.59,
+     "current_after": 35173.23
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2015-800호(2015.11.13)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001447308616689000",
+    "notice_no": "국토교통부고시 제2015-800호",
+    "date": "2015-11-13",
+    "target_index": 0,
+    "district": "화성발안"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001490312376960000",
@@ -30,10 +97,11 @@
      "source_path": "data/pdf_text/00000000000000001490312376960000.txt",
      "lines": [
       3,
-      3
+      16
      ],
      "excerpts": [
-      "공공주택(행복주택)건설사업계획 변경승인(화성발안)"
+      "공공주택(행복주택)건설사업계획 변경승인(화성발안)",
+      "나. 사 업 면 적(㎡)            8,932.36             좌 동             -"
      ]
     },
     {
@@ -42,10 +110,10 @@
      "source_path": "data/pdf_text_supplement/00000000000000001447308616689000.txt",
      "lines": [
       1,
-      5
+      4
      ],
      "excerpts": [
-      "[보충 본문] 국토교통부고시제2015-800호(공공주택<행복주택>건설사업계획승인<화성발안>) | 2015.11.13",
+      "[보충 본문] 국토교통부고시제2015-800호(공공주택<행복주택>건설사업계획승인<화성발안>) | 2015-11-13 (2017년 이전 선행 고시, 목록 추가)",
       "제18637호관보2015.11.13.(금요일)56나.주소:경상남도진주시충의로193.사업개요구분당초변경비고가.대지위치서울특별시구로구오류동64-1번지일원좌동나.사업면적(㎡)84,139.0083,806."
      ]
     }

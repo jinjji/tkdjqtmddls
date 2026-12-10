@@ -1,7 +1,79 @@
 {
  "district": "대구도남",
- "target_count": 7,
+ "target_count": 9,
  "records": [
+  {
+   "content_id": "00000000000000001467880748168000",
+   "notice_no": "국토교통부고시 제2016-461호",
+   "date": "2016-07-11",
+   "event_type": "최초승인",
+   "district_label": "대구도남",
+   "block": "A-1BL",
+   "project_name": "대구도남(A-1BL)공공주택(행복주택,국민임대)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001467880718996000&tocId=00000000000000001467880748168000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-461%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D+%EB%93%B1%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+A-1BL%3E%29",
+   "target_index": 0,
+   "district": "대구도남",
+   "project_id": "대구도남|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001467880748168000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001467880748168000.txt",
+     "lines": [
+      15,
+      29
+     ],
+     "excerpts": [
+      "공공주택(행복주택 등) 건설사업계획 승인(대구도남 A-1BL)",
+      "마. 사 업 규 모 : 아파트 3개동(854세대, 20～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 22,221.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001477636943041000",
+   "notice_no": "국토교통부고시 제2016-709호",
+   "date": "2016-11-01",
+   "event_type": "최초승인",
+   "district_label": "대구도남",
+   "block": "B-1BL",
+   "project_name": "대구도남(B-1BL)공공주택(공공분양)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001477636908795000&tocId=00000000000000001477636943041000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-709%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EB%8F%84%EB%82%A8+B-1BL%3E%29",
+   "target_index": 0,
+   "district": "대구도남",
+   "project_id": "대구도남|B1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001477636943041000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001477636943041000.txt",
+     "lines": [
+      8,
+      22
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(대구도남 B-1BL)",
+      "마. 사 업 규 모 : 아파트 9개동(825세대, 10～25층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 41,659.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001545971757071000",
    "notice_no": "국토교통부고시 제2018-906호",
@@ -49,15 +121,47 @@
    "target_index": 0,
    "district": "대구도남",
    "project_id": "대구도남|A1",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-461",
-   "predecessor": null,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 854.0,
+     "current_before": 854.0,
+     "current_after": 820.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22221.0,
+     "current_before": 22221.0,
+     "current_after": 22221.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22221.0,
+     "current_before": 22221.0,
+     "current_after": 22221.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 51202.55,
+     "current_before": 51202.55,
+     "current_after": 55796.29
+    }
+   },
    "candidates": [],
-   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-461호(2016.07.11)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
+   "predecessor": {
+    "content_id": "00000000000000001467880748168000",
+    "notice_no": "국토교통부고시 제2016-461호",
+    "date": "2016-07-11",
+    "target_index": 0,
+    "district": "대구도남"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "00000000000000001576481870346000",
@@ -65,10 +169,12 @@
      "source_path": "data/pdf_text/00000000000000001576481870346000.txt",
      "lines": [
       34,
-      34
+      56
      ],
      "excerpts": [
-      "공공주택건설 사업계획 변경승인(대구도남 A-1BL)"
+      "공공주택건설 사업계획 변경승인(대구도남 A-1BL)",
+      "아파트 3개동(854세대, 20～25층)     아파트 3개동(820세대, 20～25층)",
+      "나. 사업면적(㎡)               22,221.00                   22,221.00                -"
      ]
     },
     {
@@ -99,15 +205,20 @@
    "target_index": 0,
    "district": "대구도남",
    "project_id": "대구도남|B1",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2016-709",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2016-709호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토교통부고시 제2016-709호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001477636943041000",
+    "notice_no": "국토교통부고시 제2016-709호",
+    "date": "2016-11-01",
+    "target_index": 0,
+    "district": "대구도남"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001609288020941000",
@@ -115,11 +226,22 @@
      "source_path": "data/pdf_text/00000000000000001609288020941000.txt",
      "lines": [
       3,
-      4
+      3
      ],
      "excerpts": [
-      "공공주택건설 사업계획 승인 취소(대구도남 B-1BL)",
-      "국토교통부고시 제2016-709호(2016.11.1.)로 승인 고시된 대구도남 공공택지지구 내 B1BL 공공주택"
+      "공공주택건설 사업계획 승인 취소(대구도남 B-1BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001477636943041000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001477636943041000.txt",
+     "lines": [
+      8,
+      8
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(대구도남 B-1BL)"
      ]
     }
    ]

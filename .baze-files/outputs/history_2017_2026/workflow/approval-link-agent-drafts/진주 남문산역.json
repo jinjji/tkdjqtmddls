@@ -1,4 +1,61 @@
 {
  "district": "진주 남문산역",
- "records": []
+ "records": [
+  {
+   "content_id": "00000000000000001506501337633000",
+   "notice_no": "국토교통부고시 제2017-584호",
+   "date": "2017-09-04",
+   "event_type": "변경승인",
+   "district_label": "진주 남문산역",
+   "block": "",
+   "project_name": "진주 남문산역 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001506501298894000&tocId=00000000000000001506501337633000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-584%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%B6%80%EC%82%B0%EA%B3%BC%ED%95%991+%EB%93%B1+5%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "진주 남문산역",
+   "project_id": "진주 남문산역|c0",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001473036108001000",
+    "notice_no": "국토교통부고시 제2016-572호",
+    "date": "2016-09-06",
+    "district": "진주 남문산역",
+    "target_index": 0
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-572호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001506501337633000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001506501337633000.txt",
+     "lines": [
+      82,
+      82
+     ],
+     "excerpts": [
+      "  진주 남문산역       경상남도 진주시 문산읍 삼곡리                            아파트 2개동(행복주택 '15.11."
+     ]
+    },
+    {
+     "content_id": "00000000000000001473036108001000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001473036108001000.txt",
+     "lines": [
+      8,
+      8
+     ],
+     "excerpts": [
+      "                      공공주택 건설사업계획 변경 승인(진주남문산역)"
+     ]
+    }
+   ],
+   "prior_cited": "2016-572",
+   "review_flag": null
+  }
+ ]
 }

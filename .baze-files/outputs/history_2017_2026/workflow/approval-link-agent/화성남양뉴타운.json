@@ -1,8 +1,77 @@
 {
  "district": "화성남양뉴타운",
- "notice_count": 15,
- "target_count": 17,
+ "notice_count": 17,
+ "target_count": 19,
  "records": [
+  {
+   "content_id": "00000000000000001319097120744000",
+   "notice_no": "국토해양부고시 제2010-979호",
+   "date": "2010-12-24",
+   "event_type": "최초승인",
+   "district_label": "화성남양뉴타운",
+   "block": "B-6블록",
+   "project_name": "화성남양뉴타운B-6BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319097114504000&tocId=00000000000000001319097120744000&isTocOrder=N",
+   "target_index": 0,
+   "district": "화성남양뉴타운",
+   "project_id": "화성남양뉴타운|B6",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319097120744000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319097120744000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17412호관보2010.12.24.(금요일)42◉국토해양부고시제2010-979호보금자리주택건설사업계획승인『보금자리주택건설등에관한특별법』제35조제1항의규정에의거화성남양뉴타운도시개발사업지구내B-6BL"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001319097121063000",
+   "notice_no": "국토해양부고시 제2010-980호",
+   "date": "2010-12-24",
+   "event_type": "최초승인",
+   "district_label": "화성남양뉴타운",
+   "block": "B-9BL",
+   "project_name": "화성남양뉴타운B-9BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319097114504000&tocId=00000000000000001319097121063000&isTocOrder=N",
+   "target_index": 0,
+   "district": "화성남양뉴타운",
+   "project_id": "화성남양뉴타운|B9",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319097121063000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319097121063000.txt",
+     "lines": [
+      4,
+      6
+     ],
+     "excerpts": [
+      "제17412호관보2010.12.24.(금요일)42◉국토해양부고시제2010-979호보금자리주택건설사업계획승인『보금자리주택건설등에관한특별법』제35조제1항의규정에의거화성남양뉴타운도시개발사업지구내B-6BL",
+      "제17412호관보2010.12.24.(금요일)43구분행정구역면적(㎢)지역계비고면적(㎢)구성비(%)총계4,230.24853.2100.08개읍,34개면,128개리소계426.9885.110.0달성군426"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001486971778622000",
    "target_index": 0,
@@ -234,15 +303,20 @@
    "target_index": 0,
    "district": "화성남양뉴타운",
    "project_id": "화성남양뉴타운|B6",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2010-979",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-979호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토해양부고시 제2010-979호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319097120744000",
+    "notice_no": "국토해양부고시 제2010-979호",
+    "date": "2010-12-24",
+    "target_index": 0,
+    "district": "화성남양뉴타운"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001529646496864000",
@@ -250,11 +324,22 @@
      "source_path": "data/pdf_text/00000000000000001529646496864000.txt",
      "lines": [
       3,
+      3
+     ],
+     "excerpts": [
+      "화성남양뉴타운 B-6블록 공공주택건설(공공임대) 사업계획 승인취소"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319097120744000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319097120744000.txt",
+     "lines": [
+      4,
       4
      ],
      "excerpts": [
-      "화성남양뉴타운 B-6블록 공공주택건설(공공임대) 사업계획 승인취소",
-      "국토해양부고시제2010-979호(2010.12.24)로 승인 고시한 화성남양뉴타운 도시개발사업지구 내 B-6"
+      "제17412호관보2010.12.24.(금요일)42◉국토해양부고시제2010-979호보금자리주택건설사업계획승인『보금자리주택건설등에관한특별법』제35조제1항의규정에의거화성남양뉴타운도시개발사업지구내B-6BL"
      ]
     }
    ]
@@ -449,15 +534,20 @@
    "target_index": 0,
    "district": "화성남양뉴타운",
    "project_id": "화성남양뉴타운|B9",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2010-980",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-980호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토해양부고시 제2010-980호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319097121063000",
+    "notice_no": "국토해양부고시 제2010-980호",
+    "date": "2010-12-24",
+    "target_index": 0,
+    "district": "화성남양뉴타운"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001576481870183000",
@@ -465,11 +555,22 @@
      "source_path": "data/pdf_text/00000000000000001576481870183000.txt",
      "lines": [
       48,
-      49
+      48
      ],
      "excerpts": [
-      "보금자리주택건설 사업계획 승인 취소(화성남양뉴타운 B-9BL)",
-      "국토해양부고시 제2010-980호(2010.12.24.)로 승인 고시된 화성남양뉴타운 도시개발사업지구 내"
+      "보금자리주택건설 사업계획 승인 취소(화성남양뉴타운 B-9BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319097121063000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319097121063000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17412호관보2010.12.24.(금요일)42◉국토해양부고시제2010-979호보금자리주택건설사업계획승인『보금자리주택건설등에관한특별법』제35조제1항의규정에의거화성남양뉴타운도시개발사업지구내B-6BL"
      ]
     }
    ]

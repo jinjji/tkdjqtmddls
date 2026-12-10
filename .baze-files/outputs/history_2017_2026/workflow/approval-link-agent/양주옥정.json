@@ -1,8 +1,42 @@
 {
  "district": "양주옥정",
- "notice_count": 15,
- "target_count": 15,
+ "notice_count": 16,
+ "target_count": 16,
  "records": [
+  {
+   "content_id": "00000000000000001325470132393000",
+   "notice_no": "국토해양부고시 제2011-874호",
+   "date": "2012-01-03",
+   "event_type": "최초승인",
+   "district_label": "양주옥정",
+   "block": "A-4(1)BL",
+   "project_name": "양주옥정택지개발사업지구내A-4(1)BL보금자리주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001325470091352000&tocId=00000000000000001325470132393000&isTocOrder=N",
+   "target_index": 0,
+   "district": "양주옥정",
+   "project_id": "양주옥정|A41",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001325470132393000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132393000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)107205거창군 가조면동례리1748-4(1748)구거 2,983  14  농림수산식품부206거창군 가조면동례리1748-5(1748)구거 2,983  4  "
+     ]
+    }
+   ],
+   "predecessor": null
+  },
   {
    "content_id": "00000000000000001484554098532000",
    "target_index": 0,
@@ -132,15 +166,20 @@
    "target_index": 0,
    "district": "양주옥정",
    "project_id": "양주옥정|A41",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": "2011-874",
-   "predecessor": null,
-   "candidates": [],
-   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2011-874호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
+   "cited_notice_no": "국토해양부고시 제2011-874호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001325470132393000",
+    "notice_no": "국토해양부고시 제2011-874호",
+    "date": "2012-01-03",
+    "target_index": 0,
+    "district": "양주옥정"
+   },
    "evidence": [
     {
      "content_id": "00000000000000001539563648705000",
@@ -148,11 +187,22 @@
      "source_path": "data/pdf_text/00000000000000001539563648705000.txt",
      "lines": [
       70,
-      71
+      70
      ],
      "excerpts": [
-      "공공주택건설 사업계획 승인취소(양주옥정 A-4(1)BL)",
-      "국토해양부 고시 제2011-874호(‘12.01.03)호로 승인 고시한 양주옥정 택지개발사업지구내 A-4(1)BL"
+      "공공주택건설 사업계획 승인취소(양주옥정 A-4(1)BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001325470132393000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001325470132393000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17671호관보2012.1.3.(화요일)107205거창군 가조면동례리1748-4(1748)구거 2,983  14  농림수산식품부206거창군 가조면동례리1748-5(1748)구거 2,983  4  "
      ]
     }
    ]
