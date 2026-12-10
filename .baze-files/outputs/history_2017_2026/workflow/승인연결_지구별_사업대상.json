@@ -1,7 +1,7 @@
 {
   "summary": {
-    "notice_count": 2365,
-    "target_count": 2762,
+    "notice_count": 2366,
+    "target_count": 2763,
     "district_count": 509,
     "multi_target_district_count": 436,
     "single_target_district_count": 73
@@ -30981,9 +30981,40 @@
       "source_district_labels": [
         "부천원종"
       ],
-      "notice_count": 8,
-      "target_count": 10,
+      "notice_count": 9,
+      "target_count": 11,
       "notices": [
+        {
+          "content_id": "00000000000000001577753805603000_875",
+          "notice_no": "국토교통부고시 제2019-875호",
+          "date": "2020-01-02",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577753804003000&tocId=00000000000000001577753805603000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-872%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EA%B0%95%EB%A6%89%EC%9C%A0%EC%B2%9C+C-6BL%3E%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "부천원종",
+              "block": "A-1BL",
+              "project_name": "부천원종 A-1BL 공공주택건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "부천원종 공공주택지구 내 A-1BL",
+              "units_before": "",
+              "units_after": 422,
+              "units_by_type": "행복주택 422",
+              "housing_types": "행복주택",
+              "value_source": "manual",
+              "label_source": "본문(제목 항목 없음)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "목록에 없던 고시를 2019-872호 게재면에서 추가",
+              "project_area_before": "",
+              "project_area_after": 9951,
+              "site_area_before": "",
+              "site_area_after": 9951,
+              "floor_area_before": "",
+              "floor_area_after": 25705.41
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001577925523428000",
           "notice_no": "국토교통부고시 제2019-986호",
