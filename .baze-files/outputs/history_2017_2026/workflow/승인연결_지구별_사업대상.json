@@ -2,8 +2,8 @@
   "summary": {
     "notice_count": 2365,
     "target_count": 2762,
-    "district_count": 512,
-    "multi_target_district_count": 439,
+    "district_count": 509,
+    "multi_target_district_count": 436,
     "single_target_district_count": 73
   },
   "districts": [
@@ -25418,109 +25418,6 @@
       ]
     },
     {
-      "district": "동탄첨단",
-      "source_district_labels": [
-        "동탄첨단"
-      ],
-      "notice_count": 3,
-      "target_count": 3,
-      "notices": [
-        {
-          "content_id": "00000000000000001546560843343000",
-          "notice_no": "국토교통부고시 제2018-1017호",
-          "date": "2019-01-07",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843343000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1017%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8F%99%ED%83%84+%EC%B2%A8%EB%8B%A8%E3%80%89%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "동탄첨단",
-              "block": "",
-              "project_name": "동탄첨단 공공주택 건설공사(행복주택)",
-              "project_discriminator": "",
-              "location": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
-              "units_before": "",
-              "units_after": 280,
-              "units_by_type": "",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 10753,
-              "site_area_before": "",
-              "site_area_after": 10753,
-              "floor_area_before": "",
-              "floor_area_after": 46706
-            }
-          ]
-        },
-        {
-          "content_id": "00000000000000001577064613836000",
-          "notice_no": "국토교통부고시 제2019-810호",
-          "date": "2019-12-24",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613836000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-810%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8F%99%ED%83%84%EC%B2%A8%EB%8B%A8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "동탄첨단",
-              "block": "",
-              "project_name": "동탄첨단 공공주택 건설사업(행복주택)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 280,
-              "units_after": 280,
-              "units_by_type": "",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 10753,
-              "project_area_after": 10753,
-              "site_area_before": 10753,
-              "site_area_after": 10753,
-              "floor_area_before": 46706,
-              "floor_area_after": 47549.2
-            }
-          ]
-        },
-        {
-          "content_id": "00000000000000001597912437628000",
-          "notice_no": "국토교통부고시 제2020-581호",
-          "date": "2020-08-24",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "동탄첨단",
-              "block": "지원6-2BL",
-              "project_name": "동탄첨단 지원6-2BL 공공주택건설사업(행복주택)",
-              "project_discriminator": "",
-              "location": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
-              "units_before": 280,
-              "units_after": 280,
-              "units_by_type": "행복주택 280",
-              "housing_types": "행복주택",
-              "value_source": "manual",
-              "label_source": "manual",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 10753,
-              "project_area_after": 10753,
-              "site_area_before": 10753,
-              "site_area_after": 10753,
-              "floor_area_before": "",
-              "floor_area_after": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
       "district": "동해천곡",
       "source_district_labels": [
         "동해천곡"
@@ -40950,10 +40847,11 @@
       "district": "아산탕정",
       "source_district_labels": [
         "아산탕정",
+        "아산탕정2",
         "아산탕정지구"
       ],
-      "notice_count": 25,
-      "target_count": 29,
+      "notice_count": 29,
+      "target_count": 33,
       "notices": [
         {
           "content_id": "00000000000000001484554098532000",
@@ -41802,47 +41700,6 @@
           ]
         },
         {
-          "content_id": "I0000000000000001750143070880000",
-          "notice_no": "국토교통부고시 제2025-316호",
-          "date": "2025-06-20",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001750233129465000&tocId=I0000000000000001750143070880000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-316%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "아산탕정",
-              "block": "2-A8BL",
-              "project_name": "아산탕정 2-A8BL 민간참여 공공주택 건설사업(공공분양) (변경없음)",
-              "project_discriminator": "",
-              "location": "좌동",
-              "units_before": 682,
-              "units_after": 682,
-              "units_by_type": "",
-              "housing_types": "",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 41251,
-              "project_area_after": 41251,
-              "site_area_before": 41251,
-              "site_area_after": 41251,
-              "floor_area_before": 2,
-              "floor_area_after": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "아산탕정2",
-      "source_district_labels": [
-        "아산탕정2"
-      ],
-      "notice_count": 4,
-      "target_count": 4,
-      "notices": [
-        {
           "content_id": "I0000000000000001743135365655000",
           "notice_no": "국토교통부고시 제2025-171호",
           "date": "2025-04-02",
@@ -41870,6 +41727,37 @@
               "site_area_after": 41251,
               "floor_area_before": 106805.33,
               "floor_area_after": 106805.33
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001750143070880000",
+          "notice_no": "국토교통부고시 제2025-316호",
+          "date": "2025-06-20",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001750233129465000&tocId=I0000000000000001750143070880000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-316%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "아산탕정",
+              "block": "2-A8BL",
+              "project_name": "아산탕정 2-A8BL 민간참여 공공주택 건설사업(공공분양) (변경없음)",
+              "project_discriminator": "",
+              "location": "좌동",
+              "units_before": 682,
+              "units_after": 682,
+              "units_by_type": "",
+              "housing_types": "",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 41251,
+              "project_area_after": 41251,
+              "site_area_before": 41251,
+              "site_area_after": 41251,
+              "floor_area_before": 2,
+              "floor_area_after": 2
             }
           ]
         },
@@ -80872,10 +80760,12 @@
     {
       "district": "행정중심복합도시",
       "source_district_labels": [
-        "행정중심복합도시"
+        "행정중심복합도시",
+        "행정중심복합도시 5-1",
+        "행정중심복합도시 5-1생활권"
       ],
-      "notice_count": 7,
-      "target_count": 7,
+      "notice_count": 15,
+      "target_count": 15,
       "notices": [
         {
           "content_id": "I0000000000000001640847219682000",
@@ -80971,6 +80861,68 @@
           ]
         },
         {
+          "content_id": "I0000000000000001688455885723000",
+          "notice_no": "국토교통부고시 제2023-399호",
+          "date": "2023-07-07",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001688547172247000&tocId=I0000000000000001688455885723000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-399%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%281%EC%B0%A8%29%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+5-1+L13BL%29%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "행정중심복합도시 5-1",
+              "block": "L13BL",
+              "project_name": "행정중심복합도시 5-1 L13BL 공공주택(행복주택) 건설사업 (변경없음)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 200,
+              "units_after": 200,
+              "units_by_type": "행복주택 200",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 8976,
+              "project_area_after": 8976,
+              "site_area_before": 8976,
+              "site_area_after": 8976,
+              "floor_area_before": 17612.21,
+              "floor_area_after": 19348.56
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001703821068619000",
+          "notice_no": "국토교통부고시 제2023-1018호",
+          "date": "2024-01-04",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001704177813849000&tocId=I0000000000000001703821068619000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-1018%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+5-1+L1BL%29%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "행정중심복합도시 5-1",
+              "block": "L1BL",
+              "project_name": "행정중심복합도시 5-1 L1BL 공공주택 건설사업 (공공분양)",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 656,
+              "units_by_type": "공공분양 656",
+              "housing_types": "공공분양",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 54886,
+              "site_area_before": "",
+              "site_area_after": 54886,
+              "floor_area_before": "",
+              "floor_area_after": 122933.72
+            }
+          ]
+        },
+        {
           "content_id": "I0000000000000001716254407026000",
           "notice_no": "국토교통부고시 제2024-271호",
           "date": "2024-05-24",
@@ -81029,6 +80981,192 @@
               "site_area_after": 4178,
               "floor_area_before": 20293.67,
               "floor_area_after": 2036350
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001735027451860000",
+          "notice_no": "국토교통부고시 제2024-923호",
+          "date": "2024-12-30",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735027451860000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-923%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "행정중심복합도시 5-1생활권",
+              "block": "L-3BL",
+              "project_name": "행정중심복합도시 5-1생활권 L-3BL 공공주택 건설사업(통합공공임대)",
+              "project_discriminator": "",
+              "location": "세종특별자치시 합강동 119-1 일원(행정중심복합도시 5-1생활권 L-3BL)",
+              "units_before": "",
+              "units_after": 340,
+              "units_by_type": "통합공공임대 340",
+              "housing_types": "통합공공임대",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 19110,
+              "site_area_before": "",
+              "site_area_after": 19110,
+              "floor_area_before": "",
+              "floor_area_after": 39911.21
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001735542547397000",
+          "notice_no": "국토교통부고시 제2024-1064호",
+          "date": "2025-01-03",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735629199095000&tocId=I0000000000000001735542547397000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1064%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "행정중심복합도시 5-1생활권",
+              "block": "L5BL",
+              "project_name": "행정중심복합도시 5-1생활권 L5BL 공공주택 건설사업 (통합공공임대)",
+              "project_discriminator": "",
+              "location": "세종특별자치시 합강동 산39일원 (행정중심복합도시 5-1생활권 L5BL)",
+              "units_before": "",
+              "units_after": 1327,
+              "units_by_type": "",
+              "housing_types": "",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 81824,
+              "site_area_before": "",
+              "site_area_after": 81824,
+              "floor_area_before": "",
+              "floor_area_after": 146487
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001746063080977000",
+          "notice_no": "국토교통부고시 제2025-224호",
+          "date": "2025-05-08",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001746166526194000&tocId=I0000000000000001746063080977000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-224%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "행정중심복합도시 5-1",
+              "block": "L13BL",
+              "project_name": "행정중심복합도시 5-1 L13BL 공공주택 건설공사(행복주택)",
+              "project_discriminator": "",
+              "location": "세종특별자치시 합강동 263 (행정중심복합도시 5-1 생활권 택지개발지구 내 L13BL)",
+              "units_before": "",
+              "units_after": 200,
+              "units_by_type": "행복주택 200",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 8976,
+              "site_area_before": "",
+              "site_area_after": 8976,
+              "floor_area_before": "",
+              "floor_area_after": 19348.56
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001752048532237000",
+          "notice_no": "국토교통부고시 제2025-389호",
+          "date": "2025-07-14",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001752133745126000&tocId=I0000000000000001752048532237000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-389%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "행정중심복합도시 5-1생활권",
+              "block": "L1BL",
+              "project_name": "행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업(공공분양)",
+              "project_discriminator": "",
+              "location": "좌동",
+              "units_before": "",
+              "units_after": 641,
+              "units_by_type": "",
+              "housing_types": "",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 54886,
+              "project_area_after": 54886,
+              "site_area_before": 54886,
+              "site_area_after": 54886,
+              "floor_area_before": 122933.72,
+              "floor_area_after": 122756.43
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001756975011819000",
+          "notice_no": "국토교통부고시 제2025-489호",
+          "date": "2025-09-09",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001757058638219000&tocId=I0000000000000001756975011819000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-489%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "행정중심복합도시 5-1",
+              "block": "L13BL",
+              "project_name": "행정중심복합도시 5-1 L13BL 공공주택 건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "좌동",
+              "units_before": 200,
+              "units_after": 200,
+              "units_by_type": "행복주택 200",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 8976,
+              "project_area_after": 8962,
+              "site_area_before": 8976,
+              "site_area_after": 8962,
+              "floor_area_before": 19348.56,
+              "floor_area_after": 19354.18
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001760920357659000",
+          "notice_no": "국토교통부고시 제2025-585호",
+          "date": "2025-10-23",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761029696634000&tocId=I0000000000000001760920357659000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-585%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "행정중심복합도시 5-1생활권",
+              "block": "L1BL",
+              "project_name": "행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업(공공분양)",
+              "project_discriminator": "",
+              "location": "좌동",
+              "units_before": "",
+              "units_after": 643,
+              "units_by_type": "",
+              "housing_types": "",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 54886,
+              "project_area_after": 54886,
+              "site_area_before": 54886,
+              "site_area_after": 54886,
+              "floor_area_before": 122756.43,
+              "floor_area_after": 122912.76
             }
           ]
         },
@@ -81899,265 +82037,6 @@
               "site_area_after": 4004,
               "floor_area_before": "",
               "floor_area_after": 25837.39
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "행정중심복합도시 5-1생활권",
-      "source_district_labels": [
-        "행정중심복합도시 5-1",
-        "행정중심복합도시 5-1생활권"
-      ],
-      "notice_count": 8,
-      "target_count": 8,
-      "notices": [
-        {
-          "content_id": "I0000000000000001688455885723000",
-          "notice_no": "국토교통부고시 제2023-399호",
-          "date": "2023-07-07",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001688547172247000&tocId=I0000000000000001688455885723000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-399%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%281%EC%B0%A8%29%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+5-1+L13BL%29%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "행정중심복합도시 5-1",
-              "block": "L13BL",
-              "project_name": "행정중심복합도시 5-1 L13BL 공공주택(행복주택) 건설사업 (변경없음)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 200,
-              "units_after": 200,
-              "units_by_type": "행복주택 200",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 8976,
-              "project_area_after": 8976,
-              "site_area_before": 8976,
-              "site_area_after": 8976,
-              "floor_area_before": 17612.21,
-              "floor_area_after": 19348.56
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001703821068619000",
-          "notice_no": "국토교통부고시 제2023-1018호",
-          "date": "2024-01-04",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001704177813849000&tocId=I0000000000000001703821068619000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-1018%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C+5-1+L1BL%29%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "행정중심복합도시 5-1",
-              "block": "L1BL",
-              "project_name": "행정중심복합도시 5-1 L1BL 공공주택 건설사업 (공공분양)",
-              "project_discriminator": "",
-              "location": "",
-              "units_before": "",
-              "units_after": 656,
-              "units_by_type": "공공분양 656",
-              "housing_types": "공공분양",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 54886,
-              "site_area_before": "",
-              "site_area_after": 54886,
-              "floor_area_before": "",
-              "floor_area_after": 122933.72
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001735027451860000",
-          "notice_no": "국토교통부고시 제2024-923호",
-          "date": "2024-12-30",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735204516402000&tocId=I0000000000000001735027451860000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-923%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "행정중심복합도시 5-1생활권",
-              "block": "L-3BL",
-              "project_name": "행정중심복합도시 5-1생활권 L-3BL 공공주택 건설사업(통합공공임대)",
-              "project_discriminator": "",
-              "location": "세종특별자치시 합강동 119-1 일원(행정중심복합도시 5-1생활권 L-3BL)",
-              "units_before": "",
-              "units_after": 340,
-              "units_by_type": "통합공공임대 340",
-              "housing_types": "통합공공임대",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 19110,
-              "site_area_before": "",
-              "site_area_after": 19110,
-              "floor_area_before": "",
-              "floor_area_after": 39911.21
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001735542547397000",
-          "notice_no": "국토교통부고시 제2024-1064호",
-          "date": "2025-01-03",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001735629199095000&tocId=I0000000000000001735542547397000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-1064%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "행정중심복합도시 5-1생활권",
-              "block": "L5BL",
-              "project_name": "행정중심복합도시 5-1생활권 L5BL 공공주택 건설사업 (통합공공임대)",
-              "project_discriminator": "",
-              "location": "세종특별자치시 합강동 산39일원 (행정중심복합도시 5-1생활권 L5BL)",
-              "units_before": "",
-              "units_after": 1327,
-              "units_by_type": "",
-              "housing_types": "",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 81824,
-              "site_area_before": "",
-              "site_area_after": 81824,
-              "floor_area_before": "",
-              "floor_area_after": 146487
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001746063080977000",
-          "notice_no": "국토교통부고시 제2025-224호",
-          "date": "2025-05-08",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001746166526194000&tocId=I0000000000000001746063080977000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-224%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "행정중심복합도시 5-1",
-              "block": "L13BL",
-              "project_name": "행정중심복합도시 5-1 L13BL 공공주택 건설공사(행복주택)",
-              "project_discriminator": "",
-              "location": "세종특별자치시 합강동 263 (행정중심복합도시 5-1 생활권 택지개발지구 내 L13BL)",
-              "units_before": "",
-              "units_after": 200,
-              "units_by_type": "행복주택 200",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 8976,
-              "site_area_before": "",
-              "site_area_after": 8976,
-              "floor_area_before": "",
-              "floor_area_after": 19348.56
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001752048532237000",
-          "notice_no": "국토교통부고시 제2025-389호",
-          "date": "2025-07-14",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001752133745126000&tocId=I0000000000000001752048532237000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-389%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "행정중심복합도시 5-1생활권",
-              "block": "L1BL",
-              "project_name": "행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업(공공분양)",
-              "project_discriminator": "",
-              "location": "좌동",
-              "units_before": "",
-              "units_after": 641,
-              "units_by_type": "",
-              "housing_types": "",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 54886,
-              "project_area_after": 54886,
-              "site_area_before": 54886,
-              "site_area_after": 54886,
-              "floor_area_before": 122933.72,
-              "floor_area_after": 122756.43
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001756975011819000",
-          "notice_no": "국토교통부고시 제2025-489호",
-          "date": "2025-09-09",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001757058638219000&tocId=I0000000000000001756975011819000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-489%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "행정중심복합도시 5-1",
-              "block": "L13BL",
-              "project_name": "행정중심복합도시 5-1 L13BL 공공주택 건설사업(행복주택)",
-              "project_discriminator": "",
-              "location": "좌동",
-              "units_before": 200,
-              "units_after": 200,
-              "units_by_type": "행복주택 200",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 8976,
-              "project_area_after": 8962,
-              "site_area_before": 8976,
-              "site_area_after": 8962,
-              "floor_area_before": 19348.56,
-              "floor_area_after": 19354.18
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001760920357659000",
-          "notice_no": "국토교통부고시 제2025-585호",
-          "date": "2025-10-23",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001761029696634000&tocId=I0000000000000001760920357659000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2025-585%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "행정중심복합도시 5-1생활권",
-              "block": "L1BL",
-              "project_name": "행정중심복합도시 5-1생활권 L1BL 공공주택 건설사업(공공분양)",
-              "project_discriminator": "",
-              "location": "좌동",
-              "units_before": "",
-              "units_after": 643,
-              "units_by_type": "",
-              "housing_types": "",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 54886,
-              "project_area_after": 54886,
-              "site_area_before": 54886,
-              "site_area_after": 54886,
-              "floor_area_before": 122756.43,
-              "floor_area_after": 122912.76
             }
           ]
         }
@@ -83919,12 +83798,13 @@
     {
       "district": "화성동탄2",
       "source_district_labels": [
+        "동탄첨단",
         "화성동탄(2)",
         "화성동탄(2)지구",
         "화성동탄2"
       ],
-      "notice_count": 38,
-      "target_count": 40,
+      "notice_count": 41,
+      "target_count": 43,
       "notices": [
         {
           "content_id": "00000000000000001483063921701000",
@@ -84578,6 +84458,37 @@
           ]
         },
         {
+          "content_id": "00000000000000001546560843343000",
+          "notice_no": "국토교통부고시 제2018-1017호",
+          "date": "2019-01-07",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560843343000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1017%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EB%8F%99%ED%83%84+%EC%B2%A8%EB%8B%A8%E3%80%89%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "동탄첨단",
+              "block": "",
+              "project_name": "동탄첨단 공공주택 건설공사(행복주택)",
+              "project_discriminator": "",
+              "location": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
+              "units_before": "",
+              "units_after": 280,
+              "units_by_type": "",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 10753,
+              "site_area_before": "",
+              "site_area_after": 10753,
+              "floor_area_before": "",
+              "floor_area_after": 46706
+            }
+          ]
+        },
+        {
           "content_id": "00000000000000001546560841564000",
           "notice_no": "국토교통부고시 제2018-980호",
           "date": "2019-01-07",
@@ -84702,6 +84613,37 @@
           ]
         },
         {
+          "content_id": "00000000000000001577064613836000",
+          "notice_no": "국토교통부고시 제2019-810호",
+          "date": "2019-12-24",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001577064611170000&tocId=00000000000000001577064613836000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-810%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8F%99%ED%83%84%EC%B2%A8%EB%8B%A8+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "동탄첨단",
+              "block": "",
+              "project_name": "동탄첨단 공공주택 건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 280,
+              "units_after": 280,
+              "units_by_type": "",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 10753,
+              "project_area_after": 10753,
+              "site_area_before": 10753,
+              "site_area_after": 10753,
+              "floor_area_before": 46706,
+              "floor_area_after": 47549.2
+            }
+          ]
+        },
+        {
           "content_id": "00000000000000001590553197199000",
           "notice_no": "국토교통부고시 제2020-410호",
           "date": "2020-05-29",
@@ -84773,6 +84715,37 @@
               "project_area_after": 45196,
               "site_area_before": 45196,
               "site_area_after": 45196,
+              "floor_area_before": "",
+              "floor_area_after": ""
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001597912437628000",
+          "notice_no": "국토교통부고시 제2020-581호",
+          "date": "2020-08-24",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "동탄첨단",
+              "block": "지원6-2BL",
+              "project_name": "동탄첨단 지원6-2BL 공공주택건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "경기도 화성시 화성동탄(2) 택지개발사업 지구내 지원6-2BL",
+              "units_before": 280,
+              "units_after": 280,
+              "units_by_type": "행복주택 280",
+              "housing_types": "행복주택",
+              "value_source": "manual",
+              "label_source": "manual",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 10753,
+              "project_area_after": 10753,
+              "site_area_before": 10753,
+              "site_area_after": 10753,
               "floor_area_before": "",
               "floor_area_after": ""
             }
