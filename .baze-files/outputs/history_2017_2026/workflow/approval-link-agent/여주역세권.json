@@ -1,0 +1,93 @@
+{
+ "district": "여주역세권",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001609288020637000",
+   "notice_no": "국토교통부고시 제2020-1129호",
+   "date": "2020-12-31",
+   "event_type": "최초승인",
+   "district_label": "여주역세권",
+   "block": "3BL",
+   "project_name": "여주역세권 3BL 공공주택건설사업(행복주택, 중소기업근로자 전용주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020637000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1129%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%97%AC%EC%A3%BC%EC%97%AD%EC%84%B8%EA%B6%8C+3BL+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29%29",
+   "target_index": 0,
+   "district": "여주역세권",
+   "project_id": "여주역세권|3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609288020637000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609288020637000.txt",
+     "lines": [
+      15,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(여주역세권 3BL 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 7개동(행복주택 705세대, 18층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 24,699.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "I0000000000000001649918749906000",
+   "target_index": 0,
+   "district": "여주역세권",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "I0000000000000001649918749906000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001649918749906000.txt",
+     "lines": [
+      1,
+      48
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2022-201호",
+      "             공공주택건설 사업계획 변경승인 (여주역세권 A-3BL, 행복주택)",
+      "     『공공주택 특별법』 제35조제1항에 따라 여주역세권 A-3BL에 대하여 공공주택건설 사업계획을 변경승인하였",
+      "1. 사 업 명 : 여주역세권 A-3BL 공공주택건설(행복주택)사업",
+      "3. 사업개요",
+      " 대지위치        경기도 여주시 교동 184-2 일원                                좌 동",
+      " 사업면적        24,699.00㎡                                         좌 동",
+      " 대지면적        24,699.00㎡                                         좌 동",
+      " 연 면 적       60,472.42㎡                                      60,439.43㎡   감 32.99㎡",
+      " 사업규모                                                          좌 동",
+      "5. 사업기간 : 사업승인고시일 ~ 2023.06. (변경없음)",
+      "     ※ 변경내역 : 대표자 성명 및 소재지, 연면적 등. 끝."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "A-3BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 0,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2022-201호",
+   "date": "2022-04-19",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001650003147651000&tocId=I0000000000000001649918749906000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%97%AC%EC%A3%BC%EC%97%AD%EC%84%B8%EA%B6%8C+A-3BL%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "event_type": "변경승인",
+   "district_label": "여주역세권",
+   "block": "A-3BL",
+   "project_name": "여주역세권 A-3BL 공공주택건설(행복주택)사업",
+   "project_id": "여주역세권|A-3BL"
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "district": "정읍첨단",
+ "notice_count": 5,
+ "target_count": 5,
+ "records": [
+  {
+   "content_id": "00000000000000001507620361684000",
+   "target_index": 0,
+   "district": "정읍첨단",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001507620361684000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001507620361684000.txt",
+     "lines": [
+      2,
+      20
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-659호",
+      "                 공공주택(행복주택) 건설사업계획 변경승인(정읍첨단 A1-3BL)",
+      " 『공공주택건설 등에 관한 특별법』제35조 제1항의 규정에 의거 정읍첨단과학 일반산업단지 내",
+      "1. 사 업 명 : 정읍첨단 A1-3BL 공공주택(행복주택)건설사업",
+      "3. 사업개요",
+      "  가. 대 지 위 치 : 전라북도 정읍시 신정동 일원 정읍첨단과학 일반산업단지 내 A1-3BL",
+      "  나. 사 업 면 적 : 13,945.00㎡",
+      "  다. 대 지 면 적 : 13,945.00㎡",
+      "  라. 연 면 적 : 31,493.19㎡",
+      "  마. 사 업 규 모 : 아파트 4개동(행복주택 600세대, 10～15층) 및 부대․복리시설",
+      "5. 사업기간 : 2016. 12. ～ 2020. 09."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "A1-3BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 0,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2017-659호",
+   "date": "2017-10-12",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001507620328308000&tocId=00000000000000001507620361684000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-659%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%A0%95%EC%9D%8D%EC%B2%A8%EB%8B%A8+A1-3BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "정읍첨단",
+   "block": "A1-3BL",
+   "project_name": "정읍첨단 A1-3BL 공공주택(행복주택)건설사업",
+   "project_id": "정읍첨단|A1-3BL"
+  },
+  {
+   "content_id": "00000000000000001515399580856000",
+   "notice_no": "국토교통부고시 제2017-1021호",
+   "date": "2018-01-04",
+   "event_type": "최초승인",
+   "district_label": "정읍첨단",
+   "block": "A1-1BL",
+   "project_name": "정읍첨단과학 일반산업단지 A1-1BL 공공주택건설사업 121",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514936641282000&tocId=00000000000000001515399580856000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-1021%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%A0%95%EC%9D%8D%EC%B2%A8%EB%8B%A8+A1-1BL%E3%80%89%29",
+   "target_index": 0,
+   "district": "정읍첨단",
+   "project_id": "정읍첨단|A11",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001515399580856000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399580856000.txt",
+     "lines": [
+      31,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(정읍첨단 A1-1BL)",
+      "마. 사 업 규 모 : 아파트 3개동(국민임대 380세대, 15층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 14,474.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001544077824117000",
+   "notice_no": "국토교통부고시 제2018-732호",
+   "date": "2018-12-06",
+   "event_type": "변경승인",
+   "district_label": "정읍첨단",
+   "block": "A1-1BL",
+   "project_name": "정읍첨단 A1-1BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543907382613000&tocId=00000000000000001544077824117000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-732%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%A0%95%EC%9D%8D%EC%B2%A8%EB%8B%A8+A1-1BL%3E%29",
+   "target_index": 0,
+   "district": "정읍첨단",
+   "project_id": "정읍첨단|A11",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 380.0,
+     "current_before": 380.0,
+     "current_after": 378.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 14474.0,
+     "current_before": 14474.0,
+     "current_after": 14474.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 14474.0,
+     "current_before": 14474.0,
+     "current_after": 14474.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 28013.02,
+     "current_before": 28013.02,
+     "current_after": 26685.26
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001515399580856000",
+    "notice_no": "국토교통부고시 제2017-1021호",
+    "date": "2018-01-04",
+    "target_index": 0,
+    "district": "정읍첨단"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001544077824117000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001544077824117000.txt",
+     "lines": [
+      42,
+      64
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(정읍첨단 A1-1BL)",
+      "아파트 3개동 (국민임대 380세대)   아파트 3개동 (국민임대 378세대)",
+      "나. 사업면적(㎡)                  14,474.00             좌 동                -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001515399580856000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001515399580856000.txt",
+     "lines": [
+      31,
+      48
+     ],
+     "excerpts": [
+      "공공주택건설사업계획 승인(정읍첨단 A1-1BL)",
+      "마. 사 업 규 모 : 아파트 3개동(국민임대 380세대, 15층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 14,474.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001590553197199000",
+   "target_index": 0,
+   "district": "정읍첨단",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      2,
+      294
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-410호",
+      "                   영종하늘도시 내 A40BL                                860세대) 및 부대복리시설 '21.03. '24.12.",
+      "                공공주택건설 사업계획 변경승인(순천도시첨단 등 61개 블록)",
+      " 정읍첨단 A1-2BL",
+      "                 전라북도 정읍시 신정동 일원                                   아파트 7개동(공공분양 '12.12.∼ '12.12.∼",
+      "공공주택(공공분양)                            34,268.00      34,268.00",
+      "               정읍첨단과학 일반사업단지 내 A1-2BL                            551세대) 및 부대복리시설 '20.09. '24.07.",
+      "                공공주택건설 사업계획 변경승인(순천도시첨단 등 61개 블록)",
+      "  사천용현 3BL     경상남도 사천시 용현면 덕곡리, 송지리,",
+      "                                                                   아파트 8개동(공공분양 '12.12.∼ '12.12.∼",
+      "공공주택(공공분양)     구월리 일원 사천용현 택지개발사업지구 28,953.40        28,817.00",
+      "                                                                 508세대) 및 부대복리시설 '20.07. '24.12."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "A1-2BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 0,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2020-410호",
+   "date": "2020-05-29",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+   "event_type": "변경승인",
+   "district_label": "정읍첨단",
+   "block": "A1-2BL",
+   "project_name": "정읍첨단 A1-2BL 공공주택(공공분양) 건설사업",
+   "project_id": "정읍첨단|A1-2BL"
+  },
+  {
+   "content_id": "I0000000000000001721190545999000",
+   "target_index": 0,
+   "district": "정읍첨단",
+   "status": "연결",
+   "cycle": null,
+   "order": null,
+   "predecessor": {
+    "notice_no": "국토교통부고시 제2020-410호",
+    "date": "2020-05-29",
+    "content_id": "00000000000000001590553197199000",
+    "target_index": 0,
+    "district": "정읍첨단"
+   },
+   "evidence": [
+    {
+     "content_id": "I0000000000000001721190545999000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001721190545999000.txt",
+     "lines": [
+      1,
+      60
+     ],
+     "excerpts": [
+      "◉국토교통부고시 제2024-386호",
+      "                전라북도 정읍시",
+      "                                                         아파트",
+      " 정읍첨단 A1-2BL      신정동 일원",
+      "                                                      7개동(공공분양          LH     LH   ‘12.12.~   ‘12.12.~",
+      " 공공주택 건설사업        정읍첨단과학      34,268.00   34,268.00",
+      "                                                       551세대) 및        변창흠    이한준    `24.07.    `29.06.",
+      "   (공공분양)       일반산업단지 내                              부대·복리시설"
+     ]
+    },
+    {
+     "content_id": "00000000000000001590553197199000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001590553197199000.txt",
+     "lines": [
+      2,
+      289
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2020-410호",
+      " 정읍첨단 A1-2BL",
+      "                 전라북도 정읍시 신정동 일원                                   아파트 7개동(공공분양 '12.12.∼ '12.12.∼",
+      "공공주택(공공분양)                            34,268.00      34,268.00",
+      "               정읍첨단과학 일반사업단지 내 A1-2BL                            551세대) 및 부대복리시설 '20.09. '24.07."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "해당 사업 행의 기정 551세대·대지면적 34268㎡ 및 종료월 2024.07가 직전 고시 적용값과 일치한다.",
+   "notice_no": "국토교통부고시 제2024-386호",
+   "date": "2024-07-22",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001721290092741000&tocId=I0000000000000001721190545999000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-386%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "event_type": "변경승인",
+   "district_label": "정읍첨단",
+   "block": "A1-2BL",
+   "project_name": "정읍첨단 A1-2BL 공공주택 건설사업(공공분양)",
+   "project_id": "정읍첨단|A1-2BL"
+  }
+ ]
+}

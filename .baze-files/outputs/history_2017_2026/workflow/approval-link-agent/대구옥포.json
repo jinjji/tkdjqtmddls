@@ -1,0 +1,140 @@
+{
+ "district": "대구옥포",
+ "notice_count": 3,
+ "target_count": 3,
+ "records": [
+  {
+   "content_id": "00000000000000001491893672039000",
+   "target_index": 0,
+   "district": "대구옥포",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001491893672039000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001491893672039000.txt",
+     "lines": [
+      65,
+      67
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-214호",
+      "              보금자리주택 건설사업계획 승인취소(대구옥포지구 B-3 BL)",
+      " 국토해양부 고시 제2009-1385(2010.01.06.)호로 승인 고시한 대구옥포지구 내 B-3BL 보금자리주택"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "B-3 BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 5,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2017-214호",
+   "date": "2017-04-13",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001491893636546000&tocId=00000000000000001491893672039000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-214%ED%98%B8%28%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EB%8C%80%EA%B5%AC%EC%98%A5%ED%8F%AC%EC%A7%80%EA%B5%AC+B-3+BL%3E%29",
+   "event_type": "승인취소",
+   "district_label": "대구옥포",
+   "block": "B-3 BL",
+   "project_name": "",
+   "project_id": "대구옥포|B-3 BL"
+  },
+  {
+   "content_id": "00000000000000001491893672324000",
+   "notice_no": "국토교통부고시 제2017-215호",
+   "date": "2017-04-13",
+   "event_type": "최초승인",
+   "district_label": "대구옥포",
+   "block": "S-1BL",
+   "project_name": "대구옥포 택지개발사업지구 내 S-1BL 공공주택 건설사업 (공공임대리츠)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001491893636546000&tocId=00000000000000001491893672324000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-215%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EC%98%A5%ED%8F%AC+S-1BL%3E%29",
+   "target_index": 0,
+   "district": "대구옥포",
+   "project_id": "대구옥포|S1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001491893672324000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001491893672324000.txt",
+     "lines": [
+      2,
+      30
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 대구옥포지구 B-3BL 보금자리주택건설사업",
+      "마. 사 업 규 모 : 아파트 7개동(공공임대리츠 442세대, 10∼18층) 및 부대․복리시설",
+      "나. 사 업 면 적 : 28,716.60㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001508734470525000",
+   "target_index": 0,
+   "district": "대구옥포",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001508734470525000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001508734470525000.txt",
+     "lines": [
+      31,
+      80
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-687호",
+      "                   공공주택건설사업계획 변경승인(대구옥포지구 A-3BL)",
+      " 『공공주택 특별법』제35조 제1항의 규정에 따라 대구옥포지구 A-3BL 공공주택건설사업계획을",
+      "1. 사 업 명 : 대구옥포지구 A-3BL 공공주택건설사업",
+      "3. 사업개요",
+      "  가. 대 지 위 치       대구옥포 보금자리주택지구 내 대구옥포 공공주택지구 내     -",
+      "  나. 사 업 면 적(㎡)          34,855.00            좌 동    -",
+      "  다. 대 지 면 적(㎡)              34,855.00        좌 동           -",
+      "  라. 연 면 적(㎡)                71,114.21       81,184.67  증 10,070.46",
+      "  마. 사 업 규 모 11개동(697세대, 10∼18층) 및 8개동(688세대, 10∼18층) 및 감 9세대",
+      "5. 사업기간 : 2005. 12. ～ 2020. 05.",
+      "3. 사업개요",
+      "  가. 대지위치 : 행정중심복합도시 1-1생활권 B12블록",
+      "  나. 사업면적 : 18,217.00㎡",
+      "  다. 대지면적 : 18,217.00㎡",
+      "  라. 연 면 적 : 5,305.53㎡ (용적률 : 29.12 %)",
+      "  마. 건축면적 : 4,061.77㎡ (건폐율 : 22.30 %)",
+      "  바. 사업규모 : 단독주택 54동, 공동주택 2동(60세대, 지상2층) 및 부대․복리시설"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "A-3BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 5,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2017-687호",
+   "date": "2017-10-24",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001508734429654000&tocId=00000000000000001508734470525000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-687%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EB%8C%80%EA%B5%AC%EC%98%A5%ED%8F%AC%EC%A7%80%EA%B5%AC+A-3BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "대구옥포",
+   "block": "A-3BL",
+   "project_name": "대구옥포지구 A-3BL 공공주택건설사업",
+   "project_id": "대구옥포|A-3BL"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "district": "김해진영2",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001490917226322000",
+   "target_index": 0,
+   "district": "김해진영2",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001490917226322000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001490917226322000.txt",
+     "lines": [
+      17,
+      66
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-196호",
+      "   내 2-A2BL    택지개발사업지구    내 2-A2BL                          부대복리시설       ∼'20.12",
+      " 공공주택건설사업",
+      "   김해진영2    경상남도 김해시 진영읍 진영리, 여래리,                        아파트 9개동(국민임대 '08.05.",
+      "택지개발 사업지구 내 본산리 일원 김해진영2 택지개발지구 내 69,218.00    69,218.00     1,696세대) 및",
+      "    B-6BL            B-6BL                                   부대복리시설       ∼'17.09.",
+      "국민임대주택건설사업",
+      "  하동 읍내지구 경상남도 하동군 하동읍 읍내리 184-1번지 14,555.12              아파트 3개동(국민임대 '08.12.",
+      "                                               14,555.12 306세대)",
+      "국민임대주택건설사업            일원                                         및 부대복리시설 ∼'18.09.",
+      " ※ 변경내역 : 사업시행기간 조정."
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "B-6BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 2건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 2,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2017-196호",
+   "date": "2017-04-03",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001490917194721000&tocId=00000000000000001490917226322000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-196%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "김해진영2",
+   "block": "B-6BL",
+   "project_name": "김해진영2 택지개발 사업지구 내 B-6BL 국민임대주택건설사업",
+   "project_id": "김해진영2|B-6BL"
+  },
+  {
+   "content_id": "00000000000000001513822556971000",
+   "target_index": 0,
+   "district": "김해진영2",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001513822556971000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513822556971000.txt",
+     "lines": [
+      15,
+      16
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-744호",
+      "                        주택건설사업계획 변경승인"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "저장 텍스트에서 B-5BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 2건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 2,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2017-744호",
+   "date": "2017-11-17",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822555668000&tocId=00000000000000001513822556971000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-744%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+   "event_type": "변경승인",
+   "district_label": "김해진영2",
+   "block": "B-5BL",
+   "project_name": "김해진영2 택지개발지구 내 B-5BL 공공주택건설사업",
+   "project_id": "김해진영2|B-5BL"
+  }
+ ]
+}

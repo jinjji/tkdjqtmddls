@@ -1,0 +1,47 @@
+{
+ "district": "광주용산",
+ "notice_count": 1,
+ "target_count": 1,
+ "records": [
+  {
+   "content_id": "00000000000000001537347811038000",
+   "target_index": 0,
+   "district": "광주용산",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001537347811038000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001537347811038000.txt",
+     "lines": [
+      32,
+      33
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2018-263호",
+      "                        공공주택건설 사업계획 변경승인(광주용산 등 24개 블록)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "저장 텍스트에서 1-1BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 0,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2018-263호",
+   "date": "2018-05-11",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
+   "event_type": "변경승인",
+   "district_label": "광주용산",
+   "block": "1-1BL",
+   "project_name": "광주용산 공공주택(행복주택, 국민임대) 건설사업",
+   "project_id": "광주용산|1-1BL"
+  }
+ ]
+}

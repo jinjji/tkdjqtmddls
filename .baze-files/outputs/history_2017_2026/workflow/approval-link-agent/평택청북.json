@@ -1,0 +1,83 @@
+{
+ "district": "평택청북",
+ "notice_count": 2,
+ "target_count": 2,
+ "records": [
+  {
+   "content_id": "00000000000000001513823313531000",
+   "target_index": 0,
+   "district": "평택청북",
+   "status": "연결 보류",
+   "cycle": null,
+   "order": null,
+   "predecessor": null,
+   "evidence": [
+    {
+     "content_id": "00000000000000001513823313531000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001513823313531000.txt",
+     "lines": [
+      2,
+      3
+     ],
+     "excerpts": [
+      "◉국토교통부고시제2017-752호",
+      "                 공공주택(행복주택) 건설사업계획 변경승인(평택청 12 )"
+     ]
+    }
+   ],
+   "candidates": [],
+   "reason": "저장 텍스트에서 B12BL의 사업 행과 비교 수치의 귀속을 함께 확인하기 어렵다.",
+   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "search_checked": {
+    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
+    "results": 5,
+    "result": "해당 블록 사업계획 승인 고시 없음"
+   },
+   "notice_no": "국토교통부고시 제2017-752호",
+   "date": "2017-11-21",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513823312487000&tocId=00000000000000001513823313531000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-752%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%ED%8F%89%ED%83%9D%EC%B2%AD%EB%B6%81+B12BL%3E%29",
+   "event_type": "변경승인",
+   "district_label": "평택청북",
+   "block": "B12BL",
+   "project_name": "평택청 택지개발사업지구 내 12 공공주택건설사업 북                B   BL",
+   "project_id": "평택청북|B12BL"
+  },
+  {
+   "content_id": "00000000000000001608531664837000",
+   "notice_no": "국토교통부고시 제2020-1009호",
+   "date": "2020-12-23",
+   "event_type": "최초승인",
+   "district_label": "평택청북",
+   "block": "B13BL",
+   "project_name": "평택청북 B13BL 공공주택건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608531663248000&tocId=00000000000000001608531664837000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1009%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%28%ED%8F%89%ED%83%9D%EC%B2%AD%EB%B6%81+B13BL+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "평택청북",
+   "project_id": "평택청북|B13",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608531664837000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608531664837000.txt",
+     "lines": [
+      40,
+      59
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 (평택청북 B13BL 행복주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(행복주택 260세대, 12층 이하) 및 부대‧복리시설",
+      "ㅇ 사 업 면 적 : 7,645.40㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  }
+ ]
+}
