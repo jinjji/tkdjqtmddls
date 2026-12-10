@@ -2,9 +2,9 @@
   "summary": {
     "notice_count": 2365,
     "target_count": 2762,
-    "district_count": 524,
-    "multi_target_district_count": 441,
-    "single_target_district_count": 83
+    "district_count": 512,
+    "multi_target_district_count": 439,
+    "single_target_district_count": 73
   },
   "districts": [
     {
@@ -13098,83 +13098,12 @@
     {
       "district": "광주효천",
       "source_district_labels": [
-        "광주효천"
-      ],
-      "notice_count": 2,
-      "target_count": 2,
-      "notices": [
-        {
-          "content_id": "00000000000000001543365030442000",
-          "notice_no": "국토교통부고시 제2018-708호",
-          "date": "2018-11-29",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543365028598000&tocId=00000000000000001543365030442000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-708%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C+A-1BL%E3%80%89%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "광주효천",
-              "block": "A-1BL",
-              "project_name": "광주효천 A-1BL 공공주택건설사업(국민임대)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 711,
-              "units_after": 710,
-              "units_by_type": "국민임대 710",
-              "housing_types": "국민임대",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 29787,
-              "project_area_after": 29757.3,
-              "site_area_before": 29787,
-              "site_area_after": 29757.3,
-              "floor_area_before": 54040.11,
-              "floor_area_after": 55849.36
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001626840876449000",
-          "notice_no": "국토교통부고시 제2021-976호",
-          "date": "2021-07-26",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001626938716277000&tocId=I0000000000000001626840876449000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%EC%8B%A0%EA%B3%A0%28%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C+A-1BL%29",
-          "targets": [
-            {
-              "event_type": "경미한 변경",
-              "district_label": "광주효천",
-              "block": "A-1BL",
-              "project_name": "광주효천 A-1BL 공공주택건설사업(국민임대)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 710,
-              "units_after": 710,
-              "units_by_type": "국민임대 710",
-              "housing_types": "국민임대",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 29757.3,
-              "project_area_after": 29757.3,
-              "site_area_before": 29757.3,
-              "site_area_after": 29757.3,
-              "floor_area_before": 55849.36,
-              "floor_area_after": 55900.74
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "광주효천1",
-      "source_district_labels": [
+        "광주효천",
         "광주효천1",
         "광주효천1지구"
       ],
-      "notice_count": 3,
-      "target_count": 3,
+      "notice_count": 5,
+      "target_count": 5,
       "notices": [
         {
           "content_id": "00000000000000001513932561019000",
@@ -13239,6 +13168,37 @@
           ]
         },
         {
+          "content_id": "00000000000000001543365030442000",
+          "notice_no": "국토교통부고시 제2018-708호",
+          "date": "2018-11-29",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001543365028598000&tocId=00000000000000001543365030442000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-708%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C+A-1BL%E3%80%89%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "광주효천",
+              "block": "A-1BL",
+              "project_name": "광주효천 A-1BL 공공주택건설사업(국민임대)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 711,
+              "units_after": 710,
+              "units_by_type": "국민임대 710",
+              "housing_types": "국민임대",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 29787,
+              "project_area_after": 29757.3,
+              "site_area_before": 29787,
+              "site_area_after": 29757.3,
+              "floor_area_before": 54040.11,
+              "floor_area_after": 55849.36
+            }
+          ]
+        },
+        {
           "content_id": "I0000000000000001623396604496000",
           "notice_no": "국토교통부고시 제2021-866호",
           "date": "2021-06-16",
@@ -13266,6 +13226,37 @@
               "site_area_after": 29757,
               "floor_area_before": "",
               "floor_area_after": ""
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001626840876449000",
+          "notice_no": "국토교통부고시 제2021-976호",
+          "date": "2021-07-26",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001626938716277000&tocId=I0000000000000001626840876449000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EA%B2%BD%EB%AF%B8%ED%95%9C+%EB%B3%80%EA%B2%BD+%EC%8B%A0%EA%B3%A0%28%EA%B4%91%EC%A3%BC%ED%9A%A8%EC%B2%9C+A-1BL%29",
+          "targets": [
+            {
+              "event_type": "경미한 변경",
+              "district_label": "광주효천",
+              "block": "A-1BL",
+              "project_name": "광주효천 A-1BL 공공주택건설사업(국민임대)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 710,
+              "units_after": 710,
+              "units_by_type": "국민임대 710",
+              "housing_types": "국민임대",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 29757.3,
+              "project_area_after": 29757.3,
+              "site_area_before": 29757.3,
+              "site_area_after": 29757.3,
+              "floor_area_before": 55849.36,
+              "floor_area_after": 55900.74
             }
           ]
         }
@@ -17542,10 +17533,11 @@
     {
       "district": "남양주금곡",
       "source_district_labels": [
+        "남양주 금곡.양정",
         "남양주금곡"
       ],
-      "notice_count": 3,
-      "target_count": 3,
+      "notice_count": 4,
+      "target_count": 4,
       "notices": [
         {
           "content_id": "00000000000000001576481870102000",
@@ -17575,6 +17567,37 @@
               "site_area_after": 7859,
               "floor_area_before": "",
               "floor_area_after": 37510.11
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001597912437628000",
+          "notice_no": "국토교통부고시 제2020-581호",
+          "date": "2020-08-24",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "남양주 금곡.양정",
+              "block": "",
+              "project_name": "남양주 금곡.양정 행정복지센터 복합개발(행복주택)",
+              "project_discriminator": "",
+              "location": "경기도 남양주시 금곡동 687-16 일원",
+              "units_before": 352,
+              "units_after": 352,
+              "units_by_type": "행복주택 352",
+              "housing_types": "행복주택",
+              "value_source": "manual",
+              "label_source": "manual",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 13520.7,
+              "project_area_after": 13520.7,
+              "site_area_before": 7859,
+              "site_area_after": 7859,
+              "floor_area_before": "",
+              "floor_area_after": ""
             }
           ]
         },
@@ -34200,6 +34223,143 @@
       ]
     },
     {
+      "district": "서울독산",
+      "source_district_labels": [
+        "서울독산",
+        "서울독산 LH13단지",
+        "서울독산13(광명하안13",
+        "서울독산13(광명하안13)"
+      ],
+      "notice_count": 4,
+      "target_count": 4,
+      "notices": [
+        {
+          "content_id": "00000000000000001546560841501000",
+          "notice_no": "국토교통부고시 제2018-979호",
+          "date": "2019-01-07",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560841501000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-979%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B0+LH13%EB%8B%A8%EC%A7%80%E3%80%89%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "서울독산",
+              "block": "LH13단지",
+              "project_name": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 3292,
+              "units_after": 3337,
+              "units_by_type": "영구임대 3316 / 행복주택 21",
+              "housing_types": "영구임대 / 행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 100920.7,
+              "project_area_after": 100920.7,
+              "site_area_before": 100920.7,
+              "site_area_after": 100920.7,
+              "floor_area_before": 171999.36,
+              "floor_area_after": 175767.25
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001639029589851000",
+          "notice_no": "국토교통부고시 제2021-1334호",
+          "date": "2021-12-14",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639122902088000&tocId=I0000000000000001639029589851000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B0+LH13%EB%8B%A8%EC%A7%80%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "서울독산 LH13단지",
+              "block": "",
+              "project_name": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 3337,
+              "units_after": 3337,
+              "units_by_type": "영구임대 3316 / 행복주택 21",
+              "housing_types": "영구임대 / 행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 100920.7,
+              "project_area_after": 100920.7,
+              "site_area_before": 100920.7,
+              "site_area_after": 100920.7,
+              "floor_area_before": 175767.25,
+              "floor_area_after": 175767.25
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001649834054608000",
+          "notice_no": "국토교통부고시 제2022-198호",
+          "date": "2022-04-18",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649917449765000&tocId=I0000000000000001649834054608000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B013%28%EA%B4%91%EB%AA%85%ED%95%98%EC%95%8813%29%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "서울독산13(광명하안13)",
+              "block": "",
+              "project_name": "서울독산13(광명하안13)고령자 복지주택 건설사업 (영구,행복)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 3292,
+              "units_after": 3302,
+              "units_by_type": "영구임대 3292 / 영구임대 6 / 행복주택 4",
+              "housing_types": "영구임대 / 행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 100920.7,
+              "project_area_after": 100920.7,
+              "site_area_before": 100920.7,
+              "site_area_after": 100920.7,
+              "floor_area_before": 171999.36,
+              "floor_area_after": 174430.62
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001709775529589000",
+          "notice_no": "국토교통부고시 제2024-139호",
+          "date": "2024-03-13",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001710139460985000&tocId=I0000000000000001709775529589000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-139%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "서울독산13(광명하안13",
+              "block": "",
+              "project_name": "서울독산13(광명하안13)고령자 복지주택 건설사업 (영구,행복)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 3302,
+              "units_after": 3302,
+              "units_by_type": "영구임대 3292 / 영구임대 6 / 행복주택 4",
+              "housing_types": "영구임대 / 행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 100920.7,
+              "project_area_after": 100920.7,
+              "site_area_before": 100920.7,
+              "site_area_after": 100920.7,
+              "floor_area_before": 174430.62,
+              "floor_area_after": 174430.62
+            }
+          ]
+        }
+      ]
+    },
+    {
       "district": "서울동작",
       "source_district_labels": [
         "서울동작"
@@ -45196,12 +45356,15 @@
     {
       "district": "양주회천",
       "source_district_labels": [
+        "양주덕계 (양주회천 택지개발사업지구 내)",
+        "양주덕계(양주회천",
         "양주신도시(회천)",
+        "양주회정 (양주신도시 옥정·회천)",
         "양주회천",
         "양주회천지구"
       ],
-      "notice_count": 32,
-      "target_count": 38,
+      "notice_count": 35,
+      "target_count": 41,
       "notices": [
         {
           "content_id": "00000000000000001484554098532000",
@@ -45370,6 +45533,68 @@
               "site_area_after": 57142,
               "floor_area_before": "",
               "floor_area_after": 104301.49
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001546560842724000",
+          "notice_no": "국토교통부고시 제2018-1001호",
+          "date": "2019-01-07",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842724000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1001%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%96%91%EC%A3%BC%EB%8D%95%EA%B3%84%E3%80%89%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "양주덕계 (양주회천 택지개발사업지구 내)",
+              "block": "A-15BL",
+              "project_name": "양주덕계 공공주택(행복주택)건설사업",
+              "project_discriminator": "",
+              "location": "경기도 양주시 양주회천 택지개발사업지구 내 A-15BL",
+              "units_before": "",
+              "units_after": 880,
+              "units_by_type": "",
+              "housing_types": "",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 22243,
+              "site_area_before": "",
+              "site_area_after": 22243,
+              "floor_area_before": "",
+              "floor_area_after": 50652.9
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001546560842809000",
+          "notice_no": "국토교통부고시 제2018-1002호",
+          "date": "2019-01-07",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842809000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1002%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%96%91%EC%A3%BC%ED%9A%8C%EC%A0%95%E3%80%89%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "양주회정 (양주신도시 옥정·회천)",
+              "block": "A-10(2)BL",
+              "project_name": "양주회정 공공주택(행복주택) 건설사업",
+              "project_discriminator": "",
+              "location": "경기도 양주시 회정동 일원 양주신도시(옥정·회천) 내 A-10(2)BL",
+              "units_before": "",
+              "units_after": 680,
+              "units_by_type": "행복주택 680",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 15980,
+              "site_area_before": "",
+              "site_area_after": 15980,
+              "floor_area_before": "",
+              "floor_area_after": 39540.93
             }
           ]
         },
@@ -45811,6 +46036,37 @@
               "site_area_after": 35718,
               "floor_area_before": "",
               "floor_area_after": 98055.01
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001609466312363000",
+          "notice_no": "국토교통부고시 제2020-1155호",
+          "date": "2021-01-04",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312363000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1155%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%96%91%EC%A3%BC%EB%8D%95%EA%B3%84%5B%EC%96%91%EC%A3%BC%ED%9A%8C%EC%B2%9C+A-15BL%5D%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "양주덕계(양주회천",
+              "block": "A-15BL",
+              "project_name": "양주덕계[양주회천 A-15BL] 공공주택 건설사업 (행복주택)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 880,
+              "units_after": 880,
+              "units_by_type": "행복 880",
+              "housing_types": "행복",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 22243,
+              "project_area_after": 22243,
+              "site_area_before": 22243,
+              "site_area_after": 22243,
+              "floor_area_before": 50652.9,
+              "floor_area_after": 54990.97
             }
           ]
         },
@@ -50242,14 +50498,15 @@
       ]
     },
     {
-      "district": "울산다운2",
+      "district": "울산다운",
       "source_district_labels": [
+        "울산다운",
         "울산다운2",
         "울산다운2 공공주택지구",
         "울산다운2지구"
       ],
       "notice_count": 34,
-      "target_count": 35,
+      "target_count": 36,
       "notices": [
         {
           "content_id": "00000000000000001483402401738000",
@@ -50867,6 +51124,29 @@
               "project_area_after": 23992,
               "site_area_before": 23992,
               "site_area_after": 23992,
+              "floor_area_before": "",
+              "floor_area_after": ""
+            },
+            {
+              "event_type": "변경승인",
+              "district_label": "울산다운",
+              "block": "A-5BL",
+              "project_name": "울산다운 A-5BL 공공주택건설사업(국민임대)",
+              "project_discriminator": "",
+              "location": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-5BL",
+              "units_before": 701,
+              "units_after": 701,
+              "units_by_type": "국민임대 701",
+              "housing_types": "국민임대",
+              "value_source": "manual",
+              "label_source": "manual",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 28043,
+              "project_area_after": 28043,
+              "site_area_before": 28043,
+              "site_area_after": 28043,
               "floor_area_before": "",
               "floor_area_after": ""
             }
@@ -60241,11 +60521,168 @@
     {
       "district": "인천석남",
       "source_district_labels": [
-        "인천석남"
+        "인천석남",
+        "인천석남 거북이기지",
+        "인천석남 어울림센터"
       ],
-      "notice_count": 1,
-      "target_count": 2,
+      "notice_count": 6,
+      "target_count": 7,
       "notices": [
+        {
+          "content_id": "00000000000000001609288020525000",
+          "notice_no": "국토교통부고시 제2020-1126호",
+          "date": "2020-12-31",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020525000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1126%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EA%B1%B0%EB%B6%81%EC%9D%B4%EA%B8%B0%EC%A7%80%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "인천석남 거북이기지",
+              "block": "",
+              "project_name": "인천석남 거북이기지 공공주택 건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "인천광역시 서구 석남동 484-4번지",
+              "units_before": "",
+              "units_after": 58,
+              "units_by_type": "행복주택 58",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 2224.3,
+              "site_area_before": "",
+              "site_area_after": 2224.3,
+              "floor_area_before": "",
+              "floor_area_after": 7708.57
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001609288020561000",
+          "notice_no": "국토교통부고시 제2020-1127호",
+          "date": "2020-12-31",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020561000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1127%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EC%96%B4%EC%9A%B8%EB%A6%BC%EC%84%BC%ED%84%B0%29%29",
+          "targets": [
+            {
+              "event_type": "최초승인",
+              "district_label": "인천석남 어울림센터",
+              "block": "",
+              "project_name": "인천석남 어울림센터 공공주택 건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "인천광역시 서구 석남동 481-1번지",
+              "units_before": "",
+              "units_after": 109,
+              "units_by_type": "행복주택 109",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 2975.8,
+              "site_area_before": "",
+              "site_area_after": 2975.8,
+              "floor_area_before": "",
+              "floor_area_after": 11323.88
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001612749023246000",
+          "notice_no": "국토교통부고시 제2021-81호",
+          "date": "2021-02-09",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001612749022275000&tocId=00000000000000001612749023246000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-81%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EA%B1%B0%EB%B6%81%EC%9D%B4%EA%B8%B0%EC%A7%80%29+%EC%A0%95%EC%A0%95%29",
+          "targets": [
+            {
+              "event_type": "정정고시",
+              "district_label": "인천석남 거북이기지",
+              "block": "",
+              "project_name": "인천석남 거북이기지 공공주택 건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "인천광역시 서구 석남동 484-4번지",
+              "units_before": "",
+              "units_after": 58,
+              "units_by_type": "행복주택 58",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": "",
+              "project_area_after": 2224.3,
+              "site_area_before": "",
+              "site_area_after": 2224.3,
+              "floor_area_before": "",
+              "floor_area_after": 7708.57
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001649053778338000",
+          "notice_no": "국토교통부고시 제2022-182호",
+          "date": "2022-04-07",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649138130945000&tocId=I0000000000000001649053778338000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EC%96%B4%EC%9A%B8%EB%A6%BC%EC%84%BC%ED%84%B0%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "인천석남 어울림센터",
+              "block": "",
+              "project_name": "인천석남 어울림센터 공공주택건설사업 (행복주택) (변경없음)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 109,
+              "units_after": 110,
+              "units_by_type": "행복주택 110",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 2975.8,
+              "project_area_after": 2975.8,
+              "site_area_before": 2975.8,
+              "site_area_after": 2975.8,
+              "floor_area_before": 11323.88,
+              "floor_area_after": 11224.62
+            }
+          ]
+        },
+        {
+          "content_id": "I0000000000000001649231827630000",
+          "notice_no": "국토교통부고시 제2022-183호",
+          "date": "2022-04-11",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649308421895000&tocId=I0000000000000001649231827630000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EA%B1%B0%EB%B6%81%EC%9D%B4%EA%B8%B0%EC%A7%80%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "인천석남 거북이기지",
+              "block": "",
+              "project_name": "인천석남 거북이기지 공공주택 건설사업(행복주택) (변경없음)",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 58,
+              "units_after": 58,
+              "units_by_type": "행복주택 58",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 2224.3,
+              "project_area_after": 2224.3,
+              "site_area_before": 2224.3,
+              "site_area_after": 2224.3,
+              "floor_area_before": 7708.57,
+              "floor_area_after": 7759.59
+            }
+          ]
+        },
         {
           "content_id": "I0000000000000001724225631319000",
           "notice_no": "국토교통부고시 제2024-440호",
@@ -60297,181 +60734,6 @@
               "site_area_after": 2224.3,
               "floor_area_before": "",
               "floor_area_after": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "인천석남 거북이기지",
-      "source_district_labels": [
-        "인천석남 거북이기지"
-      ],
-      "notice_count": 3,
-      "target_count": 3,
-      "notices": [
-        {
-          "content_id": "00000000000000001609288020525000",
-          "notice_no": "국토교통부고시 제2020-1126호",
-          "date": "2020-12-31",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020525000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1126%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EA%B1%B0%EB%B6%81%EC%9D%B4%EA%B8%B0%EC%A7%80%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "인천석남 거북이기지",
-              "block": "",
-              "project_name": "인천석남 거북이기지 공공주택 건설사업(행복주택)",
-              "project_discriminator": "",
-              "location": "인천광역시 서구 석남동 484-4번지",
-              "units_before": "",
-              "units_after": 58,
-              "units_by_type": "행복주택 58",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 2224.3,
-              "site_area_before": "",
-              "site_area_after": 2224.3,
-              "floor_area_before": "",
-              "floor_area_after": 7708.57
-            }
-          ]
-        },
-        {
-          "content_id": "00000000000000001612749023246000",
-          "notice_no": "국토교통부고시 제2021-81호",
-          "date": "2021-02-09",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001612749022275000&tocId=00000000000000001612749023246000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-81%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EA%B1%B0%EB%B6%81%EC%9D%B4%EA%B8%B0%EC%A7%80%29+%EC%A0%95%EC%A0%95%29",
-          "targets": [
-            {
-              "event_type": "정정고시",
-              "district_label": "인천석남 거북이기지",
-              "block": "",
-              "project_name": "인천석남 거북이기지 공공주택 건설사업(행복주택)",
-              "project_discriminator": "",
-              "location": "인천광역시 서구 석남동 484-4번지",
-              "units_before": "",
-              "units_after": 58,
-              "units_by_type": "행복주택 58",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 2224.3,
-              "site_area_before": "",
-              "site_area_after": 2224.3,
-              "floor_area_before": "",
-              "floor_area_after": 7708.57
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001649231827630000",
-          "notice_no": "국토교통부고시 제2022-183호",
-          "date": "2022-04-11",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649308421895000&tocId=I0000000000000001649231827630000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EA%B1%B0%EB%B6%81%EC%9D%B4%EA%B8%B0%EC%A7%80%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "인천석남 거북이기지",
-              "block": "",
-              "project_name": "인천석남 거북이기지 공공주택 건설사업(행복주택) (변경없음)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 58,
-              "units_after": 58,
-              "units_by_type": "행복주택 58",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 2224.3,
-              "project_area_after": 2224.3,
-              "site_area_before": 2224.3,
-              "site_area_after": 2224.3,
-              "floor_area_before": 7708.57,
-              "floor_area_after": 7759.59
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "인천석남 어울림센터",
-      "source_district_labels": [
-        "인천석남 어울림센터"
-      ],
-      "notice_count": 2,
-      "target_count": 2,
-      "notices": [
-        {
-          "content_id": "00000000000000001609288020561000",
-          "notice_no": "국토교통부고시 제2020-1127호",
-          "date": "2020-12-31",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609288016949000&tocId=00000000000000001609288020561000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1127%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EC%96%B4%EC%9A%B8%EB%A6%BC%EC%84%BC%ED%84%B0%29%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "인천석남 어울림센터",
-              "block": "",
-              "project_name": "인천석남 어울림센터 공공주택 건설사업(행복주택)",
-              "project_discriminator": "",
-              "location": "인천광역시 서구 석남동 481-1번지",
-              "units_before": "",
-              "units_after": 109,
-              "units_by_type": "행복주택 109",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 2975.8,
-              "site_area_before": "",
-              "site_area_after": 2975.8,
-              "floor_area_before": "",
-              "floor_area_after": 11323.88
-            }
-          ]
-        },
-        {
-          "content_id": "I0000000000000001649053778338000",
-          "notice_no": "국토교통부고시 제2022-182호",
-          "date": "2022-04-07",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649138130945000&tocId=I0000000000000001649053778338000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%9D%B8%EC%B2%9C%EC%84%9D%EB%82%A8+%EC%96%B4%EC%9A%B8%EB%A6%BC%EC%84%BC%ED%84%B0%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "인천석남 어울림센터",
-              "block": "",
-              "project_name": "인천석남 어울림센터 공공주택건설사업 (행복주택) (변경없음)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 109,
-              "units_after": 110,
-              "units_by_type": "행복주택 110",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 2975.8,
-              "project_area_after": 2975.8,
-              "site_area_before": 2975.8,
-              "site_area_after": 2975.8,
-              "floor_area_before": 11323.88,
-              "floor_area_after": 11224.62
             }
           ]
         }
@@ -75892,10 +76154,11 @@
         "평택고덕 국제화계획지구",
         "평택고덕국제화",
         "평택고덕국제화계획",
-        "평택고덕국제화지구"
+        "평택고덕국제화지구",
+        "평택서정(고덕)"
       ],
-      "notice_count": 62,
-      "target_count": 67,
+      "notice_count": 63,
+      "target_count": 68,
       "notices": [
         {
           "content_id": "00000000000000001513822556971000",
@@ -76351,6 +76614,37 @@
               "site_area_after": 40621,
               "floor_area_before": "",
               "floor_area_after": 99991.89
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001575351834770000",
+          "notice_no": "국토교통부고시 제2019-696호",
+          "date": "2019-12-05",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575351833828000&tocId=00000000000000001575351834770000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-696%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%5B%ED%8F%89%ED%83%9D%EC%84%9C%EC%A0%95%3C%EA%B3%A0%EB%8D%95%3E+Aa-6BL%3E%5D%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "평택서정(고덕)",
+              "block": "Aa-6BL",
+              "project_name": "평택서정[고덕] Aa-6BL 공공주택건설사업(행복주택)",
+              "project_discriminator": "",
+              "location": "좌동",
+              "units_before": 1600,
+              "units_after": 1600,
+              "units_by_type": "행복주택 1600",
+              "housing_types": "행복주택",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 39150,
+              "project_area_after": 39006.5,
+              "site_area_before": 39150,
+              "site_area_after": 39006.5,
+              "floor_area_before": 90422.6,
+              "floor_area_after": 90054
             }
           ]
         },
@@ -88049,47 +88343,6 @@
       ]
     },
     {
-      "district": "남양주 금곡.양정",
-      "source_district_labels": [
-        "남양주 금곡.양정"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "00000000000000001597912437628000",
-          "notice_no": "국토교통부고시 제2020-581호",
-          "date": "2020-08-24",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597912437107000&tocId=00000000000000001597912437628000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-581%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%5B%EA%B5%AC%5D%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD+%EB%93%B1+18%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "남양주 금곡.양정",
-              "block": "",
-              "project_name": "남양주 금곡.양정 행정복지센터 복합개발(행복주택)",
-              "project_discriminator": "",
-              "location": "경기도 남양주시 금곡동 687-16 일원",
-              "units_before": 352,
-              "units_after": 352,
-              "units_by_type": "행복주택 352",
-              "housing_types": "행복주택",
-              "value_source": "manual",
-              "label_source": "manual",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 13520.7,
-              "project_area_after": 13520.7,
-              "site_area_before": 7859,
-              "site_area_after": 7859,
-              "floor_area_before": "",
-              "floor_area_after": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
       "district": "남양주별내2",
       "source_district_labels": [
         "남양주별내2"
@@ -88705,170 +88958,6 @@
       ]
     },
     {
-      "district": "서울독산",
-      "source_district_labels": [
-        "서울독산"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "00000000000000001546560841501000",
-          "notice_no": "국토교통부고시 제2018-979호",
-          "date": "2019-01-07",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560841501000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-979%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B0+LH13%EB%8B%A8%EC%A7%80%E3%80%89%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "서울독산",
-              "block": "LH13단지",
-              "project_name": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 3292,
-              "units_after": 3337,
-              "units_by_type": "영구임대 3316 / 행복주택 21",
-              "housing_types": "영구임대 / 행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 100920.7,
-              "project_area_after": 100920.7,
-              "site_area_before": 100920.7,
-              "site_area_after": 100920.7,
-              "floor_area_before": 171999.36,
-              "floor_area_after": 175767.25
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "서울독산13(광명하안13",
-      "source_district_labels": [
-        "서울독산13(광명하안13"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "I0000000000000001709775529589000",
-          "notice_no": "국토교통부고시 제2024-139호",
-          "date": "2024-03-13",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001710139460985000&tocId=I0000000000000001709775529589000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-139%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "서울독산13(광명하안13",
-              "block": "",
-              "project_name": "서울독산13(광명하안13)고령자 복지주택 건설사업 (영구,행복)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 3302,
-              "units_after": 3302,
-              "units_by_type": "영구임대 3292 / 영구임대 6 / 행복주택 4",
-              "housing_types": "영구임대 / 행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 100920.7,
-              "project_area_after": 100920.7,
-              "site_area_before": 100920.7,
-              "site_area_after": 100920.7,
-              "floor_area_before": 174430.62,
-              "floor_area_after": 174430.62
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "서울독산13(광명하안13)",
-      "source_district_labels": [
-        "서울독산13(광명하안13)"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "I0000000000000001649834054608000",
-          "notice_no": "국토교통부고시 제2022-198호",
-          "date": "2022-04-18",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001649917449765000&tocId=I0000000000000001649834054608000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B013%28%EA%B4%91%EB%AA%85%ED%95%98%EC%95%8813%29%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "서울독산13(광명하안13)",
-              "block": "",
-              "project_name": "서울독산13(광명하안13)고령자 복지주택 건설사업 (영구,행복)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 3292,
-              "units_after": 3302,
-              "units_by_type": "영구임대 3292 / 영구임대 6 / 행복주택 4",
-              "housing_types": "영구임대 / 행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 100920.7,
-              "project_area_after": 100920.7,
-              "site_area_before": 100920.7,
-              "site_area_after": 100920.7,
-              "floor_area_before": 171999.36,
-              "floor_area_after": 174430.62
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "서울독산 LH13단지",
-      "source_district_labels": [
-        "서울독산 LH13단지"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "I0000000000000001639029589851000",
-          "notice_no": "국토교통부고시 제2021-1334호",
-          "date": "2021-12-14",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639122902088000&tocId=I0000000000000001639029589851000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B0+LH13%EB%8B%A8%EC%A7%80%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "서울독산 LH13단지",
-              "block": "",
-              "project_name": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 3337,
-              "units_after": 3337,
-              "units_by_type": "영구임대 3316 / 행복주택 21",
-              "housing_types": "영구임대 / 행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 100920.7,
-              "project_area_after": 100920.7,
-              "site_area_before": 100920.7,
-              "site_area_after": 100920.7,
-              "floor_area_before": 175767.25,
-              "floor_area_after": 175767.25
-            }
-          ]
-        }
-      ]
-    },
-    {
       "district": "서울서계",
       "source_district_labels": [
         "서울서계"
@@ -89246,129 +89335,6 @@
       ]
     },
     {
-      "district": "양주덕계(양주회천",
-      "source_district_labels": [
-        "양주덕계(양주회천"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "00000000000000001609466312363000",
-          "notice_no": "국토교통부고시 제2020-1155호",
-          "date": "2021-01-04",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312363000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1155%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%96%91%EC%A3%BC%EB%8D%95%EA%B3%84%5B%EC%96%91%EC%A3%BC%ED%9A%8C%EC%B2%9C+A-15BL%5D%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "양주덕계(양주회천",
-              "block": "A-15BL",
-              "project_name": "양주덕계[양주회천 A-15BL] 공공주택 건설사업 (행복주택)",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 880,
-              "units_after": 880,
-              "units_by_type": "행복 880",
-              "housing_types": "행복",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 22243,
-              "project_area_after": 22243,
-              "site_area_before": 22243,
-              "site_area_after": 22243,
-              "floor_area_before": 50652.9,
-              "floor_area_after": 54990.97
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "양주덕계 (양주회천 택지개발사업지구 내)",
-      "source_district_labels": [
-        "양주덕계 (양주회천 택지개발사업지구 내)"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "00000000000000001546560842724000",
-          "notice_no": "국토교통부고시 제2018-1001호",
-          "date": "2019-01-07",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842724000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1001%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%96%91%EC%A3%BC%EB%8D%95%EA%B3%84%E3%80%89%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "양주덕계 (양주회천 택지개발사업지구 내)",
-              "block": "A-15BL",
-              "project_name": "양주덕계 공공주택(행복주택)건설사업",
-              "project_discriminator": "",
-              "location": "경기도 양주시 양주회천 택지개발사업지구 내 A-15BL",
-              "units_before": "",
-              "units_after": 880,
-              "units_by_type": "",
-              "housing_types": "",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 22243,
-              "site_area_before": "",
-              "site_area_after": 22243,
-              "floor_area_before": "",
-              "floor_area_after": 50652.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "양주회정 (양주신도시 옥정·회천)",
-      "source_district_labels": [
-        "양주회정 (양주신도시 옥정·회천)"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "00000000000000001546560842809000",
-          "notice_no": "국토교통부고시 제2018-1002호",
-          "date": "2019-01-07",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842809000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1002%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%96%91%EC%A3%BC%ED%9A%8C%EC%A0%95%E3%80%89%29",
-          "targets": [
-            {
-              "event_type": "최초승인",
-              "district_label": "양주회정 (양주신도시 옥정·회천)",
-              "block": "A-10(2)BL",
-              "project_name": "양주회정 공공주택(행복주택) 건설사업",
-              "project_discriminator": "",
-              "location": "경기도 양주시 회정동 일원 양주신도시(옥정·회천) 내 A-10(2)BL",
-              "units_before": "",
-              "units_after": 680,
-              "units_by_type": "행복주택 680",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": "",
-              "project_area_after": 15980,
-              "site_area_before": "",
-              "site_area_after": 15980,
-              "floor_area_before": "",
-              "floor_area_after": 39540.93
-            }
-          ]
-        }
-      ]
-    },
-    {
       "district": "여수수정",
       "source_district_labels": [
         "여수수정지구"
@@ -89609,47 +89575,6 @@
               "site_area_after": 1147.9,
               "floor_area_before": 4774.58,
               "floor_area_after": 4529.43
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "울산다운",
-      "source_district_labels": [
-        "울산다운"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "I0000000000000001656392143367000",
-          "notice_no": "국토교통부고시 제2022-385호",
-          "date": "2022-07-01",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656392143367000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+A-5BL+%EB%93%B1+9%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "울산다운",
-              "block": "A-5BL",
-              "project_name": "울산다운 A-5BL 공공주택건설사업(국민임대)",
-              "project_discriminator": "",
-              "location": "울산광역시 중구 다운동 울주군 범서읍 서사리, 척과리 일원 울산다운2지구 내 A-5BL",
-              "units_before": 701,
-              "units_after": 701,
-              "units_by_type": "국민임대 701",
-              "housing_types": "국민임대",
-              "value_source": "manual",
-              "label_source": "manual",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 28043,
-              "project_area_after": 28043,
-              "site_area_before": 28043,
-              "site_area_after": 28043,
-              "floor_area_before": "",
-              "floor_area_after": ""
             }
           ]
         }
@@ -90645,47 +90570,6 @@
               "site_area_after": 12907.7,
               "floor_area_before": "",
               "floor_area_after": 22657.87
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "평택서정(고덕)",
-      "source_district_labels": [
-        "평택서정(고덕)"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "00000000000000001575351834770000",
-          "notice_no": "국토교통부고시 제2019-696호",
-          "date": "2019-12-05",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575351833828000&tocId=00000000000000001575351834770000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-696%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%5B%ED%8F%89%ED%83%9D%EC%84%9C%EC%A0%95%3C%EA%B3%A0%EB%8D%95%3E+Aa-6BL%3E%5D%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "평택서정(고덕)",
-              "block": "Aa-6BL",
-              "project_name": "평택서정[고덕] Aa-6BL 공공주택건설사업(행복주택)",
-              "project_discriminator": "",
-              "location": "좌동",
-              "units_before": 1600,
-              "units_after": 1600,
-              "units_by_type": "행복주택 1600",
-              "housing_types": "행복주택",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 39150,
-              "project_area_after": 39006.5,
-              "site_area_before": 39150,
-              "site_area_after": 39006.5,
-              "floor_area_before": 90422.6,
-              "floor_area_after": 90054
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
  "district": "서울독산",
- "target_count": 1,
+ "target_count": 4,
  "records": [
   {
    "content_id": "00000000000000001546560841501000",
@@ -38,5 +38,21 @@
    "predecessor": null
   }
  ],
- "unresolved": []
+ "unresolved": [
+  {
+   "content_id": "I0000000000000001639029589851000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001649834054608000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  },
+  {
+   "content_id": "I0000000000000001709775529589000",
+   "target_index": 0,
+   "reason": "블록 없음/혼재로 사업 구분 필요"
+  }
+ ]
 }

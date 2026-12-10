@@ -1,7 +1,7 @@
 {
  "district": "양주회천",
- "notice_count": 32,
- "target_count": 38,
+ "notice_count": 35,
+ "target_count": 41,
  "records": [
   {
    "content_id": "00000000000000001484554098532000",
@@ -340,6 +340,78 @@
      "excerpts": [
       "공공주택건설 사업계획 승인(양주회천 A25BL)",
       "ㅇ 사 업 면 적 : 57,142.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546560842724000",
+   "notice_no": "국토교통부고시 제2018-1001호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "양주덕계 (양주회천 택지개발사업지구 내)",
+   "block": "A-15BL",
+   "project_name": "양주덕계 공공주택(행복주택)건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842724000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1001%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%96%91%EC%A3%BC%EB%8D%95%EA%B3%84%E3%80%89%29",
+   "target_index": 0,
+   "district": "양주회천",
+   "project_id": "양주회천|A15",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560842724000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842724000.txt",
+     "lines": [
+      4,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 양주덕계(양주회천 택지개발사업 지구내 A-15BL) 공공주",
+      "ㅇ 사 업 규 모 : 아파트 5개동(880세대, 20층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,243.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001546560842809000",
+   "notice_no": "국토교통부고시 제2018-1002호",
+   "date": "2019-01-07",
+   "event_type": "최초승인",
+   "district_label": "양주회정 (양주신도시 옥정·회천)",
+   "block": "A-10(2)BL",
+   "project_name": "양주회정 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546560840588000&tocId=00000000000000001546560842809000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1002%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EC%96%91%EC%A3%BC%ED%9A%8C%EC%A0%95%E3%80%89%29",
+   "target_index": 0,
+   "district": "양주회천",
+   "project_id": "양주회천|A102",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001546560842809000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842809000.txt",
+     "lines": [
+      4,
+      40
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 양주덕계(양주회천 택지개발사업 지구내 A-15BL) 공공주",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 680세대, 15~28층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 15,980.00㎡"
      ]
     }
    ],
@@ -1263,75 +1335,172 @@
    "project_id": "양주회천|A17"
   },
   {
-   "content_id": "00000000000000001611187356104000",
+   "content_id": "00000000000000001609466312363000",
+   "notice_no": "국토교통부고시 제2020-1155호",
+   "date": "2021-01-04",
+   "event_type": "변경승인",
+   "district_label": "양주덕계(양주회천",
+   "block": "A-15BL",
+   "project_name": "양주덕계[양주회천 A-15BL] 공공주택 건설사업 (행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609466310891000&tocId=00000000000000001609466312363000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1155%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EC%96%91%EC%A3%BC%EB%8D%95%EA%B3%84%5B%EC%96%91%EC%A3%BC%ED%9A%8C%EC%B2%9C+A-15BL%5D%29",
    "target_index": 0,
    "district": "양주회천",
-   "status": "범위 밖 선행 고시",
-   "reason": "본문 검색으로 선행 고시 2018-1002호를 확인했으나 지구명 표기가 달라 범위 밖으로 둔다. 블록 일치, 세대수 비교 불가",
-   "evidence": [
-    {
-     "content_id": "00000000000000001611187356104000",
-     "source_path": "data/pdf_text/00000000000000001611187356104000.txt",
-     "source_type": "compiled_text",
-     "lines": [
-      1,
-      65
-     ],
-     "excerpts": [
-      "◉국토교통부고시제2021-43호",
-      "                    공주택건설 사업계획 변경승인(양주회천 A-10(2)BL)",
-      "『공공주택특별법』제35조제1항에 따라 양주회천 A-10(2)BL 공공주택 건설사업(행복주택) 계획을",
-      "변경승인하였기에 다음과 같이 고시합니다.",
-      "   2021년 1월 22일",
-      "                국토교통부장관",
-      "1. 사 업 명 : 양주회천 A-10(2)BL 공공주택 건설사업(행복주택)",
-      "2. 사업시행자",
-      " ㅇ 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 직무대행 장충모",
-      " ㅇ 주   소 : 경상남도 진주시 충의로 19(충무공동)",
-      "                                           101",
-      "  제19925호                              관          보               2021. 1. 22.(금요일)",
-      "3. 사업개요",
-      "        구    분                기      정                              변      경                비     고",
-      "                      경기도 양주시 회정동 773번지 일원",
-      " 가. 대지위치               (양주신도시 택지개발사업지구 내                                좌동",
-      "                    공주택건설 사업계획 변경승인(양주회천 A-10(2)BL)",
-      " 나. 사업면적(㎡)                  15,980.00㎡                               좌동",
-      " 다. 대지면적(㎡)                  15,980.00㎡                               좌동",
-      " 라. 연 면 적(㎡)                 39,540.93㎡                           41,133.90㎡                증)1,592.7",
-      "                      행복주택 3개동(680호, 15∼28층) 및 행복주택 3개동(680호, 17∼28층) 및",
-      " 마. 사업 규모             800세대 10~25층) 및             800세대 9~22층) 및            -",
-      "                            부대·복리시설                  부대·복리시설",
-      " 바. 구조               철근콘크리트 벽식구조                        좌동                  -",
-      " 4. 사 업 비 : 106,494,834천원 (주택도시기금 34,632,400천원)",
-      " 5. 사업기간 : 2018. 12. ～ 2023. 12.",
-      " 6. 기 타: 관계 도서는 경기도청 도시주택과, 양주시청 주택과 및 한국토지주택공사 서울지역본부",
-      "    (02-3416-3769)에 비치하여 토지 소유자 및 이해관계인 등 일반인에게 보이게 합니다."
-     ]
-    }
-   ],
+   "project_id": "양주회천|A15",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
    "cycle": 1,
    "order": 1,
-   "predecessor": null,
-   "followup": null,
-   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 880.0,
+     "current_before": 880.0,
+     "current_after": 880.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22243.0,
+     "current_before": 22243.0,
+     "current_after": 22243.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22243.0,
+     "current_before": 22243.0,
+     "current_after": 22243.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 50652.9,
+     "current_before": 50652.9,
+     "current_after": 54990.97
+    }
+   },
    "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546560842724000",
+    "notice_no": "국토교통부고시 제2018-1001호",
+    "date": "2019-01-07",
+    "target_index": 0,
+    "district": "양주회천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609466312363000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312363000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (양주덕계[양주회천 A-15BL])",
+      "마. 사업규모       (행복 880세대, 6~20층) 및                좌 동",
+      "나. 사업면적(㎡)           22,243.00                   좌 동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546560842724000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842724000.txt",
+     "lines": [
+      4,
+      17
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 양주덕계(양주회천 택지개발사업 지구내 A-15BL) 공공주",
+      "ㅇ 사 업 규 모 : 아파트 5개동(880세대, 20층이하) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 22,243.00㎡"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "00000000000000001611187356104000",
    "notice_no": "국토교통부고시 제2021-43호",
    "date": "2021-01-22",
    "event_type": "변경승인",
-   "search_checked": {
-    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
-    "results": 1,
-    "result": "해당 블록 사업계획 승인 고시 없음"
-   },
-   "prior_hold_reason": "A-10(2)BL 행복주택 680세대 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
-   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 1건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
-   "cited_notice_no": "2018-1002",
-   "review_flag": "선행 고시 2018-1002호(양주회정 (양주신도시 옥정·회천)) 본문에서 확인: 블록 일치, 세대수 비교 불가. 지구명 표기가 달라 연결하지 않음(지구명 통일 시 연결 대상)",
-   "project_id": "양주회천|56104000",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001611187355021000&tocId=00000000000000001611187356104000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-43%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%A3%BC%ED%9A%8C%EC%B2%9C+A-10%282%29BL%29",
    "district_label": "양주회천",
    "block": "A-10(2)BL",
-   "project_name": "양주회천 A-10(2)BL 공공주택 건설사업(행복주택)"
+   "project_name": "양주회천 A-10(2)BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001611187355021000&tocId=00000000000000001611187356104000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2021-43%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%A3%BC%ED%9A%8C%EC%B2%9C+A-10%282%29BL%29",
+   "target_index": 0,
+   "district": "양주회천",
+   "project_id": "양주회천|A102",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 680.0,
+     "current_before": 680.0,
+     "current_after": 680.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15980.0,
+     "current_before": 15980.0,
+     "current_after": 15980.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 15980.0,
+     "current_before": 15980.0,
+     "current_after": 15980.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 39540.93,
+     "current_before": 39540.93,
+     "current_after": 41133.9
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001546560842809000",
+    "notice_no": "국토교통부고시 제2018-1002호",
+    "date": "2019-01-07",
+    "target_index": 0,
+    "district": "양주회천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001611187356104000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001611187356104000.txt",
+     "lines": [
+      36,
+      57
+     ],
+     "excerpts": [
+      "공주택건설 사업계획 변경승인(양주회천 A-10(2)BL)",
+      "행복주택 3개동(680호, 15∼28층) 및 행복주택 3개동(680호, 17∼28층) 및",
+      "나. 사업면적(㎡)                  15,980.00㎡                               좌동"
+     ]
+    },
+    {
+     "content_id": "00000000000000001546560842809000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001546560842809000.txt",
+     "lines": [
+      4,
+      40
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항에 따라 양주덕계(양주회천 택지개발사업 지구내 A-15BL) 공공주",
+      "ㅇ 사 업 규 모 : 아파트 3개동(행복주택 680세대, 15~28층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 15,980.00㎡"
+     ]
+    }
+   ]
   },
   {
    "content_id": "I0000000000000001623396604496000",
@@ -1898,54 +2067,87 @@
   },
   {
    "content_id": "I0000000000000001693439918180000",
-   "target_index": 0,
-   "district": "양주회천",
-   "status": "범위 밖 선행 고시",
-   "reason": "본문 검색으로 선행 고시 2020-1155호를 확인했으나 지구명 표기가 달라 범위 밖으로 둔다. 세대수 880 일치",
-   "evidence": [
-    {
-     "content_id": "I0000000000000001693439918180000",
-     "source_path": "data/pdf_text/I0000000000000001693439918180000.txt",
-     "source_type": "compiled_text",
-     "lines": [
-      1,
-      83
-     ],
-     "excerpts": [
-      "◉국토교통부고시 제2023-502호",
-      "  성남판교대장                                                                                  사업승인 사업승인",
-      "양주회천 A-15BL                                                                               2018. 12",
-      "            경기도 양주시 덕계동                              아파트 5개동 (행복주택            직무대행                  고시일",
-      "공공주택 건설사업               22,243.00 22,243.00                             LH         이한준       ∼",
-      "              770번지 일원                               880호) 및 부대복리시설            장충모                     ∼",
-      "  (행복주택)                                                                                  2023. 12.",
-      "                                                                                                    2024. 05."
-     ]
-    }
-   ],
-   "cycle": 1,
-   "order": 1,
-   "predecessor": null,
-   "followup": null,
-   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
-   "candidates": [],
    "notice_no": "국토교통부고시 제2023-502호",
    "date": "2023-09-05",
    "event_type": "변경승인",
-   "search_checked": {
-    "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
-    "results": 1,
-    "result": "해당 블록 사업계획 승인 고시 없음"
-   },
-   "prior_hold_reason": "A-15BL 행복주택 880호 사업의 변경은 확인되나 해당 고시 구간과 기준 목록에서 더 앞선 승인 관계를 특정할 수 없다.",
-   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 1건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
-   "cited_notice_no": "2020-1155",
-   "review_flag": "선행 고시 2020-1155호(양주덕계(양주회천 …)) 본문에서 확인: 세대수 880 일치. 지구명 표기가 달라 연결하지 않음(지구명 통일 시 연결 대상)",
-   "project_id": "양주회천|18180000",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001693547287158000&tocId=I0000000000000001693439918180000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-502%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%ED%8C%90%EA%B5%90%EB%8C%80%EC%9E%A5+A-10BL+%EB%93%B1+11%EA%B0%9C+%EB%B8%94%EB%A1%9D%29%29",
    "district_label": "양주회천",
    "block": "A-15BL",
-   "project_name": "양주회천 A-15BL 공공주택 건설사업(행복주택)"
+   "project_name": "양주회천 A-15BL 공공주택 건설사업(행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001693547287158000&tocId=I0000000000000001693439918180000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-502%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%ED%8C%90%EA%B5%90%EB%8C%80%EC%9E%A5+A-10BL+%EB%93%B1+11%EA%B0%9C+%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 0,
+   "district": "양주회천",
+   "project_id": "양주회천|A15",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 880.0,
+     "current_before": 880.0,
+     "current_after": 880.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22243.0,
+     "current_before": 22243.0,
+     "current_after": 22243.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22243.0,
+     "current_before": 22243.0,
+     "current_after": 22243.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54990.97,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609466312363000",
+    "notice_no": "국토교통부고시 제2020-1155호",
+    "date": "2021-01-04",
+    "target_index": 0,
+    "district": "양주회천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001693439918180000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001693439918180000.txt",
+     "lines": [
+      71,
+      81
+     ],
+     "excerpts": [
+      "양주회천 A–10(2)BL                                                                            2018. 12",
+      "770번지 일원                               880호) 및 부대복리시설            장충모                     ∼",
+      "공공주택 건설사업               22,243.00 22,243.00                             LH         이한준       ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609466312363000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609466312363000.txt",
+     "lines": [
+      3,
+      24
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인 (양주덕계[양주회천 A-15BL])",
+      "마. 사업규모       (행복 880세대, 6~20층) 및                좌 동",
+      "나. 사업면적(㎡)           22,243.00                   좌 동"
+     ]
+    }
+   ]
   },
   {
    "content_id": "I0000000000000001693439918180000",
@@ -2031,7 +2233,7 @@
    "district_label": "양주회천",
    "block": "A–10(2)BL",
    "project_name": "양주회천 A–10(2)BL 공공주택 건설사업(행복주택)",
-   "project_id": "양주회천|56104000"
+   "project_id": "양주회천|A102"
   },
   {
    "content_id": "I0000000000000001703817054353000",
@@ -2145,87 +2347,85 @@
   },
   {
    "content_id": "I0000000000000001705909739012000",
+   "notice_no": "국토교통부고시 제2024-64호",
+   "date": "2024-01-26",
+   "event_type": "경미한 변경",
+   "district_label": "양주회천",
+   "block": "A-15BL",
+   "project_name": "양주회천 A-15BL 공공주택 건설사업 (행복주택)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001706084686874000&tocId=I0000000000000001705909739012000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-64%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
    "target_index": 0,
    "district": "양주회천",
+   "project_id": "양주회천|A15",
    "status": "연결",
-   "reason": "A-15BL 덕계동 770번지·880세대·22,243㎡ 및 종료월 2024.05가 일치하며 경미한 변경이다.",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 880.0,
+     "current_before": null,
+     "current_after": 880.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22243.0,
+     "current_before": null,
+     "current_after": 22243.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 22243.0,
+     "current_before": null,
+     "current_after": 22243.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 54990.97,
+     "current_before": null,
+     "current_after": 54990.97
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001693439918180000",
+    "notice_no": "국토교통부고시 제2023-502호",
+    "date": "2023-09-05",
+    "target_index": 0,
+    "district": "양주회천"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
    "evidence": [
     {
      "content_id": "I0000000000000001705909739012000",
-     "source_path": "data/pdf_text/I0000000000000001705909739012000.txt",
      "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001705909739012000.txt",
      "lines": [
-      1,
-      32
+      4,
+      4
      ],
      "excerpts": [
-      "◉국토교통부고시 제2024-64호",
-      "『공공주택 특별법』제35조 및 주택법 제15조제4항에 따라 양주회천 A-15BL(행복주택) 공공주택",
-      "건설 사업계획의 경미한 사항 변경을 다음과 같이 고시합니다.",
-      "   2024년 01월 26일",
-      "             국토교통부장관",
-      "            공공주택건설 사업계획 경미한 변경(양주회천 A-15BL)",
-      "1. 사 업 명 : 양주회천 A-15BL 공공주택 건설사업 (행복주택)",
-      "2. 사업시행자",
-      " 가. 시행자의 명칭 및 대표자 성명 : 한국토지주택공사 사장 이 한 준",
-      " 나. 주 소 : 경상남도 진주시 충의로 19 (충무공동)",
-      "3. 사업개요",
-      " 가. 대지위치 : 경기도 양주시 덕계동 770번지 일원",
-      " 나. 사업면적 : 22,243.00(㎡)",
-      " 다. 대지면적 : 22,243.00(㎡)",
-      " 라. 연면적 : 54,990.97(㎡)",
-      " 마. 사업규모 : 아파트 5개동 (행복 880세대, 6∼20층) 및 부대‧복리시설",
-      " 바. 구조 : 철근콘크리트 벽식구조",
-      "4. 사업비(주택도시기금) : 136,913,340천원(44,818,400천원)",
-      "5. 사업기간 : 사업승인 고시일 ～ 2024. 05.",
-      "6. 기 타 : 관계 도서는 한국토지주택공사 경기북부지역본부(02-6908-9057)에 비치하여 토지 소",
-      "          유자 및 이해관계인 등 일반인에게 보이게 함.",
-      " ※ (경미한 사항 변경) 지하주차장 지붕층 슬래브의 구조적 안전성 확보를 위하여 기둥 증설",
-      "           구 분              당 초            변 경      비 고",
-      "      기둥증설 부위             지하1층 주차장             좌동     -",
-      "     지하주차장 기둥수              154개           179개     증 25개"
+      "『공공주택 특별법』제35조 및 주택법 제15조제4항에 따라 양주회천 A-15BL(행복주택) 공공주택"
      ]
     },
     {
      "content_id": "I0000000000000001693439918180000",
-     "source_path": "data/pdf_text/I0000000000000001693439918180000.txt",
      "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001693439918180000.txt",
      "lines": [
-      1,
-      83
+      71,
+      81
      ],
      "excerpts": [
-      "◉국토교통부고시 제2023-502호",
-      "  성남판교대장                                                                                  사업승인 사업승인",
-      "양주회천 A-15BL                                                                               2018. 12",
-      "            경기도 양주시 덕계동                              아파트 5개동 (행복주택            직무대행                  고시일",
-      "공공주택 건설사업               22,243.00 22,243.00                             LH         이한준       ∼",
-      "              770번지 일원                               880호) 및 부대복리시설            장충모                     ∼",
-      "  (행복주택)                                                                                  2023. 12.",
-      "                                                                                                    2024. 05."
+      "양주회천 A–10(2)BL                                                                            2018. 12",
+      "770번지 일원                               880호) 및 부대복리시설            장충모                     ∼",
+      "공공주택 건설사업               22,243.00 22,243.00                             LH         이한준       ∼"
      ]
     }
-   ],
-   "cycle": 1,
-   "order": 1,
-   "predecessor": {
-    "content_id": "I0000000000000001693439918180000",
-    "target_index": 0,
-    "date": "2023-09-05",
-    "notice_no": "국토교통부고시 제2023-502호",
-    "district": "양주회천"
-   },
-   "followup": null,
-   "basis": "텍스트 대조",
-   "candidates": [],
-   "notice_no": "국토교통부고시 제2024-64호",
-   "date": "2024-01-26",
-   "event_type": "경미한 변경",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001706084686874000&tocId=I0000000000000001705909739012000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-64%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
-   "district_label": "양주회천",
-   "block": "A-15BL",
-   "project_name": "양주회천 A-15BL 공공주택 건설사업 (행복주택)",
-   "project_id": "양주회천|18180000"
+   ]
   },
   {
    "content_id": "I0000000000000001722312810466000",
