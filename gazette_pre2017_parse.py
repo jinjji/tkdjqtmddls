@@ -12,10 +12,10 @@ def squash(text):
 def section(text, key):
     """◉…제{key}호 머리글부터 다음 ◉ 머리글까지."""
     t = squash(text)
-    m = re.search(r"◉[^◉]{0,12}?고시제" + re.escape(key) + r"호", t)
+    m = re.search(r"[◉⊙●][^◉⊙●]{0,12}?고시제" + re.escape(key) + r"호", t)
     if not m:
         return None
-    n = re.search(r"◉[^◉]{0,12}?(?:고시|공고)제\d{4}-\d+호", t[m.end():])
+    n = re.search(r"[◉⊙●][^◉⊙●]{0,12}?(?:고시|공고)제\d{4}-\d+호", t[m.end():])
     return t[m.start(): m.end() + n.start()] if n else t[m.start():]
 
 
@@ -64,8 +64,29 @@ def parse(text, key):
     sm = re.search(r"(?:사업)?규모[:：]?(.{0,160}?)(?:바\.|구조|4\.사업비)", sec)
     scale = sm.group(1) if sm else ""
     out["scale_raw"] = scale[:120]
-    u = [int(x.replace(",", "")) for x in re.findall(r"(\d{1,3}(?:,\d{3})*)(?:세대|호)", scale)]
+    u = [int(x.replace(",", "")) for x in re.findall(r"(\d+(?:,\d{3})*)(?:세대|호)", scale)]
     types = re.findall(r"(국민임대|영구임대|행복주택|공공임대|공공분양|분양전환|신혼희망타운|보금자리주택|일반분양)", scale)
     out["units"] = u
+    out["unit_totals"] = unit_totals(scale)
     out["types"] = list(dict.fromkeys(types))
+    return out
+
+
+def unit_totals(scale):
+    scale = re.sub(r"[증감]\d+(?:,\d{3})*(?:세대|호)", "", scale)
+    """사업규모 칸에서 건물 설명 묶음(…개동(…세대…) 및 부대·복리시설)별 세대수 합. 변경 고시는 [기정, 변경] 두 묶음."""
+    starts = [m.start() for m in re.finditer(r"아파트\d+개동\(", scale)]
+    if not starts:
+        v = [int(x.replace(",", "")) for x in re.findall(r"(\d+(?:,\d{3})*)(?:세대|호)", scale)]
+        return [sum(v)] if v else []
+    cuts = [0]
+    for a, b in zip(starts, starts[1:]):
+        if "복리시설" in scale[a:b]:
+            cuts.append(b)
+    cuts.append(len(scale))
+    out = []
+    for a, b in zip(cuts, cuts[1:]):
+        v = [int(x.replace(",", "")) for x in re.findall(r"(\d+(?:,\d{3})*)(?:세대|호)", scale[a:b])]
+        if v:
+            out.append(sum(v))
     return out
