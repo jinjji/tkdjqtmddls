@@ -19,16 +19,31 @@ def close(a, b):
     return a is not None and b is not None and abs(a - b) < 0.011 * max(1, abs(a) / 1000)
 
 
+def pick(lab, cid, block, district):
+    c = lab.get((cid, block), [])
+    if len(c) <= 1:
+        return c[0] if c else None
+    d = district.replace(" ", "")
+    for x in c:
+        l = x["district_label"].replace(" ", "").replace("지구", "")
+        if l and (l in d or d in l):
+            return x
+    return None
+
+
 def main():
     ex = list(csv.DictReader((W / "extraction_final.csv").open(encoding="utf-8-sig")))
     pre = {x["content_id"] for x in ex if x["value_source"] == "pre2017"}
-    idx = {(x["content_id"], x["block"]): x for x in ex}
+    idx = {(x["content_id"], x["block"], x["district_label"]): x for x in ex}
+    lab = {}
+    for x in ex:
+        lab.setdefault((x["content_id"], x["block"]), []).append(x)
     rows = list(csv.DictReader((W / "approval_links_all.csv").open(encoding="utf-8-sig")))
     flags, cat = {}, collections.Counter()
     for r in rows:
         if r["status"] != "연결" or r["predecessor_content_id"] not in pre:
             continue
-        me, pr = idx.get((r["content_id"], r["block"])), idx.get((r["predecessor_content_id"], r["block"]))
+        me, pr = pick(lab, r["content_id"], r["block"], r["district"]), pick(lab, r["predecessor_content_id"], r["block"], r["district"])
         if not me or not pr:
             continue
         ua, ub = f(pr["units_after"]), f(me["units_before"])
@@ -51,6 +66,8 @@ def main():
         else:
             cat["값 상이"] += 1
             msg = f"인용 번호로 연결했으나 값 상이: 세대수 변경 전 {ub:g} / 선행 {ua:g}, 면적 일치 {am}/{ak}"
+            if r["district"] == "광주효천" and r["block"] == "A-3BL":
+                msg += " (원문 대조: 2016-916호는 264세대, 2017-849호 당초란은 400세대로 두 고시 원문이 서로 다름; 연면적·사업면적·사업기간 일치로 연결 유지)"
         flags[(r["district"], r["content_id"], int(r["target_index"]))] = msg
     n = 0
     for p in glob.glob(str(W) + "/approval-link*/*.json"):
