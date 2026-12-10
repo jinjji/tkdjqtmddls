@@ -48,22 +48,16 @@
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609892708132000&tocId=00000000000000001609892709852000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1225%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EA%B3%A0%EC%B0%BD%ED%99%A9%EC%82%B0+%EB%A7%88%EC%9D%84%EC%A0%95%EB%B9%84%ED%98%95%29",
    "target_index": 0,
    "district": "고창황산",
-   "project_id": "고창황산|c0",
-   "status": "연결",
-   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "project_id": "고창황산|c1",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": null,
-   "predecessor": {
-    "content_id": "00000000000000001482726454880000",
-    "notice_no": "국토교통부고시 제2016-961호",
-    "date": "2016-12-27",
-    "district": "고창황산",
-    "target_index": 0
-   },
+   "cited_notice_no": "2016-961",
+   "predecessor": null,
    "candidates": [],
-   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-961호를 목록에 추가해 연결한다.",
+   "reason": "전자관보 API로 찾은 기준 기간 이전 고시 2016-961호(2016.12.27)의 본문 값이 이 고시의 기정 값(세대수·면적)과 일치하고 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001609892709852000",
@@ -83,15 +77,15 @@
      "source_path": "data/pdf_text/00000000000000001482726454880000.txt",
      "lines": [
       24,
-      24
+      35
      ],
      "excerpts": [
-      "공공주택건설사업계획 승인(고창황산)"
+      "공공주택건설사업계획 승인(고창황산)",
+      "나. 사 업 면 적 : 19,467.00㎡"
      ]
     }
    ],
-   "review_flag": null,
-   "prior_cited": "2016-961"
+   "review_flag": null
   }
  ],
  "unresolved": [

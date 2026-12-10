@@ -31,18 +31,97 @@
      ],
      "excerpts": [
       "공공주택(행복주택) 건설사업계획 승인(아산배방2)",
-      "마. 사 업 규 모 : 아파트(행복주택 250세대) 및 부대․복리시설"
+      "마. 사 업 규 모 : 아파트(행복주택 250세대) 및 부대․복리시설",
+      "나. 사 업 면 적 : 7,102.1㎡"
      ]
     }
    ],
    "predecessor": null
-  }
- ],
- "unresolved": [
+  },
   {
    "content_id": "00000000000000001532413745706000",
+   "notice_no": "국토교통부고시 제2018-461호",
+   "date": "2018-07-26",
+   "event_type": "변경승인",
+   "district_label": "아산배방2",
+   "block": "A-12BL",
+   "project_name": "아산배방2 A-12BL 공공주택(행복주택) 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001532413744656000&tocId=00000000000000001532413745706000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-461%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%95%84%EC%82%B0%EB%B0%B0%EB%B0%A92+A-12BL%E3%80%89%29",
    "target_index": 0,
-   "reason": "값 대조 불충분(일치 2, 충돌 0) 또는 선행 인용 없음"
+   "district": "아산배방2",
+   "project_id": "아산배방2|A12",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 250.0,
+     "current_before": 250.0,
+     "current_after": 250.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7102.1,
+     "current_before": 7102.1,
+     "current_after": 7102.1
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 7102.1,
+     "current_before": 7102.1,
+     "current_after": 7102.1
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 10783.75,
+     "current_before": 10783.75,
+     "current_after": 10853.73
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001480668460329000",
+    "notice_no": "국토교통부고시 제2016-804호",
+    "date": "2016-12-06",
+    "target_index": 0,
+    "district": "아산배방2"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001532413745706000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001532413745706000.txt",
+     "lines": [
+      37,
+      59
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(아산배방2 A-12BL)",
+      "마. 사업규모               250세대, 15~20층) 및         250세대, 15~17층) 및",
+      "나. 사업면적(㎡)                7,102.10                    좌 동           증감없음"
+     ]
+    },
+    {
+     "content_id": "00000000000000001480668460329000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001480668460329000.txt",
+     "lines": [
+      34,
+      52
+     ],
+     "excerpts": [
+      "공공주택(행복주택) 건설사업계획 승인(아산배방2)",
+      "마. 사 업 규 모 : 아파트(행복주택 250세대) 및 부대․복리시설",
+      "나. 사 업 면 적 : 7,102.1㎡"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "unresolved": []
 }

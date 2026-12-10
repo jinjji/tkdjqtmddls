@@ -1,6 +1,6 @@
 {
  "district": "화성동탄2",
- "target_count": 46,
+ "target_count": 47,
  "records": [
   {
    "content_id": "00000000000000001325558241858000",
@@ -36,6 +36,44 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001416372530306000",
+   "notice_no": "국토교통부고시 제2014-632호",
+   "date": "2014-11-20",
+   "event_type": "변경승인",
+   "district_label": "화성동탄2",
+   "block": "A-7BL",
+   "project_name": "화성동탄2",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001416372500157000&tocId=00000000000000001416372530306000&isTocOrder=N",
+   "target_index": 0,
+   "district": "화성동탄2",
+   "project_id": "화성동탄2|A7",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001416372530306000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001416372530306000.txt",
+     "lines": [
+      1,
+      6
+     ],
+     "excerpts": [
+      "제18392호관보2014.11.20.(목요일)46사업명칭소재지사업면적(㎡)대지면적(㎡)사업규모사업시행기간시흥장현지구내B-3BL공공주택건설사업경기도시흥시장곡동,장현동,광석동,능곡동일원시흥장현공공주택지",
+      "[보충 본문] 국토교통부고시제2014-632호(주택건설사업계획 변경승인) | 2014-11-20 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
   },
   {
    "content_id": "00000000000000001451273866036000",
@@ -177,44 +215,6 @@
      "excerpts": [
       "공공주택건설사업계획 승인 취소(화성동탄2 A4BL)",
       "◉국토교통부고시제2016-1058호"
-     ]
-    }
-   ],
-   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
-  },
-  {
-   "content_id": "00000000000000001483063923910000",
-   "notice_no": "국토교통부고시 제2016-1061호",
-   "date": "2017-01-02",
-   "event_type": "변경승인",
-   "district_label": "화성동탄2",
-   "block": "A-7BL",
-   "project_name": "화성동탄2 택지개발예정지구 내 A7BL 공공주택건설사업",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063923910000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1061%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%8F%99%ED%83%842+A-7BL%3E%29",
-   "target_index": 0,
-   "district": "화성동탄2",
-   "project_id": "화성동탄2|A7",
-   "status": "범위 밖 선행 고시",
-   "basis": "규칙 기반 자동 연결",
-   "followup": null,
-   "cycle": 1,
-   "order": 1,
-   "cited_notice_no": null,
-   "predecessor": null,
-   "candidates": [],
-   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
-   "evidence": [
-    {
-     "content_id": "00000000000000001483063923910000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text/00000000000000001483063923910000.txt",
-     "lines": [
-      2,
-      3
-     ],
-     "excerpts": [
-      "공공주택건설사업계획 변경 승인(화성동탄2 A-7BL)",
-      "◉국토교통부고시제2016-1061호"
      ]
     }
    ],
@@ -1226,6 +1226,11 @@
    "content_id": "00000000000000001319093949638000",
    "target_index": 0,
    "reason": "본문에서 지구명 또는 인용 줄을 찾지 못함"
+  },
+  {
+   "content_id": "00000000000000001483063923910000",
+   "target_index": 0,
+   "reason": "값 대조 불충분(일치 1, 충돌 0) 또는 선행 인용 없음"
   },
   {
    "content_id": "00000000000000001484554098532000",

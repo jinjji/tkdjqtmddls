@@ -3,6 +3,75 @@
  "target_count": 40,
  "records": [
   {
+   "content_id": "00000000000000001319080912125000",
+   "notice_no": "건설교통부고시 제2007-706호",
+   "date": "2008-01-04",
+   "event_type": "최초승인",
+   "district_label": "양산사송",
+   "block": "A-4BL",
+   "project_name": "건설교통부고시제2007-706호(국민임대주택건설사업계획승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319080894633000&tocId=00000000000000001319080912125000&isTocOrder=N",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319080912125000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319080912125000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제16662호관보2008. 1. 4. (금요일)268나. 사업면적：65,912.00㎡다. 대지면적：65,912.00㎡라. 건축연면적：136,229.40㎡마. 사업규모：국민임대아파트 16개동(1,73"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001319083821811000",
+   "notice_no": "국토해양부고시 제2008-288호",
+   "date": "2008-07-07",
+   "event_type": "최초승인",
+   "district_label": "양산사송",
+   "block": "A-2BL",
+   "project_name": "국토해양부고시제2008-288호(국민임대주택건설사업계획승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319083817288000&tocId=00000000000000001319083821811000&isTocOrder=N",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319083821811000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319083821811000.txt",
+     "lines": [
+      4,
+      6
+     ],
+     "excerpts": [
+      "제16786호관보2008. 7. 7. (월요일)29일  련번  호곡     명/음악파일명음반물제명가    수제작/수입사심의번호결정연월일결정사유고 시 의효력발생일2008-1206Nervous Brea",
+      "제16786호관보2008. 7. 7. (월요일)30라. 건축연면적：148,427.50㎡마. 사업규모：국민임대아파트 13개동(1,770세대, 9~20층) 및 부대·복리시설바. 구  조：철근콘크리트 벽"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
    "content_id": "00000000000000001319093787784000",
    "notice_no": "국토해양부고시 제2010-271호",
    "date": "2010-05-06",
@@ -19,10 +88,10 @@
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": null,
+   "cited_notice_no": "2010-271",
    "predecessor": null,
    "candidates": [],
-   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2010-271호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001319093787784000",
@@ -37,8 +106,7 @@
       "[보충 본문] 국토해양부고시제2010-271호(국민임대주택건설사업계획 및 보금자리주택건설사업계획 변경승인) | 2010-05-06 (2017년 이전 선행 고시, 목록 추가)"
      ]
     }
-   ],
-   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+   ]
   },
   {
    "content_id": "00000000000000001442301194956000",
@@ -57,10 +125,10 @@
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": null,
+   "cited_notice_no": "2015-667",
    "predecessor": null,
    "candidates": [],
-   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-667호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001442301194956000",
@@ -75,8 +143,7 @@
       "[보충 본문] 국토교통부고시제2015-667호(주택건설사업계획 변경승인) | 2015-09-17 (2017년 이전 선행 고시, 목록 추가)"
      ]
     }
-   ],
-   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+   ]
   },
   {
    "content_id": "00000000000000001483606091103000",
@@ -443,6 +510,270 @@
    ]
   },
   {
+   "content_id": "00000000000000001575512844355000",
+   "notice_no": "국토교통부고시 제2019-705호",
+   "date": "2019-12-06",
+   "event_type": "승인취소",
+   "district_label": "양산사송",
+   "block": "A-2BL",
+   "project_name": "양산사송 공공주택지구내 A-2BL 국민임대주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575512843231000&tocId=00000000000000001575512844355000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-705%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EA%B5%AD%EB%AF%BC%EC%9E%84%EB%8C%80%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%3C%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토해양부고시 제2008-288호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319083821811000",
+    "notice_no": "국토해양부고시 제2008-288호",
+    "date": "2008-07-07",
+    "target_index": 0,
+    "district": "양산사송"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001575512844355000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575512844355000.txt",
+     "lines": [
+      38,
+      38
+     ],
+     "excerpts": [
+      "공공주택(국민임대)건설사업계획 승인취소(양산사송 A-2BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319083821811000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319083821811000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제16786호관보2008. 7. 7. (월요일)29일  련번  호곡     명/음악파일명음반물제명가    수제작/수입사심의번호결정연월일결정사유고 시 의효력발생일2008-1206Nervous Brea"
+     ]
+    }
+   ],
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+  },
+  {
+   "content_id": "00000000000000001575512844394000",
+   "notice_no": "국토교통부고시 제2019-706호",
+   "date": "2019-12-06",
+   "event_type": "최초승인",
+   "district_label": "양산사송",
+   "block": "A-2BL",
+   "project_name": "양산사송 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001575512843231000&tocId=00000000000000001575512844394000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-706%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-2BL%3E%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2019-705호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001575512844394000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575512844394000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 양산사송 공공주택지구내 A-2BL 국민임대주택건설사업",
+      "ㅇ 사 업 규 모 : 아파트 7개동(신혼희망타운 479세대, 12∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 19,159.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001604455356084000",
+   "notice_no": "국토교통부고시 제2020-773호",
+   "date": "2020-11-05",
+   "event_type": "승인취소",
+   "district_label": "양산사송",
+   "block": "A-4BL",
+   "project_name": "양산사송 택지개발사업지구 내 A-4BL 국민임대주택 건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001604455355139000&tocId=00000000000000001604455356084000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-773%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-4BL%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "건설교통부고시 제2007-706호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319080912125000",
+    "notice_no": "건설교통부고시 제2007-706호",
+    "date": "2008-01-04",
+    "target_index": 0,
+    "district": "양산사송"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001604455356084000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001604455356084000.txt",
+     "lines": [
+      28,
+      28
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(양산사송 A-4BL)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319080912125000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319080912125000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제16662호관보2008. 1. 4. (금요일)268나. 사업면적：65,912.00㎡다. 대지면적：65,912.00㎡라. 건축연면적：136,229.40㎡마. 사업규모：국민임대아파트 16개동(1,73"
+     ]
+    }
+   ],
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+  },
+  {
+   "content_id": "00000000000000001604455356178000",
+   "notice_no": "국토교통부고시 제2020-776호",
+   "date": "2020-11-05",
+   "event_type": "최초승인",
+   "district_label": "양산사송",
+   "block": "A-4BL",
+   "project_name": "양산사송 A-4BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001604455355139000&tocId=00000000000000001604455356178000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-776%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-4BL%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-773호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001604455356178000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001604455356178000.txt",
+     "lines": [
+      29,
+      47
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(양산사송 A-4BL)",
+      "아파트 15개동(국민임대 1,156세대, 3~20층 이하) 및",
+      "나. 사업면적(m²)                         43,340.00                              -"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001608518159981000",
+   "notice_no": "국토교통부고시 제2020-941호",
+   "date": "2020-12-16",
+   "event_type": "변경승인",
+   "district_label": "양산사송",
+   "block": "A-2BL",
+   "project_name": "양산사송 A-2BL 공공주택 건설사업 (신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001607922431651000&tocId=00000000000000001608518159981000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-941%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-2BL%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 479.0,
+     "current_before": 479.0,
+     "current_after": 479.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19159.0,
+     "current_before": 19159.0,
+     "current_after": 19159.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19159.0,
+     "current_before": 19159.0,
+     "current_after": 19159.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 61464.66,
+     "current_before": 61464.66,
+     "current_after": 61834.55
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001575512844394000",
+    "notice_no": "국토교통부고시 제2019-706호",
+    "date": "2019-12-06",
+    "target_index": 0,
+    "district": "양산사송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "00000000000000001608518159981000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608518159981000.txt",
+     "lines": [
+      12,
+      30
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(양산사송 A-2BL)",
+      "마. 사업규모         (신혼희망타 479세대, 12∼25층)                  좌 동                    -",
+      "나. 사업면적(㎡)               19,159.00                     좌 동                   -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001575512844394000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001575512844394000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "1. 사 업 명 : 양산사송 공공주택지구내 A-2BL 국민임대주택건설사업",
+      "ㅇ 사 업 규 모 : 아파트 7개동(신혼희망타운 479세대, 12∼25층) 및 부대․복리시설",
+      "ㅇ 사 업 면 적 : 19,159.00㎡"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "00000000000000001608509782999000",
    "notice_no": "국토교통부고시 제2020-997호",
    "date": "2020-12-22",
@@ -495,6 +826,90 @@
     }
    ],
    "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+  },
+  {
+   "content_id": "I0000000000000001623736470896000",
+   "notice_no": "국토교통부고시 제2021-873호",
+   "date": "2021-06-18",
+   "event_type": "변경승인",
+   "district_label": "양산사송",
+   "block": "A-4BL",
+   "project_name": "양산사송 A-4BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623826179872000&tocId=I0000000000000001623736470896000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-4BL%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1156.0,
+     "current_before": 1156.0,
+     "current_after": 1156.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 43340.0,
+     "current_before": 43340.0,
+     "current_after": 43340.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 43340.0,
+     "current_before": 43340.0,
+     "current_after": 43340.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 106823.36,
+     "current_before": 106823.36,
+     "current_after": 105831.41
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001604455356178000",
+    "notice_no": "국토교통부고시 제2020-776호",
+    "date": "2020-11-05",
+    "target_index": 0,
+    "district": "양산사송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001623736470896000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623736470896000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(양산사송 A-4BL)",
+      "(국민임대 1,156세대, 지하4층∼지",
+      "나. 사업면적(m²)             43,340.00                   좌동           -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001604455356178000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001604455356178000.txt",
+     "lines": [
+      29,
+      47
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(양산사송 A-4BL)",
+      "아파트 15개동(국민임대 1,156세대, 3~20층 이하) 및",
+      "나. 사업면적(m²)                         43,340.00                              -"
+     ]
+    }
+   ]
   },
   {
    "content_id": "I0000000000000001624954479477000",
@@ -743,6 +1158,173 @@
       "공공주택건설 사업계획 변경승인(양산사송 A-1블록 등 54개 블록)",
       "20,533.00 20,533.00 민임대 200호, 영구임대 200호)",
       "공주택 건설사업                 일원             5,926.00   5,926.00                                      좌동"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001693439918180000",
+   "notice_no": "국토교통부고시 제2023-502호",
+   "date": "2023-09-05",
+   "event_type": "변경승인",
+   "district_label": "양산사송",
+   "block": "A-2BL",
+   "project_name": "양산사송 A-2BL 공공주택 건설사업(신혼희망타운)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001693547287158000&tocId=I0000000000000001693439918180000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-502%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%B1%EB%82%A8%ED%8C%90%EA%B5%90%EB%8C%80%EC%9E%A5+A-10BL+%EB%93%B1+11%EA%B0%9C+%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 479.0,
+     "current_before": 479.0,
+     "current_after": 479.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19159.0,
+     "current_before": 19159.0,
+     "current_after": 19159.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 19159.0,
+     "current_before": 19159.0,
+     "current_after": 19159.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 61834.55,
+     "current_before": null,
+     "current_after": null
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001608518159981000",
+    "notice_no": "국토교통부고시 제2020-941호",
+    "date": "2020-12-16",
+    "target_index": 0,
+    "district": "양산사송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 3개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001693439918180000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001693439918180000.txt",
+     "lines": [
+      36,
+      38
+     ],
+     "excerpts": [
+      "양산사송 A-2BL                                    아파트 7개동                                      2019.12",
+      "공공주택 건설사업              19,159.00 19,159.00 (신혼희망타운 479호) 및              LH    변창흠   이한준      ∼"
+     ]
+    },
+    {
+     "content_id": "00000000000000001608518159981000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608518159981000.txt",
+     "lines": [
+      12,
+      30
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(양산사송 A-2BL)",
+      "마. 사업규모         (신혼희망타 479세대, 12∼25층)                  좌 동                    -",
+      "나. 사업면적(㎡)               19,159.00                     좌 동                   -"
+     ]
+    }
+   ]
+  },
+  {
+   "content_id": "I0000000000000001697614929094000",
+   "notice_no": "국토교통부고시 제2023-584호",
+   "date": "2023-10-23",
+   "event_type": "변경승인",
+   "district_label": "양산사송",
+   "block": "A-4BL",
+   "project_name": "양산사송 A-4BL 공공주택건설사업(국민임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697695361221000&tocId=I0000000000000001697614929094000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-584%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-4BL%29%29",
+   "target_index": 0,
+   "district": "양산사송",
+   "project_id": "양산사송|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 2,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 1156.0,
+     "current_before": 1156.0,
+     "current_after": 1156.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 43340.0,
+     "current_before": 43340.0,
+     "current_after": 43340.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 43340.0,
+     "current_before": 43340.0,
+     "current_after": 43340.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 105831.41,
+     "current_before": 105831.41,
+     "current_after": 105831.41
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "I0000000000000001623736470896000",
+    "notice_no": "국토교통부고시 제2021-873호",
+    "date": "2021-06-18",
+    "target_index": 0,
+    "district": "양산사송"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001697614929094000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001697614929094000.txt",
+     "lines": [
+      2,
+      28
+     ],
+     "excerpts": [
+      "공공주택 특별법』제35조제1항의 규정에 따라 양산사송 공공주택지구 내 A-4BL 공공주택건설",
+      "(국민임대 1,156세대,",
+      "나. 사업면적(m²)            43,340.00                좌동               -"
+     ]
+    },
+    {
+     "content_id": "I0000000000000001623736470896000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001623736470896000.txt",
+     "lines": [
+      3,
+      26
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 변경승인(양산사송 A-4BL)",
+      "(국민임대 1,156세대, 지하4층∼지",
+      "나. 사업면적(m²)             43,340.00                   좌동           -"
      ]
     }
    ]
@@ -1229,39 +1811,9 @@
  ],
  "unresolved": [
   {
-   "content_id": "00000000000000001319080912125000",
-   "target_index": 0,
-   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001319083821811000",
-   "target_index": 0,
-   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
    "content_id": "00000000000000001574663247189000",
    "target_index": 0,
    "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
-  },
-  {
-   "content_id": "00000000000000001575512844355000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001575512844394000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001604455356084000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001604455356178000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
   },
   {
    "content_id": "00000000000000001606957228728000",
@@ -1269,19 +1821,9 @@
    "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
   },
   {
-   "content_id": "00000000000000001608518159981000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
    "content_id": "I0000000000000001623396604496000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
-  },
-  {
-   "content_id": "I0000000000000001623736470896000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
   },
   {
    "content_id": "I0000000000000001638937349568000",
@@ -1307,16 +1849,6 @@
    "content_id": "I0000000000000001688106549844000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
-  },
-  {
-   "content_id": "I0000000000000001693439918180000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "I0000000000000001697614929094000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
   },
   {
    "content_id": "I0000000000000001719466822924000",

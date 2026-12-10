@@ -1,10 +1,10 @@
 {
   "summary": {
-    "notice_count": 2515,
-    "target_count": 2931,
+    "notice_count": 2516,
+    "target_count": 2949,
     "district_count": 509,
-    "multi_target_district_count": 457,
-    "single_target_district_count": 52
+    "multi_target_district_count": 458,
+    "single_target_district_count": 51
   },
   "districts": [
     {
@@ -8682,9 +8682,40 @@
       "source_district_labels": [
         "고흥남계"
       ],
-      "notice_count": 3,
-      "target_count": 3,
+      "notice_count": 4,
+      "target_count": 4,
       "notices": [
+        {
+          "content_id": "00000000000000001396919349287000",
+          "notice_no": "국토교통부고시 제2014-178호",
+          "date": "2014-04-09",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001396919244598000&tocId=00000000000000001396919349287000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "고흥남계",
+              "block": "1BL",
+              "project_name": "고흥남계",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 366,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "14873",
+              "site_area_before": "",
+              "site_area_after": "14873",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001536564736300000",
           "notice_no": "국토교통부고시 제2018-525호",
@@ -18779,9 +18810,40 @@
       "source_district_labels": [
         "남양주별내"
       ],
-      "notice_count": 7,
-      "target_count": 7,
+      "notice_count": 8,
+      "target_count": 8,
       "notices": [
+        {
+          "content_id": "00000000000000001416372530306000",
+          "notice_no": "국토교통부고시 제2014-632호",
+          "date": "2014-11-20",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001416372500157000&tocId=00000000000000001416372530306000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "남양주별내",
+              "block": "A-13BL",
+              "project_name": "남양주별내",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 787,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "27224",
+              "site_area_before": "",
+              "site_area_after": "27224",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001545875072550000",
           "notice_no": "국토교통부고시 제2018-904호",
@@ -24796,9 +24858,40 @@
       "source_district_labels": [
         "대구옥포"
       ],
-      "notice_count": 3,
-      "target_count": 3,
+      "notice_count": 4,
+      "target_count": 4,
       "notices": [
+        {
+          "content_id": "00000000000000001383614709262000",
+          "notice_no": "국토교통부고시 제2013-648호",
+          "date": "2013-11-06",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001383614670651000&tocId=00000000000000001383614709262000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "대구옥포",
+              "block": "A-3BL",
+              "project_name": "대구옥포",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 697,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "34855",
+              "site_area_before": "",
+              "site_area_after": "34855",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001491893672039000",
           "notice_no": "국토교통부고시 제2017-214호",
@@ -34695,9 +34788,40 @@
         "서귀포 성산",
         "서귀포성산"
       ],
-      "notice_count": 5,
-      "target_count": 5,
+      "notice_count": 6,
+      "target_count": 6,
       "notices": [
+        {
+          "content_id": "00000000000000001448264616128000",
+          "notice_no": "국토교통부고시 제2015-848호",
+          "date": "2015-11-25",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001448264576715000&tocId=00000000000000001448264616128000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "서귀포 성산",
+              "block": "",
+              "project_name": "서귀포 성산",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 346,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "27710.9",
+              "site_area_before": "",
+              "site_area_after": "25414.2",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001484554098532000",
           "notice_no": "국토교통부고시 제2017-43호",
@@ -36712,9 +36836,40 @@
         "석문국가산업단지",
         "석문국가산업단지 내"
       ],
-      "notice_count": 11,
-      "target_count": 11,
+      "notice_count": 12,
+      "target_count": 12,
       "notices": [
+        {
+          "content_id": "00000000000000001465436848941000",
+          "notice_no": "국토교통부고시 제2016-335호",
+          "date": "2016-06-10",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001465436803819000&tocId=00000000000000001465436848941000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "석문국가산업단지",
+              "block": "B-3BL",
+              "project_name": "석문국가산업단지",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 1053,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "63144",
+              "site_area_before": "",
+              "site_area_after": "63144",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001490917226322000",
           "notice_no": "국토교통부고시 제2017-196호",
@@ -43032,7 +43187,7 @@
         "아산탕정지구"
       ],
       "notice_count": 36,
-      "target_count": 40,
+      "target_count": 41,
       "notices": [
         {
           "content_id": "00000000000000001319096458158000",
@@ -43133,6 +43288,29 @@
           "date": "2014-04-09",
           "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001396919244598000&tocId=00000000000000001396919349287000&isTocOrder=N",
           "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "아산탕정지구",
+              "block": "1-A2BL",
+              "project_name": "아산탕정지구",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 223,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "13703",
+              "site_area_before": "",
+              "site_area_after": "13703",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            },
             {
               "event_type": "변경승인",
               "district_label": "아산탕정",
@@ -46950,9 +47128,40 @@
         "양양물치 / 강선",
         "양양물치강선"
       ],
-      "notice_count": 3,
-      "target_count": 3,
+      "notice_count": 4,
+      "target_count": 4,
       "notices": [
+        {
+          "content_id": "00000000000000001442301194956000",
+          "notice_no": "국토교통부고시 제2015-667호",
+          "date": "2015-09-17",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001442301158643000&tocId=00000000000000001442301194956000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "양양물치강선",
+              "block": "2BL",
+              "project_name": "양양물치강선",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 190,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "13127.1",
+              "site_area_before": "",
+              "site_area_after": "13127.1",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001484292610466000",
           "notice_no": "국토교통부고시 제2017-35호",
@@ -47324,8 +47533,8 @@
         "양주옥정",
         "양주옥정지구"
       ],
-      "notice_count": 16,
-      "target_count": 16,
+      "notice_count": 17,
+      "target_count": 17,
       "notices": [
         {
           "content_id": "00000000000000001325470132393000",
@@ -47355,6 +47564,37 @@
               "needs_followup": "",
               "followup_reason": "",
               "note": "2017년 이전 선행 고시를 목록에 추가(2026-12-10)"
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001396919349287000",
+          "notice_no": "국토교통부고시 제2014-178호",
+          "date": "2014-04-09",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001396919244598000&tocId=00000000000000001396919349287000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "양주옥정지구",
+              "block": "A-22BL",
+              "project_name": "양주옥정지구",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 1278,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "67601",
+              "site_area_before": "",
+              "site_area_after": "67601",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
             }
           ]
         },
@@ -59289,6 +59529,78 @@
       ]
     },
     {
+      "district": "의정부민락2",
+      "source_district_labels": [
+        "의정부민락2"
+      ],
+      "notice_count": 2,
+      "target_count": 2,
+      "notices": [
+        {
+          "content_id": "00000000000000001433228344642000",
+          "notice_no": "국토교통부고시 제2015-354호",
+          "date": "2015-06-03",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001433228319137000&tocId=00000000000000001433228344642000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "의정부민락2",
+              "block": "A-6블록",
+              "project_name": "의정부민락2",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 1540,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "59768",
+              "site_area_before": "",
+              "site_area_after": "59768",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001507773128731000",
+          "notice_no": "국토교통부고시 제2017-662호",
+          "date": "2017-10-13",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001507773096786000&tocId=00000000000000001507773128731000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-662%ED%98%B8%28%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD2+A-6%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%3C%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%3E+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "의정부민락2",
+              "block": "A-6블록",
+              "project_name": "의정부민락2 공공주택지구 내 A-6블럭 공공주택건설사업",
+              "project_discriminator": "",
+              "location": "좌 동",
+              "units_before": 1540,
+              "units_after": 1540,
+              "units_by_type": "공공분양 1540",
+              "housing_types": "공공분양",
+              "value_source": "auto",
+              "label_source": "old_csv(제목)",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "",
+              "project_area_before": 59768,
+              "project_area_after": 59740,
+              "site_area_before": 59768,
+              "site_area_after": 59740,
+              "floor_area_before": 169922.13,
+              "floor_area_after": 169922.13
+            }
+          ]
+        }
+      ]
+    },
+    {
       "district": "의정부법조타운",
       "source_district_labels": [
         "의정부 법조타운",
@@ -60719,9 +61031,40 @@
       "source_district_labels": [
         "인천가정"
       ],
-      "notice_count": 3,
-      "target_count": 3,
+      "notice_count": 4,
+      "target_count": 4,
       "notices": [
+        {
+          "content_id": "00000000000000001442301194956000",
+          "notice_no": "국토교통부고시 제2015-667호",
+          "date": "2015-09-17",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001442301158643000&tocId=00000000000000001442301194956000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "인천가정",
+              "block": "1BL",
+              "project_name": "인천가정",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 510,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "32305",
+              "site_area_before": "",
+              "site_area_after": "32305",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001494807539991000",
           "notice_no": "국토교통부고시 제2017-293호",
@@ -66330,9 +66673,71 @@
         "장항국가생태 산업단지 내",
         "장항국가생태산단"
       ],
-      "notice_count": 4,
-      "target_count": 5,
+      "notice_count": 6,
+      "target_count": 7,
       "notices": [
+        {
+          "content_id": "00000000000000001448264616128000",
+          "notice_no": "국토교통부고시 제2015-848호",
+          "date": "2015-11-25",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001448264576715000&tocId=00000000000000001448264616128000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "장항국가생태 산업단지",
+              "block": "A-2BL",
+              "project_name": "장항국가생태 산업단지",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 444,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "20132",
+              "site_area_before": "",
+              "site_area_after": "20132",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001465436848941000",
+          "notice_no": "국토교통부고시 제2016-335호",
+          "date": "2016-06-10",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001465436803819000&tocId=00000000000000001465436848941000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "장항국가생태 산업단지",
+              "block": "B-1BL",
+              "project_name": "장항국가생태 산업단지",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 636,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "38505",
+              "site_area_before": "",
+              "site_area_after": "38505",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001553838014841000",
           "notice_no": "국토교통부고시 제2019-152호",
@@ -68077,9 +68482,40 @@
       "source_district_labels": [
         "정읍첨단"
       ],
-      "notice_count": 5,
-      "target_count": 5,
+      "notice_count": 6,
+      "target_count": 6,
       "notices": [
+        {
+          "content_id": "00000000000000001465436848941000",
+          "notice_no": "국토교통부고시 제2016-335호",
+          "date": "2016-06-10",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001465436803819000&tocId=00000000000000001465436848941000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "정읍첨단",
+              "block": "A1-2BL",
+              "project_name": "정읍첨단",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 551,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "34268",
+              "site_area_before": "",
+              "site_area_after": "34268",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001507620361684000",
           "notice_no": "국토교통부고시 제2017-659호",
@@ -76208,9 +76644,63 @@
       "source_district_labels": [
         "춘천우두"
       ],
-      "notice_count": 3,
-      "target_count": 3,
+      "notice_count": 4,
+      "target_count": 5,
       "notices": [
+        {
+          "content_id": "00000000000000001442301194956000",
+          "notice_no": "국토교통부고시 제2015-667호",
+          "date": "2015-09-17",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001442301158643000&tocId=00000000000000001442301194956000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "춘천우두",
+              "block": "A-2BL",
+              "project_name": "춘천우두",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 492,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "22667",
+              "site_area_before": "",
+              "site_area_after": "22667",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            },
+            {
+              "event_type": "변경승인",
+              "district_label": "춘천우두",
+              "block": "B-2BL",
+              "project_name": "춘천우두",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 979,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "54117",
+              "site_area_before": "",
+              "site_area_after": "54117",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001513825831153000",
           "notice_no": "국토교통부고시 제2017-788호",
@@ -76417,8 +76907,8 @@
         "충남도청(내포) 신도시",
         "충남도청(내포)신도시"
       ],
-      "notice_count": 25,
-      "target_count": 26,
+      "notice_count": 26,
+      "target_count": 27,
       "notices": [
         {
           "content_id": "00000000000000001325470132827000",
@@ -76510,6 +77000,37 @@
               "needs_followup": "",
               "followup_reason": "",
               "note": "2017년 이전 선행 고시를 목록에 추가(2026-12-10)"
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001448264616128000",
+          "notice_no": "국토교통부고시 제2015-848호",
+          "date": "2015-11-25",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001448264576715000&tocId=00000000000000001448264616128000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "충남도청(내포)신도시",
+              "block": "RM5BL",
+              "project_name": "충남도청(내포)신도시",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 864,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "46987",
+              "site_area_before": "",
+              "site_area_after": "46987",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
             }
           ]
         },
@@ -77339,9 +77860,40 @@
         "충북혁신",
         "충북혁신지구"
       ],
-      "notice_count": 10,
-      "target_count": 10,
+      "notice_count": 11,
+      "target_count": 11,
       "notices": [
+        {
+          "content_id": "00000000000000001416372530306000",
+          "notice_no": "국토교통부고시 제2014-632호",
+          "date": "2014-11-20",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001416372500157000&tocId=00000000000000001416372530306000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "충북혁신지구",
+              "block": "B5BL",
+              "project_name": "충북혁신지구",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 913,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "56310",
+              "site_area_before": "",
+              "site_area_after": "56310",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
+            }
+          ]
+        },
         {
           "content_id": "00000000000000001484554098532000",
           "notice_no": "국토교통부고시 제2017-43호",
@@ -89405,8 +89957,8 @@
         "화성동탄(2)지구",
         "화성동탄2"
       ],
-      "notice_count": 44,
-      "target_count": 46,
+      "notice_count": 45,
+      "target_count": 47,
       "notices": [
         {
           "content_id": "00000000000000001319093949638000",
@@ -89467,6 +90019,37 @@
               "needs_followup": "",
               "followup_reason": "",
               "note": "2017년 이전 선행 고시를 목록에 추가(2026-12-10)"
+            }
+          ]
+        },
+        {
+          "content_id": "00000000000000001416372530306000",
+          "notice_no": "국토교통부고시 제2014-632호",
+          "date": "2014-11-20",
+          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001416372500157000&tocId=00000000000000001416372530306000&isTocOrder=N",
+          "targets": [
+            {
+              "event_type": "변경승인",
+              "district_label": "화성동탄2",
+              "block": "A-7BL",
+              "project_name": "화성동탄2",
+              "project_discriminator": "",
+              "location": "",
+              "units_before": "",
+              "units_after": 800,
+              "units_by_type": "",
+              "housing_types": "",
+              "project_area_before": "",
+              "project_area_after": "46272",
+              "site_area_before": "",
+              "site_area_after": "46272",
+              "floor_area_before": "",
+              "floor_area_after": "",
+              "value_source": "pre2017",
+              "label_source": "인용 행의 지구·블록",
+              "needs_followup": "",
+              "followup_reason": "",
+              "note": "다블록 고시의 해당 블록 줄을 본문 검색으로 추가(2026-12-10)"
             }
           ]
         },
@@ -95071,47 +95654,6 @@
               "site_area_after": 16859.5,
               "floor_area_before": "",
               "floor_area_after": 39433.33
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "district": "의정부민락2",
-      "source_district_labels": [
-        "의정부민락2"
-      ],
-      "notice_count": 1,
-      "target_count": 1,
-      "notices": [
-        {
-          "content_id": "00000000000000001507773128731000",
-          "notice_no": "국토교통부고시 제2017-662호",
-          "date": "2017-10-13",
-          "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001507773096786000&tocId=00000000000000001507773128731000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-662%ED%98%B8%28%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD2+A-6%EB%B8%94%EB%A1%9D+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%3C%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%3E+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
-          "targets": [
-            {
-              "event_type": "변경승인",
-              "district_label": "의정부민락2",
-              "block": "A-6블록",
-              "project_name": "의정부민락2 공공주택지구 내 A-6블럭 공공주택건설사업",
-              "project_discriminator": "",
-              "location": "좌 동",
-              "units_before": 1540,
-              "units_after": 1540,
-              "units_by_type": "공공분양 1540",
-              "housing_types": "공공분양",
-              "value_source": "auto",
-              "label_source": "old_csv(제목)",
-              "needs_followup": "",
-              "followup_reason": "",
-              "note": "",
-              "project_area_before": 59768,
-              "project_area_after": 59740,
-              "site_area_before": 59768,
-              "site_area_after": 59740,
-              "floor_area_before": 169922.13,
-              "floor_area_after": 169922.13
             }
           ]
         }

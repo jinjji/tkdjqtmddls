@@ -3,6 +3,74 @@
  "target_count": 39,
  "records": [
   {
+   "content_id": "00000000000000001319091683721000",
+   "notice_no": "국토해양부고시 제2009-1391호",
+   "date": "2010-01-06",
+   "event_type": "최초승인",
+   "district_label": "울산다운2",
+   "block": "A-1BL",
+   "project_name": "국토해양부고시제2009-1391호(보금자리주택건설사업계획승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319091669889000&tocId=00000000000000001319091683721000&isTocOrder=N",
+   "target_index": 0,
+   "district": "울산다운",
+   "project_id": "울산다운|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319091683721000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319091683721000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17168호(그2)관보2010. 1. 6. (수요일)2151. 사업명：울산 다운2 보금자리주택지구 내 A-4BL보금자리주택건설사업2. 사업시행자가. 시행자의 명칭 및 대표자 성명：한국토지주택공사 "
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001319091683721000",
+   "notice_no": "국토해양부고시 제2009-1391호",
+   "date": "2010-01-06",
+   "event_type": "최초승인",
+   "district_label": "울산다운2",
+   "block": "B-3BL",
+   "project_name": "국토해양부고시제2009-1391호(보금자리주택건설사업계획승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319091669889000&tocId=00000000000000001319091683721000&isTocOrder=N",
+   "target_index": 1,
+   "district": "울산다운",
+   "project_id": "울산다운|B3",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319091683721000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319091683721000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17168호(그2)관보2010. 1. 6. (수요일)2151. 사업명：울산 다운2 보금자리주택지구 내 A-4BL보금자리주택건설사업2. 사업시행자가. 시행자의 명칭 및 대표자 성명：한국토지주택공사 "
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
    "content_id": "00000000000000001433228344642000",
    "notice_no": "국토교통부고시 제2015-354호",
    "date": "2015-06-03",
@@ -19,10 +87,10 @@
    "followup": null,
    "cycle": 1,
    "order": 1,
-   "cited_notice_no": null,
+   "cited_notice_no": "2015-354",
    "predecessor": null,
    "candidates": [],
-   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "reason": "본문이 기준 기간(2017-01-01) 이전 고시 2015-354호를 직접 인용하며 기준 기간 내 선행 고시가 없음",
    "evidence": [
     {
      "content_id": "00000000000000001433228344642000",
@@ -37,8 +105,7 @@
       "[보충 본문] 국토교통부고시제2015-354호(주택건설사업계획 변경승인) | 2015-06-03 (2017년 이전 선행 고시, 목록 추가)"
      ]
     }
-   ],
-   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+   ]
   },
   {
    "content_id": "00000000000000001483402401738000",
@@ -500,6 +567,150 @@
      ]
     }
    ]
+  },
+  {
+   "content_id": "00000000000000001608509782883000",
+   "notice_no": "국토교통부고시 제2020-994호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "울산다운2",
+   "block": "A-1BL",
+   "project_name": "울산다운2 보금자리주택지구 내 A-1BL 보금자리 주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782883000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-994%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+%E8%88%8A+B-3BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 0,
+   "district": "울산다운",
+   "project_id": "울산다운|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토해양부고시 제2009-1391호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319091683721000",
+    "notice_no": "국토해양부고시 제2009-1391호",
+    "date": "2010-01-06",
+    "target_index": 0,
+    "district": "울산다운"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782883000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782883000.txt",
+     "lines": [
+      10,
+      10
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(울산다운2 舊 B-3BL 등 2개블록)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319091683721000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319091683721000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17168호(그2)관보2010. 1. 6. (수요일)2151. 사업명：울산 다운2 보금자리주택지구 내 A-4BL보금자리주택건설사업2. 사업시행자가. 시행자의 명칭 및 대표자 성명：한국토지주택공사 "
+     ]
+    }
+   ],
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+  },
+  {
+   "content_id": "00000000000000001608509782883000",
+   "notice_no": "국토교통부고시 제2020-994호",
+   "date": "2020-12-22",
+   "event_type": "승인취소",
+   "district_label": "울산다운2",
+   "block": "B-3BL",
+   "project_name": "울산다운2 보금자리주택지구 내 B-3BL 보금자리 주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001608509775615000&tocId=00000000000000001608509782883000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-994%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+%E8%88%8A+B-3BL+%EB%93%B1+2%EA%B0%9C%EB%B8%94%EB%A1%9D%29%29",
+   "target_index": 1,
+   "district": "울산다운",
+   "project_id": "울산다운|B3",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토해양부고시 제2009-1391호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319091683721000",
+    "notice_no": "국토해양부고시 제2009-1391호",
+    "date": "2010-01-06",
+    "target_index": 1,
+    "district": "울산다운"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001608509782883000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001608509782883000.txt",
+     "lines": [
+      10,
+      10
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(울산다운2 舊 B-3BL 등 2개블록)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319091683721000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319091683721000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17168호(그2)관보2010. 1. 6. (수요일)2151. 사업명：울산 다운2 보금자리주택지구 내 A-4BL보금자리주택건설사업2. 사업시행자가. 시행자의 명칭 및 대표자 성명：한국토지주택공사 "
+     ]
+    }
+   ],
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+  },
+  {
+   "content_id": "00000000000000001609121315590000",
+   "notice_no": "국토교통부고시 제2020-1111호",
+   "date": "2020-12-29",
+   "event_type": "최초승인",
+   "district_label": "울산다운2",
+   "block": "A-1BL",
+   "project_name": "울산다운2 고령자 복지주택 건설공사(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001609121313144000&tocId=00000000000000001609121315590000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-1111%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+%EA%B3%A0%EB%A0%B9%EC%9E%90%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D%29",
+   "target_index": 0,
+   "district": "울산다운",
+   "project_id": "울산다운|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 0,
+   "reason": "국토교통부고시 제2020-994호로 앞선 회차가 취소된 뒤의 새 승인(새 회차 0차)",
+   "evidence": [
+    {
+     "content_id": "00000000000000001609121315590000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315590000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(울산다운2 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 148세대, 14층 이하) 및 사회복지시설",
+      "ㅇ 사 업 면 적 : 6,000.00㎡"
+     ]
+    }
+   ],
+   "predecessor": null
   },
   {
    "content_id": "00000000000000001611187356054000",
@@ -1181,6 +1392,90 @@
    ]
   },
   {
+   "content_id": "I0000000000000001732170118811000",
+   "notice_no": "국토교통부고시 제2024-650호",
+   "date": "2024-11-26",
+   "event_type": "변경승인",
+   "district_label": "울산다운2 공공주택지구",
+   "block": "A-1BL",
+   "project_name": "울산다운2 고령자복지주택 건설공사(영구임대)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001732259856217000&tocId=I0000000000000001732170118811000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2024-650%ED%98%B8%28%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%29",
+   "target_index": 0,
+   "district": "울산다운",
+   "project_id": "울산다운|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 2,
+   "order": 1,
+   "cited_notice_no": null,
+   "comparisons": {
+    "세대수": {
+     "unit": "세대",
+     "predecessor_applied": 148.0,
+     "current_before": 148.0,
+     "current_after": 148.0
+    },
+    "사업면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6000.0,
+     "current_before": 6000.0,
+     "current_after": 6000.0
+    },
+    "대지면적": {
+     "unit": "㎡",
+     "predecessor_applied": 6000.0,
+     "current_before": 6000.0,
+     "current_after": 6000.0
+    },
+    "연면적": {
+     "unit": "㎡",
+     "predecessor_applied": 9495.08,
+     "current_before": 9495.08,
+     "current_after": 9513.94
+    }
+   },
+   "candidates": [],
+   "predecessor": {
+    "content_id": "00000000000000001609121315590000",
+    "notice_no": "국토교통부고시 제2020-1111호",
+    "date": "2020-12-29",
+    "target_index": 0,
+    "district": "울산다운"
+   },
+   "reason": "같은 지구·블록의 직전 유효 고시와 기정값 4개 일치, 충돌 없음",
+   "evidence": [
+    {
+     "content_id": "I0000000000000001732170118811000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/I0000000000000001732170118811000.txt",
+     "lines": [
+      2,
+      36
+     ],
+     "excerpts": [
+      "『공공주택 특별법』제35조제1항의 규정에 따라 울산다운2 공공주택 건설사업(고령자복지주택)",
+      "사업규모        (영구임대 148세대, 14층 이하)           좌 동                 -",
+      "사업면적(㎡)            6,000.00                좌    동               -"
+     ]
+    },
+    {
+     "content_id": "00000000000000001609121315590000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001609121315590000.txt",
+     "lines": [
+      3,
+      17
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인(울산다운2 고령자복지주택)",
+      "ㅇ 사 업 규 모 : 아파트 2개동(영구임대 148세대, 14층 이하) 및 사회복지시설",
+      "ㅇ 사 업 면 적 : 6,000.00㎡"
+     ]
+    }
+   ]
+  },
+  {
    "content_id": "I0000000000000001733987792668000",
    "notice_no": "국토교통부고시 제2024-773호",
    "date": "2024-12-17",
@@ -1351,34 +1646,9 @@
  ],
  "unresolved": [
   {
-   "content_id": "00000000000000001319091683721000",
-   "target_index": 0,
-   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001319091683721000",
-   "target_index": 1,
-   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
    "content_id": "00000000000000001577925523034000",
    "target_index": 0,
    "reason": "값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
-  },
-  {
-   "content_id": "00000000000000001608509782883000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001608509782883000",
-   "target_index": 1,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001609121315590000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
   },
   {
    "content_id": "00000000000000001609824001338000",
@@ -1404,11 +1674,6 @@
    "content_id": "I0000000000000001731655198268000",
    "target_index": 0,
    "reason": "앞선 행 미해결: 값 대조 불충분(일치 3, 충돌 0) 또는 선행 인용 없음"
-  },
-  {
-   "content_id": "I0000000000000001732170118811000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
   },
   {
    "content_id": "I0000000000000001733115370387000",

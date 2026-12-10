@@ -1,8 +1,46 @@
 {
  "district": "석문국가산업단지",
- "notice_count": 11,
- "target_count": 11,
+ "notice_count": 12,
+ "target_count": 12,
  "records": [
+  {
+   "content_id": "00000000000000001465436848941000",
+   "notice_no": "국토교통부고시 제2016-335호",
+   "date": "2016-06-10",
+   "event_type": "변경승인",
+   "district_label": "석문국가산업단지",
+   "block": "B-3BL",
+   "project_name": "석문국가산업단지",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001465436803819000&tocId=00000000000000001465436848941000&isTocOrder=N",
+   "target_index": 0,
+   "district": "석문국가산업단지",
+   "project_id": "석문국가산업단지|B3",
+   "status": "범위 밖 선행 고시",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "predecessor": null,
+   "candidates": [],
+   "reason": "변경 전 값이 있어 선행 승인이 있으나 그 번호는 확인하지 못했다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001465436848941000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001465436848941000.txt",
+     "lines": [
+      21,
+      96
+     ],
+     "excerpts": [
+      "석문국가산업단지 내 충청남도 당진시 석문면 삼봉리, 고대면 성산리",
+      "◉국토교통부고시제2016-335호"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님"
+  },
   {
    "content_id": "00000000000000001490917226322000",
    "target_index": 0,
@@ -362,10 +400,16 @@
    "content_id": "I0000000000000001624954479477000",
    "target_index": 0,
    "district": "석문국가산업단지",
-   "status": "범위 밖 선행 고시",
+   "status": "연결",
    "cycle": 1,
-   "order": 1,
-   "predecessor": null,
+   "order": 2,
+   "predecessor": {
+    "content_id": "00000000000000001465436848941000",
+    "notice_no": "국토교통부고시 제2016-335호",
+    "date": "2016-06-10",
+    "district": "석문국가산업단지",
+    "target_index": 0
+   },
    "evidence": [
     {
      "content_id": "I0000000000000001624954479477000",
@@ -386,10 +430,22 @@
       "  사업(공공분양)                B-3BL)",
       "장항국가생태 산업단지"
      ]
+    },
+    {
+     "content_id": "00000000000000001465436848941000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001465436848941000.txt",
+     "lines": [
+      96,
+      96
+     ],
+     "excerpts": [
+      " 석문국가산업단지 내 충청남도 당진시 석문면 삼봉리, 고대면 성산리"
+     ]
     }
    ],
    "candidates": [],
-   "reason": "이 행은 변경 전 값이 있는 변경승인이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2016-335호를 목록에 추가해 연결한다.",
    "followup": null,
    "notice_no": "국토교통부고시 제2021-931호",
    "date": "2021-07-02",
@@ -403,12 +459,13 @@
    "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 6건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
    "cited_notice_no": null,
    "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
-   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
-   "project_id": "석문국가산업단지|79477000",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "project_id": "석문국가산업단지|B3",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001625037873625000&tocId=I0000000000000001624954479477000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%96%91%EC%82%B0%EC%82%AC%EC%86%A1+A-1%EB%B8%94%EB%A1%9D+%EB%93%B1+54%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "석문국가산업단지",
    "block": "B-3BL",
-   "project_name": "석문국가산업단지 B-3BL 공공주택 건설사업(공공분양)"
+   "project_name": "석문국가산업단지 B-3BL 공공주택 건설사업(공공분양)",
+   "prior_cited": "제2016-335호"
   },
   {
    "content_id": "I0000000000000001656391939261000",
@@ -617,7 +674,7 @@
    "district": "석문국가산업단지",
    "status": "연결",
    "cycle": 1,
-   "order": 2,
+   "order": 3,
    "predecessor": {
     "content_id": "I0000000000000001624954479477000",
     "notice_no": "국토교통부고시 제2021-931호",
@@ -683,7 +740,7 @@
    "district_label": "석문국가산업단지 내",
    "block": "B-3BL",
    "project_name": "석문국가산업단지 내 B-3BL 공공주택 건설사업(공공분양)",
-   "project_id": "석문국가산업단지|79477000"
+   "project_id": "석문국가산업단지|B3"
   }
  ]
 }

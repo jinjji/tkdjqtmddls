@@ -2,6 +2,100 @@
  "district": "화성동탄2",
  "records": [
   {
+   "content_id": "00000000000000001319093949638000",
+   "target_index": 0,
+   "notice_no": "국토해양부고시 제2010-303호",
+   "date": "2010-05-18",
+   "event_type": "변경승인",
+   "block": "A-81블록",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319093949638000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319093949638000.txt",
+     "lines": [
+      1,
+      1
+     ],
+     "excerpts": [
+      "[보충 본문] 국토해양부고시제2010-303호(국민임대주택건설사업계획변경승인) | 2010-05-18 (2017년 이전 선행 고시, 목록 추가)"
+     ]
+    }
+   ],
+   "candidates": [],
+   "predecessor": null,
+   "followup": null,
+   "project_id": "화성동탄2|A-81블록",
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": null,
+   "basis": "2017년 이전 선행 고시(목록 추가)",
+   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "district": "화성동탄2",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319093945926000&tocId=00000000000000001319093949638000&isTocOrder=N",
+   "district_label": "화성동탄2",
+   "project_name": "국토해양부고시제2010-303호(국민임대주택건설사업계획변경승인)"
+  },
+  {
+   "content_id": "00000000000000001483063923910000",
+   "notice_no": "국토교통부고시 제2016-1061호",
+   "date": "2017-01-02",
+   "event_type": "변경승인",
+   "district_label": "화성동탄2",
+   "block": "A-7BL",
+   "project_name": "화성동탄2 택지개발예정지구 내 A7BL 공공주택건설사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001483063848873000&tocId=00000000000000001483063923910000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2016-1061%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%8F%99%ED%83%842+A-7BL%3E%29",
+   "target_index": 0,
+   "district": "화성동탄2",
+   "project_id": "화성동탄2|A7",
+   "status": "연결",
+   "basis": "본문이 인용한 선행 고시를 목록에 추가해 연결(사용자 승인)",
+   "followup": null,
+   "cycle": 1,
+   "order": 2,
+   "cited_notice_no": null,
+   "predecessor": {
+    "content_id": "00000000000000001416372530306000",
+    "notice_no": "국토교통부고시 제2014-632호",
+    "date": "2014-11-20",
+    "district": "화성동탄2",
+    "target_index": 0
+   },
+   "candidates": [],
+   "reason": "본문이 인용한 2017년 이전 선행 고시 국토교통부고시 제2014-632호를 목록에 추가해 연결한다.",
+   "evidence": [
+    {
+     "content_id": "00000000000000001483063923910000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001483063923910000.txt",
+     "lines": [
+      2,
+      3
+     ],
+     "excerpts": [
+      "                  공공주택건설사업계획 변경 승인(화성동탄2 A-7BL)",
+      "◉국토교통부고시제2016-1061호"
+     ]
+    },
+    {
+     "content_id": "00000000000000001416372530306000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001416372530306000.txt",
+     "lines": [
+      6,
+      6
+     ],
+     "excerpts": [
+      "제18392호관보2014.11.20.(목요일)46사업명칭소재지사업면적(㎡)대지면적(㎡)사업규모사업시행기간시흥장현지구내B-3BL공공주택건설사업경기도시흥시장곡동,장현동,광석동,능곡동일원시흥장현공공주택지"
+     ]
+    }
+   ],
+   "review_flag": "선행 고시번호 미확인: 본문이 인용한 번호가 이 고시 자신의 번호여서 선행 고시가 아님",
+   "prior_cited": "제2014-632호"
+  },
+  {
    "content_id": "00000000000000001484554098532000",
    "target_index": 0,
    "district": "화성동탄2",
@@ -324,7 +418,8 @@
    "block": "A-81블록",
    "project_name": "화성동탄2 택지개발사업지구 내 A-81블럭 공공주택건설사업",
    "prior_cited": "국토교통부고시 제2010-303호",
-   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음",
+   "project_id": "화성동탄2|A-81블록"
   },
   {
    "content_id": "00000000000000001513825830635000",
@@ -1575,39 +1670,6 @@
      ]
     }
    ]
-  },
-  {
-   "content_id": "00000000000000001319093949638000",
-   "target_index": 0,
-   "notice_no": "국토해양부고시 제2010-303호",
-   "date": "2010-05-18",
-   "event_type": "변경승인",
-   "block": "A-81블록",
-   "evidence": [
-    {
-     "content_id": "00000000000000001319093949638000",
-     "source_type": "compiled_text",
-     "source_path": "data/pdf_text_supplement/00000000000000001319093949638000.txt",
-     "lines": [
-      1,
-      1
-     ],
-     "excerpts": [
-      "[보충 본문] 국토해양부고시제2010-303호(국민임대주택건설사업계획변경승인) | 2010-05-18 (2017년 이전 선행 고시, 목록 추가)"
-     ]
-    }
-   ],
-   "candidates": [],
-   "predecessor": null,
-   "followup": null,
-   "project_id": "화성동탄2|A-81블록",
-   "status": "범위 밖 선행 고시",
-   "cycle": 1,
-   "order": 1,
-   "cited_notice_no": null,
-   "basis": "2017년 이전 선행 고시(목록 추가)",
-   "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
-   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다."
   }
  ]
 }

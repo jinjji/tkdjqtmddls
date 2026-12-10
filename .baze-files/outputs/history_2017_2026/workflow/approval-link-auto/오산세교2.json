@@ -3,6 +3,108 @@
  "target_count": 24,
  "records": [
   {
+   "content_id": "00000000000000001319107421094000",
+   "notice_no": "국토해양부고시 제2009-981호",
+   "date": "2009-10-09",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "A-1BL",
+   "project_name": "국토해양부고시제2009-981호(보금자리주택건설사업계획승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319107412978000&tocId=00000000000000001319107421094000&isTocOrder=N",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A1",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319107421094000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319107421094000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17106호관보2009.10. 9. (금요일)145⊙국토해양부고시제2009-981호보금자리주택건설사업계획승인고시『보금자리주택건설 등에 관한 특별법』 제35조 제1항의 규정에 의거 오산세교2 택지개"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001319107421094000",
+   "notice_no": "국토해양부고시 제2009-981호",
+   "date": "2009-10-09",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "A-4BL",
+   "project_name": "국토해양부고시제2009-981호(보금자리주택건설사업계획승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319107412978000&tocId=00000000000000001319107421094000&isTocOrder=N",
+   "target_index": 1,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A4",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319107421094000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319107421094000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17106호관보2009.10. 9. (금요일)145⊙국토해양부고시제2009-981호보금자리주택건설사업계획승인고시『보금자리주택건설 등에 관한 특별법』 제35조 제1항의 규정에 의거 오산세교2 택지개"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001319107421094000",
+   "notice_no": "국토해양부고시 제2009-981호",
+   "date": "2009-10-09",
+   "event_type": "최초승인",
+   "district_label": "오산세교2",
+   "block": "B-2BL",
+   "project_name": "국토해양부고시제2009-981호(보금자리주택건설사업계획승인)",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001319107412978000&tocId=00000000000000001319107421094000&isTocOrder=N",
+   "target_index": 2,
+   "district": "오산세교2",
+   "project_id": "오산세교2|B2",
+   "status": "이력 시작",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 0,
+   "reason": "같은 지구·블록의 앞선 승인 이력이 없는 최초승인",
+   "evidence": [
+    {
+     "content_id": "00000000000000001319107421094000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319107421094000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17106호관보2009.10. 9. (금요일)145⊙국토해양부고시제2009-981호보금자리주택건설사업계획승인고시『보금자리주택건설 등에 관한 특별법』 제35조 제1항의 규정에 의거 오산세교2 택지개"
+     ]
+    }
+   ],
+   "predecessor": null
+  },
+  {
    "content_id": "00000000000000001388117062289000",
    "notice_no": "국토교통부고시 제2013-875호",
    "date": "2013-12-30",
@@ -139,6 +241,168 @@
     }
    ],
    "predecessor": null
+  },
+  {
+   "content_id": "00000000000000001579761496942000",
+   "notice_no": "국토교통부고시 제2020-37호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-1BL",
+   "project_name": "오산세교2 A-1BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761496942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 0,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A1",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토해양부고시 제2009-981호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319107421094000",
+    "notice_no": "국토해양부고시 제2009-981호",
+    "date": "2009-10-09",
+    "target_index": 0,
+    "district": "오산세교2"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761496942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761496942000.txt",
+     "lines": [
+      10,
+      10
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(오산세교2 A-1BL 등 3개블록)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319107421094000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319107421094000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17106호관보2009.10. 9. (금요일)145⊙국토해양부고시제2009-981호보금자리주택건설사업계획승인고시『보금자리주택건설 등에 관한 특별법』 제35조 제1항의 규정에 의거 오산세교2 택지개"
+     ]
+    }
+   ],
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+  },
+  {
+   "content_id": "00000000000000001579761496942000",
+   "notice_no": "국토교통부고시 제2020-37호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "A-4BL",
+   "project_name": "오산세교2 A-4BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761496942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 1,
+   "district": "오산세교2",
+   "project_id": "오산세교2|A4",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토해양부고시 제2009-981호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319107421094000",
+    "notice_no": "국토해양부고시 제2009-981호",
+    "date": "2009-10-09",
+    "target_index": 1,
+    "district": "오산세교2"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761496942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761496942000.txt",
+     "lines": [
+      10,
+      10
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(오산세교2 A-1BL 등 3개블록)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319107421094000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319107421094000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17106호관보2009.10. 9. (금요일)145⊙국토해양부고시제2009-981호보금자리주택건설사업계획승인고시『보금자리주택건설 등에 관한 특별법』 제35조 제1항의 규정에 의거 오산세교2 택지개"
+     ]
+    }
+   ],
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
+  },
+  {
+   "content_id": "00000000000000001579761496942000",
+   "notice_no": "국토교통부고시 제2020-37호",
+   "date": "2020-01-29",
+   "event_type": "승인취소",
+   "district_label": "오산세교2",
+   "block": "B-2BL",
+   "project_name": "오산세교2 B-2BL 공공주택건설 사업",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001579761493440000&tocId=00000000000000001579761496942000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-37%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%3C%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-1BL+%EB%93%B1+3%EA%B0%9C%EB%B8%94%EB%A1%9D%3E%29",
+   "target_index": 2,
+   "district": "오산세교2",
+   "project_id": "오산세교2|B2",
+   "status": "연결",
+   "basis": "규칙 기반 자동 연결",
+   "followup": null,
+   "cycle": 1,
+   "order": 1,
+   "cited_notice_no": "국토해양부고시 제2009-981호",
+   "reason": "취소 고시가 선행 승인 고시번호를 인용하고 같은 블록의 열린 회차를 닫음",
+   "predecessor": {
+    "content_id": "00000000000000001319107421094000",
+    "notice_no": "국토해양부고시 제2009-981호",
+    "date": "2009-10-09",
+    "target_index": 2,
+    "district": "오산세교2"
+   },
+   "evidence": [
+    {
+     "content_id": "00000000000000001579761496942000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text/00000000000000001579761496942000.txt",
+     "lines": [
+      10,
+      10
+     ],
+     "excerpts": [
+      "공공주택건설 사업계획 승인 취소(오산세교2 A-1BL 등 3개블록)"
+     ]
+    },
+    {
+     "content_id": "00000000000000001319107421094000",
+     "source_type": "compiled_text",
+     "source_path": "data/pdf_text_supplement/00000000000000001319107421094000.txt",
+     "lines": [
+      4,
+      4
+     ],
+     "excerpts": [
+      "제17106호관보2009.10. 9. (금요일)145⊙국토해양부고시제2009-981호보금자리주택건설사업계획승인고시『보금자리주택건설 등에 관한 특별법』 제35조 제1항의 규정에 의거 오산세교2 택지개"
+     ]
+    }
+   ],
+   "review_flag": "인용 번호로 연결, 승인취소 고시라 비교할 변경 전 값 없음"
   },
   {
    "content_id": "00000000000000001603690752265000",
@@ -747,39 +1011,9 @@
  ],
  "unresolved": [
   {
-   "content_id": "00000000000000001319107421094000",
-   "target_index": 0,
-   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001319107421094000",
-   "target_index": 1,
-   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001319107421094000",
-   "target_index": 2,
-   "reason": "본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
    "content_id": "00000000000000001484637469163000",
    "target_index": 0,
    "reason": "기준 기간 내 선행 최초승인 없음(범위 밖 선행 여부 확인 필요)"
-  },
-  {
-   "content_id": "00000000000000001579761496942000",
-   "target_index": 0,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001579761496942000",
-   "target_index": 1,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
-  },
-  {
-   "content_id": "00000000000000001579761496942000",
-   "target_index": 2,
-   "reason": "앞선 행 미해결: 본문에서 지구명 또는 값 줄을 찾지 못함"
   },
   {
    "content_id": "00000000000000001609466312489000",
