@@ -46,7 +46,8 @@ def main():
                     "block": target["block"], "project_name": target["project_name"],
                     "status": status, "source": source, "cycle": (rec or {}).get("cycle"),
                     "order": (rec or {}).get("order"), "predecessor_content_id": pred.get("content_id"),
-                    "predecessor_notice_no": pred.get("notice_no"), "reason": (rec or {}).get("reason", ""),
+                    "predecessor_notice_no": pred.get("notice_no"),
+                    "cited_notice_no": (rec or {}).get("cited_notice_no") or "", "reason": (rec or {}).get("reason", ""),
                     "review_flag": (rec or {}).get("review_flag") or ""})
     out = WORKFLOW / "approval_links_all.csv"
     with out.open("w", newline="", encoding="utf-8-sig") as handle:
