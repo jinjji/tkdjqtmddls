@@ -7,9 +7,9 @@
    "content_id": "I0000000000000001639029589851000",
    "target_index": 0,
    "district": "서울독산 LH13단지",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
    "evidence": [
     {
@@ -36,8 +36,8 @@
     }
    ],
    "candidates": [],
-   "reason": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "이 행은 변경 전 값이 있는 변경승인이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "followup": null,
    "search_checked": {
     "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
     "results": 0,
@@ -45,12 +45,17 @@
    },
    "notice_no": "국토교통부고시 제2021-1334호",
    "date": "2021-12-14",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639122902088000&tocId=I0000000000000001639029589851000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B0+LH13%EB%8B%A8%EC%A7%80%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "project_id": "서울독산 LH13단지|89851000",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001639122902088000&tocId=I0000000000000001639029589851000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%84%9C%EC%9A%B8%EB%8F%85%EC%82%B0+LH13%EB%8B%A8%EC%A7%80%29",
    "district_label": "서울독산 LH13단지",
    "block": "",
-   "project_name": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)",
-   "project_id": "서울독산 LH13단지|89851000"
+   "project_name": "서울독산 LH13단지 웰플러스주택 건설사업(장기공공임대주택 증축)"
   }
  ]
 }

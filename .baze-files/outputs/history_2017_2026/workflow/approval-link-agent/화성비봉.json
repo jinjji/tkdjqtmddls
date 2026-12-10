@@ -52,8 +52,8 @@
    "project_id": "화성비봉|A-1BL|종전",
    "notice_no": "국토교통부고시 제2018-263호",
    "date": "2018-05-11",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
    "district_label": "화성비봉",
    "block": "A-1BL",
    "project_name": "화성비봉 A-1 공공주택"
@@ -62,8 +62,8 @@
    "content_id": "00000000000000001537347811038000",
    "target_index": 1,
    "district": "화성비봉",
-   "status": "연결 보류",
-   "reason": "A-3BL 984세대·46,255㎡ 사업 행은 확인된다. 후속 취소는 제2018-263호를 지목하나 기준 기간 밖 최초승인 번호는 확인되지 않는다.",
+   "status": "범위 밖 선행 고시",
+   "reason": "이 행은 변경 전 값이 있는 변경승인이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
    "evidence": [
     {
      "content_id": "00000000000000001537347811038000",
@@ -81,11 +81,11 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 2건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
-   "basis": "텍스트 대조",
+   "followup": null,
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
    "candidates": [],
    "search_checked": {
     "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
@@ -94,12 +94,16 @@
    },
    "notice_no": "국토교통부고시 제2018-263호",
    "date": "2018-05-11",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "A-3BL 984세대·46,255㎡ 사업 행은 확인된다. 후속 취소는 제2018-263호를 지목하나 기준 기간 밖 최초승인 번호는 확인되지 않는다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 2건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "project_id": "화성비봉|11038000",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001525850381232000&tocId=00000000000000001537347811038000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-263%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B4%91%EC%A3%BC%EC%9A%A9%EC%82%B0+%EB%93%B1+24%EA%B0%9C+%EB%B8%94%EB%A1%9D%E3%80%89%29",
    "district_label": "화성비봉",
    "block": "A-3BL",
-   "project_name": "화성비봉 A-3 공공주택",
-   "project_id": "화성비봉|A-3BL"
+   "project_name": "화성비봉 A-3 공공주택"
   },
   {
    "content_id": "00000000000000001540540343916000",
@@ -167,8 +171,8 @@
    "cited_notice_no": "국토교통부고시 제2018-263호",
    "notice_no": "국토교통부고시 제2018-593호",
    "date": "2018-10-11",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001539137373920000&tocId=00000000000000001540540343916000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-593%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%E3%80%88%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-1BL%E3%80%89%29",
    "event_type": "승인취소",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001539137373920000&tocId=00000000000000001540540343916000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-593%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%E3%80%88%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-1BL%E3%80%89%29",
    "district_label": "화성비봉",
    "block": "A-1BL",
    "project_name": "화성비봉 공공주택지구 내 A-1BL 공공주택 건설사업",
@@ -239,8 +243,8 @@
    "candidates": [],
    "notice_no": "국토교통부고시 제2018-594호",
    "date": "2018-10-11",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001539137373920000&tocId=00000000000000001540540344017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-594%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-1BL%E3%80%89%29",
    "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001539137373920000&tocId=00000000000000001540540344017000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-594%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-1BL%E3%80%89%29",
    "district_label": "화성비봉",
    "block": "A-1BL",
    "project_name": "화성비봉 A-1BL 공공주택건설사업(국민임대‧영구임대)",
@@ -322,8 +326,8 @@
    "content_id": "00000000000000001550734671680000",
    "target_index": 0,
    "district": "화성비봉",
-   "status": "연결 보류",
-   "reason": "A-2BL 기정 450세대·12,430㎡는 확인되나 해당 고시나 기준 목록에서 선행 승인을 특정하지 못했다.",
+   "status": "범위 밖 선행 고시",
+   "reason": "이 행은 변경 전 값이 있는 변경승인이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
    "evidence": [
     {
      "content_id": "00000000000000001550734671680000",
@@ -366,11 +370,11 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 2건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
-   "basis": "텍스트 대조",
+   "followup": null,
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
    "candidates": [],
    "search_checked": {
     "source": "전자관보 고급검색 2004-01-01~2013-12-31(지구명 제목 검색)+2014~2016 API",
@@ -379,12 +383,16 @@
    },
    "notice_no": "국토교통부고시 제2019-84호",
    "date": "2019-02-25",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001550734670687000&tocId=00000000000000001550734671680000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-84%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%A7%80%EA%B5%AC+A-2BL%E3%80%89%29",
    "event_type": "변경승인",
+   "prior_hold_reason": "A-2BL 기정 450세대·12,430㎡는 확인되나 해당 고시나 기준 목록에서 선행 승인을 특정하지 못했다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 2건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "project_id": "화성비봉|71680000",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001550734670687000&tocId=00000000000000001550734671680000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-84%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EC%A7%80%EA%B5%AC+A-2BL%E3%80%89%29",
    "district_label": "화성비봉",
    "block": "A-2BL",
-   "project_name": "화성비봉지구 A-2BL 공공주택건설사업",
-   "project_id": "화성비봉|A-2BL"
+   "project_name": "화성비봉지구 A-2BL 공공주택건설사업"
   },
   {
    "content_id": "00000000000000001577064614214000",
@@ -523,8 +531,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001550734671680000",
     "target_index": 0,
@@ -537,12 +545,12 @@
    "candidates": [],
    "notice_no": "국토교통부고시 제2020-410호",
    "date": "2020-05-29",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001590553196479000&tocId=00000000000000001590553197199000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-410%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%88%9C%EC%B2%9C%EB%8F%84%EC%8B%9C%EC%B2%A8%EB%8B%A8+%EB%93%B1+61%EA%B0%9C+%EB%B8%94%EB%A1%9D%3E%29",
    "district_label": "화성비봉",
    "block": "A-2BL",
    "project_name": "화성비봉 A-2BL 공공주택(행복주택) 건설사업",
-   "project_id": "화성비봉|A-2BL"
+   "project_id": "화성비봉|71680000"
   },
   {
    "content_id": "00000000000000001597801225968000",
@@ -642,8 +650,8 @@
    "confirmed_event_type": "변경승인",
    "notice_no": "국토교통부고시 제2020-575호",
    "date": "2020-08-20",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597801224914000&tocId=00000000000000001597801225968000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-575%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A5BL%3E%29",
    "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001597801224914000&tocId=00000000000000001597801225968000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-575%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%3C%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A5BL%3E%29",
    "district_label": "화성비봉",
    "block": "A5BL",
    "project_name": "화성비봉 A5BL 공공주택건설사업(영구임대, 행복주택)",
@@ -749,8 +757,8 @@
    "candidates": [],
    "notice_no": "국토교통부고시 제2020-735호",
    "date": "2020-10-22",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603178546217000&tocId=00000000000000001603178546870000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-735%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-4BL%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001603178546217000&tocId=00000000000000001603178546870000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2020-735%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-4BL%29",
    "district_label": "화성비봉",
    "block": "A-4BL",
    "project_name": "화성비봉 공공주택지구 내 A-4BL 공동주택 건설사업(국민·영구임대)",
@@ -807,8 +815,8 @@
      ]
     }
    ],
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001537347811038000",
     "target_index": 1,
@@ -822,12 +830,12 @@
    "cited_notice_no": "국토교통부고시 제2018-263호",
    "notice_no": "국토교통부고시 제2021-1566호",
    "date": "2022-01-06",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641049575682000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-3BL%29",
    "event_type": "승인취소",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641049575682000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-3BL%29",
    "district_label": "화성비봉",
    "block": "A-3BL",
    "project_name": "화성비봉 공공주택지구 내 A-3BL 공공주택 건설사업",
-   "project_id": "화성비봉|A-3BL"
+   "project_id": "화성비봉|11038000"
   },
   {
    "content_id": "I0000000000000001641049929518000",
@@ -906,8 +914,8 @@
    "candidates": [],
    "notice_no": "국토교통부고시 제2021-1567호",
    "date": "2022-01-06",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641049929518000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-3BL%29",
    "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001641275944920000&tocId=I0000000000000001641049929518000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-3BL%29",
    "district_label": "화성비봉",
    "block": "A-3BL",
    "project_name": "화성비봉 A-3BL 공공주택 건설사업(공공분양, 행복주택)",
@@ -998,8 +1006,8 @@
    "candidates": [],
    "notice_no": "국토교통부고시 제2022-385호",
    "date": "2022-07-01",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656392143367000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+A-5BL+%EB%93%B1+9%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001656486285382000&tocId=I0000000000000001656392143367000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%9A%B8%EC%82%B0%EB%8B%A4%EC%9A%B42+A-5BL+%EB%93%B1+9%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "화성비봉 공공주택지구",
    "block": "A-4BL",
    "project_name": "화성비봉 공공주택지구 내 A-4BL 공공주택건설사업(국민임대, 영구임대)",
@@ -1100,8 +1108,8 @@
    "candidates": [],
    "notice_no": "국토교통부고시 제2022-427호",
    "date": "2022-07-20",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001658120103029000&tocId=I0000000000000001657864809550000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-3BL%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001658120103029000&tocId=I0000000000000001657864809550000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-3BL%29",
    "district_label": "화성비봉",
    "block": "A-3BL",
    "project_name": "화성비봉 A-3BL 공공주택건설사업 (공공분양, 행복주택)",
@@ -1191,8 +1199,8 @@
    "candidates": [],
    "notice_no": "국토교통부고시 제2023-575호",
    "date": "2023-10-17",
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697173625609000&tocId=I0000000000000001697077105033000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-575%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EB%B3%80%EA%B2%BD%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-4BL%29%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001697173625609000&tocId=I0000000000000001697077105033000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2023-575%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EB%B3%80%EA%B2%BD%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%28%ED%99%94%EC%84%B1%EB%B9%84%EB%B4%89+A-4BL%29%29",
    "district_label": "화성비봉",
    "block": "A-4BL",
    "project_name": "화성비봉 공공주택지구 내 A-4BL 공동주택 건설공사(국민.영구임대)",

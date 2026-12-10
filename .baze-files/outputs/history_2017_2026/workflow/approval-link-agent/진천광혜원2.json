@@ -7,9 +7,9 @@
    "content_id": "00000000000000001484292610299000",
    "target_index": 0,
    "district": "진천광혜원2",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
    "evidence": [
     {
@@ -39,8 +39,8 @@
     }
    ],
    "candidates": [],
-   "reason": "1BL의 정정 대상 고시를 현재 저장 텍스트에서 특정할 수 없다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "이 행은 변경 전 값이 있는 정정고시이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2017-34호",
    "date": "2017-01-17",
    "event_type": "정정고시",
@@ -50,18 +50,23 @@
     "results": 0,
     "result": "해당 블록 사업계획 승인 고시 없음"
    },
+   "prior_hold_reason": "1BL의 정정 대상 고시를 현재 저장 텍스트에서 특정할 수 없다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "project_id": "진천광혜원2|1BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484292565862000&tocId=00000000000000001484292610299000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-34%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EA%B3%A0%EC%8B%9C+%EC%A4%91+%EC%9D%BC%EB%B6%80+%EC%A0%95%EC%A0%95%3C%EC%A7%84%EC%B2%9C%EA%B4%91%ED%98%9C%EC%9B%902%EC%A7%80%EA%B5%AC+1BL%3E%29",
    "district_label": "진천광혜원2",
-   "project_name": "진천광혜원2지구 1BL 공공주택건설사업",
-   "project_id": "진천광혜원2|1BL"
+   "project_name": "진천광혜원2지구 1BL 공공주택건설사업"
   },
   {
    "content_id": "00000000000000001522200361883000",
    "target_index": 0,
    "district": "진천광혜원2",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 1,
    "predecessor": {
     "notice_no": "국토교통부고시 제2017-34호",
     "date": "2017-01-17",
@@ -133,8 +138,8 @@
    "target_index": 0,
    "district": "진천광혜원2",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001522200361883000",
     "notice_no": "국토교통부고시 제2018-185호",
@@ -205,8 +210,8 @@
    "target_index": 0,
    "district": "진천광혜원2",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "00000000000000001552027788281000",
     "notice_no": "국토교통부고시 제2019-115호",
@@ -283,8 +288,8 @@
    "target_index": 0,
    "district": "진천광혜원2",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 4,
    "predecessor": {
     "content_id": "I0000000000000001621320409458000",
     "notice_no": "국토교통부고시 제2021-715호",
@@ -349,8 +354,8 @@
    "target_index": 0,
    "district": "진천광혜원2",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 4,
    "predecessor": {
     "content_id": "I0000000000000001623396604496000",
     "notice_no": "국토교통부고시 제2021-866호",

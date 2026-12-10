@@ -213,9 +213,9 @@
    "content_id": "00000000000000001546932582442000",
    "target_index": 0,
    "district": "고양지축",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
    "evidence": [
     {
@@ -235,8 +235,8 @@
     }
    ],
    "candidates": [],
-   "reason": "AA-2BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "이 행은 변경 전 값이 있는 승인취소이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2018-1044호",
    "date": "2019-01-10",
    "event_type": "승인취소",
@@ -245,11 +245,16 @@
     "results": 5,
     "result": "해당 블록 사업계획 승인 고시 없음"
    },
+   "prior_hold_reason": "AA-2BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "project_id": "고양지축|82442000",
+   "block": "AA-2BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932582442000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1044%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%E3%80%88%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+AA-2BL%E3%80%89%29",
    "district_label": "고양지축",
-   "block": "AA-2BL",
-   "project_name": "고양지축 공공주택지구내 AA-2BL 공공주택건설사업",
-   "project_id": "고양지축|AA-2BL"
+   "project_name": "고양지축 공공주택지구내 AA-2BL 공공주택건설사업"
   },
   {
    "content_id": "00000000000000001546932582532000",
@@ -291,9 +296,9 @@
    "content_id": "00000000000000001546932582635000",
    "target_index": 0,
    "district": "고양지축",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
    "evidence": [
     {
@@ -314,8 +319,8 @@
     }
    ],
    "candidates": [],
-   "reason": "A-1BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "이 행은 변경 전 값이 있는 승인취소이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2018-1046호",
    "date": "2019-01-10",
    "event_type": "승인취소",
@@ -324,19 +329,24 @@
     "results": 5,
     "result": "해당 블록 사업계획 승인 고시 없음"
    },
+   "prior_hold_reason": "A-1BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "project_id": "고양지축|82635000",
+   "block": "A-1BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932582635000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1046%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%EC%B7%A8%EC%86%8C%29",
    "district_label": "고양지축",
-   "block": "A-1BL",
-   "project_name": "고양지축 공공주택지구 내 A-1블럭 공공주택건설사업(공공분양)",
-   "project_id": "고양지축|A-1BL"
+   "project_name": "고양지축 공공주택지구 내 A-1블럭 공공주택건설사업(공공분양)"
   },
   {
    "content_id": "00000000000000001546932582721000",
    "target_index": 0,
    "district": "고양지축",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "이력 시작",
+   "cycle": 1,
+   "order": 0,
    "predecessor": null,
    "evidence": [
     {
@@ -363,8 +373,8 @@
     }
    ],
    "candidates": [],
-   "reason": "A-1BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 5건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "최초승인 고시이므로 새 회차의 시작으로 처리한다. 앞선 승인과의 관계(재승인 여부)는 확인이 필요해 표시한다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2018-1047호",
    "date": "2019-01-10",
    "event_type": "최초승인",
@@ -373,11 +383,14 @@
     "results": 5,
     "result": "해당 블록 사업계획 승인 고시 없음"
    },
+   "block": "A-1BL",
+   "prior_hold_reason": "A-1BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "review_flag": "최초승인이나 앞선 회차와의 관계 미확정: 새 회차의 시작으로 처리, 재승인 여부 확인 필요",
+   "basis": "건별 판단(새 회차 시작, 표시)",
+   "project_id": "고양지축|A-1BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001546932579797000&tocId=00000000000000001546932582721000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-1047%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%E3%80%88%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95%EC%A7%80%EA%B5%AC+A-1BL%E3%80%89%29",
    "district_label": "고양지축",
-   "block": "A-1BL",
-   "project_name": "고양지축지구 A-1BL 공공주택 건설사업(신혼희망타운)",
-   "project_id": "고양지축|A-1BL"
+   "project_name": "고양지축지구 A-1BL 공공주택 건설사업(신혼희망타운)"
   },
   {
    "content_id": "00000000000000001555373333745000",
@@ -433,8 +446,8 @@
    "target_index": 0,
    "district": "고양지축",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 1,
    "predecessor": {
     "content_id": "00000000000000001546932582721000",
     "notice_no": "국토교통부고시 제2018-1047호",
@@ -498,9 +511,9 @@
    "prior_hold_followup": "A-1BL의 현행 고시와 직전 후보 국토교통부고시 제2018-1047호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 S)",
    "review_flag": "기정 값 없음: 변경 후 값 1개 일치(세대수)",
+   "block": "A-1BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001571298972258000&tocId=00000000000000001571298973400000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-576%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-1BL%3E%29",
    "district_label": "고양지축",
-   "block": "A-1BL",
    "project_name": "고양지축 A-1BL 공공주택 건설사업 (신혼희망타운)",
    "project_id": "고양지축|A-1BL"
   },
@@ -509,8 +522,8 @@
    "target_index": 0,
    "district": "고양지축",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001555373333745000",
     "notice_no": "국토교통부고시 제2019-171호",
@@ -574,9 +587,9 @@
    "prior_hold_followup": "S-1BL의 현행 고시와 직전 후보 국토교통부고시 제2019-171호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
    "review_flag": "일부 값 상이: 연면적 82.795→82795.6",
+   "block": "S-1BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576461368087000&tocId=00000000000000001576461369019000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-762%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+S-1BL%3E%29",
    "district_label": "고양지축",
-   "block": "S-1BL",
    "project_name": "고양지축 S-1BL 공공주택건설사업(국민+영구임대)",
    "project_id": "고양지축|S1"
   },
@@ -789,8 +802,8 @@
    "target_index": 0,
    "district": "고양지축",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "content_id": "00000000000000001576461369019000",
     "notice_no": "국토교통부고시 제2019-762호",
@@ -844,9 +857,9 @@
    "prior_hold_followup": "S-1BL의 현행 고시와 직전 후보 국토교통부고시 제2019-762호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 F)",
    "review_flag": "값 일치, 귀속·종료월 등 확인 필요",
+   "block": "S-1BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001623647003538000&tocId=I0000000000000001623396604496000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4++%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%28%EC%98%A4%EC%82%B0%EC%84%B8%EA%B5%902+A-15+%EB%93%B1+30%EA%B0%9C+%EB%B8%94%EB%A1%9D%29",
    "district_label": "고양지축",
-   "block": "S-1BL",
    "project_name": "고양지축 S-1BL 공공주택 건설사업(국민임대,영구임대)",
    "project_id": "고양지축|S1"
   },
@@ -855,8 +868,8 @@
    "target_index": 0,
    "district": "고양지축",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001571298973400000",
     "notice_no": "국토교통부고시 제2019-576호",
@@ -918,9 +931,9 @@
    "prior_hold_followup": "A-1BL의 현행 고시와 직전 후보 국토교통부고시 제2019-576호에 대해 원문 해당 행의 기정 세대수·면적·종료월을 대조하고, 중간 변경·정정 여부를 확인한다.",
    "basis": "값 차이 오기 판단(사용자 기준, 규칙 T)",
    "review_flag": "종료월 차이 오기 판단",
+   "block": "A-1BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=I0000000000000001651815009318000&tocId=I0000000000000001651621223663000&isTocOrder=N&name=%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8+%28%EA%B3%A0%EC%96%91%EC%A7%80%EC%B6%95+A-1BL+%EB%93%B1+8%EA%B0%9C+%EB%B8%94%EB%A1%9D%2C+%EA%B3%B5%EA%B3%B5%EB%B6%84%EC%96%91%2C+%EC%8B%A0%ED%98%BC%ED%9D%AC%EB%A7%9D%ED%83%80%EC%9A%B4%2C+%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%29",
    "district_label": "고양지축",
-   "block": "A-1BL",
    "project_name": "고양지축 A-1BL 공공주택 건설사업(신혼희망타운)",
    "project_id": "고양지축|A-1BL"
   },

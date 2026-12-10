@@ -7,9 +7,9 @@
    "content_id": "00000000000000001484554098532000",
    "target_index": 0,
    "district": "충북혁신",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
    "evidence": [
     {
@@ -35,8 +35,8 @@
     }
    ],
    "candidates": [],
-   "reason": "B5BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 4건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "이 행은 변경 전 값이 있는 변경승인이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2017-43호",
    "date": "2017-01-18",
    "event_type": "변경승인",
@@ -46,18 +46,23 @@
     "results": 4,
     "result": "해당 블록 사업계획 승인 고시 없음"
    },
+   "prior_hold_reason": "B5BL의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 4건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "project_id": "충북혁신|B5BL",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001484554055686000&tocId=00000000000000001484554098532000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-43%ED%98%B8%28%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%29",
    "district_label": "충북혁신지구",
-   "project_name": "충북혁신지구 내 B5BL 공공주택건설사업",
-   "project_id": "충북혁신|B5BL"
+   "project_name": "충북혁신지구 내 B5BL 공공주택건설사업"
   },
   {
    "content_id": "00000000000000001513825830806000",
    "target_index": 0,
    "district": "충북혁신",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
    "evidence": [
     {
@@ -77,8 +82,8 @@
     }
    ],
    "candidates": [],
-   "reason": "B3블럭의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 4건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "이 행은 변경 전 값이 있는 승인취소이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "followup": null,
    "notice_no": "국토교통부고시 제2017-782호",
    "date": "2017-12-05",
    "event_type": "승인취소",
@@ -88,10 +93,15 @@
     "results": 4,
     "result": "해당 블록 사업계획 승인 고시 없음"
    },
+   "prior_hold_reason": "B3블럭의 본문에 해당 사업의 선행 승인번호가 확인되지 않고 작업 목록에서 더 앞선 동일 사업을 특정하지 못했다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 4건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "project_id": "충북혁신|B3블럭",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513825828789000&tocId=00000000000000001513825830806000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-782%ED%98%B8%28%EC%B6%A9%EB%B6%81%ED%98%81%EC%8B%A0+B3%EB%B8%94%EB%9F%AD+%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8+%EC%B7%A8%EC%86%8C%29",
    "district_label": "충북 진천·음성 혁신도시",
-   "project_name": "충북 진천·음성 혁신도시 개발사업지구 내 B3블럭 보금자리주택건설사업",
-   "project_id": "충북혁신|B3블럭"
+   "project_name": "충북 진천·음성 혁신도시 개발사업지구 내 B3블럭 보금자리주택건설사업"
   },
   {
    "content_id": "00000000000000001513825830933000",
@@ -218,8 +228,8 @@
    "target_index": 0,
    "district": "충북혁신",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001484554098532000",
     "notice_no": "국토교통부고시 제2017-43호",
@@ -290,8 +300,8 @@
    "target_index": 0,
    "district": "충북혁신",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 3,
    "predecessor": {
     "notice_no": "국토교통부고시 제2021-931호",
     "date": "2021-07-02",

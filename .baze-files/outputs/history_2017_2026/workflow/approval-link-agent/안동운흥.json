@@ -9,12 +9,12 @@
    "district": "안동운흥",
    "notice_no": "국토교통부고시 제2017-739호",
    "date": "2017-11-16",
-   "status": "연결 보류",
-   "cycle": null,
-   "order": null,
+   "status": "범위 밖 선행 고시",
+   "cycle": 1,
+   "order": 1,
    "predecessor": null,
-   "reason": "영구임대 공공실버주택의 변경승인이며 당초 값(사업면적 6,842㎡, 연면적 14,012.47㎡, 사업기간 2016.12~2019.08)이 있으나 원승인 고시가 본문에 인용되지 않는다. 기준 기간 내 선행 행도 없어 선행 회차를 특정할 수 없다. 범위 밖 선행으로 분류하려면 인용 줄이 있어야 하는데 없다.",
-   "followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "reason": "이 행은 변경 전 값이 있는 변경승인이나 같은 지구·블록에 기준 기간 내 선행 고시가 없다. 전자관보 고급검색(2004~2013)과 2014~2016 API·뷰어 대조에서도 선행 고시를 찾지 못해, 범위 밖 선행 고시로 분류하되 번호는 미확인으로 표시한다.",
+   "followup": null,
    "candidates": [],
    "evidence": [
     {
@@ -40,12 +40,17 @@
     "results": 0,
     "result": "해당 블록 사업계획 승인 고시 없음"
    },
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822353084000&tocId=00000000000000001513822354588000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-739%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EC%98%81%EA%B5%AC%EC%9E%84%EB%8C%80%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%95%88%EB%8F%99%EC%9A%B4%ED%9D%A5+%EA%B3%B5%EA%B3%B5%EC%8B%A4%EB%B2%84",
    "event_type": "변경승인",
+   "prior_hold_reason": "영구임대 공공실버주택의 변경승인이며 당초 값(사업면적 6,842㎡, 연면적 14,012.47㎡, 사업기간 2016.12~2019.08)이 있으나 원승인 고시가 본문에 인용되지 않는다. 기준 기간 내 선행 행도 없어 선행 회차를 특정할 수 없다. 범위 밖 선행으로 분류하려면 인용 줄이 있어야 하는데 없다.",
+   "prior_hold_followup": "전자관보 고급검색(2004~2013, 지구명 검색 0건)과 2014~2016 API·뷰어 본문 대조에서 이 블록의 선행 사업계획 승인 고시를 찾지 못했다. 후속: 해당 사업의 최초 승인 고시(지방자치단체 고시 또는 사업시행자 자료 포함)와 기정 값 확인.",
+   "cited_notice_no": null,
+   "review_flag": "선행 고시번호 미확인: 변경 전 값이 있어 앞선 승인이 있음은 분명하나 2004~2016 전자관보 검색에서 찾지 못함(관보 밖 자료 확인 필요)",
+   "basis": "건별 판단(범위 밖 선행 고시, 번호 미확인)",
+   "project_id": "안동운흥|54588000",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001513822353084000&tocId=00000000000000001513822354588000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-739%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EC%98%81%EA%B5%AC%EC%9E%84%EB%8C%80%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%95%88%EB%8F%99%EC%9A%B4%ED%9D%A5+%EA%B3%B5%EA%B3%B5%EC%8B%A4%EB%B2%84",
    "district_label": "안동운흥",
    "block": "",
-   "project_name": "안동운흥 공공주택(영구임대) 건설사업(공공실버주택)",
-   "project_id": "안동운흥|54588000"
+   "project_name": "안동운흥 공공주택(영구임대) 건설사업(공공실버주택)"
   },
   {
    "target_index": 0,
@@ -77,8 +82,8 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855169753000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-925%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
    "event_type": "최초승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001514855168020000&tocId=00000000000000001514855169753000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2017-925%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%E3%80%88%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D%E3%80%89+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EC%8A%B9%EC%9D%B8%29",
    "district_label": "안동운흥",
    "block": "",
    "project_name": "안동운흥 공공주택(행복주택) 건설사업",
@@ -134,8 +139,8 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001541983232797000&tocId=00000000000000001541983235292000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-669%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%95%88%EB%8F%99%EC%9A%B4%ED%9D%A5+A-2BL%E3%80%89%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001541983232797000&tocId=00000000000000001541983235292000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2018-669%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%E3%80%88%EC%95%88%EB%8F%99%EC%9A%B4%ED%9D%A5+A-2BL%E3%80%89%29",
    "district_label": "안동운흥",
    "block": "A-2BL",
    "project_name": "안동운흥 A-2BL 공공주택건설 사업계획(행복주택)",
@@ -148,8 +153,8 @@
    "notice_no": "국토교통부고시 제2019-738호",
    "date": "2019-12-13",
    "status": "연결",
-   "cycle": null,
-   "order": null,
+   "cycle": 1,
+   "order": 2,
    "predecessor": {
     "content_id": "00000000000000001513822354588000",
     "notice_no": "국토교통부고시 제2017-739호",
@@ -192,8 +197,8 @@
      ]
     }
    ],
-   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803683000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-738%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EC%98%81%EA%B5%AC%EC%9E%84%EB%8C%80%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%95%88%EB%8F%99%EC%9A%B4%ED%9D%A5+%EA%B3%B5%EA%B3%B5%EC%8B%A4%EB%B2%84%EC%A3%BC%ED%83%9D%3E%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
    "event_type": "변경승인",
+   "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001576039802652000&tocId=00000000000000001576039803683000&isTocOrder=N&name=%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C%EC%A0%9C2019-738%ED%98%B8%28%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%3C%EC%98%81%EA%B5%AC%EC%9E%84%EB%8C%80%3E+%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D+%EB%B3%80%EA%B2%BD%EC%8A%B9%EC%9D%B8%3C%EC%95%88%EB%8F%99%EC%9A%B4%ED%9D%A5+%EA%B3%B5%EA%B3%B5%EC%8B%A4%EB%B2%84%EC%A3%BC%ED%83%9D%3E%EB%B0%8F+%EC%A7%80%ED%98%95%EB%8F%84%EB%A9%B4%29",
    "district_label": "안동운흥",
    "block": "",
    "project_name": "안동운흥 공공주택(영구임대) 건설사업(공공실버주택)",
