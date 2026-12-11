@@ -2,38 +2,61 @@ import { useEffect, useRef, useState } from "react";
 import { Bot, Download, MessageCircle, RotateCcw, Send, Sparkles, X } from "lucide-react";
 import { downloadCostWorkbook, type CostChange } from "../lib/xlsx";
 
-type Block = { id: string; district: string; block: string; units: number | null; kind: string | null; end: string | null; monthsLeft: number | null; state: string; warning: string | null };
-type Msg = { role: "user" | "assistant"; content: string; blocks?: Block[]; costs?: CostChange[]; failed?: boolean; retry?: string };
+type Block = { id: string; district: string; sido: string; block: string; units: number | null; kind: string | null; end: string | null; monthsLeft: number | null; state: string; lastDate: string; lastNo: string; url: string; warning: string | null };
+type District = { name: string; sido: string; sigungu: string | null; projects: number; notices: number; cancel: number; last: string };
+type Msg = { role: "user" | "assistant"; content: string; blocks?: Block[]; districts?: District[]; costs?: CostChange[]; failed?: boolean; retry?: string };
 
 const EXAMPLES = [
-  "종료월이 1년 안에 오는 블록",
+  "고양지축 블록별 최근 고시",
+  "경기도에서 승인취소된 사업",
   "세대수가 가장 많은 블록 5개",
-  "기정 불일치 경고가 있는 블록",
-  "남양주왕숙2 종료월이 가까운 순서",
+  "화성시에 있는 지구",
+  "종료월이 1년 안에 오는 블록",
   "인천계양 변경승인 사업비 전후 엑셀",
 ];
 
+const districtLink = (name: string) => `/d/${encodeURIComponent(name)}`;
+
 function Result({ blocks }: { blocks: Block[] }) {
+  const hasEnd = blocks.some((b) => b.end);
+  const heads = ["지구", "블록", "세대수", "유형", "최근 고시", ...(hasEnd ? ["종료월", "남은 기간"] : [])];
   return (
     <div className="mt-3 overflow-x-auto rounded-xl border border-slate-200 bg-white">
       <table className="w-full min-w-[470px] text-left text-xs">
         <thead className="bg-slate-50 text-slate-600">
-          <tr>{["지구", "블록", "세대수", "유형", "종료월", "남은 기간"].map((h) => <th key={h} className="whitespace-nowrap px-2.5 py-2 font-semibold">{h}</th>)}</tr>
+          <tr>{heads.map((h) => <th key={h} className="whitespace-nowrap px-2.5 py-2 font-semibold">{h}</th>)}</tr>
         </thead>
         <tbody>
           {blocks.map((b) => (
             <tr key={b.id} className="border-t border-slate-100 align-top">
-              <td className="whitespace-nowrap px-2.5 py-2">{b.district}</td>
-              <td className="px-2.5 py-2 font-bold text-slate-900">{b.block}{b.state === "취소" && <span className="ml-1 text-red-700">취소</span>}</td>
+              <td className="whitespace-nowrap px-2.5 py-2"><a href={districtLink(b.district)} className="text-[#173b5d] underline decoration-slate-300 underline-offset-2 hover:decoration-[#173b5d]">{b.district}</a><div className="text-[10px] text-slate-500">{b.sido}</div></td>
+              <td className="max-w-32 px-2.5 py-2 font-bold text-slate-900 [word-break:keep-all]">{b.block}{b.state === "취소" && <span className="ml-1 text-red-700">취소</span>}</td>
               <td className="whitespace-nowrap px-2.5 py-2 text-right tabular-nums">{b.units != null ? `${b.units.toLocaleString()}세대` : "-"}</td>
-              <td className="px-2.5 py-2">{b.kind ?? "-"}</td>
-              <td className="whitespace-nowrap px-2.5 py-2 font-semibold">{b.end?.replace("-", ".") ?? "자료 없음"}</td>
-              <td className="whitespace-nowrap px-2.5 py-2">{b.monthsLeft == null ? "-" : b.monthsLeft < 0 ? `${-b.monthsLeft}개월 지남` : `${b.monthsLeft}개월`}{b.warning && <div className="mt-1 max-w-36 whitespace-normal font-medium text-red-700 [word-break:keep-all]">⚠ {b.warning}</div>}</td>
+              <td className="max-w-28 px-2.5 py-2 [word-break:keep-all]">{b.kind ?? "-"}</td>
+              <td className="whitespace-nowrap px-2.5 py-2"><a href={b.url} target="_blank" rel="noreferrer" className="underline decoration-slate-300 underline-offset-2 hover:decoration-[#173b5d]" title="전자관보 원문 열기">{b.lastDate}</a><div className="text-[10px] text-slate-500">{b.lastNo}</div>{b.warning && <div className="mt-1 max-w-36 whitespace-normal text-[10px] font-medium text-amber-800 [word-break:keep-all]" title={b.warning}>⚠ 확인 메모</div>}</td>
+              {hasEnd && <td className="whitespace-nowrap px-2.5 py-2 font-semibold">{b.end?.replace("-", ".") ?? "자료 없음"}</td>}
+              {hasEnd && <td className="whitespace-nowrap px-2.5 py-2">{b.monthsLeft == null ? "-" : b.monthsLeft < 0 ? `${-b.monthsLeft}개월 지남` : `${b.monthsLeft}개월`}</td>}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
+  );
+}
+
+function DistrictResult({ districts }: { districts: District[] }) {
+  return (
+    <ul className="mt-3 divide-y divide-slate-100 overflow-hidden rounded-xl border border-slate-200 bg-white text-xs">
+      {districts.map((d) => (
+        <li key={d.name}>
+          <a href={districtLink(d.name)} className="flex items-baseline gap-2 px-3 py-2.5 hover:bg-cyan-50">
+            <span className="font-bold text-slate-900">{d.name}</span>
+            <span className="text-slate-500">{d.sido}{d.sigungu ? ` ${d.sigungu}` : ""}</span>
+            <span className="ml-auto whitespace-nowrap tabular-nums text-slate-600">사업 {d.projects} · 고시 {d.notices}{d.cancel > 0 && <span className="text-red-700"> · 취소 {d.cancel}</span>}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -154,7 +177,7 @@ export default function ChatWidget() {
       });
       const d = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(typeof d.error === "string" ? d.error : "답을 가져오지 못했어요. 다시 시도해 주세요.");
-      setMsgs((current) => [...current, { role: "assistant", content: d.answer, blocks: d.blocks, costs: d.costs }]);
+      setMsgs((current) => [...current, { role: "assistant", content: d.answer, blocks: d.blocks, districts: d.districts, costs: d.costs }]);
     } catch (error) {
       if (controller.signal.aborted) return;
       const message = error instanceof Error && !error.message.includes("fetch") ? error.message : "연결이 원활하지 않아요. 잠시 뒤 다시 시도해 주세요.";
@@ -189,7 +212,7 @@ export default function ChatWidget() {
               <span className="mr-1 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-xs text-cyan-100"><i className="size-1.5 rounded-full bg-emerald-400" />자료 기반</span>
               <button ref={closeButton} type="button" onClick={closeChat} aria-label="상담창 닫기" className="flex size-10 items-center justify-center rounded-full text-white/80 transition hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"><X size={20} /></button>
             </div>
-            <p className="mt-3 text-sm leading-6 text-slate-200 [word-break:keep-all]">6개 지구의 승인이력과 사업비 전후 추출 자료를 찾아 답해요.</p>
+            <p className="mt-3 text-sm leading-6 text-slate-200 [word-break:keep-all]">전국 509개 지구의 블록별 승인 이력을 찾아 답해요. 사업기간 종료월과 사업비 전후 자료는 3기 신도시 6개 지구만 있어요.</p>
           </header>
 
           <div ref={scrollArea} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-5 md:px-5" aria-live="polite">
@@ -197,13 +220,13 @@ export default function ChatWidget() {
               <div className="max-w-[94%]">
                 <div className="rounded-2xl rounded-tl-sm border border-slate-200 bg-white p-4 shadow-sm">
                   <div className="mb-2 flex items-center gap-2 text-sm font-bold"><span className="flex size-7 items-center justify-center rounded-lg bg-cyan-50 text-cyan-800"><Sparkles size={15} /></span>무엇을 찾아드릴까요?</div>
-                  <p className="text-sm leading-6 text-slate-600 [word-break:keep-all]">지구·블록별 세대수, 유형, 사업 종료월이나 사업비 변경 전후를 질문해 보세요.</p>
+                  <p className="text-sm leading-6 text-slate-600 [word-break:keep-all]">지구나 시도, 시군구, 블록, 고시번호를 넣어 물어보세요. 세대수·유형·승인 취소·최근 고시를 찾아 드려요.</p>
                 </div>
                 <div className="mt-4 space-y-2">
                   <p className="px-1 text-xs font-semibold text-slate-500">이렇게 물어보세요</p>
                   {EXAMPLES.map((q) => <button key={q} type="button" onClick={() => ask(q)} className="block w-full rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-left text-sm text-slate-700 shadow-sm transition hover:border-cyan-700 hover:bg-cyan-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-800 [word-break:keep-all]">{q}<span className="float-right text-slate-400" aria-hidden="true">↗</span></button>)}
                 </div>
-                <p className="mt-4 px-1 text-xs leading-5 text-slate-500 [word-break:keep-all]">PDF 글자층에서 추출한 자료예요. 일부 값은 원문 확인이 필요할 수 있어요.</p>
+                <p className="mt-4 px-1 text-xs leading-5 text-slate-500 [word-break:keep-all]">전자관보 고시에서 정리한 자료예요. 공식 확인이 필요하면 표의 고시일을 눌러 원문을 확인해 주세요.</p>
               </div>
             )}
             <div className="space-y-4">
@@ -215,6 +238,7 @@ export default function ChatWidget() {
                   <div className="min-w-0 flex-1">
                     <p className={`whitespace-pre-wrap rounded-2xl rounded-tl-md border px-3.5 py-3 text-sm leading-6 [word-break:keep-all] ${m.failed ? "border-red-200 bg-red-50 text-red-800" : "border-slate-200 bg-white text-slate-800 shadow-sm"}`}>{m.content}</p>
                     {m.retry && <button type="button" onClick={() => ask(m.retry!, true)} disabled={busy} className="mt-2 inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-800 disabled:opacity-50"><RotateCcw size={13} />다시 시도</button>}
+                    {m.districts && m.districts.length > 0 && <DistrictResult districts={m.districts} />}
                     {m.blocks && m.blocks.length > 0 && <Result blocks={m.blocks} />}
                     {m.costs && <CostResult records={m.costs} />}
                   </div>

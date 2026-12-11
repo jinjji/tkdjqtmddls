@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router";
 import SiteHeader from "../components/SiteHeader";
+import ChatWidget from "../components/ChatWidget";
 import { Badges } from "./Region";
 import { SIDO_NAME, fmt, linesOf, useIndex, useSido, type Line, type Row } from "../lib/history";
 
@@ -126,6 +127,7 @@ export default function District() {
           </>
         )}
       </main>
+      <ChatWidget />
     </div>
   );
 }

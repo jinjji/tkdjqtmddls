@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
 import SiteHeader from "../components/SiteHeader";
+import ChatWidget from "../components/ChatWidget";
 import { SIDO_NAME, fmt, useIndex, useSido, ym, type DistrictSummary } from "../lib/history";
 
 type Sort = "name" | "last" | "projects";
@@ -105,6 +106,7 @@ export default function Region() {
           {data && list.length === 0 && <p className="px-4 py-6 text-sm text-[#5b6675]">조건에 맞는 지구가 없어요. 검색어나 시군구 선택을 지워 보세요.</p>}
         </div>
       </main>
+      <ChatWidget />
     </div>
   );
 }
