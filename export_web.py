@@ -1,80 +1,234 @@
-"""Merge PDF-extracted facts and change-cost comparisons into the web data."""
+"""승인 이력 연결 결과를 웹 화면용 JSON으로 내보낸다.
+
+입력: 지구별 사업 대상 묶음(load_groups), 레이어 병합 결과(merged_records), approval_links_all.csv(집계 대조용),
+      기존 3기 신도시 화면 자료(src/data/districts.json의 사업기간 종료, project_costs.json의 사업비).
+출력: public/data/index.json(시도 요약·지구 목록·검색 색인), public/data/sido/<시도>.json(지구별 블록 이력).
+실행: /Users/jinji/Coding/.venv/bin/python -B export_web.py
+"""
 import csv
 import json
-import sys
+import re
+from collections import Counter, defaultdict
 from pathlib import Path
 
-HISTORY = Path('.baze-files/outputs/pdf_extract')
+from gazette_approval_startmonth_recheck import load_groups
+from gazette_approval_verified_holds import merged_records
+from gazette_merge import W
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / "public" / "data"
+OVERRIDES = ROOT / "src" / "data" / "web_sido_overrides.json"
+OLD_DISTRICTS = ROOT / "src" / "data" / "districts.json"
+OLD_COSTS = ROOT / "src" / "data" / "project_costs.json"
+
+SIDO_ORDER = ["서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원",
+              "충북", "충남", "전북", "전남", "경북", "경남", "제주"]
+PREFIX = [("서울", "서울"), ("부산", "부산"), ("대구", "대구"), ("인천", "인천"), ("광주광역", "광주"), ("광주시", "광주"),
+          ("대전", "대전"), ("울산", "울산"), ("세종", "세종"), ("경기", "경기"), ("강원", "강원"),
+          ("충청북", "충북"), ("충북", "충북"), ("충청남", "충남"), ("충남", "충남"), ("전라북", "전북"), ("전북", "전북"),
+          ("전라남", "전남"), ("전남", "전남"), ("경상북", "경북"), ("경북", "경북"), ("경상남", "경남"), ("경남", "경남"),
+          ("제주", "제주")]
+SIGUNGU = re.compile(r"^\S*?(?:특별시|광역시|특별자치시|특별자치도|도|시)\s*,?\s*([가-힣]+?(?:시|군|구))(?=[\s,]|$)")
 
 
-def read_csv(path):
-    with path.open(encoding='utf-8-sig', newline='') as f:
-        return list(csv.DictReader(f))
+def sido_of(loc):
+    s = re.sub(r"\s", "", loc or "")
+    return next((v for p, v in PREFIX if s.startswith(p)), None)
 
 
-def cost_records(name):
-    base = HISTORY / name
-    notices = read_csv(base / 'pdf_notices.csv')
-    change_notices = {
-        (n['블록명'], n['고시일'], n['고시번호']): n
-        for n in notices if n['승인유형'] in ('변경승인', '경미한 변경')
+def sigungu_of(loc, sido):
+    if sido == "세종":
+        return "세종시"
+    m = SIGUNGU.match((loc or "").strip())
+    return m.group(1) if m else None
+
+
+def short_no(no):
+    m = re.search(r"제?\s*(\d{4})\s*-\s*(\d+)\s*호", no or "")
+    if m:
+        return f"제{m.group(1)}-{m.group(2)}호"
+    m = re.search(r"제\s*[\d-]+\s*호", no or "")
+    return re.sub(r"\s", "", m.group(0)) if m else (no or "").strip()
+
+
+def num(v):
+    if v in (None, ""):
+        return None
+    try:
+        f = float(v)
+    except (TypeError, ValueError):
+        return None
+    return int(f) if f == int(f) else round(f, 2)
+
+
+def old_extras():
+    """기존 6개 지구 화면의 사업기간 종료와 사업비를 (지구, 고시번호)로 모은다."""
+    ends, costs = {}, {}
+    if OLD_DISTRICTS.is_file():
+        for d in json.loads(OLD_DISTRICTS.read_text(encoding="utf-8"))["districts"]:
+            for b in d["blocks"]:
+                for r in b["rows"]:
+                    if r.get("end"):
+                        ends[(d["district"], short_no(r["no"]), b["block"])] = r["end"]
+    if OLD_COSTS.is_file():
+        for c in json.loads(OLD_COSTS.read_text(encoding="utf-8"))["records"]:
+            costs[(c["district"], short_no(c["notice"]), c["block"])] = {"before": c["before"], "after": c["after"], "unit": "천원"}
+    return ends, costs
+
+
+def bkey(b):
+    return re.sub(r"(BL|블록|블럭|-|\s)", "", (b or "").upper())
+
+
+def main():
+    groups = load_groups()
+    overrides = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    ends, costs = old_extras()
+    used_extra = set()
+    index_districts, by_sido = [], defaultdict(dict)
+    status_count = Counter()
+    texts = {}
+    for D, g in groups.items():
+        recs = merged_records(D, groups)
+        locs = [t.get("location") for n in g["notices"] for t in n["targets"]]
+        sc = Counter(s for s in map(sido_of, locs) if s)
+        sido = overrides.get(D) or (sc.most_common(1)[0][0] if sc else None)
+        if sido not in SIDO_ORDER:
+            raise SystemExit(f"시도 미판정: {D} {dict(sc)}")
+        gc = Counter(x for x in (sigungu_of(l, sido) for l in locs if sido_of(l) == sido) if x)
+        sigungu = gc.most_common(1)[0][0] if gc else ("세종시" if sido == "세종" else None)
+        texts[D] = [D] + [l for l in locs if l]
+
+        lines = defaultdict(list)
+        for n in g["notices"]:
+            for i, t in enumerate(n["targets"]):
+                r = recs[(n["content_id"], i)]
+                status_count[r["status"]] += 1
+                no = short_no(n["notice_no"])
+                same = {k for k in list(ends) + list(costs) if k[0] == D and k[1] == no}
+                ek2 = next((k for k in same if bkey(k[2]) == bkey(t.get("block"))), None)
+                if ek2 is None and len({k[2] for k in same}) == 1 and len(n["targets"]) == 1:
+                    ek2 = next(iter(same))
+                row = {
+                    "date": n["date"], "no": no, "type": t["event_type"], "status": r["status"],
+                    "order": r.get("order"), "cycle": r.get("cycle") or 1,
+                    "units": num(t.get("units_after")), "before": num(t.get("units_before")),
+                    "kind": t.get("housing_types") or None, "url": re.sub(r"&name=.*$", "", n["official_url"]),
+                    "name": t.get("project_name") or None,
+                }
+                if n["date"] < "2017-01-01":
+                    row["pre2017"] = True
+                if r["status"] == "범위 밖 선행 고시":
+                    row["outside"] = r.get("reason") or ""
+                if r.get("review_flag"):
+                    row["flag"] = r["review_flag"]
+                if ek2:
+                    if ek2 in ends:
+                        row["end"] = ends[ek2]
+                    if ek2 in costs:
+                        row["cost"] = costs[ek2]
+                    used_extra.add(ek2)
+                pid = r.get("project_id") or f"{D}|{n['content_id']}|{i}"
+                lines[pid].append(row)
+
+        projects = []
+        for pid, rows in lines.items():
+            rows.sort(key=lambda x: (x["date"], x["no"]))
+            blocks = [t.get("block") for n in g["notices"] for i, t in enumerate(n["targets"])
+                      if (recs[(n["content_id"], i)].get("project_id") or f"{D}|{n['content_id']}|{i}") == pid and t.get("block")]
+            block = Counter(blocks).most_common(1)[0][0] if blocks else None
+            last = rows[-1]
+            units = next((x["units"] for x in reversed(rows) if x["units"] is not None), None)
+            projects.append({"id": pid, "block": block and show_block(block), "label": show_block(block) if block else (rows[0]["name"] or "블록 미기재"),
+                             "state": "취소" if last["type"] == "승인취소" else "유효", "units": units, "rows": rows})
+        projects.sort(key=lambda p: (p["block"] is None, natural(sort_block(p["label"]) if p["block"] else p["label"]), p["rows"][0]["date"]))
+        allrows = [x for p in projects for x in p["rows"]]
+        dates = sorted(x["date"] for x in allrows)
+        summary = {
+            "name": D, "sido": sido, "sigungu": sigungu,
+            "aliases": sorted(set(g.get("source_district_labels", [])) - {D}),
+            "projects": len(projects), "notices": g["notice_count"], "rows": len(allrows),
+            "units": sum(p["units"] or 0 for p in projects if p["state"] == "유효"),
+            "first": dates[0], "last": dates[-1],
+            "cancel": sum(1 for p in projects if p["state"] == "취소"),
+            "pre2017": any(x.get("pre2017") for x in allrows),
+            "outside": sum(1 for x in allrows if "outside" in x),
+            "flags": sum(1 for x in allrows if x.get("flag")),
+            "blocks": sorted({p["block"] for p in projects if p["block"]}, key=natural),
+            "nos": sorted({x["no"] for x in allrows}),
+        }
+        index_districts.append(summary)
+        by_sido[sido][D] = {"summary": summary, "projects": projects}
+
+    fill_sigungu(index_districts, texts, overrides.get("_sigungu", {}))
+
+    # 집계 대조
+    csv_rows = list(csv.DictReader(open(W / "approval_links_all.csv", encoding="utf-8-sig")))
+    assert len(index_districts) == len(groups) == len({r["district"] for r in csv_rows}), "지구 수 불일치"
+    assert sum(d["rows"] for d in index_districts) == len(csv_rows), "행 수 불일치"
+    assert status_count == Counter(r["status"] for r in csv_rows), (status_count, Counter(r["status"] for r in csv_rows))
+
+    OUT.joinpath("sido").mkdir(parents=True, exist_ok=True)
+    sido_summary = []
+    for s in SIDO_ORDER:
+        ds = by_sido.get(s, {})
+        payload = {"sido": s, "districts": {k: v["projects"] for k, v in sorted(ds.items())}}
+        (OUT / "sido" / f"{s}.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        sm = [v["summary"] for v in ds.values()]
+        sido_summary.append({"sido": s, "districts": len(sm), "projects": sum(x["projects"] for x in sm),
+                             "notices": sum(x["notices"] for x in sm), "units": sum(x["units"] for x in sm)})
+    index = {
+        "asOf": max(d["last"] for d in index_districts),
+        "totals": {"districts": len(index_districts), "projects": sum(d["projects"] for d in index_districts),
+                   "notices": len({r["content_id"] for r in csv_rows}), "rows": len(csv_rows),
+                   "status": dict(status_count)},
+        "sido": sido_summary,
+        "districts": sorted(index_districts, key=lambda d: (SIDO_ORDER.index(d["sido"]), natural(d["name"]))),
     }
-    facts = {}
-    for fact in read_csv(base / 'pdf_facts.csv'):
-        if fact['시점'] not in ('기정', '변경'):
+    (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    unused = sorted((set(ends) | set(costs)) - used_extra)
+    print("지구", len(index_districts), "행", len(csv_rows), dict(status_count))
+    print("시도별", {x["sido"]: x["districts"] for x in sido_summary})
+    print("기존 화면 자료 반영", len(used_extra), "미반영", len(unused), unused[:10])
+
+
+def fill_sigungu(districts, texts, manual):
+    """공백 없는 위치(경기도화성시…)나 '좌 동'처럼 첫 판정이 안 된 지구는, 같은 시도에서 이미 확인한
+    시군구 이름(또는 '시·군·구'를 뺀 두 글자 이상)을 지구명·위치에서 찾아 채운다. 남으면 수동 표를 쓴다."""
+    known = defaultdict(set)
+    for d in districts:
+        if d["sigungu"]:
+            known[d["sido"]].add(d["sigungu"])
+    for d in districts:
+        if d["sigungu"]:
             continue
-        key = (fact['블록명'], fact['고시일'], fact['고시번호'])
-        facts.setdefault(key, {})[fact['시점']] = fact
-
-    result = []
-    for key, pair in facts.items():
-        notice = change_notices.get(key)
-        before = pair.get('기정', {}).get('사업비', '')
-        after = pair.get('변경', {}).get('사업비', '')
-        if not notice or not before or not after:
+        if d["name"] in manual:
+            d["sigungu"] = manual[d["name"]]
             continue
-        before, after = round(float(before)), round(float(after))
-        result.append({
-            'id': f'{name}|{key[0]}|{key[1]}|{key[2]}',
-            'district': name,
-            'block': key[0],
-            'date': key[1],
-            'approvalType': notice['승인유형'],
-            'notice': key[2],
-            'before': before,
-            'after': after,
-            'delta': after - before,
-            'review': '추출 판정 오류 포함 · 원문 확인 필요' if notice['판정'] == '오류' else 'PDF 글자층 추출 · 원문 대조 전',
-        })
-    return result
+        hay = [re.sub(r"\s", "", t) for t in texts[d["name"]]]
+        best = None
+        for name in sorted(known[d["sido"]], key=len, reverse=True):
+            stem = name[:-1]
+            for i, h in enumerate(hay):
+                # 지구명은 '하남미사'처럼 앞머리로만, 위치는 어디서든
+                if (h.startswith(stem) if i == 0 else (name in h or (len(stem) >= 2 and stem in h))) and len(stem) >= 2:
+                    best = best or name
+        d["sigungu"] = best
 
 
-D = json.loads(Path('src/data/districts.json').read_text(encoding='utf-8'))
-all_costs = json.loads(Path('src/data/project_costs.json').read_text(encoding='utf-8')) if Path('src/data/project_costs.json').exists() else {'unit': '천원', 'records': []}
-for name in sys.argv[1:]:
-    base = HISTORY / name
-    facts = {(f['블록명'], f['고시번호'].replace('국토교통부고시 ', '')): f for f in read_csv(base / 'pdf_facts.csv') if f['시점'] != '기정'}
-    bad = {}
-    for check in read_csv(base / 'pdf_checks.csv'):
-        if check['결과'] == '오류':
-            key = (check['블록명'], check['고시번호'].replace('국토교통부고시 ', ''))
-            bad.setdefault(key, []).append(check['항목'])
-    for district in D['districts']:
-        if district['district'] != name:
-            continue
-        for block in district['blocks']:
-            for row in block['rows']:
-                key = (block['block'], row['no'])
-                fact = facts.get(key)
-                if fact:
-                    row['end'] = fact['종료년월'] or None
-                    row['units'] = int(float(fact['세대수'])) if fact['세대수'] else None
-                    row['kind'] = fact['유형'] or None
-                if key in bad:
-                    row['err'] = '기정 불일치: ' + ', '.join(bad[key])
-    all_costs['records'] = [r for r in all_costs['records'] if r['district'] != name]
-    all_costs['records'].extend(cost_records(name))
+def sort_block(b):
+    return re.sub(r"(?<=[A-Z가-힣])-(?=\d)", "", re.sub(r"(BL|블록|블럭)$", "", b.upper()))
 
-all_costs['records'].sort(key=lambda r: (r['district'], r['date'], r['block'], r['notice']))
-Path('src/data/districts.json').write_text(json.dumps(D, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-Path('src/data/project_costs.json').write_text(json.dumps(all_costs, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+def show_block(b):
+    """화면 표시용 블록명: 공백 제거, 블록·블럭 → BL. 원자료 값은 바꾸지 않는다."""
+    b = re.sub(r"\s", "", b)
+    return re.sub(r"(블록|블럭)$", "BL", b)
+
+
+def natural(s):
+    return [(0, int(t), "") if t.isdecimal() and t.isascii() else (1, 0, t) for t in re.split(r"([0-9]+)", s or "")]
+
+
+if __name__ == "__main__":
+    main()

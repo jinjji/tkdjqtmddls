@@ -1,101 +1,72 @@
 import { useState } from "react";
+import { Link } from "react-router";
 import SiteHeader from "../components/SiteHeader";
+import KoreaMap, { LEGEND } from "../components/KoreaMap";
 import ChatWidget from "../components/ChatWidget";
-import all from "../data/districts.json";
-
-type Row = (typeof all.districts)[number]["blocks"][number]["rows"][number] & { end?: string; units?: number | null; kind?: string | null; err?: string };
-const by = (rows: Row[], t: string) => rows.filter((r) => r.type === t);
-const Cell = ({ rows }: { rows: Row[] }) =>
-  rows.length ? (
-    <ul className="space-y-1">
-      {rows.map((r) => (
-        <li key={r.no + r.date} className="whitespace-nowrap">{r.date}<div className="text-xs text-slate-500">{r.no}</div>{r.err && <div className="text-xs font-semibold text-red-600">⚠ {r.err}</div>}</li>
-      ))}
-    </ul>
-  ) : <span className="text-slate-400">-</span>;
+import { SIDO_NAME, fmt, ym, useIndex } from "../lib/history";
+import map from "../data/sido-paths.json";
 
 export default function Home() {
-  const [sel, setSel] = useState(all.districts[0].district);
-  const data = all.districts.find((d) => d.district === sel)!;
-  const [hideCancel, setHideCancel] = useState(false);
-  const [finalOnly, setFinalOnly] = useState(false);
-  const allLines = data.blocks.flatMap((b) => {
-    const rows = b.rows as Row[];
-    const cycles = [...new Set(rows.map((r) => r.cycle))].sort((x, y) => x - y);
-    return cycles.map((c, i) => {
-      const cr = rows.filter((r) => r.cycle === c);
-      const last = cr[cr.length - 1];
-      return { block: b.block, cycle: c, first: i === 0, multi: cycles.length > 1, rows: cr, state: last.state, reason: i === cycles.length - 1 ? b.reason : "" };
-    });
-  });
-  const hasEnd = allLines.some((l) => l.rows.some((r) => r.end));
-  const lines = hideCancel ? allLines.filter((l) => l.state !== "취소") : allLines;
-  const shown = lines.map((l, i) => ({ ...l, first: i === 0 || lines[i - 1].block !== l.block }));
-  const hasUnk = lines.some((l) => by(l.rows, "변경승인").some((r) => !r.order));
-  const maxN = Math.max(1, ...lines.flatMap((l) => l.rows.map((r) => parseInt(r.order) || 0)));
+  const { data, error } = useIndex();
+  const [hover, setHover] = useState<string | null>(null);
+  const ranked = data ? [...data.sido].sort((a, b) => b.districts - a.districts) : [];
+  const max = Math.max(1, ...ranked.map((s) => s.districts));
+  const cur = data && hover ? data.sido.find((s) => s.sido === hover) : null;
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900" style={{ wordBreak: "keep-all", fontFamily: "Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" }}>
-      <SiteHeader note="전자관보 2020년 이후 · 데이터 기준일 2026-11-24 · 3기 신도시 6개 지구 · 승인차수는 잠정값이에요" />
-      <div className="flex flex-col md:flex-row">
-        <nav className="border-b bg-white p-4 md:sticky md:top-0 md:h-screen md:w-56 md:shrink-0 md:overflow-y-auto md:border-b-0 md:border-r">
-          <ul className="space-y-1">
-            {all.districts.map((d) => (
-              <li key={d.district}>
-                <button onClick={() => setSel(d.district)} aria-current={d.district === sel} className={`flex w-full items-center gap-2 rounded px-2 py-1.5 text-left font-semibold ${d.district === sel ? "bg-slate-200" : "hover:bg-slate-100"}`}>
-                  {d.district}
-                  <span className="ml-auto text-xs font-normal text-slate-500">{d.blocks.length}개 블록</span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </nav>
-        <main className="min-w-0 flex-1 p-4 md:p-6">
-          <div className="mb-3 flex flex-wrap items-center gap-3">
-            <h2 className="mr-auto text-base font-bold">{data.district} 블록별 승인이력</h2>
-            <button onClick={() => setHideCancel(!hideCancel)} aria-pressed={hideCancel} className={`rounded border px-3 py-1.5 text-sm ${hideCancel ? "border-slate-800 bg-slate-800 text-white" : "bg-white hover:bg-slate-100"}`}>
-              {hideCancel ? "취소된 이력 숨김 중" : "취소된 이력 숨기기"}
-            </button>
-            <div role="group" aria-label="변경승인 보기" className="flex overflow-hidden rounded border text-sm">
-              {[[false, "변경승인 전체"], [true, "최종 변경승인만"]].map(([v, t]) => (
-                <button key={String(v)} onClick={() => setFinalOnly(v as boolean)} aria-pressed={finalOnly === v} className={`px-3 py-1.5 ${finalOnly === v ? "bg-slate-800 text-white" : "bg-white hover:bg-slate-100"}`}>{t as string}</button>
-              ))}
-            </div>
+    <div className="min-h-screen bg-[#f3f5f7] text-[#18222f]" style={{ wordBreak: "keep-all" }}>
+      <SiteHeader />
+      <main className="mx-auto max-w-[1440px] px-4 pb-16 pt-6 md:px-8">
+        <h1 className="text-[26px] font-bold leading-tight tracking-[-0.025em] md:text-[32px]">
+          {data ? `전국 ${fmt(data.totals.districts)}개 지구의 사업계획 승인 이력` : "사업계획 승인 이력"}
+        </h1>
+        <p className="mt-2 max-w-[68ch] text-[15px] leading-relaxed text-[#4a5563]">
+          국토교통부 공공주택 건설사업계획 승인 고시를 지구와 블록별로 이었어요.
+          {data && <> 2017년 1월부터 {ym(data.asOf)}까지 게재된 고시 {fmt(data.totals.notices)}건, 사업 {fmt(data.totals.projects)}개를 담았어요. 지도에서 시도를 누르거나 위 검색창에 지구명을 넣어 보세요.</>}
+        </p>
+        {error && <p role="alert" className="mt-6 rounded-md border border-[#b42318]/30 bg-white p-4 text-[#b42318]">{error}</p>}
+        {data && (
+          <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
+            <section aria-labelledby="map-h" className="order-2 rounded-lg border border-[#d7dde5] bg-white p-4 lg:order-1">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h2 id="map-h" className="text-[15px] font-semibold">시도별 지구 수</h2>
+                <ul className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-[#4a5563]" aria-label="색 범례">
+                  {LEGEND.map(([t, c]) => <li key={t} className="flex items-center gap-1"><span className="inline-block size-3 rounded-sm" style={{ background: c }} />{t}</li>)}
+                </ul>
+              </div>
+              <div className="mx-auto mt-2 max-w-[620px]"><KoreaMap sido={data.sido} hover={hover} onHover={setHover} /></div>
+              <p className="min-h-6 text-center text-sm text-[#4a5563]" aria-live="polite">
+                {cur ? <><b className="text-[#18222f]">{SIDO_NAME[cur.sido]}</b> 지구 {fmt(cur.districts)}개, 사업 {fmt(cur.projects)}개, 고시 {fmt(cur.notices)}건</> : "시도를 누르면 그 지역의 지구 목록으로 가요."}
+              </p>
+            </section>
+            <section aria-labelledby="list-h" className="order-1 rounded-lg border border-[#d7dde5] bg-white lg:order-2">
+              <h2 id="list-h" className="border-b border-[#e4e8ee] px-4 py-3 text-[15px] font-semibold">시도 목록</h2>
+              <table className="w-full text-sm">
+                <thead className="text-left text-xs text-[#5b6675]">
+                  <tr><th className="px-4 py-2 font-medium">시도</th><th className="px-2 py-2 font-medium">지구</th><th className="hidden px-2 py-2 text-right font-medium sm:table-cell">사업</th><th className="px-4 py-2 text-right font-medium">고시</th></tr>
+                </thead>
+                <tbody>
+                  {ranked.map((s) => (
+                    <tr key={s.sido} onMouseEnter={() => setHover(s.sido)} onMouseLeave={() => setHover(null)} className={`border-t border-[#eef1f5] ${hover === s.sido ? "bg-[#eaf1f9]" : ""}`}>
+                      <td className="px-4 py-2"><Link to={`/r/${s.sido}`} className="font-semibold text-[#18222f] hover:text-[#1f5fa8] hover:underline">{SIDO_NAME[s.sido]}</Link></td>
+                      <td className="w-[45%] px-2 py-2">
+                        <div className="flex items-center gap-2">
+                          <span className="w-8 text-right tabular-nums">{s.districts}</span>
+                          <span aria-hidden className="h-2 rounded-sm bg-[#2f6aa3]" style={{ width: `${(s.districts / max) * 100}%` }} />
+                        </div>
+                      </td>
+                      <td className="hidden px-2 py-2 text-right tabular-nums text-[#4a5563] sm:table-cell">{fmt(s.projects)}</td>
+                      <td className="px-4 py-2 text-right tabular-nums text-[#4a5563]">{fmt(s.notices)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </section>
           </div>
-          <div className="overflow-x-auto rounded-lg border bg-white shadow-sm">
-            <table className="w-full min-w-[760px] text-sm">
-              <thead className="bg-slate-50 text-left text-slate-600">
-                <tr>
-                  {["블록", ...(hasEnd ? ["세대수", "유형", "최종 사업기간 종료"] : []), "최초승인(0차)", ...(finalOnly ? ["최종 변경승인"] : Array.from({ length: maxN }, (_, i) => `변경승인 ${i + 1}차`)), ...(hasUnk ? ["차수 미확정 변경"] : []), "정정·경미한 변경", "승인취소", "현재 상태"].map((h) => <th key={h} className="whitespace-nowrap px-3 py-2 font-medium">{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
-                {shown.map((l) => (
-                  <tr key={l.block + l.cycle} className={`align-top ${l.first ? "border-t-2 border-slate-300" : "border-t border-dashed"} ${l.cycle > 1 ? "bg-violet-50/60" : ""}`}>
-                    <td className="px-3 py-2 font-semibold">{l.first ? l.block : ""}</td>
-                    
-                    {hasEnd && <td className="whitespace-nowrap px-3 py-2 text-right font-medium tabular-nums">{(() => { const u = [...l.rows].reverse().find((r) => r.units != null)?.units; return u != null ? `${u.toLocaleString()}세대` : <span className="text-slate-400">-</span>; })()}</td>}
-                    {hasEnd && <td className="px-3 py-2">{(() => { const k = [...l.rows].reverse().find((r) => r.kind)?.kind; return k ? k : <span className="text-slate-400">-</span>; })()}</td>}
-                    {hasEnd && <td className="whitespace-nowrap px-3 py-2">{(() => { const e = [...l.rows].reverse().find((r) => r.end)?.end; return e ? <span className="rounded-md bg-sky-100 px-2.5 py-1 text-base font-bold text-sky-900">{e.replace("-", ".")}</span> : <span className="text-slate-400">-</span>; })()}</td>}
-                    <td className="whitespace-nowrap px-3 py-2"><div className="flex items-start gap-2"><Cell rows={by(l.rows, "최초승인")} />{l.multi && <span className="mt-0.5 whitespace-nowrap rounded bg-violet-100 px-2 py-0.5 text-xs text-violet-800">{l.cycle}회차{l.cycle > 1 ? " (재승인)" : ""}</span>}</div></td>
-                    {finalOnly ? (
-                      <td className="px-3 py-2"><Cell rows={by(l.rows, "변경승인").filter((r) => r.order).slice(-1)} />{by(l.rows, "변경승인").filter((r) => r.order).length > 1 && <div className="text-xs font-medium text-emerald-700">{by(l.rows, "변경승인").filter((r) => r.order).slice(-1)[0].order}</div>}</td>
-                    ) : Array.from({ length: maxN }, (_, i) => (
-                      <td key={i} className="px-3 py-2"><Cell rows={by(l.rows, "변경승인").filter((r) => r.order === `${i + 1}차`)} /></td>
-                    ))}
-                    {hasUnk && <td className="px-3 py-2"><Cell rows={by(l.rows, "변경승인").filter((r) => !r.order)} /></td>}
-                    <td className="px-3 py-2"><Cell rows={[...by(l.rows, "정정고시"), ...by(l.rows, "경미한 변경")]} /></td>
-                    <td className="px-3 py-2"><Cell rows={by(l.rows, "승인취소")} /></td>
-                    <td className="whitespace-nowrap px-3 py-2">
-                      <span className={l.state === "취소" ? "font-semibold text-red-700" : ""}>{l.state}</span>
-                      {l.reason && <div className="text-xs text-red-700">{l.reason}</div>}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </main>
-      </div>
+        )}
+        <p className="mt-8 text-xs leading-relaxed text-[#5b6675]">
+          자료: 대한민국 전자관보 국토교통부 고시(공공주택 건설사업계획 승인·변경·취소). 2017년 이전 고시는 선행 승인을 잇는 데 필요한 것만 넣었어요. 지도 경계: {map.source}.
+        </p>
+      </main>
       <ChatWidget />
     </div>
   );
