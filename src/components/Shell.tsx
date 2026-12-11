@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router";
 import SiteHeader from "./SiteHeader";
 import ChatWidget from "./ChatWidget";
-import { NEW_TOWN, NEW_TOWN_KEY, SIDO_GROUPS, SIDO_NAME, useIndex } from "../lib/history";
+import { NEW_TOWN, NEW_TOWN_KEY, SIDO_GROUPS, regionTitle, useIndex } from "../lib/history";
 
 /** 왼쪽 탭: 전국(메인), 3기 신도시, 시도(묶음 순). 데스크톱은 세로 고정, 모바일은 위쪽 가로 스크롤. */
 type Tab = { key: string | null; to: string; label: string; n?: number; title: string };
@@ -20,8 +20,8 @@ const Label = ({ children }: { children: string }) => <li className="hidden px-2
 
 export function SideTabs({ active, top = "md:top-12 md:h-[calc(100vh-3rem)]" }: { active: string | null; top?: string }) {
   const { data } = useIndex();
-  const count = (s: string) => data?.sido.find((x) => x.sido === s)?.districts;
-  const tab = (s: string): Tab => ({ key: s, to: `/r/${s}`, label: s, n: count(s), title: SIDO_NAME[s] });
+  const count = (g: string[]) => data ? g.reduce((n, s) => n + (data.sido.find((x) => x.sido === s)?.districts ?? 0), 0) : undefined;
+  const tab = (g: string[]): Tab => ({ key: g.join(""), to: `/r/${g.join("")}`, label: g.join("·"), n: count(g), title: regionTitle(g.join("")) });
   return (
     <nav aria-label="지역 탭" className={`border-b border-rule bg-nav md:sticky ${top} md:w-[200px] md:shrink-0 md:overflow-y-auto md:border-b-0 md:border-r`}>
       <ul className="flex items-center gap-0.5 overflow-x-auto px-3 py-2 md:flex-col md:items-stretch md:overflow-visible md:px-3 md:py-4">
@@ -29,13 +29,7 @@ export function SideTabs({ active, top = "md:top-12 md:h-[calc(100vh-3rem)]" }: 
         <li><TabLink t={{ key: null, to: "/", label: "전국", n: data?.totals.districts, title: "전국 첫 화면" }} on={active === null} /></li>
         <li><TabLink t={{ key: NEW_TOWN_KEY, to: "/g/3기신도시", label: "3기 신도시", n: NEW_TOWN.length, title: "3기 신도시 지구만 모아 보기" }} on={active === NEW_TOWN_KEY} /></li>
         <Label>시도</Label>
-        {SIDO_GROUPS.map((g) => (
-          <li key={g.join()} className={g.length > 1 ? "md:my-1" : ""} title={g.length > 1 ? g.map((s) => SIDO_NAME[s]).join("·") : undefined}>
-            <ul className={`flex gap-0.5 md:flex-col ${g.length > 1 ? "md:border-l md:border-rule md:ml-1 md:pl-1" : ""}`}>
-              {g.map((s) => <li key={s}><TabLink t={tab(s)} on={active === s} /></li>)}
-            </ul>
-          </li>
-        ))}
+        {SIDO_GROUPS.map((g) => <li key={g.join()}><TabLink t={tab(g)} on={active === g.join("")} /></li>)}
       </ul>
     </nav>
   );

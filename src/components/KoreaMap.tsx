@@ -83,14 +83,14 @@ export default function KoreaMap({ values, scale, unit, hover, selected, onHover
         const sel = selected === NEW_TOWN_KEY;
         const on = sel || hover === NEW_TOWN_KEY;
         const pick = () => onSelect(NEW_TOWN_KEY);
-        const tw = 150;
+        const tw = 124;
         return (
           <g role="button" tabIndex={0} aria-pressed={sel} aria-label="3기 신도시만 보기" className="cursor-pointer" style={{ outline: "none" }}
             onClick={pick} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } }}
             onMouseEnter={() => onHover(NEW_TOWN_KEY)} onMouseLeave={() => onHover(null)} onFocus={() => onHover(NEW_TOWN_KEY)} onBlur={() => onHover(null)}>
             <rect x={WIN.x} y={WIN.y} width={WIN.w} height={WIN.h} rx={8} fill={on ? "rgb(255 255 255 / 0.25)" : "transparent"} stroke="var(--color-ink)" strokeWidth={on ? 2.6 : 1.8} strokeDasharray="6 5" />
-            <rect x={WIN.x + WIN.w - tw + 30} y={WIN.y - 46} width={tw} height={36} rx={18} fill={sel ? "var(--color-ink)" : "var(--color-gazette)"} filter="url(#pill)" />
-            <text x={WIN.x + WIN.w - tw / 2 + 30} y={WIN.y - 21} textAnchor="middle" fontSize={20} fontWeight={800} fill="#ffffff">3기 신도시</text>
+            <rect x={WIN.x + WIN.w - tw + 30} y={WIN.y - 44} width={tw} height={32} rx={16} fill={sel ? "var(--color-ink)" : "var(--color-gazette)"} filter="url(#pill)" />
+            <text x={WIN.x + WIN.w - tw / 2 + 30} y={WIN.y - 22} textAnchor="middle" fontSize={17} fontWeight={800} fill="#ffffff">3기 신도시</text>
           </g>
         );
       })()}
@@ -113,9 +113,9 @@ export default function KoreaMap({ values, scale, unit, hover, selected, onHover
         const up = on && !call ? -6 : 0;
         const num = fmt(v);
         const sel = selected === r.sido;
-        const fs = call || on ? 23 : 20;
+        const fs = call || on ? 18 : 16;
         const wPill = r.sido.length * (fs + 0.5) + num.length * (fs * 0.6) + (call || on ? 34 : 28);
-        const hPill = call || on ? 42 : 36;
+        const hPill = call || on ? 34 : 30;
         return (
           <g key={`label-${r.sido}`} pointerEvents="none" aria-hidden transform={`translate(0 ${up})`}>
             {call && (

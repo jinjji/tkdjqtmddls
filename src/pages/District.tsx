@@ -4,7 +4,7 @@ import Shell from "../components/Shell";
 import HistoryTable, { TableNotes } from "../components/HistoryTable";
 import { NewTownMark, PageHead, Segmented, Stat, StatRow, Toggle, Toolbar } from "../components/ui";
 import { Badges } from "./Region";
-import { NEW_TOWN, SIDO_NAME, endsSoon, fmt, useIndex, useSido } from "../lib/history";
+import { NEW_TOWN, SIDO_NAME, endsSoon, fmt, regionKey, regionTitle, useIndex, useSido } from "../lib/history";
 
 export default function District() {
   const { name = "" } = useParams();
@@ -25,7 +25,7 @@ export default function District() {
   const maxN = Math.max(0, ...projects.flatMap((p) => p.rows.map((r) => r.order ?? 0)));
 
   return (
-    <Shell active={d?.sido ?? null} trail={d ? [{ to: `/r/${d.sido}`, label: SIDO_NAME[d.sido] }, { label: d.name }] : []}>
+    <Shell active={d ? regionKey(d.sido) : null} trail={d ? [{ to: `/r/${regionKey(d.sido)}`, label: regionTitle(regionKey(d.sido)) }, { label: d.name }] : []}>
       {(error || e2) && <p role="alert" className="mb-4 text-seal">{error || e2}</p>}
       {d && (
         <>
@@ -51,7 +51,7 @@ export default function District() {
             <HistoryTable groups={[{ district: d.name, projects }]} showDistrict={false} hideCancel={hideCancel} finalOnly={finalOnly} />
           )}
           <TableNotes />
-          <p className="mt-6 text-sm"><Link to={`/r/${d.sido}`} className="text-ink-2 underline decoration-ink-4 underline-offset-2 hover:text-ink">{SIDO_NAME[d.sido]} 전체 표로 →</Link></p>
+          <p className="mt-6 text-sm"><Link to={`/r/${regionKey(d.sido)}`} className="text-ink-2 underline decoration-ink-4 underline-offset-2 hover:text-ink">{regionTitle(regionKey(d.sido))} 전체 표로 →</Link></p>
         </>
       )}
     </Shell>

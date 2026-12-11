@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router";
 import PublicShell from "../components/PublicShell";
 import KoreaMap, { MapLegend, NewTownInset, type MapScale } from "../components/KoreaMap";
-import { NEW_TOWN, NEW_TOWN_KEY, SIDO_NAME, SIDO_ORDER, addMonths, fmt, thisMonth, useEnding, useIndex, ym, type Ending, type Index } from "../lib/history";
+import { NEW_TOWN, NEW_TOWN_KEY, SIDO_NAME, regionKey, regionLabel, SIDO_ORDER, addMonths, fmt, thisMonth, useEnding, useIndex, ym, type Ending, type Index } from "../lib/history";
 import map from "../data/sido-paths.json";
 
 const dot = (s: string) => s.replace("-", ".");
@@ -17,7 +17,7 @@ const card = "rounded-3xl bg-sheet";
 function Pill({ on, onClick, children, disabled }: { on: boolean; onClick: () => void; children: React.ReactNode; disabled?: boolean }) {
   return (
     <button type="button" onClick={onClick} aria-pressed={on} disabled={disabled}
-      className={`h-9 shrink-0 rounded-full px-3.5 text-[14px] font-semibold transition-colors duration-150 active:scale-[0.97] disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gazette/50 ${on ? "bg-ink text-sheet" : "bg-wash text-ink-2 hover:bg-rule"}`}>
+      className={`h-7 shrink-0 rounded-full px-2.5 text-[12.5px] font-semibold transition-colors duration-150 active:scale-[0.97] disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gazette/50 ${on ? "bg-ink text-sheet" : "bg-wash text-ink-2 hover:bg-rule"}`}>
       {children}
     </button>
   );
@@ -31,14 +31,14 @@ function MapCard({ data, selected, onSelect }: { data: Index; selected: string |
   const nt = data.districts.filter((d) => NEW_TOWN.includes(d.name));
   const fs = focus === NEW_TOWN_KEY
     ? { key: focus, districts: nt.length, projects: nt.reduce((n, d) => n + d.projects, 0), units: nt.reduce((n, d) => n + d.units, 0), to: "/g/3기신도시", go: "3기 신도시 블록별 승인 흐름 표 보기" }
-    : focus ? (() => { const s = data.sido.find((x) => x.sido === focus)!; return { key: focus, districts: s.districts, projects: s.projects, units: null as number | null, to: `/r/${focus}`, go: `${focus} 블록별 승인 흐름 표 보기` }; })() : null;
+    : focus ? (() => { const s = data.sido.find((x) => x.sido === focus)!; return { key: focus, districts: s.districts, projects: s.projects, units: null as number | null, to: `/r/${regionKey(focus)}`, go: `${regionLabel(regionKey(focus))} 블록별 승인 흐름 표 보기` }; })() : null;
   return (
     <section aria-labelledby="map-h" className={`${card} flex flex-col p-5 md:p-7`}>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 id="map-h" className="text-[20px] font-bold tracking-[-0.02em]">지도로 보기</h2>
         <MapLegend scale={SCALE} />
       </div>
-      <div className="mx-auto mt-2 w-full max-w-[600px]">
+      <div className="mx-auto mt-2 w-full max-w-[720px]">
         <KoreaMap values={values} scale={SCALE} unit="지구" hover={hover} selected={selected} onHover={setHover} onSelect={(s) => onSelect(selected === s ? null : s)} />
       </div>
       <p className="text-center text-[13px] text-ink-3">색과 숫자는 시도별 지구 수예요</p>
@@ -68,31 +68,23 @@ function MapCard({ data, selected, onSelect }: { data: Index; selected: string |
   );
 }
 
-/** 목록 한 줄: 종료 달 타일, 지구·블록, 남은 기간과 최근 고시. */
+/** 목록 한 줄(촘촘한 리스트): 종료 달 · 지구와 블록 · 남은 기간 · 최근 고시. */
 function Row({ e, now }: { e: Ending; now: string }) {
   const m = monthsLeft(e.end, now);
   const hot = m <= 1;
   return (
-    <li className="group relative flex items-center gap-3.5 rounded-2xl px-3 py-3 transition-colors duration-150 hover:bg-wash">
-      <span className={`grid size-12 shrink-0 place-items-center rounded-2xl text-center leading-none ${hot ? "bg-due text-due-ink" : "bg-gazette-wash text-gazette"}`}>
-        <span>
-          <span className="num block text-[10px] font-semibold opacity-70">{e.end.slice(0, 4)}</span>
-          <span className="num mt-0.5 block text-[15px] font-bold">{Number(e.end.slice(5))}월</span>
-        </span>
+    <li className="group relative grid grid-cols-[3.25rem_minmax(0,1fr)_auto] items-center gap-x-3 border-b border-rule-soft px-2 py-2 last:border-b-0 hover:bg-sheet-2">
+      <span className={`num rounded-md py-0.5 text-center text-[12px] font-bold ${hot ? "bg-due text-due-ink" : "bg-gazette-wash text-gazette"}`}>{e.end.slice(2).replace("-", ".")}</span>
+      <span className="min-w-0 truncate text-[13.5px] leading-5">
+        <Link to={`/d/${encodeURIComponent(e.district)}`} className="font-semibold text-ink after:absolute after:inset-0">{e.district}</Link>
+        {NEW_TOWN.includes(e.district) && <span className="ml-1 rounded bg-gazette-wash px-1 py-px align-[1px] text-[10.5px] font-semibold text-gazette">3기</span>}
+        <span className="ml-1.5 text-ink-2">{e.block ?? <span className="text-ink-3">블록 미기재</span>}</span>
+        <span className="ml-1.5 text-[12px] text-ink-3">{e.sido}{e.units != null && <> · <span className="num">{fmt(e.units)}</span>세대</>}</span>
       </span>
-      <span className="min-w-0 flex-1">
-        <Link to={`/d/${encodeURIComponent(e.district)}`} className="block truncate text-[16px] font-semibold text-ink after:absolute after:inset-0 after:rounded-2xl">
-          {e.district}
-          {NEW_TOWN.includes(e.district) && <span className="ml-1.5 rounded-md bg-gazette-wash px-1.5 py-0.5 align-[2px] text-[11px] font-semibold text-gazette">3기 신도시</span>}
-        </Link>
-        <span className="mt-0.5 block truncate text-[13px] text-ink-3">
-          {e.sido} · {e.block ?? "블록 미기재"}{e.units != null && <> · <span className="num">{fmt(e.units)}</span>세대</>}
-        </span>
-      </span>
-      <span className="shrink-0 text-right">
-        <span className={`block text-[15px] font-bold ${hot ? "text-due-ink" : "text-ink"}`}>{m <= 0 ? "이번 달" : `${m}개월 후`}</span>
+      <span className="flex items-center gap-2 whitespace-nowrap text-[12px]">
+        <span className={`font-semibold ${hot ? "text-due-ink" : "text-ink-2"}`}>{m <= 0 ? "이번 달" : `${m}개월 후`}</span>
         <a href={e.last.url} target="_blank" rel="noreferrer" title={`최근 고시(${e.last.type}) ${e.last.date} 전자관보 원문 열기`}
-          className="num relative z-10 mt-0.5 block text-[12px] text-ink-3 hover:text-gazette hover:underline">{e.last.no}</a>
+          className="num relative z-10 hidden w-[6.6rem] text-right text-ink-3 hover:text-gazette hover:underline sm:inline">{e.last.no}</a>
       </span>
     </li>
   );
@@ -108,27 +100,27 @@ function EndingCard({ blocks, sido, onClearSido }: { blocks: Ending[] | null; si
   const order = (e: Ending) => SIDO_ORDER.indexOf(e.sido);
   const sorted = [...list].sort((a, b) => a.end.localeCompare(b.end) || order(a) - order(b) || a.district.localeCompare(b.district, "ko"));
   return (
-    <section aria-labelledby="end-h" className={`${card} flex min-h-0 flex-col p-5 md:p-7`}>
+    <section aria-labelledby="end-h" className={`${card} flex min-h-0 flex-col p-4 md:p-5`}>
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h2 id="end-h" className="text-[20px] font-bold tracking-[-0.02em]">6개월 안에 끝나는 사업</h2>
-          <p className="mt-1 text-[14px] text-ink-3">{dot(now)} – {dot(months[6])} · 사업기간 종료가 빠른 순</p>
+          <h2 id="end-h" className="text-[17px] font-bold tracking-[-0.02em]">6개월 안에 끝나는 사업</h2>
+          <p className="mt-0.5 text-[12.5px] text-ink-3">{dot(now)} – {dot(months[6])} · 사업기간 종료가 빠른 순</p>
         </div>
         <p className="text-right">
-          <span className="num text-[32px] font-bold leading-none tracking-[-0.02em] text-due-ink">{blocks ? list.length : "–"}</span>
-          <span className="ml-1 text-[16px] font-semibold text-ink-2">건</span>
+          <span className="num text-[24px] font-bold leading-none tracking-[-0.02em] text-due-ink">{blocks ? list.length : "–"}</span>
+          <span className="ml-0.5 text-[13px] font-semibold text-ink-2">건</span>
         </p>
       </div>
 
       {sido && (
-        <div className="mt-4 flex items-center gap-2 rounded-2xl bg-gazette-wash px-4 py-2.5 text-[14px]">
+        <div className="mt-3 flex items-center gap-2 rounded-xl bg-gazette-wash px-3 py-2 text-[13px]">
           <span className="font-semibold text-gazette">{label(sido)}</span>
           <span className="text-ink-2">만 보는 중</span>
           <button type="button" onClick={onClearSido} className="ml-auto rounded-lg px-2 py-1 text-[13px] font-semibold text-gazette hover:bg-sheet">전국 보기</button>
         </div>
       )}
 
-      <div role="group" aria-label="종료 달로 거르기" className="-mx-1 mt-4 flex gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:none]">
+      <div role="group" aria-label="종료 달로 거르기" className="-mx-1 mt-3 flex gap-1 overflow-x-auto px-1 pb-1 [scrollbar-width:none]">
         <Pill on={month === null} onClick={() => setMonth(null)}>전체 <span className="num ml-0.5 opacity-70">{bySido.length}</span></Pill>
         {months.map((m) => {
           const n = bySido.filter((e) => e.end === m).length;
@@ -136,7 +128,7 @@ function EndingCard({ blocks, sido, onClearSido }: { blocks: Ending[] | null; si
         })}
       </div>
 
-      <div className="-mx-3 mt-3 min-h-0 flex-1 overflow-y-auto lg:max-h-[1040px]">
+      <div className="-mx-2 mt-2 min-h-0 flex-1 overflow-y-auto lg:max-h-[1000px]">
         {!blocks && <p className="py-16 text-center text-[15px] text-ink-3">불러오는 중이에요…</p>}
         {blocks && sorted.length === 0 && <p className="py-16 text-center text-[15px] text-ink-3">이 조건에 끝나는 사업이 없어요.</p>}
         <ul>{sorted.map((e) => <Row key={e.district + e.label + e.end} e={e} now={now} />)}</ul>
@@ -178,7 +170,7 @@ export default function Home() {
 
       {error && <p role="alert" className="mb-4 rounded-2xl bg-sheet p-4 text-seal">{error}</p>}
       {data && (
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
           <MapCard data={data} selected={sido} onSelect={setSido} />
           <EndingCard blocks={blocks} sido={sido} onClearSido={() => setSido(null)} />
         </div>

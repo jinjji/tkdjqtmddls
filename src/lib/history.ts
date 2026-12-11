@@ -44,6 +44,11 @@ export type EndingData = { base: string; blocks: Ending[] };
 /** 탭 순서. 같은 묶음(부산·울산, 대전·충남, 광주·전남, 대구·경북)은 붙여서 보여 준다. */
 export const SIDO_GROUPS = [["서울"], ["인천"], ["경기"], ["부산", "울산"], ["강원"], ["충북"], ["대전", "충남"], ["전북"], ["광주", "전남"], ["대구", "경북"], ["경남"], ["제주"], ["세종"]];
 export const SIDO_ORDER = SIDO_GROUPS.flat();
+/** 탭 하나 = 묶음 하나. 주소 키는 이름을 붙여 쓴다(예: 부산울산). */
+export const regionKey = (sido: string) => (SIDO_GROUPS.find((g) => g.includes(sido)) ?? [sido]).join("");
+export const regionMembers = (key: string) => SIDO_GROUPS.find((g) => g.join("") === key) ?? (SIDO_NAME[key] ? [key] : []);
+export const regionLabel = (key: string) => regionMembers(key).join("·") || key;
+export const regionTitle = (key: string) => regionMembers(key).map((s) => SIDO_NAME[s]).join("·") || key;
 
 /** 3기 신도시 지구(남양주왕숙은 왕숙2 포함). 광명시흥은 3기 신도시가 아니므로 넣지 않는다(2026-12-11 사용자 확인). */
 export const NEW_TOWN_KEY = "3기신도시";
