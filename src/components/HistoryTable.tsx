@@ -1,5 +1,6 @@
 import { Link } from "react-router";
-import { endsSoon, fmt, linesOf, type Line, type Project, type Row } from "../lib/history";
+import Memo from "./Memo";
+import { NEW_TOWN, endsSoon, fmt, linesOf, type Line, type Project, type Row } from "../lib/history";
 
 const of = (rows: Row[], ...types: Row["type"][]) => rows.filter((r) => types.includes(r.type));
 const changes = (l: Line) => of(l.rows, "변경승인");
@@ -17,7 +18,7 @@ function Item({ r }: { r: Row }) {
       </a>
       {r.pre2017 && <span className="mt-0.5 inline-block rounded bg-[#e9ecf0] px-1 py-px text-[11px] text-[#4a5563]">2017년 이전</span>}
       {changed && <div className="text-xs tabular-nums text-[#1f5fa8]">{fmt(r.before)} → {fmt(r.units)}세대</div>}
-      {r.flag && <div className="text-xs text-[#8a560c]" title={r.flag}>⚠ 확인 메모</div>}
+      {r.flag && <div><Memo label="⚠ 확인 메모" text={r.flag} /></div>}
     </li>
   );
 }
@@ -77,6 +78,7 @@ export default function HistoryTable({ groups, showDistrict, hideCancel, finalOn
                     {l.top && (
                       <>
                         <Link to={`/d/${encodeURIComponent(g.district)}`} className="font-semibold text-[#18222f] hover:text-[#1f5fa8] hover:underline">{g.district}</Link>
+                        {NEW_TOWN.includes(g.district) && <span className="ml-1 inline-block rounded bg-[#1f5fa8] px-1.5 py-px align-[1px] text-[10px] font-semibold text-white">3기 신도시</span>}
                         {g.sub && <div className="text-xs text-[#5b6675]">{g.sub}</div>}
                       </>
                     )}
@@ -92,7 +94,7 @@ export default function HistoryTable({ groups, showDistrict, hideCancel, finalOn
                 </td>
                 <td className={`${td} ${bg}`}>
                   {firsts.length ? <Cell rows={firsts} /> : start.outside != null ? (
-                    <span className="block max-w-44 text-xs text-[#5b6675]" title={start.outside}>선행 승인 고시 미수록<span className="block text-[11px] text-[#8a94a3]">(전자관보에서 찾지 못함)</span></span>
+                    <span className="block max-w-44"><Memo tone="info" label="선행 승인 고시 미수록" text={start.outside || "앞선 승인이 있었지만 그 고시를 찾지 못했어요."} /><span className="block text-[11px] text-[#8a94a3]">(전자관보에서 찾지 못함)</span></span>
                   ) : <span className="text-[#b3bbc6]">-</span>}
                 </td>
                 {finalOnly ? (
@@ -116,6 +118,7 @@ export function TableNotes() {
     <ul className="mt-3 space-y-1 text-xs leading-relaxed text-[#5b6675]">
       <li>칸의 날짜·고시번호를 누르면 전자관보 원문이 새 창으로 열려요. 파란 글씨는 그 고시의 세대수 변경 전 → 후예요.</li>
       <li>사업기간 종료는 그 사업의 최근 고시 원문에서 읽은 값이에요. 노란 칸은 이번 달부터 6개월 안에 끝나는 사업이에요.</li>
+      <li>⚠ 확인 메모와 ‘선행 승인 고시 미수록’은 마우스를 올리거나 누르면 내용이 보여요.</li>
       <li>‘2017년 이전’은 선행 승인을 잇기 위해 넣은 고시이고, ‘선행 승인 고시 미수록’은 앞선 승인이 있었지만 그 고시를 찾지 못한 경우예요. 보라색 줄은 취소 뒤 같은 블록에서 다시 승인된 사업이에요.</li>
     </ul>
   );

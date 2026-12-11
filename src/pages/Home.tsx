@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router";
 import Shell from "../components/Shell";
 import KoreaMap, { LEGEND } from "../components/KoreaMap";
-import { SIDO_NAME, SIDO_ORDER, addMonths, fmt, thisMonth, useEnding, useIndex, ym, type Ending } from "../lib/history";
+import { NEW_TOWN, SIDO_NAME, SIDO_ORDER, addMonths, fmt, thisMonth, useEnding, useIndex, ym, type Ending } from "../lib/history";
 import map from "../data/sido-paths.json";
 
 const dot = (s: string) => s.replace("-", ".");
@@ -36,6 +36,7 @@ function EndingList({ hover, onHover }: { hover: string | null; onHover: (s: str
                   <span className="rounded bg-[#fff1d6] px-1.5 py-0.5 text-center font-semibold tabular-nums text-[#8a4b00]">{dot(e.end)}</span>
                   <span className="min-w-0">
                     <Link to={`/d/${encodeURIComponent(e.district)}`} className="font-semibold hover:text-[#1f5fa8] hover:underline">{e.district}</Link>
+                    {NEW_TOWN.includes(e.district) && <span className="ml-1 inline-block rounded bg-[#1f5fa8] px-1.5 py-px align-[1px] text-[10px] font-semibold text-white">3기 신도시</span>}
                     <span className="ml-1.5 text-[#4a5563]">{e.block ?? <span className="text-xs" title={e.label}>블록 미기재</span>}</span>
                     {e.units != null && <span className="ml-1.5 text-xs tabular-nums text-[#5b6675]">{fmt(e.units)}세대</span>}
                   </span>
