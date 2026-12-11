@@ -345,27 +345,36 @@ a, button, [role="button"], summary { transition: color 0.18s, background-color 
   --color-map-3: #5b8fe0;
   --color-map-4: #a7c4f0;
   --color-map-5: #e3ecfa;
+  --color-map-0: #e9ecef;
   --color-map-line: #ffffff;
   --font-num: "Geist Mono", "Pretendard Variable", Pretendard, ui-monospace, monospace;
 }
-/* 메인(정부 표준형): 같은 토큰 이름, 값만 바꾼다. */
-.look-public {
-  --color-paper: #f4f5f6;
+/* 메인(토스증권형): 같은 토큰 이름, 값만 바꾼다. 연회색 바탕 위 흰 둥근 카드, 선 없이 면으로 나눈다. */
+.look-toss {
+  --color-paper: #f2f4f6;
   --color-sheet: #ffffff;
-  --color-sheet-2: #f4f5f6;
-  --color-ink: #1e2124;
-  --color-ink-2: #464c53;
-  --color-ink-3: #6d7882;
-  --color-ink-4: #8a949e;
-  --color-rule: #cdd1d5;
-  --color-rule-soft: #e6e8ea;
-  --color-rule-strong: #b1b8be;
-  --color-wash: #f4f5f6;
-  --color-gazette: #256ef4;
-  --color-gazette-deep: #0b50d0;
-  --color-gazette-wash: #ecf2fe;
-  --color-due: #fff3db;
-  --color-due-ink: #8a5300;
+  --color-sheet-2: #f9fafb;
+  --color-ink: #191f28;
+  --color-ink-2: #4e5968;
+  --color-ink-3: #8b95a1;
+  --color-ink-4: #b0b8c1;
+  --color-rule: #e5e8eb;
+  --color-rule-soft: #f2f4f6;
+  --color-rule-strong: #d1d6db;
+  --color-wash: #f2f4f6;
+  --color-gazette: #3182f6;
+  --color-gazette-deep: #1b64da;
+  --color-gazette-wash: #e8f3ff;
+  --color-seal: #f04452;
+  --color-due: #fff0f0;
+  --color-due-dot: #f04452;
+  --color-due-ink: #f04452;
+  --color-map-1: #1b64da;
+  --color-map-2: #3182f6;
+  --color-map-3: #64a8ff;
+  --color-map-4: #a8cfff;
+  --color-map-5: #d6e8ff;
+  --color-map-line: #ffffff;
   --font-num: var(--font-body);
 }
 html { background: var(--color-paper); -webkit-font-smoothing: antialiased; }

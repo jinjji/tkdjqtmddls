@@ -1,31 +1,29 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router";
 import ChatWidget from "./ChatWidget";
+import SearchBox from "./SearchBox";
 
-/** 메인 화면의 틀(정부 표준형): 위 머리말, 한 단 본문, 아래 바닥글. 왼쪽 탭은 두지 않는다. */
+/** 메인 화면의 틀(토스증권형): 흰 머리말(로고·검색·메뉴), 연회색 바탕, 흰 둥근 카드. 왼쪽 탭은 두지 않는다. */
 export default function PublicShell({ children, footer }: { children: ReactNode; footer?: ReactNode }) {
   return (
-    <div className="look-public min-h-screen bg-sheet text-ink" style={{ wordBreak: "keep-all" }}>
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-gazette focus:px-4 focus:py-2 focus:text-sheet">본문 바로가기</a>
-      <header className="border-b border-rule bg-sheet">
-        <div className="mx-auto flex h-16 max-w-[1200px] items-center gap-6 px-5 md:h-[72px]">
-          <Link to="/" className="whitespace-nowrap text-[17px] font-bold tracking-[-0.02em] text-ink md:text-[20px]">공공주택 사업승인 이력</Link>
-          <nav aria-label="주 메뉴" className="ml-auto">
-            <ul className="flex items-center gap-1 whitespace-nowrap text-[15px] font-medium text-ink-2 md:gap-2 md:text-[16px]">
-              <li><Link to="/g/3기신도시" className="rounded-md px-2.5 py-2 hover:bg-wash hover:text-gazette md:px-3">3기 신도시</Link></li>
-              <li className="hidden sm:block"><a href="#region" className="rounded-md px-2.5 py-2 hover:bg-wash hover:text-gazette md:px-3">지역별 보기</a></li>
-              <li className="hidden sm:block"><a href="#ending" className="rounded-md px-2.5 py-2 hover:bg-wash hover:text-gazette md:px-3">종료 예정</a></li>
+    <div className="look-toss min-h-screen bg-paper text-ink" style={{ wordBreak: "keep-all" }}>
+      <header className="sticky top-0 z-30 bg-sheet/95 backdrop-blur">
+        <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 md:h-16 md:flex-nowrap md:py-0">
+          <Link to="/" className="flex items-center gap-2 whitespace-nowrap text-[17px] font-bold tracking-[-0.02em] text-ink">
+            <span aria-hidden className="grid size-7 place-items-center rounded-lg bg-gazette text-[13px] font-bold text-sheet">승</span>
+            공공주택 승인 이력
+          </Link>
+          <nav aria-label="주 메뉴" className="order-2 ml-auto md:order-3 md:ml-0">
+            <ul className="flex items-center gap-1 whitespace-nowrap text-[15px] font-semibold text-ink-2">
+              <li><Link to="/g/3기신도시" className="rounded-lg px-3 py-2 hover:bg-wash hover:text-ink">3기 신도시</Link></li>
+              <li className="hidden sm:block"><Link to="/r/경기" className="rounded-lg px-3 py-2 hover:bg-wash hover:text-ink">지역별 표</Link></li>
             </ul>
           </nav>
+          <div className="order-3 w-full md:order-2 md:ml-auto md:w-[360px]"><SearchBox soft /></div>
         </div>
       </header>
-      <main id="main">{children}</main>
-      <footer className="mt-20 border-t border-rule bg-paper">
-        <div className="mx-auto max-w-[1200px] px-5 py-10 text-[14px] leading-relaxed text-ink-3">
-          <p className="text-[15px] font-semibold text-ink-2">공공주택 사업승인 이력</p>
-          {footer}
-        </div>
-      </footer>
+      <main className="mx-auto max-w-[1280px] px-4 pb-16 pt-6 md:px-5 md:pt-8">{children}</main>
+      <footer className="mx-auto max-w-[1280px] px-5 pb-24 text-[13px] leading-relaxed text-ink-3">{footer}</footer>
       <ChatWidget />
     </div>
   );

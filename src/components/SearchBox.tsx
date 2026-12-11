@@ -4,7 +4,7 @@ import { Search } from "lucide-react";
 import { search, useIndex } from "../lib/history";
 
 /** 지구명·블록·고시번호로 지구를 찾아 바로 이동한다. 위·아래 화살표와 Enter로 고른다. */
-export default function SearchBox({ autoFocus = false, big = false }: { autoFocus?: boolean; big?: boolean }) {
+export default function SearchBox({ autoFocus = false, big = false, soft = false }: { autoFocus?: boolean; big?: boolean; soft?: boolean }) {
   const { data } = useIndex();
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
@@ -20,9 +20,9 @@ export default function SearchBox({ autoFocus = false, big = false }: { autoFocu
     nav(`/d/${encodeURIComponent(name)}`);
   };
   return (
-    <div className={`relative w-full ${big ? "" : "max-w-md"}`}>
+    <div className={`relative w-full ${big || soft ? "" : "max-w-md"}`}>
       <label htmlFor={id} className="sr-only">지구 찾기</label>
-      <Search aria-hidden className={`pointer-events-none absolute top-1/2 -translate-y-1/2 text-ink-3 ${big ? "left-5 size-5" : "left-2.5 size-3.5"}`} />
+      <Search aria-hidden className={`pointer-events-none absolute top-1/2 -translate-y-1/2 text-ink-3 ${big ? "left-5 size-5" : soft ? "left-3.5 size-4" : "left-2.5 size-3.5"}`} />
       <input
         ref={box}
         id={id}
@@ -41,9 +41,10 @@ export default function SearchBox({ autoFocus = false, big = false }: { autoFocu
         aria-expanded={open && hits.length > 0}
         aria-controls={`${id}-list`}
         aria-activedescendant={hits[cur] ? `${id}-${cur}` : undefined}
-        placeholder={big ? "지구명, 블록, 고시번호를 입력하세요" : "지구·블록·고시번호 찾기"}
+        placeholder={big ? "지구명, 블록, 고시번호를 입력하세요" : soft ? "지구명, 블록, 고시번호 검색" : "지구·블록·고시번호 찾기"}
         className={big
           ? "field h-14 w-full rounded-lg border-2 border-gazette! pl-13 pr-28 text-[17px] text-ink placeholder:text-ink-4 focus:outline-none focus:ring-4 focus:ring-gazette/15"
+          : soft ? "field h-10 w-full rounded-xl border-transparent! bg-wash! pl-10 pr-3 text-[15px] text-ink placeholder:text-ink-3 focus:bg-sheet! focus:outline-none focus:ring-2 focus:ring-gazette/40"
           : "field h-8 w-full rounded-md border pl-8 pr-3 text-[12.5px] text-ink placeholder:text-ink-4 focus:border-gazette focus:outline-none focus:ring-2 focus:ring-gazette/20"}
       />
       {big && (
