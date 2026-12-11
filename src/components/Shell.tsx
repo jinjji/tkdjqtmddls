@@ -18,12 +18,12 @@ function TabLink({ t, on }: { t: Tab; on: boolean }) {
 
 const Label = ({ children }: { children: string }) => <li className="hidden px-2.5 pb-1 pt-4 text-[11px] font-medium text-nav-muted first:pt-0 md:block">{children}</li>;
 
-function SideTabs({ active }: { active: string | null }) {
+export function SideTabs({ active, top = "md:top-12 md:h-[calc(100vh-3rem)]" }: { active: string | null; top?: string }) {
   const { data } = useIndex();
   const count = (s: string) => data?.sido.find((x) => x.sido === s)?.districts;
   const tab = (s: string): Tab => ({ key: s, to: `/r/${s}`, label: s, n: count(s), title: SIDO_NAME[s] });
   return (
-    <nav aria-label="지역 탭" className="border-b border-rule bg-nav md:sticky md:top-12 md:h-[calc(100vh-3rem)] md:w-[200px] md:shrink-0 md:overflow-y-auto md:border-b-0 md:border-r">
+    <nav aria-label="지역 탭" className={`border-b border-rule bg-nav md:sticky ${top} md:w-[200px] md:shrink-0 md:overflow-y-auto md:border-b-0 md:border-r`}>
       <ul className="flex items-center gap-0.5 overflow-x-auto px-3 py-2 md:flex-col md:items-stretch md:overflow-visible md:px-3 md:py-4">
         <Label>보기</Label>
         <li><TabLink t={{ key: null, to: "/", label: "전국", n: data?.totals.districts, title: "전국 첫 화면" }} on={active === null} /></li>

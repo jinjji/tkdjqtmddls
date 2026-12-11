@@ -1,5 +1,6 @@
 import map from "../data/sido-paths.json";
-import { SIDO_NAME, fmt } from "../lib/history";
+import { Link } from "react-router";
+import { NEW_TOWN_KEY, SIDO_NAME, fmt } from "../lib/history";
 
 /**
  * 시도 지도. 값(지구 수, 종료 예정 건수 등)에 따라 파랑 5단계로 칠하고, 0은 회색으로 둔다.
@@ -13,6 +14,22 @@ const CALLOUT: Record<string, [number, number]> = {
   대구: [728, 412], 울산: [728, 486], 부산: [728, 560],
 };
 const NUDGE: Record<string, [number, number]> = { 경기: [388, 246], 전남: [296, 640], 충남: [276, 362], 강원: [498, 150], 경북: [556, 352] };
+
+/**
+ * 3기 신도시 확대 구획. 수도권 일부(경도·위도 창)를 오른쪽 위 바다 자리에 크게 다시 그리고 지구 위치를 핀으로 찍는다.
+ * 투영은 scripts/build_korea_map.py의 proj와 같다. 위치는 지구 중심의 대략 좌표.
+ */
+const proj = (lon: number, lat: number): [number, number] => [(lon - 124.55) * 160 * Math.cos((36 * Math.PI) / 180), (38.65 - lat) * 160];
+const NT_PINS: { name: string; short: string; at: [number, number]; dx: number; dy: number }[] = [
+  { name: "남양주왕숙", short: "왕숙", at: proj(127.165, 37.655), dx: 0, dy: -11 },
+  { name: "남양주왕숙2", short: "왕숙2", at: proj(127.205, 37.607), dx: 16, dy: 4 },
+  { name: "하남교산", short: "교산", at: proj(127.215, 37.52), dx: 0, dy: 16 },
+  { name: "고양창릉", short: "창릉", at: proj(126.875, 37.635), dx: 0, dy: -11 },
+  { name: "인천계양", short: "계양", at: proj(126.745, 37.565), dx: -16, dy: -6 },
+  { name: "부천대장", short: "대장", at: proj(126.785, 37.53), dx: 0, dy: 16 },
+];
+const WIN = { x: 262, y: 140, w: 100, h: 56 }; // 확대할 창(지도 단위)
+const BOX = { x: 606, y: 44, w: 300, h: 220 }; // 확대 구획 자리(지도 단위), 위 30은 제목 줄
 
 /** 값을 단계(0~4)로. 0은 -1(회색). cuts는 오름차순 경계 4개. */
 const level = (v: number, cuts: number[]) => (v <= 0 ? -1 : cuts.filter((c) => v >= c).length);
@@ -36,11 +53,11 @@ export default function KoreaMap({ values, scale, unit, hover, selected, onHover
   onHover: (s: string | null) => void; onSelect: (s: string) => void;
 }) {
   const [x, y, w, h] = map.viewBox;
-  const lift = [hover, selected].filter((s, i, a) => s && a.indexOf(s) === i) as string[];
+  const lift = [hover, selected].filter((s, i, a) => s && s !== NEW_TOWN_KEY && a.indexOf(s) === i) as string[];
   const fillOf = (s: string) => { const l = level(values[s] ?? 0, scale.cuts); return l < 0 ? "var(--color-map-0)" : FILLS[l]; };
 
   return (
-    <svg viewBox={`${x + 40} ${y + 40} ${w - 60} ${h - 40}`} className="h-auto w-full select-none" role="group" aria-label={`시도별 ${unit} 지도. 시도를 누르면 오른쪽 목록이 그 시도로 바뀝니다.`}>
+    <svg viewBox={`${x + 40} ${y + 30} ${w + 70} ${h - 30}`} className="h-auto w-full select-none" role="group" aria-label={`시도별 ${unit} 지도. 시도를 누르면 오른쪽 목록이 그 시도로 바뀝니다.`}>
       <defs>
         <filter id="lift" x="-20%" y="-20%" width="140%" height="140%">
           <feDropShadow dx="0" dy="8" stdDeviation="10" floodColor="#0b1f3a" floodOpacity="0.22" />
@@ -61,6 +78,45 @@ export default function KoreaMap({ values, scale, unit, hover, selected, onHover
           onFocus={() => onHover(r.sido)} onBlur={() => onHover(null)}
           style={{ outline: "none" }} />
       ))}
+
+      {/* 3기 신도시 확대 구획: 원래 자리 점선 상자 → 확대 상자 */}
+      {(() => {
+        const on = selected === NEW_TOWN_KEY || hover === NEW_TOWN_KEY;
+        const sel = selected === NEW_TOWN_KEY;
+        const inner = { x: BOX.x, y: BOX.y + 40, w: BOX.w, h: BOX.h - 40 };
+        const k = Math.min(inner.w / WIN.w, inner.h / WIN.h);
+        const pick = () => onSelect(NEW_TOWN_KEY);
+        return (
+          <g>
+            <rect x={WIN.x} y={WIN.y} width={WIN.w} height={WIN.h} rx={6} fill="none" stroke="var(--color-ink)" strokeWidth={1.6} strokeDasharray="5 4" pointerEvents="none" />
+            <line x1={WIN.x + WIN.w} y1={WIN.y} x2={BOX.x} y2={BOX.y + 20} stroke="var(--color-ink-4)" strokeWidth={1.2} pointerEvents="none" />
+            <g role="button" tabIndex={0} aria-pressed={sel} aria-label="3기 신도시만 보기" className="cursor-pointer" style={{ outline: "none" }}
+              onClick={pick} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } }}
+              onMouseEnter={() => onHover(NEW_TOWN_KEY)} onMouseLeave={() => onHover(null)} onFocus={() => onHover(NEW_TOWN_KEY)} onBlur={() => onHover(null)}>
+              <rect x={BOX.x} y={BOX.y} width={BOX.w} height={BOX.h} rx={18} fill="#ffffff" stroke={sel ? "var(--color-ink)" : on ? "var(--color-gazette)" : "var(--color-rule)"} strokeWidth={sel ? 2.4 : 1.6} filter={on ? "url(#lift)" : "url(#pill)"} />
+              <text x={BOX.x + 18} y={BOX.y + 29} fontSize={20} fontWeight={800} fill="var(--color-ink)">3기 신도시</text>
+              <text x={BOX.x + BOX.w - 18} y={BOX.y + 29} textAnchor="end" fontSize={15} fontWeight={600} fill={sel ? "var(--color-ink)" : "var(--color-gazette)"}>{sel ? "선택됨" : "모아 보기 ›"}</text>
+              <svg x={inner.x + 6} y={inner.y} width={inner.w - 12} height={inner.h - 8} viewBox={`${WIN.x} ${WIN.y} ${WIN.w} ${WIN.h}`} preserveAspectRatio="xMidYMid slice" overflow="hidden">
+                {map.regions.filter((r) => ["서울", "인천", "경기"].includes(r.sido)).map((r) => (
+                  <path key={r.sido} d={r.d} fill={r.sido === "서울" ? "var(--color-map-4)" : "var(--color-map-5)"} stroke="#ffffff" strokeWidth={0.6} />
+                ))}
+                <text x={proj(126.99, 37.56)[0]} y={proj(126.99, 37.56)[1]} textAnchor="middle" fontSize={5.5} fontWeight={700} fill="var(--color-gazette-deep)" opacity={0.6}>서울</text>
+              </svg>
+              {NT_PINS.map((pn) => {
+                const px = inner.x + 6 + (pn.at[0] - WIN.x) * k + ((inner.w - 12) - WIN.w * k) / 2;
+                const py = inner.y + (pn.at[1] - WIN.y) * k + ((inner.h - 8) - WIN.h * k) / 2;
+                return (
+                  <Link key={pn.name} to={`/d/${encodeURIComponent(pn.name)}`} aria-label={`${pn.name} 지구 화면`} onClick={(e) => e.stopPropagation()}>
+                    <circle cx={px} cy={py} r={7.5} fill="var(--color-gazette)" stroke="#ffffff" strokeWidth={2.6} className="transition-[r] duration-150 hover:[r:10]" />
+                    <text x={px + pn.dx * 1.25} y={py + pn.dy * 1.25 + 5} textAnchor={pn.dx > 0 ? "start" : pn.dx < 0 ? "end" : "middle"} fontSize={15} fontWeight={700} fill="var(--color-ink)"
+                      stroke="#ffffff" strokeWidth={3.5} paintOrder="stroke">{pn.short}</text>
+                  </Link>
+                );
+              })}
+            </g>
+          </g>
+        );
+      })()}
 
       {/* 떠오른 시도: 같은 모양을 위에 한 번 더 그린다 */}
       {lift.map((s) => {

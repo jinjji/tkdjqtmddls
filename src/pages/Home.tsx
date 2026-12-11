@@ -2,17 +2,14 @@ import { useState } from "react";
 import { Link } from "react-router";
 import PublicShell from "../components/PublicShell";
 import KoreaMap, { MapLegend, type MapScale } from "../components/KoreaMap";
-import { NEW_TOWN, SIDO_NAME, SIDO_ORDER, addMonths, fmt, thisMonth, useEnding, useIndex, ym, type Ending, type Index } from "../lib/history";
+import { NEW_TOWN, NEW_TOWN_KEY, SIDO_NAME, SIDO_ORDER, addMonths, fmt, thisMonth, useEnding, useIndex, ym, type Ending, type Index } from "../lib/history";
 import map from "../data/sido-paths.json";
 
 const dot = (s: string) => s.replace("-", ".");
 const monthsLeft = (end: string, now: string) => (Number(end.slice(0, 4)) - Number(now.slice(0, 4))) * 12 + Number(end.slice(5, 7)) - Number(now.slice(5, 7));
 
-type Mode = "ending" | "districts";
-const SCALES: Record<Mode, MapScale & { unit: string; zero?: string }> = {
-  ending: { unit: "종료 예정", cuts: [2, 4, 8, 15], labels: ["1", "2~3", "4~7", "8~14", "15건 이상"], zero: "없음" },
-  districts: { unit: "지구", cuts: [15, 25, 35, 50], labels: ["14 이하", "15~24", "25~34", "35~49", "50개 이상"] },
-};
+const SCALE: MapScale = { cuts: [15, 25, 35, 50], labels: ["14 이하", "15~24", "25~34", "35~49", "50개 이상"] };
+const label = (k: string) => (k === NEW_TOWN_KEY ? "3기 신도시" : SIDO_NAME[k]);
 
 const card = "rounded-3xl bg-sheet";
 
@@ -27,50 +24,43 @@ function Pill({ on, onClick, children, disabled }: { on: boolean; onClick: () =>
 }
 
 /** 왼쪽: 지도 카드. 시도를 누르면 오른쪽 목록이 그 시도로 바뀐다. */
-function MapCard({ data, counts, selected, onSelect }: { data: Index; counts: Record<string, number>; selected: string | null; onSelect: (s: string | null) => void }) {
-  const [mode, setMode] = useState<Mode>("ending");
+function MapCard({ data, selected, onSelect }: { data: Index; selected: string | null; onSelect: (s: string | null) => void }) {
   const [hover, setHover] = useState<string | null>(null);
-  const districts = Object.fromEntries(data.sido.map((s) => [s.sido, s.districts]));
-  const values = mode === "ending" ? counts : districts;
-  const sc = SCALES[mode];
+  const values = Object.fromEntries(data.sido.map((s) => [s.sido, s.districts]));
   const focus = hover ?? selected;
-  const fs = focus ? data.sido.find((s) => s.sido === focus) : null;
+  const nt = data.districts.filter((d) => NEW_TOWN.includes(d.name));
+  const fs = focus === NEW_TOWN_KEY
+    ? { key: focus, districts: nt.length, projects: nt.reduce((n, d) => n + d.projects, 0), units: nt.reduce((n, d) => n + d.units, 0), to: "/g/3기신도시", go: "3기 신도시 블록별 승인 흐름 표 보기" }
+    : focus ? (() => { const s = data.sido.find((x) => x.sido === focus)!; return { key: focus, districts: s.districts, projects: s.projects, units: null as number | null, to: `/r/${focus}`, go: `${focus} 블록별 승인 흐름 표 보기` }; })() : null;
   return (
     <section aria-labelledby="map-h" className={`${card} flex flex-col p-5 md:p-7`}>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 id="map-h" className="text-[20px] font-bold tracking-[-0.02em]">지도로 보기</h2>
-        <div role="group" aria-label="지도에 칠할 값" className="flex rounded-full bg-wash p-1">
-          {(["ending", "districts"] as Mode[]).map((m) => (
-            <button key={m} type="button" onClick={() => setMode(m)} aria-pressed={mode === m}
-              className={`h-8 rounded-full px-3.5 text-[13px] font-semibold transition-colors duration-150 ${mode === m ? "bg-sheet text-ink shadow-[0_1px_3px_rgb(0_0_0/0.12)]" : "text-ink-3 hover:text-ink-2"}`}>
-              {m === "ending" ? "종료 예정 건수" : "지구 수"}
-            </button>
-          ))}
-        </div>
+        <MapLegend scale={SCALE} />
       </div>
       <div className="mx-auto mt-2 w-full max-w-[520px]">
-        <KoreaMap values={values} scale={sc} unit={sc.unit} hover={hover} selected={selected} onHover={setHover} onSelect={(s) => onSelect(selected === s ? null : s)} />
+        <KoreaMap values={values} scale={SCALE} unit="지구" hover={hover} selected={selected} onHover={setHover} onSelect={(s) => onSelect(selected === s ? null : s)} />
       </div>
-      <div className="mt-1 flex justify-center"><MapLegend scale={sc} zero={sc.zero} /></div>
+      <p className="text-center text-[12px] text-ink-3">색과 숫자는 시도별 지구 수예요</p>
 
       <div className="mt-5 rounded-2xl bg-sheet-2 p-4" aria-live="polite">
         {fs ? (
           <>
             <div className="flex items-baseline justify-between gap-3">
-              <p className="text-[17px] font-bold">{SIDO_NAME[fs.sido]}</p>
-              {selected === fs.sido && <button type="button" onClick={() => onSelect(null)} className="text-[13px] font-medium text-ink-3 hover:text-ink">선택 해제</button>}
+              <p className="text-[17px] font-bold">{label(fs.key)}</p>
+              {selected === fs.key && <button type="button" onClick={() => onSelect(null)} className="text-[13px] font-medium text-ink-3 hover:text-ink">선택 해제</button>}
             </div>
             <dl className="mt-2 grid grid-cols-3 gap-2 text-[13px] text-ink-3">
-              <div><dt>종료 예정</dt><dd className={`num text-[18px] font-bold ${counts[fs.sido] ? "text-due-ink" : "text-ink"}`}>{counts[fs.sido] ?? 0}<span className="ml-0.5 text-[13px] font-medium">건</span></dd></div>
               <div><dt>지구</dt><dd className="num text-[18px] font-bold text-ink">{fmt(fs.districts)}</dd></div>
               <div><dt>사업</dt><dd className="num text-[18px] font-bold text-ink">{fmt(fs.projects)}</dd></div>
+              {fs.units != null && <div><dt>유효 세대수</dt><dd className="num text-[18px] font-bold text-ink">{fmt(fs.units)}</dd></div>}
             </dl>
-            <Link to={`/r/${fs.sido}`} className="mt-3 flex h-12 items-center justify-center rounded-xl bg-gazette text-[15px] font-semibold text-sheet transition-colors hover:bg-gazette-deep active:scale-[0.99]">
-              {fs.sido} 블록별 승인 흐름 표 보기
+            <Link to={fs.to} className="mt-3 flex h-12 items-center justify-center rounded-xl bg-gazette text-[15px] font-semibold text-sheet transition-colors hover:bg-gazette-deep active:scale-[0.99]">
+              {fs.go}
             </Link>
           </>
         ) : (
-          <p className="py-2 text-center text-[14px] text-ink-3">시도를 누르면 오른쪽 목록이 그 지역으로 바뀌어요.</p>
+          <p className="py-2 text-center text-[14px] text-ink-3">시도나 3기 신도시 구획을 누르면 오른쪽 목록이 그 지역으로 바뀌어요.</p>
         )}
       </div>
     </section>
@@ -112,7 +102,7 @@ function EndingCard({ blocks, sido, onClearSido }: { blocks: Ending[] | null; si
   const [month, setMonth] = useState<string | null>(null);
   const now = thisMonth();
   const months = Array.from({ length: 7 }, (_, i) => addMonths(now, i));
-  const bySido = (blocks ?? []).filter((e) => !sido || e.sido === sido);
+  const bySido = (blocks ?? []).filter((e) => !sido || (sido === NEW_TOWN_KEY ? NEW_TOWN.includes(e.district) : e.sido === sido));
   const list = month ? bySido.filter((e) => e.end === month) : bySido;
   const order = (e: Ending) => SIDO_ORDER.indexOf(e.sido);
   const sorted = [...list].sort((a, b) => a.end.localeCompare(b.end) || order(a) - order(b) || a.district.localeCompare(b.district, "ko"));
@@ -131,13 +121,13 @@ function EndingCard({ blocks, sido, onClearSido }: { blocks: Ending[] | null; si
 
       {sido && (
         <div className="mt-4 flex items-center gap-2 rounded-2xl bg-gazette-wash px-4 py-2.5 text-[14px]">
-          <span className="font-semibold text-gazette">{SIDO_NAME[sido]}</span>
+          <span className="font-semibold text-gazette">{label(sido)}</span>
           <span className="text-ink-2">만 보는 중</span>
           <button type="button" onClick={onClearSido} className="ml-auto rounded-lg px-2 py-1 text-[13px] font-semibold text-gazette hover:bg-sheet">전국 보기</button>
         </div>
       )}
 
-      <div role="group" aria-label="종료 달로 거르기" className="-mx-1 mt-4 flex gap-1.5 overflow-x-auto px-1 pb-1">
+      <div role="group" aria-label="종료 달로 거르기" className="-mx-1 mt-4 flex gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:none]">
         <Pill on={month === null} onClick={() => setMonth(null)}>전체 <span className="num ml-0.5 opacity-70">{bySido.length}</span></Pill>
         {months.map((m) => {
           const n = bySido.filter((e) => e.end === m).length;
@@ -160,7 +150,6 @@ export default function Home() {
   const [sido, setSido] = useState<string | null>(null);
   const now = thisMonth();
   const blocks = ending ? ending.blocks.filter((e) => e.end >= now && e.end <= addMonths(now, 6)) : null;
-  const counts = (blocks ?? []).reduce<Record<string, number>>((m, e) => ({ ...m, [e.sido]: (m[e.sido] ?? 0) + 1 }), {});
 
   return (
     <PublicShell footer={
@@ -189,7 +178,7 @@ export default function Home() {
       {error && <p role="alert" className="mb-4 rounded-2xl bg-sheet p-4 text-seal">{error}</p>}
       {data && (
         <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
-          <MapCard data={data} counts={counts} selected={sido} onSelect={setSido} />
+          <MapCard data={data} selected={sido} onSelect={setSido} />
           <EndingCard blocks={blocks} sido={sido} onClearSido={() => setSido(null)} />
         </div>
       )}

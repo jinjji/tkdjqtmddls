@@ -375,6 +375,12 @@ a, button, [role="button"], summary { transition: color 0.18s, background-color 
   --color-map-4: #a8cfff;
   --color-map-5: #d6e8ff;
   --color-map-line: #ffffff;
+  --color-nav: #ffffff;
+  --color-nav-ink: #4e5968;
+  --color-nav-muted: #b0b8c1;
+  --color-nav-hover: #f2f4f6;
+  --color-nav-active: #e8f3ff;
+  --color-nav-active-ink: #1b64da;
   --font-num: var(--font-body);
 }
 html { background: var(--color-paper); -webkit-font-smoothing: antialiased; }
