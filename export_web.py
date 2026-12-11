@@ -1,8 +1,10 @@
 """승인 이력 연결 결과를 웹 화면용 JSON으로 내보낸다.
 
 입력: 지구별 사업 대상 묶음(load_groups), 레이어 병합 결과(merged_records), approval_links_all.csv(집계 대조용),
+      사업기간 종료월(workflow/project_end.csv, gazette_project_end.py가 원문에서 읽은 값),
       기존 3기 신도시 화면 자료(src/data/districts.json의 사업기간 종료, project_costs.json의 사업비).
-출력: public/data/index.json(시도 요약·지구 목록·검색 색인), public/data/sido/<시도>.json(지구별 블록 이력).
+출력: public/data/index.json(시도 요약·지구 목록·검색 색인), public/data/sido/<시도>.json(지구별 블록 이력),
+      public/data/ending.json(사업기간 종료가 기준월 이후인 유효 블록, 메인 화면의 '6개월 안 종료' 목록용).
 실행: /Users/jinji/Coding/.venv/bin/python -B export_web.py
 """
 import csv
@@ -76,6 +78,22 @@ def old_extras():
     return ends, costs
 
 
+def project_ends():
+    """gazette_project_end.py 결과: (content_id, 지구 표기, 블록) → 종료월."""
+    out = {}
+    p = W / "project_end.csv"
+    if p.is_file():
+        for r in csv.DictReader(p.open(encoding="utf-8-sig")):
+            if r["end"]:
+                out[(r["content_id"], r["district_label"], r["block"])] = r["end"]
+    return out
+
+
+def months_between(a, b):
+    """'YYYY-MM' a에서 b까지 개월 수."""
+    return (int(b[:4]) - int(a[:4])) * 12 + int(b[5:7]) - int(a[5:7])
+
+
 def bkey(b):
     return re.sub(r"(BL|블록|블럭|-|\s)", "", (b or "").upper())
 
@@ -84,6 +102,8 @@ def main():
     groups = load_groups()
     overrides = json.loads(OVERRIDES.read_text(encoding="utf-8"))
     ends, costs = old_extras()
+    pends = project_ends()
+    end_diff = []
     used_extra = set()
     index_districts, by_sido = [], defaultdict(dict)
     status_count = Counter()
@@ -122,8 +142,13 @@ def main():
                     row["outside"] = r.get("reason") or ""
                 if r.get("review_flag"):
                     row["flag"] = r["review_flag"]
+                pe = pends.get((n["content_id"], t.get("district_label") or "", t.get("block") or ""))
+                if pe:
+                    row["end"] = pe
                 if ek2:
                     if ek2 in ends:
+                        if pe and pe != ends[ek2]:
+                            end_diff.append((D, no, t.get("block"), pe, ends[ek2]))
                         row["end"] = ends[ek2]
                     if ek2 in costs:
                         row["cost"] = costs[ek2]
@@ -139,8 +164,10 @@ def main():
             block = Counter(blocks).most_common(1)[0][0] if blocks else None
             last = rows[-1]
             units = next((x["units"] for x in reversed(rows) if x["units"] is not None), None)
+            last_cycle = [x for x in rows if x["cycle"] == last["cycle"]]
+            end = next((x["end"] for x in reversed(last_cycle) if x.get("end")), None)
             projects.append({"id": pid, "block": block and show_block(block), "label": show_block(block) if block else (rows[0]["name"] or "블록 미기재"),
-                             "state": "취소" if last["type"] == "승인취소" else "유효", "units": units, "rows": rows})
+                             "state": "취소" if last["type"] == "승인취소" else "유효", "units": units, "end": end, "rows": rows})
         projects.sort(key=lambda p: (p["block"] is None, natural(sort_block(p["label"]) if p["block"] else p["label"]), p["rows"][0]["date"]))
         allrows = [x for p in projects for x in p["rows"]]
         dates = sorted(x["date"] for x in allrows)
@@ -162,6 +189,26 @@ def main():
 
     fill_sigungu(index_districts, texts, overrides.get("_sigungu", {}))
 
+    # 사업기간 종료가 자료 기준월 이후인 유효 블록. 화면이 오늘 날짜로 '이번 달~6개월 뒤'를 골라 보여 준다.
+    as_of = max(d["last"] for d in index_districts)
+    base = as_of[:7]
+    ending, have, valid = [], 0, 0
+    for s in SIDO_ORDER:
+        for D, v in by_sido.get(s, {}).items():
+            for p in v["projects"]:
+                if p["state"] != "유효":
+                    continue
+                valid += 1
+                if not p["end"]:
+                    continue
+                have += 1
+                if months_between(base, p["end"]) >= 0:
+                    lr = p["rows"][-1]
+                    ending.append({"sido": s, "district": D, "block": p["block"], "label": p["label"], "end": p["end"],
+                                   "units": p["units"],
+                                   "last": {"date": lr["date"], "no": lr["no"], "type": lr["type"], "url": lr["url"]}})
+    ending.sort(key=lambda e: (e["end"], SIDO_ORDER.index(e["sido"]), natural(e["district"]), natural(e["label"])))
+
     # 집계 대조
     csv_rows = list(csv.DictReader(open(W / "approval_links_all.csv", encoding="utf-8-sig")))
     assert len(index_districts) == len(groups) == len({r["district"] for r in csv_rows}), "지구 수 불일치"
@@ -178,7 +225,8 @@ def main():
         sido_summary.append({"sido": s, "districts": len(sm), "projects": sum(x["projects"] for x in sm),
                              "notices": sum(x["notices"] for x in sm), "units": sum(x["units"] for x in sm)})
     index = {
-        "asOf": max(d["last"] for d in index_districts),
+        "asOf": as_of,
+        "endCoverage": {"have": have, "valid": valid},
         "totals": {"districts": len(index_districts), "projects": sum(d["projects"] for d in index_districts),
                    "notices": len({r["content_id"] for r in csv_rows}), "rows": len(csv_rows),
                    "status": dict(status_count)},
@@ -186,10 +234,13 @@ def main():
         "districts": sorted(index_districts, key=lambda d: (SIDO_ORDER.index(d["sido"]), natural(d["name"]))),
     }
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "ending.json").write_text(json.dumps({"base": base, "blocks": ending}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     unused = sorted((set(ends) | set(costs)) - used_extra)
     print("지구", len(index_districts), "행", len(csv_rows), dict(status_count))
     print("시도별", {x["sido"]: x["districts"] for x in sido_summary})
     print("기존 화면 자료 반영", len(used_extra), "미반영", len(unused), unused[:10])
+    print(f"종료월 확보 유효 블록 {have}/{valid}, 기준월 이후 종료 {len(ending)}건, 2026-12~2027-06 {sum(1 for e in ending if "2026-12" <= e["end"] <= "2027-06")}건")
+    print("원문 추출 종료월과 기존 값이 다른 행", len(end_diff), end_diff[:10])
 
 
 def fill_sigungu(districts, texts, manual):

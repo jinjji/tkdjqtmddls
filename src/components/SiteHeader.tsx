@@ -5,7 +5,7 @@ import SearchBox from "./SearchBox";
 export default function SiteHeader({ trail = [] }: { trail?: { to?: string; label: string }[] }) {
   return (
     <header className="border-b border-[#d7dde5] bg-white">
-      <div className="mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-6 gap-y-3 px-4 py-3 md:px-8">
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-3 px-4 py-3 md:px-6">
         <Link to="/" className="text-[17px] font-bold tracking-[-0.02em] text-[#18222f] hover:text-[#1f5fa8]">공공주택 사업승인 이력</Link>
         {trail.length > 0 && (
           <nav aria-label="현재 위치" className="text-sm text-[#5b6675]">

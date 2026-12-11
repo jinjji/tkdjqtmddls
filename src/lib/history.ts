@@ -19,7 +19,7 @@ export type Row = {
   end?: string;
   cost?: { before: number; after: number; unit: string };
 };
-export type Project = { id: string; block: string | null; label: string; state: "유효" | "취소"; units: number | null; rows: Row[] };
+export type Project = { id: string; block: string | null; label: string; state: "유효" | "취소"; units: number | null; end: string | null; rows: Row[] };
 export type DistrictSummary = {
   name: string; sido: string; sigungu: string | null; aliases: string[];
   projects: number; notices: number; rows: number; units: number;
@@ -29,11 +29,19 @@ export type DistrictSummary = {
 export type SidoSummary = { sido: string; districts: number; projects: number; notices: number; units: number };
 export type Index = {
   asOf: string;
+  endCoverage: { have: number; valid: number };
   totals: { districts: number; projects: number; notices: number; rows: number; status: Record<string, number> };
   sido: SidoSummary[];
   districts: DistrictSummary[];
 };
 export type SidoData = { sido: string; districts: Record<string, Project[]> };
+export type Ending = {
+  sido: string; district: string; block: string | null; label: string; end: string; units: number | null;
+  last: { date: string; no: string; type: Row["type"]; url: string };
+};
+export type EndingData = { base: string; blocks: Ending[] };
+
+export const SIDO_ORDER = ["서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주"];
 
 export const SIDO_NAME: Record<string, string> = {
   서울: "서울특별시", 부산: "부산광역시", 대구: "대구광역시", 인천: "인천광역시", 광주: "광주광역시", 대전: "대전광역시",
@@ -65,6 +73,7 @@ function useLoad<T>(url: string | null): { data: T | null; error: string | null 
 }
 
 export const useIndex = () => useLoad<Index>("/data/index.json");
+export const useEnding = () => useLoad<EndingData>("/data/ending.json");
 export const useSido = (sido: string | undefined) => useLoad<SidoData>(sido ? `/data/sido/${encodeURIComponent(sido)}.json` : null);
 
 /** 한 사업(블록)의 이력을 재승인 회차별 줄로 나눈다. */
@@ -112,4 +121,18 @@ export function search(index: Index, q: string, limit = 12): Hit[] {
     }
   }
   return hits.sort((a, b) => a.score - b.score || a.d.name.localeCompare(b.d.name, "ko")).slice(0, limit);
+}
+
+/** 'YYYY-MM'에 n개월을 더한다. */
+export function addMonths(ymStr: string, n: number) {
+  const t = Number(ymStr.slice(0, 4)) * 12 + Number(ymStr.slice(5, 7)) - 1 + n;
+  return `${Math.floor(t / 12)}-${String((t % 12) + 1).padStart(2, "0")}`;
+}
+/** 오늘이 속한 달 'YYYY-MM'. */
+export function thisMonth(d = new Date()) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+}
+/** 종료월이 이번 달~6개월 뒤에 드는지. */
+export function endsSoon(end: string | null | undefined, now = thisMonth()) {
+  return !!end && end >= now && end <= addMonths(now, 6);
 }
