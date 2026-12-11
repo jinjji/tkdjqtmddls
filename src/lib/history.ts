@@ -1,4 +1,4 @@
-// 승인 이력 데이터(public/data, export_web.py가 만든다)를 읽고 화면용으로 묶는다.
+// 승인 이력 데이터(public/data, pipeline/export_web.py가 만든다)를 읽고 화면용으로 묶는다.
 import { useEffect, useState } from "react";
 
 export type Row = {

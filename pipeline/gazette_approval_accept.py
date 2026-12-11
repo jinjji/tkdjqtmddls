@@ -1,6 +1,6 @@
 """Combine rule-based (auto) records with agent drafts, run the shared verifier, and save.
 
-usage: gazette_approval_accept.py <district> [<district> ...]
+usage: pipeline/gazette_approval_accept.py <district> [<district> ...]
 Saves workflow/approval-link-agent/<district>.json only when verification passes.
 """
 import json

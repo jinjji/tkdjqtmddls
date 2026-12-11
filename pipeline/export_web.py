@@ -5,7 +5,7 @@
       기존 3기 신도시 화면 자료(src/data/districts.json의 사업기간 종료, project_costs.json의 사업비).
 출력: public/data/index.json(시도 요약·지구 목록·검색 색인), public/data/sido/<시도>.json(지구별 블록 이력),
       public/data/ending.json(사업기간 종료가 기준월 이후인 유효 블록, 메인 화면의 '6개월 안 종료' 목록용).
-실행: /Users/jinji/Coding/.venv/bin/python -B export_web.py
+실행: /Users/jinji/Coding/.venv/bin/python -B pipeline/export_web.py
 """
 import csv
 import json
@@ -17,7 +17,7 @@ from gazette_approval_startmonth_recheck import load_groups
 from gazette_approval_verified_holds import merged_records
 from gazette_merge import W
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "data"
 OVERRIDES = ROOT / "src" / "data" / "web_sido_overrides.json"
 OLD_DISTRICTS = ROOT / "src" / "data" / "districts.json"

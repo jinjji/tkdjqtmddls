@@ -8,3 +8,4 @@ dist
 !.env.example
 /backup/
 /.baze-files/outputs/history_2017_2026/workflow/*.jsonl
+__pycache__/

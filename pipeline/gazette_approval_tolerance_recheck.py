@@ -2,7 +2,7 @@
 
 기준(2026-12-10): 시작월 무시 / 종료월 차이는 세대수·면적이 맞으면 오기 / 면적 차이는 세대수·유형이 맞으면 오기 / 연쇄 보류는 선행 해소 시 함께 해소.
 대상: 후보 직전 고시가 하나로 특정되고 세대수가 일치하는 보류. 세대수 충돌·선행 미특정·귀속 불분명·Codex 담당 지구는 건드리지 않는다.
-usage: python -B gazette_approval_tolerance_recheck.py [--dry-run] [--only 지구 ...]
+usage: python -B pipeline/gazette_approval_tolerance_recheck.py [--dry-run] [--only 지구 ...]
 """
 import argparse
 import json

@@ -11,7 +11,7 @@
   by_district/<지구>.json          지구별 자료(행 목록)
   extraction_vs_old_resolution.csv 자동값·기존 CSV와 다른 항목의 채택값과 근거
   extraction_final_report.json     집계
-실행: /Users/jinji/Coding/.venv/bin/python -B gazette_merge.py
+실행: /Users/jinji/Coding/.venv/bin/python -B pipeline/gazette_merge.py
 """
 import csv
 import json
@@ -19,7 +19,7 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / ".baze-files/outputs/history_2017_2026"
 W = BASE / "workflow"
 OLD = W / "history-first-pass/공공주택_고시별_사업정보.csv"
