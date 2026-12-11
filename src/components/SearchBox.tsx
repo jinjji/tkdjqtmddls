@@ -22,7 +22,7 @@ export default function SearchBox({ autoFocus = false }: { autoFocus?: boolean }
   return (
     <div className="relative w-full max-w-md">
       <label htmlFor={id} className="sr-only">지구 찾기</label>
-      <Search aria-hidden className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-[#5b6675]" />
+      <Search aria-hidden className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
       <input
         ref={box}
         id={id}
@@ -42,11 +42,11 @@ export default function SearchBox({ autoFocus = false }: { autoFocus?: boolean }
         aria-controls={`${id}-list`}
         aria-activedescendant={hits[cur] ? `${id}-${cur}` : undefined}
         placeholder="지구명, 블록, 고시번호로 찾기"
-        className="h-10 w-full rounded-md border border-[#c9d1db] bg-white pl-9 pr-3 text-sm text-[#18222f] placeholder:text-[#7a8594] focus:border-[#1f5fa8] focus:outline-none focus:ring-2 focus:ring-[#1f5fa8]/25"
+        className="field h-9 w-full rounded-md border pl-9 pr-3 text-[13.5px] text-ink placeholder:text-ink-4 focus:border-gazette focus:outline-none focus:ring-2 focus:ring-gazette/20"
       />
       {open && q.trim() && (
-        <ul id={`${id}-list`} role="listbox" className="absolute left-0 right-0 top-11 z-30 max-h-96 overflow-y-auto rounded-md border border-[#c9d1db] bg-white py-1 shadow-lg">
-          {hits.length === 0 && <li className="px-3 py-2 text-sm text-[#5b6675]">찾는 지구가 없어요. 지구명 일부나 고시번호(예: 2021-1549)로 찾아 보세요.</li>}
+        <ul id={`${id}-list`} role="listbox" className="absolute left-0 right-0 top-11 z-30 max-h-96 overflow-y-auto rounded-md border border-rule-strong bg-sheet py-1 shadow-lg">
+          {hits.length === 0 && <li className="px-3 py-2 text-sm text-ink-3">찾는 지구가 없어요. 지구명 일부나 고시번호(예: 2021-1549)로 찾아 보세요.</li>}
           {hits.map((h, i) => (
             <li
               key={h.d.name}
@@ -55,11 +55,11 @@ export default function SearchBox({ autoFocus = false }: { autoFocus?: boolean }
               aria-selected={i === cur}
               onMouseDown={(e) => { e.preventDefault(); go(h.d.name); }}
               onMouseEnter={() => setCur(i)}
-              className={`flex cursor-pointer items-baseline gap-2 px-3 py-2 text-sm ${i === cur ? "bg-[#eaf1f9]" : ""}`}
+              className={`flex cursor-pointer items-baseline gap-2 px-3 py-2 text-sm ${i === cur ? "bg-gazette-wash" : ""}`}
             >
-              <span className="font-semibold text-[#18222f]">{h.d.name}</span>
-              <span className="text-xs text-[#5b6675]">{h.d.sido}{h.d.sigungu ? ` ${h.d.sigungu}` : ""}</span>
-              {h.why !== "지구명" && <span className="ml-auto truncate text-xs text-[#1f5fa8]">{h.why}</span>}
+              <span className="font-semibold text-ink">{h.d.name}</span>
+              <span className="text-xs text-ink-3">{h.d.sido}{h.d.sigungu ? ` ${h.d.sigungu}` : ""}</span>
+              {h.why !== "지구명" && <span className="ml-auto truncate text-xs text-gazette">{h.why}</span>}
             </li>
           ))}
         </ul>

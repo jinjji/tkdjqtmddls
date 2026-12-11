@@ -4,11 +4,11 @@ import { SIDO_NAME, fmt, type SidoSummary } from "../lib/history";
 
 // 지구 수 단계(5단계 파랑). 경계는 흰 선, 고른 시도는 진한 테두리.
 const STEPS = [
-  { min: 50, fill: "#1b4a7a", ink: "#ffffff" },
-  { min: 35, fill: "#2f6aa3", ink: "#ffffff" },
-  { min: 25, fill: "#5a8fc0", ink: "#ffffff" },
-  { min: 15, fill: "#9fc0df", ink: "#18222f" },
-  { min: 0, fill: "#d3e2f0", ink: "#18222f" },
+  { min: 50, fill: "var(--color-map-1)", ink: "#ffffff" },
+  { min: 35, fill: "var(--color-map-2)", ink: "#ffffff" },
+  { min: 25, fill: "var(--color-map-3)", ink: "#ffffff" },
+  { min: 15, fill: "var(--color-map-4)", ink: "var(--color-ink)" },
+  { min: 0, fill: "var(--color-map-5)", ink: "var(--color-ink)" },
 ];
 export const LEGEND = [["50개 이상", STEPS[0].fill], ["35~49", STEPS[1].fill], ["25~34", STEPS[2].fill], ["15~24", STEPS[3].fill], ["14개 이하", STEPS[4].fill]] as const;
 const step = (n: number) => STEPS.find((s) => n >= s.min)!;
@@ -40,9 +40,9 @@ export default function KoreaMap({ sido, hover, onHover }: { sido: SidoSummary[]
             onMouseLeave={() => onHover(null)}
             onFocus={() => onHover(r.sido)}
             onBlur={() => onHover(null)}
-            className="outline-none [&:focus-visible>path]:stroke-[#f2a900] [&:focus-visible>path]:stroke-[3]"
+            className="outline-none [&:focus-visible>path]:stroke-[var(--color-seal)] [&:focus-visible>path]:stroke-[3]"
           >
-            <path d={r.d} fill={st.fill} stroke={on ? "#0d2238" : "#ffffff"} strokeWidth={on ? 2.4 : 1} strokeLinejoin="round" className="cursor-pointer transition-[stroke] duration-150" style={{ paintOrder: "stroke" }} />
+            <path d={r.d} fill={st.fill} stroke={on ? "var(--color-ink)" : "var(--color-map-line)"} strokeWidth={on ? 2.4 : 1} strokeLinejoin="round" className="cursor-pointer transition-[stroke] duration-150" style={{ paintOrder: "stroke" }} />
           </a>
         );
       })}
@@ -52,12 +52,12 @@ export default function KoreaMap({ sido, hover, onHover }: { sido: SidoSummary[]
         const call = CALLOUT[r.sido];
         const [lx, ly] = call ?? NUDGE[r.sido] ?? [r.cx, r.cy];
         const st = step(s?.districts ?? 0);
-        const ink = call ? "#18222f" : st.ink;
+        const ink = call ? "var(--color-ink)" : st.ink;
         const on = hover === r.sido;
         return (
           <g key={r.sido} pointerEvents="none" aria-hidden>
-            {call && <line x1={r.cx} y1={r.cy} x2={lx + (lx < r.cx ? 34 : -34)} y2={ly - 6} stroke="#5b6675" strokeWidth={1} />}
-            {call && <circle cx={r.cx} cy={r.cy} r={3} fill="#18222f" />}
+            {call && <line x1={r.cx} y1={r.cy} x2={lx + (lx < r.cx ? 34 : -34)} y2={ly - 6} stroke="var(--color-ink-3)" strokeWidth={1} />}
+            {call && <circle cx={r.cx} cy={r.cy} r={3} fill="var(--color-ink)" />}
             <text x={lx} y={ly - 4} textAnchor="middle" fontSize={17} fontWeight={on ? 800 : 650} fill={ink}>{r.sido}</text>
             <text x={lx} y={ly + 16} textAnchor="middle" fontSize={15} fontWeight={500} fill={ink} opacity={0.85} style={{ fontVariantNumeric: "tabular-nums" }}>{fmt(s?.districts ?? 0)}</text>
           </g>

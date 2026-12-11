@@ -16,7 +16,7 @@ export default function Memo({ label, text, tone = "warn" }: { label: ReactNode;
     setPos({ x: Math.min(Math.max(8, r.left), window.innerWidth - 328), y: up ? r.top - 6 : r.bottom + 6, up });
   };
   const hide = () => { if (!pinned) setPos(null); };
-  const color = tone === "warn" ? "text-[#8a560c] decoration-[#d9a54a]" : "text-[#5b6675] decoration-[#b3bbc6]";
+  const color = tone === "warn" ? "text-memo decoration-memo" : "text-ink-3 decoration-ink-4";
   return (
     <>
       <button
@@ -36,7 +36,7 @@ export default function Memo({ label, text, tone = "warn" }: { label: ReactNode;
         <div
           role="tooltip"
           style={{ left: pos.x, top: pos.y, transform: pos.up ? "translateY(-100%)" : undefined, wordBreak: "keep-all" }}
-          className="pointer-events-none fixed z-[100] w-80 whitespace-pre-line rounded-md border border-[#d7dde5] bg-white px-3 py-2 text-xs leading-relaxed text-[#18222f] shadow-lg"
+          className="pointer-events-none fixed z-[100] w-80 whitespace-pre-line rounded-md border border-rule bg-sheet px-3 py-2 text-xs leading-relaxed text-ink shadow-lg"
         >
           {text}
         </div>,

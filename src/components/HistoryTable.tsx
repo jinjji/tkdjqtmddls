@@ -1,28 +1,53 @@
 import { Link } from "react-router";
 import Memo from "./Memo";
-import { NEW_TOWN, endsSoon, fmt, linesOf, type Line, type Project, type Row } from "../lib/history";
+import { NewTownMark } from "./ui";
+import { NEW_TOWN, endsSoon, fmt, linesOf, thisMonth, type Line, type Project, type Row } from "../lib/history";
 
 const of = (rows: Row[], ...types: Row["type"][]) => rows.filter((r) => types.includes(r.type));
 const changes = (l: Line) => of(l.rows, "변경승인");
 const last = <K extends keyof Row>(l: Line, k: K) => [...l.rows].reverse().find((r) => r[k] != null)?.[k];
 
-/** 표 한 칸의 고시: 날짜와 고시번호 전체가 전자관보 원문 링크. */
+/** 사건 종류별 표지 색: 최초=먹, 변경=관보 군청, 정정·경미=회색, 취소=인주. */
+const RULE: Record<Row["type"], string> = {
+  최초승인: "border-ink", 변경승인: "border-gazette", "경미한 변경": "border-ink-4", 정정고시: "border-ink-4", 승인취소: "border-seal",
+};
+
+/** 표 한 칸의 고시 표지(slip): 날짜·고시번호 전체가 전자관보 원문 링크. */
 function Item({ r }: { r: Row }) {
   const changed = r.before != null && r.units != null && r.before !== r.units;
   return (
     <li className="whitespace-nowrap">
       <a href={r.url} target="_blank" rel="noreferrer" title={`${r.no} 전자관보 원문 열기`}
-        className="group block rounded px-1 -mx-1 hover:bg-[#eaf1f9]">
-        <span className="block tabular-nums text-[#18222f] underline decoration-[#c9d1db] underline-offset-2 group-hover:text-[#1f5fa8] group-hover:decoration-[#1f5fa8]">{r.date}</span>
-        <span className="block text-xs text-[#5b6675] group-hover:text-[#1f5fa8]">{r.no}</span>
+        className={`group/slip -ml-px block border-l-2 py-0.5 pl-2 pr-1 hover:bg-gazette-wash ${RULE[r.type]}`}>
+        <span className={`num block text-[13px] font-medium leading-snug group-hover/slip:text-gazette ${r.type === "승인취소" ? "text-seal" : "text-ink"}`}>{r.date}</span>
+        <span className="num block text-[11.5px] leading-snug text-ink-3 group-hover/slip:text-gazette group-hover/slip:underline">{r.no}{r.type === "경미한 변경" ? " · 경미" : r.type === "정정고시" ? " · 정정" : ""}</span>
       </a>
-      {r.pre2017 && <span className="mt-0.5 inline-block rounded bg-[#e9ecf0] px-1 py-px text-[11px] text-[#4a5563]">2017년 이전</span>}
-      {changed && <div className="text-xs tabular-nums text-[#1f5fa8]">{fmt(r.before)} → {fmt(r.units)}세대</div>}
-      {r.flag && <div><Memo label="⚠ 확인 메모" text={r.flag} /></div>}
+      {(r.pre2017 || changed || r.flag) && (
+        <div className="mt-1 space-y-0.5 pl-2.5">
+          {r.pre2017 && <span className="inline-block rounded-[3px] bg-tag px-1 text-[10.5px] text-ink-2">2017년 이전</span>}
+          {changed && <div className="num text-[11.5px] text-gazette">{fmt(r.before)} → {fmt(r.units)}세대</div>}
+          {r.flag && <div><Memo label="⚠ 확인 메모" text={r.flag} /></div>}
+        </div>
+      )}
     </li>
   );
 }
-const Cell = ({ rows }: { rows: Row[] }) => (rows.length ? <ul className="space-y-2">{rows.map((r) => <Item key={r.no + r.date} r={r} />)}</ul> : <span className="text-[#b3bbc6]">-</span>);
+const Cell = ({ rows }: { rows: Row[] }) => (rows.length ? <ul className="space-y-2.5">{rows.map((r) => <Item key={r.no + r.date} r={r} />)}</ul> : <span aria-label="없음" className="text-rule-strong">·</span>);
+
+const monthsLeft = (end: string, now = thisMonth()) => (Number(end.slice(0, 4)) - Number(now.slice(0, 4))) * 12 + Number(end.slice(5, 7)) - Number(now.slice(5, 7));
+
+/** 사업기간 종료월과 남은 기간. 현재 회차의 유효 사업만 남은 기간을 적는다. */
+function EndCell({ end, live }: { end?: string; live: boolean }) {
+  if (!end) return <span className="text-[12px] text-ink-4">미확인</span>;
+  const m = monthsLeft(end);
+  const soon = live && endsSoon(end);
+  return (
+    <div className="whitespace-nowrap">
+      <span className={`num text-[14px] font-semibold ${soon ? "rounded-[3px] bg-due px-1.5 py-0.5 text-due-ink" : "text-ink"}`}>{end.replace("-", ".")}</span>
+      {live && <div className={`mt-1 text-[11px] ${soon ? "font-medium text-due-ink" : m < 0 ? "text-ink-4" : "text-ink-3"}`}>{m < 0 ? "기간 지남" : m === 0 ? "이번 달 종료" : `${m}개월 남음`}</div>}
+    </div>
+  );
+}
 
 export type Group = { district: string; sub?: string | null; projects: Project[] };
 
@@ -46,18 +71,21 @@ export default function HistoryTable({ groups, showDistrict, hideCancel, finalOn
     ...(finalOnly ? ["최종 변경승인"] : Array.from({ length: maxN }, (_, i) => `변경 ${i + 1}차`)),
     ...(hasUnk ? ["차수 미확정 변경"] : []), "정정·경미한 변경", "승인취소", "현재",
   ];
-  // 고정 열: 지구(9.5rem)·블록. 모바일에서는 고정하지 않는다.
+  // 고정 열: 지구(10rem)·블록. 모바일에서는 고정하지 않는다.
   const stickD = "md:sticky md:left-0 md:z-10";
-  const stickB = showDistrict ? "md:sticky md:left-[9.5rem] md:z-10" : "md:sticky md:left-0 md:z-10";
+  const stickB = showDistrict ? "md:sticky md:left-[10rem] md:z-10" : "md:sticky md:left-0 md:z-10";
+  const dot = (h: string) => h === "최초승인" ? "bg-ink" : h.startsWith("변경") || h.startsWith("최종") || h.startsWith("차수") ? "bg-gazette" : h === "승인취소" ? "bg-seal" : h.startsWith("정정") ? "bg-ink-4" : "";
 
-  if (!lines.length) return <p className="rounded-lg border border-[#d7dde5] bg-white px-4 py-6 text-sm text-[#5b6675]">보여 줄 사업이 없어요.</p>;
+  if (!lines.length) return <p className="rounded-lg border border-rule bg-sheet px-4 py-8 text-center text-sm text-ink-3">조건에 맞는 사업이 없어요. 거르기를 풀어 보세요.</p>;
   return (
-    <div className="overflow-auto rounded-lg border border-[#d7dde5] bg-white" style={maxHeight ? { maxHeight } : undefined}>
-      <table className="w-full min-w-[900px] border-separate border-spacing-0 text-sm">
-        <thead className="sticky top-0 z-20 bg-[#f7f9fb] text-left text-xs text-[#5b6675]">
+    <div className="overflow-auto rounded-lg border border-rule bg-sheet" style={maxHeight ? { maxHeight } : undefined}>
+      <table className="w-full min-w-[960px] border-separate border-spacing-0 text-[13px]">
+        <thead className="sticky top-0 z-20 text-left">
           <tr>
             {heads.map((h, i) => (
-              <th key={h} scope="col" className={`whitespace-nowrap border-b border-[#d7dde5] bg-[#f7f9fb] px-3 py-2.5 font-medium ${showDistrict && i === 0 ? `${stickD} w-[9.5rem] min-w-[9.5rem]` : ""} ${h === "블록" ? stickB : ""}`}>{h}</th>
+              <th key={h} scope="col" className={`whitespace-nowrap border-b border-rule-strong bg-sheet-2 px-3 py-2 text-[11px] font-semibold tracking-[0.02em] text-ink-3 ${showDistrict && i === 0 ? `${stickD} w-[10rem] min-w-[10rem]` : ""} ${h === "블록" ? stickB : ""} ${h === "세대수" ? "text-right" : ""}`}>
+                {dot(h) && <span aria-hidden className={`mr-1.5 inline-block size-1.5 rounded-full align-middle ${dot(h)}`} />}{h}
+              </th>
             ))}
           </tr>
         </thead>
@@ -67,43 +95,45 @@ export default function HistoryTable({ groups, showDistrict, hideCancel, finalOn
             const ch = changes(l).filter((r) => r.order);
             const start = l.rows[0];
             const end = last(l, "end") as string | undefined;
-            const soon = l.state === "유효" && l.cycle === Math.max(...l.project.rows.map((r) => r.cycle)) && endsSoon(end);
-            const border = l.top ? "border-t-2 border-[#9aa6b5]" : l.first ? "border-t border-[#d7dde5]" : "border-t border-dashed border-[#e4e8ee]";
-            const bg = l.cycle > 1 ? "bg-[#f4f1fb]" : "bg-white";
+            const live = l.state === "유효" && l.cycle === Math.max(...l.project.rows.map((r) => r.cycle));
+            const border = l.top ? "border-t border-rule-strong" : l.first ? "border-t border-rule" : "border-t border-dashed border-rule-soft";
+            const bg = `${l.cycle > 1 ? "bg-recur-wash" : "bg-sheet"} group-hover/row:bg-wash`;
             const td = `${border} px-3 py-2.5 align-top`;
             return (
-              <tr key={g.district + l.project.id + l.cycle}>
+              <tr key={g.district + l.project.id + l.cycle} className="group/row">
                 {showDistrict && (
-                  <td className={`${td} ${stickD} ${l.top ? "bg-white" : "bg-white"} w-[9.5rem] min-w-[9.5rem] max-w-[9.5rem]`}>
+                  <td className={`${td} ${stickD} ${l.top ? "" : "border-t-transparent"} bg-sheet w-[10rem] min-w-[10rem] max-w-[10rem]`}>
                     {l.top && (
                       <>
-                        <Link to={`/d/${encodeURIComponent(g.district)}`} className="font-semibold text-[#18222f] hover:text-[#1f5fa8] hover:underline">{g.district}</Link>
-                        {NEW_TOWN.includes(g.district) && <span className="ml-1 inline-block rounded bg-[#1f5fa8] px-1.5 py-px align-[1px] text-[10px] font-semibold text-white">3기 신도시</span>}
-                        {g.sub && <div className="text-xs text-[#5b6675]">{g.sub}</div>}
+                        <Link to={`/d/${encodeURIComponent(g.district)}`} className="text-[14px] font-semibold text-ink hover:text-gazette hover:underline">{g.district}</Link>
+                        {NEW_TOWN.includes(g.district) && <NewTownMark />}
+                        {g.sub && <div className="mt-0.5 text-[11.5px] text-ink-3">{g.sub}</div>}
                       </>
                     )}
                   </td>
                 )}
-                <th scope="row" className={`${td} ${stickB} ${bg} max-w-56 whitespace-nowrap text-left font-semibold`}>
-                  {l.first ? (l.project.block ?? <span className="block min-w-36 max-w-48 whitespace-normal text-xs font-normal text-[#4a5563]">{l.project.label}<span className="block text-[11px] text-[#8a94a3]">블록 미기재</span></span>) : ""}
-                  {l.multi && <div className="mt-1 w-fit rounded bg-[#e7e1f5] px-1.5 py-px text-[11px] font-normal text-[#4b3a7a]">{l.cycle}회차{l.cycle > 1 ? " 재승인" : ""}</div>}
+                <th scope="row" className={`${td} ${stickB} ${bg} max-w-56 whitespace-nowrap text-left text-[13.5px] font-semibold text-ink`}>
+                  {l.first ? (l.project.block ?? <span className="block min-w-36 max-w-48 whitespace-normal text-[12px] font-normal text-ink-2">{l.project.label}<span className="block text-[11px] text-ink-4">블록 미기재</span></span>) : ""}
+                  {l.multi && <div className="mt-1 w-fit rounded-[3px] bg-recur-wash px-1.5 text-[10.5px] font-medium text-recur-ink">{l.cycle}회차{l.cycle > 1 ? " · 재승인" : ""}</div>}
                 </th>
-                <td className={`${td} ${bg} whitespace-nowrap text-right tabular-nums`}>{last(l, "units") != null ? `${fmt(last(l, "units") as number)}세대` : <span className="text-[#b3bbc6]">-</span>}</td>
-                <td className={`${td} ${bg} whitespace-nowrap tabular-nums`}>
-                  {end ? <span className={soon ? "rounded bg-[#fff1d6] px-1.5 py-0.5 font-semibold text-[#8a4b00]" : "font-semibold"} title={soon ? "6개월 안에 사업기간이 끝나요" : undefined}>{end.replace("-", ".")}</span> : <span className="text-[#b3bbc6]">-</span>}
-                </td>
+                <td className={`${td} ${bg} num whitespace-nowrap text-right`}>{last(l, "units") != null ? <>{fmt(last(l, "units") as number)}<span className="ml-0.5 text-[11px] text-ink-3">세대</span></> : <span className="text-ink-4">-</span>}</td>
+                <td className={`${td} ${bg}`}><EndCell end={end} live={live} /></td>
                 <td className={`${td} ${bg}`}>
                   {firsts.length ? <Cell rows={firsts} /> : start.outside != null ? (
-                    <span className="block max-w-44"><Memo tone="info" label="선행 승인 고시 미수록" text={start.outside || "앞선 승인이 있었지만 그 고시를 찾지 못했어요."} /><span className="block text-[11px] text-[#8a94a3]">(전자관보에서 찾지 못함)</span></span>
-                  ) : <span className="text-[#b3bbc6]">-</span>}
+                    <span className="block max-w-44 border-l-2 border-dashed border-ink-4 pl-2"><Memo tone="info" label="선행 승인 고시 미수록" text={start.outside || "앞선 승인이 있었지만 그 고시를 찾지 못했어요."} /><span className="block text-[11px] text-ink-4">전자관보에서 찾지 못함</span></span>
+                  ) : <span className="text-rule-strong">·</span>}
                 </td>
                 {finalOnly ? (
-                  <td className={`${td} ${bg}`}><Cell rows={ch.slice(-1)} />{ch.length > 1 && <div className="mt-1 text-xs text-[#1f7a4d]">{ch[ch.length - 1].order}차</div>}</td>
+                  <td className={`${td} ${bg}`}><Cell rows={ch.slice(-1)} />{ch.length > 1 && <div className="mt-1 pl-2.5 text-[11px] text-ink-3">{ch[ch.length - 1].order}차 변경</div>}</td>
                 ) : Array.from({ length: maxN }, (_, i) => <td key={i} className={`${td} ${bg}`}><Cell rows={ch.filter((r) => r.order === i + 1)} /></td>)}
                 {hasUnk && <td className={`${td} ${bg}`}><Cell rows={changes(l).filter((r) => !r.order)} /></td>}
                 <td className={`${td} ${bg}`}><Cell rows={of(l.rows, "정정고시", "경미한 변경")} /></td>
                 <td className={`${td} ${bg}`}><Cell rows={of(l.rows, "승인취소")} /></td>
-                <td className={`${td} ${bg} whitespace-nowrap`}>{l.state === "취소" ? <span className="font-semibold text-[#b42318]">취소</span> : "유효"}</td>
+                <td className={`${td} ${bg} whitespace-nowrap`}>
+                  {l.state === "취소"
+                    ? <span className="inline-block rounded-[3px] border border-seal px-1.5 text-[11.5px] font-bold text-seal">취소</span>
+                    : <span className="text-[12px] text-ink-3">유효</span>}
+                </td>
               </tr>
             );
           }))}
@@ -115,8 +145,8 @@ export default function HistoryTable({ groups, showDistrict, hideCancel, finalOn
 
 export function TableNotes() {
   return (
-    <ul className="mt-3 space-y-1 text-xs leading-relaxed text-[#5b6675]">
-      <li>칸의 날짜·고시번호를 누르면 전자관보 원문이 새 창으로 열려요. 파란 글씨는 그 고시의 세대수 변경 전 → 후예요.</li>
+    <ul className="mt-3 space-y-1 text-[12px] leading-relaxed text-ink-3">
+      <li>칸의 날짜·고시번호를 누르면 전자관보 원문이 새 창으로 열려요. 왼쪽 선 색은 고시 종류예요(검정 최초 · 파랑 변경 · 회색 정정·경미 · 빨강 취소). 파란 숫자는 세대수 변경 전 → 후예요.</li>
       <li>사업기간 종료는 그 사업의 최근 고시 원문에서 읽은 값이에요. 노란 칸은 이번 달부터 6개월 안에 끝나는 사업이에요.</li>
       <li>⚠ 확인 메모와 ‘선행 승인 고시 미수록’은 마우스를 올리거나 누르면 내용이 보여요.</li>
       <li>‘2017년 이전’은 선행 승인을 잇기 위해 넣은 고시이고, ‘선행 승인 고시 미수록’은 앞선 승인이 있었지만 그 고시를 찾지 못한 경우예요. 보라색 줄은 취소 뒤 같은 블록에서 다시 승인된 사업이에요.</li>

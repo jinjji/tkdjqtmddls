@@ -300,3 +300,53 @@ a, button, [role="button"], summary { transition: color 0.18s, background-color 
   .owner-fade { animation: owner-fade-in 0.2s ease-out; }
   @media (min-width: 900px) { .owner-sheet { animation-name: owner-panel-in; } }
 }
+
+/* ======================================================================================
+   승인 이력 화면 토큰. 세계: 관보 지면(paper) · 먹(ink) · 관보 군청(gazette) · 인주(seal) ·
+   만료 임박(due) · 재승인 회차(recur). 컴포넌트는 이 이름만 쓴다(hex 금지).
+   방향: 관보 지면(2026-12-11 사용자 선택). 따뜻한 종이 바탕, 먹 글자, 군청 강조, 제목은 명조.
+   ====================================================================================== */
+@theme static {
+  --color-paper: #f4f1ea;
+  --color-sheet: #fffdf8;
+  --color-sheet-2: #f8f5ee;
+  --color-ink: #1d2230;
+  --color-ink-2: #474c59;
+  --color-ink-3: #6b6f7a;
+  --color-ink-4: #a3a39c;
+  --color-rule: #e3ddd0;
+  --color-rule-soft: #ede8dd;
+  --color-rule-strong: #c9c1b0;
+  --color-wash: #efeadf;
+  --color-gazette: #26457e;
+  --color-gazette-wash: #e6ebf3;
+  --color-seal: #b3392c;
+  --color-due: #f6e3c4;
+  --color-due-ink: #8a4a06;
+  --color-memo: #8a5a10;
+  --color-recur: #6a4f9a;
+  --color-recur-wash: #f3eff8;
+  --color-recur-ink: #4f3a7a;
+  --color-tag: #ebe6da;
+  --color-nav: #fffdf8;
+  --color-nav-ink: #1d2230;
+  --color-nav-muted: #9a978e;
+  --color-nav-hover: #f1ece1;
+  --color-nav-active: #1d2230;
+  --color-nav-active-ink: #fffdf8;
+  --color-nav-pair: #f6f2e9;
+  --color-map-1: #1f3a6b;
+  --color-map-2: #3a5c94;
+  --color-map-3: #6d8bb8;
+  --color-map-4: #a9bbd6;
+  --color-map-5: #dce3ee;
+  --color-map-line: #fffdf8;
+  --font-num: var(--font-body);
+  --font-title: "Noto Serif KR", var(--font-body);
+}
+html { background: var(--color-paper); }
+.num { font-family: var(--font-num); font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.title { font-family: var(--font-title); letter-spacing: -0.02em; text-wrap: balance; }
+
+/* 일반 입력 기본값(44px 높이)을 이 화면의 컨트롤 높이에 맞춘다 */
+input.field.field { min-height: 0; background: var(--color-sheet); border-color: var(--color-rule-strong); }
