@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import PublicShell from "../components/PublicShell";
-import KoreaMap, { MapLegend, type MapScale } from "../components/KoreaMap";
+import KoreaMap, { MapLegend, NewTownInset, type MapScale } from "../components/KoreaMap";
 import { NEW_TOWN, NEW_TOWN_KEY, SIDO_NAME, SIDO_ORDER, addMonths, fmt, thisMonth, useEnding, useIndex, ym, type Ending, type Index } from "../lib/history";
 import map from "../data/sido-paths.json";
 
@@ -38,12 +38,13 @@ function MapCard({ data, selected, onSelect }: { data: Index; selected: string |
         <h2 id="map-h" className="text-[20px] font-bold tracking-[-0.02em]">지도로 보기</h2>
         <MapLegend scale={SCALE} />
       </div>
-      <div className="mx-auto mt-2 w-full max-w-[520px]">
+      <div className="mx-auto mt-2 w-full max-w-[600px]">
         <KoreaMap values={values} scale={SCALE} unit="지구" hover={hover} selected={selected} onHover={setHover} onSelect={(s) => onSelect(selected === s ? null : s)} />
       </div>
-      <p className="text-center text-[12px] text-ink-3">색과 숫자는 시도별 지구 수예요</p>
+      <p className="text-center text-[13px] text-ink-3">색과 숫자는 시도별 지구 수예요</p>
+      <div className="mt-4"><NewTownInset selected={selected === NEW_TOWN_KEY} onSelect={() => onSelect(selected === NEW_TOWN_KEY ? null : NEW_TOWN_KEY)} /></div>
 
-      <div className="mt-5 rounded-2xl bg-sheet-2 p-4" aria-live="polite">
+      <div className="mt-4 rounded-2xl bg-sheet-2 p-4" aria-live="polite">
         {fs ? (
           <>
             <div className="flex items-baseline justify-between gap-3">
@@ -135,7 +136,7 @@ function EndingCard({ blocks, sido, onClearSido }: { blocks: Ending[] | null; si
         })}
       </div>
 
-      <div className="-mx-3 mt-3 min-h-0 flex-1 overflow-y-auto lg:max-h-[700px]">
+      <div className="-mx-3 mt-3 min-h-0 flex-1 overflow-y-auto lg:max-h-[1040px]">
         {!blocks && <p className="py-16 text-center text-[15px] text-ink-3">불러오는 중이에요…</p>}
         {blocks && sorted.length === 0 && <p className="py-16 text-center text-[15px] text-ink-3">이 조건에 끝나는 사업이 없어요.</p>}
         <ul>{sorted.map((e) => <Row key={e.district + e.label + e.end} e={e} now={now} />)}</ul>
@@ -177,7 +178,7 @@ export default function Home() {
 
       {error && <p role="alert" className="mb-4 rounded-2xl bg-sheet p-4 text-seal">{error}</p>}
       {data && (
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
           <MapCard data={data} selected={sido} onSelect={setSido} />
           <EndingCard blocks={blocks} sido={sido} onClearSido={() => setSido(null)} />
         </div>
