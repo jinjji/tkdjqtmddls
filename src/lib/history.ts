@@ -45,9 +45,9 @@ export type EndingData = { base: string; blocks: Ending[] };
 export const SIDO_GROUPS = [["서울"], ["인천"], ["경기"], ["부산", "울산"], ["강원"], ["충북"], ["대전", "충남"], ["전북"], ["광주", "전남"], ["대구", "경북"], ["경남"], ["제주"], ["세종"]];
 export const SIDO_ORDER = SIDO_GROUPS.flat();
 
-/** 3기 신도시 지구(왕숙은 왕숙2 포함, 2021년 추가 지정된 광명시흥 포함). */
+/** 3기 신도시 지구(남양주왕숙은 왕숙2 포함). 광명시흥은 3기 신도시가 아니므로 넣지 않는다(2026-12-11 사용자 확인). */
 export const NEW_TOWN_KEY = "3기신도시";
-export const NEW_TOWN = ["남양주왕숙", "남양주왕숙2", "하남교산", "인천계양", "고양창릉", "부천대장", "광명시흥"];
+export const NEW_TOWN = ["남양주왕숙", "남양주왕숙2", "하남교산", "인천계양", "고양창릉", "부천대장"];
 
 export const SIDO_NAME: Record<string, string> = {
   서울: "서울특별시", 부산: "부산광역시", 대구: "대구광역시", 인천: "인천광역시", 광주: "광주광역시", 대전: "대전광역시",

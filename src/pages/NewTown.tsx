@@ -31,10 +31,10 @@ export default function NewTown() {
     <Shell active={NEW_TOWN_KEY} trail={[{ label: "3기 신도시" }]}>
       <PageHead eyebrow="모아 보기" title="3기 신도시"
         meta={data && <>지구 <span className="num">{ds.length}</span> · 사업 <span className="num">{fmt(ds.reduce((n, d) => n + d.projects, 0))}</span> · 유효 세대수 <span className="num">{fmt(totalUnits)}</span></>}>
-        <p className="mt-2 max-w-[72ch] text-[14px] leading-relaxed text-ink-2">남양주왕숙(왕숙2 포함), 하남교산, 인천계양, 고양창릉, 부천대장과 2021년에 추가 지정된 광명시흥의 블록별 승인 흐름이에요. 지구를 누르면 그 지구만 보여요.</p>
+        <p className="mt-2 max-w-[72ch] text-[14px] leading-relaxed text-ink-2">남양주왕숙(왕숙2 포함), 하남교산, 인천계양, 고양창릉, 부천대장의 블록별 승인 흐름이에요. 지구를 누르면 그 지구만 보여요.</p>
       </PageHead>
 
-      <ul className="mb-4 grid grid-cols-2 gap-2 md:grid-cols-4 xl:grid-cols-7">
+      <ul className="mb-4 grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6">
         {ds.map((d) => {
           const on = pick === d.name;
           const n = ready ? soon(d.name) : null;
@@ -56,7 +56,7 @@ export default function NewTown() {
       </ul>
 
       <Toolbar>
-        {pick ? <Toggle on onClick={() => setPick(null)}>{pick} · 전체 보기</Toggle> : <span className="mr-1 text-[13px] font-semibold text-ink">7개 지구 전체</span>}
+        {pick ? <Toggle on onClick={() => setPick(null)}>{pick} · 전체 보기</Toggle> : <span className="mr-1 text-[13px] font-semibold text-ink">6개 지구 전체</span>}
         <Toggle on={soonOnly} onClick={() => setSoonOnly(!soonOnly)}>6개월 안 종료만</Toggle>
         <Toggle on={hideCancel} onClick={() => setHideCancel(!hideCancel)}>취소 숨기기</Toggle>
         <Segmented label="변경승인 보기" value={finalOnly} onChange={setFinalOnly} options={[[false, "변경 전체"], [true, "최종 변경만"]] as const} />
