@@ -34,7 +34,7 @@
    "cited_notice_no": null,
    "basis": "2017년 이전 선행 고시(목록 추가)",
    "review_flag": "선행 고시번호 미확인: 2017년 이전 변경 고시이며 본문이 선행 고시를 인용하지 않음",
-   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다.",
+   "reason": "변경 전 값이 있는 변경승인이나 목록에 앞선 같은 블록 고시가 없다. 본문 검색(2005~2016 사업계획 고시 2,342건): 후보 2건 중 1건을 내려받아 대조했으나 변경 전 값과 일치하는 블록 줄 없음. 범위 밖으로 마감(pre2017/body_search_2005_2016.csv).",
    "district": "이천장호원",
    "official_url": "https://www.gwanbo.go.kr/ezpdf/customLayout.jsp?contentId=00000000000000001448264576715000&tocId=00000000000000001448264616128000&isTocOrder=N",
    "district_label": "이천장호원지구",
