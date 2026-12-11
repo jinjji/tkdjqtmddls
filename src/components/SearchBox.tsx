@@ -4,7 +4,7 @@ import { Search } from "lucide-react";
 import { search, useIndex } from "../lib/history";
 
 /** 지구명·블록·고시번호로 지구를 찾아 바로 이동한다. 위·아래 화살표와 Enter로 고른다. */
-export default function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
+export default function SearchBox({ autoFocus = false, big = false }: { autoFocus?: boolean; big?: boolean }) {
   const { data } = useIndex();
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(false);
@@ -20,9 +20,9 @@ export default function SearchBox({ autoFocus = false }: { autoFocus?: boolean }
     nav(`/d/${encodeURIComponent(name)}`);
   };
   return (
-    <div className="relative w-full max-w-md">
+    <div className={`relative w-full ${big ? "" : "max-w-md"}`}>
       <label htmlFor={id} className="sr-only">지구 찾기</label>
-      <Search aria-hidden className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-ink-3" />
+      <Search aria-hidden className={`pointer-events-none absolute top-1/2 -translate-y-1/2 text-ink-3 ${big ? "left-5 size-5" : "left-2.5 size-3.5"}`} />
       <input
         ref={box}
         id={id}
@@ -41,11 +41,17 @@ export default function SearchBox({ autoFocus = false }: { autoFocus?: boolean }
         aria-expanded={open && hits.length > 0}
         aria-controls={`${id}-list`}
         aria-activedescendant={hits[cur] ? `${id}-${cur}` : undefined}
-        placeholder="지구명, 블록, 고시번호로 찾기"
-        className="field h-9 w-full rounded-md border pl-9 pr-3 text-[13.5px] text-ink placeholder:text-ink-4 focus:border-gazette focus:outline-none focus:ring-2 focus:ring-gazette/20"
+        placeholder={big ? "지구명, 블록, 고시번호를 입력하세요" : "지구·블록·고시번호 찾기"}
+        className={big
+          ? "field h-14 w-full rounded-lg border-2 border-gazette! pl-13 pr-28 text-[17px] text-ink placeholder:text-ink-4 focus:outline-none focus:ring-4 focus:ring-gazette/15"
+          : "field h-8 w-full rounded-md border pl-8 pr-3 text-[12.5px] text-ink placeholder:text-ink-4 focus:border-gazette focus:outline-none focus:ring-2 focus:ring-gazette/20"}
       />
+      {big && (
+        <button type="button" onClick={() => hits[cur] && go(hits[cur].d.name)}
+          className="absolute right-2 top-1/2 h-10 -translate-y-1/2 rounded-md bg-gazette px-5 text-[16px] font-semibold text-sheet hover:bg-gazette-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-gazette/30">검색</button>
+      )}
       {open && q.trim() && (
-        <ul id={`${id}-list`} role="listbox" className="absolute left-0 right-0 top-11 z-30 max-h-96 overflow-y-auto rounded-md border border-rule-strong bg-sheet py-1 shadow-lg">
+        <ul id={`${id}-list`} role="listbox" className={`absolute left-0 right-0 z-40 max-h-96 overflow-y-auto rounded-md border border-rule-strong bg-sheet py-1 shadow-[0_8px_24px_rgb(0_0_0/0.08)] ${big ? "top-16 text-[16px]" : "top-10"}`}>
           {hits.length === 0 && <li className="px-3 py-2 text-sm text-ink-3">찾는 지구가 없어요. 지구명 일부나 고시번호(예: 2021-1549)로 찾아 보세요.</li>}
           {hits.map((h, i) => (
             <li

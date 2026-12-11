@@ -29,47 +29,44 @@ export default function NewTown() {
 
   return (
     <Shell active={NEW_TOWN_KEY} trail={[{ label: "3기 신도시" }]}>
-      <PageHead eyebrow="모아 보기" title="3기 신도시"
+      <PageHead title="3기 신도시"
         meta={data && <>지구 <span className="num">{ds.length}</span> · 사업 <span className="num">{fmt(ds.reduce((n, d) => n + d.projects, 0))}</span> · 유효 세대수 <span className="num">{fmt(totalUnits)}</span></>}>
-        <p className="mt-2 max-w-[72ch] text-[14px] leading-relaxed text-ink-2">남양주왕숙(왕숙2 포함), 하남교산, 인천계양, 고양창릉, 부천대장의 블록별 승인 흐름이에요. 지구를 누르면 그 지구만 보여요.</p>
+        <p className="mt-1.5 max-w-[72ch] text-[13px] leading-relaxed text-ink-3">남양주왕숙(왕숙2 포함), 하남교산, 인천계양, 고양창릉, 부천대장의 블록별 승인 흐름이에요. 아래에서 지구를 고르면 그 지구만 보여요.</p>
       </PageHead>
 
-      <ul className="mb-4 grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6">
-        {ds.map((d) => {
-          const on = pick === d.name;
-          const n = ready ? soon(d.name) : null;
+      <div role="tablist" aria-label="지구 고르기" className="mb-5 flex overflow-x-auto overflow-y-hidden border-b border-rule">
+        {[null, ...ds.map((d) => d.name)].map((name) => {
+          const on = pick === name;
+          const d = name ? ds.find((x) => x.name === name) : null;
+          const n = ready ? (name ? soon(name) : ds.reduce((k, x) => k + soon(x.name), 0)) : null;
+          const units = d ? d.units : totalUnits;
           return (
-            <li key={d.name}>
-              <button type="button" onClick={() => setPick(on ? null : d.name)} aria-pressed={on}
-                className={`h-full w-full rounded-lg border px-3 py-2.5 text-left active:scale-[0.98] ${on ? "border-gazette bg-gazette-wash shadow-[inset_3px_0_0_var(--color-gazette)]" : "border-rule bg-sheet hover:border-rule-strong"}`}>
-                <span className="block text-[14px] font-semibold text-ink">{d.name}</span>
-                <span className="block text-[11px] text-ink-3">{d.sido} {d.sigungu}</span>
-                <span className="mt-2 flex items-baseline gap-1">
-                  <span className="num text-[20px] font-semibold leading-none text-ink">{fmt(d.units)}</span>
-                  <span className="text-[11px] text-ink-3">세대 · 사업 <span className="num">{d.projects}</span></span>
-                </span>
-                <span className={`mt-1.5 block text-[11px] ${n ? "font-medium text-due-ink" : "text-ink-4"}`}>{n == null ? "…" : n ? `6개월 안 종료 ${n}건` : "6개월 안 종료 없음"}</span>
-              </button>
-            </li>
+            <button key={name ?? "all"} type="button" role="tab" aria-selected={on} onClick={() => setPick(name)}
+              className={`-mb-px shrink-0 border-b-2 px-3.5 pb-2.5 pt-1 text-left transition-colors duration-100 ${on ? "border-ink" : "border-transparent hover:border-rule-strong"}`}>
+              <span className={`block text-[13px] ${on ? "font-semibold text-ink" : "font-medium text-ink-2"}`}>{name ?? "전체"}</span>
+              <span className="mt-0.5 flex items-center gap-1.5 text-[11.5px] text-ink-3">
+                <span className="num">{fmt(units)}</span>세대
+                {n ? <span className="flex items-center gap-1 text-due-ink"><span aria-hidden className="size-1.5 rounded-full bg-due-dot" />{n}</span> : null}
+              </span>
+            </button>
           );
         })}
-      </ul>
+      </div>
 
       <Toolbar>
-        {pick ? <Toggle on onClick={() => setPick(null)}>{pick} · 전체 보기</Toggle> : <span className="mr-1 text-[13px] font-semibold text-ink">6개 지구 전체</span>}
         <Toggle on={soonOnly} onClick={() => setSoonOnly(!soonOnly)}>6개월 안 종료만</Toggle>
         <Toggle on={hideCancel} onClick={() => setHideCancel(!hideCancel)}>취소 숨기기</Toggle>
         <Segmented label="변경승인 보기" value={finalOnly} onChange={setFinalOnly} options={[[false, "변경 전체"], [true, "최종 변경만"]] as const} />
       </Toolbar>
 
-      <div className="mt-3">
+      <div className="mt-4">
         {(gg.error || ic.error) && <p role="alert" className="text-seal">{gg.error || ic.error}</p>}
-        {!ready ? <p className="text-sm text-ink-3">불러오는 중이에요…</p> : (
+        {!ready ? <p className="text-[13px] text-ink-3">불러오는 중이에요…</p> : (
           <HistoryTable groups={groups} showDistrict hideCancel={hideCancel} finalOnly={finalOnly} maxHeight="calc(100vh - 150px)" />
         )}
       </div>
       <TableNotes />
-      <p className="mt-6 text-sm text-ink-3">각 지구는 <Link to="/r/경기" className="text-gazette hover:underline">경기</Link>·<Link to="/r/인천" className="text-gazette hover:underline">인천</Link> 탭에도 ‘3기 신도시’ 표시와 함께 나와요.</p>
+      <p className="mt-4 text-[12px] text-ink-3">각 지구는 <Link to="/r/경기" className="text-ink-2 underline decoration-ink-4 underline-offset-2 hover:text-ink">경기</Link>·<Link to="/r/인천" className="text-ink-2 underline decoration-ink-4 underline-offset-2 hover:text-ink">인천</Link> 탭에도 ‘3기’ 표시와 함께 나와요.</p>
     </Shell>
   );
 }

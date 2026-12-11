@@ -70,7 +70,7 @@ function CostResult({ records }: { records: CostChange[] }) {
           <h3 className="text-sm font-bold text-ink">사업비 전후 자료</h3>
           <p className="mt-0.5 text-xs text-ink-3">{records.length}건 · 단위 천원</p>
         </div>
-        <button type="button" onClick={() => downloadCostWorkbook(records)} className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-lg bg-gazette px-3 text-xs font-bold text-sheet transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-800">
+        <button type="button" onClick={() => downloadCostWorkbook(records)} className="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-lg bg-gazette px-3 text-xs font-bold text-sheet transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gazette">
           <Download size={15} aria-hidden="true" />엑셀 다운로드
         </button>
       </div>
@@ -202,17 +202,17 @@ export default function ChatWidget() {
           aria-label="사업승인 이력 상담"
           className="fixed inset-0 z-50 flex flex-col overflow-hidden overscroll-contain bg-paper text-ink shadow-2xl md:inset-auto md:bottom-24 md:right-6 md:h-[min(690px,calc(100dvh-8rem))] md:w-[min(430px,calc(100vw-3rem))] md:rounded-2xl md:border md:border-rule"
         >
-          <header className="shrink-0 bg-ink px-5 pb-5 pt-[max(1rem,env(safe-area-inset-top))] text-sheet md:pt-5">
+          <header className="shrink-0 border-b border-rule bg-sheet px-5 pb-4 pt-[max(1rem,env(safe-area-inset-top))] text-ink md:pt-4">
             <div className="flex items-center gap-3">
-              <div className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-sheet/10 text-sheet/70"><Bot size={23} aria-hidden="true" /></div>
+              <div className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-wash text-ink-2"><Bot size={20} aria-hidden="true" /></div>
               <div className="min-w-0 flex-1">
-                <p className="text-xs text-rule-strong">공공주택 사업승인 이력</p>
-                <h2 className="mt-0.5 text-lg font-bold tracking-tight">사업승인 상담</h2>
+                <p className="text-xs text-ink-3">공공주택 사업승인 이력</p>
+                <h2 className="mt-0.5 text-base font-semibold tracking-tight">사업승인 상담</h2>
               </div>
-              <span className="mr-1 inline-flex items-center gap-1.5 rounded-full bg-sheet/10 px-2.5 py-1 text-xs text-sheet/80"><i className="size-1.5 rounded-full bg-emerald-400" />자료 기반</span>
-              <button ref={closeButton} type="button" onClick={closeChat} aria-label="상담창 닫기" className="flex size-10 items-center justify-center rounded-full text-sheet/80 transition hover:bg-sheet/10 hover:text-sheet focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"><X size={20} /></button>
+              <span className="mr-1 inline-flex items-center gap-1.5 rounded-full bg-wash px-2.5 py-1 text-xs text-ink-2"><i className="size-1.5 rounded-full bg-emerald-500" />자료 기반</span>
+              <button ref={closeButton} type="button" onClick={closeChat} aria-label="상담창 닫기" className="flex size-10 items-center justify-center rounded-md text-ink-3 transition hover:bg-wash hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gazette"><X size={20} /></button>
             </div>
-            <p className="mt-3 text-sm leading-6 text-rule [word-break:keep-all]">전국 509개 지구의 블록별 승인 이력과 사업기간 종료월을 찾아 답해요. 사업비 전후 자료는 3기 신도시 일부만 있어요.</p>
+            <p className="mt-3 text-[13px] leading-6 text-ink-3 [word-break:keep-all]">전국 509개 지구의 블록별 승인 이력과 사업기간 종료월을 찾아 답해요. 사업비 전후 자료는 3기 신도시 일부만 있어요.</p>
           </header>
 
           <div ref={scrollArea} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-5 md:px-5" aria-live="polite">
@@ -224,7 +224,7 @@ export default function ChatWidget() {
                 </div>
                 <div className="mt-4 space-y-2">
                   <p className="px-1 text-xs font-semibold text-ink-3">이렇게 물어보세요</p>
-                  {EXAMPLES.map((q) => <button key={q} type="button" onClick={() => ask(q)} className="block w-full rounded-xl border border-rule bg-sheet px-3.5 py-3 text-left text-sm text-ink-2 shadow-sm transition hover:border-gazette hover:bg-gazette-wash focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-800 [word-break:keep-all]">{q}<span className="float-right text-ink-4" aria-hidden="true">↗</span></button>)}
+                  {EXAMPLES.map((q) => <button key={q} type="button" onClick={() => ask(q)} className="block w-full rounded-xl border border-rule bg-sheet px-3.5 py-3 text-left text-sm text-ink-2 shadow-sm transition hover:border-gazette hover:bg-gazette-wash focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gazette [word-break:keep-all]">{q}<span className="float-right text-ink-4" aria-hidden="true">↗</span></button>)}
                 </div>
                 <p className="mt-4 px-1 text-xs leading-5 text-ink-3 [word-break:keep-all]">전자관보 고시에서 정리한 자료예요. 공식 확인이 필요하면 표의 고시일을 눌러 원문을 확인해 주세요.</p>
               </div>
@@ -237,7 +237,7 @@ export default function ChatWidget() {
                   <span className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-lg bg-gazette-wash text-gazette"><Bot size={16} aria-hidden="true" /></span>
                   <div className="min-w-0 flex-1">
                     <p className={`whitespace-pre-wrap rounded-2xl rounded-tl-md border px-3.5 py-3 text-sm leading-6 [word-break:keep-all] ${m.failed ? "border-seal/30 bg-due text-seal" : "border-rule bg-sheet text-ink shadow-sm"}`}>{m.content}</p>
-                    {m.retry && <button type="button" onClick={() => ask(m.retry!, true)} disabled={busy} className="mt-2 inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-xs font-semibold text-ink-2 hover:bg-rule focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-800 disabled:opacity-50"><RotateCcw size={13} />다시 시도</button>}
+                    {m.retry && <button type="button" onClick={() => ask(m.retry!, true)} disabled={busy} className="mt-2 inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-xs font-semibold text-ink-2 hover:bg-rule focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gazette disabled:opacity-50"><RotateCcw size={13} />다시 시도</button>}
                     {m.districts && m.districts.length > 0 && <DistrictResult districts={m.districts} />}
                     {m.blocks && m.blocks.length > 0 && <Result blocks={m.blocks} />}
                     {m.costs && <CostResult records={m.costs} />}
@@ -251,15 +251,15 @@ export default function ChatWidget() {
           <form onSubmit={(event) => { event.preventDefault(); ask(text); }} className="shrink-0 border-t border-rule bg-sheet px-4 pb-[max(.75rem,env(safe-area-inset-bottom))] pt-3 md:px-5">
             <div className="flex items-center gap-2 rounded-2xl border border-rule-strong bg-sheet-2 p-1.5 pl-3 focus-within:border-gazette focus-within:ring-2 focus-within:ring-gazette/15">
               <label className="sr-only" htmlFor="approval-chat-question">질문 입력</label>
-              <input ref={input} id="approval-chat-question" name="question" type="text" autoComplete="off" value={text} onChange={(event) => setText(event.target.value)} maxLength={500} placeholder="궁금한 내용을 입력해 주세요…" className="min-w-0 flex-1 bg-transparent py-2 text-sm outline-none placeholder:text-ink-4" />
-              <button type="submit" disabled={busy || !text.trim()} aria-label="질문 보내기" className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-gazette text-sheet transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-800 disabled:cursor-not-allowed disabled:bg-rule-strong"><Send size={17} /></button>
+              <input ref={input} id="approval-chat-question" name="question" type="text" autoComplete="off" value={text} onChange={(event) => setText(event.target.value)} maxLength={500} placeholder="궁금한 내용을 입력해 주세요…" className="min-h-0! min-w-0 flex-1 border-0! bg-transparent! py-2 text-sm shadow-none! outline-none! placeholder:text-ink-4" />
+              <button type="submit" disabled={busy || !text.trim()} aria-label="질문 보내기" className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-gazette text-sheet transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gazette disabled:cursor-not-allowed disabled:bg-rule-strong"><Send size={17} /></button>
             </div>
             <p className="mt-2 text-center text-[11px] leading-4 text-ink-3 [word-break:keep-all]">분당 6회·하루 30회까지 질문할 수 있어요 · 답변은 표에서 확인해 주세요</p>
           </form>
         </section>
       )}
       {!open && (
-        <button ref={trigger} type="button" aria-label="사업승인 상담 열기" aria-expanded={false} aria-controls="approval-chat-panel" onClick={() => setOpen(true)} className="fixed bottom-4 right-4 z-40 inline-flex min-h-14 items-center gap-2.5 rounded-full bg-ink px-5 text-sm font-bold text-sheet shadow-[0_8px_30px_rgba(16,43,70,.28)] transition-transform transition-colors hover:-translate-y-0.5 hover:bg-gazette focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-800 motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:bottom-6 md:right-6">
+        <button ref={trigger} type="button" aria-label="사업승인 상담 열기" aria-expanded={false} aria-controls="approval-chat-panel" onClick={() => setOpen(true)} className="fixed bottom-4 right-4 z-40 inline-flex min-h-14 items-center gap-2.5 rounded-full bg-ink px-5 text-sm font-bold text-sheet shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_8px_24px_rgb(0_0_0/0.14)] transition-colors hover:bg-ink-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gazette motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:bottom-6 md:right-6">
           <span className="relative flex size-8 items-center justify-center rounded-full bg-sheet/10"><MessageCircle size={19} aria-hidden="true" /><i className="absolute -right-0.5 -top-0.5 size-2.5 rounded-full border-2 border-ink bg-emerald-400" /></span>
           <span>사업승인 상담</span>
         </button>

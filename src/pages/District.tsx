@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useParams } from "react-router";
 import Shell from "../components/Shell";
 import HistoryTable, { TableNotes } from "../components/HistoryTable";
-import { NewTownMark, PageHead, Segmented, Stat, Toggle, Toolbar } from "../components/ui";
+import { NewTownMark, PageHead, Segmented, Stat, StatRow, Toggle, Toolbar } from "../components/ui";
 import { Badges } from "./Region";
 import { NEW_TOWN, SIDO_NAME, endsSoon, fmt, useIndex, useSido } from "../lib/history";
 
@@ -29,29 +29,29 @@ export default function District() {
       {(error || e2) && <p role="alert" className="mb-4 text-seal">{error || e2}</p>}
       {d && (
         <>
-          <PageHead eyebrow={`${SIDO_NAME[d.sido]}${d.sigungu && d.sido !== "세종" ? ` ${d.sigungu}` : ""}`} title={<>{d.name}{NEW_TOWN.includes(d.name) && <NewTownMark />}</>}>
-            {d.aliases.length > 0 && <p className="mt-1 text-[13px] text-ink-3">고시에 적힌 다른 이름: {d.aliases.join(", ")}</p>}
+          <PageHead title={<>{d.name}{NEW_TOWN.includes(d.name) && <NewTownMark />}</>} meta={`${SIDO_NAME[d.sido]}${d.sigungu && d.sido !== "세종" ? ` ${d.sigungu}` : ""}`}>
+            {d.aliases.length > 0 && <p className="mt-1.5 text-[12.5px] text-ink-3">고시에 적힌 다른 이름: {d.aliases.join(", ")}</p>}
             <div className="mt-2"><Badges d={d} /></div>
           </PageHead>
-          <div className="mb-4 grid grid-cols-2 gap-x-6 gap-y-3 rounded-lg border border-rule bg-sheet px-5 py-3.5 sm:grid-cols-5">
+          <StatRow>
             <Stat label="사업(블록)" value={d.projects} />
             <Stat label="고시" value={d.notices} />
             <Stat label="유효 세대수" value={fmt(d.units)} />
             <Stat label="취소" value={d.cancel} tone={d.cancel ? "seal" : undefined} />
             <Stat label="6개월 안 종료" value={sido ? projects.filter((p) => p.state === "유효" && endsSoon(p.end)).length : "–"} tone="due" />
-          </div>
+          </StatRow>
 
           <Toolbar>
-            <h2 className="mr-auto text-[14px] font-semibold text-ink">블록별 승인 흐름</h2>
+            <h2 className="mr-auto text-[13px] font-semibold text-ink">블록별 승인 흐름</h2>
             {d.cancel > 0 && <Toggle on={hideCancel} onClick={() => setHideCancel(!hideCancel)}>취소 숨기기</Toggle>}
             {maxN > 1 && <Segmented label="변경승인 보기" value={finalOnly} onChange={setFinalOnly} options={[[false, "변경 전체"], [true, "최종 변경만"]] as const} />}
           </Toolbar>
-          <div className="mt-3" />
+          <div className="mt-4" />
           {!sido && !e2 ? <p className="text-sm text-ink-3">불러오는 중이에요…</p> : (
             <HistoryTable groups={[{ district: d.name, projects }]} showDistrict={false} hideCancel={hideCancel} finalOnly={finalOnly} />
           )}
           <TableNotes />
-          <p className="mt-6 text-sm"><Link to={`/r/${d.sido}`} className="text-gazette hover:underline">{SIDO_NAME[d.sido]} 전체 표로</Link></p>
+          <p className="mt-6 text-sm"><Link to={`/r/${d.sido}`} className="text-ink-2 underline decoration-ink-4 underline-offset-2 hover:text-ink">{SIDO_NAME[d.sido]} 전체 표로 →</Link></p>
         </>
       )}
     </Shell>

@@ -1,24 +1,30 @@
-# 디자인 시스템: 관보 지면 (2026-12-11 선택)
+# 디자인 시스템 (2026-12-11 사용자 선택)
 
-## 방향
-전자관보를 읽는 공무원·실무자를 위한 기록 화면. 따뜻한 관보 종이 바탕, 먹 글자, 관보 군청 강조 하나, 인주 빨강은 취소에만. 제목은 명조(Noto Serif KR), 본문·숫자는 Pretendard(tabular-nums).
+- 세부 화면(시도, 지구, 3기 신도시): **모노크롬 정밀형** (Linear, Vercel Geist 참고)
+- 메인(`/`): **정부 표준형** (KRDS, GOV.UK 참고). 정부 상징이나 "공식 누리집" 띠처럼 정부 사이트로 오해할 요소는 쓰지 않는다.
+- 피할 것: 명조 제목, 종이색 바탕, 도장 로고, 보라 바탕 줄, 장식용 색.
 
-## 토큰 (src/styles.css `@theme static`, hex 직접 쓰기 금지)
-- 면: paper(바탕) · sheet(카드·표) · sheet-2(표 머리) · wash(hover)
+## 토큰 (src/styles.css, hex 직접 쓰기 금지)
+같은 이름을 두 방향이 함께 쓰고, 메인은 `.look-public`(PublicShell 바깥 div)에서 값만 바꾼다.
+- 면: paper · sheet · sheet-2 · wash(hover)
 - 글자 4단계: ink · ink-2 · ink-3 · ink-4
-- 선: rule-soft · rule · rule-strong
-- 의미색: gazette(강조·링크·변경) · seal(취소) · due/due-ink(6개월 안 종료) · memo(확인 메모) · recur(재승인 회차)
-- 지도: map-1…map-5, map-line
+- 선: rule-soft · rule · rule-strong (세부 화면은 투명 회색 rgba)
+- 의미색: gazette(강조·링크·변경, 하나뿐) · seal(취소) · due/due-dot/due-ink(6개월 안 종료) · memo(확인 메모)
+- 숫자 글꼴: `.num` = Geist Mono(한글은 Pretendard로 넘어감). 한글 문장에는 `.num`을 쓰지 않는다. 메인은 `.num`도 Pretendard.
 
-## 구조
-- 깊이: 선(border)만. 그림자는 띄우는 요소(말풍선, 상담창)만.
-- 간격: 4px 단위. 컨트롤 높이 32px(h-8), 칸 여백 12px/10px, 카드 여백 20px/16px.
-- 반경: 표지·칩 3px, 버튼·입력 6px, 카드 8px.
-- 타입: eyebrow 11px/600/대문자 간격 · 제목 28–34px 명조 700 · 표 13px · 칸 보조 11–11.5px.
+## 세부 화면 (모노크롬 정밀형)
+- 깊이: 선만 쓴다. 그림자는 말풍선, 검색 목록, 상담창 같은 띄우는 요소에만 쓴다.
+- 간격: 4px 단위. 컨트롤 높이 28px(h-7), 12.5px 글자. 표 칸 여백 8px/10px.
+- 반경: 칩 4px, 컨트롤 6px, 카드와 표 8px.
+- 머리말: 48px 높이, 글자 로고 + 경로 + 검색(300px). 왼쪽 탭: 200px, 13px, 현재 탭은 옅은 회색 바탕.
+- PageHead: 제목 24px/600, 옆에 회색 요약 한 줄. StatRow: 위아래 선, 세로 구분선, 18px mono 숫자.
+- 표 고시 칸: 6px 점(최초 ink · 변경 gazette · 정정·경미 ink-4 · 취소 seal) + 날짜(12.5px mono) + 고시번호(11.5px ink-3). hover 때 밑줄.
+- 종료 칸: mono 종료월, 6개월 안이면 due-dot 점과 "n개월 남음".
+- 재승인 회차: 회색 태그 "2회차 · 재승인". 3기 신도시: 파란 작은 태그 "3기".
 
-## 반복 패턴
-- PageHead(eyebrow→제목→요약), Stat(라벨 위 숫자), Toolbar, Toggle, Segmented, Chip, NewTownMark: `src/components/ui.tsx`
-- 고시 표지(signature): 표 칸의 고시 = 왼쪽 2px 선(최초 ink · 변경 gazette · 정정·경미 ink-4 · 취소 seal) + 날짜(13px/500) + 고시번호(11.5px ink-3), 전체가 원문 링크.
-- 사업기간 종료 칸: 종료월(14px/600) + "n개월 남음"; 6개월 안이면 due 바탕.
-- 메인: 6개월 안 종료 목록이 초점(큰 숫자 + 7칸 달 띠).
-- 메모: Memo 말풍선(hover/탭, body에 fixed).
+## 메인 (정부 표준형)
+- 한 단 구성, 최대 너비 1200px, 왼쪽 탭 없음. 머리말 72px(로고 20px/700, 메뉴 16px).
+- 첫 영역: 회색 띠, 제목 40px/700, 본문 17px, 큰 검색창 56px(파란 2px 테두리 + "검색" 버튼), 자주 찾는 검색어 칩.
+- 핵심 숫자 카드 4개: 34px/700 숫자 + 단위, 종료 임박 카드만 due 바탕.
+- 섹션 제목 26px/700. 표: 위 2px 진한 선, 머리 회색, 15px, 행 12px 여백, 15건 + "더 보기" 48px 버튼.
+- 달 탭: 아래 3px 파란 선. 컨트롤 높이 44–56px, focus 링 4px gazette/25.
